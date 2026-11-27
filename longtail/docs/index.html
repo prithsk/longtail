@@ -1,0 +1,2660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Longtail daily dive</title>
+<meta name="description" content="A daily trivia game where rare answers score more. Seven prompts, 25 seconds each, scored by what real players typed.">
+<meta property="og:title" content="Longtail">
+<meta property="og:description" content="A daily trivia game where rare answers score more. Seven prompts, 25 seconds each, scored by what real players typed.">
+<meta property="og:url" content="https://claude.ai/artifact/BfbzHzGewVjPE9XL4p1cKe">
+<link rel="canonical" href="https://claude.ai/artifact/BfbzHzGewVjPE9XL4p1cKe">
+
+<link rel="icon" href="data:,">
+<link rel="preload" href="fonts/vt323-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="description" content="Longtail is a daily game of rare answers. Seven prompts, 25 seconds each: name what few people would think of, and watch where your answer sinks among everyone else's.">
+<meta property="og:title" content="Longtail">
+<meta property="og:description" content="A daily game of rare answers. The rarer your answer among real players, the more it scores.">
+<meta property="og:type" content="website">
+<style>
+/* SKIN    Arcade terminal: one pixel font (VT323) for everything, near-black navy,
+           square corners, chunky pixel-ring borders, a cyan main button with a soft glow,
+           pink/cyan offset shadows on headings, faint scanlines. No scenery art.
+   IDEA    unchanged: the depth chart still shows where your answer sinks among everyone's. */
+
+@font-face { font-family: "VT323"; font-style: normal; font-weight: 400; font-display: swap;
+  src: url("fonts/vt323-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "VT323"; font-style: normal; font-weight: 400; font-display: swap;
+  src: url("fonts/vt323-latin-ext-400-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+:root {
+  /* PALETTE: every colour lives here */
+  --bg: #521f25; --panel: #632830; --panel2: #5a242b; --field: #3f171c; --lip: #33121a; --edge: #8a3a44;
+  --hover: #702e37; --cta-lip: #6b4f10; --b-lip: #1d3d63; --ph: #c28a91;
+  --ink: #fff3f3; --ink-rgb: 255,243,243; --ink2: #e0b3b8; --ink3: #f2d2d5;
+  --a: #ffd166; --a-rgb: 255,209,102; --b: #7fd4ff; --b-rgb: 127,212,255; --warnc: #ff8a5c;
+  --onbright: #2a0c10;
+  --k1: #e8d8da; --k2: #6fb6ff; --k3: #b48cff; --k4: #ff6f7d; --k5: #ffd166;
+  --b1: #6a2a31; --b2: #5f252c; --b3: #542127; --b4: #491c22; --b5: #3e181d; --sand2: #8a4a52;
+
+  --deck: var(--bg); --rule: var(--edge); --fline: var(--edge); --cy: var(--a); --pk: var(--b);
+  --t1: var(--k1); --t2: var(--k2); --t3: var(--k3); --t4: var(--k4); --t5: var(--k5);
+  --sand: var(--edge); --sandink: var(--ink3); --mag: var(--b); --magink: var(--onbright); --btn: var(--a); --btnink: var(--onbright);
+  --shoal: rgba(var(--a-rgb),.16); --shoalline: rgba(var(--a-rgb),.55);
+  --warn: color-mix(in srgb, var(--warnc) 10%, transparent); --warnline: var(--warnc);
+  --ring: 0 0 0 2px var(--bg), 0 0 0 4px var(--edge), 0 4px 0 4px var(--lip);
+  --ring-flat: 0 0 0 2px var(--bg), 0 0 0 4px var(--edge);
+  --s1: 17px; --s2: 21px; --s3: 28px; --s4: clamp(40px, 9.5vw, 60px);
+  --ui: "VT323", "VT323 Fallback", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --num: var(--ui);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; background: var(--deck); }
+body { margin: 0; background: var(--deck); color: var(--ink); font: 400 var(--s2)/1.45 var(--ui); overflow-x: hidden; }
+h1, h2, h3, p { margin: 0; font-size: inherit; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+button, select, input, textarea { font: inherit; color: inherit; }
+button {
+  min-height: 44px; padding: 0 18px; border-radius: 999px; border: 2px solid var(--ink);
+  background: transparent; font-weight: 600; cursor: pointer; touch-action: manipulation;
+}
+button:hover { background: color-mix(in srgb, var(--ink) 8%, transparent); }
+button:active { transform: translateY(1px); background: color-mix(in srgb, var(--ink) 16%, transparent); }
+button:disabled { opacity: .5; cursor: default; transform: none; }
+:focus-visible { outline: 3px solid var(--mag); outline-offset: 2px; }
+.pri { background: var(--btn); border-color: var(--btn); color: var(--btnink); min-height: 52px; }
+.pri:hover { background: color-mix(in srgb, var(--btn) 88%, var(--ink)); }
+.pri:active { background: color-mix(in srgb, var(--btn) 75%, var(--ink)); }
+.link { border: 0; padding: 0 4px; min-height: 44px; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 2px; }
+.link:hover { background: none; text-decoration-color: var(--mag); }
+
+.view { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
+.deck { width: 100%; max-width: 1160px; margin: 0 auto; padding: 14px 16px 16px; }
+.sea { position: relative; flex: 1 1 auto; min-height: 260px; background: var(--b3); overflow: hidden; }
+.sea svg { position: absolute; inset: 0; display: block; }
+
+/* svg chart parts */
+.sky { fill: var(--deck); }
+.b1 { fill: var(--b1); } .b2 { fill: var(--b2); } .b3 { fill: var(--b3); } .b4 { fill: var(--b4); } .b5 { fill: var(--b5); }
+.wl { stroke: var(--ink); stroke-width: 2; }
+.bed { fill: var(--sand); stroke: var(--sand2); stroke-width: 2; }
+.sh { fill: var(--shoal); stroke: var(--shoalline); stroke-width: 1; }
+.sh.me { fill: color-mix(in srgb, var(--mag) 22%, var(--shoal)); stroke: var(--mag); stroke-width: 2.5; }
+text { font-family: var(--ui); }
+.snd { font-family: var(--num); font-style: italic; font-size: var(--s1); font-weight: 500; }
+.snd .nm { font-family: var(--ui); font-style: normal; font-weight: 600; }
+.wide .snd { font-size: var(--s2); }
+.tk { fill: var(--ink); } .t1 { fill: var(--t1); } .t2 { fill: var(--t2); } .t3 { fill: var(--t3); } .t4 { fill: var(--t4); } .t5 { fill: var(--t5); }
+.ts { fill: var(--sandink); }
+.bl { font-size: var(--s1); }
+.bl .bn { font-weight: 600; }
+.lead { fill: var(--mag); transform-box: fill-box; transform-origin: 50% 0; transition: transform .6s cubic-bezier(.4,0,.2,1); }
+.weight { fill: var(--mag); stroke: var(--deck); stroke-width: 1.5; transition: transform .6s cubic-bezier(.4,0,.2,1); }
+.buoy { fill: var(--mag); stroke: var(--deck); stroke-width: 2; }
+.chip rect { fill: var(--mag); }
+.chip text { fill: var(--magink); font-size: var(--s2); font-weight: 600; }
+.chip .cp { font-family: var(--num); font-style: italic; font-weight: 700; }
+.chip { transition: opacity .2s .5s; }
+.trace { fill: none; stroke: var(--mag); stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+.plumb { stroke: var(--mag); stroke-width: 1.5; stroke-dasharray: 2 4; opacity: .55; }
+.halo { paint-order: stroke; stroke-width: 4px; stroke-linejoin: round; }
+.h1 { stroke: var(--b1); } .h2 { stroke: var(--b2); } .h3 { stroke: var(--b3); } .h4 { stroke: var(--b4); } .h5 { stroke: var(--b5); } .hk { stroke: var(--deck); }
+.pn { font-family: var(--num); font-weight: 700; font-size: var(--s1); fill: var(--ink); }
+.miss { fill: var(--deck); stroke: var(--mag); stroke-width: 2.5; }
+.floor { fill: var(--sand); }
+.tick { stroke: var(--ink2); stroke-width: 1; }
+.dot { fill: var(--ink2); }
+.dot.me { fill: var(--mag); }
+.axis { fill: var(--ink2); font-size: var(--s1); }
+.melab { fill: var(--mag); font-size: var(--s1); font-weight: 700; }
+@media (prefers-reduced-motion: reduce) { .lead, .weight, .chip { transition: none !important; } }
+
+/* home */
+.top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.mark { font: italic 700 var(--s4)/1.05 var(--num); letter-spacing: -.01em; }
+.day { display: flex; align-items: baseline; gap: 10px; color: var(--ink2); }
+.day b { font: 700 var(--s3)/1 var(--num); color: var(--ink); }
+.home-grid { display: grid; gap: 14px; margin-top: 10px; }
+.lede { max-width: 34em; color: var(--ink2); }
+.start { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+.start .pri { width: 100%; font-size: var(--s2); }
+.pace { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.pace label { font-weight: 600; }
+select { min-height: 44px; border-radius: 12px; border: 2px solid var(--fline); background: var(--field); padding: 0 12px; font-size: var(--s2); min-width: 0; }
+.note { font-size: var(--s1); color: var(--ink2); }
+.trio { display: flex; gap: 8px; }
+.trio > button { flex: 1 1 0; min-width: 0; }
+.trio button { padding: 0 6px; white-space: nowrap; }
+.stats { display: flex; gap: 22px; margin: 0; flex-wrap: wrap; }
+.stats div { display: flex; flex-direction: column-reverse; }
+.stats dt { font-size: var(--s1); color: var(--ink2); }
+.stats dd { margin: 0; font: 700 var(--s3)/1.1 var(--num); }
+.today { display: grid; gap: 6px; padding: 14px 16px; border-radius: 16px; background: var(--field); border: 2px solid var(--ink); }
+.today .big { display: flex; align-items: baseline; gap: 8px; }
+.today .big b { font: 700 var(--s4)/1 var(--num); }
+.today .row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.err { padding: 14px 16px; border-radius: 16px; border: 2px solid var(--mag); }
+
+/* play */
+.bar { display: flex; align-items: center; gap: 10px; min-height: 44px; }
+.bar .home-btn { border: 0; padding: 0 6px 0 0; font: italic 700 var(--s3)/1 var(--num); }
+.bar .home-btn:hover { background: none; color: var(--mag); }
+.chev { fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; margin-right: 7px; vertical-align: -1px; }
+.dshort { display: none; }
+@media (max-width: 480px) { .dlong { display: none; } .dshort { display: inline; } }
+.next.off { display: none; }
+.bounce { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 2px 10px; align-items: start; padding: 10px 12px; border-radius: 14px; background: var(--warn); border: 1.5px solid var(--warnline); }
+.bounce svg { grid-row: span 2; margin-top: 1px; }
+.bounce .ic { fill: var(--warnline); } .bounce .icx { stroke: var(--warn); stroke-width: 2.4; stroke-linecap: round; fill: none; }
+.bounce .ict { fill: var(--warn); font: 700 15px/1 var(--ui); }
+.bounce .sub { color: var(--ink); }
+.entry.bounced input { border-color: var(--warnline); }
+.entry.shake { animation: shake .32s ease-in-out; }
+@keyframes shake { 20% { transform: translateX(-7px); } 45% { transform: translateX(6px); } 70% { transform: translateX(-3px); } 100% { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .entry.shake { animation: none; } }
+.entry.closed #p-submit { display: none; }
+.entry.ok input:disabled { opacity: 1; color: var(--ink); -webkit-text-fill-color: var(--ink); font-weight: 600; border-color: var(--mag); background: var(--field); }
+.gauge.stopped .air { stroke: var(--rule); }
+.mering { fill: none; stroke: var(--mag); stroke-width: 2; }
+.confirm { display: grid; gap: 6px; padding: 10px 12px; border-radius: 14px; border: 2px solid var(--mag); background: var(--field); }
+.confirm .row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+.keep { min-height: 44px; padding: 0 20px; }
+.chipm { font-size: var(--s1); font-weight: 600; padding: 3px 10px; border-radius: 999px; border: 1.5px solid var(--ink2); color: var(--ink2); white-space: nowrap; }
+.idx { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.idx b { font: 700 var(--s2)/1 var(--num); }
+.pips { display: flex; gap: 3px; }
+.pips i { width: 13px; height: 13px; border-radius: 3px; border: 1.5px solid var(--ink2); }
+.pips i.now { background: var(--mag); border-color: var(--mag); }
+.pips i.done { border: 2px solid var(--ink); }
+.pips i.d0 { background: var(--b1); } .pips i.d1 { background: var(--b2); } .pips i.d2 { background: var(--b3); } .pips i.d3 { background: var(--b4); } .pips i.d4 { background: var(--b5); }
+.pips i.z { border: 2px solid var(--ink); background: linear-gradient(135deg, transparent 40%, var(--ink) 40% 60%, transparent 60%); }
+.ask { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 14px; align-items: start; margin-top: 8px; }
+.ask h1 { font: 700 var(--s4)/1.05 var(--num); letter-spacing: -.01em; outline: none; text-wrap: balance; }
+.ask .rules { grid-column: 1; color: var(--ink2); }
+.gauge { grid-row: 1 / span 2; grid-column: 2; position: relative; width: 64px; height: 64px; }
+.gauge svg { position: absolute; inset: 0; }
+.gauge .rim { fill: var(--field); stroke: var(--rule); stroke-width: 6; }
+.gauge .air { fill: none; stroke: var(--btn); stroke-width: 6; stroke-linecap: round; transition: stroke-dashoffset .2s linear; }
+.gauge.low .air { stroke: var(--mag); }
+.gauge.held .air { stroke-dasharray: 4 5 !important; }
+.gauge span { position: absolute; inset: 0; display: grid; place-items: center; font: 700 var(--s3)/1 var(--num); font-variant-numeric: tabular-nums; }
+.gauge span.off { font-size: var(--s1); font-family: var(--ui); }
+.entry { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; margin-top: 12px; }
+.entry input { height: 52px; min-width: 0; width: 100%; border-radius: 14px; border: 2px solid var(--fline); background: var(--field); padding: 0 14px; font-size: var(--s2); }
+.entry input:disabled { opacity: .6; }
+.entry input::placeholder { color: var(--ink2); opacity: 1; }
+.entry input:focus-visible { outline-offset: 1px; }
+.entry button { min-width: 88px; }
+.fb { min-height: 96px; margin-top: 10px; display: grid; gap: 4px; align-content: start; }
+.fb .hd { font-weight: 600; font-size: var(--s2); overflow-wrap: anywhere; }
+.fb .sub { color: var(--ink2); overflow-wrap: anywhere; }
+.fb .row { display: flex; align-items: center; gap: 4px 12px; flex-wrap: wrap; }
+.tries { display: inline-flex; align-items: center; gap: 8px; color: var(--ink2); }
+.tries .tp { display: inline-flex; gap: 4px; }
+.tries .tp i { width: 9px; height: 9px; border-radius: 50%; background: var(--ink); }
+.tries .tp i.used { background: transparent; box-shadow: inset 0 0 0 1.5px var(--ink2); }
+.score { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0 14px; align-items: center; }
+.score .pts { font: italic 700 var(--s4)/1 var(--num); color: var(--mag); grid-row: span 2; }
+.score .tier { font-weight: 600; }
+.score .rate { color: var(--ink); }
+.fb .why { font-size: var(--s1); color: var(--ink2); max-width: 44em; }
+.matched { display: flex; flex-wrap: wrap; align-items: center; gap: 0 10px; margin-top: -8px; }
+.matched strong { font-weight: 600; }
+.sent { color: var(--ink); font-weight: 500; }
+.appeal { min-height: 44px; padding: 0 20px; border-width: 2px; }
+.next { white-space: nowrap; padding: 0 20px; }
+.waiting::after { content: ""; display: inline-block; width: 1.2em; text-align: left; animation: dots 1.2s steps(4) infinite; }
+@keyframes dots { 0% { content: ""; } 25% { content: "."; } 50% { content: ".."; } 75% { content: "..."; } }
+@media (prefers-reduced-motion: reduce) { .waiting::after { animation: none; content: "..."; } }
+
+/* results */
+.res-top { display: grid; gap: 14px; }
+.total { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.total b { font: 700 var(--s4)/1 var(--num); }
+.pctl { font-weight: 600; margin-top: 4px; }
+.total .of { font: 700 var(--s3)/1 var(--num); color: var(--ink2); }
+.stand { position: relative; height: 80px; margin-top: 4px; }
+.stand svg { position: absolute; inset: 0; }
+.sharebox { display: grid; gap: 8px; }
+.sharecard { margin: 0; min-height: 80px; white-space: pre-wrap; overflow-wrap: anywhere; border-radius: 14px; border: 2px solid var(--fline); background: var(--field); padding: 12px 14px; font: 400 var(--s2)/1.55 var(--ui); }
+
+.sharebox .row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.check { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; }
+.check input { width: 22px; height: 22px; accent-color: var(--mag); margin: 0; }
+.sea.profile { flex: none; height: clamp(250px, 40vh, 360px); }
+.review { display: grid; grid-template-columns: minmax(0, 1fr); gap: 26px; padding-top: 22px; padding-bottom: 40px; }
+.review h2 { font: 700 var(--s3)/1.1 var(--num); }
+.rp { display: grid; gap: 8px; min-width: 0; }
+.rrow { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 2px 12px; align-items: baseline; align-content: start; }
+.rrow .n { font: 700 var(--s2)/1 var(--num); color: var(--ink2); }
+.rrow h3 { font-size: var(--s2); font-weight: 600; min-width: 0; }
+.rrow .rp-pts { font: italic 700 var(--s3)/1 var(--num); color: var(--mag); }
+.rrow .rp-pts.zero { color: var(--ink2); }
+.rrow p { grid-column: 2 / span 2; color: var(--ink2); overflow-wrap: anywhere; }
+.rrow p.dt { font-size: var(--s1); }
+.mini { position: relative; height: 96px; border-radius: 10px; overflow: hidden; background: var(--b3); }
+.mini svg { position: absolute; inset: 0; }
+.deep { display: grid; gap: 4px; align-content: start; }
+.deep p { font-size: var(--s1); color: var(--ink2); }
+.deep ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; align-items: flex-start; align-content: flex-start; }
+.deep li { display: inline-flex; align-items: baseline; gap: 6px; padding: 4px 10px; border-radius: 999px; background: var(--field); border: 1.5px solid var(--rule); }
+.deep li i { font: italic 700 var(--s1)/1 var(--num); }
+.deep li small { font-size: var(--s1); color: var(--ink2); }
+.foot { display: flex; gap: 10px; flex-wrap: wrap; }
+
+/* archive + rules */
+.page { max-width: 760px; }
+.page h1 { font: 700 var(--s4)/1.05 var(--num); margin: 8px 0 10px; outline: none; }
+.days { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 8px; }
+.days button { width: 100%; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 12px; text-align: left; border-radius: 16px; min-height: 60px; padding: 8px 16px; }
+.days b { font: 700 var(--s3)/1 var(--num); }
+.days .st { font-size: var(--s1); color: var(--ink2); font-weight: 500; }
+.rules-list { margin: 10px 0 0; padding-left: 1.1em; display: grid; gap: 8px; max-width: 40em; }
+.bands { margin: 22px 0 0; padding: 0; list-style: none; border-radius: 14px; overflow: hidden; max-width: 520px; }
+.bands li { display: flex; justify-content: space-between; gap: 12px; padding: 10px 16px; font-weight: 600; }
+.bands li span { font: italic 700 var(--s2)/1.2 var(--num); }
+.bands .x1 { background: var(--b1); color: var(--t1); } .bands .x2 { background: var(--b2); color: var(--t2); }
+.bands .x3 { background: var(--b3); color: var(--t3); } .bands .x4 { background: var(--b4); color: var(--t4); } .bands .x5 { background: var(--b5); color: var(--t5); }
+.page .back { margin-top: 22px; }
+.hd2 { font: 700 var(--s3)/1.15 var(--num); }
+.apl { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 8px; }
+.apl li { display: grid; gap: 8px; padding: 12px 16px; border-radius: 16px; border: 2px solid var(--rule); background: var(--field); }
+.apl .ap-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.apl .ap-head b { font: 700 var(--s3)/1.1 var(--num); overflow-wrap: anywhere; }
+.apl .ap-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.apl input { min-height: 44px; flex: 1 1 160px; min-width: 0; border-radius: 12px; border: 2px solid var(--fline); background: var(--deck); padding: 0 12px; font-size: var(--s2); }
+.sea.tailpiece { min-height: 170px; margin-top: 24px; }
+
+@media (min-width: 900px) {
+  .deck { padding: 20px 32px 22px; }
+  .home-grid { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 18px 48px; align-items: end; }
+  .home-grid .lede { grid-column: 1; }
+  .home-grid .ctl { grid-column: 2; grid-row: 1 / span 2; display: grid; gap: 12px; }
+  .home-grid .stats { grid-column: 1; grid-row: 2; align-self: end; }
+  .home-grid { align-items: start; }
+  .play-grid { max-width: 760px; }
+  .res-top { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px 48px; }
+  .review { grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 30px 36px; }
+  .rp { grid-row: span 3; grid-template-rows: subgrid; row-gap: 8px; align-content: start; }
+  .review h2 { grid-column: 1 / -1; }
+  .mini { height: 110px; }
+}
+
+/* ---------- arcade terminal skin ---------- */
+html { font-synthesis: none; }
+body { line-height: 1.22; letter-spacing: .02em; }
+body::after { content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 60;
+  background: repeating-linear-gradient(to bottom, rgba(var(--ink-rgb),.028) 0 1px, transparent 1px 3px); }
+::selection { background: var(--cy); color: var(--onbright); }
+:focus-visible { outline: 2px solid var(--cy); outline-offset: 7px; }
+
+button { border: 0; border-radius: 0; background: var(--panel2); color: var(--ink3); font-weight: 400;
+  text-transform: uppercase; letter-spacing: .09em; box-shadow: var(--ring); padding: 3px 16px 0; }
+button:hover { background: var(--hover); color: var(--ink); }
+button:active { transform: translateY(3px); box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--edge), 0 1px 0 4px var(--lip); background: var(--hover); }
+.pri { background: var(--panel); color: var(--ink); min-height: 56px; font-size: var(--s3); letter-spacing: .14em;
+  box-shadow: 0 0 0 3px var(--bg), 0 0 0 6px var(--cy), 0 6px 0 6px var(--cta-lip), 0 0 26px 0 rgba(var(--a-rgb),.3); }
+.pri:hover { background: var(--hover); box-shadow: 0 0 0 3px var(--bg), 0 0 0 6px var(--cy), 0 6px 0 6px var(--cta-lip), 0 0 34px 2px rgba(var(--a-rgb),.45); }
+.pri:active { box-shadow: 0 0 0 3px var(--bg), 0 0 0 6px var(--cy), 0 2px 0 6px var(--cta-lip), 0 0 26px 0 rgba(var(--a-rgb),.3); background: var(--hover); }
+.link, .bar .home-btn { box-shadow: none; background: none; }
+.link { color: var(--ink2); text-decoration-color: var(--rule); }
+.link:hover { color: var(--cy); background: none; text-decoration-color: var(--cy); }
+.link:active, .bar .home-btn:active { box-shadow: none; background: none; }
+
+/* spacing so the outer rings never touch */
+.trio { gap: 16px; padding: 0 4px; }
+.start { gap: 18px; }
+.entry { gap: 16px; }
+.foot, .sharebox .row, .today .row, .confirm .row, .apl .ap-row { gap: 14px 16px; }
+.days { gap: 16px; padding: 4px; }
+.apl { gap: 16px; padding: 4px; }
+
+/* fields */
+select, .entry input, .apl input { border: 0; border-radius: 0; background: var(--field); color: var(--ink); box-shadow: var(--ring-flat); }
+.entry input { height: 56px; font-size: var(--s3); padding: 2px 16px 0; letter-spacing: .04em; }
+.entry input::placeholder { color: var(--ph); }
+.entry input:focus-visible, select:focus-visible, .apl input:focus-visible { outline: none;
+  box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--cy), 0 0 18px 0 rgba(var(--a-rgb),.35); }
+.entry.ok input:disabled { color: var(--ink); -webkit-text-fill-color: var(--ink); background: var(--field);
+  box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--pk); }
+.entry.bounced input { box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--warnline); }
+.check input { accent-color: var(--cy); }
+
+/* panels */
+.today, .confirm, .err, .bounce, .sharecard, .apl li, .mini { border: 0; border-radius: 0; box-shadow: var(--ring); }
+.today, .sharecard, .apl li { background: var(--panel); }
+.confirm { background: var(--panel); box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--pk), 0 4px 0 4px var(--b-lip); }
+.err { box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--pk); }
+.bounce { background: var(--warn); box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--warnline); }
+.bounce .ict { font-family: var(--ui); font-size: 17px; }
+.days button { border-radius: 0; text-transform: none; letter-spacing: .03em; color: var(--ink); background: var(--panel); }
+.deep li { border: 0; border-radius: 0; background: var(--panel); box-shadow: var(--ring-flat); margin: 3px; }
+.chipm { border-radius: 0; border: 0; box-shadow: 0 0 0 1px var(--rule); color: var(--ink2); text-transform: uppercase; letter-spacing: .08em; }
+.sharecard { font-family: var(--ui); line-height: 1.4; }
+
+/* type: pink/cyan offset glow on headings, letter-spaced labels */
+.mark { font-size: clamp(54px, 13vw, 92px); line-height: .9; letter-spacing: .05em; text-transform: uppercase; color: var(--ink);
+  text-shadow: -4px 3px 0 var(--pk), 4px -3px 0 rgba(var(--a-rgb),.85), 0 0 30px rgba(var(--a-rgb),.35); }
+.ask h1, .page h1 { letter-spacing: .02em; color: var(--ink);
+  text-shadow: -2px 1px 0 rgba(var(--b-rgb),.8), 2px -1px 0 rgba(var(--a-rgb),.7), 0 0 14px rgba(var(--a-rgb),.25); }
+.review h2, .hd2 { text-transform: uppercase; letter-spacing: .08em; color: var(--ink);
+  text-shadow: -2px 1px 0 rgba(var(--b-rgb),.75), 2px -1px 0 rgba(var(--a-rgb),.6); }
+.day { color: var(--ink2); text-transform: uppercase; letter-spacing: .14em; }
+.day b { color: var(--cy); text-shadow: 0 0 12px rgba(var(--a-rgb),.5); letter-spacing: .06em; }
+.lede, .note, .ask .rules, .fb .sub, .fb .why, .deep p, .rrow p { color: var(--ink2); letter-spacing: .04em; }
+.stats dt, .days .st, .pace label, .tries, .axis { text-transform: uppercase; letter-spacing: .12em; }
+.stats dd, .today .big b, .total b { color: var(--cy); text-shadow: 0 0 12px rgba(var(--a-rgb),.45); }
+.score .pts, .rrow .rp-pts { color: var(--pk); text-shadow: 0 0 12px rgba(var(--b-rgb),.55); }
+.score .tier { text-transform: uppercase; letter-spacing: .1em; }
+.bar .home-btn { text-transform: uppercase; letter-spacing: .08em; color: var(--ink);
+  text-shadow: -2px 1px 0 rgba(var(--b-rgb),.75), 2px -1px 0 rgba(var(--a-rgb),.6); }
+.bar .home-btn:hover { color: var(--cy); }
+.idx b { color: var(--cy); }
+
+/* clock, pips, tries */
+.gauge .rim { fill: var(--panel); stroke: var(--rule); }
+.gauge .air { stroke: var(--cy); filter: drop-shadow(0 0 4px rgba(var(--a-rgb),.6)); }
+.gauge.low .air { stroke: var(--pk); filter: drop-shadow(0 0 4px rgba(var(--b-rgb),.7)); }
+.gauge span { color: var(--ink); }
+.pips { gap: 5px; }
+.pips i { border-radius: 0; border: 0; background: var(--panel); box-shadow: 0 0 0 1px var(--rule); }
+.pips i.now { background: var(--cy); box-shadow: 0 0 0 1px var(--cy), 0 0 8px rgba(var(--a-rgb),.7); }
+.pips i.done { border: 0; }
+.pips i.d0 { background: var(--k1); } .pips i.d1 { background: var(--k2); } .pips i.d2 { background: var(--k3); } .pips i.d3 { background: var(--k4); } .pips i.d4 { background: var(--k5); }
+.pips i.z { border: 0; background: linear-gradient(135deg, transparent 40%, var(--ink2) 40% 60%, transparent 60%); }
+.tries .tp i { border-radius: 0; background: var(--cy); }
+.tries .tp i.used { background: transparent; box-shadow: inset 0 0 0 1px var(--ink2); }
+
+/* depth bands legend */
+.bands { border-radius: 0; box-shadow: var(--ring-flat); margin-left: 4px; }
+.bands li { text-transform: uppercase; letter-spacing: .1em; font-weight: 400; }
+.bands .x1 { background: var(--k1); color: var(--onbright); } .bands .x2 { background: var(--k2); color: var(--onbright); }
+.bands .x3 { background: var(--k3); color: var(--onbright); } .bands .x4 { background: var(--k4); color: var(--onbright); } .bands .x5 { background: var(--k5); color: var(--onbright); }
+
+/* depth chart */
+.sea, .mini { background: var(--b3); }
+.wl { stroke: var(--cy); stroke-width: 1.5; opacity: .7; }
+.bed { fill: var(--sand); stroke: var(--sand2); }
+.chip text { font-family: var(--ui); }
+.chip rect { rx: 0; ry: 0; }
+.snd { font-size: var(--s1); }
+.halo { stroke-width: 3px; }
+@media (max-width: 480px) {
+  .bar { gap: 8px; }
+  .bar .home-btn { font-size: var(--s2); }
+  .chipm { padding: 2px 7px; font-size: 15px; letter-spacing: .05em; }
+  .idx { gap: 6px; }
+  .pips { gap: 3px; }
+  .pips i { width: 10px; height: 10px; }
+}
+
+/* ---------- the field ---------- */
+.field { position: relative; flex: 1 1 auto; min-height: 300px; overflow: hidden; background: #0b1d14; }
+.field .fsvg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; shape-rendering: crispEdges; }
+.fhud { position: absolute; left: 10px; bottom: 8px; z-index: 2; padding: 2px 10px 0; background: rgba(4,16,10,.82); color: var(--ink);
+  box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--edge); text-transform: uppercase; letter-spacing: .1em; font-size: var(--s1); }
+.fhud:empty { display: none; }
+.fg1 { fill: #2f7b46; } .fg2 { fill: #2a7040; }
+.fez1 { fill: #6a1f5e; } .fez2 { fill: #155a34; }
+.fl { fill: #effaf2; opacity: .88; } .fl.hash { opacity: .55; }
+.eztext { font: 46px var(--ui); fill: rgba(255,255,255,.88); text-anchor: middle; dominant-baseline: middle; letter-spacing: .18em; }
+.ynum { font: 40px var(--ui); fill: rgba(255,255,255,.8); text-anchor: middle; }
+.los { fill: #3ad7ff; opacity: .9; }
+.pj-o { fill: var(--b); } .ph-o { fill: #f4f7f5; } .pj-d { fill: #eef2f5; } .ph-d { fill: #ffc23d; }
+.mask { fill: #111; opacity: .55; } .shadow { fill: #000; opacity: .25; }
+.ball { fill: #8b4a1e; } .lace { fill: #fff; }
+.sky0 { stop-color: #050a18; } .sky1 { stop-color: #0f1d3a; }
+.night { fill: #03060f; } .star { fill: #e6ecf5; opacity: .55; } .roof { fill: #8e98a3; } .facade { fill: #0c1a38; } .flamp { fill: #e8eef5; opacity: .7; }
+.flamp.red { fill: #d32f3f; }
+/* stands: navy, red, white and silver */
+.fan.c0, .shirt.c0, .cf.c0 { fill: #23458a; } .fan.c1, .shirt.c1, .cf.c1 { fill: #d32f3f; } .fan.c2, .shirt.c2, .cf.c2 { fill: #f2f5f8; }
+.fan.c3, .shirt.c3, .cf.c3 { fill: #aeb7c0; } .fan.c4, .shirt.c4, .cf.c4 { fill: #17305f; } .fan.c5, .shirt.c5 { fill: #9b2232; } .fan.c6, .shirt.c6 { fill: #4e5d70; }
+.fan { opacity: .9; } .shirt { opacity: .7; }
+.cr { animation: crowd 1.2s steps(2, jump-none) infinite; } .cr1 { animation-delay: -.3s; } .cr2 { animation-delay: -.6s; } .cr3 { animation-delay: -.9s; }
+.field.frenzy .cr { animation-duration: .32s; }
+@keyframes crowd { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2px); } }
+.tower .pole, .tower .rig { fill: #5b6672; } .tower .lamp { fill: #fffbe2; } .tower .cone { fill: rgba(255,251,226,.06); }
+.wall { fill: #0a1733; } .wall-edge { fill: #d32f3f; opacity: .9; }
+.ribbon { font: 16px var(--ui); fill: #f2f5f8; text-anchor: middle; letter-spacing: .35em; }
+.field.low .pj-d { animation: rushblink .3s steps(2, jump-none) infinite; }
+@keyframes rushblink { 50% { fill: var(--b); } }
+.pop { font: 24px var(--ui); text-anchor: middle; paint-order: stroke; stroke: #06120b; stroke-width: 5px; stroke-linejoin: round; letter-spacing: .06em; }
+.pop.good { fill: var(--a); } .pop.bad { fill: var(--b); } .pop.info { fill: #ffc23d; }
+.big text { font: clamp(56px, 9vw, 96px) var(--ui); text-anchor: middle; dominant-baseline: middle; letter-spacing: .08em; }
+.big .b0 { fill: #f0fff6; } .big .b1 { fill: var(--b); } .big .b2 { fill: #3ad7ff; opacity: .85; }
+.drive { color: var(--a); text-transform: uppercase; letter-spacing: .1em; margin: 2px 0 0; }
+@media (prefers-reduced-motion: reduce) { .cr, .field.low .pj-d { animation: none !important; } }
+
+/* ---------- the 3D field: canvas plus a broadcast-style overlay ---------- */
+.field.f3 { background: #060b1a; }
+.f3-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.f3-overlay { position: absolute; inset: 0; pointer-events: none; overflow: hidden; z-index: 2; }
+.f3-pops { position: absolute; inset: 0; }
+.f3-pops .pop, .f3-tag { position: absolute; left: 0; top: 0; white-space: nowrap; will-change: transform; }
+.f3-pops .pop { font: 30px var(--ui); letter-spacing: .06em; text-shadow: 0 2px 0 #000, 0 0 12px rgba(0,0,0,.7); }
+.f3-pops .pop.good { color: #ffd23f; }
+.f3-pops .pop.bad { color: #ff4d5a; }
+.f3-pops .pop.info { color: #9fd0ff; }
+.f3-tag { font: 15px var(--ui); letter-spacing: .08em; color: #f2f5f8; background: rgba(10, 20, 46, .9); padding: 1px 8px 0; border-left: 4px solid #f2f5f8; }
+.f3-tag.wr { border-left-color: #3aa0ff; }
+.field.f3 .big { position: absolute; left: 50%; top: 40%; transform: translate(-50%, -50%); font: clamp(48px, 11vw, 124px) var(--ui); color: #f2f5f8;
+  letter-spacing: .06em; text-shadow: -4px 3px 0 #d32f3f, 4px -3px 0 #2c55b0, 0 0 30px rgba(255,255,255,.35); white-space: nowrap; }
+.f3-say { position: absolute; left: 50%; top: 10px; transform: translateX(-50%); font: 18px var(--ui); letter-spacing: .28em; color: #f2f5f8; white-space: nowrap;
+  background: rgba(10, 20, 46, .85); padding: 2px 14px 0; box-shadow: 0 0 0 2px #0a1430, 0 0 0 3px #d32f3f; }
+.f3-say:empty { display: none; }
+.f3-bug { position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%); display: flex; align-items: stretch; max-width: calc(100% - 16px);
+  box-shadow: 0 0 0 2px #0a1430, 0 6px 18px rgba(0,0,0,.5); }
+.f3-team { padding: 4px 12px 2px; font: 18px var(--ui); letter-spacing: .12em; flex: none; }
+.f3-team.home { background: #f2f5f8; color: #1f3f8f; box-shadow: inset 0 -4px 0 #1f3f8f; }
+.f3-team.away { background: #1e4d2b; color: #f2f5f8; box-shadow: inset 0 -4px 0 #141414; }
+.field.f3 .fhud { position: static; box-shadow: none; background: #0d1a3a; padding: 4px 12px 2px; color: #f2f5f8; font-size: var(--s1);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+@media (max-width: 480px) {
+  .f3-team { padding: 4px 6px 2px; font-size: 14px; letter-spacing: .06em; }
+  .field.f3 .fhud { font-size: 13px; letter-spacing: .03em; padding: 4px 6px 2px; }
+  .f3-say { font-size: 14px; letter-spacing: .14em; }
+  .f3-pops .pop { font-size: 24px; }
+}
+.pn.skip { opacity: .3; }
+</style>
+</head>
+<body>
+<main id="app">
+
+  <section id="v-home" class="view" aria-labelledby="h-title">
+    <div class="deck">
+      <div class="top">
+        <h1 class="mark" id="h-title" tabindex="-1">Longtail</h1>
+        <p class="day"><b data-testid="day-label" id="h-day">#</b> <span id="h-date" class="dlong"></span><span id="h-dshort" class="dshort"></span></p>
+      </div>
+      <div class="home-grid">
+        <p class="lede">Seven prompts, one dive a day. Common answers stay in the shallows. Rare ones sink, and the deeper yours lands, the more it scores.</p>
+        <div class="ctl" id="h-ctl">
+          <div class="err" id="h-err" hidden></div>
+          <div class="today" id="h-season" data-testid="season-over" hidden>
+            <p class="hd2">The season is over</p>
+            <p>Every day of this season is in the archive. New prompts aren't scheduled yet, so there's no ranked dive today.</p>
+          </div>
+          <div class="today" id="h-today" data-testid="today-result" hidden>
+            <div class="big"><b id="h-total">0</b><span>of 700 today</span></div>
+            <p id="h-pct" class="note"></p>
+            <div class="row"><button class="pri" id="h-see" type="button">See your dive</button><span class="note" id="h-next"></span></div>
+          </div>
+          <div class="start" id="h-startbox">
+            <button class="pri" type="button" data-testid="start-classic" id="h-start">Start today's dive</button>
+            <div class="pace">
+              <label for="h-pace">Pace</label>
+              <select id="h-pace" data-testid="pace-select">
+                <option value="classic">Classic, 25 s</option>
+                <option value="relaxed">Relaxed, 45 s</option>
+                <option value="untimed">Untimed</option>
+              </select>
+              <span class="note" id="h-pacenote">Counts for your streak.</span>
+            </div>
+          </div>
+          <div class="trio">
+            <button type="button" data-testid="start-herd" id="h-herd">Herd mode</button>
+            <button type="button" data-testid="open-archive" id="h-arch">Archive</button>
+            <button type="button" data-testid="open-rules" id="h-rules">Rules</button>
+          </div>
+          <button type="button" class="link" data-testid="open-appeals" id="h-appeals" hidden>Review players' appeals</button>
+        </div>
+        <dl class="stats">
+          <div><dt>Streak</dt><dd data-testid="stats-streak" id="h-streak">0</dd></div>
+          <div><dt>Best</dt><dd id="h-best">0</dd></div>
+          <div><dt>Average</dt><dd id="h-avg">0</dd></div>
+        </dl>
+      </div>
+    </div>
+    <div class="sea" id="h-sea"></div>
+  </section>
+
+  <section id="v-play" class="view" hidden aria-label="Dive">
+    <div class="deck">
+      <div class="bar">
+        <button type="button" class="home-btn" id="p-home" data-testid="leave-dive" aria-label="Leave to Longtail home. Your progress is saved and the clock keeps running"><svg class="chev" width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="M8 2 L2 8 L8 14"/></svg>Longtail</button>
+        <span class="chipm" id="p-mode">Classic</span>
+        <span class="idx"><b data-testid="prompt-index" id="p-idx">1/7</b><span class="pips" id="p-pips" aria-hidden="true"></span></span>
+      </div>
+      <div class="play-grid">
+        <div>
+          <div class="ask">
+            <h1 data-testid="prompt-text" id="p-text" tabindex="-1"></h1>
+            <p class="rules" data-testid="prompt-rules" id="p-rules"></p>
+            <div class="gauge" id="p-gauge" role="timer" aria-label="Seconds left">
+              <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle class="rim" cx="32" cy="32" r="28"/><circle class="air" id="p-air" cx="32" cy="32" r="28" transform="rotate(-90 32 32)"/></svg>
+              <span data-testid="timer" id="p-timer">25</span>
+            </div>
+          </div>
+          <form class="entry" id="p-form" autocomplete="off">
+            <label class="sr" for="p-input">Your answer</label>
+            <input id="p-input" data-testid="answer-input" type="text" maxlength="80" placeholder="Type an answer" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go">
+            <button class="pri" type="submit" data-testid="submit-answer" id="p-submit">Throw</button>
+            <button class="pri next off" type="button" data-testid="next-prompt" id="p-next">Next play</button>
+          </form>
+        </div>
+        <div>
+          <div class="fb" data-testid="feedback" id="p-fb" data-verdict="idle" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+    <div class="field" id="p-field"><div class="fhud" id="p-hud" aria-hidden="true"></div></div>
+  </section>
+
+  <section id="v-results" class="view" hidden aria-labelledby="r-title">
+    <div class="deck">
+      <div class="bar">
+        <button type="button" class="home-btn" id="r-home" aria-label="Back to Longtail home"><svg class="chev" width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="M8 2 L2 8 L8 14"/></svg>Longtail</button>
+        <span class="chipm" id="r-mode">Classic</span>
+        <span class="idx note" id="r-next"></span>
+      </div>
+      <div class="res-top" data-testid="results" id="r-box">
+        <div>
+          <h1 class="sr" id="r-title" tabindex="-1">Your dive</h1>
+          <p class="total"><b data-testid="total-score" id="r-total">0</b><span class="of">/700</span><span id="r-day"></span></p>
+          <p data-testid="percentile" id="r-pct" class="pctl"></p>
+          <p id="r-drive" class="drive"></p>
+          <div class="stand" id="r-stand" hidden></div>
+          <p id="r-basis" class="note"></p>
+        </div>
+        <div class="sharebox">
+          <pre id="r-share" data-testid="share-text" class="sharecard"></pre>
+          <p class="note">Copy pastes exactly this text: one square per prompt, from white for the herd to gold for an outlier.</p>
+          <div class="row">
+            <button type="button" class="pri" data-testid="share-copy" id="r-copy">Copy</button>
+            <label class="check"><input type="checkbox" data-testid="spoiler-toggle" id="r-spoil"> Show answers (spoilers)</label>
+            <span id="r-copied" class="note" aria-live="polite"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="sea profile" id="r-sea"></div>
+    <div class="deck">
+      <div class="review" data-testid="review" id="r-review"></div>
+      <div class="foot"><button type="button" class="pri" id="r-back">Back to today</button></div>
+    </div>
+  </section>
+
+  <section id="v-archive" class="view" hidden data-testid="archive" aria-labelledby="a-title">
+    <div class="deck page">
+      <div class="bar"><button type="button" class="home-btn" id="a-home" aria-label="Back to Longtail home"><svg class="chev" width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="M8 2 L2 8 L8 14"/></svg>Longtail</button></div>
+      <h1 id="a-title" tabindex="-1">Archive</h1>
+      <p class="lede">Past dives play at the pace you picked on the home screen. They don't count for your streak or the daily ranking.</p>
+      <ul class="days" id="a-list"></ul>
+      <button type="button" class="back" id="a-back">Back to today</button>
+    </div>
+    <div class="sea tailpiece" id="a-sea"></div>
+  </section>
+
+  <section id="v-appeals" class="view" hidden aria-labelledby="ap-title">
+    <div class="deck page">
+      <div class="bar"><button type="button" class="home-btn" id="ap-home" aria-label="Back to Longtail home"><svg class="chev" width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="M8 2 L2 8 L8 14"/></svg>Longtail</button></div>
+      <h1 id="ap-title" tabindex="-1">Appeals</h1>
+      <p class="lede">Approving an answer counts it for everyone from now on, and players' saved dives re-score when they next open them. Only you, the owner, see this page.</p>
+      <ul class="apl" id="ap-list"></ul>
+      <button type="button" class="back" id="ap-back">Back to today</button>
+    </div>
+  </section>
+
+  <section id="v-rules" class="view" hidden data-testid="rules" aria-labelledby="u-title">
+    <div class="deck page">
+      <div class="bar"><button type="button" class="home-btn" id="u-home" aria-label="Back to Longtail home"><svg class="chev" width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="M8 2 L2 8 L8 14"/></svg>Longtail</button></div>
+      <h1 id="u-title" tabindex="-1">How scoring works</h1>
+      <ul class="rules-list" id="u-list"></ul>
+      <ul class="bands" id="u-bands" aria-label="Depth bands"></ul>
+      <p class="note" id="u-ver" style="margin-top:10px"></p>
+      <p style="margin-top:14px;max-width:40em">Herd mode turns it over: name the answer most players gave. The top answer scores 100 and everything else scores its share of the top answer's crowd.</p>
+      <button type="button" class="back" id="u-back">Back to today</button>
+    </div>
+    <div class="sea tailpiece" id="u-sea"></div>
+  </section>
+
+</main>
+
+<script type="module">
+import { createGame, pointsForShare, blendedShare, normKey, SCORING as CORE_SCORING } from "./core.js";
+import { createEngine } from "./engine.js";
+{
+  // ---------- small helpers ----------
+  const $ = (id) => document.getElementById(id);
+  const NS = "http://www.w3.org/2000/svg";
+  function h(tag, props = {}, ...kids) {
+    const e = document.createElement(tag);
+    for (const [k, v] of Object.entries(props)) {
+      if (v == null || v === false) continue;
+      if (k === "class") e.className = v;
+      else if (k === "tid") e.dataset.testid = v;
+      else if (k.startsWith("on")) e.addEventListener(k.slice(2), v);
+      else e.setAttribute(k, v === true ? "" : String(v));
+    }
+    for (const c of kids.flat()) if (c != null && c !== false) e.append(c.nodeType ? c : document.createTextNode(String(c)));
+    return e;
+  }
+  function sv(tag, attrs = {}, text) {
+    const e = document.createElementNS(NS, tag);
+    for (const [k, v] of Object.entries(attrs)) if (v != null) e.setAttribute(k, String(v));
+    if (text != null) e.textContent = String(text);
+    return e;
+  }
+  const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+  const fmt = (n) => Number(n).toFixed(1);
+  function pct(x) {
+    const p = x * 100;
+    if (p >= 10) return `${Math.round(p)}%`;
+    if (p >= 1) return `${String(Math.round(p * 10) / 10)}%`;
+    if (p >= 0.1) return `${p.toFixed(1)}%`;
+    if (p >= 0.01) return `${p.toFixed(2)}%`;
+    return p > 0 ? "under 0.01%" : "0%";
+  }
+  const quote = (t) => `"${t}"`;
+  const storage = (() => { try { return window.localStorage; } catch { return null; } })();
+  const local = {
+    get(k) { try { const v = storage?.getItem(k); return v ? JSON.parse(v) : null; } catch { return null; } },
+    set(k, v) { try { if (v == null) storage?.removeItem(k); else storage?.setItem(k, JSON.stringify(v)); } catch { /* storage unavailable */ } },
+  };
+  const fetchJson = (u) => fetch(u).then(r => { if (!r.ok) throw new Error(u); return r.json(); });
+  const claude = window.claude ?? null;
+  const SCORING = CORE_SCORING;
+  const TIERS = ["Herd", "Shoulder", "Tail", "Deep tail", "Outlier"];
+  const BOUNDS = [10, 25, 45, 70, 90, 100];
+  const bandOf = (p) => p >= 90 ? 4 : p >= 70 ? 3 : p >= 45 ? 2 : p >= 25 ? 1 : 0;
+  const reduced = () => window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+  const shortDate = (key) => { const [y, m, d] = key.split("-").map(Number); return new Date(y, m - 1, d).toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" }); };
+  const longDate = (key) => { const [y, m, d] = key.split("-").map(Number); return new Date(y, m - 1, d).toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" }); };
+
+  // ---------- game instances (one engine per loaded day) ----------
+  let game = null, loadedKey = null, todayKey = null, todayDay = null;
+  async function makeGame() {
+    const g = await createGame({ createEngine, fetchJson, storage, claude });
+    g.loadOverrides().catch(() => {});
+    return g;
+  }
+  async function dayFor(key) {
+    if (loadedKey && loadedKey !== key) game = await makeGame();
+    const d = await game.loadDay(key);
+    loadedKey = key;
+    return d;
+  }
+
+  // ---------- views + hash routing ----------
+  const VIEWS = ["home", "play", "results", "archive", "rules", "appeals"];
+  let view = null;
+  function show(name, focusId) {
+    for (const v of VIEWS) $(`v-${v}`).hidden = v !== name;
+    view = name;
+    window.scrollTo(0, 0);
+    if (focusId) $(focusId)?.focus({ preventScroll: true });
+    for (const b of document.querySelectorAll(`#v-${name} .sea, #v-${name} .mini, #v-${name} .stand`)) paint(b, false);
+  }
+  function go(name, focusId) {
+    const want = name === "home" ? "" : name;
+    if (location.hash.slice(1) !== want) { view = name; location.hash = want; }
+    show(name, focusId);
+  }
+  window.addEventListener("hashchange", () => {
+    const n = location.hash.slice(1) || "home";
+    if (n === view) return;
+    route(n);
+  });
+  function route(n) {
+    if (view === "play" && n !== "play") leavePlay();
+    if (n === "archive") return openArchive();
+    if (n === "rules") return openRules();
+    if (n === "appeals" && isOwner) return openAppeals();
+    if (n === "results" && lastResult) return showResults(lastResult);
+    if (n === "play" && run) return show("play", "p-input");
+    renderHome(); show("home");
+  }
+
+  // ---------- drawing: the sea ----------
+  const ro = new ResizeObserver((entries) => {
+    for (const en of entries) {
+      const b = en.target;
+      if (b.clientWidth !== b._w || b.clientHeight !== b._h) paint(b, false);
+    }
+  });
+  function setPicture(box, kind, data, anim = false) {
+    box._kind = kind; box._data = data;
+    if (!box._obs) { ro.observe(box); box._obs = true; }
+    paint(box, anim);
+  }
+  function paint(box, anim) {
+    if (!box._kind) return;
+    const W = box.clientWidth, H = box.clientHeight;
+    if (!W || !H) return;
+    box._w = W; box._h = H;
+    const svg = sv("svg", { width: W, height: H, viewBox: `0 0 ${W} ${H}`, "aria-hidden": "true", class: W >= 700 ? "wide" : null });
+    box.replaceChildren(svg);
+    if (box._kind === "sea") drawSea(svg, W, H, box._data, anim);
+    else if (box._kind === "profile") drawProfile(svg, W, H, box._data);
+    else if (box._kind === "stand") drawStand(svg, W, H, box._data);
+  }
+  function frame(W, H, compact, bot0) {
+    const surf = compact ? 10 : 40, bot = compact ? 8 : (bot0 ?? clamp(H * 0.17, 20, 92)), top = surf + (compact ? 16 : 14);
+    const y = (p) => top + (clamp(p, 10, 100) - 10) / 90 * (H - top - bot);
+    const edges = [surf, y(25), y(45), y(70), y(90), H];
+    const band = (yy) => { for (let i = 4; i >= 0; i--) if (yy >= edges[i]) return i; return -1; };
+    const tc = (yy) => { const b = band(yy); return b < 0 ? "tk" : `t${b + 1}`; };
+    return { surf, y, edges, band, tc };
+  }
+  function drawBase(svg, W, H, f, labels) {
+    svg.append(sv("rect", { x: 0, y: 0, width: W, height: f.surf, class: "sky" }));
+    for (let i = 0; i < 5; i++) svg.append(sv("rect", { x: 0, y: fmt(f.edges[i]), width: W, height: fmt(f.edges[i + 1] - f.edges[i]), class: `b${i + 1}` }));
+    svg.append(sv("line", { x1: 0, x2: W, y1: f.surf, y2: f.surf, class: "wl" }));
+  }
+  function cols(W) {
+    const pad = W >= 900 ? 32 : 16, colW = Math.min(W, 1160);
+    return { left: (W - colW) / 2 + pad, right: (W + colW) / 2 - pad };
+  }
+  function drawBandLabels(svg, W, H, f) {
+    const xr = cols(W).right;
+    for (let i = 0; i < 5; i++) {
+      const y0 = f.edges[i], hgt = f.edges[i + 1] - y0;
+      if (hgt < 20) continue;
+      const t = sv("text", { x: fmt(xr), y: fmt(y0 + 17), class: `bl t${i + 1}`, "text-anchor": "end" });
+      t.append(sv("tspan", { class: "bn" }, TIERS[i]));
+      if (hgt >= 40) t.append(sv("tspan", { x: fmt(xr), dy: 16 }, i === 4 ? "90–100" : `${BOUNDS[i]}–${BOUNDS[i + 1] - 1}`));
+      svg.append(t);
+    }
+  }
+  function smooth(P) {
+    const n = P.length, dx = [], dy = [], m = [];
+    for (let i = 0; i < n - 1; i++) { dx[i] = Math.max(0.01, P[i + 1][0] - P[i][0]); dy[i] = (P[i + 1][1] - P[i][1]) / dx[i]; }
+    m[0] = dy[0]; m[n - 1] = dy[n - 2];
+    for (let i = 1; i < n - 1; i++) m[i] = dy[i - 1] * dy[i] <= 0 ? 0 : (dy[i - 1] + dy[i]) / 2;
+    for (let i = 0; i < n - 1; i++) {
+      if (dy[i] === 0) { m[i] = 0; m[i + 1] = 0; continue; }
+      const a = m[i] / dy[i], b = m[i + 1] / dy[i], s = a * a + b * b;
+      if (s > 9) { const k = 3 / Math.sqrt(s); m[i] = k * a * dy[i]; m[i + 1] = k * b * dy[i]; }
+    }
+    let d = `M${fmt(P[0][0])},${fmt(P[0][1])}`;
+    for (let i = 0; i < n - 1; i++) {
+      const t = dx[i] / 3;
+      d += `C${fmt(P[i][0] + t)},${fmt(P[i][1] + m[i] * t)} ${fmt(P[i + 1][0] - t)},${fmt(P[i + 1][1] - m[i + 1] * t)} ${fmt(P[i + 1][0])},${fmt(P[i + 1][1])}`;
+    }
+    return d;
+  }
+  const lerpY = (P, x) => { for (let i = 0; i < P.length - 1; i++) if (x >= P[i][0] && x <= P[i + 1][0]) return P[i][1] + (P[i + 1][1] - P[i][1]) * (x - P[i][0]) / (P[i + 1][0] - P[i][0] || 1); return P[P.length - 1][1]; };
+
+  // collision boxes so no two labels overprint
+  const hit = (a, b) => a.x < b.x + b.width && b.x < a.x + a.width && a.y < b.y + b.height && b.y < a.y + a.height;
+  function boxOf(el, pad = 2) { const bb = el.getBBox(); return { x: bb.x - pad, y: bb.y - pad, width: bb.width + 2 * pad, height: bb.height + 2 * pad }; }
+  function place(svg, el, boxes, W, H) {
+    svg.append(el);
+    const r = boxOf(el);
+    if (r.x < 2 || r.x + r.width > W - 2 || r.y < 0 || r.y + r.height > H || boxes.some(b => hit(b, r))) { el.remove(); return false; }
+    boxes.push(r);
+    return true;
+  }
+
+  // data: { items:[{name, share, me?, label?, pts?}], compact?, legend?:[lines], chip?:{name, pts} }
+  function drawSea(svg, W, H, data, anim) {
+    const compact = !!data.compact;
+    const f = frame(W, H, compact);
+    drawBase(svg, W, H, f);
+    const items = data.items ?? [];
+    const N = Math.max(1, items.length);
+    const sx = compact ? 16 : clamp(W * 0.1, 30, 70);
+    const rx = compact ? 14 : (W - cols(W).right) + (W < 520 ? 70 : 112);
+    const cw = Math.max(60, W - sx - rx), step = Math.min(cw / N, compact ? 999 : 96);
+    const rmax = Math.min(compact ? 13 : 26, step * 0.48);
+    const K = compact ? 26 : 46;
+    const pts = items.map((it, k) => {
+      const p = it.pts ?? pointsForShare(it.share);
+      const r = clamp(Math.sqrt(it.share) * K, compact ? 2.5 : 3.5, rmax);
+      return { ...it, p, r, x: sx + step * (k + 0.5), y: f.y(p) };
+    });
+    // seabed: beach above the waterline, a small ledge under each shoal, then the drop-off into the abyss
+    const bed = [[-4, f.surf - (compact ? 4 : 13)], [sx * 0.5, f.surf + 4]];
+    let lastR = sx * 0.5;
+    for (const q of pts) {
+      const yy = Math.max(f.surf + 6, q.y + q.r + 1.5), half = q.r * 0.95 + 2;
+      if (q.x - half > lastR + 2) bed.push([q.x - half, yy]);
+      bed.push([q.x, yy]);
+      bed.push([q.x + half, yy]);
+      lastR = q.x + half;
+    }
+    bed.push([lastR + Math.max(compact ? 8 : 18, step * 0.4), H + 8], [W + 4, H + 40]);
+    svg.append(sv("path", { d: `${smooth(bed)} L${W + 4},${H + 4} L-4,${H + 4} Z`, class: "bed" }));
+    const boxes = [];
+    if (!compact) { drawBandLabels(svg, W, H, f); for (const t of svg.querySelectorAll(".bl")) boxes.push(boxOf(t, 3)); }
+    for (const q of pts) {
+      const c = sv("circle", { cx: fmt(q.x), cy: fmt(q.y), r: fmt(q.r), class: q.me && !compact ? "sh me" : "sh" });
+      svg.append(c);
+      if (q.me && compact) svg.append(sv("circle", { cx: fmt(q.x), cy: fmt(q.y), r: fmt(q.r + 3), class: "mering" }));
+      if (!compact) boxes.push({ x: q.x - q.r, y: q.y - q.r, width: 2 * q.r, height: 2 * q.r });
+    }
+    // legend lives in the sand at the bottom left, if there is room
+    let legend = null, legendBox = null;
+    if (!compact && data.legend?.length) {
+      const g = sv("g");
+      const lh = 18, x0 = cols(W).left, yb = H - 14 - (data.legend.length - 1) * lh;
+      data.legend.forEach((line, i) => g.append(sv("text", { x: x0, y: fmt(yb + i * lh), class: "bl ts" }, line)));
+      svg.append(g);
+      let wmax = 0; for (const t of g.children) wmax = Math.max(wmax, t.getComputedTextLength?.() ?? 0);
+      const need = yb - 18;
+      if (lerpY(bed, x0 + wmax) > need || lerpY(bed, x0) > need) g.remove();
+      else { legend = g; legendBox = boxOf(g, 6); boxes.push(legendBox); }
+    }
+    const me = pts.find(q => q.me);
+    let chip = null, line = null, wt = null, lineTop = 0;
+    if (me) {
+      lineTop = f.surf - (compact ? 4 : 10);
+      const wTop = me.y - (compact ? 6 : 9);
+      const g = sv("g", { class: "drop" });
+      line = sv("rect", { x: fmt(me.x - 1.25), y: fmt(lineTop), width: 2.5, height: fmt(Math.max(1, wTop - lineTop)), class: "lead" });
+      wt = compact
+        ? sv("path", { d: `M${fmt(me.x - 3)},${fmt(me.y - 6)} L${fmt(me.x + 3)},${fmt(me.y - 6)} L${fmt(me.x + 5)},${fmt(me.y + 5)} L${fmt(me.x - 5)},${fmt(me.y + 5)} Z`, class: "weight" })
+        : sv("path", { d: `M${fmt(me.x - 3.5)},${fmt(me.y - 9)} L${fmt(me.x + 3.5)},${fmt(me.y - 9)} L${fmt(me.x + 7)},${fmt(me.y + 8)} Q${fmt(me.x)},${fmt(me.y + 11)} ${fmt(me.x - 7)},${fmt(me.y + 8)} Z`, class: "weight" });
+      g.append(line, wt, sv("circle", { cx: fmt(me.x), cy: f.surf, r: compact ? 3.5 : 6, class: "buoy" }));
+      svg.append(g);
+      if (!compact) boxes.push({ x: me.x - 4, y: lineTop, width: 8, height: me.y - lineTop + 12 });
+      if (!compact && data.chip) {
+        chip = sv("g", { class: "chip" });
+        const t = sv("text", { y: 0 });
+        t.append(sv("tspan", {}, data.chip.name));
+        t.append(sv("tspan", { class: "cp", dx: 8 }, String(data.chip.pts)));
+        const rect = sv("rect", { rx: 15, height: 30 });
+        chip.append(rect, t);
+        svg.append(chip);
+        const tw = t.getComputedTextLength?.() ?? 80;
+        const cwid = Math.min(tw + 24, W - 16);
+        // beside the weight first, then above it; never across the lead line, the band labels or the legend
+        const cy0 = me.y - 15, right = me.x + 14, left = me.x - 14 - cwid;
+        const cands = [[right, cy0], [left, cy0], [me.x - cwid / 2, me.y + 16], [right, cy0 - 38], [left, cy0 - 38], [left, cy0 + 38]]
+          .map(([cx, cy]) => [clamp(cx, 6, W - 6 - cwid), clamp(cy, f.surf + 4, H - 34)]);
+        let best = cands[0], bestHits = Infinity;
+        for (const [cx, cy] of cands) {
+          const r = { x: cx, y: cy, width: cwid, height: 30 };
+          const crossesLine = cx < me.x + 6 && cx + cwid > me.x - 6 && cy < me.y + 13;
+          const inSand = [cx, cx + cwid / 2, cx + cwid].map(x => lerpY(bed, x) < cy + 30);
+          const straddles = inSand.some(Boolean) && !inSand.every(Boolean);
+          const n = boxes.filter(b => hit(b, r)).length + (crossesLine ? 9 : 0) + (straddles ? 1 : 0);
+          if (n < bestHits) { bestHits = n; best = [cx, cy]; }
+          if (n === 0) break;
+        }
+        const [bx, by] = best;
+        rect.setAttribute("x", fmt(bx)); rect.setAttribute("y", fmt(by)); rect.setAttribute("width", fmt(cwid));
+        t.setAttribute("x", fmt(bx + 12)); t.setAttribute("y", fmt(by + 21));
+        const cbox = { x: bx - 2, y: by - 2, width: cwid + 4, height: 34 };
+        if (legend && hit(cbox, legendBox)) { legend.remove(); boxes.splice(boxes.indexOf(legendBox), 1); }
+        boxes.push(cbox);
+      }
+    }
+    if (!compact) {
+      // soundings: named ones first, then the rest; a sounding that would overprint is left out
+      const order = pts.filter(q => !q.me).sort((a, b) => (b.label ? 1 : 0) - (a.label ? 1 : 0));
+      for (const q of order) {
+        const own = boxes.findIndex(b => b.width === 2 * q.r && Math.abs(b.x - (q.x - q.r)) < 0.01 && Math.abs(b.y - (q.y - q.r)) < 0.01);
+        const ownBox = own >= 0 ? boxes.splice(own, 1)[0] : null;
+        const spots = [[q.x, q.y - q.r - 6, "middle"], [q.x + q.r + 4, q.y + 5, "start"], [q.x - q.r - 4, q.y + 5, "end"]];
+        let placed = false;
+        for (const [x, y, anchor] of spots) {
+          const t = sv("text", { x: fmt(x), y: fmt(y), class: `snd ${f.tc(y - 4)}`, "text-anchor": anchor });
+          if (q.label) { t.append(sv("tspan", { class: "nm" }, q.name)); t.append(sv("tspan", {}, ` ${q.p}`)); }
+          else t.textContent = String(q.p);
+          if (place(svg, t, boxes, W, H)) { placed = true; break; }
+          if (!q.label) { if (x !== q.x) break; }
+        }
+        if (ownBox) boxes.push(ownBox);
+        void placed;
+      }
+      if (chip) svg.append(chip);
+    }
+    if (me && anim && !reduced()) {
+      line.style.transform = "scaleY(0)";
+      wt.style.transform = `translateY(${fmt(lineTop - me.y + 6)}px)`;
+      if (chip) chip.style.opacity = "0";
+      requestAnimationFrame(() => requestAnimationFrame(() => { line.style.transform = ""; wt.style.transform = ""; if (chip) chip.style.opacity = ""; }));
+    }
+  }
+
+  // does segment a-b cross rectangle r (Liang-Barsky)
+  function segHits(a, b, r) {
+    let t0 = 0, t1 = 1;
+    const dx = b[0] - a[0], dy = b[1] - a[1];
+    const P = [-dx, dx, -dy, dy], Q = [a[0] - r.x, r.x + r.width - a[0], a[1] - r.y, r.y + r.height - a[1]];
+    for (let i = 0; i < 4; i++) {
+      if (P[i] === 0) { if (Q[i] < 0) return false; continue; }
+      const t = Q[i] / P[i];
+      if (P[i] < 0) { if (t > t1) return false; if (t > t0) t0 = t; }
+      else { if (t < t0) return false; if (t < t1) t1 = t; }
+    }
+    return true;
+  }
+
+  // data: { rows:[{points, share, canonical}], mode }
+  function drawProfile(svg, W, H, data) {
+    const f = frame(W, H, false, 30);
+    drawBase(svg, W, H, f);
+    svg.append(sv("rect", { x: 0, y: H - 7, width: W, height: 7, class: "floor" }));
+    drawBandLabels(svg, W, H, f);
+    const boxes = [];
+    for (const t of svg.querySelectorAll(".bl")) boxes.push(boxOf(t, 3));
+    const C = cols(W), sx = Math.max(18, C.left - 8), rx = (W - C.right) + (W < 520 ? 70 : 112);
+    const step = (W - sx - rx) / 7;
+    const stops = data.rows.map((r, i) => {
+      const scored = r.points > 0;
+      const depth = !scored ? null : data.mode === "herd" ? pointsForShare(r.share ?? 0.25) : r.points;
+      return { x: sx + step * (i + 0.5), y: depth == null ? f.surf : f.y(depth), r, scored, skipped: !!r.skipped };
+    });
+    const made = stops.filter(st => !st.skipped);
+    const segs = [];
+    // a faint plumb line from the surface to each answer, then the dive trace from prompt 1 to prompt 7
+    for (const st of stops) if (st.scored) { svg.append(sv("line", { x1: fmt(st.x), x2: fmt(st.x), y1: f.surf, y2: fmt(st.y - 9), class: "plumb" })); segs.push([[st.x, f.surf], [st.x, st.y - 9]]); }
+    svg.append(sv("polyline", { points: made.map(st => `${fmt(st.x)},${fmt(st.y)}`).join(" "), class: "trace" }));
+    for (let i = 0; i < made.length - 1; i++) segs.push([[made[i].x, made[i].y], [made[i + 1].x, made[i + 1].y]]);
+    stops.forEach((st, i) => {
+      svg.append(sv("text", { x: fmt(st.x), y: f.surf - 12, class: st.skipped ? "pn skip" : "pn", "text-anchor": "middle" }, String(i + 1)));
+      if (st.skipped) return;
+      if (st.scored) {
+        svg.append(sv("path", { d: `M${fmt(st.x - 3.5)},${fmt(st.y - 9)} L${fmt(st.x + 3.5)},${fmt(st.y - 9)} L${fmt(st.x + 7)},${fmt(st.y + 8)} Q${fmt(st.x)},${fmt(st.y + 11)} ${fmt(st.x - 7)},${fmt(st.y + 8)} Z`, class: "weight" }));
+        boxes.push({ x: st.x - 8, y: st.y - 10, width: 16, height: 22 });
+      } else {
+        svg.append(sv("circle", { cx: fmt(st.x), cy: f.surf, r: 6, class: "miss" }));
+        boxes.push({ x: st.x - 7, y: f.surf - 7, width: 14, height: 14 });
+      }
+    });
+    // each sounding takes the first spot that no line, weight, label or band name runs through
+    made.forEach((st) => {
+      const spots = [[0, 27, "middle"], [0, -15, "middle"], [12, 5, "start"], [-12, 5, "end"], [11, -11, "start"], [-11, -11, "end"], [11, 22, "start"], [-11, 22, "end"]];
+      let fallback = null;
+      for (const [dx, dy, anchor] of spots) {
+        const x = st.x + dx, y = st.y + dy;
+        const b = f.band(y - 5);
+        const t = sv("text", { x: fmt(x), y: fmt(y), class: `snd halo ${b < 0 ? "tk hk" : `t${b + 1} h${b + 1}`}`, "text-anchor": anchor }, String(st.r.points || 0));
+        svg.append(t);
+        const r = boxOf(t, 1);
+        const inside = r.x >= 2 && r.x + r.width <= W - 2 && r.y >= f.surf + 1 && r.y + r.height <= H - 8;
+        if (inside && !boxes.some(bx => hit(bx, r)) && !segs.some(([a, c]) => segHits(a, c, r))) { boxes.push(r); fallback = null; return; }
+        if (inside && !fallback) fallback = [x, y, anchor];
+        t.remove();
+      }
+      if (fallback) {
+        const [x, y, anchor] = fallback, b = f.band(y - 5);
+        svg.append(sv("text", { x: fmt(x), y: fmt(y), class: `snd halo ${b < 0 ? "tk hk" : `t${b + 1} h${b + 1}`}`, "text-anchor": anchor }, String(st.r.points || 0)));
+      }
+    });
+  }
+
+  // data: { scores:[n], mine }
+  function drawStand(svg, W, H, data) {
+    const x0 = 10, x1 = W - 10, base = H - 22;
+    const X = (v) => x0 + clamp(v, 0, 700) / 700 * (x1 - x0);
+    svg.append(sv("line", { x1: x0, x2: x1, y1: base + 2, y2: base + 2, class: "tick" }));
+    const bins = new Map();
+    for (const s of data.scores) {
+      const bx = Math.round(X(s) / 7);
+      const k = bins.get(bx) ?? 0; bins.set(bx, k + 1);
+      if (k < 5) svg.append(sv("circle", { cx: fmt(bx * 7), cy: fmt(base - 3 - k * 6.5), r: 2.6, class: "dot" }));
+    }
+    const mx = X(data.mine);
+    svg.append(sv("rect", { x: fmt(mx - 1.5), y: base - 38, width: 3, height: 40, class: "dot me" }));
+    svg.append(sv("text", { x: x0, y: H - 4, class: "axis" }, "0"));
+    svg.append(sv("text", { x: x1, y: H - 4, class: "axis", "text-anchor": "end" }, "700"));
+    const lab = sv("text", { x: fmt(mx), y: base - 42, class: "melab", "text-anchor": mx > W - 60 ? "end" : mx < 60 ? "start" : "middle" }, `You ${data.mine}`);
+    svg.append(lab);
+  }
+
+  // ---------- the run ----------
+  const RUNKEY = "lt4:run";
+  let run = null;
+  let lastResult = null;
+  let pace = ["classic", "relaxed", "untimed"].includes(local.get("lt4:pace")) ? local.get("lt4:pace") : "classic";
+  const SETTLED = new Set(["accept", "timeout", "out"]);
+  const inp = $("p-input"), fbx = $("p-fb"), nextBtn = $("p-next"), submitBtn = $("p-submit");
+
+  const CHECK_CAP = 15000, CONFIRM_CAP = 5000, AUTO_KEEP = 3000;
+  const EMPTY_COUNTS = { players: 0, byPrompt: {}, scores: [], live: false };
+  const clockNow = () => Date.now();
+
+  // the clock is an absolute deadline, so leaving or reloading never stops it
+  function snapshot() {
+    if (!run) return null;
+    const p = run.p;
+    if (!p) return { key: run.key, mode: run.mode, pace: run.pace, archive: run.archive, idx: run.idx, rows: run.rows, p: null };
+    // a match waiting for confirmation is saved as kept, so a reload can't refund the try
+    const kept = p.status === "confirm";
+    const status = kept ? "accept" : SETTLED.has(p.status) ? p.status : "idle";
+    const settled = SETTLED.has(status);
+    let deadline = p.deadline ?? null;
+    if (deadline != null && p.holdStart != null) deadline += Math.min(clockNow() - p.holdStart, p.holdCap);
+    return {
+      key: run.key, mode: run.mode, pace: run.pace, archive: run.archive, idx: run.idx, rows: run.rows,
+      p: {
+        attempts: p.attempts, tried: p.tried, deadline, frozen: kept ? remainingMs() : (p.frozen ?? null), status,
+        judged: settled ? p.judged : null, score: kept ? p.pendingScore : settled ? p.score : null, row: kept ? p.pendingRow : settled ? p.row : null,
+        appealed: p.appealed, appealSync: p.appealSync, lastVerdict: p.lastVerdict ?? null,
+      },
+    };
+  }
+  function saveRun() { local.set(RUNKEY, snapshot()); }
+  window.claude?.hot?.snapshot?.(() => ({ run: snapshot() }));
+
+  function savedFor(key, mode, pc, archive) {
+    const s = local.get(RUNKEY);
+    if (!s || s.key !== key || s.mode !== mode || s.pace !== pc || !!s.archive !== !!archive) return null;
+    if (!Array.isArray(s.rows) || typeof s.idx !== "number" || s.idx > 6) return null;
+    return s;
+  }
+
+  async function startDive({ key, mode, pc, archive }) {
+    const btns = [$("h-start"), $("h-herd"), ...document.querySelectorAll("#a-list button")];
+    btns.forEach(b => { b.disabled = true; });
+    const startLabel = $("h-start").textContent;
+    try {
+      const day = await dayFor(key);
+      // counts load once per dive; a slow runtime never holds the Start button for more than a moment
+      const countsP = game.loadCounts(key, "classic").catch(() => EMPTY_COUNTS);
+      const slow = setTimeout(() => { $("h-start").textContent = "Loading today's counts"; }, 400);
+      const counts = await Promise.race([countsP, new Promise(r => setTimeout(() => r(null), 2500))]);
+      clearTimeout(slow);
+      const secs = SCORING.paces[pc] ?? 25;
+      const saved = savedFor(key, mode, pc, archive);
+      run = { key, day, mode, pace: pc, archive: !!archive, secs, counts: counts ?? EMPTY_COUNTS, idx: saved?.idx ?? 0, rows: saved?.rows ?? [], p: null };
+      if (!counts) {
+        const mine = run;
+        countsP.then(c => { if (run === mine && !mine.rows.length && mine.p && ["idle", "reject", "pending"].includes(mine.p.status)) { mine.counts = c; paintPlaySea(false); } });
+      }
+      $("p-mode").textContent = archive ? `Archive #${day.number}` : mode === "herd" ? "Herd mode" : pc === "classic" ? "Classic" : pc === "relaxed" ? "Relaxed" : "Untimed";
+      go("play");
+      startPrompt(run.idx, saved?.p ?? null);
+    } catch (e) {
+      renderHome(); go("home");
+      showErr("That dive didn't load. Check your connection and try again.");
+    } finally {
+      btns.forEach(b => { b.disabled = false; });
+      if ($("h-start").textContent === "Loading today's counts") $("h-start").textContent = startLabel;
+    }
+  }
+
+  function freshP() { return { attempts: SCORING.attemptsPerPrompt, tried: [], status: "idle", deadline: null, frozen: null, holdStart: null, holdCap: 0, running: false, judged: null, score: null, row: null, appealed: [], appealSync: {}, fresh: false, note: null }; }
+
+  function startPrompt(i, restore) {
+    run.idx = i;
+    const pr = run.day.prompts[i];
+    run.p = Object.assign(freshP(), restore ?? {});
+    run.p.holdStart = null; run.p.running = false; run.p.appealSync ??= {};
+    if (restore && !SETTLED.has(run.p.status)) run.p.status = "idle";
+    $("p-idx").textContent = `${i + 1}/7`;
+    $("p-text").textContent = pr.prompt;
+    $("p-rules").textContent = run.mode === "herd" ? `${pr.rules} Name the most common answer.` : pr.rules;
+    renderPips();
+    inp.value = run.p.status === "accept" ? (run.p.row?.typed ?? "") : "";
+    inp.readOnly = false;
+    const settled = SETTLED.has(run.p.status);
+    inp.disabled = settled; submitBtn.disabled = settled;
+    if (!settled) clockStart();
+    renderFeedback(); renderClock(); paintPlaySea(false);
+    if (settled) { nextBtn.focus(); saveRun(); return; }
+    if (run.secs && remainingMs() <= 0) { timeUp(); return; }
+    inp.focus();
+    saveRun();
+  }
+
+  function renderPips() {
+    const box = $("p-pips"); box.replaceChildren();
+    for (let k = 0; k < 7; k++) {
+      const r = run.rows[k];
+      const cls = k === run.idx ? "now" : r ? (r.points > 0 ? `done d${bandOf(run.mode === "herd" ? pointsForShare(r.share ?? .25) : r.points)}` : "z") : "";
+      box.append(h("i", { class: cls }));
+    }
+  }
+
+  // clock helpers: a hold pauses it for at most holdCap ms, after which it runs again
+  function clockStart() {
+    const p = run?.p; if (!p || !run.secs || SETTLED.has(p.status)) return;
+    if (p.deadline == null) p.deadline = clockNow() + run.secs * 1000;
+    if (p.holdStart != null) { p.deadline += Math.min(clockNow() - p.holdStart, p.holdCap); p.holdStart = null; }
+    p.running = true;
+  }
+  function clockHold(cap) {
+    const p = run?.p; if (!p || !run.secs || SETTLED.has(p.status)) return;
+    if (p.deadline == null) p.deadline = clockNow() + run.secs * 1000;
+    if (p.holdStart != null) { p.deadline += Math.min(clockNow() - p.holdStart, p.holdCap); }
+    p.holdStart = clockNow(); p.holdCap = cap; p.running = false;
+  }
+  function remainingMs() {
+    const p = run?.p; if (!p || !run.secs) return 0;
+    if (p.frozen != null) return p.frozen;
+    if (p.deadline == null) return run.secs * 1000;
+    const ext = p.holdStart != null ? Math.min(clockNow() - p.holdStart, p.holdCap) : 0;
+    return Math.max(0, p.deadline + ext - clockNow());
+  }
+  function clockStop() {
+    const p = run?.p; if (!p || !run.secs) return;
+    p.frozen = remainingMs(); p.running = false; p.holdStart = null;
+  }
+  function renderClock() {
+    const p = run?.p; if (!p) return;
+    if (view === "play") Field.ensure();
+    const t = $("p-timer"), gauge = $("p-gauge"), air = $("p-air");
+    const C = 2 * Math.PI * 28;
+    air.style.strokeDasharray = `${C}`;
+    if (!run.secs) {
+      t.textContent = "Off"; t.className = "off"; air.style.strokeDashoffset = "0";
+      gauge.classList.remove("low", "held"); gauge.setAttribute("aria-label", "No clock");
+      return;
+    }
+    const rem = remainingMs();
+    const secs = Math.ceil(rem / 1000);
+    const stopped = SETTLED.has(p.status);
+    gauge.classList.toggle("stopped", stopped);
+    air.style.strokeDashoffset = String(C * (1 - rem / (run.secs * 1000)));
+    if (stopped) {
+      t.className = p.status === "timeout" ? "" : "off"; t.textContent = p.status === "timeout" ? "0" : "Done";
+      gauge.classList.remove("low", "held"); gauge.setAttribute("aria-label", "Clock stopped");
+      return;
+    }
+    t.className = ""; t.textContent = String(secs);
+    gauge.classList.toggle("low", secs <= 5);
+    gauge.classList.toggle("held", p.holdStart != null);
+    gauge.setAttribute("aria-label", `${secs} seconds left`);
+  }
+  setInterval(() => {
+    const p = run?.p;
+    if (!p || view !== "play" || SETTLED.has(p.status)) return;
+    if (p.status === "confirm") { const el = $("p-autokeep"); if (el) el.textContent = `Keeping it in ${Math.max(1, Math.ceil((p.confirmUntil - clockNow()) / 1000))} s`; }
+    if (run.secs && p.deadline != null && p.holdStart == null && remainingMs() <= 0) { timeUp(); return; }
+    renderClock();
+  }, 100);
+
+  function timeUp() {
+    const p = run.p;
+    if (run.ctrl) { run.ctrl.abort(); run.ctrl = null; }
+    clearTimeout(p.confirmTimer);
+    p.status = "timeout";
+    settleZero();
+  }
+  function settleZero() {
+    const p = run.p;
+    clockStop();
+    const typed = p.appealed[p.appealed.length - 1] ?? p.tried[p.tried.length - 1] ?? null;
+    p.row = { typed, canonical: null, key: null, points: 0, share: null, basis: "none", tier: null, tried: p.tried.slice(), appealed: p.appealed.length ? (p.appealSync[typed] ? "sent" : "saved") : null };
+    inp.disabled = true; inp.readOnly = false; submitBtn.disabled = true;
+    renderFeedback(); renderClock(); renderPips();
+    nextBtn.focus();
+    saveRun();
+  }
+  function settleAccept(sc, row) {
+    const p = run.p;
+    p.score = sc; p.row = row; p.status = "accept"; p.fresh = true;
+    clockStop();
+    inp.readOnly = false; inp.disabled = true; submitBtn.disabled = true;
+    renderFeedback(); renderClock(); renderPips(); paintPlaySea(true);
+    nextBtn.focus();
+    saveRun();
+  }
+
+  async function submitAnswer() {
+    const p = run?.p;
+    if (!p || !["idle", "reject", "pending"].includes(p.status)) return;
+    const text = inp.value.trim();
+    if (!text) { p.note = "Type an answer first."; renderFeedback(); inp.focus(); return; }
+    p.status = "checking"; p.checking = text; p.note = null;
+    clockHold(CHECK_CAP);
+    inp.readOnly = true; submitBtn.disabled = true;
+    renderFeedback(); renderClock();
+    const ctrl = new AbortController(); run.ctrl = ctrl;
+    const myRun = run;
+    // a Claude check holds the clock for at most 15 s, then gives up and leaves the answer unchecked
+    let capTimer = null;
+    const capped = new Promise(res => { capTimer = setTimeout(() => { ctrl.timedOut = true; ctrl.abort(); res({ timedOut: true }); }, CHECK_CAP); });
+    let j = await Promise.race([game.judgeAnswer(run.day, run.idx, text, { signal: ctrl.signal }).catch(e => ({ err: e })), capped]);
+    clearTimeout(capTimer);
+    if (run !== myRun || run.ctrl !== ctrl || p !== run.p || p.status !== "checking") return;
+    if (j.err && !ctrl.timedOut && (j.err?.code === "cancelled" || ctrl.signal.aborted)) return;
+    if (j.timedOut || j.err) j = { verdict: "pending", typed: text, canonical: null, key: null, corrected: false, costsTry: false, reason: j.timedOut ? "Claude didn't finish checking this in 15 seconds. It cost you no try. Appeal it and we'll review it." : "We couldn't check this one right now. Appeal it and we'll review it." };
+    run.ctrl = null;
+    p.judged = j;
+    if (j.verdict === "accept") {
+      const sc = game.scoreAnswer(run.day, run.idx, j, run.mode, run.counts);
+      const row = { typed: j.typed || text, canonical: j.canonical, key: j.key, points: sc.points, share: sc.share, basis: sc.basis, tier: sc.tier, count: sc.count ?? 0, players: sc.players, live: !!run.counts?.live, source: j.source, corrected: !!j.corrected, tried: p.tried.slice() };
+      if (j.corrected) {
+        // a corrected match is confirmed before it is scored; the clock holds for at most 5 s
+        p.status = "confirm"; p.pendingScore = sc; p.pendingRow = row;
+        clockHold(CONFIRM_CAP);
+        p.confirmUntil = clockNow() + AUTO_KEEP;
+        clearTimeout(p.confirmTimer);
+        p.confirmTimer = setTimeout(() => keepMatch(p), AUTO_KEEP);
+        inp.readOnly = true; submitBtn.disabled = true;
+        renderFeedback(); renderClock();
+        document.querySelector('[data-testid="keep-match"]')?.focus();
+        saveRun();
+        return;
+      }
+      settleAccept(sc, row);
+      return;
+    }
+    const costs = j.costsTry ?? (j.verdict !== "pending");
+    if (costs) p.attempts -= 1;
+    p.tried.push(j.typed || text);
+    p.status = p.attempts > 0 ? (j.verdict === "pending" ? "pending" : "reject") : "out";
+    p.lastVerdict = j.verdict;
+    if (p.status === "out") { settleZero(); return; }
+    clockStart();
+    inp.readOnly = false; inp.disabled = false; submitBtn.disabled = false;
+    inp.value = "";
+    renderFeedback();
+    const form = $("p-form"); form.classList.remove("shake"); void form.offsetWidth; form.classList.add("shake");
+    renderClock();
+    inp.focus();
+    saveRun();
+  }
+
+  function keepMatch(pRef) {
+    const p = pRef ?? run?.p;
+    if (!run || run.p !== p || p.status !== "confirm") return;
+    clearTimeout(p.confirmTimer);
+    settleAccept(p.pendingScore, p.pendingRow);
+  }
+
+  function undoMatch() {
+    const p = run?.p; if (!p || p.status !== "confirm") return;
+    clearTimeout(p.confirmTimer);
+    // taking a correction back uses that try and gives back no time
+    p.attempts -= 1;
+    p.tried.push(p.judged?.typed ?? inp.value);
+    p.judged = null; p.pendingScore = null; p.pendingRow = null; p.lastVerdict = "undo";
+    if (p.attempts <= 0) { p.status = "out"; settleZero(); return; }
+    p.status = "idle";
+    p.note = "Match withdrawn. That used a try, so type what you meant.";
+    clockStart();
+    inp.disabled = false; inp.readOnly = false; submitBtn.disabled = false; inp.value = "";
+    renderFeedback(); renderClock();
+    inp.focus();
+    saveRun();
+  }
+
+  async function sendAppeal(typed, btn) {
+    const p = run?.p; if (!p) return;
+    btn.disabled = true; btn.textContent = "Sending";
+    const myP = p;
+    let res = null;
+    try { res = await game.appeal(run.day, run.idx, typed); } catch { res = { synced: false }; }
+    if (run?.p !== myP) return;
+    if (!myP.appealed.includes(typed)) myP.appealed.push(typed);
+    myP.appealSync[typed] = !!res?.synced;
+    if (myP.row && myP.row.points === 0) { myP.row.typed = typed; myP.row.appealed = res?.synced ? "sent" : "saved"; }
+    renderFeedback();
+    if (!SETTLED.has(myP.status)) inp.focus(); else nextBtn.focus();
+    saveRun();
+  }
+
+  function nextPrompt() {
+    const p = run?.p; if (!p || !SETTLED.has(p.status)) return;
+    run.rows[run.idx] = p.row;
+    if (run.idx < 6 && !driveOf(run.rows, run.idx + 1).over) startPrompt(run.idx + 1, null);
+    else finishDive();
+  }
+
+  function leavePlay() {
+    if (!run) return;
+    const p = run.p;
+    if (p?.status === "confirm") keepMatch(p);
+    if (run.ctrl) { run.ctrl.abort(); run.ctrl = null; }
+    if (p?.status === "checking") p.status = "idle";
+    if (p && p.holdStart != null) { p.deadline += Math.min(clockNow() - p.holdStart, p.holdCap); p.holdStart = null; }
+    saveRun();
+    run = null;
+  }
+
+  function tryWord(n) { return n === 1 ? "1 try left" : `${n} tries left`; }
+  function triesEl(n, first) {
+    const tp = h("span", { class: "tp", "aria-hidden": "true" });
+    for (let k = 0; k < SCORING.attemptsPerPrompt; k++) tp.append(h("i", { class: k < n ? null : "used" }));
+    return h("span", { class: "tries" }, tp, h("span", { tid: "attempts-left" }, first ? `${n} tries` : tryWord(n)));
+  }
+  // the share used for scoring is the headline; the raw count of other players is the evidence under it
+  function shareLine(sc) { return `Share of players: ${pct(sc.share)}`; }
+  function countLine(sc, live = true) {
+    if (!live) return "Other players' answers couldn't be loaded, so the share is a day-one estimate.";
+    if (!sc.players) return "No other players yet, so the share is a day-one estimate.";
+    const raw = sc.count ? `${sc.count} of ${sc.players} other players gave it.` : `None of ${sc.players} other players gave it yet.`;
+    return `${raw} The share blends today's counts with a day-one estimate worth ${SCORING.pseudoPlayers} players.`;
+  }
+  function icon(kind) {
+    const g = sv("svg", { width: 22, height: 22, viewBox: "0 0 22 22", "aria-hidden": "true" });
+    g.append(sv("circle", { cx: 11, cy: 11, r: 11, class: "ic" }));
+    if (kind === "x") g.append(sv("path", { d: "M7 7 L15 15 M15 7 L7 15", class: "icx" }));
+    else g.append(sv("text", { x: 11, y: 16, "text-anchor": "middle", class: "ict" }, kind));
+    return g;
+  }
+  function bounce(kind, head, sub) { return h("div", { class: "bounce" }, icon(kind), h("p", { class: "hd" }, head), sub ? h("p", { class: "sub" }, sub) : null); }
+  function appealBits(p, typed) {
+    if (!typed) return null;
+    if (p.appealed.includes(typed)) return h("span", { tid: "appeal-sent", class: "sent" }, p.appealSync?.[typed]
+      ? `Appeal sent for ${quote(typed)}. Approved appeals get re-scored.`
+      : `Appeal saved on this device for ${quote(typed)}. It couldn't reach the game, so nobody can review it yet.`);
+    const b = h("button", { type: "button", class: "appeal", tid: "appeal-button", "aria-label": `Appeal ${typed}` }, "Appeal");
+    b.addEventListener("click", () => sendAppeal(typed, b));
+    return b;
+  }
+  function renderFeedback() {
+    const p = run.p;
+    fbx.dataset.verdict = p.status;
+    fbx.replaceChildren();
+    const last = p.tried[p.tried.length - 1];
+    if (p.status === "idle") {
+      const first = p.attempts === SCORING.attemptsPerPrompt;
+      fbx.append(h("div", { class: "row" }, triesEl(p.attempts, first)));
+      const capsNote = game.caps?.ready && !game.caps?.sample ? "Answers outside our list can't be checked right now. You can appeal them." : null;
+      const hint = p.note ?? (run.mode === "herd" ? "The answer most players gave scores 100." : first && run.idx === 0 ? "A wrong answer doesn't end your turn." : null);
+      if (hint) fbx.append(h("p", { class: "sub" }, hint));
+      if (capsNote && !p.note) fbx.append(h("p", { class: "sub" }, capsNote));
+    } else if (p.status === "checking") {
+      fbx.append(h("p", { class: "hd waiting" }, `Checking ${quote(p.checking)}`));
+      fbx.append(h("p", { class: "sub" }, "It isn't on our list, so Claude is checking it. The clock pauses for up to 15 seconds."));
+    } else if (p.status === "confirm") {
+      const j = p.judged;
+      const keep = h("button", { type: "button", class: "pri keep", tid: "keep-match" }, "Keep it");
+      keep.addEventListener("click", () => keepMatch(p));
+      const undo = h("button", { type: "button", class: "appeal", tid: "undo-match" }, "Not what I meant");
+      undo.addEventListener("click", undoMatch);
+      fbx.append(h("div", { class: "confirm" },
+        h("p", { class: "hd" }, h("span", { tid: "matched-as" }, j.source === "claude" ? "Claude counted it as " : "Counted as ", h("strong", {}, j.canonical))),
+        h("p", { class: "sub" }, `You typed ${quote(j.typed)}. Keep the match, or take it back and use this try on a new answer.`),
+        h("div", { class: "row" }, keep, undo, h("span", { class: "note", id: "p-autokeep" }, `Keeping it in ${Math.round(AUTO_KEEP / 1000)} s`))));
+    } else if (p.status === "accept") {
+      const j = p.judged, sc = p.score;
+      const tierText = run.mode === "herd" ? (sc.points >= 100 ? "Top of the herd" : "The top answer scores 100") : sc.tier;
+      // a correction comes first, right under the input, so the player can take it back at a glance
+      const differs = j.canonical && j.canonical.toLowerCase() !== String(j.typed ?? "").toLowerCase();
+      if (differs || j.corrected) {
+        fbx.append(h("div", { class: "matched" }, h("span", { tid: "matched-as" }, j.source === "claude" ? "Claude counted it as " : "Counted as ", h("strong", {}, j.canonical))));
+      }
+      fbx.append(h("div", { class: "score" },
+        h("span", { class: "pts", tid: "points", "aria-label": `${sc.points} points` }, String(sc.points)),
+        h("span", { class: "tier" }, tierText),
+        h("span", { class: "rate", tid: "pick-rate" }, shareLine(sc))));
+      fbx.append(h("p", { class: "why" }, countLine(sc, !!run.counts?.live)));
+      if (!(differs || j.corrected) && j.source === "claude" && j.reason) fbx.append(h("p", { class: "sub" }, `Claude: ${j.reason}`));
+    } else if (p.status === "reject") {
+      fbx.append(bounce("x", `${quote(last)} doesn't count`, p.judged?.reason || "Not a valid answer."));
+      fbx.append(h("div", { class: "row" }, triesEl(p.attempts), appealBits(p, last)));
+    } else if (p.status === "pending") {
+      fbx.append(bounce("?", `${quote(last)} couldn't be checked right now`, p.appealed.includes(last) ? "Meanwhile, try another answer." : "Appeal it and we'll review it. Meanwhile, try another answer."));
+      fbx.append(h("div", { class: "row" }, triesEl(p.attempts), appealBits(p, last)));
+    } else if (p.status === "timeout" || p.status === "out") {
+      const why = p.status === "out" && last ? (p.lastVerdict === "pending" ? `${quote(last)} wasn't checked.` : p.judged?.reason || null) : null;
+      fbx.append(bounce(p.status === "timeout" ? "0" : "x", p.status === "timeout" ? "Time's up. This prompt scores 0." : "Out of tries. This prompt scores 0.", why));
+      if (last) fbx.append(h("div", { class: "row" }, appealBits(p, last)));
+    }
+    const form = $("p-form");
+    form.classList.toggle("closed", SETTLED.has(p.status) || p.status === "confirm");
+    form.classList.toggle("ok", p.status === "accept" || p.status === "confirm");
+    form.classList.toggle("bounced", ["reject", "pending"].includes(p.status));
+    nextBtn.classList.toggle("off", !SETTLED.has(p.status));
+    nextBtn.textContent = run.idx === 6 || driveOverNow() ? "See your drive" : "Next play";
+  }
+
+  function seaItems(day, i, counts, mine) {
+    const n = counts?.players ?? 0;
+    const items = game.topAnswers(day, i, counts, 999).map(t => ({ key: t.key, name: t.name, share: t.share }));
+    const seen = counts?.byPrompt?.[day.prompts[i].id] ?? {};
+    for (const [k, c] of Object.entries(seen)) if (!items.some(x => x.key === k)) items.push({ key: k, name: k.slice(2), share: blendedShare(c, n, SCORING.priorShareClaude) });
+    if (mine?.key) {
+      const hit = items.find(x => x.key === mine.key);
+      if (hit) { hit.me = true; hit.name = mine.name; }
+      else items.push({ key: mine.key, name: mine.name, share: mine.share ?? SCORING.priorShareClaude, me: true });
+    }
+    items.sort((a, b) => b.share - a.share || (a.name > b.name ? 1 : -1));
+    return items;
+  }
+  function paintPlaySea() { Field.ensure(); }
+
+  // ---------- the drive: every prompt is a play, and a touchdown ends the game ----------
+  // Rarer answers gain more yards. No answer in time, or three misses, is a sack.
+  const SACK_YDS = 7, YDS_PER_POINT = 0.25;
+  const yardsFor = (pts) => pts > 0 ? Math.max(1, Math.round(pts * YDS_PER_POINT)) : 0;
+  function playResult(los, points) {
+    if (points > 0) {
+      const g = yardsFor(points);
+      return los + g >= 100 ? { gain: 100 - los, td: true, sack: false, next: 100, spot: 100 } : { gain: g, td: false, sack: false, next: los + g, spot: los + g };
+    }
+    const loss = Math.min(SACK_YDS, los - 1);
+    return { gain: -loss, td: false, sack: true, next: los - loss, spot: los - loss };
+  }
+  function driveOf(rows, upto) {
+    let los = 25, tds = 0, sacks = 0, yards = 0, plays = 0;
+    for (let k = 0; k < upto && !tds; k++) {
+      const r = rows[k]; if (!r || r.skipped) continue;
+      const o = playResult(los, r.points);
+      plays++; yards += o.gain; los = o.next; if (o.td) tds++; if (o.sack) sacks++;
+    }
+    return { los, tds, sacks, yards, plays, over: tds > 0 };
+  }
+  const spotName = (los) => los >= 100 ? "the goal line" : los === 50 ? "the 50" : los < 50 ? `own ${los}` : `opp ${100 - los}`;
+  function driveOverNow() {
+    const p = run?.p; if (!p || !SETTLED.has(p.status)) return false;
+    const rows = run.rows.slice(); rows[run.idx] = p.row;
+    return driveOf(rows, run.idx + 1).over;
+  }
+
+  // ---------- 2D field: the fallback when a device has no WebGL ----------
+  const YD = 30, K = 1.5, FH = 420, STANDS = 124, FY0 = 132, FY1 = FH - 4, CY = (FY0 + FY1) / 2;
+  const Field2D = (() => {
+    let box = null, svg, back, backCam, cam, world, stands, crowd, ribbon, towers = [], big, bigTxt = [], pops, conf, hud, losLine;
+    let vw = 960, vh = 420, raf = 0, camX = 0, camT = 0, lastT = 0, shakeUntil = 0;
+    let play = null, last = { p: null, status: null, tries: 0 };
+    let ribbonUntil = 0, ribbonDefault = "LONGTAIL", frenzyUntil = 0, bigUntil = 0, pieces = [];
+    const S = {};
+    const X = (yard) => yard * YD;
+    const ease = (s) => s < 0 ? 0 : s > 1 ? 1 : s * s * (3 - 2 * s);
+
+    function player(side) {
+      const g = sv("g", { class: `pl ${side}` });
+      g.append(sv("rect", { class: "shadow", x: -8, y: 5, width: 16, height: 5 }),
+        sv("rect", { class: side === "o" ? "pj-o" : "pj-d", x: -8, y: -5, width: 16, height: 10 }),
+        sv("rect", { class: side === "o" ? "ph-o" : "ph-d", x: -5, y: -5, width: 10, height: 10 }),
+        sv("rect", { class: "mask", x: side === "o" ? 3 : -5, y: -3, width: 2, height: 6 }));
+      world.append(g);
+      return { g, x: 0, y: 0 };
+    }
+    function put(s, x, y, rot) { s.x = x; s.y = y; setT(s.g, `translate(${x.toFixed(1)} ${y.toFixed(1)})${rot ? ` rotate(${rot})` : ""} scale(${K})`); }
+    function putBall(x, y, z) {
+      setT(S.ball, `translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${K})`);
+      setT(S.ballBody, `translate(0 ${(-z / K).toFixed(1)})`);
+      S.ballX = x;
+    }
+
+    function build() {
+      box = $("p-field"); hud = $("p-hud");
+      // two layers: the stands sit in a back layer that only redraws when the crowd moves
+      back = sv("svg", { class: "fsvg", "aria-hidden": "true", focusable: "false", preserveAspectRatio: "xMidYMid meet" });
+      svg = sv("svg", { class: "fsvg", "aria-hidden": "true", focusable: "false", preserveAspectRatio: "xMidYMid meet" });
+      const defs = sv("defs");
+      const grad = sv("linearGradient", { id: "f-sky", x1: 0, y1: 0, x2: 0, y2: 1 });
+      grad.append(sv("stop", { offset: "0", class: "sky0" }), sv("stop", { offset: "1", class: "sky1" }));
+      defs.append(grad); back.append(defs);
+      cam = sv("g");
+      // the field, in yards from our own goal line
+      world = sv("g");
+      const f = sv("g");
+      const H = FY1 - FY0;
+      f.append(sv("rect", { class: "fg1", x: X(-10), y: FY0, width: X(120), height: H }));
+      for (let i = 0; i < 20; i += 2) f.append(sv("rect", { class: "fg2", x: X(i * 5), y: FY0, width: X(5), height: H }));
+      f.append(sv("rect", { class: "fez1", x: X(-10), y: FY0, width: X(10), height: H }), sv("rect", { class: "fez2", x: X(100), y: FY0, width: X(10), height: H }));
+      f.append(sv("text", { class: "eztext", transform: `translate(${X(-5)} ${CY}) rotate(-90)` }, "LONGTAIL"), sv("text", { class: "eztext", transform: `translate(${X(105)} ${CY}) rotate(90)` }, "LONGTAIL"));
+      for (let yd = 0; yd <= 100; yd += 5) { const w = yd % 50 === 0 ? 4 : 2; f.append(sv("rect", { class: "fl", x: X(yd) - w / 2, y: FY0, width: w, height: H })); }
+      for (let yd = 1; yd < 100; yd++) if (yd % 5) for (const hy of [FY0 + 3, CY - 36, CY + 30, FY1 - 9]) f.append(sv("rect", { class: "fl hash", x: X(yd), y: hy, width: 2, height: 6 }));
+      for (let yd = 10; yd <= 90; yd += 10) { const n = String(yd <= 50 ? yd : 100 - yd); f.append(sv("text", { class: "ynum", x: X(yd), y: FY1 - 22 }, n), sv("text", { class: "ynum", x: X(yd), y: FY0 + 40 }, n)); }
+      f.append(sv("rect", { class: "fl", x: X(-10), y: FY0, width: X(120), height: 3 }), sv("rect", { class: "fl", x: X(-10), y: FY1 - 3, width: X(120), height: 3 }));
+      world.append(f);
+      losLine = sv("rect", { class: "los", x: 0, y: FY0 + 3, width: 3, height: H - 6 });
+      world.append(losLine);
+      S.ol = [0, 1, 2, 3, 4].map(() => player("o"));
+      S.dl = [0, 1, 2, 3].map(() => player("d"));
+      S.lb = [player("d"), player("d")];
+      S.db = [player("d"), player("d")];
+      S.wr = [player("o"), player("o")];
+      S.qb = player("o");
+      S.ball = sv("g"); S.ballBody = sv("g");
+      S.ball.append(sv("rect", { class: "shadow", x: -4, y: 4, width: 8, height: 3 }), S.ballBody);
+      S.ballBody.append(sv("rect", { class: "ball", x: -4, y: -3, width: 9, height: 6 }), sv("rect", { class: "lace", x: -1, y: -1, width: 3, height: 1 }));
+      world.append(S.ball);
+      pops = sv("g"); world.append(pops);
+      // the stands stay put while the field scrolls under them
+      stands = sv("g");
+      // tall screens see more of the stadium: night sky, roofline and an upper deck above the lower bowl
+      stands.append(sv("rect", { class: "night", x: 0, y: -1400, width: 1700, height: 1400 }));
+      let st = 5; const r2 = () => (st = (st * 48271) % 2147483647) / 2147483647;
+      for (let k = 0; k < 140; k++) stands.append(sv("rect", { class: "star", x: Math.floor(r2() * 1700), y: Math.floor(-1400 + r2() * 1300), width: 2, height: 2 }));
+      stands.append(sv("rect", { class: "roof", x: 0, y: -84, width: 1700, height: 10 }));
+      stands.append(sv("rect", { x: 0, y: -74, width: 1700, height: 74 + STANDS, fill: "url(#f-sky)" }));
+      stands.append(sv("rect", { class: "facade", x: 0, y: 2, width: 1700, height: 18 }));
+      for (let x = 10, k = 0; x < 1700; x += 34, k++) stands.append(sv("rect", { class: k % 2 ? "flamp red" : "flamp", x, y: 9, width: 10, height: 4 }));
+      crowd = sv("g", { class: "crowd" });
+      const groups = [0, 1, 2, 3].map(i => { const gg = sv("g", { class: `cr cr${i}` }); crowd.append(gg); return gg; });
+      let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+      for (const [row, y] of [[0, -66], [1, -48], [2, -30], [3, 28], [4, 43], [5, 58], [6, 73], [7, 88]]) for (let x = 3 + (row % 2) * 4; x < 1700; x += 9) {
+        const gi = Math.floor(rnd() * 4), c = Math.floor(rnd() * 7);
+        groups[gi].append(sv("rect", { class: `fan c${c}`, x, y, width: 6, height: 5 }), sv("rect", { class: `shirt c${c}`, x: x - 1, y: y + 5, width: 8, height: 5 }));
+      }
+      stands.append(crowd);
+      for (let k = 0; k < 2; k++) {
+        const t = sv("g", { class: "tower" });
+        t.append(sv("polygon", { class: "cone", points: "-30,22 30,22 160,124 -160,124" }), sv("rect", { class: "pole", x: -2, y: 18, width: 4, height: 90 }), sv("rect", { class: "rig", x: -26, y: 2, width: 52, height: 20 }));
+        for (let r = 0; r < 2; r++) for (let c = 0; c < 6; c++) t.append(sv("rect", { class: "lamp", x: -24 + c * 8, y: 4 + r * 9, width: 6, height: 6 }));
+        stands.append(t); towers.push(t);
+      }
+      stands.append(sv("rect", { class: "wall", x: 0, y: STANDS - 20, width: 1700, height: 20 }), sv("rect", { class: "wall-edge", x: 0, y: STANDS - 2, width: 1700, height: 2 }));
+      ribbon = sv("text", { class: "ribbon", x: 480, y: STANDS - 6 }, ribbonDefault);
+      stands.append(ribbon);
+      backCam = sv("g"); backCam.append(stands); back.append(backCam);
+      cam.append(world);
+      conf = sv("g");
+      big = sv("g", { class: "big" });
+      for (const cls of ["b1", "b2", "b0"]) { const t = sv("text", { class: cls, x: 480, y: CY }); bigTxt.push(t); big.append(t); }
+      big.style.display = "none";
+      svg.append(cam, conf, big);
+      box.prepend(back, svg);
+      new ResizeObserver(resize).observe(box);
+      resize();
+    }
+    function resize() {
+      const r = box.getBoundingClientRect();
+      if (!r.width || !r.height) return;
+      vw = Math.round(clamp(FH * r.width / r.height, 520, 1700));
+      vh = Math.max(FH, vw * r.height / r.width);
+      for (const el of [back, svg]) el.setAttribute("viewBox", `0 ${(FH - vh).toFixed(1)} ${vw} ${vh.toFixed(1)}`);
+      towers[0].setAttribute("transform", `translate(${Math.round(vw * 0.12)} 0)`);
+      towers[1].setAttribute("transform", `translate(${Math.round(vw * 0.88)} 0)`);
+      ribbon.setAttribute("x", vw / 2);
+      for (const t of bigTxt) t.setAttribute("x", vw / 2 + (t.classList.contains("b1") ? -4 : t.classList.contains("b2") ? 4 : 0));
+    }
+    // only touch the DOM when a value really changes
+    const memo = new WeakMap();
+    function setT(el, t) { if (memo.get(el) !== t) { memo.set(el, t); el.setAttribute("transform", t); } }
+    const cls = {};
+    function setClass(c, on) { if (cls[c] !== on) { cls[c] = on; box.classList.toggle(c, on); } }
+    function say(text, ms) { ribbon.textContent = text; ribbonUntil = performance.now() + ms; }
+    function banner(text, ms) { for (const t of bigTxt) t.textContent = text; big.style.display = ""; bigUntil = performance.now() + ms; }
+    function pop(text, x, y, cls, ms = 1600) {
+      const t = sv("text", { class: `pop ${cls}`, x, y }, text);
+      t.dataset.t0 = performance.now(); t.dataset.ms = ms; t.dataset.y0 = y;
+      pops.append(t);
+    }
+    function confetti() {
+      if (reduced()) return;
+      for (let k = 0; k < 70; k++) {
+        const r = sv("rect", { class: `cf c${k % 5}`, width: 4, height: 4 });
+        conf.append(r);
+        pieces.push({ r, x: Math.random() * vw, y: FH - vh - 10 - Math.random() * 160, vx: (Math.random() - .5) * 40, vy: 60 + Math.random() * 90 });
+      }
+    }
+
+    // formation for a play whose line of scrimmage is L yards from our goal
+    function newPlay(p, now) {
+      const d = driveOf(run.rows, run.idx);
+      const L = d.los;
+      const elapsed = run.secs ? run.secs * 1000 - remainingMs() : 0;
+      play = { L, Lx: X(L), t0: now - (SETTLED.has(p.status) ? 1e6 : Math.min(elapsed, 1e6)), anim: null, wr: run.idx % 2, covered: 0 };
+      camT = play.Lx - vw * 0.34;
+      if (!camX) camX = camT;
+      const newDrive = run.idx > 0 && L === 25 && run.rows[run.idx - 1]?.points > 0;
+      hud.textContent = `Play ${run.idx + 1}/7 · Ball on ${spotName(L)} · TD ${d.tds} · Sacks ${d.sacks}`;
+      if (SETTLED.has(p.status)) settledPose(p, now, false);
+      else if (elapsed < 1200) say(newDrive ? "NEW DRIVE" : "HUT! HUT!", 1400);
+    }
+    function settledPose(p, now, live) {
+      const pts = p.status === "accept" ? (p.score?.points ?? p.row?.points ?? 0) : 0;
+      const o = playResult(play.L, pts);
+      play.result = o;
+      const r0 = run.secs ? Math.pow(clamp(1 - remainingMs() / (run.secs * 1000), 0, 1), 1.6) : 0.15;
+      play.anim = { kind: o.sack ? "sack" : "throw", t0: live && !reduced() ? now : now - 1e6, o, r0, from: live ? { x: S.qb.x, y: S.qb.y } : { x: play.Lx - 70, y: CY } };
+      if (!live) return;
+      if (o.sack) { say("SACKED", 2200); shakeUntil = now + 350; }
+      else if (o.td) { /* announced on the catch */ }
+      else say(`COMPLETE +${o.gain}`, 2200);
+    }
+    function onChange(prev, p, now) {
+      if (p.status === "accept" && !play.anim) return settledPose(p, now, prev === "checking" || prev === "confirm");
+      if ((p.status === "timeout" || p.status === "out") && !play.anim) return settledPose(p, now, true);
+      if (p.status === "checking") { say("READING THE FIELD", 15000); return; }
+      if (p.status === "confirm") { say("KEEP THE CATCH?", 6000); return; }
+      if (p.tried.length > last.tries) {
+        const w = S.wr[play.wr];
+        if (p.status === "pending") { pop("UNDER REVIEW", w.x, w.y - 22, "info", 1800); say("UNDER REVIEW", 1800); }
+        else { pop("COVERED", w.x, w.y - 22, "bad", 1400); say("COVERED, LOOK AGAIN", 1600); play.covered = now; }
+        return;
+      }
+      if (p.status === "idle" || p.status === "reject" || p.status === "pending") ribbonUntil = 0;
+    }
+
+    function pose(now, dt) {
+      const p = run.p, Lx = play.Lx;
+      const since = now - play.t0;
+      const live = !play.anim;
+      const rem = run.secs ? remainingMs() : 0;
+      const u = run.secs ? clamp(1 - rem / (run.secs * 1000), 0, 1) : 0.15 + 0.03 * Math.sin(now / 700);
+      const still = reduced();
+      const rush = still ? 0.1 : live ? Math.pow(u, 1.6) : play.anim.r0 + (1 - play.anim.r0) * ease((now - play.anim.t0) / 900);
+      const hike = still ? 1 : ease(since / 650);
+      const qbX = Lx - 22 * K - 48 * K * hike;
+      const jig = (k) => still ? 0 : Math.sin(now / 90 + k * 1.7) * 1.5;
+      // the rush closes on the passer as the clock runs down
+      const dlStart = Lx + 16 * K, dlEnd = qbX + 20 * K;
+      const route = still ? 1 : ease(since / 4200);
+      const wrX = Lx - 12 * K + route * X(11) + (route >= 1 && !still ? Math.sin(now / 400) * 4 : 0);
+      const wrY = [FY0 + 62, FY1 - 50];
+      let anim = play.anim, a = anim ? Math.max(0, now - anim.t0) : 0;
+      // pass rush
+      S.dl.forEach((s, k) => {
+        const y0 = CY - 27 * K + k * 18 * K;
+        let x = dlStart + (dlEnd - dlStart) * rush * 0.95, y = y0 + (CY - y0) * rush * 0.45;
+        if (anim?.kind === "sack") { const s2 = ease(a / 450); x = x + (anim.from.x + 10 * K - x) * s2; y = y + (anim.from.y + (k - 1.5) * 7 * K - y) * s2; }
+        put(s, x + (live ? jig(k) : 0), y);
+      });
+      S.ol.forEach((s, k) => {
+        const y0 = CY - 36 * K + k * 18 * K;
+        const push = (Lx - 14 * K) + ((qbX + 28 * K) - (Lx - 14 * K)) * rush * 0.85;
+        put(s, Math.min(push, (S.dl[Math.min(3, Math.max(0, k - 1))]?.x ?? push + 20 * K) - 13 * K) + (live ? jig(k + 4) : 0), y0 + (CY - y0) * rush * 0.3);
+      });
+      S.lb.forEach((s, k) => put(s, Lx + 80 * K + 20 * K * (still ? 1 : ease(since / 2000)), CY - 40 * K + k * 80 * K));
+      // receivers run their routes; the defenders shadow them
+      S.wr.forEach((s, k) => {
+        let x = wrX, y = wrY[k];
+        if (anim?.kind === "throw" && k === play.wr) {
+          const tx = X(Math.min(play.L + anim.o.gain, 100) + (anim.o.td ? 4 : 0));
+          const s2 = ease(a / 1000);
+          x = anim.wx0 ?? (anim.wx0 = wrX); x = x + (tx - x) * s2;
+          y = y + (CY + (k ? 30 : -30) - y) * s2 * 0.6;
+        }
+        put(s, x, y);
+      });
+      S.db.forEach((s, k) => {
+        const w = S.wr[k];
+        const lag = anim?.kind === "throw" && k === play.wr ? (22 + 10 * ease(a / 1000)) * K : 14 * K;
+        const cov = play.covered && k === play.wr && now - play.covered < 700 ? -10 * K : 0;
+        put(s, w.x + lag + cov, w.y + (k ? -12 : 12));
+      });
+      // the passer, and the ball
+      if (anim?.kind === "sack") {
+        const down = a > 420;
+        put(S.qb, anim.from.x, anim.from.y, down ? 90 : 0);
+        putBall(anim.from.x + 8 * K, anim.from.y + 6 * K, 0);
+        if (down && !anim.popped) { anim.popped = 1; pop(`SACK -${-anim.o.gain}`, anim.from.x, anim.from.y - 30, "bad", 99999); }
+      } else if (anim?.kind === "throw") {
+        put(S.qb, anim.from.x, anim.from.y);
+        const w = S.wr[play.wr];
+        const s2 = Math.min(1, a / 1000);
+        const bx0 = anim.from.x + 8 * K, by0 = anim.from.y - 4 * K;
+        const bx = bx0 + (w.x - bx0) * s2, by = by0 + (w.y - by0) * s2;
+        const z = s2 < 1 ? Math.sin(Math.PI * s2) * (36 + anim.o.gain * 1.4) : 0;
+        putBall(bx + (s2 >= 1 ? 8 * K : 0), by - (s2 >= 1 ? 4 * K : 0), z);
+        camT = Math.max(camT, bx - vw * 0.5);
+        if (s2 >= 1 && !anim.caught) {
+          anim.caught = 1;
+          pop(anim.o.td ? "TOUCHDOWN" : `+${anim.o.gain} YDS`, w.x, w.y - 26, "good", 99999);
+          if (anim.o.td) { banner("TOUCHDOWN!", 2600); say("TOUCHDOWN", 4000); frenzyUntil = now + 3500; confetti(); }
+        }
+      } else {
+        const x = qbX + (p.status === "checking" ? Math.sin(now / 70) * 1.5 : 0);
+        put(S.qb, x, CY);
+        const pump = p.status === "checking" ? -3 * Math.abs(Math.sin(now / 120)) : 0;
+        if (since < 260 && !reduced()) putBall(Lx - 14 * K + (x + 8 * K - (Lx - 14 * K)) * ease(since / 260), CY, 8 * Math.sin(Math.PI * since / 260));
+        else putBall(x + 8 * K, CY - 4, -pump);
+      }
+      if (losLine.dataset.x !== String(Lx)) { losLine.dataset.x = String(Lx); losLine.setAttribute("x", Lx - 1.5); }
+      setClass("low", live && !!run.secs && rem <= 5000);
+      setClass("frenzy", now < frenzyUntil);
+      // camera follows the ball, never past either end zone
+      camT = clamp(camT, X(-10), X(110) - vw);
+      camX += (camT - camX) * Math.min(1, dt / 220);
+      if (reduced()) camX = camT;
+      const sh = now < shakeUntil && !reduced() ? Math.sin(now / 18) * 3 : 0;
+      setT(world, `translate(${(-camX).toFixed(1)} 0)`);
+      const shT = `translate(${sh.toFixed(1)} 0)`;
+      setT(cam, shT); setT(backCam, shT);
+    }
+    function overlays(now, dt) {
+      if (ribbonUntil && now > ribbonUntil) { ribbonUntil = 0; ribbon.textContent = ribbonDefault; }
+      if (bigUntil && now > bigUntil) { bigUntil = 0; big.style.display = "none"; }
+      for (const t of [...pops.children]) {
+        const e = (now - Number(t.dataset.t0)) / Number(t.dataset.ms);
+        if (e >= 1) { t.remove(); continue; }
+        const rise = Math.min(1, (now - Number(t.dataset.t0)) / 500);
+        t.setAttribute("y", (Number(t.dataset.y0) - 14 * rise).toFixed(1));
+      }
+      if (pieces.length) {
+        const s = dt / 1000;
+        pieces = pieces.filter(q => { q.x += q.vx * s; q.y += q.vy * s; if (q.y > FH + 10) { q.r.remove(); return false; } q.r.setAttribute("x", q.x.toFixed(1)); q.r.setAttribute("y", q.y.toFixed(1)); return true; });
+      }
+    }
+    function frame(now) {
+      raf = 0;
+      if (!run || !run.p || view !== "play") return;
+      const dt = lastT ? Math.min(100, now - lastT) : 16; lastT = now;
+      const p = run.p;
+      if (p !== last.p) { pops.replaceChildren(); newPlay(p, now); }
+      else if (p.status !== last.status || p.tried.length !== last.tries) onChange(last.status, p, now);
+      last = { p, status: p.status, tries: p.tried.length };
+      pose(now, dt);
+      overlays(now, dt);
+      raf = requestAnimationFrame(frame);
+    }
+    function ensure() {
+      if (!box) build();
+      if (!raf) { lastT = 0; raf = requestAnimationFrame(frame); }
+    }
+    return { ensure };
+  })();
+
+
+  // ---------- 3D field: low-poly Three.js, broadcast camera behind the offense ----------
+  // Units are yards. x runs downfield from our goal line (0) to theirs (100); z runs sideline to sideline.
+  function makeField3D(T, onFail) {
+    const box = $("p-field");
+    const canvas = document.createElement("canvas");
+    canvas.className = "f3-canvas";
+    canvas.setAttribute("aria-hidden", "true");
+    let renderer;
+    const DPR = window.devicePixelRatio || 1;
+    try { renderer = new T.WebGLRenderer({ canvas, antialias: DPR < 2, powerPreference: "high-performance" }); }
+    catch { return null; }
+    renderer.setPixelRatio(Math.min(DPR, 1.75));
+    renderer.outputColorSpace = T.SRGBColorSpace;
+    canvas.addEventListener("webglcontextlost", (e) => { e.preventDefault(); dead = true; box.append($("p-hud")); canvas.remove(); overlay.remove(); onFail(); });
+    let dead = false;
+
+    const scene = new T.Scene();
+    const SKY = 0x060b1a;
+    scene.background = new T.Color(SKY);
+    scene.fog = new T.Fog(SKY, 90, 230);
+    const camera = new T.PerspectiveCamera(40, 1, 0.5, 500);
+    scene.add(new T.HemisphereLight(0xe4ecff, 0x20402a, 1.15));
+    const key = new T.DirectionalLight(0xffffff, 1.7); key.position.set(-40, 70, 30); scene.add(key);
+    const rim = new T.DirectionalLight(0x9db7ff, 0.5); rim.position.set(60, 40, -50); scene.add(rim);
+
+    const W = 53.3, HW = W / 2;
+    const lambert = (color, extra = {}) => new T.MeshLambertMaterial({ color, ...extra });
+    const flat = (color, extra = {}) => new T.MeshBasicMaterial({ color, ...extra });
+    function textTexture(text, w, h, { font = "bold 160px Arial, Helvetica, sans-serif", color = "#fff", bg = null, stroke = null } = {}) {
+      const c = document.createElement("canvas"); c.width = w; c.height = h;
+      const g = c.getContext("2d");
+      if (bg) { g.fillStyle = bg; g.fillRect(0, 0, w, h); }
+      g.font = font; g.textAlign = "center"; g.textBaseline = "middle";
+      if (stroke) { g.lineWidth = Math.round(h * 0.06); g.strokeStyle = stroke; g.strokeText(text, w / 2, h / 2 + h * 0.04); }
+      g.fillStyle = color; g.fillText(text, w / 2, h / 2 + h * 0.04);
+      const t = new T.CanvasTexture(c); t.colorSpace = T.SRGBColorSpace; t.anisotropy = 4;
+      return t;
+    }
+    function flatPlane(w, d, material, x, y, z) {
+      const g = new T.PlaneGeometry(w, d); g.rotateX(-Math.PI / 2);
+      const m = new T.Mesh(g, material); m.position.set(x, y, z); scene.add(m); return m;
+    }
+    // Many quads in one mesh: field lines and hashes cost one draw call
+    function quadBatch(quads, material, y) {
+      const pos = new Float32Array(quads.length * 18);
+      quads.forEach(([x0, z0, x1, z1], i) => {
+        pos.set([x0, y, z0, x0, y, z1, x1, y, z0, x1, y, z0, x0, y, z1, x1, y, z1], i * 18);
+      });
+      const g = new T.BufferGeometry(); g.setAttribute("position", new T.BufferAttribute(pos, 3));
+      const m = new T.Mesh(g, material); scene.add(m); return m;
+    }
+
+    // ----- field -----
+    flatPlane(190, 130, lambert(0x163b22), 50, -0.03, 0);
+    for (let i = 0; i < 20; i++) flatPlane(5, W, lambert(i % 2 ? 0x2c7340 : 0x2f7a44), i * 5 + 2.5, 0, 0);
+    const ez = lambert(0x152a5c);
+    flatPlane(10, W, ez, -5, 0, 0); flatPlane(10, W, ez, 105, 0, 0);
+    const ezText = textTexture("LONGTAIL", 1024, 200, { font: "bold 150px Arial, Helvetica, sans-serif", color: "#f2f5f8", stroke: "#c8263a" });
+    for (const [x, rot] of [[-5, Math.PI / 2], [105, -Math.PI / 2]]) {
+      const g = new T.PlaneGeometry(36, 7); g.rotateX(-Math.PI / 2); g.rotateY(rot);
+      const m = new T.Mesh(g, flat(0xffffff, { map: ezText, transparent: true })); m.position.set(x, 0.02, 0); scene.add(m);
+    }
+    const lines = [];
+    for (let yd = 0; yd <= 100; yd += 5) { const w = yd % 50 === 0 ? 0.2 : 0.12; lines.push([yd - w, -HW, yd + w, HW]); }
+    lines.push([-10, -HW - 0.35, 110, -HW], [-10, HW, 110, HW + 0.35], [-10.35, -HW, -10, HW], [110, -HW, 110.35, HW]);
+    for (let yd = 1; yd < 100; yd++) if (yd % 5) for (const z of [-HW + 0.3, -3.1, 3.1, HW - 0.3]) lines.push([yd - 0.05, z - 0.35, yd + 0.05, z + 0.35]);
+    quadBatch(lines, flat(0xf1f6f1), 0.015);
+    const numTex = {};
+    for (let yd = 10; yd <= 90; yd += 10) {
+      const label = String(yd <= 50 ? yd : 100 - yd);
+      numTex[label] ??= textTexture(label, 256, 160, { font: "bold 140px Arial, Helvetica, sans-serif", color: "#f1f6f1" });
+      for (const side of [-1, 1]) {
+        const g = new T.PlaneGeometry(3.6, 2.2); g.rotateX(-Math.PI / 2); g.rotateY(side > 0 ? Math.PI : 0);
+        const m = new T.Mesh(g, flat(0xffffff, { map: numTex[label], transparent: true }));
+        m.position.set(yd, 0.02, side * (HW - 11)); scene.add(m);
+      }
+    }
+    const los = flatPlane(0.25, W, flat(0x3aa0ff, { transparent: true, opacity: 0.9 }), 25, 0.03, 0);
+    // goal posts
+    const yellow = lambert(0xf5d021);
+    for (const [x, dir] of [[-10, -1], [110, 1]]) {
+      const post = new T.Mesh(new T.CylinderGeometry(0.12, 0.12, 3.4, 8), yellow); post.position.set(x + dir * 1.6, 1.7, 0); scene.add(post);
+      const arm = new T.Mesh(new T.BoxGeometry(1.6, 0.16, 0.16), yellow); arm.position.set(x + dir * 0.8, 3.33, 0); scene.add(arm);
+      const bar = new T.Mesh(new T.BoxGeometry(0.16, 0.16, 6.2), yellow); bar.position.set(x, 3.33, 0); scene.add(bar);
+      for (const z of [-3.1, 3.1]) { const up = new T.Mesh(new T.CylinderGeometry(0.07, 0.07, 10, 6), yellow); up.position.set(x, 8.3, z); scene.add(up); }
+    }
+
+    // ----- stadium: wall, tiered stands, crowd in navy, red, white and silver -----
+    const navy = 0x0d1c3d;
+    for (const z of [-1, 1]) {
+      const wall = new T.Mesh(new T.BoxGeometry(150, 1.3, 0.4), lambert(navy)); wall.position.set(50, 0.65, z * (HW + 9)); scene.add(wall);
+      const trim = new T.Mesh(new T.BoxGeometry(150, 0.12, 0.42), flat(0xd32f3f)); trim.position.set(50, 1.33, z * (HW + 9)); scene.add(trim);
+    }
+    for (const x of [-25, 125]) {
+      const wall = new T.Mesh(new T.BoxGeometry(0.4, 1.3, W + 18.4), lambert(navy)); wall.position.set(x, 0.65, 0); scene.add(wall);
+      const trim = new T.Mesh(new T.BoxGeometry(0.42, 0.12, W + 18.4), flat(0xd32f3f)); trim.position.set(x, 1.33, 0); scene.add(trim);
+    }
+    const ROWS = 16, RISE = 0.62, RUN = 0.95;
+    const tier = lambert(0x1a2438);
+    function standSlab(len, cx, cz, rotY) {
+      const g = new T.BoxGeometry(len, 0.3, ROWS * RUN + 2);
+      const m = new T.Mesh(g, tier);
+      const mid = ROWS * RUN / 2;
+      m.position.set(cx, 1.3 + ROWS * RISE / 2, cz); m.rotation.y = rotY;
+      m.rotateX(Math.atan(RISE / RUN)); scene.add(m);
+      return mid;
+    }
+    standSlab(150, 50, -(HW + 9.5 + ROWS * RUN / 2), 0);
+    standSlab(150, 50, HW + 9.5 + ROWS * RUN / 2, Math.PI);
+    standSlab(W + 18, -25.5 - ROWS * RUN / 2, 0, Math.PI / 2);
+    standSlab(W + 18, 125.5 + ROWS * RUN / 2, 0, -Math.PI / 2);
+    const seats = [];
+    for (let r = 0; r < ROWS; r++) {
+      const y = 1.6 + r * RISE, d = 9.9 + r * RUN;
+      for (let x = -22; x <= 122; x += 0.78) { seats.push([x, y, -(HW + d)], [x, y, HW + d]); }
+      for (let z = -HW - 7; z <= HW + 7; z += 0.78) { seats.push([-25.9 - r * RUN, y, z], [125.9 + r * RUN, y, z]); }
+    }
+    const fanGeo = new T.BoxGeometry(0.42, 0.7, 0.42); fanGeo.translate(0, 0.35, 0);
+    const crowdMat = lambert(0xffffff);
+    const crowdU = { uTime: { value: 0 }, uAmp: { value: 0.05 } };
+    crowdMat.onBeforeCompile = (sh) => {
+      sh.uniforms.uTime = crowdU.uTime; sh.uniforms.uAmp = crowdU.uAmp;
+      sh.vertexShader = "uniform float uTime;\nuniform float uAmp;\n" + sh.vertexShader.replace("#include <begin_vertex>",
+        "#include <begin_vertex>\n  float ph = instanceMatrix[3].x * 1.7 + instanceMatrix[3].z * 2.3;\n  transformed.y += uAmp * abs(sin(uTime * 6.0 + ph));");
+    };
+    const crowd = new T.InstancedMesh(fanGeo, crowdMat, seats.length);
+    const palette = [0x23458a, 0xd32f3f, 0xf2f5f8, 0xaeb7c0, 0x17305f, 0x9b2232, 0x4e5d70];
+    const mtx = new T.Matrix4(), col = new T.Color();
+    let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+    seats.forEach(([x, y, z], i) => {
+      mtx.makeTranslation(x + (rnd() - 0.5) * 0.2, y, z); crowd.setMatrixAt(i, mtx);
+      crowd.setColorAt(i, col.setHex(rnd() < 0.08 ? 0x2a3346 : palette[Math.floor(rnd() * palette.length)]));
+    });
+    scene.add(crowd);
+    // light towers at the corners
+    const steel = lambert(0x5b6672), lamp = flat(0xfffbe6);
+    for (const [x, z] of [[-30, -HW - 30], [130, -HW - 30], [-30, HW + 30], [130, HW + 30]]) {
+      const pole = new T.Mesh(new T.CylinderGeometry(0.35, 0.5, 30, 8), steel); pole.position.set(x, 15, z); scene.add(pole);
+      const bank = new T.Mesh(new T.BoxGeometry(6, 3, 0.5), lamp); bank.position.set(x, 30.5, z); bank.lookAt(50, 0, 0); scene.add(bank);
+    }
+
+    // ----- players: low-poly, one merged mesh per body part -----
+    const SKIN = [0x5c3a25, 0x8d5a3b, 0xc68a5e, 0xe9c19b];
+    const HOME = { jersey: 0xf3f5f7, trim: 0x1f3f8f, pants: 0x1f3f8f, socks: 0x1f3f8f, helmet: 0x1a3170, mask: 0xd9dde2, num: "#1f3f8f", numStroke: null };
+    const AWAY = { jersey: 0x1e4d2b, trim: 0xf2f5f8, pants: 0x141414, socks: 0x141414, helmet: 0x1a4426, mask: 0xf2f5f8, num: "#f2f5f8", numStroke: null };
+    const CLEAT = 0x111111;
+    function merged(parts) {
+      // parts: [geometry, colorHex, x, y, z]; returns one non-indexed geometry with vertex colors
+      const out = []; const cols = [];
+      for (const [g0, hex, x, y, z] of parts) {
+        const g = g0.index ? g0.toNonIndexed() : g0.clone();
+        g.translate(x, y, z);
+        const p = g.attributes.position.array; out.push(p);
+        const c = new T.Color(hex);
+        for (let i = 0; i < p.length / 3; i++) cols.push(c.r, c.g, c.b);
+      }
+      const n = out.reduce((a, p) => a + p.length, 0); const pos = new Float32Array(n); let o = 0;
+      for (const p of out) { pos.set(p, o); o += p.length; }
+      const g = new T.BufferGeometry();
+      g.setAttribute("position", new T.BufferAttribute(pos, 3));
+      g.setAttribute("color", new T.BufferAttribute(new Float32Array(cols), 3));
+      g.computeVertexNormals();
+      return g;
+    }
+    const B = (w, h, d) => new T.BoxGeometry(d, h, w); // width across (z), height, depth along x
+    function kit(t) {
+      return {
+        // hips at the origin; the torso, pads and helmet sit above it
+        body: merged([
+          [B(0.42, 0.22, 0.27), t.pants, 0, 0.08, 0],
+          [B(0.47, 0.5, 0.28), t.jersey, 0, 0.42, 0],
+          [B(0.47, 0.06, 0.285), t.trim, 0, 0.2, 0],
+          [B(0.66, 0.15, 0.4), t.jersey, 0, 0.7, 0],
+          [B(0.2, 0.1, 0.18), t.jersey, 0, 0.8, 0],
+          [new T.SphereGeometry(0.17, 10, 8), t.helmet, 0, 0.94, 0],
+          [B(0.2, 0.12, 0.05), t.mask, 0.15, 0.89, 0],
+          [B(0.04, 0.32, 0.36), t.trim, 0, 1.0, 0],
+        ]),
+        leg: merged([
+          [B(0.16, 0.48, 0.18), t.pants, 0, -0.26, 0],
+          [B(0.13, 0.42, 0.14), t.socks, 0, -0.68, 0],
+          [B(0.14, 0.08, 0.3), CLEAT, 0.05, -0.92, 0],
+        ]),
+        arms: SKIN.map(s => merged([
+          [B(0.13, 0.3, 0.14), t.jersey, 0, -0.14, 0],
+          [B(0.11, 0.3, 0.11), s, 0, -0.43, 0],
+          [B(0.12, 0.09, 0.12), 0x1b1b1b, 0, -0.6, 0],
+        ])),
+      };
+    }
+    const KIT = { home: kit(HOME), away: kit(AWAY) };
+    const skinMat = new T.MeshLambertMaterial({ vertexColors: true, flatShading: true });
+    const shadowMat = flat(0x000000, { transparent: true, opacity: 0.32, depthWrite: false });
+    const shadowGeo = new T.CircleGeometry(0.45, 16); shadowGeo.rotateX(-Math.PI / 2);
+    const numCache = {};
+    function numberPlate(n, t) {
+      const k = `${n}|${t.num}`;
+      numCache[k] ??= flat(0xffffff, { map: textTexture(String(n), 128, 128, { font: "bold 104px Arial, Helvetica, sans-serif", color: t.num }), transparent: true });
+      return new T.Mesh(new T.PlaneGeometry(0.34, 0.34), numCache[k]);
+    }
+    function makePlayer(side, number, s) {
+      const t = side === "home" ? HOME : AWAY, k = KIT[side];
+      const root = new T.Group();
+      const shadow = new T.Mesh(shadowGeo, shadowMat); shadow.position.y = 0.02; root.add(shadow);
+      const hips = new T.Group(); hips.position.y = 0.95; root.add(hips);
+      const legL = new T.Mesh(k.leg, skinMat), legR = new T.Mesh(k.leg, skinMat);
+      legL.position.z = -0.11; legR.position.z = 0.11; hips.add(legL, legR);
+      const torso = new T.Group(); hips.add(torso);
+      torso.add(new T.Mesh(k.body, skinMat));
+      const armL = new T.Mesh(k.arms[s % 4], skinMat), armR = new T.Mesh(k.arms[s % 4], skinMat);
+      armL.position.set(0, 0.7, -0.36); armR.position.set(0, 0.7, 0.36); torso.add(armL, armR);
+      const hand = new T.Object3D(); hand.position.set(0.05, -0.6, 0); armR.add(hand);
+      // offense shows its back to the camera, defense its front: the plate goes on the camera side
+      const plate = numberPlate(number, t);
+      plate.position.set(side === "home" ? -0.145 : 0.145, 0.44, 0); plate.rotation.y = side === "home" ? -Math.PI / 2 : Math.PI / 2;
+      torso.add(plate);
+      root.rotation.y = side === "home" ? 0 : Math.PI;
+      scene.add(root);
+      return { root, hips, torso, legL, legR, armL, armR, hand, x: 0, z: 0, px: 0, pz: 0, phase: Math.random() * 6, face: side === "home" ? 0 : Math.PI };
+    }
+    // offense: C, LG, RG, LT, RT, TE, QB, RB, WR (left), WR (right), slot
+    const O_NUM = [60, 64, 67, 72, 77, 87, 12, 28, 81, 11, 15];
+    const D_NUM = [91, 95, 97, 99, 54, 52, 50, 24, 21, 31, 37];
+    const off = O_NUM.map((n, i) => makePlayer("home", n, i));
+    const def = D_NUM.map((n, i) => makePlayer("away", n, i + 3));
+    const ballGeo = new T.SphereGeometry(0.15, 10, 8); ballGeo.scale(1.25, 0.8, 0.8);
+    const ball = new T.Mesh(ballGeo, lambert(0x7a3e1a)); scene.add(ball);
+    const lace = new T.Mesh(new T.BoxGeometry(0.14, 0.02, 0.02), flat(0xffffff)); lace.position.y = 0.12; ball.add(lace);
+    const ballShadow = new T.Mesh(new T.CircleGeometry(0.16, 12), shadowMat); ballShadow.rotation.x = -Math.PI / 2; scene.add(ballShadow);
+
+    // broadcast rings under key players
+    function ring(color) {
+      const g = new T.RingGeometry(0.55, 0.78, 40); g.rotateX(-Math.PI / 2);
+      const m = new T.Mesh(g, flat(color, { transparent: true, opacity: 0.9, depthWrite: false, blending: T.AdditiveBlending }));
+      const fill = new T.Mesh(new T.CircleGeometry(0.55, 32).rotateX(-Math.PI / 2), flat(color, { transparent: true, opacity: 0.22, depthWrite: false }));
+      const g2 = new T.Group(); g2.add(m, fill); g2.position.y = 0.035; scene.add(g2); return g2;
+    }
+    const qbRing = ring(0xf2f5f8), wrRing = ring(0x3aa0ff);
+    const rushRings = [0, 1, 2, 3].map(() => ring(0xff3b3b));
+
+    // confetti in red, white and blue
+    const CONF = 500;
+    const confPos = new Float32Array(CONF * 3), confVel = new Float32Array(CONF * 3), confCol = new Float32Array(CONF * 3);
+    const cc = [new T.Color(0xd32f3f), new T.Color(0xf2f5f8), new T.Color(0x2c55b0)];
+    for (let i = 0; i < CONF; i++) { const c = cc[i % 3]; confCol.set([c.r, c.g, c.b], i * 3); }
+    const confGeo = new T.BufferGeometry();
+    confGeo.setAttribute("position", new T.BufferAttribute(confPos, 3));
+    confGeo.setAttribute("color", new T.BufferAttribute(confCol, 3));
+    const confetti = new T.Points(confGeo, new T.PointsMaterial({ size: 0.28, vertexColors: true }));
+    confetti.visible = false; scene.add(confetti);
+    let confUntil = 0;
+    function burst(x, z) {
+      if (reduced()) return;
+      for (let i = 0; i < CONF; i++) {
+        confPos.set([x + (Math.random() - 0.5) * 16, 14 + Math.random() * 10, z + (Math.random() - 0.5) * 16], i * 3);
+        confVel.set([(Math.random() - 0.5) * 2, -2 - Math.random() * 3, (Math.random() - 0.5) * 2], i * 3);
+      }
+      confGeo.attributes.position.needsUpdate = true; confetti.visible = true; confUntil = performance.now() + 6000;
+    }
+
+    // ----- HTML overlay: score bar, callouts, name tags, banner -----
+    const overlay = document.createElement("div"); overlay.className = "f3-overlay"; overlay.setAttribute("aria-hidden", "true");
+    const bug = document.createElement("div"); bug.className = "f3-bug";
+    const home = document.createElement("span"); home.className = "f3-team home"; home.textContent = "HOME";
+    const away = document.createElement("span"); away.className = "f3-team away"; away.textContent = "AWAY";
+    const hud = $("p-hud");
+    const say = document.createElement("div"); say.className = "f3-say";
+    bug.append(home, hud, away);
+    const popsBox = document.createElement("div"); popsBox.className = "f3-pops";
+    const big = document.createElement("div"); big.className = "big"; big.hidden = true;
+    const tagQB = document.createElement("div"); tagQB.className = "f3-tag"; tagQB.textContent = "QB 12";
+    const tagWR = document.createElement("div"); tagWR.className = "f3-tag wr";
+    overlay.append(popsBox, tagQB, tagWR, big, say, bug);
+    box.prepend(canvas); box.append(overlay);
+    box.classList.add("f3"); box.dataset.mode = "3d";
+
+    const v3 = new T.Vector3();
+    function toScreen(x, y, z) {
+      v3.set(x, y, z).project(camera);
+      return { x: (v3.x * 0.5 + 0.5) * cw, y: (-v3.y * 0.5 + 0.5) * ch, ok: v3.z < 1 };
+    }
+    const pops = [];
+    function pop(text, x, y, z, cls, ms = 1600) {
+      const el = document.createElement("div"); el.className = `pop ${cls}`; el.textContent = text; popsBox.append(el);
+      pops.push({ el, x, y, z, t0: performance.now(), ms });
+    }
+    let sayUntil = 0;
+    function announce(text, ms) { say.textContent = text; say.hidden = false; sayUntil = performance.now() + ms; }
+    function banner(text, ms) { big.textContent = text; big.hidden = false; bigUntil = performance.now() + ms; }
+    let bigUntil = 0;
+
+    let cw = 1, ch = 1;
+    const rig = { back: 16.5, h: 10.5, ahead: 8 };
+    const lerp = (a, b, s) => a + (b - a) * s;
+    function resize() {
+      const r = box.getBoundingClientRect();
+      if (!r.width || !r.height) return;
+      cw = r.width; ch = r.height;
+      renderer.setSize(cw, ch, false);
+      camera.aspect = cw / ch;
+      // keep about 34 yards of width in view across the line of scrimmage, whatever the screen shape
+      const hfov = 2 * Math.atan(17 / 24);
+      camera.fov = clamp(2 * Math.atan(Math.tan(hfov / 2) / camera.aspect) * 180 / Math.PI, 37, 72);
+      camera.updateProjectionMatrix();
+      // camera rig by screen shape: tall screens see the whole stadium, wide ones sit higher and further back
+      const t = clamp((camera.aspect - 1) / 1.6, 0, 1);
+      rig.back = lerp(16.5, 24, t); rig.h = lerp(10.5, 14, t); rig.ahead = lerp(8, 3, t);
+    }
+    new ResizeObserver(resize).observe(box); resize();
+
+    // ----- the play -----
+    const ease = (s) => s <= 0 ? 0 : s >= 1 ? 1 : s * s * (3 - 2 * s);
+    let play = null, last = { p: null, status: null, tries: 0 }, raf = 0, lastT = 0, shakeUntil = 0, frenzyUntil = 0, camReady = false;
+    const camPos = new T.Vector3(10, 10, 0), camLook = new T.Vector3(30, 0, 0), wantPos = new T.Vector3(), wantLook = new T.Vector3();
+
+    function formation(L) {
+      const o = [[-0.7, 0], [-0.8, -1.25], [-0.8, 1.25], [-0.9, -2.5], [-0.9, 2.5], [-0.9, 3.8], [-5, 0], [-5.4, -1.6], [-0.9, -18], [-1.4, 15.5], [-1.2, -9.5]];
+      const d = [[0.9, -3.3], [0.9, -1.1], [0.9, 1.1], [0.9, 3.3], [4.6, -4.2], [4.2, 0.2], [4.6, 4.6], [5.5, -17.2], [5.5, 14.8], [12.5, -8], [12.5, 8]];
+      return { o: o.map(([dx, z]) => [L + dx, z]), d: d.map(([dx, z]) => [L + dx, z]) };
+    }
+    function newPlay(p, now) {
+      const d = driveOf(run.rows, run.idx), L = d.los;
+      const elapsed = run.secs ? run.secs * 1000 - remainingMs() : 0;
+      play = { L, f: formation(L), t0: now - (SETTLED.has(p.status) ? 1e6 : Math.min(elapsed, 1e6)), anim: null, target: 8 + (run.idx % 3 === 1 ? 1 : 0), covered: 0 };
+      hud.textContent = `Play ${run.idx + 1}/7 · Ball on ${spotName(L)} · TD ${d.tds} · Sacks ${d.sacks}`;
+      tagWR.textContent = `WR ${O_NUM[play.target]}`;
+      pops.splice(0).forEach(q => q.el.remove());
+      if (!camReady || reduced()) { setCamWant(L); camPos.copy(wantPos); camLook.copy(wantLook); camReady = true; }
+      if (SETTLED.has(p.status)) settle(p, now, false);
+      else if (elapsed < 1200) announce("HUT! HUT!", 1300);
+    }
+    function settle(p, now, live) {
+      const pts = p.status === "accept" ? (p.score?.points ?? p.row?.points ?? 0) : 0;
+      const o = playResult(play.L, pts);
+      const u = run.secs ? clamp(1 - remainingMs() / (run.secs * 1000), 0, 1) : 0.15;
+      const target = o.gain >= 18 || o.td ? 8 : o.gain >= 9 ? 9 : 10;
+      play.target = target; tagWR.textContent = `WR ${O_NUM[target]}`;
+      play.anim = { kind: o.sack ? "sack" : "throw", t0: live && !reduced() ? now : now - 1e6, o, r0: Math.pow(u, 1.6), from: live ? { x: off[6].x, z: off[6].z } : { x: play.L - 7, z: 0 }, wr0: null };
+      if (!live) return;
+      if (o.sack) { announce(`SACKED, ${-o.gain} YARD LOSS`, 2400); shakeUntil = now + 450; }
+      else announce(o.td ? "TOUCHDOWN" : `COMPLETE, ${o.gain} YARD GAIN`, 2400);
+    }
+    function onChange(prev, p, now) {
+      if (p.status === "accept" && !play.anim) return settle(p, now, prev === "checking" || prev === "confirm");
+      if ((p.status === "timeout" || p.status === "out") && !play.anim) return settle(p, now, true);
+      if (p.status === "checking") return announce("READING THE FIELD", 15000);
+      if (p.status === "confirm") return announce("KEEP THE CATCH?", 6000);
+      if (p.tried.length > last.tries) {
+        const w = off[play.target];
+        if (p.status === "pending") { pop("UNDER REVIEW", w.x, 2.6, w.z, "info", 1800); announce("UNDER REVIEW", 1800); }
+        else { pop("COVERED", w.x, 2.6, w.z, "bad", 1400); announce("COVERED, LOOK AGAIN", 1600); play.covered = now; }
+        return;
+      }
+      if (["idle", "reject", "pending"].includes(p.status)) sayUntil = 1;
+    }
+    function setCamWant(L, follow) {
+      const fx = follow ? follow.x : L;
+      wantPos.set(fx - rig.back, rig.h, (follow ? follow.z : 0) * 0.25);
+      wantLook.set(fx + rig.ahead, 0, (follow ? follow.z : 0) * 0.45);
+    }
+    function place(pl, x, z, faceTo) {
+      pl.px = pl.x; pl.pz = pl.z; pl.x = x; pl.z = z;
+      pl.root.position.set(x, 0, z);
+      if (faceTo !== undefined) pl.root.rotation.y = faceTo;
+    }
+    function animate(pl, dt, stance) {
+      const sp = Math.hypot(pl.x - pl.px, pl.z - pl.pz) / Math.max(dt / 1000, 0.001);
+      const mv = reduced() ? 0 : clamp(sp / 6, 0, 1);
+      pl.phase += dt / 1000 * (4 + sp * 1.4);
+      const sw = Math.sin(pl.phase) * 0.85 * mv;
+      pl.legL.rotation.z = sw - stance * 0.35; pl.legR.rotation.z = -sw - stance * 0.35;
+      pl.armL.rotation.z = -sw * 0.9 + stance * 0.6; pl.armR.rotation.z = sw * 0.9 + stance * 0.6;
+      pl.torso.rotation.z = -0.12 * mv - stance * 0.55;
+      pl.hips.position.y = 0.95 - stance * 0.22;
+      pl.torso.rotation.x = 0;
+    }
+    function pose(now, dt) {
+      const p = run.p, L = play.L, f = play.f;
+      const since = now - play.t0, still = reduced();
+      const anim = play.anim, a = anim ? Math.max(0, now - anim.t0) : 0, live = !anim;
+      const rem = run.secs ? remainingMs() : 0;
+      const u = run.secs ? clamp(1 - rem / (run.secs * 1000), 0, 1) : 0.15;
+      const rush = still ? 0.1 : live ? Math.pow(u, 1.6) : anim.r0 + (1 - anim.r0) * ease(a / 900);
+      const snap = still ? 1 : ease((since - 350) / 500);
+      const pre = !still && since < 400;
+      // quarterback drops back
+      const qbX = still ? L - 7 : lerp(L - 5, L - 7.2, ease((since - 350) / 900));
+      // receivers run their routes, defenders cover
+      const t = still ? 99 : Math.max(0, (since - 400) / 1000);
+      const go = Math.min(t * 6.5, 22), post = Math.min(t * 6, 13), slant = Math.min(t * 5.5, 6);
+      const routes = [
+        [f.o[8][0] + go, f.o[8][1] + Math.min(t, 1) * 2],
+        [f.o[9][0] + post, f.o[9][1] - Math.max(0, post - 8) * 0.9],
+        [f.o[10][0] + slant, f.o[10][1] - Math.max(0, slant - 3) * 1.6],
+      ];
+      // the throw: the target runs under the ball to the catch point
+      let catchX = 0, catchZ = 0;
+      if (anim?.kind === "throw") {
+        const k = play.target - 8;
+        anim.wr0 ??= routes[k].slice();
+        catchX = Math.min(L + anim.o.gain, 100) + (anim.o.td ? 2.5 : 0);
+        catchZ = clamp(anim.wr0[1] * 0.8, -HW + 3, HW - 3);
+        const fl = flight(anim);
+        const s = ease(Math.min(1, a / fl));
+        routes[k] = [lerp(anim.wr0[0], catchX, s), lerp(anim.wr0[1], catchZ, s)];
+        if (a > fl) routes[k][0] += Math.min((a - fl) / 1000, 1.2) * 2;
+      }
+      // offensive line and backs
+      for (let i = 0; i < 6; i++) {
+        const [x0, z0] = f.o[i];
+        const set = still ? 1 : ease((since - 350) / 600);
+        const push = rush * (x0 - (qbX + 1.4)) * 0.75;
+        place(off[i], x0 - set * 1.1 - push, z0 * (1 - rush * 0.25), 0);
+        animate(off[i], dt, pre ? 1 : 0.35);
+      }
+      // QB
+      let qbz = 0, qbFace = 0, down = 0;
+      if (anim?.kind === "sack") down = ease((a - 380) / 400);
+      place(off[6], anim ? anim.from.x : qbX, qbz, qbFace);
+      animate(off[6], dt, pre ? 0.5 : 0);
+      if (down > 0) {
+        off[6].torso.rotation.z = 1.25 * down; off[6].hips.position.y = 0.95 - 0.6 * down;
+        off[6].legL.rotation.z = off[6].legR.rotation.z = 0.9 * down;
+      }
+      // RB steps up to block
+      place(off[7], lerp(f.o[7][0], qbX + 1.2, snap), lerp(f.o[7][1], -1.4, snap), 0); animate(off[7], dt, 0.2);
+      for (let k = 0; k < 3; k++) { place(off[8 + k], routes[k][0], routes[k][1], 0); animate(off[8 + k], dt, pre ? 0.3 : 0); }
+      // pass rush
+      for (let i = 0; i < 4; i++) {
+        const [x0, z0] = f.d[i];
+        let x = lerp(x0, qbX + 0.9, rush * 0.95), z = lerp(z0, z0 * 0.35, rush);
+        if (anim?.kind === "sack") { const s2 = ease(a / 450); x = lerp(x, anim.from.x + 0.7, s2); z = lerp(z, (i - 1.5) * 0.5, s2); }
+        place(def[i], x, z, Math.PI);
+        animate(def[i], dt, pre ? 1 : 0.4);
+      }
+      // linebackers drop into zones and drift toward the quarterback's eyes
+      for (let i = 4; i < 7; i++) { const [x0, z0] = f.d[i]; place(def[i], x0 + (still ? 3 : ease(since / 1800) * 3), z0 + Math.sin(now / 900 + i) * (still ? 0 : 0.4), Math.PI); animate(def[i], dt, pre ? 0.4 : 0.15); }
+      // corners shadow the outside receivers, safeties stay deep over the top
+      const cov = [[7, 8], [8, 9]];
+      for (const [di, oi] of cov) {
+        const w = off[oi];
+        const jump = play.covered && oi === play.target && now - play.covered < 800 ? -0.8 : 0;
+        const lag = anim?.kind === "throw" && oi === play.target ? 1.6 + ease(a / 900) : 1.0;
+        place(def[di], w.x + lag + jump, w.z + (w.z > 0 ? -0.8 : 0.8), Math.PI); animate(def[di], dt, pre ? 0.3 : 0);
+      }
+      for (const [di, zs] of [[9, -1], [10, 1]]) {
+        const [x0] = f.d[di];
+        const deep = Math.max(x0 + (still ? 5 : ease(since / 2400) * 5), anim?.kind === "throw" && zs * catchZ > 0 ? catchX + 2 : 0);
+        place(def[di], Math.min(deep, 109), f.d[di][1] + (anim?.kind === "throw" && zs * catchZ > 0 ? (catchZ - f.d[di][1]) * ease(a / 1200) * 0.7 : 0), Math.PI);
+        animate(def[di], dt, 0);
+      }
+      // the ball
+      const qb = off[6];
+      if (anim?.kind === "throw") {
+        const fl = flight(anim);
+        const s = Math.min(1, a / fl);
+        // throwing arm: wind up, release, follow through
+        qb.armR.rotation.z = a < 160 ? lerp(-1.2, -2.5, a / 160) : lerp(-2.5, 1.0, ease((a - 160) / 220));
+        const w = off[play.target];
+        qb.hand.getWorldPosition(v3);
+        const sx = anim.sx ?? (anim.sx = v3.x), sy = anim.sy ?? (anim.sy = Math.max(v3.y, 1.8)), sz = anim.sz ?? (anim.sz = v3.z);
+        if (s < 1) {
+          const ex = catchX, ez = catchZ, h = 2.2 + anim.o.gain * 0.12;
+          ball.position.set(lerp(sx, ex, s), lerp(sy, 1.4, s) + Math.sin(Math.PI * s) * h, lerp(sz, ez, s));
+          ball.rotation.set(0, Math.atan2(-(ez - sz), ex - sx), 0); ball.rotateX(now / 40);
+          setCamWant(L, { x: Math.max(L, ball.position.x - 4), z: ball.position.z });
+        } else {
+          ball.position.set(w.x + 0.25, 1.25, w.z + 0.15); ball.rotation.set(0, 0, 0);
+          w.armL.rotation.z = w.armR.rotation.z = anim.o.td ? -3.0 : 1.1;
+          if (!anim.caught) {
+            anim.caught = 1;
+            pop(anim.o.td ? "TOUCHDOWN" : `+${anim.o.gain} YDS`, w.x, 2.8, w.z, "good", 99999);
+            if (anim.o.td) { banner("TOUCHDOWN!", 4000); frenzyUntil = now + 6000; burst(w.x, w.z); }
+          }
+          if (anim.o.td && !still) {
+            const th = a / 2600;
+            wantPos.set(w.x - Math.cos(th) * 13, 6.5, w.z - Math.sin(th) * 13 + 2); wantLook.set(w.x, 1.2, w.z);
+          } else setCamWant(L, { x: Math.max(L, w.x - 6), z: w.z });
+        }
+      } else if (anim?.kind === "sack") {
+        qb.hand.getWorldPosition(v3); ball.position.copy(v3); ball.position.y = Math.max(0.2, v3.y);
+        setCamWant(L);
+        if (a > 600 && !anim.popped) { anim.popped = 1; pop(`SACK -${-anim.o.gain}`, qb.x, 2.4, qb.z, "bad", 99999); }
+      } else {
+        qb.armR.rotation.z = -1.2;
+        if (pre || since < 350) { ball.position.set(L + 0.15, 0.25, 0); ball.rotation.set(0, 0, 0); }
+        else if (since < 650 && !still) { const s = (since - 350) / 300; qb.hand.getWorldPosition(v3); ball.position.set(lerp(L, v3.x, s), lerp(0.3, v3.y, s) + Math.sin(Math.PI * s) * 0.6, 0); }
+        else { qb.hand.getWorldPosition(v3); ball.position.copy(v3); ball.rotation.set(0, 0, Math.PI / 2); }
+        setCamWant(L);
+      }
+      ballShadow.position.set(ball.position.x, 0.03, ball.position.z);
+      // rings and tags
+      qbRing.position.set(qb.x, 0.035, qb.z);
+      const tw = off[play.target]; wrRing.position.set(tw.x, 0.035, tw.z);
+      const pulse = 1 + Math.sin(now / 220) * (still ? 0 : 0.06);
+      wrRing.scale.setScalar(pulse);
+      const blitz = live && !!run.secs && rem <= 5000;
+      rushRings.forEach((r, i) => { r.visible = blitz; r.position.set(def[i].x, 0.035, def[i].z); r.scale.setScalar(pulse); });
+      los.position.x = L;
+      box.classList.toggle("low", blitz);
+      // camera: glide toward where it wants to be, shake on a sack
+      const k = reduced() ? 1 : Math.min(1, dt / 280);
+      camPos.lerp(wantPos, k); camLook.lerp(wantLook, k);
+      camera.position.copy(camPos);
+      if (now < shakeUntil && !reduced()) camera.position.add(v3.set((Math.random() - 0.5) * 0.35, (Math.random() - 0.5) * 0.25, 0));
+      camera.lookAt(camLook);
+    }
+    function flight(anim) { return 700 + anim.o.gain * 22; }
+    function overlays(now, dt) {
+      if (sayUntil && now > sayUntil) { sayUntil = 0; say.textContent = ""; }
+      if (bigUntil && now > bigUntil) { bigUntil = 0; big.hidden = true; }
+      for (let i = pops.length - 1; i >= 0; i--) {
+        const q = pops[i], e = (now - q.t0) / q.ms;
+        if (e >= 1) { q.el.remove(); pops.splice(i, 1); continue; }
+        const s = toScreen(q.x, q.y + Math.min(1, (now - q.t0) / 500) * 0.6, q.z);
+        q.el.style.transform = `translate(${s.x.toFixed(0)}px, ${s.y.toFixed(0)}px) translate(-50%, -100%)`;
+        q.el.style.visibility = s.ok ? "visible" : "hidden";
+      }
+      for (const [tag, pl] of [[tagQB, off[6]], [tagWR, off[play.target]]]) {
+        const s = toScreen(pl.x, 2.55, pl.z);
+        tag.style.transform = `translate(${s.x.toFixed(0)}px, ${s.y.toFixed(0)}px) translate(-50%, -100%)`;
+        tag.style.visibility = s.ok && !play.anim?.caught ? "visible" : "hidden";
+      }
+      crowdU.uTime.value = now / 1000;
+      crowdU.uAmp.value = reduced() ? 0 : now < frenzyUntil ? 0.42 : 0.04;
+      if (confetti.visible) {
+        const s = dt / 1000;
+        for (let i = 0; i < CONF * 3; i += 3) {
+          confPos[i] += confVel[i] * s; confPos[i + 1] += confVel[i + 1] * s; confPos[i + 2] += confVel[i + 2] * s;
+          if (confPos[i + 1] < 0.05) confPos[i + 1] = 0.05;
+        }
+        confGeo.attributes.position.needsUpdate = true;
+        if (now > confUntil) confetti.visible = false;
+      }
+    }
+    // quality governor: if frames run slow, render fewer pixels, then thin the crowd
+    let quality = 0, qAcc = 0, qN = 0;
+    function govern(dt) {
+      qAcc += dt; qN++;
+      if (qN < 40) return;
+      const avg = qAcc / qN; qAcc = 0; qN = 0;
+      if (avg > 26 && quality < 3) {
+        quality++;
+        renderer.setPixelRatio([Math.min(DPR, 1.75), Math.min(DPR, 1.25), 1, 0.75][quality]);
+        if (quality >= 2) crowd.count = Math.floor(seats.length * (quality >= 3 ? 0.4 : 0.65));
+        resize();
+        box.dataset.quality = String(quality);
+      }
+    }
+    function frame(now) {
+      raf = 0;
+      if (dead || !run || !run.p || view !== "play" || document.hidden) return;
+      const dt = lastT ? Math.min(100, now - lastT) : 16; lastT = now;
+      const p = run.p;
+      if (p !== last.p) newPlay(p, now);
+      else if (p.status !== last.status || p.tried.length !== last.tries) onChange(last.status, p, now);
+      last = { p, status: p.status, tries: p.tried.length };
+      pose(now, dt);
+      overlays(now, dt);
+      renderer.render(scene, camera);
+      govern(dt);
+      raf = requestAnimationFrame(frame);
+    }
+    document.addEventListener("visibilitychange", () => { if (!document.hidden) ensure(); });
+    function ensure() { if (!dead && !raf) { lastT = 0; raf = requestAnimationFrame(frame); } }
+    return { ensure };
+  }
+
+  // Pick the field: 3D when the device has WebGL and the engine loads, otherwise the 2D field
+  const Field = (() => {
+    let mode = null, f3 = null;
+    function hasWebGL() {
+      try {
+        const c = document.createElement("canvas");
+        const g = c.getContext("webgl2") || c.getContext("webgl");
+        if (!g) return false;
+        g.getExtension("WEBGL_lose_context")?.loseContext();
+        return true;
+      } catch { return false; }
+    }
+    function fallback() { mode = "2d"; $("p-field").classList.remove("f3"); $("p-field").dataset.mode = "2d"; Field2D.ensure(); }
+    function ensure() {
+      if (mode === "3d") return f3.ensure();
+      if (mode === "2d") return Field2D.ensure();
+      if (mode === "loading") return;
+      if (!hasWebGL()) return fallback();
+      mode = "loading";
+      import("./vendor/three-lite.js")
+        .then((T) => { f3 = makeField3D(T, fallback); if (!f3) return fallback(); mode = "3d"; f3.ensure(); })
+        .catch(() => fallback());
+    }
+    return { ensure };
+  })();
+
+  // ---------- finishing + results ----------
+  function finishDive() {
+    const r = run;
+    const pc = r.archive ? "archive" : r.pace;
+    // plays after a touchdown are skipped: no points, no answer counted
+    let tdAt = -1;
+    for (let k = 0, los = 25; k < 7 && r.rows[k]; k++) { const o = playResult(los, r.rows[k].points); los = o.next; if (o.td) { tdAt = k; break; } }
+    const rows = r.rows.map((x, k) => tdAt >= 0 && k > tdAt
+      ? { typed: null, canonical: null, key: null, points: 0, share: null, basis: "none", tier: null, tried: [], skipped: true }
+      : (x ?? { typed: null, canonical: null, key: null, points: 0, share: null, basis: "none", tier: null, tried: [] }));
+    for (let k = rows.length; k < 7; k++) rows.push({ typed: null, canonical: null, key: null, points: 0, share: null, basis: "none", tier: null, tried: [], skipped: tdAt >= 0 });
+    if (tdAt >= 0) rows[tdAt] = { ...rows[tdAt], td: true };
+    local.set(RUNKEY, null);
+    const total = rows.reduce((a, x) => a + (x.points || 0), 0);
+    const ranked = game.isRanked(r.key, r.mode, pc);
+    const pr = game.recordPlay(r.day, r.mode, pc, rows).catch(() => null);
+    run = null;
+    showResults({ day: r.day, key: r.key, mode: r.mode, pace: pc, rows, total, counts: r.counts, ranked, archive: r.archive, saving: pr });
+  }
+
+  async function openPlayed(key, mode, pc) {
+    const day = await dayFor(key);
+    let play = game.getPlay(key, mode, pc);
+    if (!play) return false;
+    play = game.rescoreWithOverrides(day, play);
+    const counts = await game.loadCounts(key, "classic");
+    showResults({ day, key, mode, pace: pc, rows: play.rows, total: play.total, counts, ranked: !!play.ranked, archive: pc === "archive", rescored: play.rescored });
+    return true;
+  }
+
+  // the preview is the literal text core makes, so what you see is what pastes
+  let shareStr = "";
+  function renderShare(el, txt) { el.textContent = txt; }
+  function showResults(ctx) {
+    lastResult = ctx;
+    const { day, rows, total, mode, counts } = ctx;
+    $("r-mode").textContent = ctx.archive ? `Archive #${day.number}` : mode === "herd" ? "Herd mode" : ctx.pace === "classic" ? "Classic" : ctx.pace === "relaxed" ? "Relaxed" : "Untimed";
+    $("r-total").textContent = String(total);
+    { const d = driveOf(rows, 7), s = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
+      $("r-drive").textContent = d.over ? `Touchdown in ${s(d.plays, "play")}: ${s(d.yards, "yard")}, ${s(d.sacks, "sack")}.`
+        : `Drive stopped at ${spotName(d.los)} after ${s(d.plays, "play")}: ${s(d.yards, "yard")}, ${s(d.sacks, "sack")}.`; }
+    $("r-day").textContent = `#${day.number}, ${shortDate(ctx.key)}${ctx.rescored ? `, including ${ctx.rescored} from approved appeals` : ""}`;
+    $("r-next").textContent = ctx.key === todayKey ? nextLine() : "";
+    const pctEl = $("r-pct"), stand = $("r-stand");
+    stand.hidden = true;
+    if (ctx.ranked) {
+      pctEl.textContent = "Comparing with today's players";
+      game.standing(ctx.key, total).then(async (st) => {
+        if (lastResult !== ctx) return;
+        pctEl.textContent = standingText(st);
+        if (!st?.available || st.better == null) return;
+        const c = await game.loadCounts(ctx.key, "classic");
+        if (lastResult !== ctx || !c.scores?.length) return;
+        stand.hidden = false;
+        setPicture(stand, "stand", { scores: c.scores, mine: total });
+      }).catch(() => { pctEl.textContent = "Standing unavailable: today's scores couldn't be loaded."; });
+    } else {
+      pctEl.textContent = ctx.archive ? "Archive dives aren't ranked." : mode === "herd" ? "Herd dives aren't part of the daily ranking." : "Relaxed and untimed dives aren't ranked.";
+    }
+    const n = counts?.players ?? 0;
+    $("r-basis").textContent = !counts?.live ? "Rarity uses the day-one estimate, because other players' answers couldn't be loaded here."
+      : n > 0 ? `Rarity comes from the ${n} other ${n === 1 ? "player" : "players"}' answers. Shares blend those counts with a day-one estimate worth ${SCORING.pseudoPlayers} players.`
+      : "Rarity uses the day-one estimate. Nobody else has finished this day yet.";
+    const spoil = $("r-spoil");
+    spoil.checked = false;
+    const writeShare = () => {
+      const txt = game.shareText({ dayNumber: day.number, mode, pace: ctx.pace, total, rows, spoilers: spoil.checked, url: game.shareUrl ?? undefined });
+      shareStr = txt;
+      renderShare($("r-share"), txt);
+    };
+    spoil.onchange = writeShare;
+    writeShare();
+    $("r-copied").textContent = "";
+    $("r-back").textContent = ctx.archive ? "Back to the archive" : "Back to today";
+    // review
+    const rv = $("r-review"); rv.replaceChildren(h("h2", {}, "Prompt by prompt"));
+    const minis = [];
+    rows.forEach((r, i) => {
+      const pr = day.prompts[i];
+      const scored = r.points > 0;
+      let line;
+      const n = counts?.players ?? 0;
+      let detail = "";
+      if (scored) {
+        const parts = [r.canonical ?? r.typed];
+        if (mode !== "herd" && r.tier) parts.push(r.tier);
+        if (r.appealed === "approved") parts.push("approved on appeal");
+        line = parts.join(". ") + ".";
+        if (r.basis && r.basis !== "none") detail = `${pct(r.share)} share of players after blending. ${r.players ? (r.count ? `${r.count} of ${r.players} others gave it.` : `None of ${r.players} others gave it.`) : "Day-one estimate."}`;
+      } else if (r.skipped) {
+        line = "Not played. The touchdown ended the game.";
+      } else {
+        const tried = r.tried?.length ? `Tried ${r.tried.join(", ")}.` : "No answer in time.";
+        line = `${tried}${r.appealed ? " Appeal sent." : ""}`;
+      }
+      const top = game.topAnswers(day, i, counts, 1)[0];
+      if (top) {
+        const tc = counts?.byPrompt?.[pr.id]?.[top.key] ?? 0;
+        const mine = scored && top.key === r.key;
+        detail += `${detail ? " " : ""}${mine ? "Yours was the most common answer" : `Most common: ${top.name}`}${n ? `, ${tc} of ${n} other players.` : ", by the day-one estimate."}`;
+      }
+      const myEntry = scored && r.key?.startsWith("e:") ? pr.pool.entries.find(e => `e:${e.id}` === r.key) : null;
+      const mini = h("div", { class: "mini", "aria-hidden": "true" });
+      const deepAll = game.deepAnswers(day, i, counts, 6);
+      const foundDeep = !!myEntry && deepAll.some(d => d.name === myEntry.name);
+      const deep = deepAll.filter(d => !myEntry || d.name !== myEntry.name).slice(0, 5);
+      const card = h("article", { class: "rp", tid: "review-prompt" },
+        h("div", { class: "rrow", tid: "result-row", "data-points": String(r.points || 0) },
+          h("span", { class: "n" }, String(i + 1)),
+          h("h3", {}, pr.prompt),
+          h("span", { class: scored ? "rp-pts" : "rp-pts zero" }, String(r.points || 0)),
+          h("p", {}, line),
+          detail ? h("p", { class: "dt" }, detail) : null),
+        mini,
+        h("div", { class: "deep" },
+          h("p", {}, !deep.length ? (foundDeep ? "You found this prompt's deep cut" : "No deep cuts on this one") : foundDeep ? "You found a deep cut. Others you could have given" : "Deep cuts you could have given"),
+          h("ul", {}, deep.map(d => h("li", { tid: "deep-answer" }, d.name, h("i", {}, String(d.points)), d.givenBy ? h("small", {}, `found by ${d.givenBy}`) : null)))));
+      rv.append(card);
+      minis.push([mini, seaItems(day, i, counts, scored && r.key ? { key: r.key, name: r.canonical ?? r.typed, share: r.share } : null)]);
+    });
+    go("results", "r-title");
+    setPicture($("r-sea"), "profile", { rows, mode });
+    for (const [m, items] of minis) setPicture(m, "sea", { items, compact: true });
+  }
+
+  $("r-copy").addEventListener("click", async () => {
+    const out = $("r-copied");
+    try { await navigator.clipboard.writeText(shareStr); out.textContent = "Copied"; $("r-copy").textContent = "Copied"; setTimeout(() => { $("r-copy").textContent = "Copy"; }, 1800); }
+    catch {
+      const rg = document.createRange(); rg.selectNodeContents($("r-share"));
+      const sel = window.getSelection(); sel?.removeAllRanges(); sel?.addRange(rg);
+      out.textContent = "Copying was blocked here. The text is selected, so copy it by hand.";
+    }
+  });
+  $("r-back").addEventListener("click", () => { if (lastResult?.archive) openArchive(); else { renderHome(); go("home", "h-title"); } });
+  $("r-home").addEventListener("click", () => { renderHome(); go("home", "h-title"); });
+
+  // ---------- home ----------
+  const EXAMPLE = [
+    { name: "Banana", share: 0.42, label: true }, { name: "Sun", share: 0.18 }, { name: "Lemon", share: 0.12 }, { name: "Taxi", share: 0.06 },
+    { name: "Canary", share: 0.035 }, { name: "Mustard", share: 0.012, me: true }, { name: "Saffron", share: 0.005 }, { name: "Goldenrod", share: 0.003 }, { name: "Orpiment", share: 0.0008, label: true },
+  ];
+  const startBtn = $("h-start"), todayBox = $("h-today"), seasonBox = $("h-season");
+  let isOwner = false;
+  const TAILPIECE = [0.4, 0.15, 0.06, 0.02, 0.006, 0.002].map(share => ({ name: "", share }));
+  function showErr(msg) { const e = $("h-err"); e.textContent = msg; e.hidden = !msg; }
+  function hm(ms) { const m = Math.max(1, Math.round(ms / 60000)); return m >= 60 ? `${Math.floor(m / 60)} h ${m % 60} min` : `${m} min`; }
+  function standingText(st) {
+    if (!st?.available) return "Standing unavailable: today's scores couldn't be loaded here.";
+    if (st.better == null || st.players === 1) return "You're the first player today.";
+    return `Better than ${st.better}% of today's ${st.players} players, you included.`;
+  }
+  function nextLine() {
+    if (game.seasonOver?.() || todayKey === game.lastKey) return "That was the last day of the season.";
+    return `Next prompts in ${hm(game.msUntilLocalMidnight())}`;
+  }
+  function renderHome() {
+    if (!game) return;
+    const over = !!game.seasonOver?.();
+    seasonBox.hidden = !over;
+    $("h-startbox").hidden = over;
+    $("h-herd").hidden = over;
+    $("h-appeals").hidden = !isOwner;
+    const st = game.getStats();
+    $("h-streak").textContent = String(st.streak);
+    $("h-best").textContent = String(st.best);
+    $("h-avg").textContent = String(st.average);
+    $("h-day").textContent = `#${game.dayNumber(todayKey)}`;
+    $("h-date").textContent = longDate(todayKey);
+    $("h-dshort").textContent = shortDate(todayKey);
+    $("h-pace").value = pace;
+    const doneToday = !!game.getPlay(todayKey, "classic", "classic");
+    $("h-pacenote").textContent = doneToday ? "Used for herd mode and archive dives." : pace === "classic" ? "Counts for your streak." : "Just for fun. Doesn't count for your streak.";
+    let done = game.getPlay(todayKey, "classic", "classic");
+    if (over) {
+      // past the last scheduled day: no ranked dive, no countdown to prompts that don't exist
+      startBtn.remove(); todayBox.remove();
+      $("h-date").textContent = `Season over. The last day was ${longDate(game.lastKey)}.`;
+      $("h-dshort").textContent = "Season over";
+      setPicture($("h-sea"), "sea", { items: EXAMPLE, chip: { name: "Mustard", pts: pointsForShare(0.012) }, legend: ["Example: Something yellow.", "Mustard sank to the deep tail."] });
+      return;
+    }
+    // only one of start-classic / today-result is ever in the DOM
+    if (done) {
+      if (todayDay) done = game.rescoreWithOverrides(todayDay, done);
+      startBtn.remove();
+      if (!todayBox.isConnected) $("h-ctl").prepend(todayBox);
+      todayBox.hidden = false;
+      $("h-total").textContent = String(done.total);
+      $("h-next").textContent = nextLine();
+      const pe = $("h-pct"); pe.textContent = "";
+      game.standing(todayKey, done.total).then(st => { pe.textContent = standingText(st); }).catch(() => { pe.textContent = standingText(null); });
+      setPicture($("h-sea"), "profile", { rows: done.rows, mode: "classic" });
+    } else {
+      todayBox.remove();
+      if (!startBtn.isConnected) $("h-startbox").prepend(startBtn);
+      startBtn.hidden = false;
+      const other = pace !== "classic" ? game.getPlay(todayKey, "classic", pace) : null;
+      const saved = savedFor(todayKey, "classic", pace, false);
+      startBtn.textContent = saved ? `Resume today's dive at ${saved.idx + 1}/7` : other ? `Play today's ${pace} dive again` : "Start today's dive";
+      setPicture($("h-sea"), "sea", { items: EXAMPLE, chip: { name: "Mustard", pts: pointsForShare(0.012) }, legend: ["Example: Something yellow.", "Mustard sank to the deep tail."] });
+    }
+    const herdDone = game.getPlay(todayKey, "herd", pace);
+    $("h-herd").textContent = herdDone ? `Herd: ${herdDone.total}` : "Herd mode";
+  }
+  $("h-pace").addEventListener("change", (e) => { pace = e.target.value; local.set("lt4:pace", pace); renderHome(); });
+  $("h-start").addEventListener("click", () => startDive({ key: todayKey, mode: "classic", pc: pace, archive: false }));
+  $("h-herd").addEventListener("click", async () => {
+    if (game.getPlay(todayKey, "herd", pace)) { await openPlayed(todayKey, "herd", pace); return; }
+    startDive({ key: todayKey, mode: "herd", pc: pace, archive: false });
+  });
+  $("h-see").addEventListener("click", () => openPlayed(todayKey, "classic", "classic"));
+  $("h-arch").addEventListener("click", openArchive);
+  $("h-rules").addEventListener("click", openRules);
+
+  // ---------- archive ----------
+  function openArchive() {
+    const list = $("a-list"); list.replaceChildren();
+    const days = game.archiveDays().slice();
+    if (game.seasonOver?.() && !days.some(d => d.dayKey === game.lastKey)) days.push({ dayKey: game.lastKey, number: game.dayNumber(game.lastKey) });
+    days.reverse();
+    if (!days.length) list.append(h("li", { class: "note" }, "No past days yet. The archive fills up from tomorrow."));
+    for (const d of days) {
+      const play = game.getPlay(d.dayKey, "classic", "archive") ?? game.getPlay(d.dayKey, "classic", "classic");
+      const b = h("button", { type: "button", tid: "archive-day", "data-day": d.dayKey },
+        h("b", {}, `#${d.number}`), h("span", {}, longDate(d.dayKey)),
+        h("span", { class: "st" }, play ? `Played, ${play.total}` : "Not played"));
+      b.addEventListener("click", async () => {
+        if (play) { await openPlayed(d.dayKey, "classic", play.pace); return; }
+        startDive({ key: d.dayKey, mode: "classic", pc: pace, archive: true });
+      });
+      list.append(h("li", {}, b));
+    }
+    go("archive", "a-title");
+    setPicture($("a-sea"), "sea", { items: TAILPIECE });
+  }
+  $("a-back").addEventListener("click", () => { renderHome(); go("home", "h-title"); });
+  $("a-home").addEventListener("click", () => { renderHome(); go("home", "h-title"); });
+
+  // ---------- owner review ----------
+  async function openAppeals() {
+    go("appeals", "ap-title");
+    const list = $("ap-list");
+    list.replaceChildren(h("li", { class: "note" }, "Loading appeals"));
+    let items = null;
+    try { items = await game.listAppeals(); } catch { items = null; }
+    if (!items) { list.replaceChildren(h("li", { class: "note" }, "Appeals couldn't be loaded. Check the connection and try again.")); return; }
+    if (!items.length) { list.replaceChildren(h("li", { class: "note" }, "No appeals yet.")); return; }
+    // one row per answer, however many players appealed it
+    const groups = new Map();
+    for (const it of items) {
+      const k = `${it.promptId}|${normKey(it.typed)}`;
+      const g = groups.get(k) ?? { ...it, n: 0 };
+      g.n++; groups.set(k, g);
+    }
+    const prompts = new Map();
+    await Promise.all([...new Set(items.map(it => it.dayKey))].map(async (dk) => {
+      try { const d = await fetchJson(`data/days/${dk}.json`); for (const pr of d.prompts) prompts.set(`${dk}|${pr.id}`, pr.prompt); } catch { /* prompt text is optional */ }
+    }));
+    list.replaceChildren();
+    for (const g of groups.values()) {
+      const field = h("input", { type: "text", value: g.typed, maxlength: "80", "aria-label": `Count ${g.typed} as` });
+      const btn = h("button", { type: "button", class: "pri", tid: "approve-appeal" }, "Approve");
+      btn.addEventListener("click", async () => {
+        btn.disabled = true; btn.textContent = "Saving";
+        try { if (!(await game.approveAppeal(g.promptId, g.typed, field.value.trim() || g.typed, g.dayKey))) throw new Error("refused"); btn.textContent = "Approved"; }
+        catch { btn.disabled = false; btn.textContent = "Couldn't save. Try again"; }
+      });
+      const where = prompts.get(`${g.dayKey}|${g.promptId}`) ?? g.promptId;
+      list.append(h("li", { tid: "appeal-item" },
+        h("div", { class: "ap-head" }, h("b", {}, quote(g.typed)), h("span", { class: "note" }, `${where}, #${game.dayNumber(g.dayKey)}, ${g.n === 1 ? "1 player" : `${g.n} players`}`)),
+        h("div", { class: "ap-row" }, h("span", { class: "note" }, "Count it as"), field, btn)));
+    }
+  }
+  $("h-appeals").addEventListener("click", openAppeals);
+  $("ap-back").addEventListener("click", () => { renderHome(); go("home", "h-title"); });
+  $("ap-home").addEventListener("click", () => { renderHome(); go("home", "h-title"); });
+
+  // ---------- rules ----------
+  function openRules() {
+    $("u-list").replaceChildren(...game.RULES_TEXT.map(t => h("li", {}, t)));
+    $("u-bands").replaceChildren(...TIERS.map((t, i) => h("li", { class: `x${i + 1}` }, t, h("span", {}, i === 4 ? "90 to 100 points" : `${BOUNDS[i]} to ${BOUNDS[i + 1] - 1} points`))));
+    $("u-ver").textContent = `Scoring version ${SCORING.version}.`;
+    go("rules", "u-title");
+    setPicture($("u-sea"), "sea", { items: TAILPIECE });
+  }
+  $("u-back").addEventListener("click", () => { renderHome(); go("home", "h-title"); });
+  $("u-home").addEventListener("click", () => { renderHome(); go("home", "h-title"); });
+
+  // ---------- play wiring ----------
+  $("p-form").addEventListener("submit", (e) => { e.preventDefault(); submitAnswer(); });
+  nextBtn.addEventListener("click", nextPrompt);
+  $("p-home").addEventListener("click", () => { leavePlay(); renderHome(); go("home", "h-title"); });
+  document.addEventListener("keydown", (e) => {
+    if (e.key !== "Enter" || view !== "play" || !run?.p || !SETTLED.has(run.p.status)) return;
+    const tag = e.target?.tagName;
+    if (["BUTTON", "A", "SELECT", "TEXTAREA"].includes(tag) || (tag === "INPUT" && !e.target.disabled && e.target !== inp)) return;
+    e.preventDefault();
+    nextPrompt();
+  });
+
+  // ---------- boot ----------
+  async function start(data) {
+    try {
+      if (data?.run && !local.get(RUNKEY)) local.set(RUNKEY, data.run);
+      game = await makeGame();
+      if (game.shareUrl) {
+        document.head.append(h("link", { rel: "canonical", href: game.shareUrl }), h("meta", { property: "og:url", content: game.shareUrl }));
+      }
+      todayKey = game.currentKey();
+      todayDay = await dayFor(todayKey);
+      renderHome();
+      const n = location.hash.slice(1);
+      if (n === "archive") openArchive();
+      else if (n === "rules") openRules();
+      else if (n === "results" && game.getPlay(todayKey, "classic", "classic")) { show("home"); openPlayed(todayKey, "classic", "classic"); }
+      else show("home");
+      game.capsReady.then(async () => {
+        if (view === "play" && run?.p?.status === "idle") renderFeedback();
+        try { isOwner = !!(await game.caps.user?.isOwner?.()); } catch { isOwner = false; }
+        $("h-appeals").hidden = !isOwner;
+      });
+      // streaks follow the player across devices
+      game.syncFromDb?.().then(r => { if (r?.added && view === "home") renderHome(); }).catch(() => {});
+    } catch (e) {
+      show("home");
+      $("h-start").hidden = true;
+      showErr("Today's prompts didn't load. Check your connection, then reload the page.");
+    }
+  }
+  const hot = window.claude?.hot;
+  if (hot?.ready) hot.ready(start); else start(hot?.data ?? {});
+
+}
+</script>
+</body>
+</html>

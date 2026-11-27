@@ -1,0 +1,2995 @@
+{
+ "promptId": "martial_art",
+ "entries": [
+  {
+   "id": "karate",
+   "name": "Karate",
+   "aliases": [
+    "karate-do",
+    "carate"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "judo",
+   "name": "Judo",
+   "aliases": [
+    "yudo"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "boxing",
+   "name": "Boxing",
+   "aliases": [
+    "boxeo",
+    "boxe",
+    "Boxen",
+    "pugilism",
+    "fisticuffs",
+    "English boxing",
+    "Western boxing",
+    "prizefighting",
+    "pugilato",
+    "amateur boxing",
+    "professional boxing"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "taekwondo",
+   "name": "Taekwondo",
+   "aliases": [
+    "TKD",
+    "teakwondo",
+    "taekondo",
+    "ITF taekwondo"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "kung_fu",
+   "name": "Kung fu",
+   "aliases": [
+    "gung fu",
+    "gongfu",
+    "Chinese martial arts",
+    "kong fu",
+    "Chinese boxing"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "wrestling",
+   "name": "Wrestling",
+   "aliases": [
+    "amateur wrestling",
+    "Olympic wrestling",
+    "lucha",
+    "lutte",
+    "Ringen",
+    "lotta"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "mixed_martial_arts",
+   "name": "Mixed martial arts",
+   "aliases": [
+    "MMA",
+    "cage fighting",
+    "ultimate fighting",
+    "artes marciales mixtas",
+    "mixed martial art"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "jujutsu",
+   "name": "Jujutsu",
+   "aliases": [
+    "jiu-jitsu",
+    "ju-jitsu",
+    "Japanese jujutsu",
+    "juijitsu",
+    "jiu-jutsu",
+    "yawara"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "brazilian_jiu_jitsu",
+   "name": "Brazilian jiu-jitsu",
+   "aliases": [
+    "BJJ",
+    "Gracie jiu-jitsu",
+    "Brazilian jujitsu",
+    "Gracie jujitsu",
+    "jiu-jitsu brasileiro"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "muay_thai",
+   "name": "Muay Thai",
+   "aliases": [
+    "Thai boxing",
+    "muay thai boxing",
+    "art of eight limbs"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "kickboxing",
+   "name": "Kickboxing",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "krav_maga",
+   "name": "Krav Maga",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "aikido",
+   "name": "Aikido",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "tai_chi",
+   "name": "Tai chi",
+   "aliases": [
+    "tai chi chuan",
+    "taijiquan",
+    "taiji",
+    "tai chi quan"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "sumo",
+   "name": "Sumo",
+   "aliases": [
+    "sumo wrestling",
+    "ozumo",
+    "sumou"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "fencing",
+   "name": "Fencing",
+   "aliases": [
+    "esgrima",
+    "escrime",
+    "Fechten",
+    "scherma",
+    "Olympic fencing",
+    "sport fencing",
+    "modern fencing"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "capoeira",
+   "name": "Capoeira",
+   "aliases": [
+    "capoera",
+    "capuera",
+    "capoeira angola",
+    "capoeira regional"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "wing_chun",
+   "name": "Wing Chun",
+   "aliases": [
+    "wing tsun",
+    "ving tsun",
+    "wing chun kuen",
+    "yongchun",
+    "wing chun kung fu",
+    "ving chun"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "kendo",
+   "name": "Kendo",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "jeet_kune_do",
+   "name": "Jeet Kune Do",
+   "aliases": [
+    "JKD",
+    "jeet kun do",
+    "jun fan gung fu"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "hapkido",
+   "name": "Hapkido",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "ninjutsu",
+   "name": "Ninjutsu",
+   "aliases": [
+    "ninpo",
+    "ninjitsu",
+    "shinobi-jutsu"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sambo",
+   "name": "Sambo",
+   "aliases": [
+    "sombo",
+    "sambo wrestling"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "savate",
+   "name": "Savate",
+   "aliases": [
+    "French boxing",
+    "boxe française",
+    "French kickboxing"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "arnis",
+   "name": "Arnis",
+   "aliases": [
+    "eskrima",
+    "escrima",
+    "Filipino martial arts",
+    "FMA",
+    "arnis de mano"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "greco_roman_wrestling",
+   "name": "Greco-Roman wrestling",
+   "aliases": [
+    "Greco Roman",
+    "Graeco-Roman wrestling",
+    "lutte gréco-romaine"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "freestyle_wrestling",
+   "name": "Freestyle wrestling",
+   "aliases": [
+    "lucha libre olímpica",
+    "international freestyle wrestling"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pankration",
+   "name": "Pankration",
+   "aliases": [
+    "pancratium",
+    "pankratium"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sanda",
+   "name": "Sanda",
+   "aliases": [
+    "sanshou",
+    "Chinese kickboxing"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "shaolin_kung_fu",
+   "name": "Shaolin kung fu",
+   "aliases": [
+    "Shaolin",
+    "Shaolinquan",
+    "Shaolin boxing"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "wushu",
+   "name": "Wushu",
+   "aliases": [
+    "modern wushu",
+    "competitive wushu"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "kyokushin",
+   "name": "Kyokushin",
+   "aliases": [
+    "kyokushinkai",
+    "kyokushin karate",
+    "kyokushin kaikan"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "shotokan",
+   "name": "Shotokan",
+   "aliases": [
+    "shotokan karate"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "goju_ryu",
+   "name": "Goju-ryu",
+   "aliases": [
+    "goju-ryu karate"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "wado_ryu",
+   "name": "Wado-ryu",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "shito_ryu",
+   "name": "Shito-ryu",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "uechi_ryu",
+   "name": "Uechi-ryu",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "isshin_ryu",
+   "name": "Isshin-ryu",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "shorin_ryu",
+   "name": "Shorin-ryu",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ashihara_karate",
+   "name": "Ashihara karate",
+   "aliases": [
+    "ashihara kaikan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "enshin_karate",
+   "name": "Enshin karate",
+   "aliases": [
+    "enshin kaikan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "seido_karate",
+   "name": "Seido karate",
+   "aliases": [
+    "seido juku"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shindo_jinen_ryu",
+   "name": "Shindo jinen-ryu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ryuei_ryu",
+   "name": "Ryuei-ryu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "shorinji_ryu",
+   "name": "Shorinji-ryu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kenpo",
+   "name": "Kenpo",
+   "aliases": [
+    "kempo",
+    "kenpo karate",
+    "kempo karate"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "american_kenpo",
+   "name": "American Kenpo",
+   "aliases": [
+    "Ed Parker's American Kenpo",
+    "Ed Parker kenpo",
+    "American kempo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "shorinji_kempo",
+   "name": "Shorinji Kempo",
+   "aliases": [
+    "shorinji kenpo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nippon_kempo",
+   "name": "Nippon Kempo",
+   "aliases": [
+    "nippon kenpo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "iaido",
+   "name": "Iaido",
+   "aliases": [
+    "iai"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "iaijutsu",
+   "name": "Iaijutsu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kenjutsu",
+   "name": "Kenjutsu",
+   "aliases": [
+    "kenjitsu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kyudo",
+   "name": "Kyudo",
+   "aliases": [
+    "Japanese archery"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kyujutsu",
+   "name": "Kyujutsu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "naginatajutsu",
+   "name": "Naginatajutsu",
+   "aliases": [
+    "naginata",
+    "naginata-do",
+    "atarashii naginata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bojutsu",
+   "name": "Bojutsu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jodo",
+   "name": "Jodo",
+   "aliases": [
+    "jojutsu",
+    "shindo muso-ryu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "battojutsu",
+   "name": "Battojutsu",
+   "aliases": [
+    "batto-do"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sojutsu",
+   "name": "Sojutsu",
+   "aliases": [
+    "yari-jutsu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shurikenjutsu",
+   "name": "Shurikenjutsu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kusarigamajutsu",
+   "name": "Kusarigamajutsu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tessenjutsu",
+   "name": "Tessenjutsu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bajutsu",
+   "name": "Bajutsu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hojojutsu",
+   "name": "Hojojutsu",
+   "aliases": [
+    "torinawajutsu",
+    "nawa-jutsu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jukendo",
+   "name": "Jukendo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tankendo",
+   "name": "Tankendo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kobudo",
+   "name": "Kobudo",
+   "aliases": [
+    "okinawan kobudo",
+    "ryukyu kobudo",
+    "ryūkyū kobujutsu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tegumi",
+   "name": "Tegumi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "aikijujutsu",
+   "name": "Aikijujutsu",
+   "aliases": [
+    "Daito-ryu",
+    "Daitō-ryū Aiki-jūjutsu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kudo",
+   "name": "Kudo",
+   "aliases": [
+    "daido juku"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shooto",
+   "name": "Shooto",
+   "aliases": [
+    "shuuto"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shootfighting",
+   "name": "Shootfighting",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "shoot_boxing",
+   "name": "Shoot boxing",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "taido",
+   "name": "Taido",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "yoseikan_budo",
+   "name": "Yoseikan budo",
+   "aliases": [
+    "yoseikan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kosen_judo",
+   "name": "Kosen judo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kyusho_jitsu",
+   "name": "Kyusho jitsu",
+   "aliases": [
+    "kyūsho-jutsu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kumdo",
+   "name": "Kumdo",
+   "aliases": [
+    "geomdo",
+    "Korean kendo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tang_soo_do",
+   "name": "Tang Soo Do",
+   "aliases": [
+    "tang su do"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "taekkyon",
+   "name": "Taekkyon",
+   "aliases": [
+    "taekkyeon",
+    "taekgyeon",
+    "taekyon",
+    "taekkyun"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ssireum",
+   "name": "Ssireum",
+   "aliases": [
+    "ssirum",
+    "Korean wrestling"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hwa_rang_do",
+   "name": "Hwa Rang Do",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "kuk_sool_won",
+   "name": "Kuk Sool Won",
+   "aliases": [
+    "kuk sool"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gongkwon_yusul",
+   "name": "Gongkwon Yusul",
+   "aliases": [
+    "gongkwon yoosul"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kyuk_too_ki",
+   "name": "Kyuk Too Ki",
+   "aliases": [
+    "kyeok tu gi",
+    "Korean kickboxing"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "haidong_gumdo",
+   "name": "Haidong Gumdo",
+   "aliases": [
+    "haidong gumbup",
+    "haedong geomdo",
+    "haedong kumdo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hankido",
+   "name": "Hankido",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hankumdo",
+   "name": "Hankumdo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "yongmudo",
+   "name": "Yongmudo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "soo_bahk_do",
+   "name": "Soo Bahk Do",
+   "aliases": [
+    "subakdo",
+    "soo bahk do moo duk kwan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "subak",
+   "name": "Subak",
+   "aliases": [
+    "subakhui"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "choi_kwang_do",
+   "name": "Choi Kwang Do",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "teukgong_moosul",
+   "name": "Teukgong Moosul",
+   "aliases": [
+    "teukgong musul",
+    "tukong moosul"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gicheon",
+   "name": "Gicheon",
+   "aliases": [
+    "kichun",
+    "kicheon"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "baguazhang",
+   "name": "Baguazhang",
+   "aliases": [
+    "bagua",
+    "pa kua chang",
+    "pakua"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "xingyiquan",
+   "name": "Xingyiquan",
+   "aliases": [
+    "xing yi",
+    "hsing-i",
+    "hsing i chuan",
+    "hsing yi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bajiquan",
+   "name": "Bajiquan",
+   "aliases": [
+    "pa chi chuan",
+    "baji"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hung_gar",
+   "name": "Hung Gar",
+   "aliases": [
+    "hung kuen",
+    "hung ga",
+    "hung gar kuen",
+    "hung gar kung fu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "choy_li_fut",
+   "name": "Choy Li Fut",
+   "aliases": [
+    "choy lee fut",
+    "cai li fo",
+    "choi lei fut"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "praying_mantis_kung_fu",
+   "name": "Praying Mantis kung fu",
+   "aliases": [
+    "praying mantis",
+    "tanglangquan",
+    "mantis boxing",
+    "mantis kung fu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "southern_praying_mantis",
+   "name": "Southern Praying Mantis",
+   "aliases": [
+    "chow gar",
+    "southern mantis",
+    "jook lum mantis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eagle_claw",
+   "name": "Eagle Claw",
+   "aliases": [
+    "eagle claw kung fu",
+    "ying zhao quan",
+    "ying jow pai",
+    "eagle claw style"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "drunken_boxing",
+   "name": "Drunken boxing",
+   "aliases": [
+    "drunken fist",
+    "zui quan",
+    "drunken kung fu",
+    "drunken style",
+    "drunken master style"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "monkey_kung_fu",
+   "name": "Monkey kung fu",
+   "aliases": [
+    "monkey style",
+    "houquan",
+    "monkey fist"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "snake_kung_fu",
+   "name": "Snake kung fu",
+   "aliases": [
+    "snake style",
+    "she quan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tiger_kung_fu",
+   "name": "Tiger kung fu",
+   "aliases": [
+    "tiger style",
+    "hu quan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "white_crane",
+   "name": "White Crane",
+   "aliases": [
+    "crane style",
+    "Fujian White Crane",
+    "baihequan",
+    "white crane kung fu",
+    "crane kung fu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dragon_kung_fu",
+   "name": "Dragon kung fu",
+   "aliases": [
+    "dragon style"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "five_animals",
+   "name": "Five Animals",
+   "aliases": [
+    "five animals kung fu",
+    "five animal style",
+    "ng ying kungfu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bak_mei",
+   "name": "Bak Mei",
+   "aliases": [
+    "white eyebrow",
+    "pai mei",
+    "pak mei",
+    "bai mei"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wudangquan",
+   "name": "Wudangquan",
+   "aliases": [
+    "wudang kung fu",
+    "wudang martial arts"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shuai_jiao",
+   "name": "Shuai jiao",
+   "aliases": [
+    "shuai chiao",
+    "Chinese wrestling",
+    "shuai jiao wrestling"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chin_na",
+   "name": "Chin Na",
+   "aliases": [
+    "qin na"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tongbeiquan",
+   "name": "Tongbeiquan",
+   "aliases": [
+    "tongbei"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "piguazhang",
+   "name": "Piguazhang",
+   "aliases": [
+    "pi gua quan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chaquan",
+   "name": "Chaquan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hongquan",
+   "name": "Hongquan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "changquan",
+   "name": "Changquan",
+   "aliases": [
+    "long fist",
+    "long fist kung fu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nanquan",
+   "name": "Nanquan",
+   "aliases": [
+    "southern fist",
+    "southern kung fu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "northern_shaolin",
+   "name": "Northern Shaolin",
+   "aliases": [
+    "bei shaolin",
+    "northern shaolin kung fu",
+    "bak siu lum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jow_ga",
+   "name": "Jow Ga",
+   "aliases": [
+    "jow ga kung fu",
+    "zhou jia quan",
+    "jow gar"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "choy_gar",
+   "name": "Choy Gar",
+   "aliases": [
+    "cai jia quan",
+    "choy ga"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lau_gar",
+   "name": "Lau Gar",
+   "aliases": [
+    "lau gar kuen",
+    "liu jia quan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mok_gar",
+   "name": "Mok Gar",
+   "aliases": [
+    "mok ga",
+    "mo jia quan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fut_gar",
+   "name": "Fut Gar",
+   "aliases": [
+    "fat gar",
+    "fo jia quan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "li_gar",
+   "name": "Li Gar",
+   "aliases": [
+    "li jia quan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "liuhebafa",
+   "name": "Liuhebafa",
+   "aliases": [
+    "water boxing"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yiquan",
+   "name": "Yiquan",
+   "aliases": [
+    "dachengquan",
+    "I chuan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wuzuquan",
+   "name": "Wuzuquan",
+   "aliases": [
+    "five ancestors fist",
+    "ngo cho kun"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "taizuquan",
+   "name": "Taizuquan",
+   "aliases": [
+    "tai tzu chuan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fu_jow_pai",
+   "name": "Fu Jow Pai",
+   "aliases": [
+    "tiger claw",
+    "fu jow",
+    "tiger claw kung fu",
+    "hu zhao pai"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mizongquan",
+   "name": "Mizongquan",
+   "aliases": [
+    "mizong",
+    "lost track fist"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "weng_chun",
+   "name": "Weng Chun",
+   "aliases": [
+    "weng chun kung fu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kuntao",
+   "name": "Kuntao",
+   "aliases": [
+    "kuntaw",
+    "kuntau"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lama_pai",
+   "name": "Lama Pai",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "yau_kung_mun",
+   "name": "Yau Kung Mun",
+   "aliases": [
+    "yau kung moon"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pak_hok_pai",
+   "name": "Pak Hok Pai",
+   "aliases": [
+    "bak hok pai"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sun_bin_quan",
+   "name": "Sun Bin Quan",
+   "aliases": [
+    "sun bin kung fu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "emei_kung_fu",
+   "name": "Emei kung fu",
+   "aliases": [
+    "emeiquan",
+    "emei martial arts"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "xinyi_liuhe_quan",
+   "name": "Xinyi Liuhe Quan",
+   "aliases": [
+    "xinyi liuhe",
+    "Henan xinyi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pencak_silat",
+   "name": "Pencak silat",
+   "aliases": [
+    "pencak",
+    "silat",
+    "pentjak silat",
+    "bersilat",
+    "penchak silat"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "silat_melayu",
+   "name": "Silat Melayu",
+   "aliases": [
+    "Malay silat",
+    "seni silat",
+    "seni silat Melayu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "silek",
+   "name": "Silek",
+   "aliases": [
+    "silek Minangkabau",
+    "silek tuo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cimande",
+   "name": "Cimande",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "merpati_putih",
+   "name": "Merpati Putih",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tarung_derajat",
+   "name": "Tarung Derajat",
+   "aliases": [
+    "tarung drajat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "perisai_diri",
+   "name": "Perisai Diri",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "setia_hati",
+   "name": "Setia Hati",
+   "aliases": [
+    "persaudaraan setia hati terate",
+    "PSHT"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tapak_suci",
+   "name": "Tapak Suci",
+   "aliases": [
+    "tapak suci putera muhammadiyah"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "silat_gayong",
+   "name": "Silat Gayong",
+   "aliases": [
+    "gayong",
+    "seni silat gayong"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lethwei",
+   "name": "Lethwei",
+   "aliases": [
+    "Burmese boxing",
+    "Myanmar traditional boxing",
+    "bare-knuckle Burmese boxing"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bando",
+   "name": "Bando",
+   "aliases": [
+    "Burmese bando"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "banshay",
+   "name": "Banshay",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "naban",
+   "name": "Naban",
+   "aliases": [
+    "Burmese wrestling"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "thaing",
+   "name": "Thaing",
+   "aliases": [
+    "Burmese martial arts"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bokator",
+   "name": "Bokator",
+   "aliases": [
+    "labokatao",
+    "kun l'bokator",
+    "l'bokator"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pradal_serey",
+   "name": "Pradal serey",
+   "aliases": [
+    "Kun Khmer",
+    "Khmer boxing",
+    "pradal sereiy",
+    "Cambodian kickboxing"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "muay_lao",
+   "name": "Muay Lao",
+   "aliases": [
+    "Lao boxing",
+    "Laotian kickboxing"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "muay_boran",
+   "name": "Muay Boran",
+   "aliases": [
+    "ancient muay thai",
+    "muay boran thai",
+    "muay thai boran"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "krabi_krabong",
+   "name": "Krabi Krabong",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "muay_chaiya",
+   "name": "Muay Chaiya",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "muay_korat",
+   "name": "Muay Korat",
+   "aliases": [
+    "korat boxing"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ling_lom",
+   "name": "Ling Lom",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "vovinam",
+   "name": "Vovinam",
+   "aliases": [
+    "Việt Võ Đạo",
+    "viet vo dao",
+    "vovinam viet vo dao"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "vietnamese_traditional_martial_arts",
+   "name": "Vietnamese traditional martial arts",
+   "aliases": [
+    "võ cổ truyền",
+    "vo thuat co truyen"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "binh_dinh_martial_arts",
+   "name": "Binh Dinh martial arts",
+   "aliases": [
+    "võ Bình Định",
+    "vo binh dinh"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vietnamese_wrestling",
+   "name": "Vietnamese wrestling",
+   "aliases": [
+    "vật"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sikaran",
+   "name": "Sikaran",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "yaw_yan",
+   "name": "Yaw-Yan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dumog",
+   "name": "Dumog",
+   "aliases": [
+    "Filipino wrestling"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "panantukan",
+   "name": "Panantukan",
+   "aliases": [
+    "Filipino boxing",
+    "suntukan",
+    "panuntukan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pangamot",
+   "name": "Pangamot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "balintawak",
+   "name": "Balintawak",
+   "aliases": [
+    "balintawak eskrima"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kino_mutai",
+   "name": "Kino Mutai",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bultong",
+   "name": "Bultong",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "buno",
+   "name": "Buno",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pekiti_tirsia_kali",
+   "name": "Pekiti-Tirsia Kali",
+   "aliases": [
+    "pekiti tirsia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "doce_pares",
+   "name": "Doce Pares",
+   "aliases": [
+    "doce pares eskrima"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "modern_arnis",
+   "name": "Modern Arnis",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "inosanto_kali",
+   "name": "Inosanto Kali",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tomoi",
+   "name": "Tomoi",
+   "aliases": [
+    "Malay boxing",
+    "Kelantan boxing",
+    "muay tomoi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kalaripayattu",
+   "name": "Kalaripayattu",
+   "aliases": [
+    "kalari",
+    "kalaripayat",
+    "kalarippayattu",
+    "kalaripayettu"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "silambam",
+   "name": "Silambam",
+   "aliases": [
+    "silambattam"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gatka",
+   "name": "Gatka",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "shastar_vidya",
+   "name": "Shastar vidya",
+   "aliases": [
+    "shastar vidiya",
+    "shastar vidia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pehlwani",
+   "name": "Pehlwani",
+   "aliases": [
+    "Indian wrestling",
+    "pahalwani",
+    "pehlwani kushti",
+    "pahlawani",
+    "kushti",
+    "kusti"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mardani_khel",
+   "name": "Mardani khel",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "thang_ta",
+   "name": "Thang-ta",
+   "aliases": [
+    "huyen lallong",
+    "huyen langlon",
+    "huyen lallong thang-ta"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lathi_khela",
+   "name": "Lathi khela",
+   "aliases": [
+    "lathi khel"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "varma_kalai",
+   "name": "Varma kalai",
+   "aliases": [
+    "varmakkalai",
+    "varma adi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "musti_yuddha",
+   "name": "Musti yuddha",
+   "aliases": [
+    "mushti yuddha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "malla_yuddha",
+   "name": "Malla-yuddha",
+   "aliases": [
+    "malla-yudda"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "adi_murai",
+   "name": "Adi murai",
+   "aliases": [
+    "adithada",
+    "adi thadi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kuttu_varisai",
+   "name": "Kuttu varisai",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "paika_akhada",
+   "name": "Paika akhada",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pari_khanda",
+   "name": "Pari-khanda",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sqay",
+   "name": "Sqay",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "inbuan",
+   "name": "Inbuan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mukna",
+   "name": "Mukna",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "angampora",
+   "name": "Angampora",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cheena_di",
+   "name": "Cheena di",
+   "aliases": [
+    "cheena adi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "malakhra",
+   "name": "Malakhra",
+   "aliases": [
+    "malakhro"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "boli_khela",
+   "name": "Boli khela",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gatta_gusthi",
+   "name": "Gatta gusthi",
+   "aliases": [
+    "gatta gusti"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kurash",
+   "name": "Kurash",
+   "aliases": [
+    "kurash wrestling",
+    "Uzbek wrestling"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "koshti_pahlevani",
+   "name": "Koshti pahlevani",
+   "aliases": [
+    "varzesh-e pahlavani",
+    "pahlevani",
+    "Iranian wrestling",
+    "varzesh-e bastani"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "oil_wrestling",
+   "name": "Oil wrestling",
+   "aliases": [
+    "yağlı güreş",
+    "yagli gures",
+    "Turkish oil wrestling",
+    "Kırkpınar",
+    "yağlı güreşi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "karakucak",
+   "name": "Karakucak",
+   "aliases": [
+    "karakucak wrestling"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chidaoba",
+   "name": "Chidaoba",
+   "aliases": [
+    "Georgian wrestling"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "khridoli",
+   "name": "Khridoli",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bokh",
+   "name": "Bökh",
+   "aliases": [
+    "Mongolian wrestling",
+    "bökh wrestling"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "khuresh",
+   "name": "Khuresh",
+   "aliases": [
+    "Tuvan wrestling"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kazakh_kures",
+   "name": "Kazakh kures",
+   "aliases": [
+    "qazaq kuresi",
+    "kazaksha kures"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "alysh",
+   "name": "Alysh",
+   "aliases": [
+    "Kyrgyz wrestling"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gushtigiri",
+   "name": "Gushtigiri",
+   "aliases": [
+    "gushtingiri",
+    "Tajik wrestling"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gulesh",
+   "name": "Gulesh",
+   "aliases": [
+    "Azerbaijani wrestling"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kokh",
+   "name": "Kokh",
+   "aliases": [
+    "Armenian wrestling"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kapap",
+   "name": "Kapap",
+   "aliases": [
+    "krav panim el panim"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tahtib",
+   "name": "Tahtib",
+   "aliases": [
+    "tahteeb",
+    "Egyptian stick fighting"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dambe",
+   "name": "Dambe",
+   "aliases": [
+    "Hausa boxing",
+    "dambe boxing"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "laamb",
+   "name": "Laamb",
+   "aliases": [
+    "Senegalese wrestling",
+    "lamb wrestling",
+    "lutte sénégalaise",
+    "laamb wrestling"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nguni_stick_fighting",
+   "name": "Nguni stick-fighting",
+   "aliases": [
+    "Zulu stick fighting",
+    "Xhosa stick fighting",
+    "induku fighting"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "donga",
+   "name": "Donga",
+   "aliases": [
+    "Surma stick fighting",
+    "saginay",
+    "Suri stick fighting"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "engolo",
+   "name": "Engolo",
+   "aliases": [
+    "n'golo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "musangwe",
+   "name": "Musangwe",
+   "aliases": [
+    "Venda bare-knuckle fighting"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "moraingy",
+   "name": "Moraingy",
+   "aliases": [
+    "morengy",
+    "Malagasy boxing"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gidigbo",
+   "name": "Gidigbo",
+   "aliases": [
+    "Yoruba wrestling"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "evala",
+   "name": "Evala",
+   "aliases": [
+    "Kabye wrestling"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "istunka",
+   "name": "Istunka",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tigel",
+   "name": "Tigel",
+   "aliases": [
+    "Ethiopian wrestling"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kokawa",
+   "name": "Kokawa",
+   "aliases": [
+    "Hausa wrestling"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nuba_wrestling",
+   "name": "Nuba wrestling",
+   "aliases": [
+    "Nuba fighting",
+    "Sudanese wrestling"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "glima",
+   "name": "Glima",
+   "aliases": [
+    "Icelandic wrestling"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "schwingen",
+   "name": "Schwingen",
+   "aliases": [
+    "Swiss wrestling",
+    "lutte suisse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gouren",
+   "name": "Gouren",
+   "aliases": [
+    "Breton wrestling"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lucha_canaria",
+   "name": "Lucha canaria",
+   "aliases": [
+    "Canarian wrestling",
+    "lucha canaria wrestling"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lucha_leonesa",
+   "name": "Lucha leonesa",
+   "aliases": [
+    "Leonese wrestling",
+    "aluches"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ranggeln",
+   "name": "Ranggeln",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cornish_wrestling",
+   "name": "Cornish wrestling",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cumberland_and_westmorland_wrestling",
+   "name": "Cumberland and Westmorland wrestling",
+   "aliases": [
+    "Cumberland wrestling",
+    "Westmorland wrestling",
+    "Cumbrian wrestling"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lancashire_wrestling",
+   "name": "Lancashire wrestling",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "devon_wrestling",
+   "name": "Devon wrestling",
+   "aliases": [
+    "Devonshire wrestling"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "scottish_backhold",
+   "name": "Scottish backhold",
+   "aliases": [
+    "backhold wrestling"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "collar_and_elbow",
+   "name": "Collar-and-elbow",
+   "aliases": [
+    "collar and elbow wrestling"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "barrog",
+   "name": "Barróg",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "catch_wrestling",
+   "name": "Catch wrestling",
+   "aliases": [
+    "catch-as-catch-can",
+    "catch-as-catch-can wrestling"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tranta",
+   "name": "Trântă",
+   "aliases": [
+    "Romanian wrestling"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pelivan",
+   "name": "Pelivan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "koluch",
+   "name": "Koluch",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jogo_do_pau",
+   "name": "Jogo do pau",
+   "aliases": [
+    "Portuguese stick fighting"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "juego_del_palo",
+   "name": "Juego del palo",
+   "aliases": [
+    "palo canario",
+    "Canarian stick fighting"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zipota",
+   "name": "Zipota",
+   "aliases": [
+    "Basque savate"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "canne_de_combat",
+   "name": "Canne de combat",
+   "aliases": [
+    "la canne",
+    "French cane fighting"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "baton_francais",
+   "name": "Bâton français",
+   "aliases": [
+    "French staff fighting",
+    "baton fighting"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bartitsu",
+   "name": "Bartitsu",
+   "aliases": [
+    "baritsu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "defendu",
+   "name": "Defendu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "singlestick",
+   "name": "Singlestick",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "quarterstaff",
+   "name": "Quarterstaff",
+   "aliases": [
+    "quarterstaff fighting"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shin_kicking",
+   "name": "Shin-kicking",
+   "aliases": [
+    "purring"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "historical_european_martial_arts",
+   "name": "Historical European martial arts",
+   "aliases": [
+    "HEMA",
+    "historical European swordsmanship"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "german_longsword",
+   "name": "German longsword",
+   "aliases": [
+    "Liechtenauer tradition",
+    "Kunst des Fechtens",
+    "German school of fencing",
+    "longsword fencing"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "destreza",
+   "name": "Destreza",
+   "aliases": [
+    "La Verdadera Destreza",
+    "Spanish swordsmanship"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bolognese_swordsmanship",
+   "name": "Bolognese swordsmanship",
+   "aliases": [
+    "Bolognese fencing"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "combat_hopak",
+   "name": "Combat Hopak",
+   "aliases": [
+    "boyovyi hopak"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "systema",
+   "name": "Systema",
+   "aliases": [
+    "Russian systema"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "combat_sambo",
+   "name": "Combat sambo",
+   "aliases": [
+    "boevoe sambo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "buza",
+   "name": "Buza",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "russian_fist_fighting",
+   "name": "Russian fist fighting",
+   "aliases": [
+    "kulachny boy",
+    "kulachniy boy",
+    "stenka na stenku"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "army_hand_to_hand_combat",
+   "name": "Army hand-to-hand combat",
+   "aliases": [
+    "ARB",
+    "armeyskiy rukopashniy boy",
+    "army hand to hand"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ancient_greek_boxing",
+   "name": "Ancient Greek boxing",
+   "aliases": [
+    "pygmachia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ancient_greek_wrestling",
+   "name": "Ancient Greek wrestling",
+   "aliases": [
+    "palé",
+    "pale wrestling"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "roman_boxing",
+   "name": "Roman boxing",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "luta_livre",
+   "name": "Luta livre",
+   "aliases": [
+    "luta livre esportiva",
+    "luta livre brasileira"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "vale_tudo",
+   "name": "Vale tudo",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "huka_huka",
+   "name": "Huka-huka",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "marajoara_wrestling",
+   "name": "Marajoara wrestling",
+   "aliases": [
+    "luta marajoara"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "maculele",
+   "name": "Maculelê",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "esgrima_criolla",
+   "name": "Esgrima criolla",
+   "aliases": [
+    "esgrima gaucha",
+    "criollo knife fighting"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tinku",
+   "name": "Tinku",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kajukenbo",
+   "name": "Kajukenbo",
+   "aliases": [
+    "kajukembo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lua",
+   "name": "Lua",
+   "aliases": [
+    "kapu kuialua",
+    "Hawaiian lua"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "limalama",
+   "name": "Limalama",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jailhouse_rock",
+   "name": "Jailhouse rock",
+   "aliases": [
+    "JHR"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "52_blocks",
+   "name": "52 Blocks",
+   "aliases": [
+    "fifty-two blocks"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "calinda",
+   "name": "Calinda",
+   "aliases": [
+    "kalinda",
+    "Trinidad stick fighting",
+    "kalenda"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "danmye",
+   "name": "Danmyé",
+   "aliases": [
+    "ladja",
+    "damnye",
+    "ladjia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mau_rakau",
+   "name": "Mau rākau",
+   "aliases": [
+    "taiaha fighting",
+    "mau taiaha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "coreeda",
+   "name": "Coreeda",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "collegiate_wrestling",
+   "name": "Collegiate wrestling",
+   "aliases": [
+    "folkstyle wrestling",
+    "scholastic wrestling",
+    "college wrestling"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "marine_corps_martial_arts_program",
+   "name": "Marine Corps Martial Arts Program",
+   "aliases": [
+    "MCMAP"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "combatives",
+   "name": "Combatives",
+   "aliases": [
+    "Modern Army Combatives",
+    "army combatives",
+    "Modern Army Combatives Program"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "small_circle_jujitsu",
+   "name": "Small Circle JuJitsu",
+   "aliases": [
+    "small circle jujutsu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "danzan_ryu",
+   "name": "Danzan-ryu",
+   "aliases": [
+    "danzan ryu jujitsu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "10th_planet_jiu_jitsu",
+   "name": "10th Planet Jiu-Jitsu",
+   "aliases": [
+    "10th planet",
+    "tenth planet jiu jitsu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "keysi_fighting_method",
+   "name": "Keysi Fighting Method",
+   "aliases": [
+    "keysi",
+    "KFM"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "defendo",
+   "name": "Defendo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "world_war_ii_combatives",
+   "name": "World War II combatives",
+   "aliases": [
+    "WWII combatives"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "model_mugging",
+   "name": "Model Mugging",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dutch_kickboxing",
+   "name": "Dutch kickboxing",
+   "aliases": [
+    "Dutch-style kickboxing"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bare_knuckle_boxing",
+   "name": "Bare-knuckle boxing",
+   "aliases": [
+    "bare-knuckle fighting"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chess_boxing",
+   "name": "Chess boxing",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "submission_grappling",
+   "name": "Submission grappling",
+   "aliases": [
+    "grappling",
+    "submission wrestling",
+    "no-gi grappling",
+    "no-gi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "stick_fighting",
+   "name": "Stick fighting",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "sport_jujitsu",
+   "name": "Sport jujitsu",
+   "aliases": [
+    "JJIF jujitsu"
+   ],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Yoga",
+   "note": "exercise practice, not a fighting system"
+  },
+  {
+   "name": "Pilates",
+   "note": "exercise"
+  },
+  {
+   "name": "Parkour",
+   "note": "movement discipline, not a fighting system"
+  },
+  {
+   "name": "Freerunning",
+   "note": "movement discipline"
+  },
+  {
+   "name": "Gymnastics",
+   "note": "a sport, not a fighting system"
+  },
+  {
+   "name": "Dance",
+   "note": "not a fighting system"
+  },
+  {
+   "name": "Breakdancing",
+   "note": "a dance"
+  },
+  {
+   "name": "Zumba",
+   "note": "a fitness class"
+  },
+  {
+   "name": "Tae Bo",
+   "note": "a fitness program, not a fighting system"
+  },
+  {
+   "name": "Boxercise",
+   "note": "a fitness class"
+  },
+  {
+   "name": "Cardio kickboxing",
+   "note": "a fitness class"
+  },
+  {
+   "name": "Qigong",
+   "note": "breathing and exercise practice"
+  },
+  {
+   "name": "Meditation",
+   "note": "not a fighting system"
+  },
+  {
+   "name": "Shooting",
+   "note": "a sport, not a combat sport"
+  },
+  {
+   "name": "Paintball",
+   "note": "a game"
+  },
+  {
+   "name": "Laser tag",
+   "note": "a game"
+  },
+  {
+   "name": "Airsoft",
+   "note": "a game"
+  },
+  {
+   "name": "Dodgeball",
+   "note": "a ball game"
+  },
+  {
+   "name": "Rugby",
+   "note": "a team sport"
+  },
+  {
+   "name": "American football",
+   "note": "a team sport"
+  },
+  {
+   "name": "Ice hockey",
+   "note": "a team sport"
+  },
+  {
+   "name": "Lacrosse",
+   "note": "a team sport"
+  },
+  {
+   "name": "Bullfighting",
+   "note": "not a combat sport between people"
+  },
+  {
+   "name": "Rodeo",
+   "note": "not a combat sport"
+  },
+  {
+   "name": "Tug of war",
+   "note": "a strength sport"
+  },
+  {
+   "name": "Thumb wrestling",
+   "note": "a game"
+  },
+  {
+   "name": "Pillow fighting",
+   "note": "a game"
+  },
+  {
+   "name": "Chess",
+   "note": "a board game; chess boxing counts"
+  },
+  {
+   "name": "Sepak takraw",
+   "note": "a ball sport"
+  },
+  {
+   "name": "Kata",
+   "note": "a set of moves, not a system"
+  },
+  {
+   "name": "Kumite",
+   "note": "sparring, not a system"
+  },
+  {
+   "name": "Dojo",
+   "note": "a training hall"
+  },
+  {
+   "name": "Dojang",
+   "note": "a training hall"
+  },
+  {
+   "name": "Gi",
+   "note": "a uniform"
+  },
+  {
+   "name": "Black belt",
+   "note": "a rank"
+  },
+  {
+   "name": "Belt",
+   "note": "a rank"
+  },
+  {
+   "name": "Sensei",
+   "note": "a teacher"
+  },
+  {
+   "name": "Sifu",
+   "note": "a teacher"
+  },
+  {
+   "name": "Kiai",
+   "note": "a shout"
+  },
+  {
+   "name": "Bushido",
+   "note": "a code of conduct"
+  },
+  {
+   "name": "Samurai",
+   "note": "a warrior class"
+  },
+  {
+   "name": "Ninja",
+   "note": "a person; ninjutsu counts"
+  },
+  {
+   "name": "Shogun",
+   "note": "a title"
+  },
+  {
+   "name": "Shaolin Temple",
+   "note": "a temple; Shaolin kung fu counts"
+  },
+  {
+   "name": "Karate Kid",
+   "note": "a film"
+  },
+  {
+   "name": "Kung Fu Panda",
+   "note": "a film"
+  },
+  {
+   "name": "Mortal Kombat",
+   "note": "a video game"
+  },
+  {
+   "name": "Street Fighter",
+   "note": "a video game"
+  },
+  {
+   "name": "Tekken",
+   "note": "a video game"
+  },
+  {
+   "name": "Bruce Lee",
+   "note": "a person; Jeet Kune Do counts"
+  },
+  {
+   "name": "Jackie Chan",
+   "note": "a person"
+  },
+  {
+   "name": "Chuck Norris",
+   "note": "a person"
+  },
+  {
+   "name": "Ip Man",
+   "note": "a person"
+  },
+  {
+   "name": "Mike Tyson",
+   "note": "a person"
+  },
+  {
+   "name": "Muhammad Ali",
+   "note": "a person"
+  },
+  {
+   "name": "Conor McGregor",
+   "note": "a person"
+  },
+  {
+   "name": "Royce Gracie",
+   "note": "a person"
+  },
+  {
+   "name": "WWE",
+   "note": "an entertainment promotion"
+  },
+  {
+   "name": "Bellator",
+   "note": "a promotion"
+  },
+  {
+   "name": "ONE Championship",
+   "note": "a promotion"
+  },
+  {
+   "name": "Glory",
+   "note": "a promotion"
+  },
+  {
+   "name": "Pride FC",
+   "note": "a promotion"
+  },
+  {
+   "name": "Olympics",
+   "note": "an event"
+  },
+  {
+   "name": "Nunchaku",
+   "note": "a weapon"
+  },
+  {
+   "name": "Nunchucks",
+   "note": "a weapon"
+  },
+  {
+   "name": "Katana",
+   "note": "a weapon"
+  },
+  {
+   "name": "Bo staff",
+   "note": "a weapon"
+  },
+  {
+   "name": "Sai",
+   "note": "a weapon"
+  },
+  {
+   "name": "Shuriken",
+   "note": "a weapon"
+  },
+  {
+   "name": "Throwing star",
+   "note": "a weapon"
+  },
+  {
+   "name": "Tonfa",
+   "note": "a weapon"
+  },
+  {
+   "name": "Kama",
+   "note": "a weapon"
+  },
+  {
+   "name": "Sword",
+   "note": "a weapon"
+  },
+  {
+   "name": "Brass knuckles",
+   "note": "a weapon"
+  },
+  {
+   "name": "Boxing gloves",
+   "note": "equipment"
+  },
+  {
+   "name": "Punching bag",
+   "note": "equipment"
+  },
+  {
+   "name": "Heavyweight",
+   "note": "a weight class"
+  },
+  {
+   "name": "Knockout",
+   "note": "a result"
+  },
+  {
+   "name": "Uppercut",
+   "note": "a punch"
+  },
+  {
+   "name": "Jab",
+   "note": "a punch"
+  },
+  {
+   "name": "Roundhouse kick",
+   "note": "a kick"
+  },
+  {
+   "name": "Karate chop",
+   "note": "a strike"
+  },
+  {
+   "name": "Suplex",
+   "note": "a throw"
+  },
+  {
+   "name": "Chokehold",
+   "note": "a hold"
+  },
+  {
+   "name": "Armbar",
+   "note": "a hold"
+  },
+  {
+   "name": "Headlock",
+   "note": "a hold"
+  },
+  {
+   "name": "Sparring",
+   "note": "training"
+  },
+  {
+   "name": "Shadowboxing",
+   "note": "a training drill"
+  },
+  {
+   "name": "Dim mak",
+   "note": "a legendary technique, not a system"
+  },
+  {
+   "name": "Chi",
+   "note": "an energy concept"
+  },
+  {
+   "name": "Ki",
+   "note": "an energy concept"
+  },
+  {
+   "name": "Qi",
+   "note": "an energy concept"
+  },
+  {
+   "name": "Feng shui",
+   "note": "not a fighting system"
+  },
+  {
+   "name": "Acupuncture",
+   "note": "not a fighting system"
+  },
+  {
+   "name": "Gladiator",
+   "note": "a person"
+  },
+  {
+   "name": "Duel",
+   "note": "not a system"
+  },
+  {
+   "name": "Fist fight",
+   "note": "not a named system"
+  },
+  {
+   "name": "Street fighting",
+   "note": "not a named system"
+  },
+  {
+   "name": "Bar fighting",
+   "note": "not a named system"
+  },
+  {
+   "name": "Brawling",
+   "note": "not a named system"
+  },
+  {
+   "name": "Self-defense",
+   "note": "not a named system"
+  },
+  {
+   "name": "Self defence",
+   "note": "not a named system"
+  },
+  {
+   "name": "Martial arts",
+   "note": "the category itself"
+  },
+  {
+   "name": "Combat sports",
+   "note": "the category itself"
+  },
+  {
+   "name": "Fighting",
+   "note": "not a named system"
+  },
+  {
+   "name": "Karaoke",
+   "note": "a pastime, not karate"
+  },
+  {
+   "name": "Judaism",
+   "note": "a religion"
+  },
+  {
+   "name": "Kendama",
+   "note": "a toy, not kendo"
+  },
+  {
+   "name": "Kumon",
+   "note": "a tutoring program"
+  },
+  {
+   "name": "Sumo deadlift",
+   "note": "a weightlifting movement"
+  },
+  {
+   "name": "Tai Bo",
+   "note": "a fitness program"
+  },
+  {
+   "name": "Krav",
+   "note": "incomplete; Krav Maga counts"
+  }
+ ],
+ "unsure": [
+  "UFC",
+  "Professional wrestling",
+  "Lucha libre",
+  "Arm wrestling",
+  "Slap fighting",
+  "Jousting",
+  "Archery",
+  "Kabaddi",
+  "K-1"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_martial_arts",
+  "https://en.wikipedia.org/wiki/Folk_wrestling",
+  "https://en.wikipedia.org/wiki/Indian_martial_arts"
+ ]
+}

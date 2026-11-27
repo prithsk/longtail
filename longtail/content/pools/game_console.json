@@ -1,0 +1,1758 @@
+{
+ "promptId": "game_console",
+ "entries": [
+  {
+   "id": "playstation",
+   "name": "PlayStation",
+   "fam": 5,
+   "aliases": [
+    "PS1",
+    "PSX",
+    "PSOne",
+    "PlayStation 1",
+    "Sony PlayStation",
+    "PS",
+    "Playstation One"
+   ]
+  },
+  {
+   "id": "playstation_2",
+   "name": "PlayStation 2",
+   "fam": 4,
+   "aliases": [
+    "PS2",
+    "PS2 Slim"
+   ]
+  },
+  {
+   "id": "playstation_3",
+   "name": "PlayStation 3",
+   "fam": 4,
+   "aliases": [
+    "PS3",
+    "PS3 Slim"
+   ]
+  },
+  {
+   "id": "playstation_4",
+   "name": "PlayStation 4",
+   "fam": 4,
+   "aliases": [
+    "PS4",
+    "PS4 Pro",
+    "PS4 Slim"
+   ]
+  },
+  {
+   "id": "playstation_5",
+   "name": "PlayStation 5",
+   "fam": 5,
+   "aliases": [
+    "PS5",
+    "PS5 Pro",
+    "PS5 Slim",
+    "PS5 Digital Edition"
+   ]
+  },
+  {
+   "id": "playstation_portable",
+   "name": "PlayStation Portable",
+   "fam": 3,
+   "aliases": [
+    "PSP",
+    "PSP Go",
+    "PSP-3000",
+    "PSP Street",
+    "Sony PSP"
+   ]
+  },
+  {
+   "id": "playstation_vita",
+   "name": "PlayStation Vita",
+   "fam": 3,
+   "aliases": [
+    "PS Vita",
+    "Vita",
+    "PSV",
+    "Vita Slim",
+    "Sony Vita"
+   ]
+  },
+  {
+   "id": "playstation_tv",
+   "name": "PlayStation TV",
+   "fam": 1,
+   "aliases": [
+    "PS TV",
+    "Vita TV"
+   ]
+  },
+  {
+   "id": "playstation_classic",
+   "name": "PlayStation Classic",
+   "fam": 1,
+   "aliases": [
+    "PS Classic",
+    "PS1 Classic",
+    "PlayStation Mini"
+   ]
+  },
+  {
+   "id": "xbox",
+   "name": "Xbox",
+   "fam": 5,
+   "aliases": [
+    "original Xbox",
+    "OG Xbox",
+    "Xbox Classic",
+    "Microsoft Xbox"
+   ]
+  },
+  {
+   "id": "xbox_360",
+   "name": "Xbox 360",
+   "fam": 4,
+   "aliases": [
+    "360",
+    "X360",
+    "Xbox 360 S",
+    "Xbox 360 E",
+    "Xbox three sixty"
+   ]
+  },
+  {
+   "id": "xbox_one",
+   "name": "Xbox One",
+   "fam": 4,
+   "aliases": [
+    "XB1",
+    "XBone",
+    "Xbox One S",
+    "Xbox One X",
+    "Xbox 1"
+   ]
+  },
+  {
+   "id": "xbox_series_x",
+   "name": "Xbox Series X",
+   "fam": 4,
+   "aliases": [
+    "XSX",
+    "Series X",
+    "Xbox Series X/S"
+   ]
+  },
+  {
+   "id": "xbox_series_s",
+   "name": "Xbox Series S",
+   "fam": 3,
+   "aliases": [
+    "XSS",
+    "Series S"
+   ]
+  },
+  {
+   "id": "color_tv_game",
+   "name": "Color TV-Game",
+   "fam": 1,
+   "aliases": [
+    "Nintendo Color TV-Game",
+    "Colour TV-Game"
+   ]
+  },
+  {
+   "id": "nintendo_entertainment_system",
+   "name": "Nintendo Entertainment System",
+   "fam": 4,
+   "aliases": [
+    "NES",
+    "Famicom",
+    "Family Computer",
+    "Nintendo NES",
+    "Nintendo Famicom",
+    "AV Famicom",
+    "NES-101",
+    "Comboy"
+   ]
+  },
+  {
+   "id": "super_nintendo_entertainment_system",
+   "name": "Super Nintendo Entertainment System",
+   "fam": 4,
+   "aliases": [
+    "SNES",
+    "Super Nintendo",
+    "Super NES",
+    "Super Famicom",
+    "SFC",
+    "Super Comboy"
+   ]
+  },
+  {
+   "id": "nintendo_64",
+   "name": "Nintendo 64",
+   "fam": 4,
+   "aliases": [
+    "N64",
+    "Ultra 64",
+    "Nintendo Ultra 64",
+    "Nintendo 64 console"
+   ]
+  },
+  {
+   "id": "gamecube",
+   "name": "GameCube",
+   "fam": 4,
+   "aliases": [
+    "Nintendo GameCube",
+    "NGC",
+    "GCN"
+   ]
+  },
+  {
+   "id": "wii",
+   "name": "Wii",
+   "fam": 5,
+   "aliases": [
+    "Nintendo Wii",
+    "Wii Mini",
+    "Wii Family Edition"
+   ]
+  },
+  {
+   "id": "wii_u",
+   "name": "Wii U",
+   "fam": 4,
+   "aliases": [
+    "Nintendo Wii U"
+   ]
+  },
+  {
+   "id": "nintendo_switch",
+   "name": "Nintendo Switch",
+   "fam": 5,
+   "aliases": [
+    "Switch",
+    "Switch Lite",
+    "Nintendo Switch Lite",
+    "Switch OLED",
+    "Nintendo Switch OLED",
+    "NS",
+    "Switch 1",
+    "Nintendo Switch 1"
+   ]
+  },
+  {
+   "id": "nintendo_switch_2",
+   "name": "Nintendo Switch 2",
+   "fam": 4,
+   "aliases": [
+    "Switch 2",
+    "NS2"
+   ]
+  },
+  {
+   "id": "ique_player",
+   "name": "iQue Player",
+   "fam": 1,
+   "aliases": [
+    "iQue",
+    "Shen You Ji"
+   ]
+  },
+  {
+   "id": "nes_classic_edition",
+   "name": "NES Classic Edition",
+   "fam": 2,
+   "aliases": [
+    "NES Classic",
+    "NES Mini",
+    "Nintendo Classic Mini",
+    "Famicom Mini",
+    "Nintendo Classic Mini NES"
+   ]
+  },
+  {
+   "id": "snes_classic_edition",
+   "name": "SNES Classic Edition",
+   "fam": 2,
+   "aliases": [
+    "SNES Classic",
+    "SNES Mini",
+    "Super NES Classic",
+    "Super Nintendo Classic",
+    "Super Famicom Mini",
+    "Super Nintendo Mini"
+   ]
+  },
+  {
+   "id": "game_watch",
+   "name": "Game & Watch",
+   "fam": 2,
+   "aliases": [
+    "Game and Watch",
+    "Nintendo Game & Watch",
+    "Game n Watch"
+   ]
+  },
+  {
+   "id": "game_boy",
+   "name": "Game Boy",
+   "fam": 4,
+   "aliases": [
+    "GB",
+    "Game Boy Pocket",
+    "Game Boy Light",
+    "DMG-01",
+    "original Game Boy"
+   ]
+  },
+  {
+   "id": "game_boy_color",
+   "name": "Game Boy Color",
+   "fam": 3,
+   "aliases": [
+    "GBC",
+    "Game Boy Colour"
+   ]
+  },
+  {
+   "id": "game_boy_advance",
+   "name": "Game Boy Advance",
+   "fam": 3,
+   "aliases": [
+    "GBA",
+    "GBA SP",
+    "Game Boy Advance SP",
+    "Game Boy Micro",
+    "GBA Micro"
+   ]
+  },
+  {
+   "id": "virtual_boy",
+   "name": "Virtual Boy",
+   "fam": 3,
+   "aliases": [
+    "Nintendo Virtual Boy"
+   ]
+  },
+  {
+   "id": "pokemon_mini",
+   "name": "Pokémon Mini",
+   "fam": 1,
+   "aliases": [
+    "Pokémon mini console"
+   ]
+  },
+  {
+   "id": "nintendo_ds",
+   "name": "Nintendo DS",
+   "fam": 4,
+   "aliases": [
+    "DS",
+    "NDS",
+    "DS Lite",
+    "Nintendo DS Lite",
+    "Nintendo Dual Screen"
+   ]
+  },
+  {
+   "id": "nintendo_dsi",
+   "name": "Nintendo DSi",
+   "fam": 2,
+   "aliases": [
+    "DSi",
+    "DSi XL",
+    "DSi LL",
+    "Nintendo DSi XL"
+   ]
+  },
+  {
+   "id": "nintendo_3ds",
+   "name": "Nintendo 3DS",
+   "fam": 4,
+   "aliases": [
+    "3DS",
+    "3DS XL",
+    "New 3DS",
+    "New Nintendo 3DS",
+    "New 3DS XL",
+    "3DS LL",
+    "Nintendo 3DS XL"
+   ]
+  },
+  {
+   "id": "nintendo_2ds",
+   "name": "Nintendo 2DS",
+   "fam": 2,
+   "aliases": [
+    "2DS",
+    "New 2DS XL",
+    "New Nintendo 2DS XL",
+    "2DS XL"
+   ]
+  },
+  {
+   "id": "sg_1000",
+   "name": "SG-1000",
+   "fam": 1,
+   "aliases": [
+    "Sega SG-1000",
+    "SG-1000 II",
+    "Sega SG-1000 II"
+   ]
+  },
+  {
+   "id": "master_system",
+   "name": "Master System",
+   "fam": 3,
+   "aliases": [
+    "Sega Master System",
+    "SMS",
+    "Mark III",
+    "Sega Mark III",
+    "Master System II",
+    "Sega Master System II"
+   ]
+  },
+  {
+   "id": "sega_genesis",
+   "name": "Sega Genesis",
+   "fam": 4,
+   "aliases": [
+    "Genesis",
+    "Mega Drive",
+    "Sega Mega Drive",
+    "Genesis 3",
+    "Super Aladdin Boy",
+    "Sega Genesis 2",
+    "Mega Drive II"
+   ]
+  },
+  {
+   "id": "sega_saturn",
+   "name": "Sega Saturn",
+   "fam": 3,
+   "aliases": [
+    "Saturn",
+    "Sega Saturn console"
+   ]
+  },
+  {
+   "id": "dreamcast",
+   "name": "Dreamcast",
+   "fam": 3,
+   "aliases": [
+    "Sega Dreamcast"
+   ]
+  },
+  {
+   "id": "game_gear",
+   "name": "Game Gear",
+   "fam": 3,
+   "aliases": [
+    "Sega Game Gear",
+    "Game Gear Micro"
+   ]
+  },
+  {
+   "id": "sega_nomad",
+   "name": "Sega Nomad",
+   "fam": 1,
+   "aliases": [
+    "Nomad",
+    "Genesis Nomad"
+   ]
+  },
+  {
+   "id": "sega_mega_jet",
+   "name": "Sega Mega Jet",
+   "fam": 1,
+   "aliases": [
+    "Mega Jet"
+   ]
+  },
+  {
+   "id": "sega_pico",
+   "name": "Sega Pico",
+   "fam": 1,
+   "aliases": [
+    "Pico",
+    "Kids Computer Pico"
+   ]
+  },
+  {
+   "id": "advanced_pico_beena",
+   "name": "Advanced Pico Beena",
+   "fam": 1,
+   "aliases": [
+    "Beena",
+    "Sega Beena"
+   ]
+  },
+  {
+   "id": "sega_genesis_mini",
+   "name": "Sega Genesis Mini",
+   "fam": 1,
+   "aliases": [
+    "Mega Drive Mini",
+    "Sega Mega Drive Mini",
+    "Genesis Mini",
+    "Sega Genesis Mini 2",
+    "Mega Drive Mini 2"
+   ]
+  },
+  {
+   "id": "home_pong",
+   "name": "Home Pong",
+   "fam": 2,
+   "aliases": [
+    "Pong console",
+    "Atari Pong",
+    "Sears Tele-Games Pong",
+    "Atari Home Pong"
+   ]
+  },
+  {
+   "id": "atari_2600",
+   "name": "Atari 2600",
+   "fam": 4,
+   "aliases": [
+    "2600",
+    "Atari Video Computer System",
+    "Video Computer System",
+    "Atari 2600 Jr",
+    "Atari Jr",
+    "Atari VCS 2600",
+    "Heavy Sixer"
+   ]
+  },
+  {
+   "id": "atari_5200",
+   "name": "Atari 5200",
+   "fam": 2,
+   "aliases": [
+    "5200",
+    "Atari 5200 SuperSystem"
+   ]
+  },
+  {
+   "id": "atari_7800",
+   "name": "Atari 7800",
+   "fam": 2,
+   "aliases": [
+    "7800",
+    "Atari 7800 ProSystem"
+   ]
+  },
+  {
+   "id": "atari_xegs",
+   "name": "Atari XEGS",
+   "fam": 1,
+   "aliases": [
+    "XE Game System",
+    "Atari XE Game System"
+   ]
+  },
+  {
+   "id": "atari_lynx",
+   "name": "Atari Lynx",
+   "fam": 2,
+   "aliases": [
+    "Lynx",
+    "Atari Lynx II"
+   ]
+  },
+  {
+   "id": "atari_jaguar",
+   "name": "Atari Jaguar",
+   "fam": 2,
+   "aliases": [
+    "Jaguar",
+    "Atari Jaguar 64"
+   ]
+  },
+  {
+   "id": "atari_flashback",
+   "name": "Atari Flashback",
+   "fam": 1,
+   "aliases": [
+    "Atari Flashback 2",
+    "Atari Flashback Classics"
+   ]
+  },
+  {
+   "id": "atari_vcs_2021",
+   "name": "Atari VCS (2021)",
+   "fam": 1,
+   "aliases": [
+    "Atari VCS",
+    "Atari VCS 800",
+    "new Atari VCS"
+   ]
+  },
+  {
+   "id": "atari_2600_plus",
+   "name": "Atari 2600 Plus",
+   "fam": 1,
+   "aliases": [
+    "Atari 2600 plus console"
+   ]
+  },
+  {
+   "id": "atari_7800_plus",
+   "name": "Atari 7800 Plus",
+   "fam": 1,
+   "aliases": [
+    "Atari 7800 plus console"
+   ]
+  },
+  {
+   "id": "turbografx_16",
+   "name": "TurboGrafx-16",
+   "fam": 2,
+   "aliases": [
+    "PC Engine",
+    "TurboGrafx",
+    "TG-16"
+   ]
+  },
+  {
+   "id": "pc_engine_supergrafx",
+   "name": "PC Engine SuperGrafx",
+   "fam": 1,
+   "aliases": [
+    "SuperGrafx",
+    "PC Engine 2"
+   ]
+  },
+  {
+   "id": "turboexpress",
+   "name": "TurboExpress",
+   "fam": 1,
+   "aliases": [
+    "PC Engine GT"
+   ]
+  },
+  {
+   "id": "turboduo",
+   "name": "TurboDuo",
+   "fam": 1,
+   "aliases": [
+    "PC Engine Duo"
+   ]
+  },
+  {
+   "id": "pc_fx",
+   "name": "PC-FX",
+   "fam": 1,
+   "aliases": [
+    "NEC PC-FX"
+   ]
+  },
+  {
+   "id": "turbografx_16_mini",
+   "name": "TurboGrafx-16 Mini",
+   "fam": 1,
+   "aliases": [
+    "PC Engine Mini",
+    "PC Engine CoreGrafx Mini",
+    "TurboGrafx Mini"
+   ]
+  },
+  {
+   "id": "neo_geo_aes",
+   "name": "Neo Geo AES",
+   "fam": 2,
+   "aliases": [
+    "Neo Geo",
+    "Neo Geo Advanced Entertainment System",
+    "Neo Geo home console"
+   ]
+  },
+  {
+   "id": "neo_geo_cd",
+   "name": "Neo Geo CD",
+   "fam": 1,
+   "aliases": [
+    "Neo Geo CDZ"
+   ]
+  },
+  {
+   "id": "neo_geo_pocket",
+   "name": "Neo Geo Pocket",
+   "fam": 1,
+   "aliases": [
+    "NGP"
+   ]
+  },
+  {
+   "id": "neo_geo_pocket_color",
+   "name": "Neo Geo Pocket Color",
+   "fam": 1,
+   "aliases": [
+    "NGPC",
+    "Neo Geo Pocket Colour"
+   ]
+  },
+  {
+   "id": "neo_geo_x",
+   "name": "Neo Geo X",
+   "fam": 1
+  },
+  {
+   "id": "neo_geo_mini",
+   "name": "Neo Geo Mini",
+   "fam": 1
+  },
+  {
+   "id": "magnavox_odyssey",
+   "name": "Magnavox Odyssey",
+   "fam": 2,
+   "aliases": [
+    "Odyssey",
+    "Magnavox Odyssey 1",
+    "Brown Box"
+   ]
+  },
+  {
+   "id": "magnavox_odyssey_2",
+   "name": "Magnavox Odyssey 2",
+   "fam": 2,
+   "aliases": [
+    "Odyssey 2",
+    "Philips Videopac",
+    "Videopac G7000",
+    "Philips Videopac G7000",
+    "Videopac"
+   ]
+  },
+  {
+   "id": "videopac_g7400",
+   "name": "Videopac+ G7400",
+   "fam": 1
+  },
+  {
+   "id": "fairchild_channel_f",
+   "name": "Fairchild Channel F",
+   "fam": 2,
+   "aliases": [
+    "Channel F",
+    "Fairchild Video Entertainment System",
+    "Fairchild VES"
+   ]
+  },
+  {
+   "id": "rca_studio_ii",
+   "name": "RCA Studio II",
+   "fam": 1,
+   "aliases": [
+    "Studio II",
+    "RCA Studio 2"
+   ]
+  },
+  {
+   "id": "bally_astrocade",
+   "name": "Bally Astrocade",
+   "fam": 1,
+   "aliases": [
+    "Astrocade",
+    "Bally Professional Arcade"
+   ]
+  },
+  {
+   "id": "apf_mp1000",
+   "name": "APF MP1000",
+   "fam": 1,
+   "aliases": [
+    "APF M1000"
+   ]
+  },
+  {
+   "id": "interton_vc_4000",
+   "name": "Interton VC 4000",
+   "fam": 1,
+   "aliases": [
+    "VC 4000"
+   ]
+  },
+  {
+   "id": "coleco_telstar",
+   "name": "Coleco Telstar",
+   "fam": 1,
+   "aliases": [
+    "Telstar"
+   ]
+  },
+  {
+   "id": "intellivision",
+   "name": "Intellivision",
+   "fam": 2,
+   "aliases": [
+    "Mattel Intellivision",
+    "Intellivision II"
+   ]
+  },
+  {
+   "id": "colecovision",
+   "name": "ColecoVision",
+   "fam": 2
+  },
+  {
+   "id": "vectrex",
+   "name": "Vectrex",
+   "fam": 2,
+   "aliases": [
+    "GCE Vectrex",
+    "MB Vectrex"
+   ]
+  },
+  {
+   "id": "emerson_arcadia_2001",
+   "name": "Emerson Arcadia 2001",
+   "fam": 1,
+   "aliases": [
+    "Arcadia 2001"
+   ]
+  },
+  {
+   "id": "epoch_cassette_vision",
+   "name": "Epoch Cassette Vision",
+   "fam": 1,
+   "aliases": [
+    "Cassette Vision"
+   ]
+  },
+  {
+   "id": "epoch_super_cassette_vision",
+   "name": "Epoch Super Cassette Vision",
+   "fam": 1,
+   "aliases": [
+    "Super Cassette Vision"
+   ]
+  },
+  {
+   "id": "casio_pv_1000",
+   "name": "Casio PV-1000",
+   "fam": 1,
+   "aliases": [
+    "PV-1000"
+   ]
+  },
+  {
+   "id": "casio_loopy",
+   "name": "Casio Loopy",
+   "fam": 1,
+   "aliases": [
+    "Loopy"
+   ]
+  },
+  {
+   "id": "amstrad_gx4000",
+   "name": "Amstrad GX4000",
+   "fam": 1,
+   "aliases": [
+    "GX4000"
+   ]
+  },
+  {
+   "id": "commodore_64_games_system",
+   "name": "Commodore 64 Games System",
+   "fam": 1,
+   "aliases": [
+    "C64GS",
+    "C64 Games System"
+   ]
+  },
+  {
+   "id": "amiga_cd32",
+   "name": "Amiga CD32",
+   "fam": 1,
+   "aliases": [
+    "CD32",
+    "Commodore CD32"
+   ]
+  },
+  {
+   "id": "commodore_cdtv",
+   "name": "Commodore CDTV",
+   "fam": 1,
+   "aliases": [
+    "CDTV"
+   ]
+  },
+  {
+   "id": "3do_interactive_multiplayer",
+   "name": "3DO Interactive Multiplayer",
+   "fam": 2,
+   "aliases": [
+    "3DO",
+    "Panasonic 3DO",
+    "Panasonic FZ-1",
+    "GoldStar 3DO",
+    "3DO REAL",
+    "Panasonic REAL 3DO"
+   ]
+  },
+  {
+   "id": "philips_cd_i",
+   "name": "Philips CD-i",
+   "fam": 2,
+   "aliases": [
+    "CD-i",
+    "Compact Disc Interactive"
+   ]
+  },
+  {
+   "id": "pioneer_laseractive",
+   "name": "Pioneer LaserActive",
+   "fam": 1,
+   "aliases": [
+    "LaserActive"
+   ]
+  },
+  {
+   "id": "fm_towns_marty",
+   "name": "FM Towns Marty",
+   "fam": 1,
+   "aliases": [
+    "Fujitsu FM Towns Marty"
+   ]
+  },
+  {
+   "id": "bandai_playdia",
+   "name": "Bandai Playdia",
+   "fam": 1,
+   "aliases": [
+    "Playdia"
+   ]
+  },
+  {
+   "id": "apple_bandai_pippin",
+   "name": "Apple Bandai Pippin",
+   "fam": 1,
+   "aliases": [
+    "Pippin",
+    "Bandai Pippin",
+    "Pippin Atmark",
+    "Apple Pippin",
+    "Pippin @World"
+   ]
+  },
+  {
+   "id": "nuon",
+   "name": "Nuon",
+   "fam": 1,
+   "aliases": [
+    "VM Labs Nuon"
+   ]
+  },
+  {
+   "id": "super_a_can",
+   "name": "Super A'Can",
+   "fam": 1,
+   "aliases": [
+    "Funtech Super A'Can"
+   ]
+  },
+  {
+   "id": "memorex_vis",
+   "name": "Memorex VIS",
+   "fam": 1,
+   "aliases": [
+    "Tandy VIS",
+    "Video Information System"
+   ]
+  },
+  {
+   "id": "view_master_interactive_vision",
+   "name": "View-Master Interactive Vision",
+   "fam": 1,
+   "aliases": [
+    "Interactive Vision"
+   ]
+  },
+  {
+   "id": "action_max",
+   "name": "Action Max",
+   "fam": 1,
+   "aliases": [
+    "Worlds of Wonder Action Max"
+   ]
+  },
+  {
+   "id": "vtech_creativision",
+   "name": "VTech CreatiVision",
+   "fam": 1,
+   "aliases": [
+    "CreatiVision",
+    "Dick Smith Wizzard"
+   ]
+  },
+  {
+   "id": "vtech_socrates",
+   "name": "VTech Socrates",
+   "fam": 1,
+   "aliases": [
+    "Socrates console"
+   ]
+  },
+  {
+   "id": "vtech_v_smile",
+   "name": "VTech V.Smile",
+   "fam": 1,
+   "aliases": [
+    "V.Smile"
+   ]
+  },
+  {
+   "id": "vtech_v_flash",
+   "name": "VTech V.Flash",
+   "fam": 1,
+   "aliases": [
+    "V.Flash"
+   ]
+  },
+  {
+   "id": "mattel_hyperscan",
+   "name": "Mattel HyperScan",
+   "fam": 1,
+   "aliases": [
+    "HyperScan"
+   ]
+  },
+  {
+   "id": "xavixport",
+   "name": "XaviXPORT",
+   "fam": 1,
+   "aliases": [
+    "XaviX"
+   ]
+  },
+  {
+   "id": "game_wave_family_entertainment_system",
+   "name": "Game Wave Family Entertainment System",
+   "fam": 1,
+   "aliases": [
+    "Game Wave",
+    "ZAPiT Game Wave"
+   ]
+  },
+  {
+   "id": "zeebo",
+   "name": "Zeebo",
+   "fam": 1,
+   "aliases": [
+    "Zeebo console"
+   ]
+  },
+  {
+   "id": "panasonic_q",
+   "name": "Panasonic Q",
+   "fam": 1,
+   "aliases": [
+    "Panasonic Q GameCube"
+   ]
+  },
+  {
+   "id": "dendy",
+   "name": "Dendy",
+   "fam": 1,
+   "aliases": [
+    "Steepler Dendy",
+    "Dendy Classic"
+   ]
+  },
+  {
+   "id": "ouya",
+   "name": "Ouya",
+   "fam": 2,
+   "aliases": [
+    "OUYA console"
+   ]
+  },
+  {
+   "id": "gamestick",
+   "name": "GameStick",
+   "fam": 1,
+   "aliases": [
+    "PlayJam GameStick"
+   ]
+  },
+  {
+   "id": "mad_catz_m_o_j_o",
+   "name": "Mad Catz M.O.J.O.",
+   "fam": 1,
+   "aliases": [
+    "MOJO console"
+   ]
+  },
+  {
+   "id": "polymega",
+   "name": "Polymega",
+   "fam": 1,
+   "aliases": [
+    "Playmaji Polymega"
+   ]
+  },
+  {
+   "id": "evercade",
+   "name": "Evercade",
+   "fam": 2,
+   "aliases": [
+    "Evercade EXP",
+    "Evercade VS",
+    "Evercade Alpha",
+    "Blaze Evercade"
+   ]
+  },
+  {
+   "id": "analogue_pocket",
+   "name": "Analogue Pocket",
+   "fam": 2,
+   "aliases": [
+    "Analog Pocket"
+   ]
+  },
+  {
+   "id": "analogue_duo",
+   "name": "Analogue Duo",
+   "fam": 1,
+   "aliases": [
+    "Analog Duo"
+   ]
+  },
+  {
+   "id": "analogue_3d",
+   "name": "Analogue 3D",
+   "fam": 1,
+   "aliases": [
+    "Analog 3D"
+   ]
+  },
+  {
+   "id": "analogue_super_nt",
+   "name": "Analogue Super Nt",
+   "fam": 1,
+   "aliases": [
+    "Super Nt"
+   ]
+  },
+  {
+   "id": "analogue_mega_sg",
+   "name": "Analogue Mega Sg",
+   "fam": 1,
+   "aliases": [
+    "Mega Sg"
+   ]
+  },
+  {
+   "id": "analogue_nt",
+   "name": "Analogue Nt",
+   "fam": 1,
+   "aliases": [
+    "Analogue Nt mini",
+    "Nt mini"
+   ]
+  },
+  {
+   "id": "hyperkin_retron_5",
+   "name": "Hyperkin RetroN 5",
+   "fam": 1,
+   "aliases": [
+    "RetroN 5",
+    "RetroN",
+    "Hyperkin RetroN"
+   ]
+  },
+  {
+   "id": "superstation_one",
+   "name": "SuperStation One",
+   "fam": 1,
+   "aliases": [
+    "Retro Remake SuperStation One"
+   ]
+  },
+  {
+   "id": "microvision",
+   "name": "Microvision",
+   "fam": 1,
+   "aliases": [
+    "Milton Bradley Microvision",
+    "MB Microvision"
+   ]
+  },
+  {
+   "id": "entex_select_a_game",
+   "name": "Entex Select-A-Game",
+   "fam": 1,
+   "aliases": [
+    "Select-A-Game"
+   ]
+  },
+  {
+   "id": "entex_adventure_vision",
+   "name": "Entex Adventure Vision",
+   "fam": 1,
+   "aliases": [
+    "Adventure Vision"
+   ]
+  },
+  {
+   "id": "epoch_game_pocket_computer",
+   "name": "Epoch Game Pocket Computer",
+   "fam": 1,
+   "aliases": [
+    "Game Pocket Computer"
+   ]
+  },
+  {
+   "id": "gamate",
+   "name": "Gamate",
+   "fam": 1,
+   "aliases": [
+    "Bit Corporation Gamate"
+   ]
+  },
+  {
+   "id": "watara_supervision",
+   "name": "Watara Supervision",
+   "fam": 1,
+   "aliases": [
+    "Supervision",
+    "Quickshot Supervision"
+   ]
+  },
+  {
+   "id": "hartung_game_master",
+   "name": "Hartung Game Master",
+   "fam": 1,
+   "aliases": [
+    "Game Master handheld"
+   ]
+  },
+  {
+   "id": "mega_duck",
+   "name": "Mega Duck",
+   "fam": 1,
+   "aliases": [
+    "Cougar Boy",
+    "Mega Duck WG-108"
+   ]
+  },
+  {
+   "id": "game_com",
+   "name": "Game.com",
+   "fam": 1,
+   "aliases": [
+    "Tiger Game.com"
+   ]
+  },
+  {
+   "id": "tiger_r_zone",
+   "name": "Tiger R-Zone",
+   "fam": 1,
+   "aliases": [
+    "R-Zone"
+   ]
+  },
+  {
+   "id": "wonderswan",
+   "name": "WonderSwan",
+   "fam": 2,
+   "aliases": [
+    "Bandai WonderSwan"
+   ]
+  },
+  {
+   "id": "wonderswan_color",
+   "name": "WonderSwan Color",
+   "fam": 1,
+   "aliases": [
+    "WonderSwan Colour",
+    "SwanCrystal"
+   ]
+  },
+  {
+   "id": "gp32",
+   "name": "GP32",
+   "fam": 1,
+   "aliases": [
+    "GamePark GP32",
+    "Game Park 32"
+   ]
+  },
+  {
+   "id": "gp2x",
+   "name": "GP2X",
+   "fam": 1,
+   "aliases": [
+    "GP2X F-100",
+    "GP2X Wiz",
+    "GamePark GP2X"
+   ]
+  },
+  {
+   "id": "caanoo",
+   "name": "Caanoo",
+   "fam": 1,
+   "aliases": [
+    "GP2X Caanoo"
+   ]
+  },
+  {
+   "id": "openpandora",
+   "name": "OpenPandora",
+   "fam": 1,
+   "aliases": [
+    "Pandora handheld",
+    "Pandora console"
+   ]
+  },
+  {
+   "id": "gizmondo",
+   "name": "Gizmondo",
+   "fam": 1,
+   "aliases": [
+    "Tiger Telematics Gizmondo"
+   ]
+  },
+  {
+   "id": "tapwave_zodiac",
+   "name": "Tapwave Zodiac",
+   "fam": 1,
+   "aliases": [
+    "Zodiac handheld"
+   ]
+  },
+  {
+   "id": "gameking",
+   "name": "GameKing",
+   "fam": 1,
+   "aliases": [
+    "Timetop GameKing"
+   ]
+  },
+  {
+   "id": "dingoo_a320",
+   "name": "Dingoo A320",
+   "fam": 1,
+   "aliases": [
+    "Dingoo"
+   ]
+  },
+  {
+   "id": "gcw_zero",
+   "name": "GCW Zero",
+   "fam": 1
+  },
+  {
+   "id": "nvidia_shield_portable",
+   "name": "Nvidia Shield Portable",
+   "fam": 1,
+   "aliases": [
+    "Shield Portable",
+    "Nvidia Shield handheld"
+   ]
+  },
+  {
+   "id": "arduboy",
+   "name": "Arduboy",
+   "fam": 1,
+   "aliases": [
+    "Arduboy handheld"
+   ]
+  },
+  {
+   "id": "thumby",
+   "name": "Thumby",
+   "fam": 1,
+   "aliases": [
+    "TinyCircuits Thumby"
+   ]
+  },
+  {
+   "id": "playdate",
+   "name": "Playdate",
+   "fam": 2,
+   "aliases": [
+    "Panic Playdate"
+   ]
+  }
+ ],
+ "rejects": [
+  {
+   "name": "PC",
+   "note": "personal computer; PCs do not count"
+  },
+  {
+   "name": "Gaming PC",
+   "note": "PCs do not count"
+  },
+  {
+   "name": "Mac",
+   "note": "computer"
+  },
+  {
+   "name": "iPhone",
+   "note": "phone"
+  },
+  {
+   "name": "iPad",
+   "note": "tablet"
+  },
+  {
+   "name": "Android",
+   "note": "phone operating system"
+  },
+  {
+   "name": "Smartphone",
+   "note": "phones do not count"
+  },
+  {
+   "name": "Xperia Play",
+   "note": "phone"
+  },
+  {
+   "name": "Steam",
+   "note": "game store, not a console"
+  },
+  {
+   "name": "Commodore 64",
+   "note": "home computer"
+  },
+  {
+   "name": "Amiga",
+   "note": "home computer"
+  },
+  {
+   "name": "ZX Spectrum",
+   "note": "home computer"
+  },
+  {
+   "name": "MSX",
+   "note": "home computer standard"
+  },
+  {
+   "name": "Apple II",
+   "note": "home computer"
+  },
+  {
+   "name": "Atari ST",
+   "note": "home computer"
+  },
+  {
+   "name": "Atari 800",
+   "note": "home computer"
+  },
+  {
+   "name": "Atari 400",
+   "note": "home computer"
+  },
+  {
+   "name": "BBC Micro",
+   "note": "home computer"
+  },
+  {
+   "name": "Amstrad CPC",
+   "note": "home computer"
+  },
+  {
+   "name": "Coleco Adam",
+   "note": "home computer"
+  },
+  {
+   "name": "Sega SC-3000",
+   "note": "home computer"
+  },
+  {
+   "name": "Raspberry Pi",
+   "note": "single-board computer"
+  },
+  {
+   "name": "Legion Go",
+   "note": "Windows handheld gaming PC"
+  },
+  {
+   "name": "Lenovo Legion Go",
+   "note": "Windows handheld gaming PC"
+  },
+  {
+   "name": "ROG Ally",
+   "note": "Windows handheld gaming PC"
+  },
+  {
+   "name": "MSI Claw",
+   "note": "Windows handheld gaming PC"
+  },
+  {
+   "name": "Ayaneo",
+   "note": "Windows handheld gaming PC"
+  },
+  {
+   "name": "GPD Win",
+   "note": "Windows handheld gaming PC"
+  },
+  {
+   "name": "Game Boy Camera",
+   "note": "accessory"
+  },
+  {
+   "name": "Game Genie",
+   "note": "cheat cartridge"
+  },
+  {
+   "name": "Super Game Boy",
+   "note": "cartridge adapter"
+  },
+  {
+   "name": "Power Glove",
+   "note": "controller accessory"
+  },
+  {
+   "name": "Wii Remote",
+   "note": "controller"
+  },
+  {
+   "name": "Wii Balance Board",
+   "note": "accessory"
+  },
+  {
+   "name": "Joy-Con",
+   "note": "controller"
+  },
+  {
+   "name": "DualShock",
+   "note": "controller"
+  },
+  {
+   "name": "DualSense",
+   "note": "controller"
+  },
+  {
+   "name": "Kinect",
+   "note": "motion sensor accessory"
+  },
+  {
+   "name": "PlayStation Move",
+   "note": "motion controller"
+  },
+  {
+   "name": "PlayStation VR",
+   "note": "VR headset accessory"
+  },
+  {
+   "name": "Oculus Quest",
+   "note": "VR headset"
+  },
+  {
+   "name": "Meta Quest",
+   "note": "VR headset"
+  },
+  {
+   "name": "Oculus Rift",
+   "note": "VR headset"
+  },
+  {
+   "name": "HTC Vive",
+   "note": "VR headset"
+  },
+  {
+   "name": "Valve Index",
+   "note": "VR headset"
+  },
+  {
+   "name": "Steam Frame",
+   "note": "VR headset"
+  },
+  {
+   "name": "Apple Vision Pro",
+   "note": "headset"
+  },
+  {
+   "name": "Nintendo Labo",
+   "note": "cardboard accessory kit"
+  },
+  {
+   "name": "amiibo",
+   "note": "figurine"
+  },
+  {
+   "name": "Tamagotchi",
+   "note": "virtual pet toy"
+  },
+  {
+   "name": "Arcade cabinet",
+   "note": "arcade machine, not a home console"
+  },
+  {
+   "name": "Arcade",
+   "note": "arcade machine, not a home console"
+  },
+  {
+   "name": "Pac-Man",
+   "note": "game"
+  },
+  {
+   "name": "Super Mario",
+   "note": "game/character"
+  },
+  {
+   "name": "Mario",
+   "note": "character"
+  },
+  {
+   "name": "Sonic",
+   "note": "character"
+  },
+  {
+   "name": "Halo",
+   "note": "game"
+  },
+  {
+   "name": "Minecraft",
+   "note": "game"
+  },
+  {
+   "name": "Fortnite",
+   "note": "game"
+  },
+  {
+   "name": "Tetris",
+   "note": "game"
+  },
+  {
+   "name": "Wii Sports",
+   "note": "game"
+  },
+  {
+   "name": "Wii Fit",
+   "note": "game"
+  },
+  {
+   "name": "Google Stadia",
+   "note": "cloud streaming service"
+  },
+  {
+   "name": "Stadia",
+   "note": "cloud streaming service"
+  },
+  {
+   "name": "Amazon Luna",
+   "note": "cloud streaming service"
+  },
+  {
+   "name": "GeForce Now",
+   "note": "cloud streaming service"
+  },
+  {
+   "name": "Xbox Cloud Gaming",
+   "note": "cloud streaming service"
+  },
+  {
+   "name": "Xbox Game Pass",
+   "note": "subscription service"
+  },
+  {
+   "name": "Xbox Live",
+   "note": "online service"
+  },
+  {
+   "name": "PlayStation Network",
+   "note": "online service"
+  },
+  {
+   "name": "PlayStation Plus",
+   "note": "subscription service"
+  },
+  {
+   "name": "Apple TV",
+   "note": "streaming box"
+  },
+  {
+   "name": "Fire TV",
+   "note": "streaming device"
+  },
+  {
+   "name": "Chromecast",
+   "note": "streaming device"
+  },
+  {
+   "name": "Roku",
+   "note": "streaming device"
+  },
+  {
+   "name": "PlayStation 6",
+   "note": "not released as of 2026"
+  },
+  {
+   "name": "PS6",
+   "note": "not released as of 2026"
+  },
+  {
+   "name": "Switch Pro",
+   "note": "rumored, never released"
+  },
+  {
+   "name": "Xbox 720",
+   "note": "rumored name, never released"
+  },
+  {
+   "name": "Intellivision Amico",
+   "note": "never released"
+  },
+  {
+   "name": "Amico",
+   "note": "never released"
+  },
+  {
+   "name": "KFConsole",
+   "note": "never released"
+  },
+  {
+   "name": "Atari Panther",
+   "note": "cancelled"
+  },
+  {
+   "name": "Sega Neptune",
+   "note": "cancelled"
+  },
+  {
+   "name": "SNES CD",
+   "note": "cancelled"
+  },
+  {
+   "name": "Nintendo PlayStation",
+   "note": "unreleased prototype"
+  },
+  {
+   "name": "Sony",
+   "note": "company"
+  },
+  {
+   "name": "Microsoft",
+   "note": "company"
+  },
+  {
+   "name": "Valve",
+   "note": "company"
+  }
+ ],
+ "unsure": [
+  "Steam Deck",
+  "Steam Machine",
+  "ROG Xbox Ally",
+  "N-Gage",
+  "PlayStation Portal",
+  "Sega CD",
+  "Sega 32X",
+  "64DD",
+  "Famicom Disk System"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_home_video_game_consoles",
+  "https://en.wikipedia.org/wiki/List_of_handheld_game_consoles",
+  "https://en.wikipedia.org/wiki/Home_video_game_console_generations",
+  "https://www.techradar.com/gaming/consoles-pc/nothing-has-actually-changed-valve-recommits-to-a-2026-launch-for-the-steam-machine-amid-rumors-of-a-further-delay"
+ ]
+}

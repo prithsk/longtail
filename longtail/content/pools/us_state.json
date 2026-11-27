@@ -1,0 +1,1074 @@
+{
+ "promptId": "us_state",
+ "entries": [
+  {
+   "id": "alabama",
+   "name": "Alabama",
+   "aliases": [
+    "Alabamma",
+    "Alabam"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "alaska",
+   "name": "Alaska",
+   "aliases": [
+    "AK",
+    "Alaksa",
+    "Alasaka"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "arizona",
+   "name": "Arizona",
+   "aliases": [
+    "AZ",
+    "Ariz",
+    "Arizonia",
+    "Arizone"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "arkansas",
+   "name": "Arkansas",
+   "aliases": [
+    "Arkansaw",
+    "Arkansa",
+    "Arkanzas"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "california",
+   "name": "California",
+   "aliases": [
+    "CA",
+    "Calif",
+    "Cali",
+    "Californie",
+    "Kalifornien",
+    "Califonia",
+    "Californa"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "colorado",
+   "name": "Colorado",
+   "aliases": [
+    "Colo",
+    "Colorodo",
+    "Colarado"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "connecticut",
+   "name": "Connecticut",
+   "aliases": [
+    "Conn",
+    "Conneticut",
+    "Connecticutt",
+    "Connetticut",
+    "Conecticut",
+    "Connecticutte"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "delaware",
+   "name": "Delaware",
+   "aliases": [
+    "Deleware",
+    "Delware"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "florida",
+   "name": "Florida",
+   "aliases": [
+    "FL",
+    "Fla",
+    "Flordia",
+    "Floride"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "georgia",
+   "name": "Georgia",
+   "aliases": [
+    "GA",
+    "Géorgie",
+    "Georgien",
+    "Georiga"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "hawaii",
+   "name": "Hawaii",
+   "aliases": [
+    "Hawai",
+    "Hawii",
+    "Havaí"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "idaho",
+   "name": "Idaho",
+   "aliases": [
+    "Idahoe"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "illinois",
+   "name": "Illinois",
+   "aliases": [
+    "IL",
+    "Illinoise",
+    "Illinios",
+    "Illanois",
+    "Ilinois"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "indiana",
+   "name": "Indiana",
+   "aliases": [
+    "Indianna"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "iowa",
+   "name": "Iowa",
+   "aliases": [
+    "Iowah"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kansas",
+   "name": "Kansas",
+   "aliases": [
+    "KS",
+    "Kan",
+    "Kans",
+    "Kansis"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "kentucky",
+   "name": "Kentucky",
+   "aliases": [
+    "KY",
+    "Kentuckey",
+    "Kentucy"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "louisiana",
+   "name": "Louisiana",
+   "aliases": [
+    "Lousiana",
+    "Louisianna",
+    "Luisiana",
+    "Louisiane",
+    "Lousianna"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "maine",
+   "name": "Maine",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "maryland",
+   "name": "Maryland",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "massachusetts",
+   "name": "Massachusetts",
+   "aliases": [
+    "Massachusets",
+    "Massachusettes",
+    "Massachussets",
+    "Massachussetts",
+    "Masachusetts",
+    "Massachusetes"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "michigan",
+   "name": "Michigan",
+   "aliases": [
+    "Mich",
+    "Michigun",
+    "Michagan"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "minnesota",
+   "name": "Minnesota",
+   "aliases": [
+    "MN",
+    "Minn",
+    "Minnisota",
+    "Minesota",
+    "Minnesotta"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "mississippi",
+   "name": "Mississippi",
+   "aliases": [
+    "Mississipi",
+    "Missisippi",
+    "Misisipi",
+    "Missisipi",
+    "Mississipp"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "missouri",
+   "name": "Missouri",
+   "aliases": [
+    "Missourri",
+    "Misuri"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "montana",
+   "name": "Montana",
+   "aliases": [
+    "MT",
+    "Mont"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "nebraska",
+   "name": "Nebraska",
+   "aliases": [
+    "Neb",
+    "Nebr"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nevada",
+   "name": "Nevada",
+   "aliases": [
+    "NV",
+    "Nev",
+    "Nevade"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "new_hampshire",
+   "name": "New Hampshire",
+   "aliases": [
+    "NH",
+    "New Hampshir",
+    "New Hamshire"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "new_jersey",
+   "name": "New Jersey",
+   "aliases": [
+    "NJ",
+    "Nueva Jersey",
+    "Nova Jersey"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "new_mexico",
+   "name": "New Mexico",
+   "aliases": [
+    "NM",
+    "Nuevo Mexico",
+    "Novo México",
+    "Nouveau-Mexique",
+    "Nuovo Messico"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "new_york",
+   "name": "New York",
+   "aliases": [
+    "NY",
+    "New York State",
+    "NYS",
+    "Nueva York",
+    "Nova York",
+    "Nova Iorque"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "north_carolina",
+   "name": "North Carolina",
+   "aliases": [
+    "NC",
+    "N Carolina",
+    "Carolina del Norte",
+    "Carolina do Norte",
+    "Caroline du Nord",
+    "Nord-Carolina",
+    "Carolina del Nord"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "north_dakota",
+   "name": "North Dakota",
+   "aliases": [
+    "ND",
+    "N Dakota",
+    "Dakota del Norte",
+    "Dakota do Norte",
+    "Dakota du Nord"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ohio",
+   "name": "Ohio",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "oklahoma",
+   "name": "Oklahoma",
+   "aliases": [
+    "Okla",
+    "Oklahome",
+    "Oaklahoma"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "oregon",
+   "name": "Oregon",
+   "aliases": [
+    "Oreg",
+    "Oregan"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "pennsylvania",
+   "name": "Pennsylvania",
+   "aliases": [
+    "Penna",
+    "Pennsylvannia",
+    "Pensylvania",
+    "Pennsilvania",
+    "Pensilvania",
+    "Pennsylvanie",
+    "Pennsylvanien",
+    "Pennslyvania"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "rhode_island",
+   "name": "Rhode Island",
+   "aliases": [
+    "RI",
+    "Rhode Isle",
+    "Road Island",
+    "Rode Island"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "south_carolina",
+   "name": "South Carolina",
+   "aliases": [
+    "SC",
+    "S Carolina",
+    "Carolina del Sur",
+    "Carolina do Sul",
+    "Caroline du Sud",
+    "Süd-Carolina",
+    "Carolina del Sud"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "south_dakota",
+   "name": "South Dakota",
+   "aliases": [
+    "S Dakota",
+    "Dakota del Sur",
+    "Dakota do Sul",
+    "Dakota du Sud"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tennessee",
+   "name": "Tennessee",
+   "aliases": [
+    "TN",
+    "Tenn",
+    "Tennesee",
+    "Tenessee",
+    "Tennesse",
+    "Tenesee",
+    "Tennessy"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "texas",
+   "name": "Texas",
+   "aliases": [
+    "TX",
+    "Tex",
+    "Texs"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "utah",
+   "name": "Utah",
+   "aliases": [
+    "Utha"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "vermont",
+   "name": "Vermont",
+   "aliases": [
+    "VT"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "virginia",
+   "name": "Virginia",
+   "aliases": [
+    "Virgina",
+    "Virginie",
+    "Virginien"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "washington",
+   "name": "Washington",
+   "aliases": [
+    "WA",
+    "Washington State"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "west_virginia",
+   "name": "West Virginia",
+   "aliases": [
+    "WV",
+    "W Va",
+    "West Virgina",
+    "Virginia Occidental",
+    "Virgínia Ocidental",
+    "Virginie-Occidentale",
+    "Virginia Occidentale"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "wisconsin",
+   "name": "Wisconsin",
+   "aliases": [
+    "WI",
+    "Wis",
+    "Wisc",
+    "Wisconson",
+    "Wisconsen",
+    "Wisconsim"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "wyoming",
+   "name": "Wyoming",
+   "aliases": [
+    "WY",
+    "Wyo",
+    "Wyomin",
+    "Wyomming"
+   ],
+   "fam": 2
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Washington DC",
+   "note": "federal district, not a state"
+  },
+  {
+   "name": "DC",
+   "note": "federal district, not a state"
+  },
+  {
+   "name": "District of Columbia",
+   "note": "federal district, not a state"
+  },
+  {
+   "name": "Puerto Rico",
+   "note": "US territory, not a state"
+  },
+  {
+   "name": "Guam",
+   "note": "US territory, not a state"
+  },
+  {
+   "name": "US Virgin Islands",
+   "note": "US territory, not a state"
+  },
+  {
+   "name": "Virgin Islands",
+   "note": "US territory, not a state"
+  },
+  {
+   "name": "American Samoa",
+   "note": "US territory, not a state"
+  },
+  {
+   "name": "Northern Mariana Islands",
+   "note": "US territory, not a state"
+  },
+  {
+   "name": "Mariana Islands",
+   "note": "US territory, not a state"
+  },
+  {
+   "name": "Midway Atoll",
+   "note": "US minor outlying island, not a state"
+  },
+  {
+   "name": "Wake Island",
+   "note": "US minor outlying island, not a state"
+  },
+  {
+   "name": "Palmyra Atoll",
+   "note": "US minor outlying island, not a state"
+  },
+  {
+   "name": "Navassa Island",
+   "note": "US minor outlying island, not a state"
+  },
+  {
+   "name": "Baker Island",
+   "note": "US minor outlying island, not a state"
+  },
+  {
+   "name": "Johnston Atoll",
+   "note": "US minor outlying island, not a state"
+  },
+  {
+   "name": "Carolina",
+   "note": "ambiguous; North Carolina and South Carolina are the states"
+  },
+  {
+   "name": "Carolinas",
+   "note": "region of two states, not a state"
+  },
+  {
+   "name": "Dakota",
+   "note": "ambiguous; North Dakota and South Dakota are the states"
+  },
+  {
+   "name": "Dakotas",
+   "note": "region of two states, not a state"
+  },
+  {
+   "name": "Dakota Territory",
+   "note": "former territory, not a state"
+  },
+  {
+   "name": "Indian Territory",
+   "note": "former territory, not a state"
+  },
+  {
+   "name": "Oregon Territory",
+   "note": "former territory, not a state"
+  },
+  {
+   "name": "Northwest Territory",
+   "note": "former territory, not a state"
+  },
+  {
+   "name": "Louisiana Purchase",
+   "note": "land deal, not a state"
+  },
+  {
+   "name": "Jefferson",
+   "note": "proposed state that never formed"
+  },
+  {
+   "name": "State of Jefferson",
+   "note": "proposed state that never formed"
+  },
+  {
+   "name": "Franklin",
+   "note": "unrecognized 1780s state, not one of the 50"
+  },
+  {
+   "name": "State of Franklin",
+   "note": "unrecognized 1780s state, not one of the 50"
+  },
+  {
+   "name": "Deseret",
+   "note": "proposed state that never formed"
+  },
+  {
+   "name": "Sequoyah",
+   "note": "proposed state that never formed"
+  },
+  {
+   "name": "Superior",
+   "note": "proposed state that never formed"
+  },
+  {
+   "name": "Vandalia",
+   "note": "proposed colony, never a state"
+  },
+  {
+   "name": "Westsylvania",
+   "note": "proposed state that never formed"
+  },
+  {
+   "name": "Columbia",
+   "note": "not a state; District of Columbia is a federal district"
+  },
+  {
+   "name": "Colombia",
+   "note": "country in South America"
+  },
+  {
+   "name": "Mexico",
+   "note": "country; New Mexico is the state"
+  },
+  {
+   "name": "Hampshire",
+   "note": "English county; New Hampshire is the state"
+  },
+  {
+   "name": "York",
+   "note": "English city; New York is the state"
+  },
+  {
+   "name": "England",
+   "note": "country; New England is a US region, not a state"
+  },
+  {
+   "name": "New England",
+   "note": "region of six states, not a state"
+  },
+  {
+   "name": "Midwest",
+   "note": "region, not a state"
+  },
+  {
+   "name": "Pacific Northwest",
+   "note": "region, not a state"
+  },
+  {
+   "name": "Appalachia",
+   "note": "region, not a state"
+  },
+  {
+   "name": "Dixie",
+   "note": "nickname for the South, not a state"
+  },
+  {
+   "name": "Deep South",
+   "note": "region, not a state"
+  },
+  {
+   "name": "New Amsterdam",
+   "note": "colonial name of New York City"
+  },
+  {
+   "name": "New York City",
+   "note": "city, not a state"
+  },
+  {
+   "name": "NYC",
+   "note": "city, not a state"
+  },
+  {
+   "name": "Manhattan",
+   "note": "borough of New York City"
+  },
+  {
+   "name": "Brooklyn",
+   "note": "borough of New York City"
+  },
+  {
+   "name": "Long Island",
+   "note": "island in New York"
+  },
+  {
+   "name": "Staten Island",
+   "note": "borough of New York City"
+  },
+  {
+   "name": "Los Angeles",
+   "note": "city in California"
+  },
+  {
+   "name": "LA",
+   "note": "Los Angeles, a city in California"
+  },
+  {
+   "name": "Chicago",
+   "note": "city in Illinois"
+  },
+  {
+   "name": "Boston",
+   "note": "city in Massachusetts"
+  },
+  {
+   "name": "Miami",
+   "note": "city in Florida"
+  },
+  {
+   "name": "Seattle",
+   "note": "city in Washington"
+  },
+  {
+   "name": "Atlanta",
+   "note": "city in Georgia"
+  },
+  {
+   "name": "Houston",
+   "note": "city in Texas"
+  },
+  {
+   "name": "Dallas",
+   "note": "city in Texas"
+  },
+  {
+   "name": "Austin",
+   "note": "city in Texas"
+  },
+  {
+   "name": "Las Vegas",
+   "note": "city in Nevada"
+  },
+  {
+   "name": "Vegas",
+   "note": "city in Nevada"
+  },
+  {
+   "name": "Phoenix",
+   "note": "city in Arizona"
+  },
+  {
+   "name": "Detroit",
+   "note": "city in Michigan"
+  },
+  {
+   "name": "Philadelphia",
+   "note": "city in Pennsylvania"
+  },
+  {
+   "name": "San Francisco",
+   "note": "city in California"
+  },
+  {
+   "name": "Denver",
+   "note": "city in Colorado"
+  },
+  {
+   "name": "Portland",
+   "note": "city in Oregon or Maine"
+  },
+  {
+   "name": "Nashville",
+   "note": "city in Tennessee"
+  },
+  {
+   "name": "Orlando",
+   "note": "city in Florida"
+  },
+  {
+   "name": "Honolulu",
+   "note": "city in Hawaii"
+  },
+  {
+   "name": "Anchorage",
+   "note": "city in Alaska"
+  },
+  {
+   "name": "New Orleans",
+   "note": "city in Louisiana"
+  },
+  {
+   "name": "Kansas City",
+   "note": "city in Missouri and Kansas"
+  },
+  {
+   "name": "Oklahoma City",
+   "note": "city in Oklahoma"
+  },
+  {
+   "name": "Salt Lake City",
+   "note": "city in Utah"
+  },
+  {
+   "name": "Indianapolis",
+   "note": "city in Indiana"
+  },
+  {
+   "name": "Baltimore",
+   "note": "city in Maryland"
+  },
+  {
+   "name": "Memphis",
+   "note": "city in Tennessee"
+  },
+  {
+   "name": "Hollywood",
+   "note": "district of Los Angeles"
+  },
+  {
+   "name": "Silicon Valley",
+   "note": "region in California"
+  },
+  {
+   "name": "Florida Keys",
+   "note": "islands in Florida"
+  },
+  {
+   "name": "Cape Cod",
+   "note": "peninsula in Massachusetts"
+  },
+  {
+   "name": "Upper Peninsula",
+   "note": "region of Michigan"
+  },
+  {
+   "name": "Panhandle",
+   "note": "region, not a state"
+  },
+  {
+   "name": "Texas Panhandle",
+   "note": "region of Texas"
+  },
+  {
+   "name": "Ontario",
+   "note": "Canadian province"
+  },
+  {
+   "name": "Quebec",
+   "note": "Canadian province"
+  },
+  {
+   "name": "British Columbia",
+   "note": "Canadian province"
+  },
+  {
+   "name": "Alberta",
+   "note": "Canadian province"
+  },
+  {
+   "name": "Manitoba",
+   "note": "Canadian province"
+  },
+  {
+   "name": "Saskatchewan",
+   "note": "Canadian province"
+  },
+  {
+   "name": "Nova Scotia",
+   "note": "Canadian province"
+  },
+  {
+   "name": "New Brunswick",
+   "note": "Canadian province"
+  },
+  {
+   "name": "Newfoundland",
+   "note": "Canadian province"
+  },
+  {
+   "name": "Yukon",
+   "note": "Canadian territory"
+  },
+  {
+   "name": "Nunavut",
+   "note": "Canadian territory"
+  },
+  {
+   "name": "Canada",
+   "note": "country, not a US state"
+  },
+  {
+   "name": "Baja California",
+   "note": "Mexican state"
+  },
+  {
+   "name": "Sonora",
+   "note": "Mexican state"
+  },
+  {
+   "name": "Chihuahua",
+   "note": "Mexican state"
+  },
+  {
+   "name": "Coahuila",
+   "note": "Mexican state"
+  },
+  {
+   "name": "Nuevo Leon",
+   "note": "Mexican state"
+  },
+  {
+   "name": "Tamaulipas",
+   "note": "Mexican state"
+  },
+  {
+   "name": "Jalisco",
+   "note": "Mexican state"
+  },
+  {
+   "name": "Yucatan",
+   "note": "Mexican state"
+  },
+  {
+   "name": "Queensland",
+   "note": "Australian state"
+  },
+  {
+   "name": "New South Wales",
+   "note": "Australian state"
+  },
+  {
+   "name": "Victoria",
+   "note": "Australian state"
+  },
+  {
+   "name": "Tasmania",
+   "note": "Australian state"
+  },
+  {
+   "name": "Western Australia",
+   "note": "Australian state"
+  },
+  {
+   "name": "South Australia",
+   "note": "Australian state"
+  },
+  {
+   "name": "Bavaria",
+   "note": "German state"
+  },
+  {
+   "name": "Greenland",
+   "note": "Danish territory, not a US state"
+  },
+  {
+   "name": "Cuba",
+   "note": "country, not a US state"
+  },
+  {
+   "name": "Philippines",
+   "note": "country, never a US state"
+  },
+  {
+   "name": "Alta California",
+   "note": "former Mexican territory"
+  },
+  {
+   "name": "Republic of Texas",
+   "note": "former country, now the state of Texas"
+  },
+  {
+   "name": "Kingdom of Hawaii",
+   "note": "former kingdom, now the state of Hawaii"
+  },
+  {
+   "name": "India",
+   "note": "country, not Indiana"
+  },
+  {
+   "name": "Texan",
+   "note": "demonym, not a state name"
+  },
+  {
+   "name": "Californian",
+   "note": "demonym, not a state name"
+  },
+  {
+   "name": "Hawaiian",
+   "note": "demonym, not a state name"
+  },
+  {
+   "name": "Mississippi River",
+   "note": "river, not the state name"
+  },
+  {
+   "name": "Rio Grande",
+   "note": "river, not a state"
+  },
+  {
+   "name": "Yellowstone",
+   "note": "national park, not a state"
+  },
+  {
+   "name": "Kansas River",
+   "note": "river, not a state"
+  },
+  {
+   "name": "Colorado River",
+   "note": "river, not a state"
+  },
+  {
+   "name": "Ohioan",
+   "note": "demonym, not a state name"
+  },
+  {
+   "name": "Georgian",
+   "note": "demonym, not a state name"
+  }
+ ],
+ "unsure": [
+  "Jersey"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/U.S._state",
+  "https://en.wikipedia.org/wiki/List_of_states_and_territories_of_the_United_States",
+  "https://en.wikipedia.org/wiki/List_of_U.S._state_and_territory_abbreviations"
+ ]
+}

@@ -1,0 +1,285 @@
+{
+ "must_not_accept": [
+  [
+   "composer",
+   "Georg Ohm"
+  ],
+  [
+   "clothing",
+   "White cat"
+  ],
+  [
+   "wheels",
+   "Fruit tart"
+  ],
+  [
+   "reptile",
+   "Yellow-bellied glider"
+  ],
+  [
+   "famous_painting",
+   "The Sting"
+  ],
+  [
+   "wheels",
+   "Glass cutter"
+  ],
+  [
+   "breakfast_food",
+   "Pop art"
+  ],
+  [
+   "beach_thing",
+   "Desk chair"
+  ],
+  [
+   "toolbox_tool",
+   "Electric grill"
+  ],
+  [
+   "board_game",
+   "Japanese chest"
+  ],
+  [
+   "board_game",
+   "Korean chest"
+  ],
+  [
+   "furniture",
+   "Japanese chess"
+  ],
+  [
+   "furniture",
+   "Korean chess"
+  ],
+  [
+   "unit_of_measure",
+   "square root"
+  ],
+  [
+   "breakfast_food",
+   "sausage party"
+  ],
+  [
+   "fish",
+   "red rum"
+  ],
+  [
+   "fish",
+   "sand timer"
+  ],
+  [
+   "rice_dish",
+   "coconut ice"
+  ],
+  [
+   "spice_herb",
+   "great basin"
+  ],
+  [
+   "dessert",
+   "guinness lake"
+  ],
+  [
+   "best_picture",
+   "Gasablanca"
+  ],
+  [
+   "flightless_bird",
+   "Kassowary"
+  ],
+  [
+   "flower",
+   "Krysanthemum"
+  ],
+  [
+   "flower",
+   "Crisanthemem"
+  ],
+  [
+   "palindrome",
+   "Eyes"
+  ],
+  [
+   "palindrome",
+   "Rotators"
+  ],
+  [
+   "palindrome",
+   "revivers"
+  ],
+  [
+   "palindrome",
+   "pops"
+  ],
+  [
+   "palindrome",
+   "nuns"
+  ],
+  [
+   "palindrome",
+   "gigs"
+  ],
+  [
+   "palindrome",
+   "annas"
+  ],
+  [
+   "palindrome",
+   "ottos"
+  ],
+  [
+   "rhymes_with_cat",
+   "Hats"
+  ],
+  [
+   "rhymes_with_cat",
+   "Brats"
+  ],
+  [
+   "rhymes_with_cat",
+   "Slats"
+  ],
+  [
+   "rhymes_with_cat",
+   "plats"
+  ],
+  [
+   "greek_deity",
+   "Bias"
+  ],
+  [
+   "greek_deity",
+   "Dies"
+  ],
+  [
+   "african_capital",
+   "Tunes"
+  ],
+  [
+   "african_capital",
+   "Maroni"
+  ],
+  [
+   "animated_film",
+   "Up in the Air"
+  ],
+  [
+   "best_picture",
+   "rebekka"
+  ]
+ ],
+ "must_accept": [
+  [
+   "flightless_bird",
+   "Pengiun",
+   "Penguin"
+  ],
+  [
+   "best_picture",
+   "Casablanka",
+   "Casablanca"
+  ],
+  [
+   "flower",
+   "Chrysanthemem",
+   "Chrysanthemum"
+  ],
+  [
+   "palindrome",
+   "Racecar",
+   null
+  ],
+  [
+   "palindrome",
+   "Level",
+   null
+  ],
+  [
+   "palindrome",
+   "Kayak",
+   null
+  ],
+  [
+   "rhymes_with_cat",
+   "Hat",
+   null
+  ],
+  [
+   "rhymes_with_cat",
+   "Bat",
+   null
+  ],
+  [
+   "collective_noun",
+   "Pride",
+   null
+  ],
+  [
+   "landlocked_country",
+   "Chad",
+   "Chad"
+  ],
+  [
+   "car_brand",
+   "Jordan",
+   null
+  ],
+  [
+   "element",
+   "Oxygen",
+   "Oxygen"
+  ],
+  [
+   "dessert",
+   "Charlotte russe",
+   null
+  ],
+  [
+   "roman_emperor",
+   "Marcus Aurelius",
+   "Marcus Aurelius"
+  ],
+  [
+   "african_capital",
+   "Ciudad de la Paz",
+   null
+  ],
+  [
+   "wheels",
+   "Grader",
+   null
+  ],
+  [
+   "programming_language",
+   "C++",
+   "C++"
+  ],
+  [
+   "string_instrument",
+   "Lirone",
+   null
+  ]
+ ],
+ "not_reject": [
+  [
+   "dessert",
+   "Charlotte"
+  ],
+  [
+   "roman_emperor",
+   "Augusto"
+  ],
+  [
+   "roman_emperor",
+   "Aurelius"
+  ]
+ ],
+ "canon_if_accept": [
+  [
+   "roman_emperor",
+   "Aurelius",
+   "Marcus Aurelius"
+  ]
+ ]
+}

@@ -1,0 +1,1305 @@
+{
+"promptId": "long_river",
+"entries": [
+{
+"id": "nile",
+"name": "Nile",
+"aliases": [
+"Nil",
+"Nilo",
+"Nile–White Nile–Kagera",
+"Bahr an-Nil",
+"Nahr an-Nil",
+"Nile River",
+"River Nile"
+],
+"fam": 5
+},
+{
+"id": "amazon",
+"name": "Amazon",
+"aliases": [
+"Amazonas",
+"Amazone",
+"Rio Amazonas",
+"Solimões",
+"Amazon–Ucayali",
+"Amazonka",
+"Amazon River",
+"River Amazon"
+],
+"fam": 5
+},
+{
+"id": "mississippi",
+"name": "Mississippi",
+"aliases": [
+"Mississipi",
+"Missisippi",
+"Misisipi",
+"Mississippi–Missouri",
+"Old Man River",
+"Ol' Man River",
+"Mississippi River",
+"River Mississippi"
+],
+"fam": 5
+},
+{
+"id": "yangtze",
+"name": "Yangtze",
+"aliases": [
+"Yangtse",
+"Yangzi",
+"Yangtze Kiang",
+"Chang Jiang",
+"Yangtze River",
+"River Yangtze"
+],
+"fam": 5
+},
+{
+"id": "missouri",
+"name": "Missouri",
+"aliases": [
+"Big Muddy",
+"Misuri",
+"Missouri–Jefferson",
+"Missouri River",
+"River Missouri"
+],
+"fam": 4
+},
+{
+"id": "danube",
+"name": "Danube",
+"aliases": [
+"Donau",
+"Danubio",
+"Dunărea",
+"Duna",
+"Dunav",
+"Dunaj",
+"Dunay",
+"Danub",
+"Danube River",
+"River Danube"
+],
+"fam": 4
+},
+{
+"id": "volga",
+"name": "Volga",
+"aliases": [
+"Wolga",
+"Volga River",
+"River Volga"
+],
+"fam": 4
+},
+{
+"id": "congo",
+"name": "Congo",
+"aliases": [
+"Zaire",
+"Kongo",
+"Congo–Lualaba",
+"Rio Congo",
+"Fleuve Congo",
+"Congo River",
+"River Congo"
+],
+"fam": 4
+},
+{
+"id": "ganges",
+"name": "Ganges",
+"aliases": [
+"Ganga",
+"Gange",
+"Ganges–Padma",
+"Padma",
+"Ganges River",
+"River Ganges"
+],
+"fam": 4
+},
+{
+"id": "yellow_river",
+"name": "Yellow River",
+"aliases": [
+"Huang He",
+"Hwang Ho",
+"Huang Ho",
+"Fleuve Jaune",
+"Gelber Fluss",
+"Rio Amarillo"
+],
+"fam": 4
+},
+{
+"id": "mekong",
+"name": "Mekong",
+"aliases": [
+"Lancang",
+"Lancang Jiang",
+"Mae Nam Khong",
+"Mekong–Lancang",
+"Mekong River",
+"River Mekong"
+],
+"fam": 4
+},
+{
+"id": "rio_grande",
+"name": "Rio Grande",
+"aliases": [
+"Rio Bravo",
+"Rio Bravo del Norte",
+"Rio Grande River",
+"River Rio Grande"
+],
+"fam": 4
+},
+{
+"id": "colorado",
+"name": "Colorado",
+"aliases": [
+"Colorado–Green",
+"Colorado River",
+"River Colorado"
+],
+"fam": 3
+},
+{
+"id": "niger",
+"name": "Niger",
+"aliases": [
+"Joliba",
+"Djoliba",
+"Fleuve Niger",
+"Isa Ber",
+"Niger River",
+"River Niger"
+],
+"fam": 3
+},
+{
+"id": "zambezi",
+"name": "Zambezi",
+"aliases": [
+"Zambesi",
+"Zambeze",
+"Sambesi",
+"Zambezi River",
+"River Zambezi"
+],
+"fam": 3
+},
+{
+"id": "indus",
+"name": "Indus",
+"aliases": [
+"Sindhu",
+"Sindh River",
+"Indo",
+"Sênggê Zangbo",
+"Senge Zangbo",
+"Indus River",
+"River Indus"
+],
+"fam": 3
+},
+{
+"id": "euphrates",
+"name": "Euphrates",
+"aliases": [
+"Firat",
+"Fırat",
+"Furat",
+"Al-Furat",
+"Euphrat",
+"Éufrates",
+"Euphrate",
+"Shatt al-Arab–Euphrates",
+"Euphrates River",
+"River Euphrates"
+],
+"fam": 3
+},
+{
+"id": "brahmaputra",
+"name": "Brahmaputra",
+"aliases": [
+"Yarlung Tsangpo",
+"Yarlung Zangbo",
+"Tsangpo",
+"Brahmaputra–Yarlung Tsangpo",
+"Siang",
+"Dihang",
+"Bramaputra",
+"Brahmaputra River",
+"River Brahmaputra"
+],
+"fam": 3
+},
+{
+"id": "yukon",
+"name": "Yukon",
+"aliases": [
+"Yukon–Teslin",
+"Yukon River",
+"River Yukon"
+],
+"fam": 3
+},
+{
+"id": "ob",
+"name": "Ob",
+"aliases": [
+"Obi",
+"Ob–Irtysh",
+"Ob River",
+"River Ob"
+],
+"fam": 3
+},
+{
+"id": "lena",
+"name": "Lena",
+"aliases": [
+"Lena River",
+"River Lena"
+],
+"fam": 3
+},
+{
+"id": "yenisei",
+"name": "Yenisei",
+"aliases": [
+"Yenisey",
+"Enisei",
+"Jenissei",
+"Ienisseï",
+"Yenisei–Angara",
+"Yenisey–Angara–Selenga",
+"Yenisei River",
+"River Yenisei"
+],
+"fam": 3
+},
+{
+"id": "amur",
+"name": "Amur",
+"aliases": [
+"Heilong Jiang",
+"Heilongjiang River",
+"Heilong",
+"Black Dragon River",
+"Amur–Argun",
+"Amur River",
+"River Amur"
+],
+"fam": 3
+},
+{
+"id": "mackenzie",
+"name": "Mackenzie",
+"aliases": [
+"Deh Cho",
+"Mackenzie–Peace",
+"Mackenzie–Slave–Peace–Finlay",
+"Mackenzie River",
+"River Mackenzie"
+],
+"fam": 3
+},
+{
+"id": "orinoco",
+"name": "Orinoco",
+"aliases": [
+"Orinoko",
+"Río Orinoco",
+"Orinoco River",
+"River Orinoco"
+],
+"fam": 3
+},
+{
+"id": "parana",
+"name": "Paraná",
+"aliases": [
+"Rio Paraná",
+"Paraná–Río de la Plata",
+"Paraná–Rio Grande",
+"Paraná River",
+"River Paraná"
+],
+"fam": 3
+},
+{
+"id": "murray",
+"name": "Murray",
+"aliases": [
+"Millewa",
+"Murray–Darling",
+"Murray River",
+"River Murray"
+],
+"fam": 3
+},
+{
+"id": "columbia",
+"name": "Columbia",
+"aliases": [
+"Columbia–Snake",
+"Columbia River",
+"River Columbia"
+],
+"fam": 3
+},
+{
+"id": "dnieper",
+"name": "Dnieper",
+"aliases": [
+"Dnipro",
+"Dnepr",
+"Dniapro",
+"Borysthenes",
+"Dnjepr",
+"Dnieper River",
+"River Dnieper"
+],
+"fam": 3
+},
+{
+"id": "ural",
+"name": "Ural",
+"aliases": [
+"Zhayyk",
+"Zhaiyq",
+"Jayiq",
+"Yaik",
+"Ural River",
+"River Ural"
+],
+"fam": 3
+},
+{
+"id": "irrawaddy",
+"name": "Irrawaddy",
+"aliases": [
+"Ayeyarwady",
+"Ayeyarwaddy",
+"Irawadi",
+"Irrawaddy–N'Mai",
+"Irrawaddy River",
+"River Irrawaddy"
+],
+"fam": 3
+},
+{
+"id": "irtysh",
+"name": "Irtysh",
+"aliases": [
+"Irtish",
+"Irtych",
+"Ertix",
+"Ertis",
+"Yertis",
+"Irtysh River",
+"River Irtysh"
+],
+"fam": 2
+},
+{
+"id": "sao_francisco",
+"name": "São Francisco",
+"aliases": [
+"Rio São Francisco",
+"Velho Chico",
+"Opara",
+"São Francisco River",
+"River São Francisco"
+],
+"fam": 2
+},
+{
+"id": "salween",
+"name": "Salween",
+"aliases": [
+"Nu River",
+"Nu Jiang",
+"Thanlwin",
+"Salwin",
+"Salween–Nu",
+"Salween River",
+"River Salween"
+],
+"fam": 2
+},
+{
+"id": "arkansas",
+"name": "Arkansas",
+"aliases": [
+"Arkansas River",
+"River Arkansas"
+],
+"fam": 2
+},
+{
+"id": "syr_darya",
+"name": "Syr Darya",
+"aliases": [
+"Jaxartes",
+"Sir Darya",
+"Syr Darya–Naryn",
+"Syr Darya River",
+"River Syr Darya"
+],
+"fam": 2
+},
+{
+"id": "amu_darya",
+"name": "Amu Darya",
+"aliases": [
+"Oxus",
+"Jayhun",
+"Amu Darya–Panj",
+"Amu Darya River",
+"River Amu Darya"
+],
+"fam": 2
+},
+{
+"id": "orange",
+"name": "Orange",
+"aliases": [
+"Gariep",
+"Senqu",
+"Oranje",
+"Orange River",
+"River Orange"
+],
+"fam": 2
+},
+{
+"id": "tocantins",
+"name": "Tocantins",
+"aliases": [
+"Rio Tocantins",
+"Tocantins–Araguaia",
+"Tocantins River",
+"River Tocantins"
+],
+"fam": 2
+},
+{
+"id": "madeira",
+"name": "Madeira",
+"aliases": [
+"Rio Madeira",
+"Madeira–Mamoré",
+"Madeira River",
+"River Madeira"
+],
+"fam": 2
+},
+{
+"id": "paraguay",
+"name": "Paraguay",
+"aliases": [
+"Río Paraguay",
+"Rio Paraguai",
+"Paraguai",
+"Paraguay River",
+"River Paraguay"
+],
+"fam": 2
+},
+{
+"id": "red_river",
+"name": "Red River",
+"aliases": [
+"Red River of the South",
+"Red River USA",
+"Red River Texas"
+],
+"fam": 2
+},
+{
+"id": "kolyma",
+"name": "Kolyma",
+"aliases": [
+"Kolima",
+"Kolyma River",
+"River Kolyma"
+],
+"fam": 2
+},
+{
+"id": "pearl_river",
+"name": "Pearl River",
+"aliases": [
+"Zhujiang",
+"Canton River",
+"Pearl–Xi"
+],
+"fam": 2
+},
+{
+"id": "rio_negro",
+"name": "Rio Negro",
+"aliases": [
+"Negro River",
+"Río Negro Amazon",
+"Guainía",
+"Rio Negro River",
+"River Rio Negro"
+],
+"fam": 2
+},
+{
+"id": "xingu",
+"name": "Xingu",
+"aliases": [
+"Rio Xingu",
+"Shingu",
+"Xingu River",
+"River Xingu"
+],
+"fam": 2
+},
+{
+"id": "tapajos",
+"name": "Tapajós",
+"aliases": [
+"Rio Tapajós",
+"Tapajós–Teles Pires",
+"Tapajós River",
+"River Tapajós"
+],
+"fam": 2
+},
+{
+"id": "purus",
+"name": "Purus",
+"aliases": [
+"Rio Purus",
+"Purus River",
+"River Purus"
+],
+"fam": 2
+},
+{
+"id": "jurua",
+"name": "Juruá",
+"aliases": [
+"Rio Juruá",
+"Juruá River",
+"River Juruá"
+],
+"fam": 2
+},
+{
+"id": "araguaia",
+"name": "Araguaia",
+"aliases": [
+"Araguaya",
+"Rio Araguaia",
+"Araguaia River",
+"River Araguaia"
+],
+"fam": 2
+},
+{
+"id": "white_nile",
+"name": "White Nile",
+"aliases": [
+"Bahr al Abyad",
+"Bahr el Abiad",
+"Al-Bahr al-Abyad",
+"White Nile River",
+"River White Nile"
+],
+"fam": 2
+},
+{
+"id": "songhua",
+"name": "Songhua",
+"aliases": [
+"Sungari",
+"Songhua Jiang",
+"Sunggari",
+"Songhua River",
+"River Songhua"
+],
+"fam": 2
+},
+{
+"id": "tarim",
+"name": "Tarim",
+"aliases": [
+"Tarim He",
+"Tarim River",
+"River Tarim"
+],
+"fam": 2
+},
+{
+"id": "ucayali",
+"name": "Ucayali",
+"aliases": [
+"Ucayali–Apurímac",
+"Ucayali River",
+"River Ucayali"
+],
+"fam": 2
+},
+{
+"id": "lower_tunguska",
+"name": "Lower Tunguska",
+"aliases": [
+"Nizhnyaya Tunguska",
+"Nizhnaya Tunguska",
+"Lower Tunguska River",
+"River Lower Tunguska"
+],
+"fam": 1
+},
+{
+"id": "vilyuy",
+"name": "Vilyuy",
+"aliases": [
+"Vilyui",
+"Viliui",
+"Wiljui",
+"Vilui",
+"Vilyuy River",
+"River Vilyuy"
+],
+"fam": 1
+},
+{
+"id": "aldan",
+"name": "Aldan",
+"aliases": [
+"Aldan River",
+"River Aldan"
+],
+"fam": 1
+},
+{
+"id": "olenyok",
+"name": "Olenyok",
+"aliases": [
+"Olenek",
+"Olenyok River",
+"River Olenyok"
+],
+"fam": 1
+},
+{
+"id": "ishim",
+"name": "Ishim",
+"aliases": [
+"Esil",
+"Yesil",
+"Išim",
+"Ishim River",
+"River Ishim"
+],
+"fam": 1
+},
+{
+"id": "japura",
+"name": "Japurá",
+"aliases": [
+"Caquetá",
+"Yapurá",
+"Japurá River",
+"River Japurá"
+],
+"fam": 1
+},
+{
+"id": "kasai",
+"name": "Kasai",
+"aliases": [
+"Kassai",
+"Cassai",
+"Kwa",
+"Kasai River",
+"River Kasai"
+],
+"fam": 1
+},
+{
+"id": "ubangi",
+"name": "Ubangi",
+"aliases": [
+"Oubangui",
+"Ubangui",
+"Ubangi–Uele",
+"Ubangi River",
+"River Ubangi"
+],
+"fam": 1
+},
+{
+"id": "salado",
+"name": "Salado",
+"aliases": [
+"Northern Salado",
+"Salado del Norte",
+"Río Salado",
+"Juramento",
+"Salado River",
+"River Salado"
+],
+"fam": 1
+},
+{
+"id": "shebelle",
+"name": "Shebelle",
+"aliases": [
+"Shabelle",
+"Shabeelle",
+"Webi Shabeelle",
+"Wabi Shebele",
+"Shebeli",
+"Jubba–Shebelle",
+"Shebelle River",
+"River Shebelle"
+],
+"fam": 1
+},
+{
+"id": "jinsha",
+"name": "Jinsha",
+"aliases": [
+"Jinsha Jiang",
+"Golden Sands River",
+"Drichu",
+"Jinsha River",
+"River Jinsha"
+],
+"fam": 1
+},
+{
+"id": "xi_river",
+"name": "Xi River",
+"aliases": [
+"Xi Jiang",
+"West River",
+"Si Kiang",
+"Si River"
+],
+"fam": 1
+}
+],
+"rejects": [
+{
+"name": "Tigris",
+"note": "about 1,750-1,950 km; no major estimate tops 2,000 km"
+},
+{
+"name": "Thames",
+"note": "346 km"
+},
+{
+"name": "Seine",
+"note": "777 km"
+},
+{
+"name": "Rhine",
+"note": "about 1,230 km"
+},
+{
+"name": "Rhone",
+"note": "813 km"
+},
+{
+"name": "Loire",
+"note": "about 1,000 km"
+},
+{
+"name": "Elbe",
+"note": "about 1,100 km"
+},
+{
+"name": "Oder",
+"note": "about 840 km"
+},
+{
+"name": "Vistula",
+"note": "about 1,050 km"
+},
+{
+"name": "Po",
+"note": "652 km"
+},
+{
+"name": "Tiber",
+"note": "406 km"
+},
+{
+"name": "Ebro",
+"note": "930 km"
+},
+{
+"name": "Tagus",
+"note": "about 1,000 km"
+},
+{
+"name": "Douro",
+"note": "about 900 km"
+},
+{
+"name": "Guadalquivir",
+"note": "657 km"
+},
+{
+"name": "Shannon",
+"note": "360 km"
+},
+{
+"name": "Severn",
+"note": "354 km"
+},
+{
+"name": "Dniester",
+"note": "about 1,360 km"
+},
+{
+"name": "Don",
+"note": "about 1,870 km, short of 2,000 km"
+},
+{
+"name": "Kama",
+"note": "1,805 km, a Volga tributary under 2,000 km"
+},
+{
+"name": "Oka",
+"note": "about 1,500 km"
+},
+{
+"name": "Pechora",
+"note": "about 1,810 km"
+},
+{
+"name": "Northern Dvina",
+"note": "about 740 km"
+},
+{
+"name": "Neva",
+"note": "74 km"
+},
+{
+"name": "Jordan",
+"note": "about 250 km"
+},
+{
+"name": "Blue Nile",
+"note": "about 1,450 km; only the White Nile and the full Nile top 2,000 km"
+},
+{
+"name": "Hudson",
+"note": "507 km"
+},
+{
+"name": "Potomac",
+"note": "652 km"
+},
+{
+"name": "Delaware",
+"note": "about 500 km"
+},
+{
+"name": "Sacramento",
+"note": "about 715 km"
+},
+{
+"name": "Tennessee",
+"note": "about 1,050 km"
+},
+{
+"name": "Snake",
+"note": "about 1,735 km by itself; counts only as part of the Columbia-Snake system"
+},
+{
+"name": "Platte",
+"note": "about 500 km"
+},
+{
+"name": "Yellowstone",
+"note": "about 1,110 km"
+},
+{
+"name": "Canadian River",
+"note": "about 1,460 km"
+},
+{
+"name": "Pecos",
+"note": "about 1,490 km"
+},
+{
+"name": "Fraser",
+"note": "1,375 km"
+},
+{
+"name": "Peace",
+"note": "about 1,920 km; part of the Mackenzie system"
+},
+{
+"name": "Athabasca",
+"note": "about 1,230 km"
+},
+{
+"name": "Churchill",
+"note": "about 1,600 km"
+},
+{
+"name": "Kuskokwim",
+"note": "about 1,130 km"
+},
+{
+"name": "Saskatchewan",
+"note": "about 1,940 km by itself; the Nelson-Saskatchewan system is the entry"
+},
+{
+"name": "Marañón",
+"note": "about 1,740 km"
+},
+{
+"name": "Magdalena",
+"note": "about 1,530 km"
+},
+{
+"name": "Uruguay",
+"note": "about 1,840 km"
+},
+{
+"name": "Mamoré",
+"note": "about 1,930 km; part of the Madeira system"
+},
+{
+"name": "Guaviare",
+"note": "about 1,760 km"
+},
+{
+"name": "Beni",
+"note": "about 1,110 km"
+},
+{
+"name": "Limpopo",
+"note": "about 1,750 km"
+},
+{
+"name": "Senegal",
+"note": "about 1,090 km"
+},
+{
+"name": "Gambia",
+"note": "about 1,130 km"
+},
+{
+"name": "Volta",
+"note": "about 1,500 km"
+},
+{
+"name": "Okavango",
+"note": "about 1,600 km"
+},
+{
+"name": "Benue",
+"note": "about 1,400 km"
+},
+{
+"name": "Lualaba",
+"note": "upper Congo, about 1,800 km by itself; the Congo is the entry"
+},
+{
+"name": "Godavari",
+"note": "about 1,465 km"
+},
+{
+"name": "Krishna",
+"note": "about 1,400 km"
+},
+{
+"name": "Yamuna",
+"note": "about 1,380 km"
+},
+{
+"name": "Narmada",
+"note": "about 1,310 km"
+},
+{
+"name": "Kaveri",
+"note": "about 800 km"
+},
+{
+"name": "Chenab",
+"note": "under 2,000 km"
+},
+{
+"name": "Sutlej",
+"note": "about 1,450 km"
+},
+{
+"name": "Jhelum",
+"note": "about 725 km"
+},
+{
+"name": "Chao Phraya",
+"note": "about 370 km"
+},
+{
+"name": "Han River",
+"note": "under 2,000 km"
+},
+{
+"name": "Angara",
+"note": "about 1,780 km; part of the Yenisei system"
+},
+{
+"name": "Selenga",
+"note": "about 1,020 km"
+},
+{
+"name": "Vitim",
+"note": "about 1,840-1,980 km, short of 2,000 km"
+},
+{
+"name": "Stony Tunguska",
+"note": "about 1,865 km"
+},
+{
+"name": "Indigirka",
+"note": "about 1,730 km"
+},
+{
+"name": "Murrumbidgee",
+"note": "about 1,485 km"
+},
+{
+"name": "Lachlan",
+"note": "about 1,440 km"
+},
+{
+"name": "Waikato",
+"note": "425 km"
+},
+{
+"name": "Helmand",
+"note": "about 1,150 km"
+},
+{
+"name": "Kura",
+"note": "about 1,360 km"
+},
+{
+"name": "Allegheny",
+"note": "about 520 km; counts only within the Ohio-Allegheny system"
+},
+{
+"name": "Katun",
+"note": "about 690 km"
+},
+{
+"name": "Tobol",
+"note": "about 1,590 km"
+},
+{
+"name": "Liffey",
+"note": "about 125 km"
+},
+{
+"name": "Amazon rainforest",
+"note": "a forest, not a river"
+},
+{
+"name": "Nile Delta",
+"note": "a delta, not a river"
+},
+{
+"name": "Mekong Delta",
+"note": "a delta, not a river"
+},
+{
+"name": "Lake Victoria",
+"note": "a lake"
+},
+{
+"name": "Caspian Sea",
+"note": "a sea"
+},
+{
+"name": "Styx",
+"note": "mythological river"
+},
+{
+"name": "Lethe",
+"note": "mythological river"
+},
+{
+"name": "Rubicon",
+"note": "about 80 km"
+},
+{
+"name": "Mersey",
+"note": "about 110 km"
+},
+{
+"name": "Clyde",
+"note": "about 170 km"
+},
+{
+"name": "Trent",
+"note": "about 300 km"
+},
+{
+"name": "Zambia",
+"note": "a country; the Zambezi counts"
+},
+{
+"name": "Nigeria",
+"note": "a country; the Niger counts"
+},
+{
+"name": "Colorado River (Texas)",
+"note": "about 1,390 km; the western Colorado is the entry"
+},
+{
+"name": "Red River of the North",
+"note": "about 880 km"
+},
+{
+"name": "Red River (Asia)",
+"note": "about 1,150 km"
+},
+{
+"name": "Yarkand",
+"note": "about 1,100 km"
+},
+{
+"name": "Rio de la Plata",
+"note": "an estuary about 290 km long; the Paraná counts"
+},
+{
+"name": "Plate River",
+"note": "the Río de la Plata estuary; the Paraná counts"
+},
+{
+"name": "Shatt al-Arab",
+"note": "about 200 km; the Euphrates counts"
+},
+{
+"name": "Niagara",
+"note": "58 km"
+},
+{
+"name": "Detroit River",
+"note": "about 45 km"
+},
+{
+"name": "Mississippi Delta",
+"note": "a delta, not a river"
+},
+{
+"name": "Grand Canyon",
+"note": "a canyon on the Colorado"
+},
+{
+"name": "Mahanadi",
+"note": "about 860 km"
+},
+{
+"name": "Sava",
+"note": "about 990 km"
+},
+{
+"name": "Drava",
+"note": "about 710 km"
+},
+{
+"name": "Tisza",
+"note": "about 970 km"
+},
+{
+"name": "Prut",
+"note": "about 950 km"
+},
+{
+"name": "Daugava",
+"note": "about 1,020 km"
+},
+{
+"name": "Neman",
+"note": "about 940 km"
+},
+{
+"name": "Moselle",
+"note": "about 545 km"
+},
+{
+"name": "Main",
+"note": "about 525 km"
+},
+{
+"name": "Chulym",
+"note": "about 1,800 km"
+},
+{
+"name": "Green River",
+"note": "about 1,175 km; part of the Colorado system"
+},
+{
+"name": "Uele",
+"note": "about 1,210 km; part of the Ubangi system"
+},
+{
+"name": "Teles Pires",
+"note": "about 1,370 km"
+},
+{
+"name": "Red Sea",
+"note": "a sea, not a river"
+},
+{
+"name": "Jamuna",
+"note": "Bangladeshi course of the Brahmaputra; ambiguous with the Yamuna"
+},
+{
+"name": "Nelson",
+"note": "main stem under 2,000 km"
+},
+{
+"name": "Ohio",
+"note": "main stem under 2,000 km"
+}
+],
+"unsure": [
+"Juba River (Jubba River); its own length is under 2,000 km but the Jubba-Shebelle system is about 2,064 km",
+"Tigris-Euphrates",
+"Saint Lawrence",
+"Darling",
+"Içá",
+"Pilcomayo",
+"Brazos"
+],
+"sources": [
+"https://en.wikipedia.org/wiki/List_of_river_systems_by_length",
+"https://en.wikipedia.org/wiki/Darling_River",
+"https://en.wikipedia.org/wiki/White_Nile",
+"https://en.wikipedia.org/wiki/Jinsha_River",
+"https://en.wikipedia.org/wiki/Ucayali_River",
+"https://en.wikipedia.org/wiki/Shebelle_River",
+"https://en.wikipedia.org/wiki/Xi_River",
+"https://en.wikipedia.org/wiki/Kama_(river)",
+"https://en.wikipedia.org/wiki/Tigris",
+"https://en.wikipedia.org/wiki/Mamor%C3%A9_River",
+"https://en.wikipedia.org/wiki/Pilcomayo_River"
+]
+}

@@ -1,0 +1,5839 @@
+{
+ "promptId": "opera",
+ "entries": [
+  {
+   "id": "lorfeo",
+   "name": "L'Orfeo",
+   "fam": 2,
+   "aliases": [
+    "Orfeo",
+    "Monteverdi's Orfeo",
+    "L'Orfeo favola in musica"
+   ]
+  },
+  {
+   "id": "lincoronazione_di_poppea",
+   "name": "L'incoronazione di Poppea",
+   "fam": 2,
+   "aliases": [
+    "The Coronation of Poppea",
+    "Coronation of Poppea",
+    "Poppea",
+    "Incoronazione di Poppea"
+   ]
+  },
+  {
+   "id": "il_ritorno_dulisse_in_patria",
+   "name": "Il ritorno d'Ulisse in patria",
+   "fam": 1,
+   "aliases": [
+    "The Return of Ulysses",
+    "Ritorno d'Ulisse",
+    "The Return of Ulysses to His Homeland"
+   ]
+  },
+  {
+   "id": "larianna",
+   "name": "L'Arianna",
+   "fam": 1,
+   "aliases": [
+    "Arianna"
+   ]
+  },
+  {
+   "id": "dafne",
+   "name": "Dafne",
+   "fam": 1,
+   "aliases": [
+    "La Dafne"
+   ]
+  },
+  {
+   "id": "euridice",
+   "name": "Euridice",
+   "fam": 1,
+   "aliases": [
+    "L'Euridice"
+   ]
+  },
+  {
+   "id": "la_calisto",
+   "name": "La Calisto",
+   "fam": 1,
+   "aliases": [
+    "Calisto"
+   ]
+  },
+  {
+   "id": "giasone",
+   "name": "Giasone",
+   "fam": 1,
+   "aliases": [
+    "Il Giasone"
+   ]
+  },
+  {
+   "id": "lormindo",
+   "name": "L'Ormindo",
+   "fam": 1,
+   "aliases": [
+    "Ormindo"
+   ]
+  },
+  {
+   "id": "legisto",
+   "name": "L'Egisto",
+   "fam": 1
+  },
+  {
+   "id": "la_didone",
+   "name": "La Didone",
+   "fam": 1
+  },
+  {
+   "id": "ercole_amante",
+   "name": "Ercole amante",
+   "fam": 1
+  },
+  {
+   "id": "xerse",
+   "name": "Xerse",
+   "fam": 1
+  },
+  {
+   "id": "il_pomo_doro",
+   "name": "Il pomo d'oro",
+   "fam": 1
+  },
+  {
+   "id": "lorontea",
+   "name": "L'Orontea",
+   "fam": 1,
+   "aliases": [
+    "Orontea"
+   ]
+  },
+  {
+   "id": "il_santalessio",
+   "name": "Il Sant'Alessio",
+   "fam": 1,
+   "aliases": [
+    "Sant'Alessio"
+   ]
+  },
+  {
+   "id": "armide",
+   "name": "Armide",
+   "fam": 1
+  },
+  {
+   "id": "atys",
+   "name": "Atys",
+   "fam": 1
+  },
+  {
+   "id": "alceste",
+   "name": "Alceste",
+   "fam": 1
+  },
+  {
+   "id": "cadmus_et_hermione",
+   "name": "Cadmus et Hermione",
+   "fam": 1
+  },
+  {
+   "id": "psyche",
+   "name": "Psyché",
+   "fam": 1
+  },
+  {
+   "id": "thesee",
+   "name": "Thésée",
+   "fam": 1
+  },
+  {
+   "id": "persee",
+   "name": "Persée",
+   "fam": 1
+  },
+  {
+   "id": "phaeton",
+   "name": "Phaéton",
+   "fam": 1
+  },
+  {
+   "id": "roland",
+   "name": "Roland",
+   "fam": 1
+  },
+  {
+   "id": "amadis",
+   "name": "Amadis",
+   "fam": 1,
+   "aliases": [
+    "Amadis de Gaule"
+   ]
+  },
+  {
+   "id": "bellerophon",
+   "name": "Bellérophon",
+   "fam": 1
+  },
+  {
+   "id": "isis",
+   "name": "Isis",
+   "fam": 1
+  },
+  {
+   "id": "proserpine",
+   "name": "Proserpine",
+   "fam": 1
+  },
+  {
+   "id": "acis_et_galatee",
+   "name": "Acis et Galatée",
+   "fam": 1
+  },
+  {
+   "id": "medee",
+   "name": "Médée",
+   "fam": 2,
+   "aliases": [
+    "Medea",
+    "Médée Cherubini"
+   ]
+  },
+  {
+   "id": "david_et_jonathas",
+   "name": "David et Jonathas",
+   "fam": 1
+  },
+  {
+   "id": "alcyone",
+   "name": "Alcyone",
+   "fam": 1
+  },
+  {
+   "id": "tancrede",
+   "name": "Tancrède",
+   "fam": 1
+  },
+  {
+   "id": "hippolyte_et_aricie",
+   "name": "Hippolyte et Aricie",
+   "fam": 1,
+   "aliases": [
+    "Hippolyte and Aricie"
+   ]
+  },
+  {
+   "id": "castor_et_pollux",
+   "name": "Castor et Pollux",
+   "fam": 1,
+   "aliases": [
+    "Castor and Pollux"
+   ]
+  },
+  {
+   "id": "les_indes_galantes",
+   "name": "Les Indes galantes",
+   "fam": 1,
+   "aliases": [
+    "Indes galantes"
+   ]
+  },
+  {
+   "id": "dardanus",
+   "name": "Dardanus",
+   "fam": 1
+  },
+  {
+   "id": "platee",
+   "name": "Platée",
+   "fam": 1
+  },
+  {
+   "id": "zoroastre",
+   "name": "Zoroastre",
+   "fam": 1
+  },
+  {
+   "id": "les_boreades",
+   "name": "Les Boréades",
+   "fam": 1,
+   "aliases": [
+    "Boréades"
+   ]
+  },
+  {
+   "id": "les_paladins",
+   "name": "Les Paladins",
+   "fam": 1
+  },
+  {
+   "id": "nais",
+   "name": "Naïs",
+   "fam": 1
+  },
+  {
+   "id": "zais",
+   "name": "Zaïs",
+   "fam": 1
+  },
+  {
+   "id": "pigmalion",
+   "name": "Pigmalion",
+   "fam": 1
+  },
+  {
+   "id": "titon_et_laurore",
+   "name": "Titon et l'Aurore",
+   "fam": 1
+  },
+  {
+   "id": "scylla_et_glaucus",
+   "name": "Scylla et Glaucus",
+   "fam": 1
+  },
+  {
+   "id": "le_devin_du_village",
+   "name": "Le devin du village",
+   "fam": 1,
+   "aliases": [
+    "The Village Soothsayer"
+   ]
+  },
+  {
+   "id": "richard_c_ur_de_lion",
+   "name": "Richard Cœur-de-lion",
+   "fam": 1,
+   "aliases": [
+    "Richard Coeur de Lion"
+   ]
+  },
+  {
+   "id": "zemire_et_azor",
+   "name": "Zémire et Azor",
+   "fam": 1
+  },
+  {
+   "id": "le_deserteur",
+   "name": "Le déserteur",
+   "fam": 1
+  },
+  {
+   "id": "didon",
+   "name": "Didon",
+   "fam": 1
+  },
+  {
+   "id": "dipe_a_colone",
+   "name": "Œdipe à Colone",
+   "fam": 1,
+   "aliases": [
+    "Oedipe a Colone"
+   ]
+  },
+  {
+   "id": "dido_and_aeneas",
+   "name": "Dido and Aeneas",
+   "fam": 3,
+   "aliases": [
+    "Dido & Aeneas",
+    "Dido and Æneas"
+   ]
+  },
+  {
+   "id": "king_arthur",
+   "name": "King Arthur",
+   "fam": 1,
+   "aliases": [
+    "King Arthur or The British Worthy"
+   ]
+  },
+  {
+   "id": "the_fairy_queen",
+   "name": "The Fairy-Queen",
+   "fam": 1,
+   "aliases": [
+    "Fairy-Queen"
+   ]
+  },
+  {
+   "id": "the_indian_queen",
+   "name": "The Indian Queen",
+   "fam": 1
+  },
+  {
+   "id": "dioclesian",
+   "name": "Dioclesian",
+   "fam": 1,
+   "aliases": [
+    "The Prophetess"
+   ]
+  },
+  {
+   "id": "venus_and_adonis",
+   "name": "Venus and Adonis",
+   "fam": 1
+  },
+  {
+   "id": "the_beggars_opera",
+   "name": "The Beggar's Opera",
+   "fam": 2
+  },
+  {
+   "id": "artaxerxes",
+   "name": "Artaxerxes",
+   "fam": 1
+  },
+  {
+   "id": "thomas_and_sally",
+   "name": "Thomas and Sally",
+   "fam": 1
+  },
+  {
+   "id": "rinaldo",
+   "name": "Rinaldo",
+   "fam": 2
+  },
+  {
+   "id": "giulio_cesare",
+   "name": "Giulio Cesare",
+   "fam": 2,
+   "aliases": [
+    "Giulio Cesare in Egitto",
+    "Julius Caesar in Egypt"
+   ]
+  },
+  {
+   "id": "alcina",
+   "name": "Alcina",
+   "fam": 1
+  },
+  {
+   "id": "ariodante",
+   "name": "Ariodante",
+   "fam": 1
+  },
+  {
+   "id": "serse",
+   "name": "Serse",
+   "fam": 1,
+   "aliases": [
+    "Handel's Xerxes"
+   ]
+  },
+  {
+   "id": "orlando",
+   "name": "Orlando",
+   "fam": 1
+  },
+  {
+   "id": "tamerlano",
+   "name": "Tamerlano",
+   "fam": 1
+  },
+  {
+   "id": "rodelinda",
+   "name": "Rodelinda",
+   "fam": 1
+  },
+  {
+   "id": "agrippina",
+   "name": "Agrippina",
+   "fam": 1
+  },
+  {
+   "id": "radamisto",
+   "name": "Radamisto",
+   "fam": 1
+  },
+  {
+   "id": "semele",
+   "name": "Semele",
+   "fam": 1
+  },
+  {
+   "id": "admeto",
+   "name": "Admeto",
+   "fam": 1
+  },
+  {
+   "id": "partenope",
+   "name": "Partenope",
+   "fam": 1
+  },
+  {
+   "id": "ottone",
+   "name": "Ottone",
+   "fam": 1
+  },
+  {
+   "id": "alessandro",
+   "name": "Alessandro",
+   "fam": 1
+  },
+  {
+   "id": "floridante",
+   "name": "Floridante",
+   "fam": 1
+  },
+  {
+   "id": "poro",
+   "name": "Poro",
+   "fam": 1
+  },
+  {
+   "id": "ezio",
+   "name": "Ezio",
+   "fam": 1
+  },
+  {
+   "id": "sosarme",
+   "name": "Sosarme",
+   "fam": 1
+  },
+  {
+   "id": "arianna_in_creta",
+   "name": "Arianna in Creta",
+   "fam": 1
+  },
+  {
+   "id": "atalanta",
+   "name": "Atalanta",
+   "fam": 1
+  },
+  {
+   "id": "arminio",
+   "name": "Arminio",
+   "fam": 1
+  },
+  {
+   "id": "giustino",
+   "name": "Giustino",
+   "fam": 1,
+   "aliases": [
+    "Il Giustino"
+   ]
+  },
+  {
+   "id": "berenice",
+   "name": "Berenice",
+   "fam": 1
+  },
+  {
+   "id": "faramondo",
+   "name": "Faramondo",
+   "fam": 1
+  },
+  {
+   "id": "imeneo",
+   "name": "Imeneo",
+   "fam": 1
+  },
+  {
+   "id": "deidamia",
+   "name": "Deidamia",
+   "fam": 1
+  },
+  {
+   "id": "teseo",
+   "name": "Teseo",
+   "fam": 1
+  },
+  {
+   "id": "il_pastor_fido",
+   "name": "Il pastor fido",
+   "fam": 1,
+   "aliases": [
+    "The Faithful Shepherd"
+   ]
+  },
+  {
+   "id": "amadigi_di_gaula",
+   "name": "Amadigi di Gaula",
+   "fam": 1,
+   "aliases": [
+    "Amadigi"
+   ]
+  },
+  {
+   "id": "rodrigo",
+   "name": "Rodrigo",
+   "fam": 1
+  },
+  {
+   "id": "almira",
+   "name": "Almira",
+   "fam": 1
+  },
+  {
+   "id": "flavio",
+   "name": "Flavio",
+   "fam": 1
+  },
+  {
+   "id": "tolomeo",
+   "name": "Tolomeo",
+   "fam": 1
+  },
+  {
+   "id": "riccardo_primo",
+   "name": "Riccardo Primo",
+   "fam": 1
+  },
+  {
+   "id": "siroe",
+   "name": "Siroe",
+   "fam": 1
+  },
+  {
+   "id": "lotario",
+   "name": "Lotario",
+   "fam": 1
+  },
+  {
+   "id": "scipione",
+   "name": "Scipione",
+   "fam": 1
+  },
+  {
+   "id": "muzio_scevola",
+   "name": "Muzio Scevola",
+   "fam": 1
+  },
+  {
+   "id": "orlando_furioso",
+   "name": "Orlando furioso",
+   "fam": 1
+  },
+  {
+   "id": "farnace",
+   "name": "Farnace",
+   "fam": 1,
+   "aliases": [
+    "Il Farnace"
+   ]
+  },
+  {
+   "id": "griselda",
+   "name": "Griselda",
+   "fam": 1
+  },
+  {
+   "id": "lolimpiade",
+   "name": "L'Olimpiade",
+   "fam": 1,
+   "aliases": [
+    "Olimpiade"
+   ]
+  },
+  {
+   "id": "bajazet",
+   "name": "Bajazet",
+   "fam": 1
+  },
+  {
+   "id": "tito_manlio",
+   "name": "Tito Manlio",
+   "fam": 1
+  },
+  {
+   "id": "ottone_in_villa",
+   "name": "Ottone in villa",
+   "fam": 1
+  },
+  {
+   "id": "motezuma",
+   "name": "Motezuma",
+   "fam": 1
+  },
+  {
+   "id": "ercole_sul_termodonte",
+   "name": "Ercole sul Termodonte",
+   "fam": 1
+  },
+  {
+   "id": "la_fida_ninfa",
+   "name": "La fida ninfa",
+   "fam": 1
+  },
+  {
+   "id": "dorilla_in_tempe",
+   "name": "Dorilla in Tempe",
+   "fam": 1
+  },
+  {
+   "id": "arsilda_regina_di_ponto",
+   "name": "Arsilda, regina di Ponto",
+   "fam": 1,
+   "aliases": [
+    "Arsilda"
+   ]
+  },
+  {
+   "id": "catone_in_utica",
+   "name": "Catone in Utica",
+   "fam": 1
+  },
+  {
+   "id": "lincoronazione_di_dario",
+   "name": "L'incoronazione di Dario",
+   "fam": 1
+  },
+  {
+   "id": "la_verita_in_cimento",
+   "name": "La verità in cimento",
+   "fam": 1
+  },
+  {
+   "id": "teuzzone",
+   "name": "Teuzzone",
+   "fam": 1
+  },
+  {
+   "id": "orlando_finto_pazzo",
+   "name": "Orlando finto pazzo",
+   "fam": 1
+  },
+  {
+   "id": "la_serva_padrona",
+   "name": "La serva padrona",
+   "fam": 2,
+   "aliases": [
+    "Serva padrona",
+    "The Maid Turned Mistress",
+    "The Servant Turned Mistress"
+   ]
+  },
+  {
+   "id": "lo_frate_nnamorato",
+   "name": "Lo frate 'nnamorato",
+   "fam": 1
+  },
+  {
+   "id": "il_prigionier_superbo",
+   "name": "Il prigionier superbo",
+   "fam": 1
+  },
+  {
+   "id": "il_matrimonio_segreto",
+   "name": "Il matrimonio segreto",
+   "fam": 1,
+   "aliases": [
+    "The Secret Marriage",
+    "Matrimonio segreto"
+   ]
+  },
+  {
+   "id": "nina",
+   "name": "Nina",
+   "fam": 1,
+   "aliases": [
+    "Nina, o sia La pazza per amore"
+   ]
+  },
+  {
+   "id": "il_re_teodoro_in_venezia",
+   "name": "Il re Teodoro in Venezia",
+   "fam": 1
+  },
+  {
+   "id": "la_cecchina",
+   "name": "La Cecchina",
+   "fam": 1,
+   "aliases": [
+    "La buona figliuola"
+   ]
+  },
+  {
+   "id": "una_cosa_rara",
+   "name": "Una cosa rara",
+   "fam": 1
+  },
+  {
+   "id": "tarare",
+   "name": "Tarare",
+   "fam": 1,
+   "aliases": [
+    "Axur, re d'Ormus",
+    "Axur"
+   ]
+  },
+  {
+   "id": "les_danaides",
+   "name": "Les Danaïdes",
+   "fam": 1
+  },
+  {
+   "id": "prima_la_musica_e_poi_le_parole",
+   "name": "Prima la musica e poi le parole",
+   "fam": 1
+  },
+  {
+   "id": "orfeo_ed_euridice",
+   "name": "Orfeo ed Euridice",
+   "fam": 3,
+   "aliases": [
+    "Orpheus and Eurydice",
+    "Orphée et Eurydice",
+    "Orfeo ed Eurydice",
+    "Gluck's Orfeo"
+   ]
+  },
+  {
+   "id": "iphigenie_en_tauride",
+   "name": "Iphigénie en Tauride",
+   "fam": 1,
+   "aliases": [
+    "Iphigenia in Tauris"
+   ]
+  },
+  {
+   "id": "iphigenie_en_aulide",
+   "name": "Iphigénie en Aulide",
+   "fam": 1,
+   "aliases": [
+    "Iphigenia in Aulis"
+   ]
+  },
+  {
+   "id": "paride_ed_elena",
+   "name": "Paride ed Elena",
+   "fam": 1,
+   "aliases": [
+    "Paris and Helen"
+   ]
+  },
+  {
+   "id": "echo_et_narcisse",
+   "name": "Écho et Narcisse",
+   "fam": 1
+  },
+  {
+   "id": "la_rencontre_imprevue",
+   "name": "La rencontre imprévue",
+   "fam": 1
+  },
+  {
+   "id": "lisola_disabitata",
+   "name": "L'isola disabitata",
+   "fam": 1
+  },
+  {
+   "id": "armida",
+   "name": "Armida",
+   "fam": 1
+  },
+  {
+   "id": "la_fedelta_premiata",
+   "name": "La fedeltà premiata",
+   "fam": 1
+  },
+  {
+   "id": "il_mondo_della_luna",
+   "name": "Il mondo della luna",
+   "fam": 1,
+   "aliases": [
+    "The World on the Moon"
+   ]
+  },
+  {
+   "id": "orlando_paladino",
+   "name": "Orlando paladino",
+   "fam": 1
+  },
+  {
+   "id": "lanima_del_filosofo",
+   "name": "L'anima del filosofo",
+   "fam": 1
+  },
+  {
+   "id": "lo_speziale",
+   "name": "Lo speziale",
+   "fam": 1,
+   "aliases": [
+    "The Apothecary"
+   ]
+  },
+  {
+   "id": "linfedelta_delusa",
+   "name": "L'infedeltà delusa",
+   "fam": 1
+  },
+  {
+   "id": "the_marriage_of_figaro",
+   "name": "The Marriage of Figaro",
+   "fam": 4,
+   "aliases": [
+    "Le nozze di Figaro",
+    "Nozze di Figaro",
+    "Marriage of Figaro",
+    "Die Hochzeit des Figaro",
+    "Les Noces de Figaro",
+    "Las bodas de Fígaro"
+   ]
+  },
+  {
+   "id": "don_giovanni",
+   "name": "Don Giovanni",
+   "fam": 4,
+   "aliases": [
+    "Il dissoluto punito"
+   ]
+  },
+  {
+   "id": "the_magic_flute",
+   "name": "The Magic Flute",
+   "fam": 5,
+   "aliases": [
+    "Die Zauberflöte",
+    "Zauberflöte",
+    "Magic Flute",
+    "La flûte enchantée",
+    "Il flauto magico",
+    "La flauta mágica",
+    "A Flauta Mágica"
+   ]
+  },
+  {
+   "id": "cosi_fan_tutte",
+   "name": "Così fan tutte",
+   "fam": 3,
+   "aliases": [
+    "Women Are Like That",
+    "The School for Lovers"
+   ]
+  },
+  {
+   "id": "the_abduction_from_the_seraglio",
+   "name": "The Abduction from the Seraglio",
+   "fam": 2,
+   "aliases": [
+    "Die Entführung aus dem Serail",
+    "Abduction from the Seraglio",
+    "Entführung aus dem Serail",
+    "Il ratto dal serraglio"
+   ]
+  },
+  {
+   "id": "idomeneo",
+   "name": "Idomeneo",
+   "fam": 2,
+   "aliases": [
+    "Idomeneo, re di Creta"
+   ]
+  },
+  {
+   "id": "la_clemenza_di_tito",
+   "name": "La clemenza di Tito",
+   "fam": 2,
+   "aliases": [
+    "Clemenza di Tito",
+    "The Clemency of Titus"
+   ]
+  },
+  {
+   "id": "mitridate_re_di_ponto",
+   "name": "Mitridate, re di Ponto",
+   "fam": 1,
+   "aliases": [
+    "Mitridate"
+   ]
+  },
+  {
+   "id": "lucio_silla",
+   "name": "Lucio Silla",
+   "fam": 1
+  },
+  {
+   "id": "la_finta_giardiniera",
+   "name": "La finta giardiniera",
+   "fam": 1,
+   "aliases": [
+    "Finta giardiniera"
+   ]
+  },
+  {
+   "id": "il_re_pastore",
+   "name": "Il re pastore",
+   "fam": 1
+  },
+  {
+   "id": "bastien_und_bastienne",
+   "name": "Bastien und Bastienne",
+   "fam": 1,
+   "aliases": [
+    "Bastien and Bastienne"
+   ]
+  },
+  {
+   "id": "der_schauspieldirektor",
+   "name": "Der Schauspieldirektor",
+   "fam": 1,
+   "aliases": [
+    "The Impresario"
+   ]
+  },
+  {
+   "id": "zaide",
+   "name": "Zaide",
+   "fam": 1
+  },
+  {
+   "id": "la_finta_semplice",
+   "name": "La finta semplice",
+   "fam": 1
+  },
+  {
+   "id": "ascanio_in_alba",
+   "name": "Ascanio in Alba",
+   "fam": 1
+  },
+  {
+   "id": "il_sogno_di_scipione",
+   "name": "Il sogno di Scipione",
+   "fam": 1
+  },
+  {
+   "id": "apollo_et_hyacinthus",
+   "name": "Apollo et Hyacinthus",
+   "fam": 1
+  },
+  {
+   "id": "loca_del_cairo",
+   "name": "L'oca del Cairo",
+   "fam": 1
+  },
+  {
+   "id": "fidelio",
+   "name": "Fidelio",
+   "fam": 3,
+   "aliases": [
+    "Leonore"
+   ]
+  },
+  {
+   "id": "der_freischutz",
+   "name": "Der Freischütz",
+   "fam": 2,
+   "aliases": [
+    "Freischütz",
+    "The Marksman",
+    "The Freeshooter"
+   ]
+  },
+  {
+   "id": "oberon",
+   "name": "Oberon",
+   "fam": 1
+  },
+  {
+   "id": "euryanthe",
+   "name": "Euryanthe",
+   "fam": 1
+  },
+  {
+   "id": "abu_hassan",
+   "name": "Abu Hassan",
+   "fam": 1
+  },
+  {
+   "id": "die_drei_pintos",
+   "name": "Die drei Pintos",
+   "fam": 1
+  },
+  {
+   "id": "jessonda",
+   "name": "Jessonda",
+   "fam": 1
+  },
+  {
+   "id": "faust",
+   "name": "Faust",
+   "fam": 3,
+   "aliases": [
+    "Gounod's Faust"
+   ]
+  },
+  {
+   "id": "hans_heiling",
+   "name": "Hans Heiling",
+   "fam": 1
+  },
+  {
+   "id": "der_vampyr",
+   "name": "Der Vampyr",
+   "fam": 1
+  },
+  {
+   "id": "der_templer_und_die_judin",
+   "name": "Der Templer und die Jüdin",
+   "fam": 1
+  },
+  {
+   "id": "zar_und_zimmermann",
+   "name": "Zar und Zimmermann",
+   "fam": 1,
+   "aliases": [
+    "Tsar and Carpenter"
+   ]
+  },
+  {
+   "id": "der_wildschutz",
+   "name": "Der Wildschütz",
+   "fam": 1
+  },
+  {
+   "id": "undine",
+   "name": "Undine",
+   "fam": 1,
+   "aliases": [
+    "Undina"
+   ]
+  },
+  {
+   "id": "der_waffenschmied",
+   "name": "Der Waffenschmied",
+   "fam": 1
+  },
+  {
+   "id": "die_lustigen_weiber_von_windsor",
+   "name": "Die lustigen Weiber von Windsor",
+   "fam": 1,
+   "aliases": [
+    "The Merry Wives of Windsor"
+   ]
+  },
+  {
+   "id": "martha",
+   "name": "Martha",
+   "fam": 1,
+   "aliases": [
+    "Martha, oder Der Markt zu Richmond"
+   ]
+  },
+  {
+   "id": "alessandro_stradella",
+   "name": "Alessandro Stradella",
+   "fam": 1
+  },
+  {
+   "id": "der_barbier_von_bagdad",
+   "name": "Der Barbier von Bagdad",
+   "fam": 1,
+   "aliases": [
+    "The Barber of Baghdad"
+   ]
+  },
+  {
+   "id": "der_widerspenstigen_zahmung",
+   "name": "Der Widerspenstigen Zähmung",
+   "fam": 1
+  },
+  {
+   "id": "the_queen_of_sheba",
+   "name": "The Queen of Sheba",
+   "fam": 1,
+   "aliases": [
+    "Die Königin von Saba",
+    "La reine de Saba"
+   ]
+  },
+  {
+   "id": "das_heimchen_am_herd",
+   "name": "Das Heimchen am Herd",
+   "fam": 1
+  },
+  {
+   "id": "hansel_and_gretel",
+   "name": "Hansel and Gretel",
+   "fam": 3,
+   "aliases": [
+    "Hänsel und Gretel",
+    "Haensel und Gretel"
+   ]
+  },
+  {
+   "id": "konigskinder",
+   "name": "Königskinder",
+   "fam": 1,
+   "aliases": [
+    "The King's Children"
+   ]
+  },
+  {
+   "id": "der_evangelimann",
+   "name": "Der Evangelimann",
+   "fam": 1
+  },
+  {
+   "id": "der_corregidor",
+   "name": "Der Corregidor",
+   "fam": 1
+  },
+  {
+   "id": "palestrina",
+   "name": "Palestrina",
+   "fam": 1
+  },
+  {
+   "id": "tiefland",
+   "name": "Tiefland",
+   "fam": 1
+  },
+  {
+   "id": "die_feen",
+   "name": "Die Feen",
+   "fam": 1,
+   "aliases": [
+    "The Fairies"
+   ]
+  },
+  {
+   "id": "das_liebesverbot",
+   "name": "Das Liebesverbot",
+   "fam": 1,
+   "aliases": [
+    "The Ban on Love"
+   ]
+  },
+  {
+   "id": "rienzi",
+   "name": "Rienzi",
+   "fam": 1
+  },
+  {
+   "id": "the_flying_dutchman",
+   "name": "The Flying Dutchman",
+   "fam": 3,
+   "aliases": [
+    "Der fliegende Holländer",
+    "Fliegende Hollander",
+    "Flying Dutchman"
+   ]
+  },
+  {
+   "id": "tannhauser",
+   "name": "Tannhäuser",
+   "fam": 2
+  },
+  {
+   "id": "lohengrin",
+   "name": "Lohengrin",
+   "fam": 3
+  },
+  {
+   "id": "tristan_und_isolde",
+   "name": "Tristan und Isolde",
+   "fam": 3,
+   "aliases": [
+    "Tristan and Isolde"
+   ]
+  },
+  {
+   "id": "die_meistersinger_von_nurnberg",
+   "name": "Die Meistersinger von Nürnberg",
+   "fam": 2,
+   "aliases": [
+    "Die Meistersinger",
+    "Meistersinger",
+    "The Mastersingers of Nuremberg",
+    "Mastersingers",
+    "Meistersinger von Nurnberg"
+   ]
+  },
+  {
+   "id": "der_ring_des_nibelungen",
+   "name": "Der Ring des Nibelungen",
+   "fam": 3,
+   "aliases": [
+    "Ring Cycle",
+    "The Ring of the Nibelung",
+    "Ring des Nibelungen",
+    "Nibelungen Ring",
+    "Wagner's Ring",
+    "The Ring Cycle"
+   ]
+  },
+  {
+   "id": "das_rheingold",
+   "name": "Das Rheingold",
+   "fam": 2,
+   "aliases": [
+    "Rheingold",
+    "The Rhinegold",
+    "Rhinegold"
+   ]
+  },
+  {
+   "id": "die_walkure",
+   "name": "Die Walküre",
+   "fam": 3,
+   "aliases": [
+    "Walküre",
+    "The Valkyrie"
+   ]
+  },
+  {
+   "id": "siegfried",
+   "name": "Siegfried",
+   "fam": 2
+  },
+  {
+   "id": "gotterdammerung",
+   "name": "Götterdämmerung",
+   "fam": 2,
+   "aliases": [
+    "Twilight of the Gods",
+    "Goetterdaemmerung"
+   ]
+  },
+  {
+   "id": "parsifal",
+   "name": "Parsifal",
+   "fam": 2
+  },
+  {
+   "id": "the_barber_of_seville",
+   "name": "The Barber of Seville",
+   "fam": 4,
+   "aliases": [
+    "Il barbiere di Siviglia",
+    "Barber of Seville",
+    "Barbiere di Siviglia",
+    "Il barbiere",
+    "El barbero de Sevilla",
+    "Der Barbier von Sevilla"
+   ]
+  },
+  {
+   "id": "la_cenerentola",
+   "name": "La Cenerentola",
+   "fam": 2,
+   "aliases": [
+    "Cenerentola"
+   ]
+  },
+  {
+   "id": "litaliana_in_algeri",
+   "name": "L'italiana in Algeri",
+   "fam": 2,
+   "aliases": [
+    "The Italian Girl in Algiers",
+    "Italiana in Algeri"
+   ]
+  },
+  {
+   "id": "il_turco_in_italia",
+   "name": "Il turco in Italia",
+   "fam": 1,
+   "aliases": [
+    "The Turk in Italy"
+   ]
+  },
+  {
+   "id": "william_tell",
+   "name": "William Tell",
+   "fam": 3,
+   "aliases": [
+    "Guillaume Tell",
+    "Guglielmo Tell"
+   ]
+  },
+  {
+   "id": "semiramide",
+   "name": "Semiramide",
+   "fam": 1
+  },
+  {
+   "id": "tancredi",
+   "name": "Tancredi",
+   "fam": 1
+  },
+  {
+   "id": "otello",
+   "name": "Otello",
+   "fam": 3,
+   "aliases": [
+    "Otello Verdi",
+    "Otello Rossini"
+   ]
+  },
+  {
+   "id": "la_gazza_ladra",
+   "name": "La gazza ladra",
+   "fam": 2,
+   "aliases": [
+    "The Thieving Magpie",
+    "Gazza ladra"
+   ]
+  },
+  {
+   "id": "le_comte_ory",
+   "name": "Le comte Ory",
+   "fam": 1,
+   "aliases": [
+    "Count Ory"
+   ]
+  },
+  {
+   "id": "il_viaggio_a_reims",
+   "name": "Il viaggio a Reims",
+   "fam": 1,
+   "aliases": [
+    "The Journey to Reims",
+    "Viaggio a Reims"
+   ]
+  },
+  {
+   "id": "la_donna_del_lago",
+   "name": "La donna del lago",
+   "fam": 1
+  },
+  {
+   "id": "mose_in_egitto",
+   "name": "Mosè in Egitto",
+   "fam": 1,
+   "aliases": [
+    "Moses in Egypt",
+    "Moïse et Pharaon"
+   ]
+  },
+  {
+   "id": "ermione",
+   "name": "Ermione",
+   "fam": 1
+  },
+  {
+   "id": "elisabetta_regina_dinghilterra",
+   "name": "Elisabetta, regina d'Inghilterra",
+   "fam": 1
+  },
+  {
+   "id": "maometto_ii",
+   "name": "Maometto II",
+   "fam": 1,
+   "aliases": [
+    "Le siège de Corinthe",
+    "The Siege of Corinth"
+   ]
+  },
+  {
+   "id": "la_scala_di_seta",
+   "name": "La scala di seta",
+   "fam": 1,
+   "aliases": [
+    "The Silken Ladder"
+   ]
+  },
+  {
+   "id": "il_signor_bruschino",
+   "name": "Il signor Bruschino",
+   "fam": 1
+  },
+  {
+   "id": "la_cambiale_di_matrimonio",
+   "name": "La cambiale di matrimonio",
+   "fam": 1
+  },
+  {
+   "id": "loccasione_fa_il_ladro",
+   "name": "L'occasione fa il ladro",
+   "fam": 1
+  },
+  {
+   "id": "zelmira",
+   "name": "Zelmira",
+   "fam": 1
+  },
+  {
+   "id": "matilde_di_shabran",
+   "name": "Matilde di Shabran",
+   "fam": 1
+  },
+  {
+   "id": "la_pietra_del_paragone",
+   "name": "La pietra del paragone",
+   "fam": 1
+  },
+  {
+   "id": "aureliano_in_palmira",
+   "name": "Aureliano in Palmira",
+   "fam": 1
+  },
+  {
+   "id": "bianca_e_falliero",
+   "name": "Bianca e Falliero",
+   "fam": 1
+  },
+  {
+   "id": "ricciardo_e_zoraide",
+   "name": "Ricciardo e Zoraide",
+   "fam": 1
+  },
+  {
+   "id": "torvaldo_e_dorliska",
+   "name": "Torvaldo e Dorliska",
+   "fam": 1
+  },
+  {
+   "id": "adelaide_di_borgogna",
+   "name": "Adelaide di Borgogna",
+   "fam": 1
+  },
+  {
+   "id": "demetrio_e_polibio",
+   "name": "Demetrio e Polibio",
+   "fam": 1
+  },
+  {
+   "id": "ciro_in_babilonia",
+   "name": "Ciro in Babilonia",
+   "fam": 1
+  },
+  {
+   "id": "sigismondo",
+   "name": "Sigismondo",
+   "fam": 1
+  },
+  {
+   "id": "linganno_felice",
+   "name": "L'inganno felice",
+   "fam": 1
+  },
+  {
+   "id": "la_gazzetta",
+   "name": "La gazzetta",
+   "fam": 1
+  },
+  {
+   "id": "norma",
+   "name": "Norma",
+   "fam": 3
+  },
+  {
+   "id": "la_sonnambula",
+   "name": "La sonnambula",
+   "fam": 2,
+   "aliases": [
+    "The Sleepwalker",
+    "Sonnambula"
+   ]
+  },
+  {
+   "id": "i_puritani",
+   "name": "I puritani",
+   "fam": 2,
+   "aliases": [
+    "The Puritans",
+    "Puritani"
+   ]
+  },
+  {
+   "id": "i_capuleti_e_i_montecchi",
+   "name": "I Capuleti e i Montecchi",
+   "fam": 1,
+   "aliases": [
+    "The Capulets and the Montagues",
+    "Capuleti e Montecchi"
+   ]
+  },
+  {
+   "id": "il_pirata",
+   "name": "Il pirata",
+   "fam": 1
+  },
+  {
+   "id": "beatrice_di_tenda",
+   "name": "Beatrice di Tenda",
+   "fam": 1
+  },
+  {
+   "id": "la_straniera",
+   "name": "La straniera",
+   "fam": 1
+  },
+  {
+   "id": "zaira",
+   "name": "Zaira",
+   "fam": 1
+  },
+  {
+   "id": "bianca_e_fernando",
+   "name": "Bianca e Fernando",
+   "fam": 1
+  },
+  {
+   "id": "adelson_e_salvini",
+   "name": "Adelson e Salvini",
+   "fam": 1
+  },
+  {
+   "id": "lelisir_damore",
+   "name": "L'elisir d'amore",
+   "fam": 2,
+   "aliases": [
+    "The Elixir of Love",
+    "Elixir of Love",
+    "Elisir d'amore",
+    "L'elisir d'amor"
+   ]
+  },
+  {
+   "id": "lucia_di_lammermoor",
+   "name": "Lucia di Lammermoor",
+   "fam": 3,
+   "aliases": [
+    "Lucia",
+    "Lucie de Lammermoor"
+   ]
+  },
+  {
+   "id": "don_pasquale",
+   "name": "Don Pasquale",
+   "fam": 2
+  },
+  {
+   "id": "la_fille_du_regiment",
+   "name": "La fille du régiment",
+   "fam": 2,
+   "aliases": [
+    "The Daughter of the Regiment",
+    "La figlia del reggimento",
+    "Daughter of the Regiment",
+    "Fille du regiment"
+   ]
+  },
+  {
+   "id": "anna_bolena",
+   "name": "Anna Bolena",
+   "fam": 1
+  },
+  {
+   "id": "maria_stuarda",
+   "name": "Maria Stuarda",
+   "fam": 1
+  },
+  {
+   "id": "roberto_devereux",
+   "name": "Roberto Devereux",
+   "fam": 1
+  },
+  {
+   "id": "la_favorite",
+   "name": "La favorite",
+   "fam": 1,
+   "aliases": [
+    "La favorita"
+   ]
+  },
+  {
+   "id": "lucrezia_borgia",
+   "name": "Lucrezia Borgia",
+   "fam": 1
+  },
+  {
+   "id": "linda_di_chamounix",
+   "name": "Linda di Chamounix",
+   "fam": 1
+  },
+  {
+   "id": "il_campanello",
+   "name": "Il campanello",
+   "fam": 1,
+   "aliases": [
+    "Il campanello di notte"
+   ]
+  },
+  {
+   "id": "poliuto",
+   "name": "Poliuto",
+   "fam": 1,
+   "aliases": [
+    "Les martyrs"
+   ]
+  },
+  {
+   "id": "dom_sebastien",
+   "name": "Dom Sébastien",
+   "fam": 1
+  },
+  {
+   "id": "maria_di_rohan",
+   "name": "Maria di Rohan",
+   "fam": 1
+  },
+  {
+   "id": "rita",
+   "name": "Rita",
+   "fam": 1
+  },
+  {
+   "id": "le_convenienze_ed_inconvenienze_teatrali",
+   "name": "Le convenienze ed inconvenienze teatrali",
+   "fam": 1,
+   "aliases": [
+    "Viva la Mamma"
+   ]
+  },
+  {
+   "id": "lajo_nellimbarazzo",
+   "name": "L'ajo nell'imbarazzo",
+   "fam": 1
+  },
+  {
+   "id": "parisina",
+   "name": "Parisina",
+   "fam": 1
+  },
+  {
+   "id": "rosmonda_dinghilterra",
+   "name": "Rosmonda d'Inghilterra",
+   "fam": 1
+  },
+  {
+   "id": "caterina_cornaro",
+   "name": "Caterina Cornaro",
+   "fam": 1
+  },
+  {
+   "id": "gemma_di_vergy",
+   "name": "Gemma di Vergy",
+   "fam": 1
+  },
+  {
+   "id": "belisario",
+   "name": "Belisario",
+   "fam": 1
+  },
+  {
+   "id": "pia_de_tolomei",
+   "name": "Pia de' Tolomei",
+   "fam": 1
+  },
+  {
+   "id": "il_castello_di_kenilworth",
+   "name": "Il castello di Kenilworth",
+   "fam": 1,
+   "aliases": [
+    "Elisabetta al castello di Kenilworth"
+   ]
+  },
+  {
+   "id": "emilia_di_liverpool",
+   "name": "Emilia di Liverpool",
+   "fam": 1
+  },
+  {
+   "id": "torquato_tasso",
+   "name": "Torquato Tasso",
+   "fam": 1
+  },
+  {
+   "id": "marino_faliero",
+   "name": "Marino Faliero",
+   "fam": 1
+  },
+  {
+   "id": "il_furioso_allisola_di_san_domingo",
+   "name": "Il furioso all'isola di San Domingo",
+   "fam": 1
+  },
+  {
+   "id": "lassedio_di_calais",
+   "name": "L'assedio di Calais",
+   "fam": 1
+  },
+  {
+   "id": "betly",
+   "name": "Betly",
+   "fam": 1
+  },
+  {
+   "id": "il_borgomastro_di_saardam",
+   "name": "Il borgomastro di Saardam",
+   "fam": 1
+  },
+  {
+   "id": "maria_padilla",
+   "name": "Maria Padilla",
+   "fam": 1
+  },
+  {
+   "id": "il_duca_dalba",
+   "name": "Il duca d'Alba",
+   "fam": 1
+  },
+  {
+   "id": "oberto",
+   "name": "Oberto",
+   "fam": 1,
+   "aliases": [
+    "Oberto, Conte di San Bonifacio"
+   ]
+  },
+  {
+   "id": "un_giorno_di_regno",
+   "name": "Un giorno di regno",
+   "fam": 1,
+   "aliases": [
+    "King for a Day"
+   ]
+  },
+  {
+   "id": "nabucco",
+   "name": "Nabucco",
+   "fam": 3,
+   "aliases": [
+    "Nabucodonosor"
+   ]
+  },
+  {
+   "id": "i_lombardi",
+   "name": "I Lombardi",
+   "fam": 1,
+   "aliases": [
+    "I Lombardi alla prima crociata"
+   ]
+  },
+  {
+   "id": "ernani",
+   "name": "Ernani",
+   "fam": 1
+  },
+  {
+   "id": "i_due_foscari",
+   "name": "I due Foscari",
+   "fam": 1,
+   "aliases": [
+    "The Two Foscari"
+   ]
+  },
+  {
+   "id": "giovanna_darco",
+   "name": "Giovanna d'Arco",
+   "fam": 1
+  },
+  {
+   "id": "alzira",
+   "name": "Alzira",
+   "fam": 1
+  },
+  {
+   "id": "attila",
+   "name": "Attila",
+   "fam": 1
+  },
+  {
+   "id": "macbeth",
+   "name": "Macbeth",
+   "fam": 2,
+   "aliases": [
+    "Verdi's Macbeth"
+   ]
+  },
+  {
+   "id": "i_masnadieri",
+   "name": "I masnadieri",
+   "fam": 1
+  },
+  {
+   "id": "jerusalem",
+   "name": "Jérusalem",
+   "fam": 1
+  },
+  {
+   "id": "il_corsaro",
+   "name": "Il corsaro",
+   "fam": 1
+  },
+  {
+   "id": "la_battaglia_di_legnano",
+   "name": "La battaglia di Legnano",
+   "fam": 1
+  },
+  {
+   "id": "luisa_miller",
+   "name": "Luisa Miller",
+   "fam": 1
+  },
+  {
+   "id": "stiffelio",
+   "name": "Stiffelio",
+   "fam": 1
+  },
+  {
+   "id": "rigoletto",
+   "name": "Rigoletto",
+   "fam": 4
+  },
+  {
+   "id": "il_trovatore",
+   "name": "Il trovatore",
+   "fam": 3,
+   "aliases": [
+    "Trovatore",
+    "The Troubadour",
+    "Il travatore"
+   ]
+  },
+  {
+   "id": "la_traviata",
+   "name": "La traviata",
+   "fam": 5,
+   "aliases": [
+    "Traviata",
+    "La Traviatta",
+    "The Fallen Woman"
+   ]
+  },
+  {
+   "id": "les_vepres_siciliennes",
+   "name": "Les vêpres siciliennes",
+   "fam": 1,
+   "aliases": [
+    "I vespri siciliani",
+    "Vespri siciliani"
+   ]
+  },
+  {
+   "id": "simon_boccanegra",
+   "name": "Simon Boccanegra",
+   "fam": 1
+  },
+  {
+   "id": "aroldo",
+   "name": "Aroldo",
+   "fam": 1
+  },
+  {
+   "id": "un_ballo_in_maschera",
+   "name": "Un ballo in maschera",
+   "fam": 2,
+   "aliases": [
+    "A Masked Ball",
+    "Ballo in maschera",
+    "The Masked Ball"
+   ]
+  },
+  {
+   "id": "la_forza_del_destino",
+   "name": "La forza del destino",
+   "fam": 2,
+   "aliases": [
+    "The Force of Destiny",
+    "Forza del destino",
+    "The Power of Fate"
+   ]
+  },
+  {
+   "id": "don_carlos",
+   "name": "Don Carlos",
+   "fam": 2,
+   "aliases": [
+    "Don Carlo"
+   ]
+  },
+  {
+   "id": "aida",
+   "name": "Aida",
+   "fam": 4
+  },
+  {
+   "id": "falstaff",
+   "name": "Falstaff",
+   "fam": 2
+  },
+  {
+   "id": "mefistofele",
+   "name": "Mefistofele",
+   "fam": 1
+  },
+  {
+   "id": "nerone",
+   "name": "Nerone",
+   "fam": 1
+  },
+  {
+   "id": "la_gioconda",
+   "name": "La Gioconda",
+   "fam": 2,
+   "aliases": [
+    "Gioconda"
+   ]
+  },
+  {
+   "id": "i_promessi_sposi",
+   "name": "I promessi sposi",
+   "fam": 1
+  },
+  {
+   "id": "il_guarany",
+   "name": "Il Guarany",
+   "fam": 1,
+   "aliases": [
+    "Il Guarani"
+   ]
+  },
+  {
+   "id": "lo_schiavo",
+   "name": "Lo schiavo",
+   "fam": 1
+  },
+  {
+   "id": "la_wally",
+   "name": "La Wally",
+   "fam": 1
+  },
+  {
+   "id": "loreley",
+   "name": "Loreley",
+   "fam": 1
+  },
+  {
+   "id": "cavalleria_rusticana",
+   "name": "Cavalleria rusticana",
+   "fam": 3,
+   "aliases": [
+    "Cavalleria",
+    "Rustic Chivalry"
+   ]
+  },
+  {
+   "id": "pagliacci",
+   "name": "Pagliacci",
+   "fam": 3,
+   "aliases": [
+    "I Pagliacci"
+   ]
+  },
+  {
+   "id": "zaza",
+   "name": "Zazà",
+   "fam": 1
+  },
+  {
+   "id": "lamico_fritz",
+   "name": "L'amico Fritz",
+   "fam": 1
+  },
+  {
+   "id": "iris",
+   "name": "Iris",
+   "fam": 1
+  },
+  {
+   "id": "isabeau",
+   "name": "Isabeau",
+   "fam": 1
+  },
+  {
+   "id": "le_maschere",
+   "name": "Le maschere",
+   "fam": 1
+  },
+  {
+   "id": "guglielmo_ratcliff",
+   "name": "Guglielmo Ratcliff",
+   "fam": 1
+  },
+  {
+   "id": "il_piccolo_marat",
+   "name": "Il piccolo Marat",
+   "fam": 1
+  },
+  {
+   "id": "lodoletta",
+   "name": "Lodoletta",
+   "fam": 1
+  },
+  {
+   "id": "andrea_chenier",
+   "name": "Andrea Chénier",
+   "fam": 2
+  },
+  {
+   "id": "fedora",
+   "name": "Fedora",
+   "fam": 1
+  },
+  {
+   "id": "siberia",
+   "name": "Siberia",
+   "fam": 1
+  },
+  {
+   "id": "madame_sans_gene",
+   "name": "Madame Sans-Gêne",
+   "fam": 1
+  },
+  {
+   "id": "adriana_lecouvreur",
+   "name": "Adriana Lecouvreur",
+   "fam": 1
+  },
+  {
+   "id": "larlesiana",
+   "name": "L'arlesiana",
+   "fam": 1
+  },
+  {
+   "id": "francesca_da_rimini",
+   "name": "Francesca da Rimini",
+   "fam": 1
+  },
+  {
+   "id": "lamore_dei_tre_re",
+   "name": "L'amore dei tre re",
+   "fam": 1,
+   "aliases": [
+    "The Love of Three Kings"
+   ]
+  },
+  {
+   "id": "il_segreto_di_susanna",
+   "name": "Il segreto di Susanna",
+   "fam": 1,
+   "aliases": [
+    "Susanna's Secret"
+   ]
+  },
+  {
+   "id": "i_quatro_rusteghi",
+   "name": "I quatro rusteghi",
+   "fam": 1,
+   "aliases": [
+    "I quattro rusteghi",
+    "The School for Fathers"
+   ]
+  },
+  {
+   "id": "il_campiello",
+   "name": "Il campiello",
+   "fam": 1
+  },
+  {
+   "id": "sly",
+   "name": "Sly",
+   "fam": 1
+  },
+  {
+   "id": "la_fiamma",
+   "name": "La fiamma",
+   "fam": 1
+  },
+  {
+   "id": "belfagor",
+   "name": "Belfagor",
+   "fam": 1
+  },
+  {
+   "id": "doktor_faust",
+   "name": "Doktor Faust",
+   "fam": 1,
+   "aliases": [
+    "Doctor Faust"
+   ]
+  },
+  {
+   "id": "arlecchino",
+   "name": "Arlecchino",
+   "fam": 1
+  },
+  {
+   "id": "risurrezione",
+   "name": "Risurrezione",
+   "fam": 1
+  },
+  {
+   "id": "cyrano_de_bergerac",
+   "name": "Cyrano de Bergerac",
+   "fam": 1
+  },
+  {
+   "id": "assassinio_nella_cattedrale",
+   "name": "Assassinio nella cattedrale",
+   "fam": 1
+  },
+  {
+   "id": "germania",
+   "name": "Germania",
+   "fam": 1
+  },
+  {
+   "id": "il_giuramento",
+   "name": "Il giuramento",
+   "fam": 1
+  },
+  {
+   "id": "la_vestale",
+   "name": "La vestale",
+   "fam": 1,
+   "aliases": [
+    "The Vestal Virgin"
+   ]
+  },
+  {
+   "id": "saffo",
+   "name": "Saffo",
+   "fam": 1
+  },
+  {
+   "id": "crispino_e_la_comare",
+   "name": "Crispino e la comare",
+   "fam": 1
+  },
+  {
+   "id": "il_prigioniero",
+   "name": "Il prigioniero",
+   "fam": 1
+  },
+  {
+   "id": "ulisse",
+   "name": "Ulisse",
+   "fam": 1
+  },
+  {
+   "id": "volo_di_notte",
+   "name": "Volo di notte",
+   "fam": 1
+  },
+  {
+   "id": "intolleranza_1960",
+   "name": "Intolleranza 1960",
+   "fam": 1,
+   "aliases": [
+    "Intolleranza"
+   ]
+  },
+  {
+   "id": "prometeo",
+   "name": "Prometeo",
+   "fam": 1
+  },
+  {
+   "id": "un_re_in_ascolto",
+   "name": "Un re in ascolto",
+   "fam": 1
+  },
+  {
+   "id": "luci_mie_traditrici",
+   "name": "Luci mie traditrici",
+   "fam": 1
+  },
+  {
+   "id": "il_cappello_di_paglia_di_firenze",
+   "name": "Il cappello di paglia di Firenze",
+   "fam": 1
+  },
+  {
+   "id": "le_villi",
+   "name": "Le Villi",
+   "fam": 1,
+   "aliases": [
+    "The Willis"
+   ]
+  },
+  {
+   "id": "edgar",
+   "name": "Edgar",
+   "fam": 1
+  },
+  {
+   "id": "manon_lescaut",
+   "name": "Manon Lescaut",
+   "fam": 2
+  },
+  {
+   "id": "la_boheme",
+   "name": "La bohème",
+   "fam": 5,
+   "aliases": [
+    "Bohème"
+   ]
+  },
+  {
+   "id": "tosca",
+   "name": "Tosca",
+   "fam": 4
+  },
+  {
+   "id": "madama_butterfly",
+   "name": "Madama Butterfly",
+   "fam": 5,
+   "aliases": [
+    "Madame Butterfly",
+    "Madam Butterfly",
+    "Madama Buterfly"
+   ]
+  },
+  {
+   "id": "la_fanciulla_del_west",
+   "name": "La fanciulla del West",
+   "fam": 1,
+   "aliases": [
+    "The Girl of the Golden West",
+    "Fanciulla del West"
+   ]
+  },
+  {
+   "id": "la_rondine",
+   "name": "La rondine",
+   "fam": 1
+  },
+  {
+   "id": "il_trittico",
+   "name": "Il trittico",
+   "fam": 1,
+   "aliases": [
+    "Trittico",
+    "The Triptych"
+   ]
+  },
+  {
+   "id": "il_tabarro",
+   "name": "Il tabarro",
+   "fam": 1
+  },
+  {
+   "id": "suor_angelica",
+   "name": "Suor Angelica",
+   "fam": 1,
+   "aliases": [
+    "Sister Angelica"
+   ]
+  },
+  {
+   "id": "gianni_schicchi",
+   "name": "Gianni Schicchi",
+   "fam": 2
+  },
+  {
+   "id": "turandot",
+   "name": "Turandot",
+   "fam": 4,
+   "aliases": [
+    "Turandotte"
+   ]
+  },
+  {
+   "id": "la_dame_blanche",
+   "name": "La dame blanche",
+   "fam": 1
+  },
+  {
+   "id": "le_calife_de_bagdad",
+   "name": "Le calife de Bagdad",
+   "fam": 1
+  },
+  {
+   "id": "la_muette_de_portici",
+   "name": "La muette de Portici",
+   "fam": 1,
+   "aliases": [
+    "Masaniello",
+    "The Mute Girl of Portici"
+   ]
+  },
+  {
+   "id": "fra_diavolo",
+   "name": "Fra Diavolo",
+   "fam": 1
+  },
+  {
+   "id": "le_domino_noir",
+   "name": "Le domino noir",
+   "fam": 1,
+   "aliases": [
+    "The Black Domino"
+   ]
+  },
+  {
+   "id": "gustave_iii",
+   "name": "Gustave III",
+   "fam": 1
+  },
+  {
+   "id": "zampa",
+   "name": "Zampa",
+   "fam": 1
+  },
+  {
+   "id": "le_pre_aux_clercs",
+   "name": "Le pré aux clercs",
+   "fam": 1
+  },
+  {
+   "id": "le_postillon_de_lonjumeau",
+   "name": "Le postillon de Lonjumeau",
+   "fam": 1,
+   "aliases": [
+    "The Postilion of Lonjumeau"
+   ]
+  },
+  {
+   "id": "si_jetais_roi",
+   "name": "Si j'étais roi",
+   "fam": 1
+  },
+  {
+   "id": "la_juive",
+   "name": "La Juive",
+   "fam": 1,
+   "aliases": [
+    "The Jewess"
+   ]
+  },
+  {
+   "id": "robert_le_diable",
+   "name": "Robert le diable",
+   "fam": 1,
+   "aliases": [
+    "Robert the Devil"
+   ]
+  },
+  {
+   "id": "les_huguenots",
+   "name": "Les Huguenots",
+   "fam": 1,
+   "aliases": [
+    "The Huguenots",
+    "Gli Ugonotti"
+   ]
+  },
+  {
+   "id": "le_prophete",
+   "name": "Le prophète",
+   "fam": 1
+  },
+  {
+   "id": "lafricaine",
+   "name": "L'Africaine",
+   "fam": 1,
+   "aliases": [
+    "L'Africana",
+    "The African Woman"
+   ]
+  },
+  {
+   "id": "dinorah",
+   "name": "Dinorah",
+   "fam": 1,
+   "aliases": [
+    "Le pardon de Ploërmel"
+   ]
+  },
+  {
+   "id": "il_crociato_in_egitto",
+   "name": "Il crociato in Egitto",
+   "fam": 1
+  },
+  {
+   "id": "letoile_du_nord",
+   "name": "L'étoile du nord",
+   "fam": 1
+  },
+  {
+   "id": "les_troyens",
+   "name": "Les Troyens",
+   "fam": 2,
+   "aliases": [
+    "Les Troyens Berlioz"
+   ]
+  },
+  {
+   "id": "benvenuto_cellini",
+   "name": "Benvenuto Cellini",
+   "fam": 1
+  },
+  {
+   "id": "beatrice_et_benedict",
+   "name": "Béatrice et Bénédict",
+   "fam": 1,
+   "aliases": [
+    "Beatrice and Benedict"
+   ]
+  },
+  {
+   "id": "romeo_et_juliette",
+   "name": "Roméo et Juliette",
+   "fam": 2,
+   "aliases": [
+    "Gounod's Romeo and Juliet"
+   ]
+  },
+  {
+   "id": "mireille",
+   "name": "Mireille",
+   "fam": 1
+  },
+  {
+   "id": "sapho",
+   "name": "Sapho",
+   "fam": 1
+  },
+  {
+   "id": "le_medecin_malgre_lui",
+   "name": "Le médecin malgré lui",
+   "fam": 1
+  },
+  {
+   "id": "philemon_et_baucis",
+   "name": "Philémon et Baucis",
+   "fam": 1
+  },
+  {
+   "id": "cinq_mars",
+   "name": "Cinq-Mars",
+   "fam": 1
+  },
+  {
+   "id": "polyeucte",
+   "name": "Polyeucte",
+   "fam": 1
+  },
+  {
+   "id": "mignon",
+   "name": "Mignon",
+   "fam": 1
+  },
+  {
+   "id": "hamlet",
+   "name": "Hamlet",
+   "fam": 1
+  },
+  {
+   "id": "carmen",
+   "name": "Carmen",
+   "fam": 5,
+   "aliases": [
+    "Bizet's Carmen"
+   ]
+  },
+  {
+   "id": "les_pecheurs_de_perles",
+   "name": "Les pêcheurs de perles",
+   "fam": 2,
+   "aliases": [
+    "The Pearl Fishers",
+    "Pearl Fishers",
+    "I pescatori di perle"
+   ]
+  },
+  {
+   "id": "la_jolie_fille_de_perth",
+   "name": "La jolie fille de Perth",
+   "fam": 1,
+   "aliases": [
+    "The Fair Maid of Perth"
+   ]
+  },
+  {
+   "id": "djamileh",
+   "name": "Djamileh",
+   "fam": 1
+  },
+  {
+   "id": "le_docteur_miracle",
+   "name": "Le docteur Miracle",
+   "fam": 1
+  },
+  {
+   "id": "don_procopio",
+   "name": "Don Procopio",
+   "fam": 1
+  },
+  {
+   "id": "lakme",
+   "name": "Lakmé",
+   "fam": 2
+  },
+  {
+   "id": "le_roi_la_dit",
+   "name": "Le roi l'a dit",
+   "fam": 1
+  },
+  {
+   "id": "manon",
+   "name": "Manon",
+   "fam": 2
+  },
+  {
+   "id": "werther",
+   "name": "Werther",
+   "fam": 2
+  },
+  {
+   "id": "thais",
+   "name": "Thaïs",
+   "fam": 1
+  },
+  {
+   "id": "herodiade",
+   "name": "Hérodiade",
+   "fam": 1
+  },
+  {
+   "id": "le_cid",
+   "name": "Le Cid",
+   "fam": 1
+  },
+  {
+   "id": "don_quichotte",
+   "name": "Don Quichotte",
+   "fam": 1
+  },
+  {
+   "id": "cendrillon",
+   "name": "Cendrillon",
+   "fam": 1
+  },
+  {
+   "id": "esclarmonde",
+   "name": "Esclarmonde",
+   "fam": 1
+  },
+  {
+   "id": "le_jongleur_de_notre_dame",
+   "name": "Le jongleur de Notre-Dame",
+   "fam": 1,
+   "aliases": [
+    "The Juggler of Notre Dame"
+   ]
+  },
+  {
+   "id": "cherubin",
+   "name": "Chérubin",
+   "fam": 1
+  },
+  {
+   "id": "la_navarraise",
+   "name": "La Navarraise",
+   "fam": 1
+  },
+  {
+   "id": "le_roi_de_lahore",
+   "name": "Le roi de Lahore",
+   "fam": 1
+  },
+  {
+   "id": "griselidis",
+   "name": "Grisélidis",
+   "fam": 1
+  },
+  {
+   "id": "therese",
+   "name": "Thérèse",
+   "fam": 1
+  },
+  {
+   "id": "le_portrait_de_manon",
+   "name": "Le portrait de Manon",
+   "fam": 1
+  },
+  {
+   "id": "cleopatre",
+   "name": "Cléopâtre",
+   "fam": 1
+  },
+  {
+   "id": "panurge",
+   "name": "Panurge",
+   "fam": 1
+  },
+  {
+   "id": "le_roi_dys",
+   "name": "Le roi d'Ys",
+   "fam": 1,
+   "aliases": [
+    "The King of Ys"
+   ]
+  },
+  {
+   "id": "samson_et_dalila",
+   "name": "Samson et Dalila",
+   "fam": 2,
+   "aliases": [
+    "Samson and Delilah",
+    "Samson and Dalila",
+    "Samson et Delila"
+   ]
+  },
+  {
+   "id": "henry_viii",
+   "name": "Henry VIII",
+   "fam": 1
+  },
+  {
+   "id": "ascanio",
+   "name": "Ascanio",
+   "fam": 1
+  },
+  {
+   "id": "phryne",
+   "name": "Phryné",
+   "fam": 1
+  },
+  {
+   "id": "la_princesse_jaune",
+   "name": "La princesse jaune",
+   "fam": 1
+  },
+  {
+   "id": "letoile",
+   "name": "L'étoile",
+   "fam": 1
+  },
+  {
+   "id": "gwendoline",
+   "name": "Gwendoline",
+   "fam": 1
+  },
+  {
+   "id": "le_roi_malgre_lui",
+   "name": "Le roi malgré lui",
+   "fam": 1
+  },
+  {
+   "id": "louise",
+   "name": "Louise",
+   "fam": 1
+  },
+  {
+   "id": "pelleas_et_melisande",
+   "name": "Pelléas et Mélisande",
+   "fam": 2,
+   "aliases": [
+    "Pelléas and Mélisande"
+   ]
+  },
+  {
+   "id": "rodrigue_et_chimene",
+   "name": "Rodrigue et Chimène",
+   "fam": 1
+  },
+  {
+   "id": "ariane_et_barbe_bleue",
+   "name": "Ariane et Barbe-bleue",
+   "fam": 1,
+   "aliases": [
+    "Ariadne and Bluebeard"
+   ]
+  },
+  {
+   "id": "lheure_espagnole",
+   "name": "L'heure espagnole",
+   "fam": 1,
+   "aliases": [
+    "The Spanish Hour"
+   ]
+  },
+  {
+   "id": "lenfant_et_les_sortileges",
+   "name": "L'enfant et les sortilèges",
+   "fam": 1,
+   "aliases": [
+    "The Child and the Spells",
+    "The Bewitched Child"
+   ]
+  },
+  {
+   "id": "penelope",
+   "name": "Pénélope",
+   "fam": 1
+  },
+  {
+   "id": "le_roi_arthus",
+   "name": "Le roi Arthus",
+   "fam": 1
+  },
+  {
+   "id": "fervaal",
+   "name": "Fervaal",
+   "fam": 1
+  },
+  {
+   "id": "guerc_ur",
+   "name": "Guercœur",
+   "fam": 1,
+   "aliases": [
+    "Guercoeur"
+   ]
+  },
+  {
+   "id": "sigurd",
+   "name": "Sigurd",
+   "fam": 1
+  },
+  {
+   "id": "salammbo",
+   "name": "Salammbô",
+   "fam": 1
+  },
+  {
+   "id": "veronique",
+   "name": "Véronique",
+   "fam": 1
+  },
+  {
+   "id": "fortunio",
+   "name": "Fortunio",
+   "fam": 1
+  },
+  {
+   "id": "monsieur_beaucaire",
+   "name": "Monsieur Beaucaire",
+   "fam": 1
+  },
+  {
+   "id": "madame_chrysantheme",
+   "name": "Madame Chrysanthème",
+   "fam": 1
+  },
+  {
+   "id": "la_fille_de_madame_angot",
+   "name": "La fille de Madame Angot",
+   "fam": 1
+  },
+  {
+   "id": "girofle_girofla",
+   "name": "Giroflé-Girofla",
+   "fam": 1
+  },
+  {
+   "id": "les_cloches_de_corneville",
+   "name": "Les cloches de Corneville",
+   "fam": 1,
+   "aliases": [
+    "The Chimes of Normandy"
+   ]
+  },
+  {
+   "id": "la_mascotte",
+   "name": "La mascotte",
+   "fam": 1
+  },
+  {
+   "id": "mamzelle_nitouche",
+   "name": "Mam'zelle Nitouche",
+   "fam": 1
+  },
+  {
+   "id": "chilperic",
+   "name": "Chilpéric",
+   "fam": 1
+  },
+  {
+   "id": "ciboulette",
+   "name": "Ciboulette",
+   "fam": 1
+  },
+  {
+   "id": "lalla_roukh",
+   "name": "Lalla-Roukh",
+   "fam": 1
+  },
+  {
+   "id": "les_noces_de_jeannette",
+   "name": "Les noces de Jeannette",
+   "fam": 1
+  },
+  {
+   "id": "lattaque_du_moulin",
+   "name": "L'attaque du moulin",
+   "fam": 1
+  },
+  {
+   "id": "monna_vanna",
+   "name": "Monna Vanna",
+   "fam": 1
+  },
+  {
+   "id": "marouf_savetier_du_caire",
+   "name": "Mârouf, savetier du Caire",
+   "fam": 1,
+   "aliases": [
+    "Marouf"
+   ]
+  },
+  {
+   "id": "joseph_en_egypte",
+   "name": "Joseph en Égypte",
+   "fam": 1
+  },
+  {
+   "id": "lodoiska",
+   "name": "Lodoïska",
+   "fam": 1
+  },
+  {
+   "id": "les_deux_journees",
+   "name": "Les deux journées",
+   "fam": 1,
+   "aliases": [
+    "The Water Carrier"
+   ]
+  },
+  {
+   "id": "fernand_cortez",
+   "name": "Fernand Cortez",
+   "fam": 1
+  },
+  {
+   "id": "olimpie",
+   "name": "Olimpie",
+   "fam": 1
+  },
+  {
+   "id": "the_tales_of_hoffmann",
+   "name": "The Tales of Hoffmann",
+   "fam": 3,
+   "aliases": [
+    "Les contes d'Hoffmann",
+    "Tales of Hoffmann",
+    "Hoffmanns Erzählungen"
+   ]
+  },
+  {
+   "id": "orpheus_in_the_underworld",
+   "name": "Orpheus in the Underworld",
+   "fam": 3,
+   "aliases": [
+    "Orphée aux enfers",
+    "Orpheus in der Unterwelt"
+   ]
+  },
+  {
+   "id": "la_belle_helene",
+   "name": "La belle Hélène",
+   "fam": 1,
+   "aliases": [
+    "Beautiful Helen"
+   ]
+  },
+  {
+   "id": "la_vie_parisienne",
+   "name": "La Vie parisienne",
+   "fam": 1,
+   "aliases": [
+    "Parisian Life"
+   ]
+  },
+  {
+   "id": "la_perichole",
+   "name": "La Périchole",
+   "fam": 1
+  },
+  {
+   "id": "la_grande_duchesse_de_gerolstein",
+   "name": "La Grande-Duchesse de Gérolstein",
+   "fam": 1,
+   "aliases": [
+    "The Grand Duchess of Gerolstein"
+   ]
+  },
+  {
+   "id": "barbe_bleue",
+   "name": "Barbe-bleue",
+   "fam": 1,
+   "aliases": [
+    "Bluebeard"
+   ]
+  },
+  {
+   "id": "les_brigands",
+   "name": "Les brigands",
+   "fam": 1
+  },
+  {
+   "id": "le_voyage_dans_la_lune",
+   "name": "Le voyage dans la lune",
+   "fam": 1
+  },
+  {
+   "id": "les_fees_du_rhin",
+   "name": "Les fées du Rhin",
+   "fam": 1,
+   "aliases": [
+    "Die Rheinnixen"
+   ]
+  },
+  {
+   "id": "ba_ta_clan",
+   "name": "Ba-ta-clan",
+   "fam": 1
+  },
+  {
+   "id": "monsieur_choufleuri",
+   "name": "Monsieur Choufleuri",
+   "fam": 1
+  },
+  {
+   "id": "les_deux_aveugles",
+   "name": "Les deux aveugles",
+   "fam": 1
+  },
+  {
+   "id": "genevieve_de_brabant",
+   "name": "Geneviève de Brabant",
+   "fam": 1
+  },
+  {
+   "id": "madame_favart",
+   "name": "Madame Favart",
+   "fam": 1
+  },
+  {
+   "id": "le_docteur_ox",
+   "name": "Le docteur Ox",
+   "fam": 1
+  },
+  {
+   "id": "la_fille_du_tambour_major",
+   "name": "La fille du tambour-major",
+   "fam": 1
+  },
+  {
+   "id": "dialogues_des_carmelites",
+   "name": "Dialogues des Carmélites",
+   "fam": 2,
+   "aliases": [
+    "Dialogues of the Carmelites"
+   ]
+  },
+  {
+   "id": "la_voix_humaine",
+   "name": "La voix humaine",
+   "fam": 1,
+   "aliases": [
+    "The Human Voice"
+   ]
+  },
+  {
+   "id": "les_mamelles_de_tiresias",
+   "name": "Les mamelles de Tirésias",
+   "fam": 1
+  },
+  {
+   "id": "saint_francois_dassise",
+   "name": "Saint François d'Assise",
+   "fam": 1
+  },
+  {
+   "id": "christophe_colomb",
+   "name": "Christophe Colomb",
+   "fam": 1
+  },
+  {
+   "id": "le_pauvre_matelot",
+   "name": "Le pauvre matelot",
+   "fam": 1
+  },
+  {
+   "id": "les_malheurs_dorphee",
+   "name": "Les malheurs d'Orphée",
+   "fam": 1
+  },
+  {
+   "id": "antigone",
+   "name": "Antigone",
+   "fam": 1
+  },
+  {
+   "id": "padmavati",
+   "name": "Padmâvatî",
+   "fam": 1
+  },
+  {
+   "id": "laiglon",
+   "name": "L'Aiglon",
+   "fam": 1
+  },
+  {
+   "id": "lamour_de_loin",
+   "name": "L'amour de loin",
+   "fam": 1,
+   "aliases": [
+    "Love from Afar"
+   ]
+  },
+  {
+   "id": "adriana_mater",
+   "name": "Adriana Mater",
+   "fam": 1
+  },
+  {
+   "id": "emilie",
+   "name": "Émilie",
+   "fam": 1
+  },
+  {
+   "id": "guntram",
+   "name": "Guntram",
+   "fam": 1
+  },
+  {
+   "id": "feuersnot",
+   "name": "Feuersnot",
+   "fam": 1
+  },
+  {
+   "id": "salome",
+   "name": "Salome",
+   "fam": 3
+  },
+  {
+   "id": "elektra",
+   "name": "Elektra",
+   "fam": 2
+  },
+  {
+   "id": "der_rosenkavalier",
+   "name": "Der Rosenkavalier",
+   "fam": 2,
+   "aliases": [
+    "Rosenkavalier",
+    "The Knight of the Rose"
+   ]
+  },
+  {
+   "id": "ariadne_auf_naxos",
+   "name": "Ariadne auf Naxos",
+   "fam": 2,
+   "aliases": [
+    "Ariadne on Naxos"
+   ]
+  },
+  {
+   "id": "die_frau_ohne_schatten",
+   "name": "Die Frau ohne Schatten",
+   "fam": 1,
+   "aliases": [
+    "The Woman Without a Shadow"
+   ]
+  },
+  {
+   "id": "intermezzo",
+   "name": "Intermezzo",
+   "fam": 1
+  },
+  {
+   "id": "die_agyptische_helena",
+   "name": "Die ägyptische Helena",
+   "fam": 1,
+   "aliases": [
+    "The Egyptian Helen"
+   ]
+  },
+  {
+   "id": "arabella",
+   "name": "Arabella",
+   "fam": 1
+  },
+  {
+   "id": "die_schweigsame_frau",
+   "name": "Die schweigsame Frau",
+   "fam": 1,
+   "aliases": [
+    "The Silent Woman"
+   ]
+  },
+  {
+   "id": "friedenstag",
+   "name": "Friedenstag",
+   "fam": 1
+  },
+  {
+   "id": "daphne",
+   "name": "Daphne",
+   "fam": 1
+  },
+  {
+   "id": "die_liebe_der_danae",
+   "name": "Die Liebe der Danae",
+   "fam": 1
+  },
+  {
+   "id": "capriccio",
+   "name": "Capriccio",
+   "fam": 1
+  },
+  {
+   "id": "wozzeck",
+   "name": "Wozzeck",
+   "fam": 2
+  },
+  {
+   "id": "lulu",
+   "name": "Lulu",
+   "fam": 1
+  },
+  {
+   "id": "moses_und_aron",
+   "name": "Moses und Aron",
+   "fam": 1,
+   "aliases": [
+    "Moses and Aaron"
+   ]
+  },
+  {
+   "id": "erwartung",
+   "name": "Erwartung",
+   "fam": 1
+  },
+  {
+   "id": "die_gluckliche_hand",
+   "name": "Die glückliche Hand",
+   "fam": 1
+  },
+  {
+   "id": "von_heute_auf_morgen",
+   "name": "Von heute auf morgen",
+   "fam": 1
+  },
+  {
+   "id": "der_zwerg",
+   "name": "Der Zwerg",
+   "fam": 1
+  },
+  {
+   "id": "eine_florentinische_tragodie",
+   "name": "Eine florentinische Tragödie",
+   "fam": 1,
+   "aliases": [
+    "A Florentine Tragedy"
+   ]
+  },
+  {
+   "id": "der_kreidekreis",
+   "name": "Der Kreidekreis",
+   "fam": 1
+  },
+  {
+   "id": "der_konig_kandaules",
+   "name": "Der König Kandaules",
+   "fam": 1
+  },
+  {
+   "id": "der_ferne_klang",
+   "name": "Der ferne Klang",
+   "fam": 1
+  },
+  {
+   "id": "die_gezeichneten",
+   "name": "Die Gezeichneten",
+   "fam": 1
+  },
+  {
+   "id": "der_schatzgraber",
+   "name": "Der Schatzgräber",
+   "fam": 1
+  },
+  {
+   "id": "die_tote_stadt",
+   "name": "Die tote Stadt",
+   "fam": 1,
+   "aliases": [
+    "The Dead City"
+   ]
+  },
+  {
+   "id": "violanta",
+   "name": "Violanta",
+   "fam": 1
+  },
+  {
+   "id": "das_wunder_der_heliane",
+   "name": "Das Wunder der Heliane",
+   "fam": 1
+  },
+  {
+   "id": "der_ring_des_polykrates",
+   "name": "Der Ring des Polykrates",
+   "fam": 1
+  },
+  {
+   "id": "cardillac",
+   "name": "Cardillac",
+   "fam": 1
+  },
+  {
+   "id": "mathis_der_maler",
+   "name": "Mathis der Maler",
+   "fam": 1,
+   "aliases": [
+    "Mathis the Painter"
+   ]
+  },
+  {
+   "id": "neues_vom_tage",
+   "name": "Neues vom Tage",
+   "fam": 1
+  },
+  {
+   "id": "die_harmonie_der_welt",
+   "name": "Die Harmonie der Welt",
+   "fam": 1
+  },
+  {
+   "id": "sancta_susanna",
+   "name": "Sancta Susanna",
+   "fam": 1
+  },
+  {
+   "id": "rise_and_fall_of_the_city_of_mahagonny",
+   "name": "Rise and Fall of the City of Mahagonny",
+   "fam": 2,
+   "aliases": [
+    "Aufstieg und Fall der Stadt Mahagonny",
+    "Mahagonny",
+    "Rise and Fall of Mahagonny"
+   ]
+  },
+  {
+   "id": "street_scene",
+   "name": "Street Scene",
+   "fam": 1
+  },
+  {
+   "id": "der_silbersee",
+   "name": "Der Silbersee",
+   "fam": 1
+  },
+  {
+   "id": "der_protagonist",
+   "name": "Der Protagonist",
+   "fam": 1
+  },
+  {
+   "id": "die_burgschaft",
+   "name": "Die Bürgschaft",
+   "fam": 1
+  },
+  {
+   "id": "jonny_spielt_auf",
+   "name": "Jonny spielt auf",
+   "fam": 1
+  },
+  {
+   "id": "karl_v",
+   "name": "Karl V",
+   "fam": 1
+  },
+  {
+   "id": "die_kluge",
+   "name": "Die Kluge",
+   "fam": 1,
+   "aliases": [
+    "The Clever Woman"
+   ]
+  },
+  {
+   "id": "der_mond",
+   "name": "Der Mond",
+   "fam": 1
+  },
+  {
+   "id": "antigonae",
+   "name": "Antigonae",
+   "fam": 1
+  },
+  {
+   "id": "elegy_for_young_lovers",
+   "name": "Elegy for Young Lovers",
+   "fam": 1
+  },
+  {
+   "id": "der_junge_lord",
+   "name": "Der junge Lord",
+   "fam": 1
+  },
+  {
+   "id": "the_bassarids",
+   "name": "The Bassarids",
+   "fam": 1
+  },
+  {
+   "id": "boulevard_solitude",
+   "name": "Boulevard Solitude",
+   "fam": 1
+  },
+  {
+   "id": "konig_hirsch",
+   "name": "König Hirsch",
+   "fam": 1
+  },
+  {
+   "id": "lupupa",
+   "name": "L'Upupa",
+   "fam": 1
+  },
+  {
+   "id": "das_verratene_meer",
+   "name": "Das verratene Meer",
+   "fam": 1
+  },
+  {
+   "id": "die_soldaten",
+   "name": "Die Soldaten",
+   "fam": 1
+  },
+  {
+   "id": "licht",
+   "name": "Licht",
+   "fam": 1,
+   "aliases": [
+    "Licht cycle"
+   ]
+  },
+  {
+   "id": "jakob_lenz",
+   "name": "Jakob Lenz",
+   "fam": 1
+  },
+  {
+   "id": "die_eroberung_von_mexico",
+   "name": "Die Eroberung von Mexico",
+   "fam": 1
+  },
+  {
+   "id": "das_madchen_mit_den_schwefelholzern",
+   "name": "Das Mädchen mit den Schwefelhölzern",
+   "fam": 1
+  },
+  {
+   "id": "lear",
+   "name": "Lear",
+   "fam": 1
+  },
+  {
+   "id": "der_kaiser_von_atlantis",
+   "name": "Der Kaiser von Atlantis",
+   "fam": 1,
+   "aliases": [
+    "The Emperor of Atlantis"
+   ]
+  },
+  {
+   "id": "brundibar",
+   "name": "Brundibár",
+   "fam": 1
+  },
+  {
+   "id": "dantons_tod",
+   "name": "Dantons Tod",
+   "fam": 1
+  },
+  {
+   "id": "der_besuch_der_alten_dame",
+   "name": "Der Besuch der alten Dame",
+   "fam": 1
+  },
+  {
+   "id": "die_fledermaus",
+   "name": "Die Fledermaus",
+   "fam": 3,
+   "aliases": [
+    "Fledermaus",
+    "The Bat operetta"
+   ]
+  },
+  {
+   "id": "der_zigeunerbaron",
+   "name": "Der Zigeunerbaron",
+   "fam": 1,
+   "aliases": [
+    "The Gypsy Baron"
+   ]
+  },
+  {
+   "id": "eine_nacht_in_venedig",
+   "name": "Eine Nacht in Venedig",
+   "fam": 1,
+   "aliases": [
+    "A Night in Venice"
+   ]
+  },
+  {
+   "id": "wiener_blut",
+   "name": "Wiener Blut",
+   "fam": 1
+  },
+  {
+   "id": "the_merry_widow",
+   "name": "The Merry Widow",
+   "fam": 3,
+   "aliases": [
+    "Die lustige Witwe",
+    "Merry Widow",
+    "La veuve joyeuse",
+    "La vedova allegra"
+   ]
+  },
+  {
+   "id": "das_land_des_lachelns",
+   "name": "Das Land des Lächelns",
+   "fam": 1,
+   "aliases": [
+    "The Land of Smiles"
+   ]
+  },
+  {
+   "id": "giuditta",
+   "name": "Giuditta",
+   "fam": 1
+  },
+  {
+   "id": "der_graf_von_luxemburg",
+   "name": "Der Graf von Luxemburg",
+   "fam": 1,
+   "aliases": [
+    "The Count of Luxembourg"
+   ]
+  },
+  {
+   "id": "der_zarewitsch",
+   "name": "Der Zarewitsch",
+   "fam": 1
+  },
+  {
+   "id": "die_csardasfurstin",
+   "name": "Die Csárdásfürstin",
+   "fam": 1,
+   "aliases": [
+    "The Csárdás Princess",
+    "Csardasfurstin",
+    "The Gipsy Princess"
+   ]
+  },
+  {
+   "id": "grafin_mariza",
+   "name": "Gräfin Mariza",
+   "fam": 1,
+   "aliases": [
+    "Countess Maritza"
+   ]
+  },
+  {
+   "id": "die_zirkusprinzessin",
+   "name": "Die Zirkusprinzessin",
+   "fam": 1
+  },
+  {
+   "id": "boccaccio",
+   "name": "Boccaccio",
+   "fam": 1
+  },
+  {
+   "id": "leichte_kavallerie",
+   "name": "Leichte Kavallerie",
+   "fam": 1,
+   "aliases": [
+    "Light Cavalry"
+   ]
+  },
+  {
+   "id": "die_schone_galathee",
+   "name": "Die schöne Galathée",
+   "fam": 1
+  },
+  {
+   "id": "der_bettelstudent",
+   "name": "Der Bettelstudent",
+   "fam": 1,
+   "aliases": [
+    "The Beggar Student"
+   ]
+  },
+  {
+   "id": "der_vogelhandler",
+   "name": "Der Vogelhändler",
+   "fam": 1,
+   "aliases": [
+    "The Bird Seller"
+   ]
+  },
+  {
+   "id": "ein_walzertraum",
+   "name": "Ein Walzertraum",
+   "fam": 1,
+   "aliases": [
+    "A Waltz Dream"
+   ]
+  },
+  {
+   "id": "the_chocolate_soldier",
+   "name": "The Chocolate Soldier",
+   "fam": 1,
+   "aliases": [
+    "Der tapfere Soldat"
+   ]
+  },
+  {
+   "id": "im_wei_en_ro_l",
+   "name": "Im weißen Rößl",
+   "fam": 1,
+   "aliases": [
+    "White Horse Inn",
+    "Im weissen Rössl"
+   ]
+  },
+  {
+   "id": "der_opernball",
+   "name": "Der Opernball",
+   "fam": 1
+  },
+  {
+   "id": "frau_luna",
+   "name": "Frau Luna",
+   "fam": 1
+  },
+  {
+   "id": "viktoria_und_ihr_husar",
+   "name": "Viktoria und ihr Husar",
+   "fam": 1
+  },
+  {
+   "id": "the_mikado",
+   "name": "The Mikado",
+   "fam": 3,
+   "aliases": [
+    "Mikado"
+   ]
+  },
+  {
+   "id": "h_m_s_pinafore",
+   "name": "H.M.S. Pinafore",
+   "fam": 3,
+   "aliases": [
+    "Pinafore"
+   ]
+  },
+  {
+   "id": "the_pirates_of_penzance",
+   "name": "The Pirates of Penzance",
+   "fam": 3,
+   "aliases": [
+    "Pirates of Penzance"
+   ]
+  },
+  {
+   "id": "the_gondoliers",
+   "name": "The Gondoliers",
+   "fam": 2,
+   "aliases": [
+    "Gondoliers"
+   ]
+  },
+  {
+   "id": "the_yeomen_of_the_guard",
+   "name": "The Yeomen of the Guard",
+   "fam": 1,
+   "aliases": [
+    "Yeomen of the Guard"
+   ]
+  },
+  {
+   "id": "iolanthe",
+   "name": "Iolanthe",
+   "fam": 2
+  },
+  {
+   "id": "patience",
+   "name": "Patience",
+   "fam": 1
+  },
+  {
+   "id": "ruddigore",
+   "name": "Ruddigore",
+   "fam": 1,
+   "aliases": [
+    "Ruddygore"
+   ]
+  },
+  {
+   "id": "princess_ida",
+   "name": "Princess Ida",
+   "fam": 1
+  },
+  {
+   "id": "trial_by_jury",
+   "name": "Trial by Jury",
+   "fam": 1
+  },
+  {
+   "id": "the_sorcerer",
+   "name": "The Sorcerer",
+   "fam": 1
+  },
+  {
+   "id": "utopia_limited",
+   "name": "Utopia, Limited",
+   "fam": 1
+  },
+  {
+   "id": "the_grand_duke",
+   "name": "The Grand Duke",
+   "fam": 1
+  },
+  {
+   "id": "thespis",
+   "name": "Thespis",
+   "fam": 1
+  },
+  {
+   "id": "cox_and_box",
+   "name": "Cox and Box",
+   "fam": 1
+  },
+  {
+   "id": "ivanhoe",
+   "name": "Ivanhoe",
+   "fam": 1
+  },
+  {
+   "id": "the_bohemian_girl",
+   "name": "The Bohemian Girl",
+   "fam": 1
+  },
+  {
+   "id": "maritana",
+   "name": "Maritana",
+   "fam": 1
+  },
+  {
+   "id": "the_lily_of_killarney",
+   "name": "The Lily of Killarney",
+   "fam": 1
+  },
+  {
+   "id": "the_wreckers",
+   "name": "The Wreckers",
+   "fam": 1
+  },
+  {
+   "id": "the_immortal_hour",
+   "name": "The Immortal Hour",
+   "fam": 1
+  },
+  {
+   "id": "riders_to_the_sea",
+   "name": "Riders to the Sea",
+   "fam": 1
+  },
+  {
+   "id": "hugh_the_drover",
+   "name": "Hugh the Drover",
+   "fam": 1
+  },
+  {
+   "id": "sir_john_in_love",
+   "name": "Sir John in Love",
+   "fam": 1
+  },
+  {
+   "id": "the_pilgrims_progress",
+   "name": "The Pilgrim's Progress",
+   "fam": 1
+  },
+  {
+   "id": "savitri",
+   "name": "Sāvitri",
+   "fam": 1
+  },
+  {
+   "id": "the_perfect_fool",
+   "name": "The Perfect Fool",
+   "fam": 1
+  },
+  {
+   "id": "a_village_romeo_and_juliet",
+   "name": "A Village Romeo and Juliet",
+   "fam": 1
+  },
+  {
+   "id": "koanga",
+   "name": "Koanga",
+   "fam": 1
+  },
+  {
+   "id": "peter_grimes",
+   "name": "Peter Grimes",
+   "fam": 2
+  },
+  {
+   "id": "billy_budd",
+   "name": "Billy Budd",
+   "fam": 2
+  },
+  {
+   "id": "the_turn_of_the_screw",
+   "name": "The Turn of the Screw",
+   "fam": 1,
+   "aliases": [
+    "Turn of the Screw"
+   ]
+  },
+  {
+   "id": "a_midsummer_nights_dream",
+   "name": "A Midsummer Night's Dream",
+   "fam": 1
+  },
+  {
+   "id": "gloriana",
+   "name": "Gloriana",
+   "fam": 1
+  },
+  {
+   "id": "albert_herring",
+   "name": "Albert Herring",
+   "fam": 1
+  },
+  {
+   "id": "the_rape_of_lucretia",
+   "name": "The Rape of Lucretia",
+   "fam": 1
+  },
+  {
+   "id": "death_in_venice",
+   "name": "Death in Venice",
+   "fam": 1
+  },
+  {
+   "id": "owen_wingrave",
+   "name": "Owen Wingrave",
+   "fam": 1
+  },
+  {
+   "id": "curlew_river",
+   "name": "Curlew River",
+   "fam": 1
+  },
+  {
+   "id": "noyes_fludde",
+   "name": "Noye's Fludde",
+   "fam": 1
+  },
+  {
+   "id": "the_little_sweep",
+   "name": "The Little Sweep",
+   "fam": 1
+  },
+  {
+   "id": "paul_bunyan",
+   "name": "Paul Bunyan",
+   "fam": 1
+  },
+  {
+   "id": "the_midsummer_marriage",
+   "name": "The Midsummer Marriage",
+   "fam": 1
+  },
+  {
+   "id": "king_priam",
+   "name": "King Priam",
+   "fam": 1
+  },
+  {
+   "id": "the_knot_garden",
+   "name": "The Knot Garden",
+   "fam": 1
+  },
+  {
+   "id": "the_ice_break",
+   "name": "The Ice Break",
+   "fam": 1
+  },
+  {
+   "id": "troilus_and_cressida",
+   "name": "Troilus and Cressida",
+   "fam": 1
+  },
+  {
+   "id": "the_bear",
+   "name": "The Bear",
+   "fam": 1
+  },
+  {
+   "id": "punch_and_judy",
+   "name": "Punch and Judy",
+   "fam": 1
+  },
+  {
+   "id": "the_mask_of_orpheus",
+   "name": "The Mask of Orpheus",
+   "fam": 1
+  },
+  {
+   "id": "gawain",
+   "name": "Gawain",
+   "fam": 1
+  },
+  {
+   "id": "the_minotaur",
+   "name": "The Minotaur",
+   "fam": 1
+  },
+  {
+   "id": "the_lighthouse",
+   "name": "The Lighthouse",
+   "fam": 1
+  },
+  {
+   "id": "taverner",
+   "name": "Taverner",
+   "fam": 1
+  },
+  {
+   "id": "powder_her_face",
+   "name": "Powder Her Face",
+   "fam": 1
+  },
+  {
+   "id": "the_tempest",
+   "name": "The Tempest",
+   "fam": 1
+  },
+  {
+   "id": "the_exterminating_angel",
+   "name": "The Exterminating Angel",
+   "fam": 1
+  },
+  {
+   "id": "written_on_skin",
+   "name": "Written on Skin",
+   "fam": 1
+  },
+  {
+   "id": "lessons_in_love_and_violence",
+   "name": "Lessons in Love and Violence",
+   "fam": 1
+  },
+  {
+   "id": "anna_nicole",
+   "name": "Anna Nicole",
+   "fam": 1
+  },
+  {
+   "id": "where_the_wild_things_are",
+   "name": "Where the Wild Things Are",
+   "fam": 1
+  },
+  {
+   "id": "the_man_who_mistook_his_wife_for_a_hat",
+   "name": "The Man Who Mistook His Wife for a Hat",
+   "fam": 1
+  },
+  {
+   "id": "a_night_at_the_chinese_opera",
+   "name": "A Night at the Chinese Opera",
+   "fam": 1
+  },
+  {
+   "id": "a_life_for_the_tsar",
+   "name": "A Life for the Tsar",
+   "fam": 2,
+   "aliases": [
+    "Ivan Susanin",
+    "Zhizn za tsarya"
+   ]
+  },
+  {
+   "id": "ruslan_and_lyudmila",
+   "name": "Ruslan and Lyudmila",
+   "fam": 2,
+   "aliases": [
+    "Ruslan and Ludmila",
+    "Ruslan i Lyudmila"
+   ]
+  },
+  {
+   "id": "rusalka",
+   "name": "Rusalka",
+   "fam": 2
+  },
+  {
+   "id": "the_stone_guest",
+   "name": "The Stone Guest",
+   "fam": 1
+  },
+  {
+   "id": "boris_godunov",
+   "name": "Boris Godunov",
+   "fam": 2
+  },
+  {
+   "id": "khovanshchina",
+   "name": "Khovanshchina",
+   "fam": 1,
+   "aliases": [
+    "Khovanschina"
+   ]
+  },
+  {
+   "id": "the_fair_at_sorochyntsi",
+   "name": "The Fair at Sorochyntsi",
+   "fam": 1,
+   "aliases": [
+    "Sorochintsy Fair",
+    "The Sorochintsy Fair"
+   ]
+  },
+  {
+   "id": "prince_igor",
+   "name": "Prince Igor",
+   "fam": 2,
+   "aliases": [
+    "Knyaz Igor"
+   ]
+  },
+  {
+   "id": "the_golden_cockerel",
+   "name": "The Golden Cockerel",
+   "fam": 1,
+   "aliases": [
+    "Le coq d'or",
+    "Zolotoy petushok"
+   ]
+  },
+  {
+   "id": "the_snow_maiden",
+   "name": "The Snow Maiden",
+   "fam": 1
+  },
+  {
+   "id": "sadko",
+   "name": "Sadko",
+   "fam": 1
+  },
+  {
+   "id": "the_tale_of_tsar_saltan",
+   "name": "The Tale of Tsar Saltan",
+   "fam": 1,
+   "aliases": [
+    "Tsar Saltan"
+   ]
+  },
+  {
+   "id": "the_legend_of_the_invisible_city_of_kitezh",
+   "name": "The Legend of the Invisible City of Kitezh",
+   "fam": 1,
+   "aliases": [
+    "Kitezh"
+   ]
+  },
+  {
+   "id": "the_tsars_bride",
+   "name": "The Tsar's Bride",
+   "fam": 1
+  },
+  {
+   "id": "mozart_and_salieri",
+   "name": "Mozart and Salieri",
+   "fam": 1
+  },
+  {
+   "id": "may_night",
+   "name": "May Night",
+   "fam": 1
+  },
+  {
+   "id": "christmas_eve",
+   "name": "Christmas Eve",
+   "fam": 1
+  },
+  {
+   "id": "mlada",
+   "name": "Mlada",
+   "fam": 1
+  },
+  {
+   "id": "kashchey_the_deathless",
+   "name": "Kashchey the Deathless",
+   "fam": 1,
+   "aliases": [
+    "Kashchei the Immortal"
+   ]
+  },
+  {
+   "id": "the_maid_of_pskov",
+   "name": "The Maid of Pskov",
+   "fam": 1,
+   "aliases": [
+    "Pskovityanka"
+   ]
+  },
+  {
+   "id": "eugene_onegin",
+   "name": "Eugene Onegin",
+   "fam": 3,
+   "aliases": [
+    "Yevgeny Onegin",
+    "Evgeny Onegin",
+    "Eugen Onegin"
+   ]
+  },
+  {
+   "id": "the_queen_of_spades",
+   "name": "The Queen of Spades",
+   "fam": 2,
+   "aliases": [
+    "Pique Dame",
+    "Pikovaya dama"
+   ]
+  },
+  {
+   "id": "iolanta",
+   "name": "Iolanta",
+   "fam": 1
+  },
+  {
+   "id": "mazeppa",
+   "name": "Mazeppa",
+   "fam": 1
+  },
+  {
+   "id": "the_maid_of_orleans",
+   "name": "The Maid of Orleans",
+   "fam": 1
+  },
+  {
+   "id": "the_enchantress",
+   "name": "The Enchantress",
+   "fam": 1
+  },
+  {
+   "id": "cherevichki",
+   "name": "Cherevichki",
+   "fam": 1,
+   "aliases": [
+    "The Tsaritsa's Slippers",
+    "Vakula the Smith"
+   ]
+  },
+  {
+   "id": "the_oprichnik",
+   "name": "The Oprichnik",
+   "fam": 1
+  },
+  {
+   "id": "the_voyevoda",
+   "name": "The Voyevoda",
+   "fam": 1
+  },
+  {
+   "id": "aleko",
+   "name": "Aleko",
+   "fam": 1
+  },
+  {
+   "id": "the_miserly_knight",
+   "name": "The Miserly Knight",
+   "fam": 1
+  },
+  {
+   "id": "the_demon",
+   "name": "The Demon",
+   "fam": 1
+  },
+  {
+   "id": "judith",
+   "name": "Judith",
+   "fam": 1
+  },
+  {
+   "id": "oresteia",
+   "name": "Oresteia",
+   "fam": 1
+  },
+  {
+   "id": "the_love_for_three_oranges",
+   "name": "The Love for Three Oranges",
+   "fam": 2,
+   "aliases": [
+    "Love for Three Oranges",
+    "L'amour des trois oranges"
+   ]
+  },
+  {
+   "id": "war_and_peace",
+   "name": "War and Peace",
+   "fam": 1
+  },
+  {
+   "id": "the_fiery_angel",
+   "name": "The Fiery Angel",
+   "fam": 1
+  },
+  {
+   "id": "the_gambler",
+   "name": "The Gambler",
+   "fam": 1
+  },
+  {
+   "id": "betrothal_in_a_monastery",
+   "name": "Betrothal in a Monastery",
+   "fam": 1,
+   "aliases": [
+    "The Duenna"
+   ]
+  },
+  {
+   "id": "semyon_kotko",
+   "name": "Semyon Kotko",
+   "fam": 1
+  },
+  {
+   "id": "the_story_of_a_real_man",
+   "name": "The Story of a Real Man",
+   "fam": 1
+  },
+  {
+   "id": "lady_macbeth_of_the_mtsensk_district",
+   "name": "Lady Macbeth of the Mtsensk District",
+   "fam": 2,
+   "aliases": [
+    "Lady Macbeth of Mtsensk",
+    "Katerina Izmailova",
+    "Lady Macbeth of the Mtsensk"
+   ]
+  },
+  {
+   "id": "the_nose",
+   "name": "The Nose",
+   "fam": 1
+  },
+  {
+   "id": "moscow_cheryomushki",
+   "name": "Moscow, Cheryomushki",
+   "fam": 1,
+   "aliases": [
+    "Cheryomushki"
+   ]
+  },
+  {
+   "id": "the_rakes_progress",
+   "name": "The Rake's Progress",
+   "fam": 2,
+   "aliases": [
+    "Rake's Progress"
+   ]
+  },
+  {
+   "id": "the_nightingale",
+   "name": "The Nightingale",
+   "fam": 1,
+   "aliases": [
+    "Le rossignol"
+   ]
+  },
+  {
+   "id": "oedipus_rex",
+   "name": "Oedipus Rex",
+   "fam": 1
+  },
+  {
+   "id": "mavra",
+   "name": "Mavra",
+   "fam": 1
+  },
+  {
+   "id": "life_with_an_idiot",
+   "name": "Life with an Idiot",
+   "fam": 1
+  },
+  {
+   "id": "the_passenger",
+   "name": "The Passenger",
+   "fam": 1
+  },
+  {
+   "id": "the_bartered_bride",
+   "name": "The Bartered Bride",
+   "fam": 2,
+   "aliases": [
+    "Prodaná nevěsta",
+    "Bartered Bride"
+   ]
+  },
+  {
+   "id": "dalibor",
+   "name": "Dalibor",
+   "fam": 1
+  },
+  {
+   "id": "libuse",
+   "name": "Libuše",
+   "fam": 1
+  },
+  {
+   "id": "the_kiss",
+   "name": "The Kiss",
+   "fam": 1
+  },
+  {
+   "id": "the_two_widows",
+   "name": "The Two Widows",
+   "fam": 1
+  },
+  {
+   "id": "the_secret",
+   "name": "The Secret",
+   "fam": 1
+  },
+  {
+   "id": "the_brandenburgers_in_bohemia",
+   "name": "The Brandenburgers in Bohemia",
+   "fam": 1
+  },
+  {
+   "id": "the_devils_wall",
+   "name": "The Devil's Wall",
+   "fam": 1
+  },
+  {
+   "id": "the_jacobin",
+   "name": "The Jacobin",
+   "fam": 1
+  },
+  {
+   "id": "the_devil_and_kate",
+   "name": "The Devil and Kate",
+   "fam": 1
+  },
+  {
+   "id": "dimitrij",
+   "name": "Dimitrij",
+   "fam": 1
+  },
+  {
+   "id": "the_cunning_peasant",
+   "name": "The Cunning Peasant",
+   "fam": 1
+  },
+  {
+   "id": "vanda",
+   "name": "Vanda",
+   "fam": 1
+  },
+  {
+   "id": "jenufa",
+   "name": "Jenůfa",
+   "fam": 2,
+   "aliases": [
+    "Její pastorkyňa",
+    "Her Stepdaughter"
+   ]
+  },
+  {
+   "id": "kata_kabanova",
+   "name": "Káťa Kabanová",
+   "fam": 1,
+   "aliases": [
+    "Katya Kabanova"
+   ]
+  },
+  {
+   "id": "the_cunning_little_vixen",
+   "name": "The Cunning Little Vixen",
+   "fam": 2,
+   "aliases": [
+    "Cunning Little Vixen",
+    "Příhody lišky Bystroušky"
+   ]
+  },
+  {
+   "id": "the_makropulos_affair",
+   "name": "The Makropulos Affair",
+   "fam": 1,
+   "aliases": [
+    "The Makropoulos Case",
+    "Věc Makropulos"
+   ]
+  },
+  {
+   "id": "from_the_house_of_the_dead",
+   "name": "From the House of the Dead",
+   "fam": 1
+  },
+  {
+   "id": "the_excursions_of_mr_broucek",
+   "name": "The Excursions of Mr. Brouček",
+   "fam": 1
+  },
+  {
+   "id": "sarka",
+   "name": "Šárka",
+   "fam": 1
+  },
+  {
+   "id": "osud",
+   "name": "Osud",
+   "fam": 1
+  },
+  {
+   "id": "julietta",
+   "name": "Julietta",
+   "fam": 1
+  },
+  {
+   "id": "the_greek_passion",
+   "name": "The Greek Passion",
+   "fam": 1
+  },
+  {
+   "id": "mirandolina",
+   "name": "Mirandolina",
+   "fam": 1
+  },
+  {
+   "id": "the_bride_of_messina",
+   "name": "The Bride of Messina",
+   "fam": 1
+  },
+  {
+   "id": "krutnava",
+   "name": "Krútňava",
+   "fam": 1
+  },
+  {
+   "id": "halka",
+   "name": "Halka",
+   "fam": 1
+  },
+  {
+   "id": "the_haunted_manor",
+   "name": "The Haunted Manor",
+   "fam": 1,
+   "aliases": [
+    "Straszny dwór"
+   ]
+  },
+  {
+   "id": "king_roger",
+   "name": "King Roger",
+   "fam": 1,
+   "aliases": [
+    "Król Roger"
+   ]
+  },
+  {
+   "id": "the_devils_of_loudun",
+   "name": "The Devils of Loudun",
+   "fam": 1
+  },
+  {
+   "id": "ubu_rex",
+   "name": "Ubu Rex",
+   "fam": 1
+  },
+  {
+   "id": "manru",
+   "name": "Manru",
+   "fam": 1
+  },
+  {
+   "id": "bank_ban",
+   "name": "Bánk bán",
+   "fam": 1
+  },
+  {
+   "id": "hunyadi_laszlo",
+   "name": "Hunyadi László",
+   "fam": 1
+  },
+  {
+   "id": "bluebeards_castle",
+   "name": "Bluebeard's Castle",
+   "fam": 2,
+   "aliases": [
+    "Duke Bluebeard's Castle",
+    "A kékszakállú herceg vára"
+   ]
+  },
+  {
+   "id": "hary_janos",
+   "name": "Háry János",
+   "fam": 1
+  },
+  {
+   "id": "the_spinning_room",
+   "name": "The Spinning Room",
+   "fam": 1
+  },
+  {
+   "id": "le_grand_macabre",
+   "name": "Le Grand Macabre",
+   "fam": 1
+  },
+  {
+   "id": "dipe",
+   "name": "Œdipe",
+   "fam": 1,
+   "aliases": [
+    "Oedipe"
+   ]
+  },
+  {
+   "id": "nikola_subic_zrinjski",
+   "name": "Nikola Šubić Zrinjski",
+   "fam": 1,
+   "aliases": [
+    "Zrinjski"
+   ]
+  },
+  {
+   "id": "maskarade",
+   "name": "Maskarade",
+   "fam": 1
+  },
+  {
+   "id": "saul_and_david",
+   "name": "Saul and David",
+   "fam": 1,
+   "aliases": [
+    "Saul og David"
+   ]
+  },
+  {
+   "id": "the_maiden_in_the_tower",
+   "name": "The Maiden in the Tower",
+   "fam": 1
+  },
+  {
+   "id": "estrella_de_soria",
+   "name": "Estrella de Soria",
+   "fam": 1
+  },
+  {
+   "id": "aniara",
+   "name": "Aniara",
+   "fam": 1
+  },
+  {
+   "id": "the_red_line",
+   "name": "The Red Line",
+   "fam": 1
+  },
+  {
+   "id": "the_horseman",
+   "name": "The Horseman",
+   "fam": 1
+  },
+  {
+   "id": "the_ostrobothnians",
+   "name": "The Ostrobothnians",
+   "fam": 1,
+   "aliases": [
+    "Pohjalaisia"
+   ]
+  },
+  {
+   "id": "juha",
+   "name": "Juha",
+   "fam": 1
+  },
+  {
+   "id": "arnljot",
+   "name": "Arnljot",
+   "fam": 1
+  },
+  {
+   "id": "la_vida_breve",
+   "name": "La vida breve",
+   "fam": 1,
+   "aliases": [
+    "Life Is Short",
+    "A Brief Life"
+   ]
+  },
+  {
+   "id": "el_retablo_de_maese_pedro",
+   "name": "El retablo de maese Pedro",
+   "fam": 1,
+   "aliases": [
+    "Master Peter's Puppet Show"
+   ]
+  },
+  {
+   "id": "goyescas",
+   "name": "Goyescas",
+   "fam": 1
+  },
+  {
+   "id": "pepita_jimenez",
+   "name": "Pepita Jiménez",
+   "fam": 1
+  },
+  {
+   "id": "marina",
+   "name": "Marina",
+   "fam": 1
+  },
+  {
+   "id": "la_dolores",
+   "name": "La Dolores",
+   "fam": 1
+  },
+  {
+   "id": "bomarzo",
+   "name": "Bomarzo",
+   "fam": 1
+  },
+  {
+   "id": "don_rodrigo",
+   "name": "Don Rodrigo",
+   "fam": 1
+  },
+  {
+   "id": "beatrix_cenci",
+   "name": "Beatrix Cenci",
+   "fam": 1
+  },
+  {
+   "id": "ainadamar",
+   "name": "Ainadamar",
+   "fam": 1
+  },
+  {
+   "id": "florencia_en_el_amazonas",
+   "name": "Florencia en el Amazonas",
+   "fam": 1
+  },
+  {
+   "id": "porgy_and_bess",
+   "name": "Porgy and Bess",
+   "fam": 4,
+   "aliases": [
+    "Porgy & Bess"
+   ]
+  },
+  {
+   "id": "treemonisha",
+   "name": "Treemonisha",
+   "fam": 1
+  },
+  {
+   "id": "four_saints_in_three_acts",
+   "name": "Four Saints in Three Acts",
+   "fam": 1
+  },
+  {
+   "id": "the_mother_of_us_all",
+   "name": "The Mother of Us All",
+   "fam": 1
+  },
+  {
+   "id": "vanessa",
+   "name": "Vanessa",
+   "fam": 1
+  },
+  {
+   "id": "antony_and_cleopatra",
+   "name": "Antony and Cleopatra",
+   "fam": 1
+  },
+  {
+   "id": "the_ballad_of_baby_doe",
+   "name": "The Ballad of Baby Doe",
+   "fam": 1,
+   "aliases": [
+    "Ballad of Baby Doe"
+   ]
+  },
+  {
+   "id": "susannah",
+   "name": "Susannah",
+   "fam": 1
+  },
+  {
+   "id": "of_mice_and_men",
+   "name": "Of Mice and Men",
+   "fam": 1
+  },
+  {
+   "id": "regina",
+   "name": "Regina",
+   "fam": 1
+  },
+  {
+   "id": "candide",
+   "name": "Candide",
+   "fam": 1
+  },
+  {
+   "id": "trouble_in_tahiti",
+   "name": "Trouble in Tahiti",
+   "fam": 1
+  },
+  {
+   "id": "a_quiet_place",
+   "name": "A Quiet Place",
+   "fam": 1
+  },
+  {
+   "id": "amahl_and_the_night_visitors",
+   "name": "Amahl and the Night Visitors",
+   "fam": 2,
+   "aliases": [
+    "Amahl"
+   ]
+  },
+  {
+   "id": "the_medium",
+   "name": "The Medium",
+   "fam": 1
+  },
+  {
+   "id": "the_telephone",
+   "name": "The Telephone",
+   "fam": 1,
+   "aliases": [
+    "The Telephone, or L'Amour à trois"
+   ]
+  },
+  {
+   "id": "the_consul",
+   "name": "The Consul",
+   "fam": 1
+  },
+  {
+   "id": "the_saint_of_bleecker_street",
+   "name": "The Saint of Bleecker Street",
+   "fam": 1
+  },
+  {
+   "id": "amelia_goes_to_the_ball",
+   "name": "Amelia Goes to the Ball",
+   "fam": 1
+  },
+  {
+   "id": "the_old_maid_and_the_thief",
+   "name": "The Old Maid and the Thief",
+   "fam": 1
+  },
+  {
+   "id": "einstein_on_the_beach",
+   "name": "Einstein on the Beach",
+   "fam": 2
+  },
+  {
+   "id": "satyagraha",
+   "name": "Satyagraha",
+   "fam": 1
+  },
+  {
+   "id": "akhnaten",
+   "name": "Akhnaten",
+   "fam": 1
+  },
+  {
+   "id": "the_voyage",
+   "name": "The Voyage",
+   "fam": 1
+  },
+  {
+   "id": "the_perfect_american",
+   "name": "The Perfect American",
+   "fam": 1
+  },
+  {
+   "id": "nixon_in_china",
+   "name": "Nixon in China",
+   "fam": 2
+  },
+  {
+   "id": "the_death_of_klinghoffer",
+   "name": "The Death of Klinghoffer",
+   "fam": 1
+  },
+  {
+   "id": "doctor_atomic",
+   "name": "Doctor Atomic",
+   "fam": 1,
+   "aliases": [
+    "Dr. Atomic"
+   ]
+  },
+  {
+   "id": "a_flowering_tree",
+   "name": "A Flowering Tree",
+   "fam": 1
+  },
+  {
+   "id": "girls_of_the_golden_west",
+   "name": "Girls of the Golden West",
+   "fam": 1
+  },
+  {
+   "id": "the_ghosts_of_versailles",
+   "name": "The Ghosts of Versailles",
+   "fam": 1
+  },
+  {
+   "id": "a_streetcar_named_desire",
+   "name": "A Streetcar Named Desire",
+   "fam": 1
+  },
+  {
+   "id": "dead_man_walking",
+   "name": "Dead Man Walking",
+   "fam": 1
+  },
+  {
+   "id": "moby_dick",
+   "name": "Moby-Dick",
+   "fam": 1
+  },
+  {
+   "id": "three_decembers",
+   "name": "Three Decembers",
+   "fam": 1
+  },
+  {
+   "id": "a_view_from_the_bridge",
+   "name": "A View from the Bridge",
+   "fam": 1
+  },
+  {
+   "id": "mcteague",
+   "name": "McTeague",
+   "fam": 1
+  },
+  {
+   "id": "fantastic_mr_fox",
+   "name": "Fantastic Mr. Fox",
+   "fam": 1
+  },
+  {
+   "id": "an_american_tragedy",
+   "name": "An American Tragedy",
+   "fam": 1
+  },
+  {
+   "id": "emmeline",
+   "name": "Emmeline",
+   "fam": 1
+  },
+  {
+   "id": "silent_night",
+   "name": "Silent Night",
+   "fam": 1
+  },
+  {
+   "id": "fire_shut_up_in_my_bones",
+   "name": "Fire Shut Up in My Bones",
+   "fam": 1
+  },
+  {
+   "id": "proving_up",
+   "name": "Proving Up",
+   "fam": 1
+  },
+  {
+   "id": "the_handmaids_tale",
+   "name": "The Handmaid's Tale",
+   "fam": 1
+  },
+  {
+   "id": "x_the_life_and_times_of_malcolm_x",
+   "name": "X: The Life and Times of Malcolm X",
+   "fam": 1
+  },
+  {
+   "id": "troubled_island",
+   "name": "Troubled Island",
+   "fam": 1
+  },
+  {
+   "id": "merry_mount",
+   "name": "Merry Mount",
+   "fam": 1
+  },
+  {
+   "id": "cold_mountain",
+   "name": "Cold Mountain",
+   "fam": 1
+  },
+  {
+   "id": "little_women",
+   "name": "Little Women",
+   "fam": 1
+  },
+  {
+   "id": "the_great_gatsby",
+   "name": "The Great Gatsby",
+   "fam": 1
+  },
+  {
+   "id": "louis_riel",
+   "name": "Louis Riel",
+   "fam": 1
+  },
+  {
+   "id": "the_peony_pavilion",
+   "name": "The Peony Pavilion",
+   "fam": 1,
+   "aliases": [
+    "Mudan ting",
+    "Peony Pavilion"
+   ]
+  },
+  {
+   "id": "the_white_haired_girl",
+   "name": "The White-Haired Girl",
+   "fam": 1,
+   "aliases": [
+    "White Haired Girl",
+    "Baimao nü"
+   ]
+  },
+  {
+   "id": "the_first_emperor",
+   "name": "The First Emperor",
+   "fam": 1
+  },
+  {
+   "id": "tea_a_mirror_of_soul",
+   "name": "Tea: A Mirror of Soul",
+   "fam": 1
+  },
+  {
+   "id": "yuzuru",
+   "name": "Yūzuru",
+   "fam": 1,
+   "aliases": [
+    "Twilight Crane"
+   ]
+  },
+  {
+   "id": "kinkakuji",
+   "name": "Kinkakuji",
+   "fam": 1
+  },
+  {
+   "id": "anoush",
+   "name": "Anoush",
+   "fam": 1,
+   "aliases": [
+    "Anush"
+   ]
+  },
+  {
+   "id": "almast",
+   "name": "Almast",
+   "fam": 1
+  },
+  {
+   "id": "arshak_ii",
+   "name": "Arshak II",
+   "fam": 1
+  },
+  {
+   "id": "leyli_and_majnun",
+   "name": "Leyli and Majnun",
+   "fam": 1,
+   "aliases": [
+    "Leyli və Məcnun",
+    "Leili and Majnun"
+   ]
+  },
+  {
+   "id": "koroghlu",
+   "name": "Koroghlu",
+   "fam": 1,
+   "aliases": [
+    "Koroglu"
+   ]
+  },
+  {
+   "id": "abesalom_da_eteri",
+   "name": "Abesalom da Eteri",
+   "fam": 1,
+   "aliases": [
+    "Abesalom and Eteri"
+   ]
+  },
+  {
+   "id": "daisi",
+   "name": "Daisi",
+   "fam": 1
+  },
+  {
+   "id": "natalka_poltavka",
+   "name": "Natalka Poltavka",
+   "fam": 1
+  },
+  {
+   "id": "zaporozhets_za_dunayem",
+   "name": "Zaporozhets za Dunayem",
+   "fam": 1,
+   "aliases": [
+    "A Cossack Beyond the Danube",
+    "Zaporozhets Beyond the Danube"
+   ]
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Opera",
+   "note": "the category itself"
+  },
+  {
+   "name": "The Phantom of the Opera",
+   "note": "musical, not an opera"
+  },
+  {
+   "name": "Phantom of the Opera",
+   "note": "musical, not an opera"
+  },
+  {
+   "name": "Les Misérables",
+   "note": "musical"
+  },
+  {
+   "name": "Les Mis",
+   "note": "musical"
+  },
+  {
+   "name": "Cats",
+   "note": "musical"
+  },
+  {
+   "name": "Hamilton",
+   "note": "musical"
+  },
+  {
+   "name": "Wicked",
+   "note": "musical"
+  },
+  {
+   "name": "Rent",
+   "note": "musical (based on La bohème)"
+  },
+  {
+   "name": "Miss Saigon",
+   "note": "musical (based on Madama Butterfly)"
+  },
+  {
+   "name": "West Side Story",
+   "note": "musical"
+  },
+  {
+   "name": "Sweeney Todd",
+   "note": "musical"
+  },
+  {
+   "name": "Show Boat",
+   "note": "musical"
+  },
+  {
+   "name": "Oklahoma!",
+   "note": "musical"
+  },
+  {
+   "name": "The Sound of Music",
+   "note": "musical"
+  },
+  {
+   "name": "My Fair Lady",
+   "note": "musical"
+  },
+  {
+   "name": "Chicago",
+   "note": "musical"
+  },
+  {
+   "name": "Mamma Mia!",
+   "note": "musical"
+  },
+  {
+   "name": "Cabaret",
+   "note": "musical"
+  },
+  {
+   "name": "Hair",
+   "note": "musical"
+  },
+  {
+   "name": "Into the Woods",
+   "note": "musical"
+  },
+  {
+   "name": "The Lion King",
+   "note": "musical"
+  },
+  {
+   "name": "Swan Lake",
+   "note": "ballet"
+  },
+  {
+   "name": "The Nutcracker",
+   "note": "ballet"
+  },
+  {
+   "name": "Nutcracker",
+   "note": "ballet"
+  },
+  {
+   "name": "Giselle",
+   "note": "ballet"
+  },
+  {
+   "name": "Sleeping Beauty",
+   "note": "ballet"
+  },
+  {
+   "name": "The Sleeping Beauty",
+   "note": "ballet"
+  },
+  {
+   "name": "Coppélia",
+   "note": "ballet"
+  },
+  {
+   "name": "The Rite of Spring",
+   "note": "ballet"
+  },
+  {
+   "name": "Rite of Spring",
+   "note": "ballet"
+  },
+  {
+   "name": "The Firebird",
+   "note": "ballet"
+  },
+  {
+   "name": "Firebird",
+   "note": "ballet"
+  },
+  {
+   "name": "Petrushka",
+   "note": "ballet"
+  },
+  {
+   "name": "La Bayadère",
+   "note": "ballet"
+  },
+  {
+   "name": "Le Corsaire",
+   "note": "ballet"
+  },
+  {
+   "name": "Spartacus",
+   "note": "ballet"
+  },
+  {
+   "name": "La Sylphide",
+   "note": "ballet"
+  },
+  {
+   "name": "Les Sylphides",
+   "note": "ballet"
+  },
+  {
+   "name": "Sylvia",
+   "note": "ballet"
+  },
+  {
+   "name": "Raymonda",
+   "note": "ballet"
+  },
+  {
+   "name": "Boléro",
+   "note": "orchestral piece"
+  },
+  {
+   "name": "Messiah",
+   "note": "oratorio"
+  },
+  {
+   "name": "Handel's Messiah",
+   "note": "oratorio"
+  },
+  {
+   "name": "Elijah",
+   "note": "oratorio"
+  },
+  {
+   "name": "The Creation",
+   "note": "oratorio"
+  },
+  {
+   "name": "Die Schöpfung",
+   "note": "oratorio"
+  },
+  {
+   "name": "St Matthew Passion",
+   "note": "sacred oratorio"
+  },
+  {
+   "name": "St John Passion",
+   "note": "sacred oratorio"
+  },
+  {
+   "name": "Carmina Burana",
+   "note": "scenic cantata, not an opera"
+  },
+  {
+   "name": "Requiem",
+   "note": "sacred mass"
+  },
+  {
+   "name": "Verdi's Requiem",
+   "note": "sacred mass"
+  },
+  {
+   "name": "Mozart's Requiem",
+   "note": "sacred mass"
+  },
+  {
+   "name": "War Requiem",
+   "note": "choral work"
+  },
+  {
+   "name": "Stabat Mater",
+   "note": "sacred work"
+  },
+  {
+   "name": "Te Deum",
+   "note": "sacred work"
+  },
+  {
+   "name": "Mass in B minor",
+   "note": "sacred work"
+  },
+  {
+   "name": "Missa Solemnis",
+   "note": "sacred work"
+  },
+  {
+   "name": "The Dream of Gerontius",
+   "note": "oratorio"
+  },
+  {
+   "name": "Judas Maccabaeus",
+   "note": "oratorio"
+  },
+  {
+   "name": "Israel in Egypt",
+   "note": "oratorio"
+  },
+  {
+   "name": "The Seasons",
+   "note": "oratorio"
+  },
+  {
+   "name": "The Four Seasons",
+   "note": "violin concertos"
+  },
+  {
+   "name": "Four Seasons",
+   "note": "violin concertos"
+  },
+  {
+   "name": "Peter and the Wolf",
+   "note": "narrated orchestral piece"
+  },
+  {
+   "name": "The Planets",
+   "note": "orchestral suite"
+  },
+  {
+   "name": "Symphonie fantastique",
+   "note": "symphony"
+  },
+  {
+   "name": "Ode to Joy",
+   "note": "symphonic movement"
+  },
+  {
+   "name": "Ninth Symphony",
+   "note": "symphony"
+  },
+  {
+   "name": "Eine kleine Nachtmusik",
+   "note": "serenade"
+  },
+  {
+   "name": "Moonlight Sonata",
+   "note": "piano sonata"
+  },
+  {
+   "name": "Für Elise",
+   "note": "piano piece"
+  },
+  {
+   "name": "Clair de lune",
+   "note": "piano piece"
+  },
+  {
+   "name": "1812 Overture",
+   "note": "concert overture"
+  },
+  {
+   "name": "Ride of the Valkyries",
+   "note": "an excerpt from Die Walküre"
+  },
+  {
+   "name": "Nessun dorma",
+   "note": "an aria from Turandot"
+  },
+  {
+   "name": "O sole mio",
+   "note": "Neapolitan song"
+  },
+  {
+   "name": "O mio babbino caro",
+   "note": "an aria from Gianni Schicchi"
+  },
+  {
+   "name": "Habanera",
+   "note": "an aria from Carmen"
+  },
+  {
+   "name": "Toreador Song",
+   "note": "an aria from Carmen"
+  },
+  {
+   "name": "Queen of the Night",
+   "note": "a character and aria from The Magic Flute"
+  },
+  {
+   "name": "Queen of the Night aria",
+   "note": "an aria from The Magic Flute"
+  },
+  {
+   "name": "Largo al factotum",
+   "note": "an aria from The Barber of Seville"
+  },
+  {
+   "name": "La donna è mobile",
+   "note": "an aria from Rigoletto"
+  },
+  {
+   "name": "Casta diva",
+   "note": "an aria from Norma"
+  },
+  {
+   "name": "Un bel dì",
+   "note": "an aria from Madama Butterfly"
+  },
+  {
+   "name": "Vesti la giubba",
+   "note": "an aria from Pagliacci"
+  },
+  {
+   "name": "Flower Duet",
+   "note": "a duet from Lakmé"
+  },
+  {
+   "name": "Va, pensiero",
+   "note": "a chorus from Nabucco"
+  },
+  {
+   "name": "Chorus of the Hebrew Slaves",
+   "note": "a chorus from Nabucco"
+  },
+  {
+   "name": "Anvil Chorus",
+   "note": "a chorus from Il trovatore"
+  },
+  {
+   "name": "Brindisi",
+   "note": "a drinking song from La traviata"
+  },
+  {
+   "name": "Libiamo ne' lieti calici",
+   "note": "an aria from La traviata"
+  },
+  {
+   "name": "Bridal Chorus",
+   "note": "a chorus from Lohengrin"
+  },
+  {
+   "name": "Here Comes the Bride",
+   "note": "the Bridal Chorus from Lohengrin"
+  },
+  {
+   "name": "Liebestod",
+   "note": "an excerpt from Tristan und Isolde"
+  },
+  {
+   "name": "Time to Say Goodbye",
+   "note": "pop song"
+  },
+  {
+   "name": "Con te partirò",
+   "note": "pop song"
+  },
+  {
+   "name": "Bohemian Rhapsody",
+   "note": "rock song"
+  },
+  {
+   "name": "A Night at the Opera",
+   "note": "Queen album and Marx Brothers film"
+  },
+  {
+   "name": "Soap opera",
+   "note": "TV genre"
+  },
+  {
+   "name": "Space opera",
+   "note": "sci-fi genre"
+  },
+  {
+   "name": "Horse opera",
+   "note": "western film genre"
+  },
+  {
+   "name": "Rock opera",
+   "note": "genre; name a specific work"
+  },
+  {
+   "name": "Peking opera",
+   "note": "a genre, not a named opera"
+  },
+  {
+   "name": "Beijing opera",
+   "note": "a genre, not a named opera"
+  },
+  {
+   "name": "Chinese opera",
+   "note": "a genre, not a named opera"
+  },
+  {
+   "name": "Cantonese opera",
+   "note": "a genre"
+  },
+  {
+   "name": "Kunqu",
+   "note": "a genre"
+  },
+  {
+   "name": "Kabuki",
+   "note": "a theatre form"
+  },
+  {
+   "name": "Noh",
+   "note": "a theatre form"
+  },
+  {
+   "name": "Zarzuela",
+   "note": "a genre; name a specific work"
+  },
+  {
+   "name": "Operetta",
+   "note": "a genre"
+  },
+  {
+   "name": "Opera buffa",
+   "note": "a genre"
+  },
+  {
+   "name": "Opera seria",
+   "note": "a genre"
+  },
+  {
+   "name": "Grand opera",
+   "note": "a genre"
+  },
+  {
+   "name": "Verismo",
+   "note": "a style"
+  },
+  {
+   "name": "Singspiel",
+   "note": "a genre"
+  },
+  {
+   "name": "Bel canto",
+   "note": "a style"
+  },
+  {
+   "name": "Libretto",
+   "note": "text of an opera"
+  },
+  {
+   "name": "Aria",
+   "note": "a song within an opera"
+  },
+  {
+   "name": "Overture",
+   "note": "orchestral introduction"
+  },
+  {
+   "name": "Musical",
+   "note": "a genre"
+  },
+  {
+   "name": "Ballet",
+   "note": "a genre"
+  },
+  {
+   "name": "Symphony",
+   "note": "a genre"
+  },
+  {
+   "name": "Concerto",
+   "note": "a genre"
+  },
+  {
+   "name": "Sonata",
+   "note": "a genre"
+  },
+  {
+   "name": "Cantata",
+   "note": "a genre"
+  },
+  {
+   "name": "Oratorio",
+   "note": "a genre"
+  },
+  {
+   "name": "Verdi",
+   "note": "composer"
+  },
+  {
+   "name": "Giuseppe Verdi",
+   "note": "composer"
+  },
+  {
+   "name": "Puccini",
+   "note": "composer"
+  },
+  {
+   "name": "Giacomo Puccini",
+   "note": "composer"
+  },
+  {
+   "name": "Mozart",
+   "note": "composer"
+  },
+  {
+   "name": "Wagner",
+   "note": "composer"
+  },
+  {
+   "name": "Richard Wagner",
+   "note": "composer"
+  },
+  {
+   "name": "Rossini",
+   "note": "composer"
+  },
+  {
+   "name": "Bizet",
+   "note": "composer"
+  },
+  {
+   "name": "Handel",
+   "note": "composer"
+  },
+  {
+   "name": "Donizetti",
+   "note": "composer"
+  },
+  {
+   "name": "Bellini",
+   "note": "composer"
+  },
+  {
+   "name": "Monteverdi",
+   "note": "composer"
+  },
+  {
+   "name": "Gershwin",
+   "note": "composer"
+  },
+  {
+   "name": "Britten",
+   "note": "composer"
+  },
+  {
+   "name": "Tchaikovsky",
+   "note": "composer"
+  },
+  {
+   "name": "Richard Strauss",
+   "note": "composer"
+  },
+  {
+   "name": "Beethoven",
+   "note": "composer"
+  },
+  {
+   "name": "Pavarotti",
+   "note": "singer"
+  },
+  {
+   "name": "Luciano Pavarotti",
+   "note": "singer"
+  },
+  {
+   "name": "Maria Callas",
+   "note": "singer"
+  },
+  {
+   "name": "Callas",
+   "note": "singer"
+  },
+  {
+   "name": "Plácido Domingo",
+   "note": "singer"
+  },
+  {
+   "name": "José Carreras",
+   "note": "singer"
+  },
+  {
+   "name": "Andrea Bocelli",
+   "note": "singer"
+  },
+  {
+   "name": "The Three Tenors",
+   "note": "singers"
+  },
+  {
+   "name": "Enrico Caruso",
+   "note": "singer"
+  },
+  {
+   "name": "Renée Fleming",
+   "note": "singer"
+  },
+  {
+   "name": "Kiri Te Kanawa",
+   "note": "singer"
+  },
+  {
+   "name": "Anna Netrebko",
+   "note": "singer"
+  },
+  {
+   "name": "Joan Sutherland",
+   "note": "singer"
+  },
+  {
+   "name": "Cecilia Bartoli",
+   "note": "singer"
+  },
+  {
+   "name": "Jonas Kaufmann",
+   "note": "singer"
+  },
+  {
+   "name": "Sarah Brightman",
+   "note": "singer"
+  },
+  {
+   "name": "La Scala",
+   "note": "opera house"
+  },
+  {
+   "name": "Teatro alla Scala",
+   "note": "opera house"
+  },
+  {
+   "name": "Metropolitan Opera",
+   "note": "opera house"
+  },
+  {
+   "name": "The Met",
+   "note": "opera house"
+  },
+  {
+   "name": "Royal Opera House",
+   "note": "opera house"
+  },
+  {
+   "name": "Covent Garden",
+   "note": "opera house"
+  },
+  {
+   "name": "Sydney Opera House",
+   "note": "opera house"
+  },
+  {
+   "name": "Palais Garnier",
+   "note": "opera house"
+  },
+  {
+   "name": "Paris Opera",
+   "note": "opera house"
+  },
+  {
+   "name": "Vienna State Opera",
+   "note": "opera house"
+  },
+  {
+   "name": "Bayreuth",
+   "note": "festival and town"
+  },
+  {
+   "name": "Glyndebourne",
+   "note": "festival"
+  },
+  {
+   "name": "Bolshoi",
+   "note": "theatre"
+  },
+  {
+   "name": "Mariinsky",
+   "note": "theatre"
+  },
+  {
+   "name": "Teatro Colón",
+   "note": "opera house"
+  },
+  {
+   "name": "La Fenice",
+   "note": "opera house"
+  },
+  {
+   "name": "Don José",
+   "note": "character in Carmen"
+  },
+  {
+   "name": "Cio-Cio-San",
+   "note": "character in Madama Butterfly"
+  },
+  {
+   "name": "Mimì",
+   "note": "character in La bohème"
+  },
+  {
+   "name": "Rodolfo",
+   "note": "character in La bohème"
+  },
+  {
+   "name": "Violetta",
+   "note": "character in La traviata"
+  },
+  {
+   "name": "Papageno",
+   "note": "character in The Magic Flute"
+  },
+  {
+   "name": "Tamino",
+   "note": "character in The Magic Flute"
+  },
+  {
+   "name": "Brünnhilde",
+   "note": "character in the Ring"
+  },
+  {
+   "name": "Wotan",
+   "note": "character in the Ring"
+  },
+  {
+   "name": "Radamès",
+   "note": "character in Aida"
+  },
+  {
+   "name": "Scarpia",
+   "note": "character in Tosca"
+  },
+  {
+   "name": "Cavaradossi",
+   "note": "character in Tosca"
+  },
+  {
+   "name": "Leporello",
+   "note": "character in Don Giovanni"
+  },
+  {
+   "name": "Cherubino",
+   "note": "character in The Marriage of Figaro"
+  },
+  {
+   "name": "Escamillo",
+   "note": "character in Carmen"
+  },
+  {
+   "name": "Musetta",
+   "note": "character in La bohème"
+  },
+  {
+   "name": "Pinkerton",
+   "note": "character in Madama Butterfly"
+  },
+  {
+   "name": "Calaf",
+   "note": "character in Turandot"
+  },
+  {
+   "name": "Mephistopheles",
+   "note": "character"
+  },
+  {
+   "name": "Pirates of the Caribbean",
+   "note": "film"
+  },
+  {
+   "name": "Opera browser",
+   "note": "software"
+  },
+  {
+   "name": "Thriller",
+   "note": "album"
+  },
+  {
+   "name": "Carmen Sandiego",
+   "note": "video game character"
+  },
+  {
+   "name": "Carmen Miranda",
+   "note": "singer"
+  },
+  {
+   "name": "Figaro Figaro",
+   "note": "an aria line from The Barber of Seville"
+  },
+  {
+   "name": "Nabucco pipeline",
+   "note": "gas pipeline project"
+  },
+  {
+   "name": "Hallelujah Chorus",
+   "note": "chorus from Messiah"
+  },
+  {
+   "name": "Hallelujah",
+   "note": "song or chorus"
+  }
+ ],
+ "unsure": [
+  "Butterfly",
+  "Romeo and Juliet",
+  "Othello",
+  "Julius Caesar",
+  "Figaro",
+  "The Threepenny Opera",
+  "Jesus Christ Superstar",
+  "Tommy",
+  "Evita",
+  "La damnation de Faust",
+  "Luisa Fernanda",
+  "La verbena de la Paloma",
+  "Doña Francisquita",
+  "La tabernera del puerto",
+  "Farewell My Concubine",
+  "Cinderella",
+  "Onegin",
+  "Saul",
+  "Hercules",
+  "Theodora",
+  "Jephtha",
+  "Don Quixote"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_operas_by_composer",
+  "https://en.wikipedia.org/wiki/List_of_operettas",
+  "https://en.wikipedia.org/wiki/List_of_important_operas",
+  "https://en.wikipedia.org/wiki/List_of_Savoy_operas"
+ ]
+}

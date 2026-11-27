@@ -1,0 +1,1821 @@
+{
+ "promptId": "big_language",
+ "entries": [
+  {
+   "id": "english",
+   "name": "English",
+   "aliases": [
+    "Inglés",
+    "Anglais",
+    "Englisch",
+    "Inglese",
+    "Yingyu"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "spanish",
+   "name": "Spanish",
+   "aliases": [
+    "Español",
+    "Castellano",
+    "Castilian",
+    "Espagnol",
+    "Spanisch",
+    "Spagnolo",
+    "Espanhol"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "french",
+   "name": "French",
+   "aliases": [
+    "Français",
+    "Francés",
+    "Französisch",
+    "Francese"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "chinese",
+   "name": "Chinese",
+   "aliases": [
+    "Zhongwen",
+    "Hanyu",
+    "Chino",
+    "Chinois",
+    "Chinesisch",
+    "Cinese",
+    "Chinês",
+    "Zhongguohua"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "mandarin",
+   "name": "Mandarin",
+   "aliases": [
+    "Mandarin Chinese",
+    "Putonghua",
+    "Guoyu",
+    "Huayu",
+    "Standard Chinese",
+    "Standard Mandarin"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "hindi",
+   "name": "Hindi",
+   "fam": 4
+  },
+  {
+   "id": "arabic",
+   "name": "Arabic",
+   "aliases": [
+    "Árabe",
+    "Arabisch",
+    "Arabo",
+    "al-Arabiyya",
+    "Arabiyya",
+    "Arabi"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "portuguese",
+   "name": "Portuguese",
+   "aliases": [
+    "Português",
+    "Portugais",
+    "Portugiesisch",
+    "Portoghese"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "russian",
+   "name": "Russian",
+   "aliases": [
+    "Russkiy",
+    "Russkij",
+    "Ruso",
+    "Russe",
+    "Russisch",
+    "Russo"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "german",
+   "name": "German",
+   "aliases": [
+    "Deutsch",
+    "Alemán",
+    "Allemand",
+    "Tedesco",
+    "Alemão",
+    "Standard German",
+    "High German",
+    "Hochdeutsch"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "japanese",
+   "name": "Japanese",
+   "aliases": [
+    "Nihongo",
+    "Japonés",
+    "Japonais",
+    "Japanisch",
+    "Giapponese"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "italian",
+   "name": "Italian",
+   "aliases": [
+    "Italiano",
+    "Italien",
+    "Italienisch"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "bengali",
+   "name": "Bengali",
+   "aliases": [
+    "Bangla",
+    "Bengalese"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "urdu",
+   "name": "Urdu",
+   "aliases": [
+    "Lashkari"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "hindustani",
+   "name": "Hindustani",
+   "aliases": [
+    "Hindi-Urdu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "punjabi",
+   "name": "Punjabi",
+   "aliases": [
+    "Panjabi",
+    "Western Punjabi",
+    "Eastern Punjabi",
+    "Pendjabi"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lahnda",
+   "name": "Lahnda",
+   "aliases": [
+    "Lahndi",
+    "Lahnda Punjabi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "saraiki",
+   "name": "Saraiki",
+   "aliases": [
+    "Siraiki",
+    "Seraiki",
+    "Multani"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sindhi",
+   "name": "Sindhi",
+   "aliases": [
+    "Sindi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "marathi",
+   "name": "Marathi",
+   "fam": 2
+  },
+  {
+   "id": "telugu",
+   "name": "Telugu",
+   "aliases": [
+    "Telegu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tamil",
+   "name": "Tamil",
+   "aliases": [
+    "Tamizh",
+    "Thamizh"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "gujarati",
+   "name": "Gujarati",
+   "aliases": [
+    "Gujerati",
+    "Guzerati"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kannada",
+   "name": "Kannada",
+   "aliases": [
+    "Canarese",
+    "Kanarese"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "malayalam",
+   "name": "Malayalam",
+   "fam": 2
+  },
+  {
+   "id": "odia",
+   "name": "Odia",
+   "aliases": [
+    "Oriya",
+    "Odiya"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "assamese",
+   "name": "Assamese",
+   "aliases": [
+    "Asamiya",
+    "Axomiya"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "maithili",
+   "name": "Maithili",
+   "aliases": [
+    "Tirhutia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bhojpuri",
+   "name": "Bhojpuri",
+   "aliases": [
+    "Bojpuri"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "magahi",
+   "name": "Magahi",
+   "aliases": [
+    "Magadhi",
+    "Maghai"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chhattisgarhi",
+   "name": "Chhattisgarhi",
+   "aliases": [
+    "Chattisgarhi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rajasthani",
+   "name": "Rajasthani",
+   "fam": 1
+  },
+  {
+   "id": "marwari",
+   "name": "Marwari",
+   "aliases": [
+    "Marwadi",
+    "Marvari"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "deccani",
+   "name": "Deccani",
+   "aliases": [
+    "Dakhini",
+    "Dakhni",
+    "Dakni",
+    "Deccani Urdu",
+    "Hyderabadi Urdu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nepali",
+   "name": "Nepali",
+   "aliases": [
+    "Nepalese",
+    "Gorkhali",
+    "Khaskura"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sinhala",
+   "name": "Sinhala",
+   "aliases": [
+    "Sinhalese",
+    "Singhalese"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sylheti",
+   "name": "Sylheti",
+   "aliases": [
+    "Sylhetti",
+    "Syloti"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chittagonian",
+   "name": "Chittagonian",
+   "aliases": [
+    "Chatgaiya",
+    "Chittagonian Bengali",
+    "Chatgaya"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "indo_pakistani_sign_language",
+   "name": "Indo-Pakistani Sign Language",
+   "aliases": [
+    "Indian Sign Language",
+    "Pakistani Sign Language",
+    "IPSL"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "persian",
+   "name": "Persian",
+   "aliases": [
+    "Farsi",
+    "Iranian Persian",
+    "Persa",
+    "Persan",
+    "Persisch",
+    "Persiano"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "dari",
+   "name": "Dari",
+   "aliases": [
+    "Dari Persian",
+    "Afghan Persian"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tajik",
+   "name": "Tajik",
+   "aliases": [
+    "Tajiki",
+    "Tajik Persian",
+    "Tojiki"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pashto",
+   "name": "Pashto",
+   "aliases": [
+    "Pushto",
+    "Pashtu",
+    "Pakhto",
+    "Pukhto"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kurdish",
+   "name": "Kurdish",
+   "aliases": [
+    "Kurdî"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kurmanji",
+   "name": "Kurmanji",
+   "aliases": [
+    "Northern Kurdish"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "turkish",
+   "name": "Turkish",
+   "aliases": [
+    "Türkçe",
+    "Turco",
+    "Turc",
+    "Türkisch"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "azerbaijani",
+   "name": "Azerbaijani",
+   "aliases": [
+    "Azeri",
+    "Azerbaijani Turkish",
+    "Azərbaycan dili",
+    "South Azerbaijani",
+    "North Azerbaijani"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "uzbek",
+   "name": "Uzbek",
+   "aliases": [
+    "Oʻzbek",
+    "Uzbeki",
+    "Northern Uzbek"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kazakh",
+   "name": "Kazakh",
+   "aliases": [
+    "Qazaq",
+    "Kazak"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "uyghur",
+   "name": "Uyghur",
+   "aliases": [
+    "Uighur",
+    "Uigur",
+    "Uygur"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "korean",
+   "name": "Korean",
+   "aliases": [
+    "Hangugeo",
+    "Hangukeo",
+    "Coreano",
+    "Coréen",
+    "Koreanisch",
+    "Chosonmal"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cantonese",
+   "name": "Cantonese",
+   "aliases": [
+    "Yue",
+    "Yue Chinese",
+    "Guangdonghua",
+    "Gwongdungwaa",
+    "Cantonés",
+    "Kantonesisch",
+    "Cantonais"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "wu_chinese",
+   "name": "Wu Chinese",
+   "aliases": [
+    "Wu",
+    "Wuyu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shanghainese",
+   "name": "Shanghainese",
+   "aliases": [
+    "Shanghai dialect",
+    "Shanghaihua",
+    "Shanghainese Wu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hokkien",
+   "name": "Hokkien",
+   "aliases": [
+    "Min Nan",
+    "Southern Min",
+    "Taiwanese",
+    "Taiwanese Hokkien",
+    "Amoy",
+    "Banlam",
+    "Min Nan Chinese"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "teochew",
+   "name": "Teochew",
+   "aliases": [
+    "Chaozhou",
+    "Teochiu",
+    "Chiuchow",
+    "Chaoshan Min",
+    "Teo-Swa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hakka",
+   "name": "Hakka",
+   "aliases": [
+    "Kejia",
+    "Hakka Chinese",
+    "Hakkafa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jin_chinese",
+   "name": "Jin Chinese",
+   "aliases": [
+    "Jin",
+    "Jinyu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "xiang_chinese",
+   "name": "Xiang Chinese",
+   "aliases": [
+    "Xiang",
+    "Hunanese"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gan_chinese",
+   "name": "Gan Chinese",
+   "aliases": [
+    "Gan",
+    "Jiangxinese"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "min_dong",
+   "name": "Min Dong",
+   "aliases": [
+    "Eastern Min",
+    "Fuzhounese",
+    "Foochow",
+    "Fuzhou dialect"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "min_bei",
+   "name": "Min Bei",
+   "aliases": [
+    "Northern Min"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zhuang",
+   "name": "Zhuang",
+   "aliases": [
+    "Vahcuengh",
+    "Cuengh"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vietnamese",
+   "name": "Vietnamese",
+   "aliases": [
+    "Tiếng Việt",
+    "Vietnamita",
+    "Vietnamien",
+    "Vietnamesisch",
+    "Annamese"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "thai",
+   "name": "Thai",
+   "aliases": [
+    "Phasa Thai",
+    "Siamese language",
+    "Central Thai",
+    "Tailandés"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "isan",
+   "name": "Isan",
+   "aliases": [
+    "Northeastern Thai",
+    "Thai Isan",
+    "Lao Isan",
+    "Isaan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "khmer",
+   "name": "Khmer",
+   "aliases": [
+    "Cambodian"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "burmese",
+   "name": "Burmese",
+   "aliases": [
+    "Myanmar language",
+    "Myanma"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "malay",
+   "name": "Malay",
+   "aliases": [
+    "Bahasa Melayu",
+    "Melayu",
+    "Malaysian",
+    "Bahasa Malaysia",
+    "Malayo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "indonesian",
+   "name": "Indonesian",
+   "aliases": [
+    "Bahasa Indonesia",
+    "Indonesio",
+    "Indonésien",
+    "Indonesisch"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "javanese",
+   "name": "Javanese",
+   "aliases": [
+    "Basa Jawa",
+    "Jawa",
+    "Javanés"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sundanese",
+   "name": "Sundanese",
+   "aliases": [
+    "Basa Sunda",
+    "Sunda"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "madurese",
+   "name": "Madurese",
+   "aliases": [
+    "Madura",
+    "Basa Madhura"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tagalog",
+   "name": "Tagalog",
+   "aliases": [
+    "Filipino",
+    "Pilipino",
+    "Wikang Filipino"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cebuano",
+   "name": "Cebuano",
+   "aliases": [
+    "Bisaya",
+    "Binisaya",
+    "Sugbuanon",
+    "Sugboanon"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ilocano",
+   "name": "Ilocano",
+   "aliases": [
+    "Ilokano",
+    "Iloko"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "polish",
+   "name": "Polish",
+   "aliases": [
+    "Polski",
+    "Polaco",
+    "Polonais",
+    "Polnisch",
+    "Polacco"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ukrainian",
+   "name": "Ukrainian",
+   "aliases": [
+    "Ukrainska",
+    "Ucraniano",
+    "Ukrainien",
+    "Ukrainisch"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "romanian",
+   "name": "Romanian",
+   "aliases": [
+    "Română",
+    "Rumanian",
+    "Roumanian",
+    "Moldovan",
+    "Rumano",
+    "Roumain",
+    "Rumänisch"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dutch",
+   "name": "Dutch",
+   "aliases": [
+    "Nederlands",
+    "Holandés",
+    "Néerlandais",
+    "Niederländisch",
+    "Olandese"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "greek",
+   "name": "Greek",
+   "aliases": [
+    "Modern Greek",
+    "Ellinika",
+    "Griego",
+    "Grec",
+    "Griechisch",
+    "Greco"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "hungarian",
+   "name": "Hungarian",
+   "aliases": [
+    "Magyar",
+    "Húngaro",
+    "Hongrois",
+    "Ungarisch"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "czech",
+   "name": "Czech",
+   "aliases": [
+    "Čeština",
+    "Checo",
+    "Tchèque",
+    "Tschechisch",
+    "Ceco"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "swedish",
+   "name": "Swedish",
+   "aliases": [
+    "Svenska",
+    "Sueco",
+    "Suédois",
+    "Schwedisch",
+    "Svedese"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "serbo_croatian",
+   "name": "Serbo-Croatian",
+   "aliases": [
+    "BCMS",
+    "BCS",
+    "Serbo-Croat",
+    "Croato-Serbian"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bavarian",
+   "name": "Bavarian",
+   "aliases": [
+    "Boarisch",
+    "Austro-Bavarian",
+    "Bavarian German"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "modern_standard_arabic",
+   "name": "Modern Standard Arabic",
+   "aliases": [
+    "MSA",
+    "Standard Arabic",
+    "Fusha",
+    "Literary Arabic"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "egyptian_arabic",
+   "name": "Egyptian Arabic",
+   "aliases": [
+    "Masri",
+    "Masry",
+    "Egyptian Colloquial Arabic"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "levantine_arabic",
+   "name": "Levantine Arabic",
+   "aliases": [
+    "Shami",
+    "Levantine",
+    "Levantine Colloquial Arabic"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sudanese_arabic",
+   "name": "Sudanese Arabic",
+   "aliases": [
+    "Sudanese Colloquial Arabic"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "moroccan_arabic",
+   "name": "Moroccan Arabic",
+   "aliases": [
+    "Darija",
+    "Moroccan Darija"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "algerian_arabic",
+   "name": "Algerian Arabic",
+   "aliases": [
+    "Darja",
+    "Algerian Darja",
+    "Dziri"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "saidi_arabic",
+   "name": "Sa'idi Arabic",
+   "aliases": [
+    "Upper Egyptian Arabic"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mesopotamian_arabic",
+   "name": "Mesopotamian Arabic",
+   "aliases": [
+    "Iraqi Arabic"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hejazi_arabic",
+   "name": "Hejazi Arabic",
+   "aliases": [
+    "Hijazi Arabic"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tunisian_arabic",
+   "name": "Tunisian Arabic",
+   "aliases": [
+    "Tounsi",
+    "Tunisian Darija"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sanaani_arabic",
+   "name": "Sanaani Arabic",
+   "aliases": [
+    "Sanaani",
+    "San'ani Arabic"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "taizzi_adeni_arabic",
+   "name": "Ta'izzi-Adeni Arabic",
+   "aliases": [
+    "Adeni Arabic"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "swahili",
+   "name": "Swahili",
+   "aliases": [
+    "Kiswahili",
+    "Suajili"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "hausa",
+   "name": "Hausa",
+   "aliases": [
+    "Harshen Hausa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "yoruba",
+   "name": "Yoruba",
+   "fam": 2
+  },
+  {
+   "id": "igbo",
+   "name": "Igbo",
+   "aliases": [
+    "Ibo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fula",
+   "name": "Fula",
+   "aliases": [
+    "Fulani",
+    "Fulfulde",
+    "Pulaar",
+    "Peul",
+    "Fulah",
+    "Pular"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "amharic",
+   "name": "Amharic",
+   "aliases": [
+    "Amarinya",
+    "Amharigna"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "oromo",
+   "name": "Oromo",
+   "aliases": [
+    "Afaan Oromoo",
+    "Afan Oromo",
+    "Oromiffa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "somali",
+   "name": "Somali",
+   "aliases": [
+    "Soomaali",
+    "Af-Soomaali"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "zulu",
+   "name": "Zulu",
+   "aliases": [
+    "isiZulu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "xhosa",
+   "name": "Xhosa",
+   "aliases": [
+    "isiXhosa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "afrikaans",
+   "name": "Afrikaans",
+   "fam": 2
+  },
+  {
+   "id": "shona",
+   "name": "Shona",
+   "aliases": [
+    "chiShona"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sesotho",
+   "name": "Sesotho",
+   "aliases": [
+    "Sotho",
+    "Southern Sotho"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "northern_sotho",
+   "name": "Northern Sotho",
+   "aliases": [
+    "Sepedi",
+    "Pedi",
+    "Sesotho sa Leboa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chichewa",
+   "name": "Chichewa",
+   "aliases": [
+    "Nyanja",
+    "Chewa",
+    "Chinyanja"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kinyarwanda",
+   "name": "Kinyarwanda",
+   "aliases": [
+    "Ikinyarwanda",
+    "Rwandan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kirundi",
+   "name": "Kirundi",
+   "aliases": [
+    "Rundi",
+    "Ikirundi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lingala",
+   "name": "Lingala",
+   "aliases": [
+    "Ngala"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kongo",
+   "name": "Kongo",
+   "aliases": [
+    "Kikongo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kituba",
+   "name": "Kituba",
+   "aliases": [
+    "Kikongo ya leta",
+    "Monokutuba",
+    "Munukutuba"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tshiluba",
+   "name": "Tshiluba",
+   "aliases": [
+    "Luba-Kasai",
+    "Ciluba",
+    "Luba-Lulua"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "malagasy",
+   "name": "Malagasy",
+   "aliases": [
+    "Malgache"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "akan",
+   "name": "Akan",
+   "aliases": [
+    "Twi",
+    "Fante",
+    "Fanti",
+    "Asante Twi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wolof",
+   "name": "Wolof",
+   "fam": 1
+  },
+  {
+   "id": "bambara",
+   "name": "Bambara",
+   "aliases": [
+    "Bamanankan",
+    "Bamana"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mossi",
+   "name": "Mossi",
+   "aliases": [
+    "Mooré"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "luganda",
+   "name": "Luganda",
+   "aliases": [
+    "Ganda"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nigerian_pidgin",
+   "name": "Nigerian Pidgin",
+   "aliases": [
+    "Naija",
+    "Nigerian Pidgin English"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cameroonian_pidgin",
+   "name": "Cameroonian Pidgin",
+   "aliases": [
+    "Kamtok",
+    "Cameroon Pidgin English",
+    "Cameroonian Pidgin English"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "haitian_creole",
+   "name": "Haitian Creole",
+   "aliases": [
+    "Kreyòl",
+    "Kreyòl ayisyen",
+    "Haitian",
+    "Créole haïtien"
+   ],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Danish",
+   "note": "about 6 million speakers"
+  },
+  {
+   "name": "Norwegian",
+   "note": "about 5 million speakers"
+  },
+  {
+   "name": "Finnish",
+   "note": "about 5.8 million speakers"
+  },
+  {
+   "name": "Icelandic",
+   "note": "about 0.4 million speakers"
+  },
+  {
+   "name": "Irish",
+   "note": "well under 10 million speakers"
+  },
+  {
+   "name": "Irish Gaelic",
+   "note": "well under 10 million speakers"
+  },
+  {
+   "name": "Scottish Gaelic",
+   "note": "well under 10 million speakers"
+  },
+  {
+   "name": "Gaelic",
+   "note": "well under 10 million speakers"
+  },
+  {
+   "name": "Welsh",
+   "note": "under 1 million speakers"
+  },
+  {
+   "name": "Breton",
+   "note": "under 1 million speakers"
+  },
+  {
+   "name": "Cornish",
+   "note": "very few speakers"
+  },
+  {
+   "name": "Manx",
+   "note": "very few speakers"
+  },
+  {
+   "name": "Basque",
+   "note": "under 1 million speakers"
+  },
+  {
+   "name": "Galician",
+   "note": "about 2.4 million speakers"
+  },
+  {
+   "name": "Estonian",
+   "note": "about 1.1 million speakers"
+  },
+  {
+   "name": "Latvian",
+   "note": "about 1.5 million speakers"
+  },
+  {
+   "name": "Lithuanian",
+   "note": "about 3 million speakers"
+  },
+  {
+   "name": "Slovak",
+   "note": "about 5 million speakers"
+  },
+  {
+   "name": "Slovenian",
+   "note": "about 2.5 million speakers"
+  },
+  {
+   "name": "Slovene",
+   "note": "about 2.5 million speakers"
+  },
+  {
+   "name": "Croatian",
+   "note": "about 5.6 million speakers (Serbo-Croatian as a whole counts)"
+  },
+  {
+   "name": "Bosnian",
+   "note": "about 2.5 million speakers (Serbo-Croatian as a whole counts)"
+  },
+  {
+   "name": "Montenegrin",
+   "note": "under 1 million speakers (Serbo-Croatian as a whole counts)"
+  },
+  {
+   "name": "Macedonian",
+   "note": "about 2 million speakers"
+  },
+  {
+   "name": "Bulgarian",
+   "note": "about 8 million speakers"
+  },
+  {
+   "name": "Albanian",
+   "note": "about 7.5 million speakers"
+  },
+  {
+   "name": "Belarusian",
+   "note": "about 6.4 million speakers"
+  },
+  {
+   "name": "Georgian",
+   "note": "about 3.7 million speakers"
+  },
+  {
+   "name": "Armenian",
+   "note": "about 6.7 million speakers"
+  },
+  {
+   "name": "Maltese",
+   "note": "under 1 million speakers"
+  },
+  {
+   "name": "Luxembourgish",
+   "note": "under 1 million speakers"
+  },
+  {
+   "name": "Faroese",
+   "note": "very few speakers"
+  },
+  {
+   "name": "Frisian",
+   "note": "under 1 million speakers"
+  },
+  {
+   "name": "Romansh",
+   "note": "very few speakers"
+  },
+  {
+   "name": "Yiddish",
+   "note": "under 1 million speakers"
+  },
+  {
+   "name": "Ladino",
+   "note": "very few speakers"
+  },
+  {
+   "name": "Romani",
+   "note": "a few million speakers"
+  },
+  {
+   "name": "Sami",
+   "note": "very few speakers"
+  },
+  {
+   "name": "Latin",
+   "note": "no native speakers today"
+  },
+  {
+   "name": "Ancient Greek",
+   "note": "extinct"
+  },
+  {
+   "name": "Old English",
+   "note": "extinct"
+  },
+  {
+   "name": "Old Norse",
+   "note": "extinct"
+  },
+  {
+   "name": "Sanskrit",
+   "note": "very few speakers today"
+  },
+  {
+   "name": "Pali",
+   "note": "a liturgical language"
+  },
+  {
+   "name": "Aramaic",
+   "note": "under 1 million speakers"
+  },
+  {
+   "name": "Coptic",
+   "note": "a liturgical language"
+  },
+  {
+   "name": "Esperanto",
+   "note": "at most about 2 million speakers"
+  },
+  {
+   "name": "Klingon",
+   "note": "a fictional constructed language"
+  },
+  {
+   "name": "Elvish",
+   "note": "fictional"
+  },
+  {
+   "name": "Dothraki",
+   "note": "fictional"
+  },
+  {
+   "name": "Sindarin",
+   "note": "fictional"
+  },
+  {
+   "name": "Mongolian",
+   "note": "about 5 to 6 million speakers"
+  },
+  {
+   "name": "Tibetan",
+   "note": "about 6 million speakers across all Tibetic varieties"
+  },
+  {
+   "name": "Turkmen",
+   "note": "about 7 million speakers"
+  },
+  {
+   "name": "Kyrgyz",
+   "note": "about 5 million speakers"
+  },
+  {
+   "name": "Tatar",
+   "note": "about 5 million speakers"
+  },
+  {
+   "name": "Bashkir",
+   "note": "about 1 million speakers"
+  },
+  {
+   "name": "Chechen",
+   "note": "under 2 million speakers"
+  },
+  {
+   "name": "Kashmiri",
+   "note": "about 7 million speakers"
+  },
+  {
+   "name": "Konkani",
+   "note": "about 2.3 million speakers"
+  },
+  {
+   "name": "Tulu",
+   "note": "under 2 million speakers"
+  },
+  {
+   "name": "Santali",
+   "note": "about 7.6 million speakers"
+  },
+  {
+   "name": "Dogri",
+   "note": "under 3 million speakers"
+  },
+  {
+   "name": "Manipuri",
+   "note": "under 2 million speakers"
+  },
+  {
+   "name": "Meitei",
+   "note": "under 2 million speakers"
+  },
+  {
+   "name": "Mizo",
+   "note": "under 1 million speakers"
+  },
+  {
+   "name": "Khasi",
+   "note": "about 1.4 million speakers"
+  },
+  {
+   "name": "Bodo",
+   "note": "under 2 million speakers"
+  },
+  {
+   "name": "Dzongkha",
+   "note": "under 1 million speakers"
+  },
+  {
+   "name": "Dhivehi",
+   "note": "under 1 million speakers"
+  },
+  {
+   "name": "Hmong",
+   "note": "about 4 million speakers"
+  },
+  {
+   "name": "Shan",
+   "note": "about 3 million speakers"
+  },
+  {
+   "name": "Karen",
+   "note": "a few million speakers"
+  },
+  {
+   "name": "Tetum",
+   "note": "under 1 million speakers"
+  },
+  {
+   "name": "Balinese",
+   "note": "about 3.3 million speakers"
+  },
+  {
+   "name": "Acehnese",
+   "note": "about 3.5 million speakers"
+  },
+  {
+   "name": "Minangkabau",
+   "note": "about 5.5 million speakers"
+  },
+  {
+   "name": "Waray",
+   "note": "about 3.6 million speakers"
+  },
+  {
+   "name": "Kapampangan",
+   "note": "about 2.8 million speakers"
+  },
+  {
+   "name": "Tok Pisin",
+   "note": "about 4 million speakers"
+  },
+  {
+   "name": "Maori",
+   "note": "under 1 million speakers"
+  },
+  {
+   "name": "Hawaiian",
+   "note": "very few speakers"
+  },
+  {
+   "name": "Samoan",
+   "note": "under 1 million speakers"
+  },
+  {
+   "name": "Tongan",
+   "note": "under 1 million speakers"
+  },
+  {
+   "name": "Fijian",
+   "note": "under 1 million speakers"
+  },
+  {
+   "name": "Navajo",
+   "note": "under 200,000 speakers"
+  },
+  {
+   "name": "Cherokee",
+   "note": "very few speakers"
+  },
+  {
+   "name": "Inuktitut",
+   "note": "under 100,000 speakers"
+  },
+  {
+   "name": "Greenlandic",
+   "note": "under 100,000 speakers"
+  },
+  {
+   "name": "Nahuatl",
+   "note": "about 1.7 million speakers"
+  },
+  {
+   "name": "Guarani",
+   "note": "about 6.5 million speakers"
+  },
+  {
+   "name": "Aymara",
+   "note": "about 2 million speakers"
+  },
+  {
+   "name": "Mapudungun",
+   "note": "under 1 million speakers"
+  },
+  {
+   "name": "Yucatec Maya",
+   "note": "under 1 million speakers"
+  },
+  {
+   "name": "Maya",
+   "note": "the Mayan languages are separate small languages"
+  },
+  {
+   "name": "Jamaican Patois",
+   "note": "about 3 million speakers"
+  },
+  {
+   "name": "Papiamento",
+   "note": "under 1 million speakers"
+  },
+  {
+   "name": "Krio",
+   "note": "well under 10 million speakers"
+  },
+  {
+   "name": "Sango",
+   "note": "about 5 million speakers"
+  },
+  {
+   "name": "Kabyle",
+   "note": "about 3 to 5 million speakers"
+  },
+  {
+   "name": "Tashelhit",
+   "note": "about 5 to 7 million speakers"
+  },
+  {
+   "name": "Tigre",
+   "note": "about 1 million speakers"
+  },
+  {
+   "name": "Afar",
+   "note": "about 2 million speakers"
+  },
+  {
+   "name": "Tsonga",
+   "note": "about 7 million speakers including second-language users"
+  },
+  {
+   "name": "Swazi",
+   "note": "about 2.3 million speakers"
+  },
+  {
+   "name": "Ndebele",
+   "note": "well under 10 million speakers"
+  },
+  {
+   "name": "Luo",
+   "note": "about 4 to 5 million speakers"
+  },
+  {
+   "name": "Tiv",
+   "note": "about 4 to 5 million speakers"
+  },
+  {
+   "name": "American Sign Language",
+   "note": "well under 1 million signers"
+  },
+  {
+   "name": "ASL",
+   "note": "well under 1 million signers"
+  },
+  {
+   "name": "British Sign Language",
+   "note": "about 150,000 signers"
+  },
+  {
+   "name": "Braille",
+   "note": "a writing system, not a language"
+  },
+  {
+   "name": "Morse code",
+   "note": "a code, not a language"
+  },
+  {
+   "name": "Sign language",
+   "note": "name a specific sign language"
+  },
+  {
+   "name": "Indian",
+   "note": "not a language name"
+  },
+  {
+   "name": "Swiss",
+   "note": "not a language"
+  },
+  {
+   "name": "Belgian",
+   "note": "not a language"
+  },
+  {
+   "name": "Austrian",
+   "note": "not a language"
+  },
+  {
+   "name": "Scandinavian",
+   "note": "not a single language"
+  },
+  {
+   "name": "African",
+   "note": "not a language"
+  },
+  {
+   "name": "Yugoslavian",
+   "note": "not a language name"
+  },
+  {
+   "name": "Python",
+   "note": "a programming language"
+  },
+  {
+   "name": "Java",
+   "note": "a programming language"
+  },
+  {
+   "name": "JavaScript",
+   "note": "a programming language"
+  },
+  {
+   "name": "C++",
+   "note": "a programming language"
+  },
+  {
+   "name": "Hangul",
+   "note": "the Korean script, not a language"
+  },
+  {
+   "name": "Kanji",
+   "note": "a Japanese script"
+  },
+  {
+   "name": "Cyrillic",
+   "note": "an alphabet, not a language"
+  },
+  {
+   "name": "Devanagari",
+   "note": "a script, not a language"
+  }
+ ],
+ "unsure": [
+  "Quechua",
+  "Hebrew",
+  "Catalan",
+  "Serbian",
+  "Tigrinya",
+  "Tswana",
+  "Lao",
+  "Berber"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers",
+  "https://en.wikipedia.org/wiki/List_of_languages_by_number_of_native_speakers",
+  "https://elc.polyu.edu.hk/goodpoint/en.wikipedia.org/wiki/List_of_languages_by_number_of_native_speakers.html",
+  "https://en.wikipedia.org/wiki/Swedish_language",
+  "https://en.wikipedia.org/wiki/Haitian_Creole",
+  "https://en.wikipedia.org/wiki/Shona_language",
+  "https://en.wikipedia.org/wiki/Sotho_language",
+  "https://en.wikipedia.org/wiki/Northern_Sotho_language",
+  "https://en.wikipedia.org/wiki/Tswana_language",
+  "https://en.wikipedia.org/wiki/Chewa_language",
+  "https://en.wikipedia.org/wiki/Akan_language",
+  "https://en.wikipedia.org/wiki/Wolof_language",
+  "https://en.wikipedia.org/wiki/Bambara_language",
+  "https://en.wikipedia.org/wiki/Luganda",
+  "https://en.wikipedia.org/wiki/Xhosa_language",
+  "https://en.wikipedia.org/wiki/Kituba_language",
+  "https://en.wikipedia.org/wiki/Cameroonian_Pidgin_English",
+  "https://en.wikipedia.org/wiki/Mossi_language",
+  "https://en.wikipedia.org/wiki/Tigrinya_language",
+  "https://en.wikipedia.org/wiki/Ilocano_language",
+  "https://en.wikipedia.org/wiki/Madurese_language",
+  "https://en.wikipedia.org/wiki/Minangkabau_language",
+  "https://en.wikipedia.org/wiki/Quechuan_languages",
+  "https://en.wikipedia.org/wiki/Hebrew_language",
+  "https://en.wikipedia.org/wiki/Catalan_language",
+  "https://en.wikipedia.org/wiki/Serbian_language",
+  "https://en.wikipedia.org/wiki/Bulgarian_language",
+  "https://en.wikipedia.org/wiki/Tajik_language",
+  "https://en.wikipedia.org/wiki/Isan_language",
+  "https://en.wikipedia.org/wiki/Lao_language",
+  "https://en.wikipedia.org/wiki/Bavarian_language",
+  "https://en.wikipedia.org/wiki/Belarusian_language",
+  "https://en.wikipedia.org/wiki/Albanian_language",
+  "https://en.wikipedia.org/wiki/Teochew_dialect",
+  "https://en.wikipedia.org/wiki/Shanghainese",
+  "https://en.wikipedia.org/wiki/Rajasthani_language",
+  "https://en.wikipedia.org/wiki/Dari",
+  "https://en.wikipedia.org/wiki/Indo-Pakistani_Sign_Language",
+  "https://en.wikipedia.org/wiki/Berber_languages",
+  "https://en.wikipedia.org/wiki/Kongo_language",
+  "https://en.wikipedia.org/wiki/Luba-Kasai_language"
+ ]
+}

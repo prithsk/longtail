@@ -1,0 +1,25 @@
+{
+  "name": "longtail",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A daily rare-answer trivia game played as a football drive.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node build_site.mjs --engine engine --ui ui --out docs --url https://claude.ai/artifact/BfbzHzGewVjPE9XL4p1cKe",
+    "standalone": "node build_standalone.mjs docs longtail.html",
+    "test": "node --test test/core.test.mjs test/security.test.mjs",
+    "test:e2e": "node test/e2e.mjs ui",
+    "check": "node test/security_static.mjs docs && node test/smoke_days.mjs docs && node test/regress_final.mjs docs && node test/engine_props.mjs docs",
+    "vendor": "esbuild scripts/three-entry.js --bundle --format=esm --minify --legal-comments=eof --outfile=ui/vendor/three-lite.js"
+  },
+  "devDependencies": {
+    "axe-core": "4.10.2",
+    "esbuild": "0.28.2",
+    "playwright": "1.63.0",
+    "three": "0.187.0"
+  }
+}

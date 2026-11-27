@@ -1,0 +1,2494 @@
+{
+"promptId": "yellow_thing",
+"entries": [
+{
+"id": "banana",
+"name": "Banana",
+"aliases": [
+"plátano",
+"banane",
+"kela",
+"xiangjiao",
+"bananna"
+],
+"fam": 5
+},
+{
+"id": "sun",
+"name": "Sun",
+"aliases": [
+"the sun",
+"soleil",
+"Sonne",
+"sooraj",
+"taiyang",
+"sunshine"
+],
+"fam": 5
+},
+{
+"id": "lemon",
+"name": "Lemon",
+"aliases": [
+"Zitrone",
+"limone",
+"ningmeng"
+],
+"fam": 5
+},
+{
+"id": "school_bus",
+"name": "School bus",
+"aliases": [
+"yellow school bus"
+],
+"fam": 5
+},
+{
+"id": "taxi",
+"name": "Taxi",
+"aliases": [
+"taxicab",
+"yellow cab",
+"NYC taxi",
+"New York taxi",
+"yellow taxi"
+],
+"fam": 5
+},
+{
+"id": "pikachu",
+"name": "Pikachu",
+"aliases": [],
+"fam": 4
+},
+{
+"id": "spongebob_squarepants",
+"name": "SpongeBob SquarePants",
+"aliases": [
+"SpongeBob"
+],
+"fam": 4
+},
+{
+"id": "minions",
+"name": "Minions",
+"aliases": [
+"minion",
+"Despicable Me minions"
+],
+"fam": 4
+},
+{
+"id": "big_bird",
+"name": "Big Bird",
+"aliases": [],
+"fam": 3
+},
+{
+"id": "tweety",
+"name": "Tweety",
+"aliases": [
+"Tweety Bird",
+"Tweety Pie"
+],
+"fam": 3
+},
+{
+"id": "homer_simpson",
+"name": "Homer Simpson",
+"aliases": [
+"Homer"
+],
+"fam": 3
+},
+{
+"id": "the_simpsons",
+"name": "The Simpsons",
+"aliases": [
+"Simpsons"
+],
+"fam": 3
+},
+{
+"id": "bart_simpson",
+"name": "Bart Simpson",
+"aliases": [
+"Bart"
+],
+"fam": 2
+},
+{
+"id": "lisa_simpson",
+"name": "Lisa Simpson",
+"aliases": [
+"Lisa"
+],
+"fam": 2
+},
+{
+"id": "marge_simpson",
+"name": "Marge Simpson",
+"aliases": [
+"Marge"
+],
+"fam": 1
+},
+{
+"id": "maggie_simpson",
+"name": "Maggie Simpson",
+"aliases": [
+"Maggie"
+],
+"fam": 1
+},
+{
+"id": "winnie_the_pooh",
+"name": "Winnie-the-Pooh",
+"aliases": [
+"Pooh",
+"Pooh Bear"
+],
+"fam": 3
+},
+{
+"id": "pac_man",
+"name": "Pac-Man",
+"aliases": [],
+"fam": 3
+},
+{
+"id": "ms_pac_man",
+"name": "Ms. Pac-Man",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "woodstock_peanuts",
+"name": "Woodstock (Peanuts)",
+"aliases": [],
+"fam": 2
+},
+{
+"id": "bumblebee_transformers",
+"name": "Bumblebee (Transformers)",
+"aliases": [
+"Bumblebee Transformers"
+],
+"fam": 2
+},
+{
+"id": "psyduck",
+"name": "Psyduck",
+"aliases": [],
+"fam": 2
+},
+{
+"id": "pichu",
+"name": "Pichu",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "jolteon",
+"name": "Jolteon",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "abra",
+"name": "Abra",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "kadabra",
+"name": "Kadabra",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "zapdos",
+"name": "Zapdos",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "electabuzz",
+"name": "Electabuzz",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "ampharos",
+"name": "Ampharos",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "sandshrew",
+"name": "Sandshrew",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "mimikyu",
+"name": "Mimikyu",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "laa_laa",
+"name": "Laa-Laa",
+"aliases": [
+"yellow Teletubby"
+],
+"fam": 2
+},
+{
+"id": "funshine_bear",
+"name": "Funshine Bear",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "mr_happy",
+"name": "Mr. Happy",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "little_miss_sunshine",
+"name": "Little Miss Sunshine",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "jake_the_dog",
+"name": "Jake the Dog",
+"aliases": [
+"Jake from Adventure Time"
+],
+"fam": 2
+},
+{
+"id": "joy_inside_out",
+"name": "Joy (Inside Out)",
+"aliases": [
+"Joy from Inside Out"
+],
+"fam": 2
+},
+{
+"id": "bert_sesame_street",
+"name": "Bert (Sesame Street)",
+"aliases": [
+"Bert from Sesame Street"
+],
+"fam": 1
+},
+{
+"id": "princess_daisy",
+"name": "Princess Daisy",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "yellow_power_ranger",
+"name": "Yellow Power Ranger",
+"aliases": [
+"yellow ranger"
+],
+"fam": 1
+},
+{
+"id": "yellow_m_m",
+"name": "Yellow M&M",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "super_saiyan_hair",
+"name": "Super Saiyan hair",
+"aliases": [
+"Super Saiyan"
+],
+"fam": 2
+},
+{
+"id": "belle_s_ball_gown",
+"name": "Belle's ball gown",
+"aliases": [
+"Belle's dress"
+],
+"fam": 1
+},
+{
+"id": "kill_bill_jumpsuit",
+"name": "Kill Bill jumpsuit",
+"aliases": [
+"Bride's jumpsuit",
+"Game of Death jumpsuit",
+"Bruce Lee jumpsuit"
+],
+"fam": 1
+},
+{
+"id": "charlie_brown_s_shirt",
+"name": "Charlie Brown's shirt",
+"aliases": [
+"Charlie Brown shirt"
+],
+"fam": 1
+},
+{
+"id": "lego_minifigure",
+"name": "Lego minifigure",
+"aliases": [
+"Lego man",
+"Lego minifig",
+"minifigure"
+],
+"fam": 2
+},
+{
+"id": "smiley_face",
+"name": "Smiley face",
+"aliases": [
+"smiley",
+"happy face"
+],
+"fam": 3
+},
+{
+"id": "emoji",
+"name": "Emoji",
+"aliases": [],
+"fam": 3
+},
+{
+"id": "egg_yolk",
+"name": "Egg yolk",
+"aliases": [
+"yolk",
+"yema"
+],
+"fam": 4
+},
+{
+"id": "corn",
+"name": "Corn",
+"aliases": [
+"maize",
+"sweetcorn",
+"corn on the cob",
+"maíz",
+"maïs"
+],
+"fam": 4
+},
+{
+"id": "butter",
+"name": "Butter",
+"aliases": [
+"mantequilla",
+"beurre"
+],
+"fam": 3
+},
+{
+"id": "cheese",
+"name": "Cheese",
+"aliases": [
+"queso",
+"fromage",
+"Käse",
+"formaggio"
+],
+"fam": 3
+},
+{
+"id": "mustard",
+"name": "Mustard",
+"aliases": [
+"yellow mustard",
+"mostaza",
+"moutarde",
+"Senf",
+"French's mustard"
+],
+"fam": 3
+},
+{
+"id": "pineapple",
+"name": "Pineapple",
+"aliases": [
+"piña",
+"ananas",
+"pineapple flesh",
+"pinapple"
+],
+"fam": 3
+},
+{
+"id": "lemonade",
+"name": "Lemonade",
+"aliases": [
+"limonada"
+],
+"fam": 2
+},
+{
+"id": "custard",
+"name": "Custard",
+"aliases": [
+"egg custard",
+"vanilla custard"
+],
+"fam": 2
+},
+{
+"id": "lemon_curd",
+"name": "Lemon curd",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "polenta",
+"name": "Polenta",
+"aliases": [],
+"fam": 2
+},
+{
+"id": "cornmeal",
+"name": "Cornmeal",
+"aliases": [
+"yellow cornmeal",
+"maize meal"
+],
+"fam": 1
+},
+{
+"id": "cornbread",
+"name": "Cornbread",
+"aliases": [],
+"fam": 2
+},
+{
+"id": "omelette",
+"name": "Omelette",
+"aliases": [
+"omelet",
+"tortilla francesa"
+],
+"fam": 2
+},
+{
+"id": "scrambled_eggs",
+"name": "Scrambled eggs",
+"aliases": [
+"scrambled egg"
+],
+"fam": 2
+},
+{
+"id": "hollandaise_sauce",
+"name": "Hollandaise sauce",
+"aliases": [
+"hollandaise"
+],
+"fam": 1
+},
+{
+"id": "turmeric",
+"name": "Turmeric",
+"aliases": [
+"haldi",
+"curcuma",
+"Kurkuma",
+"turmeric powder"
+],
+"fam": 3
+},
+{
+"id": "curry_powder",
+"name": "Curry powder",
+"aliases": [
+"yellow curry powder"
+],
+"fam": 2
+},
+{
+"id": "yellow_curry",
+"name": "Yellow curry",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "banana_pepper",
+"name": "Banana pepper",
+"aliases": [
+"yellow wax pepper",
+"wax pepper"
+],
+"fam": 2
+},
+{
+"id": "yellow_squash",
+"name": "Yellow squash",
+"aliases": [
+"crookneck squash",
+"yellow crookneck"
+],
+"fam": 1
+},
+{
+"id": "spaghetti_squash",
+"name": "Spaghetti squash",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "golden_delicious",
+"name": "Golden Delicious",
+"aliases": [
+"golden delicious apple"
+],
+"fam": 1
+},
+{
+"id": "starfruit",
+"name": "Starfruit",
+"aliases": [
+"carambola"
+],
+"fam": 1
+},
+{
+"id": "quince",
+"name": "Quince",
+"aliases": [
+"membrillo"
+],
+"fam": 1
+},
+{
+"id": "yuzu",
+"name": "Yuzu",
+"aliases": [
+"yuzu fruit"
+],
+"fam": 1
+},
+{
+"id": "canary_melon",
+"name": "Canary melon",
+"aliases": [
+"Juan Canary melon"
+],
+"fam": 1
+},
+{
+"id": "peeps",
+"name": "Peeps",
+"aliases": [
+"Marshmallow Peeps",
+"Peeps chicks",
+"marshmallow chicks"
+],
+"fam": 2
+},
+{
+"id": "twinkie",
+"name": "Twinkie",
+"aliases": [
+"Hostess Twinkie"
+],
+"fam": 2
+},
+{
+"id": "lemonhead",
+"name": "Lemonhead",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "lemon_drop",
+"name": "Lemon drop",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "limoncello",
+"name": "Limoncello",
+"aliases": [
+"limoncello liqueur"
+],
+"fam": 1
+},
+{
+"id": "advocaat",
+"name": "Advocaat",
+"aliases": [
+"advokaat"
+],
+"fam": 1
+},
+{
+"id": "galliano",
+"name": "Galliano",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "inca_kola",
+"name": "Inca Kola",
+"aliases": [
+"Inka Kola"
+],
+"fam": 1
+},
+{
+"id": "mello_yello",
+"name": "Mello Yello",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "yellow_starburst",
+"name": "Yellow Starburst",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "lemon_sherbet",
+"name": "Lemon sherbet",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "saffron_rice",
+"name": "Saffron rice",
+"aliases": [
+"yellow rice",
+"arroz amarillo"
+],
+"fam": 1
+},
+{
+"id": "kraft_singles",
+"name": "Kraft Singles",
+"aliases": [
+"American cheese"
+],
+"fam": 1
+},
+{
+"id": "sunflower",
+"name": "Sunflower",
+"aliases": [
+"girasol",
+"tournesol",
+"Sonnenblume",
+"girassol",
+"girasole",
+"surajmukhi"
+],
+"fam": 4
+},
+{
+"id": "dandelion",
+"name": "Dandelion",
+"aliases": [
+"diente de león",
+"pissenlit",
+"Löwenzahn",
+"dente-de-leão"
+],
+"fam": 3
+},
+{
+"id": "daffodil",
+"name": "Daffodil",
+"aliases": [
+"Narcissus pseudonarcissus"
+],
+"fam": 3
+},
+{
+"id": "buttercup",
+"name": "Buttercup",
+"aliases": [
+"Ranunculus",
+"botón de oro",
+"bouton d'or"
+],
+"fam": 2
+},
+{
+"id": "marigold",
+"name": "Marigold",
+"aliases": [
+"Tagetes",
+"calendula",
+"cempasúchil",
+"genda"
+],
+"fam": 2
+},
+{
+"id": "goldenrod",
+"name": "Goldenrod",
+"aliases": [
+"Solidago"
+],
+"fam": 2
+},
+{
+"id": "forsythia",
+"name": "Forsythia",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "jonquil",
+"name": "Jonquil",
+"aliases": [
+"Narcissus jonquilla"
+],
+"fam": 1
+},
+{
+"id": "primrose",
+"name": "Primrose",
+"aliases": [
+"Primula vulgaris",
+"common primrose"
+],
+"fam": 1
+},
+{
+"id": "cowslip",
+"name": "Cowslip",
+"aliases": [
+"Primula veris"
+],
+"fam": 1
+},
+{
+"id": "golden_wattle",
+"name": "Golden wattle",
+"aliases": [
+"wattle",
+"Acacia pycnantha",
+"Australian wattle"
+],
+"fam": 1
+},
+{
+"id": "rapeseed_flower",
+"name": "Rapeseed flower",
+"aliases": [
+"canola flower",
+"rapeseed field",
+"canola field",
+"oilseed rape",
+"colza"
+],
+"fam": 1
+},
+{
+"id": "tansy",
+"name": "Tansy",
+"aliases": [
+"Tanacetum vulgare"
+],
+"fam": 1
+},
+{
+"id": "black_eyed_susan",
+"name": "Black-eyed Susan",
+"aliases": [
+"Rudbeckia hirta"
+],
+"fam": 1
+},
+{
+"id": "st_john_s_wort",
+"name": "St John's wort",
+"aliases": [
+"Saint John's wort",
+"Hypericum perforatum"
+],
+"fam": 1
+},
+{
+"id": "lesser_celandine",
+"name": "Lesser celandine",
+"aliases": [
+"celandine",
+"Ficaria verna"
+],
+"fam": 1
+},
+{
+"id": "gorse",
+"name": "Gorse",
+"aliases": [
+"furze",
+"whin",
+"Ulex"
+],
+"fam": 1
+},
+{
+"id": "laburnum",
+"name": "Laburnum",
+"aliases": [
+"golden chain tree"
+],
+"fam": 1
+},
+{
+"id": "kowhai",
+"name": "Kowhai",
+"aliases": [
+"Sophora tetraptera"
+],
+"fam": 1
+},
+{
+"id": "golden_trumpet_tree",
+"name": "Golden trumpet tree",
+"aliases": [
+"ipê-amarelo",
+"Handroanthus chrysotrichus",
+"tabebuia"
+],
+"fam": 1
+},
+{
+"id": "golden_shower_tree",
+"name": "Golden shower tree",
+"aliases": [
+"amaltas",
+"Cassia fistula",
+"Indian laburnum"
+],
+"fam": 1
+},
+{
+"id": "yellow_rose",
+"name": "Yellow rose",
+"aliases": [
+"Yellow Rose of Texas"
+],
+"fam": 1
+},
+{
+"id": "mimosa_flower",
+"name": "Mimosa flower",
+"aliases": [
+"Acacia dealbata",
+"silver wattle"
+],
+"fam": 1
+},
+{
+"id": "canary",
+"name": "Canary",
+"aliases": [
+"canary bird",
+"Atlantic canary",
+"Serinus canaria",
+"domestic canary",
+"Kanarienvogel",
+"canario",
+"canari"
+],
+"fam": 3
+},
+{
+"id": "duckling",
+"name": "Duckling",
+"aliases": [
+"baby duck"
+],
+"fam": 3
+},
+{
+"id": "chick",
+"name": "Chick",
+"aliases": [
+"baby chick",
+"baby chicken",
+"pollito",
+"poussin"
+],
+"fam": 3
+},
+{
+"id": "american_goldfinch",
+"name": "American goldfinch",
+"aliases": [
+"Spinus tristis",
+"Goldfinch"
+],
+"fam": 1
+},
+{
+"id": "yellow_warbler",
+"name": "Yellow warbler",
+"aliases": [
+"Setophaga petechia"
+],
+"fam": 1
+},
+{
+"id": "yellowhammer",
+"name": "Yellowhammer",
+"aliases": [
+"yellow bunting",
+"Emberiza citrinella"
+],
+"fam": 1
+},
+{
+"id": "golden_oriole",
+"name": "Golden oriole",
+"aliases": [
+"Eurasian golden oriole",
+"Oriolus oriolus"
+],
+"fam": 1
+},
+{
+"id": "yellow_tang",
+"name": "Yellow tang",
+"aliases": [
+"Zebrasoma flavescens"
+],
+"fam": 1
+},
+{
+"id": "banana_slug",
+"name": "Banana slug",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "golden_poison_frog",
+"name": "Golden poison frog",
+"aliases": [
+"golden poison dart frog",
+"Phyllobates terribilis"
+],
+"fam": 1
+},
+{
+"id": "brimstone_butterfly",
+"name": "Brimstone butterfly",
+"aliases": [
+"common brimstone",
+"Gonepteryx rhamni"
+],
+"fam": 1
+},
+{
+"id": "yellow_boxfish",
+"name": "Yellow boxfish",
+"aliases": [
+"Ostracion cubicus"
+],
+"fam": 1
+},
+{
+"id": "yellow_labrador",
+"name": "Yellow Labrador",
+"aliases": [
+"yellow lab"
+],
+"fam": 2
+},
+{
+"id": "rubber_duck",
+"name": "Rubber duck",
+"aliases": [
+"rubber ducky",
+"rubber duckie",
+"bath duck"
+],
+"fam": 3
+},
+{
+"id": "pencil",
+"name": "Pencil",
+"aliases": [
+"No. 2 pencil",
+"number 2 pencil",
+"yellow pencil",
+"HB pencil"
+],
+"fam": 3
+},
+{
+"id": "tennis_ball",
+"name": "Tennis ball",
+"aliases": [],
+"fam": 3
+},
+{
+"id": "highlighter",
+"name": "Highlighter",
+"aliases": [
+"highlighter pen",
+"yellow highlighter",
+"hi-liter"
+],
+"fam": 3
+},
+{
+"id": "post_it_note",
+"name": "Post-it note",
+"aliases": [
+"Post-it",
+"sticky note"
+],
+"fam": 3
+},
+{
+"id": "caution_sign",
+"name": "Caution sign",
+"aliases": [
+"warning sign",
+"deer crossing sign",
+"yellow warning sign",
+"road warning sign",
+"diamond warning sign",
+"yellow road sign"
+],
+"fam": 3
+},
+{
+"id": "caution_tape",
+"name": "Caution tape",
+"aliases": [
+"police tape",
+"hazard tape",
+"barricade tape",
+"warning tape",
+"crime scene tape"
+],
+"fam": 3
+},
+{
+"id": "yellow_traffic_light",
+"name": "Yellow traffic light",
+"aliases": [
+"yellow light",
+"amber light",
+"amber traffic light"
+],
+"fam": 3
+},
+{
+"id": "hard_hat",
+"name": "Hard hat",
+"aliases": [
+"construction helmet",
+"safety helmet"
+],
+"fam": 3
+},
+{
+"id": "yellow_card",
+"name": "Yellow card",
+"aliases": [],
+"fam": 3
+},
+{
+"id": "wet_floor_sign",
+"name": "Wet floor sign",
+"aliases": [
+"caution wet floor sign",
+"wet floor cone"
+],
+"fam": 2
+},
+{
+"id": "hi_vis_vest",
+"name": "Hi-vis vest",
+"aliases": [
+"high-visibility vest",
+"safety vest",
+"hi-viz vest",
+"reflective vest",
+"gilet jaune",
+"gilets jaunes"
+],
+"fam": 2
+},
+{
+"id": "yellow_jersey",
+"name": "Yellow jersey",
+"aliases": [
+"maillot jaune",
+"Tour de France yellow jersey"
+],
+"fam": 2
+},
+{
+"id": "brazil_football_shirt",
+"name": "Brazil football shirt",
+"aliases": [
+"Brazil jersey",
+"Brazil kit",
+"canarinha",
+"Brazilian national team shirt"
+],
+"fam": 2
+},
+{
+"id": "legal_pad",
+"name": "Legal pad",
+"aliases": [
+"yellow legal pad",
+"legal paper"
+],
+"fam": 2
+},
+{
+"id": "yellow_pages",
+"name": "Yellow Pages",
+"aliases": [
+"Gelbe Seiten",
+"Pages Jaunes",
+"Páginas Amarillas"
+],
+"fam": 3
+},
+{
+"id": "yellow_submarine",
+"name": "Yellow Submarine",
+"aliases": [],
+"fam": 3
+},
+{
+"id": "yellow_brick_road",
+"name": "Yellow brick road",
+"aliases": [
+"the yellow brick road"
+],
+"fam": 3
+},
+{
+"id": "kitchen_sponge",
+"name": "Kitchen sponge",
+"aliases": [
+"dish sponge",
+"cleaning sponge"
+],
+"fam": 2
+},
+{
+"id": "rubber_gloves",
+"name": "Rubber gloves",
+"aliases": [
+"dishwashing gloves",
+"Marigold gloves",
+"washing-up gloves",
+"yellow rubber gloves"
+],
+"fam": 2
+},
+{
+"id": "sou_wester",
+"name": "Sou'wester",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "bulldozer",
+"name": "Bulldozer",
+"aliases": [],
+"fam": 2
+},
+{
+"id": "excavator",
+"name": "Excavator",
+"aliases": [
+"digger",
+"JCB"
+],
+"fam": 1
+},
+{
+"id": "caterpillar_machinery",
+"name": "Caterpillar machinery",
+"aliases": [
+"CAT machinery",
+"Caterpillar equipment",
+"CAT equipment"
+],
+"fam": 1
+},
+{
+"id": "dewalt_tools",
+"name": "DeWalt tools",
+"aliases": [
+"DeWalt",
+"DeWalt power tools"
+],
+"fam": 1
+},
+{
+"id": "penalty_flag",
+"name": "Penalty flag",
+"aliases": [
+"NFL flag",
+"flag on the play",
+"referee's flag",
+"NFL penalty flag"
+],
+"fam": 2
+},
+{
+"id": "yellow_flag",
+"name": "Yellow flag",
+"aliases": [
+"caution flag",
+"yellow caution flag",
+"racing yellow flag"
+],
+"fam": 1
+},
+{
+"id": "nfl_goalposts",
+"name": "NFL goalposts",
+"aliases": [
+"goal posts"
+],
+"fam": 1
+},
+{
+"id": "softball",
+"name": "Softball",
+"aliases": [
+"fastpitch softball",
+"yellow softball"
+],
+"fam": 1
+},
+{
+"id": "double_yellow_line",
+"name": "Double yellow line",
+"aliases": [
+"center line",
+"no passing line"
+],
+"fam": 1
+},
+{
+"id": "railroad_crossing_sign",
+"name": "Railroad crossing sign",
+"aliases": [
+"railroad crossing advance warning sign",
+"railway crossing warning sign"
+],
+"fam": 1
+},
+{
+"id": "radiation_warning_sign",
+"name": "Radiation warning sign",
+"aliases": [
+"radiation symbol",
+"radiation trefoil",
+"radioactive symbol"
+],
+"fam": 1
+},
+{
+"id": "sodium_street_light",
+"name": "Sodium street light",
+"aliases": [
+"sodium lamp",
+"sodium-vapor lamp",
+"low-pressure sodium lamp",
+"sodium vapour lamp"
+],
+"fam": 1
+},
+{
+"id": "livestrong_wristband",
+"name": "Livestrong wristband",
+"aliases": [
+"Livestrong bracelet",
+"Livestrong band"
+],
+"fam": 1
+},
+{
+"id": "yellow_ribbon",
+"name": "Yellow ribbon",
+"aliases": [
+"tie a yellow ribbon"
+],
+"fam": 1
+},
+{
+"id": "swiss_postbus",
+"name": "Swiss PostBus",
+"aliases": [
+"PostAuto",
+"PostBus"
+],
+"fam": 1
+},
+{
+"id": "deutsche_post_mailbox",
+"name": "Deutsche Post mailbox",
+"aliases": [
+"German mailbox",
+"German postbox",
+"Deutsche Post postbox"
+],
+"fam": 1
+},
+{
+"id": "penske_truck",
+"name": "Penske truck",
+"aliases": [
+"Penske rental truck"
+],
+"fam": 1
+},
+{
+"id": "ryder_truck",
+"name": "Ryder truck",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "dhl_van",
+"name": "DHL van",
+"aliases": [
+"DHL truck",
+"DHL logo"
+],
+"fam": 2
+},
+{
+"id": "mcdonald_s_logo",
+"name": "McDonald's logo",
+"aliases": [
+"golden arches",
+"McDonald's arches",
+"McDonalds M"
+],
+"fam": 2
+},
+{
+"id": "shell_logo",
+"name": "Shell logo",
+"aliases": [
+"Shell sign",
+"Shell pecten"
+],
+"fam": 2
+},
+{
+"id": "snapchat_logo",
+"name": "Snapchat logo",
+"aliases": [
+"Snapchat",
+"Snapchat ghost"
+],
+"fam": 2
+},
+{
+"id": "national_geographic_border",
+"name": "National Geographic border",
+"aliases": [
+"National Geographic logo",
+"Nat Geo logo"
+],
+"fam": 1
+},
+{
+"id": "best_buy_tag",
+"name": "Best Buy tag",
+"aliases": [
+"Best Buy logo"
+],
+"fam": 1
+},
+{
+"id": "lipton_yellow_label",
+"name": "Lipton Yellow Label",
+"aliases": [
+"Lipton tea box",
+"Lipton yellow label tea"
+],
+"fam": 1
+},
+{
+"id": "kodak_film_box",
+"name": "Kodak film box",
+"aliases": [
+"Kodak box"
+],
+"fam": 1
+},
+{
+"id": "juicy_fruit",
+"name": "Juicy Fruit",
+"aliases": [
+"Juicy Fruit gum"
+],
+"fam": 1
+},
+{
+"id": "for_dummies_books",
+"name": "For Dummies books",
+"aliases": [
+"For Dummies",
+"Dummies books"
+],
+"fam": 1
+},
+{
+"id": "sulfur",
+"name": "Sulfur",
+"aliases": [
+"sulphur",
+"brimstone",
+"azufre",
+"soufre",
+"Schwefel",
+"enxofre",
+"zolfo"
+],
+"fam": 3
+},
+{
+"id": "citrine",
+"name": "Citrine",
+"aliases": [
+"citrine quartz",
+"yellow quartz"
+],
+"fam": 2
+},
+{
+"id": "orpiment",
+"name": "Orpiment",
+"aliases": [
+"king's yellow",
+"arsenic trisulfide"
+],
+"fam": 1
+},
+{
+"id": "yellowcake",
+"name": "Yellowcake",
+"aliases": [
+"uranium yellowcake"
+],
+"fam": 1
+},
+{
+"id": "yellow_ochre",
+"name": "Yellow ochre",
+"aliases": [
+"yellow ocher"
+],
+"fam": 1
+},
+{
+"id": "cadmium_yellow",
+"name": "Cadmium yellow",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "chrome_yellow",
+"name": "Chrome yellow",
+"aliases": [
+"lead chromate"
+],
+"fam": 1
+},
+{
+"id": "urine",
+"name": "Urine",
+"aliases": [
+"pee",
+"piss",
+"orina"
+],
+"fam": 2
+},
+{
+"id": "pus",
+"name": "Pus",
+"aliases": [
+"purulence"
+],
+"fam": 1
+},
+{
+"id": "ghee",
+"name": "Ghee",
+"aliases": [
+"clarified butter",
+"desi ghee"
+],
+"fam": 1
+},
+{
+"id": "margarine",
+"name": "Margarine",
+"aliases": [
+"oleo",
+"margarina"
+],
+"fam": 1
+},
+{
+"id": "paella",
+"name": "Paella",
+"aliases": [
+"paella valenciana",
+"Spanish paella"
+],
+"fam": 1
+},
+{
+"id": "risotto_alla_milanese",
+"name": "Risotto alla milanese",
+"aliases": [
+"saffron risotto",
+"risotto milanese"
+],
+"fam": 1
+},
+{
+"id": "pineapple_juice",
+"name": "Pineapple juice",
+"aliases": [
+"pineapple drink"
+],
+"fam": 1
+},
+{
+"id": "baby_corn",
+"name": "Baby corn",
+"aliases": [
+"baby corn cobs",
+"young corn"
+],
+"fam": 1
+},
+{
+"id": "wax_bean",
+"name": "Wax bean",
+"aliases": [
+"yellow wax bean"
+],
+"fam": 1
+},
+{
+"id": "yukon_gold_potato",
+"name": "Yukon Gold potato",
+"aliases": [
+"Yukon Gold",
+"yellow potato"
+],
+"fam": 1
+},
+{
+"id": "mirabelle_plum",
+"name": "Mirabelle plum",
+"aliases": [
+"mirabelle"
+],
+"fam": 1
+},
+{
+"id": "ataulfo_mango",
+"name": "Ataulfo mango",
+"aliases": [
+"honey mango",
+"champagne mango"
+],
+"fam": 1
+},
+{
+"id": "citron",
+"name": "Citron",
+"aliases": [
+"Citrus medica",
+"cedro",
+"etrog"
+],
+"fam": 1
+},
+{
+"id": "squash_blossom",
+"name": "Squash blossom",
+"aliases": [
+"zucchini flower",
+"courgette flower",
+"squash flower",
+"flor de calabaza"
+],
+"fam": 1
+},
+{
+"id": "winter_jasmine",
+"name": "Winter jasmine",
+"aliases": [
+"Jasminum nudiflorum"
+],
+"fam": 1
+},
+{
+"id": "carolina_jessamine",
+"name": "Carolina jessamine",
+"aliases": [
+"yellow jessamine",
+"Carolina jasmine",
+"Gelsemium sempervirens"
+],
+"fam": 1
+},
+{
+"id": "coreopsis",
+"name": "Coreopsis",
+"aliases": [
+"tickseed"
+],
+"fam": 1
+},
+{
+"id": "evening_primrose",
+"name": "Evening primrose",
+"aliases": [
+"Oenothera"
+],
+"fam": 1
+},
+{
+"id": "yellow_iris",
+"name": "Yellow iris",
+"aliases": [
+"yellow flag iris",
+"Iris pseudacorus"
+],
+"fam": 1
+},
+{
+"id": "ragwort",
+"name": "Ragwort",
+"aliases": [
+"common ragwort",
+"tansy ragwort",
+"Jacobaea vulgaris"
+],
+"fam": 1
+},
+{
+"id": "bird_s_foot_trefoil",
+"name": "Bird's-foot trefoil",
+"aliases": [
+"Lotus corniculatus",
+"eggs and bacon flower"
+],
+"fam": 1
+},
+{
+"id": "marsh_marigold",
+"name": "Marsh marigold",
+"aliases": [
+"kingcup",
+"Caltha palustris"
+],
+"fam": 1
+},
+{
+"id": "prothonotary_warbler",
+"name": "Prothonotary warbler",
+"aliases": [
+"golden swamp warbler",
+"Protonotaria citrea"
+],
+"fam": 1
+},
+{
+"id": "saffron_finch",
+"name": "Saffron finch",
+"aliases": [
+"Sicalis flaveola"
+],
+"fam": 1
+},
+{
+"id": "io",
+"name": "Io",
+"aliases": [
+"Jupiter's moon Io",
+"Io moon"
+],
+"fam": 1
+},
+{
+"id": "gamboge",
+"name": "Gamboge",
+"aliases": [
+"gamboge pigment"
+],
+"fam": 1
+},
+{
+"id": "indian_yellow",
+"name": "Indian yellow",
+"aliases": [
+"euxanthin",
+"purree"
+],
+"fam": 1
+},
+{
+"id": "naples_yellow",
+"name": "Naples yellow",
+"aliases": [
+"lead antimonate yellow"
+],
+"fam": 1
+},
+{
+"id": "tartrazine",
+"name": "Tartrazine",
+"aliases": [
+"Yellow 5",
+"FD&C Yellow 5",
+"E102",
+"Yellow No. 5"
+],
+"fam": 1
+},
+{
+"id": "forklift",
+"name": "Forklift",
+"aliases": [
+"forklift truck"
+],
+"fam": 1
+},
+{
+"id": "tonka_truck",
+"name": "Tonka truck",
+"aliases": [
+"Tonka dump truck"
+],
+"fam": 1
+},
+{
+"id": "crayola_box",
+"name": "Crayola box",
+"aliases": [
+"Crayola crayon box",
+"box of Crayolas"
+],
+"fam": 1
+},
+{
+"id": "high_voltage_sign",
+"name": "High voltage sign",
+"aliases": [
+"electrical hazard sign",
+"danger high voltage sign"
+],
+"fam": 1
+},
+{
+"id": "chupa_chups_logo",
+"name": "Chupa Chups logo",
+"aliases": [
+"Chupa Chups wrapper"
+],
+"fam": 1
+},
+{
+"id": "cheerios_box",
+"name": "Cheerios box",
+"aliases": [
+"original Cheerios box"
+],
+"fam": 1
+},
+{
+"id": "lay_s_bag",
+"name": "Lay's bag",
+"aliases": [
+"Lay's chips bag",
+"Lay's classic bag"
+],
+"fam": 1
+},
+{
+"id": "hertz_logo",
+"name": "Hertz logo",
+"aliases": [
+"Hertz yellow logo"
+],
+"fam": 1
+},
+{
+"id": "waffle_house_sign",
+"name": "Waffle House sign",
+"aliases": [
+"Waffle House"
+],
+"fam": 1
+},
+{
+"id": "gudetama",
+"name": "Gudetama",
+"aliases": [
+"lazy egg"
+],
+"fam": 1
+},
+{
+"id": "pompompurin",
+"name": "Pompompurin",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "kiiroitori",
+"name": "Kiiroitori",
+"aliases": [
+"kiiro tori"
+],
+"fam": 1
+},
+{
+"id": "chocobo",
+"name": "Chocobo",
+"aliases": [
+"Final Fantasy chocobo"
+],
+"fam": 1
+},
+{
+"id": "borussia_dortmund_kit",
+"name": "Borussia Dortmund kit",
+"aliases": [
+"Dortmund kit",
+"BVB shirt",
+"Borussia Dortmund shirt"
+],
+"fam": 1
+},
+{
+"id": "colombia_football_shirt",
+"name": "Colombia football shirt",
+"aliases": [
+"Colombia jersey",
+"Colombia kit"
+],
+"fam": 1
+},
+{
+"id": "ecuador_football_shirt",
+"name": "Ecuador football shirt",
+"aliases": [
+"Ecuador jersey",
+"Ecuador kit"
+],
+"fam": 1
+},
+{
+"id": "sweden_football_shirt",
+"name": "Sweden football shirt",
+"aliases": [
+"Sweden jersey",
+"Sweden kit"
+],
+"fam": 1
+},
+{
+"id": "villarreal_kit",
+"name": "Villarreal kit",
+"aliases": [
+"Villarreal shirt",
+"Yellow Submarine Villarreal"
+],
+"fam": 1
+},
+{
+"id": "norwich_city_kit",
+"name": "Norwich City kit",
+"aliases": [
+"Norwich City shirt",
+"Norwich canaries"
+],
+"fam": 1
+},
+{
+"id": "al_nassr_kit",
+"name": "Al-Nassr kit",
+"aliases": [
+"Al Nassr shirt",
+"Al-Nassr jersey"
+],
+"fam": 1
+},
+{
+"id": "club_america_kit",
+"name": "Club América kit",
+"aliases": [
+"Club America shirt",
+"América jersey"
+],
+"fam": 1
+}
+],
+"rejects": [
+{
+"name": "Yellow",
+"note": "the colour itself, not a thing"
+},
+{
+"name": "Orange",
+"note": "an orange fruit"
+},
+{
+"name": "Carrot",
+"note": "orange"
+},
+{
+"name": "Pumpkin",
+"note": "orange"
+},
+{
+"name": "Tangerine",
+"note": "orange"
+},
+{
+"name": "Clementine",
+"note": "orange"
+},
+{
+"name": "Mandarin",
+"note": "orange"
+},
+{
+"name": "Peach",
+"note": "orange-pink"
+},
+{
+"name": "Apricot",
+"note": "orange"
+},
+{
+"name": "Cantaloupe",
+"note": "orange flesh"
+},
+{
+"name": "Papaya",
+"note": "orange flesh"
+},
+{
+"name": "Sweet potato",
+"note": "orange"
+},
+{
+"name": "Butternut squash",
+"note": "tan skin, orange flesh"
+},
+{
+"name": "Tomato",
+"note": "red"
+},
+{
+"name": "Apple",
+"note": "usually red or green"
+},
+{
+"name": "Strawberry",
+"note": "red"
+},
+{
+"name": "Cherry",
+"note": "red"
+},
+{
+"name": "Raspberry",
+"note": "red"
+},
+{
+"name": "Grape",
+"note": "green or purple"
+},
+{
+"name": "Lime",
+"note": "green"
+},
+{
+"name": "Kiwi",
+"note": "green and brown"
+},
+{
+"name": "Avocado",
+"note": "green"
+},
+{
+"name": "Cucumber",
+"note": "green"
+},
+{
+"name": "Grass",
+"note": "green"
+},
+{
+"name": "Leaf",
+"note": "green"
+},
+{
+"name": "Sky",
+"note": "blue"
+},
+{
+"name": "Ocean",
+"note": "blue"
+},
+{
+"name": "Sea",
+"note": "blue"
+},
+{
+"name": "Blood",
+"note": "red"
+},
+{
+"name": "Fire",
+"note": "orange and red"
+},
+{
+"name": "Flame",
+"note": "orange"
+},
+{
+"name": "Sunset",
+"note": "orange and red"
+},
+{
+"name": "Goldfish",
+"note": "orange"
+},
+{
+"name": "Clownfish",
+"note": "orange"
+},
+{
+"name": "Nemo",
+"note": "orange"
+},
+{
+"name": "Garfield",
+"note": "orange"
+},
+{
+"name": "Tiger",
+"note": "orange"
+},
+{
+"name": "Lion",
+"note": "tawny"
+},
+{
+"name": "Fox",
+"note": "reddish-orange"
+},
+{
+"name": "Giraffe",
+"note": "tan with brown patches"
+},
+{
+"name": "Cheetah",
+"note": "tan with spots"
+},
+{
+"name": "Leopard",
+"note": "tan with spots"
+},
+{
+"name": "Fire truck",
+"note": "red"
+},
+{
+"name": "Fire engine",
+"note": "red"
+},
+{
+"name": "Stop sign",
+"note": "red"
+},
+{
+"name": "Mailbox",
+"note": "blue in the US, red in the UK"
+},
+{
+"name": "Post box",
+"note": "red in the UK"
+},
+{
+"name": "London bus",
+"note": "red"
+},
+{
+"name": "London taxi",
+"note": "black"
+},
+{
+"name": "Coca-Cola",
+"note": "red"
+},
+{
+"name": "Snow",
+"note": "white"
+},
+{
+"name": "Milk",
+"note": "white"
+},
+{
+"name": "Rice",
+"note": "white"
+},
+{
+"name": "Egg white",
+"note": "white"
+},
+{
+"name": "Eggshell",
+"note": "white or brown"
+},
+{
+"name": "Chocolate",
+"note": "brown"
+},
+{
+"name": "Coffee",
+"note": "brown"
+},
+{
+"name": "Cheetos",
+"note": "orange"
+},
+{
+"name": "Doritos",
+"note": "orange"
+},
+{
+"name": "Basketball",
+"note": "orange"
+},
+{
+"name": "Traffic cone",
+"note": "orange"
+},
+{
+"name": "Life jacket",
+"note": "orange"
+},
+{
+"name": "Prison jumpsuit",
+"note": "orange"
+},
+{
+"name": "Ketchup",
+"note": "red"
+},
+{
+"name": "Relish",
+"note": "green"
+},
+{
+"name": "Silver",
+"note": "grey"
+},
+{
+"name": "Bronze",
+"note": "brown"
+},
+{
+"name": "Cornflower",
+"note": "blue"
+},
+{
+"name": "Sunflower seeds",
+"note": "black and grey shells"
+},
+{
+"name": "Butterfly",
+"note": "many colours"
+},
+{
+"name": "Lemon shark",
+"note": "yellowish-brown, not yellow"
+},
+{
+"name": "Yellowfin tuna",
+"note": "silver with yellow fins"
+},
+{
+"name": "Yellowtail",
+"note": "mostly silver"
+},
+{
+"name": "Yellowstone",
+"note": "a national park"
+},
+{
+"name": "Yellow River",
+"note": "muddy brown water"
+},
+{
+"name": "Yellow Sea",
+"note": "a sea"
+},
+{
+"name": "Yellowknife",
+"note": "a city"
+},
+{
+"name": "Yellow fever",
+"note": "a disease"
+},
+{
+"name": "Canary Islands",
+"note": "islands, named after dogs"
+},
+{
+"name": "Canary Wharf",
+"note": "a place"
+},
+{
+"name": "Banana leaf",
+"note": "green"
+},
+{
+"name": "Green banana",
+"note": "green"
+},
+{
+"name": "Lime green",
+"note": "a green shade"
+},
+{
+"name": "Jell-O",
+"note": "comes in many colours"
+},
+{
+"name": "Ferrari",
+"note": "usually red"
+},
+{
+"name": "Lamborghini",
+"note": "comes in many colours"
+},
+{
+"name": "Yield sign",
+"note": "red and white in the US since 1971"
+},
+{
+"name": "Fire hydrant",
+"note": "varies by place, often red"
+},
+{
+"name": "Hello Kitty",
+"note": "white"
+},
+{
+"name": "Elmo",
+"note": "red"
+},
+{
+"name": "Cookie Monster",
+"note": "blue"
+},
+{
+"name": "Ernie",
+"note": "orange"
+},
+{
+"name": "Oscar the Grouch",
+"note": "green"
+},
+{
+"name": "Patrick Star",
+"note": "pink"
+},
+{
+"name": "Sandy Cheeks",
+"note": "brown"
+},
+{
+"name": "Mario",
+"note": "red"
+},
+{
+"name": "Luigi",
+"note": "green"
+},
+{
+"name": "Sonic",
+"note": "blue"
+},
+{
+"name": "Kirby",
+"note": "pink"
+},
+{
+"name": "Grimace",
+"note": "purple"
+},
+{
+"name": "Shrek",
+"note": "green"
+},
+{
+"name": "Hulk",
+"note": "green"
+},
+{
+"name": "Smurf",
+"note": "blue"
+},
+{
+"name": "Stitch",
+"note": "blue"
+},
+{
+"name": "Dory",
+"note": "blue"
+},
+{
+"name": "Barney",
+"note": "purple"
+},
+{
+"name": "Red",
+"note": "a colour"
+},
+{
+"name": "Sand",
+"note": "beige"
+},
+{
+"name": "Desert",
+"note": "beige"
+},
+{
+"name": "Brown paper bag",
+"note": "brown"
+},
+{
+"name": "Cardboard",
+"note": "brown"
+},
+{
+"name": "Tennis court",
+"note": "various colours"
+},
+{
+"name": "Bell pepper",
+"note": "comes in green, red, yellow and orange"
+},
+{
+"name": "Onion",
+"note": "brown, white or red"
+},
+{
+"name": "Potato",
+"note": "brown skin"
+},
+{
+"name": "Golf ball",
+"note": "white"
+},
+{
+"name": "Ping pong ball",
+"note": "white or orange"
+},
+{
+"name": "Soccer ball",
+"note": "black and white"
+},
+{
+"name": "Baseball",
+"note": "white"
+},
+{
+"name": "Cricket ball",
+"note": "red or white"
+},
+{
+"name": "Hockey puck",
+"note": "black"
+},
+{
+"name": "Yoshi",
+"note": "green"
+},
+{
+"name": "Lightning McQueen",
+"note": "red"
+},
+{
+"name": "Orange juice",
+"note": "orange"
+},
+{
+"name": "Banana bread",
+"note": "brown"
+},
+{
+"name": "Golden lion tamarin",
+"note": "orange"
+},
+{
+"name": "Carrot juice",
+"note": "orange"
+},
+{
+"name": "Peanut butter",
+"note": "tan brown"
+},
+{
+"name": "Caramel",
+"note": "brown"
+},
+{
+"name": "Amber",
+"note": "orange-brown"
+}
+],
+"unsure": [
+"Gold",
+"Bee",
+"Bumblebee (insect)",
+"Honey",
+"Mango",
+"Star",
+"Lightning bolt",
+"Saffron",
+"Blonde hair",
+"Raincoat"
+],
+"sources": []
+}

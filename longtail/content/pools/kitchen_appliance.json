@@ -1,0 +1,1993 @@
+{
+ "promptId": "kitchen_appliance",
+ "entries": [
+  {
+   "id": "refrigerator",
+   "name": "Refrigerator",
+   "fam": 5,
+   "aliases": [
+    "fridge",
+    "frig",
+    "refridgerator",
+    "refrigerater",
+    "icebox",
+    "refrigerador",
+    "nevera",
+    "heladera",
+    "frigorífico",
+    "réfrigérateur",
+    "frigo",
+    "Kühlschrank",
+    "geladeira",
+    "frigorifero",
+    "fridge-freezer"
+   ]
+  },
+  {
+   "id": "freezer",
+   "name": "Freezer",
+   "fam": 4,
+   "aliases": [
+    "deep freezer",
+    "deep freeze",
+    "congelador",
+    "congélateur",
+    "Gefrierschrank",
+    "freezer compartment"
+   ]
+  },
+  {
+   "id": "chest_freezer",
+   "name": "Chest freezer",
+   "fam": 2,
+   "aliases": [
+    "chest deep freezer"
+   ]
+  },
+  {
+   "id": "upright_freezer",
+   "name": "Upright freezer",
+   "fam": 1
+  },
+  {
+   "id": "oven",
+   "name": "Oven",
+   "fam": 5,
+   "aliases": [
+    "horno",
+    "Backofen",
+    "forno",
+    "electric oven",
+    "gas oven",
+    "wall oven",
+    "built-in oven"
+   ]
+  },
+  {
+   "id": "stove",
+   "name": "Stove",
+   "fam": 4,
+   "aliases": [
+    "range",
+    "cooker",
+    "cooking range",
+    "gas stove",
+    "electric stove",
+    "gas range",
+    "electric range",
+    "estufa",
+    "cocina de gas",
+    "cuisinière",
+    "fogão",
+    "cookstove",
+    "stovetop range"
+   ]
+  },
+  {
+   "id": "cooktop",
+   "name": "Cooktop",
+   "fam": 3,
+   "aliases": [
+    "hob",
+    "stovetop",
+    "gas hob",
+    "electric hob",
+    "ceramic hob",
+    "cooking hob",
+    "placa de cocina",
+    "Kochfeld"
+   ]
+  },
+  {
+   "id": "induction_cooktop",
+   "name": "Induction cooktop",
+   "fam": 2,
+   "aliases": [
+    "induction hob",
+    "induction stove",
+    "induction cooker",
+    "induction range",
+    "induction plate"
+   ]
+  },
+  {
+   "id": "range_cooker",
+   "name": "Range cooker",
+   "fam": 1,
+   "aliases": [
+    "range-style cooker"
+   ]
+  },
+  {
+   "id": "aga_cooker",
+   "name": "AGA cooker",
+   "fam": 1,
+   "aliases": [
+    "AGA",
+    "Aga stove",
+    "Rayburn"
+   ]
+  },
+  {
+   "id": "microwave",
+   "name": "Microwave",
+   "fam": 5,
+   "aliases": [
+    "microwave oven",
+    "microondas",
+    "micro-ondes",
+    "Mikrowelle",
+    "microonde"
+   ]
+  },
+  {
+   "id": "dishwasher",
+   "name": "Dishwasher",
+   "fam": 4,
+   "aliases": [
+    "lavavajillas",
+    "lave-vaisselle",
+    "Geschirrspüler",
+    "Spülmaschine",
+    "lava-louças",
+    "lavastoviglie",
+    "dishwashing machine"
+   ]
+  },
+  {
+   "id": "range_hood",
+   "name": "Range hood",
+   "fam": 2,
+   "aliases": [
+    "cooker hood",
+    "extractor hood",
+    "extractor fan",
+    "exhaust hood",
+    "vent hood",
+    "kitchen hood",
+    "stove hood",
+    "campana extractora",
+    "hotte",
+    "Dunstabzugshaube",
+    "kitchen chimney"
+   ]
+  },
+  {
+   "id": "garbage_disposal",
+   "name": "Garbage disposal",
+   "fam": 3,
+   "aliases": [
+    "garbage disposer",
+    "waste disposal unit",
+    "food waste disposer",
+    "InSinkErator",
+    "garburator",
+    "waste disposer"
+   ]
+  },
+  {
+   "id": "convection_oven",
+   "name": "Convection oven",
+   "fam": 2,
+   "aliases": [
+    "fan oven",
+    "fan-assisted oven"
+   ]
+  },
+  {
+   "id": "steam_oven",
+   "name": "Steam oven",
+   "fam": 1
+  },
+  {
+   "id": "combi_oven",
+   "name": "Combi oven",
+   "fam": 1,
+   "aliases": [
+    "combination oven",
+    "combi-steamer"
+   ]
+  },
+  {
+   "id": "warming_drawer",
+   "name": "Warming drawer",
+   "fam": 1
+  },
+  {
+   "id": "warming_tray",
+   "name": "Warming tray",
+   "fam": 1,
+   "aliases": [
+    "food warmer",
+    "hot tray",
+    "plate warmer"
+   ]
+  },
+  {
+   "id": "bain_marie",
+   "name": "Bain-marie",
+   "fam": 1,
+   "aliases": [
+    "electric bain-marie"
+   ]
+  },
+  {
+   "id": "proofing_box",
+   "name": "Proofing box",
+   "fam": 1,
+   "aliases": [
+    "dough proofer",
+    "proofing cabinet",
+    "proving drawer"
+   ]
+  },
+  {
+   "id": "blast_chiller",
+   "name": "Blast chiller",
+   "fam": 1,
+   "aliases": [
+    "blast freezer"
+   ]
+  },
+  {
+   "id": "convection_microwave",
+   "name": "Convection microwave",
+   "fam": 1,
+   "aliases": [
+    "combination microwave",
+    "microwave convection oven"
+   ]
+  },
+  {
+   "id": "wine_fridge",
+   "name": "Wine fridge",
+   "fam": 2,
+   "aliases": [
+    "wine cooler",
+    "wine refrigerator",
+    "wine cellar fridge"
+   ]
+  },
+  {
+   "id": "beverage_fridge",
+   "name": "Beverage fridge",
+   "fam": 1,
+   "aliases": [
+    "beverage cooler",
+    "drinks fridge",
+    "beverage center"
+   ]
+  },
+  {
+   "id": "mini_fridge",
+   "name": "Mini fridge",
+   "fam": 2,
+   "aliases": [
+    "bar fridge",
+    "dorm fridge",
+    "compact refrigerator",
+    "minibar"
+   ]
+  },
+  {
+   "id": "kimchi_refrigerator",
+   "name": "Kimchi refrigerator",
+   "fam": 1,
+   "aliases": [
+    "kimchi fridge"
+   ]
+  },
+  {
+   "id": "ice_maker",
+   "name": "Ice maker",
+   "fam": 2,
+   "aliases": [
+    "ice machine",
+    "ice making machine"
+   ]
+  },
+  {
+   "id": "water_dispenser",
+   "name": "Water dispenser",
+   "fam": 2,
+   "aliases": [
+    "water cooler",
+    "drinking water dispenser"
+   ]
+  },
+  {
+   "id": "hot_water_dispenser",
+   "name": "Hot water dispenser",
+   "fam": 1,
+   "aliases": [
+    "instant hot water tap",
+    "boiling water tap",
+    "Quooker",
+    "hot water urn"
+   ]
+  },
+  {
+   "id": "water_boiler",
+   "name": "Water boiler",
+   "fam": 1,
+   "aliases": [
+    "thermopot",
+    "electric thermo pot",
+    "Zojirushi water boiler",
+    "electric airpot"
+   ]
+  },
+  {
+   "id": "toaster",
+   "name": "Toaster",
+   "fam": 5,
+   "aliases": [
+    "tostadora",
+    "grille-pain",
+    "torradeira",
+    "tostapane",
+    "bread toaster",
+    "pop-up toaster"
+   ]
+  },
+  {
+   "id": "toaster_oven",
+   "name": "Toaster oven",
+   "fam": 3,
+   "aliases": [
+    "mini oven",
+    "benchtop oven",
+    "countertop oven"
+   ]
+  },
+  {
+   "id": "air_fryer",
+   "name": "Air fryer",
+   "fam": 4,
+   "aliases": [
+    "freidora de aire",
+    "friteuse sans huile",
+    "Heißluftfritteuse",
+    "air fry oven"
+   ]
+  },
+  {
+   "id": "deep_fryer",
+   "name": "Deep fryer",
+   "fam": 3,
+   "aliases": [
+    "deep fat fryer",
+    "chip fryer",
+    "fryer",
+    "freidora",
+    "friteuse",
+    "Fritteuse",
+    "fritadeira"
+   ]
+  },
+  {
+   "id": "slow_cooker",
+   "name": "Slow cooker",
+   "fam": 3,
+   "aliases": [
+    "Crock-Pot",
+    "olla de cocción lenta",
+    "mijoteuse"
+   ]
+  },
+  {
+   "id": "pressure_cooker",
+   "name": "Pressure cooker",
+   "fam": 3,
+   "aliases": [
+    "electric pressure cooker",
+    "olla a presión",
+    "olla exprés",
+    "autocuiseur",
+    "cocotte-minute",
+    "Schnellkochtopf",
+    "panela de pressão",
+    "pentola a pressione"
+   ]
+  },
+  {
+   "id": "multicooker",
+   "name": "Multicooker",
+   "fam": 2,
+   "aliases": [
+    "Instant Pot",
+    "instapot",
+    "Ninja Foodi"
+   ]
+  },
+  {
+   "id": "rice_cooker",
+   "name": "Rice cooker",
+   "fam": 3,
+   "aliases": [
+    "electric rice cooker",
+    "suihanki",
+    "arrocera",
+    "cuiseur à riz",
+    "Reiskocher",
+    "panela de arroz",
+    "rice steamer"
+   ]
+  },
+  {
+   "id": "food_steamer",
+   "name": "Food steamer",
+   "fam": 1,
+   "aliases": [
+    "electric steamer"
+   ]
+  },
+  {
+   "id": "egg_cooker",
+   "name": "Egg cooker",
+   "fam": 1,
+   "aliases": [
+    "egg boiler",
+    "electric egg cooker"
+   ]
+  },
+  {
+   "id": "electric_griddle",
+   "name": "Electric griddle",
+   "fam": 2,
+   "aliases": [
+    "flat-top griddle",
+    "electric plancha"
+   ]
+  },
+  {
+   "id": "electric_skillet",
+   "name": "Electric skillet",
+   "fam": 1,
+   "aliases": [
+    "electric frying pan",
+    "electric frypan"
+   ]
+  },
+  {
+   "id": "electric_wok",
+   "name": "Electric wok",
+   "fam": 1
+  },
+  {
+   "id": "hot_plate",
+   "name": "Hot plate",
+   "fam": 2,
+   "aliases": [
+    "electric burner",
+    "single burner",
+    "portable burner",
+    "portable stove"
+   ]
+  },
+  {
+   "id": "contact_grill",
+   "name": "Contact grill",
+   "fam": 2,
+   "aliases": [
+    "George Foreman grill",
+    "Foreman grill",
+    "electric grill",
+    "indoor grill",
+    "grill plate"
+   ]
+  },
+  {
+   "id": "panini_press",
+   "name": "Panini press",
+   "fam": 2,
+   "aliases": [
+    "sandwich press",
+    "panini maker",
+    "panini grill"
+   ]
+  },
+  {
+   "id": "sandwich_maker",
+   "name": "Sandwich maker",
+   "fam": 2,
+   "aliases": [
+    "toastie maker",
+    "jaffle maker",
+    "jaffle iron",
+    "sandwich toaster",
+    "croque-monsieur maker",
+    "sandwichera"
+   ]
+  },
+  {
+   "id": "waffle_maker",
+   "name": "Waffle maker",
+   "fam": 3,
+   "aliases": [
+    "waffle iron",
+    "gofrera",
+    "gaufrier",
+    "Waffeleisen",
+    "waffle machine"
+   ]
+  },
+  {
+   "id": "crepe_maker",
+   "name": "Crêpe maker",
+   "fam": 1,
+   "aliases": [
+    "crêpière"
+   ]
+  },
+  {
+   "id": "pancake_maker",
+   "name": "Pancake maker",
+   "fam": 1
+  },
+  {
+   "id": "pizzelle_maker",
+   "name": "Pizzelle maker",
+   "fam": 1,
+   "aliases": [
+    "pizzelle iron"
+   ]
+  },
+  {
+   "id": "quesadilla_maker",
+   "name": "Quesadilla maker",
+   "fam": 1
+  },
+  {
+   "id": "pie_maker",
+   "name": "Pie maker",
+   "fam": 1
+  },
+  {
+   "id": "doughnut_maker",
+   "name": "Doughnut maker",
+   "fam": 1,
+   "aliases": [
+    "donut maker"
+   ]
+  },
+  {
+   "id": "cake_pop_maker",
+   "name": "Cake pop maker",
+   "fam": 1
+  },
+  {
+   "id": "raclette_grill",
+   "name": "Raclette grill",
+   "fam": 1,
+   "aliases": [
+    "raclette machine"
+   ]
+  },
+  {
+   "id": "fondue_pot",
+   "name": "Fondue pot",
+   "fam": 1,
+   "aliases": [
+    "electric fondue set",
+    "fondue maker",
+    "fondue set"
+   ]
+  },
+  {
+   "id": "electric_hot_pot",
+   "name": "Electric hot pot",
+   "fam": 1,
+   "aliases": [
+    "hot pot cooker",
+    "shabu-shabu pot"
+   ]
+  },
+  {
+   "id": "takoyaki_maker",
+   "name": "Takoyaki maker",
+   "fam": 1,
+   "aliases": [
+    "takoyaki grill"
+   ]
+  },
+  {
+   "id": "rotisserie",
+   "name": "Rotisserie",
+   "fam": 1,
+   "aliases": [
+    "rotisserie oven",
+    "rotisserie grill"
+   ]
+  },
+  {
+   "id": "roaster_oven",
+   "name": "Roaster oven",
+   "fam": 1,
+   "aliases": [
+    "electric roaster"
+   ]
+  },
+  {
+   "id": "pizza_oven",
+   "name": "Pizza oven",
+   "fam": 2,
+   "aliases": [
+    "electric pizza oven",
+    "countertop pizza oven"
+   ]
+  },
+  {
+   "id": "broiler",
+   "name": "Broiler",
+   "fam": 2,
+   "aliases": [
+    "grill (oven)",
+    "salamander broiler",
+    "overhead grill"
+   ]
+  },
+  {
+   "id": "salamander",
+   "name": "Salamander",
+   "fam": 1,
+   "aliases": [
+    "salamander grill"
+   ]
+  },
+  {
+   "id": "chapati_maker",
+   "name": "Chapati maker",
+   "fam": 1,
+   "aliases": [
+    "roti maker",
+    "Rotimatic"
+   ]
+  },
+  {
+   "id": "sous_vide",
+   "name": "Sous vide",
+   "fam": 2,
+   "aliases": [
+    "sous vide cooker",
+    "immersion circulator",
+    "Anova"
+   ]
+  },
+  {
+   "id": "food_dehydrator",
+   "name": "Food dehydrator",
+   "fam": 2,
+   "aliases": [
+    "dehydrator"
+   ]
+  },
+  {
+   "id": "electric_smoker",
+   "name": "Electric smoker",
+   "fam": 1,
+   "aliases": [
+    "indoor smoker"
+   ]
+  },
+  {
+   "id": "bread_maker",
+   "name": "Bread maker",
+   "fam": 2,
+   "aliases": [
+    "bread machine",
+    "panificadora",
+    "machine à pain",
+    "Brotbackautomat"
+   ]
+  },
+  {
+   "id": "yogurt_maker",
+   "name": "Yogurt maker",
+   "fam": 1,
+   "aliases": [
+    "yoghurt maker",
+    "yogurt machine"
+   ]
+  },
+  {
+   "id": "soymilk_maker",
+   "name": "Soymilk maker",
+   "fam": 1,
+   "aliases": [
+    "soybean milk machine"
+   ]
+  },
+  {
+   "id": "nut_milk_maker",
+   "name": "Nut milk maker",
+   "fam": 1,
+   "aliases": [
+    "almond milk maker",
+    "plant milk maker"
+   ]
+  },
+  {
+   "id": "popcorn_maker",
+   "name": "Popcorn maker",
+   "fam": 2,
+   "aliases": [
+    "popcorn machine",
+    "popcorn popper",
+    "air popper"
+   ]
+  },
+  {
+   "id": "cotton_candy_machine",
+   "name": "Cotton candy machine",
+   "fam": 1,
+   "aliases": [
+    "candy floss machine",
+    "cotton candy maker",
+    "fairy floss machine"
+   ]
+  },
+  {
+   "id": "ice_cream_maker",
+   "name": "Ice cream maker",
+   "fam": 2,
+   "aliases": [
+    "ice cream machine",
+    "gelato maker",
+    "sorbetière",
+    "Eismaschine"
+   ]
+  },
+  {
+   "id": "slushie_machine",
+   "name": "Slushie machine",
+   "fam": 1,
+   "aliases": [
+    "slush machine",
+    "slushy maker",
+    "granita machine"
+   ]
+  },
+  {
+   "id": "snow_cone_machine",
+   "name": "Snow cone machine",
+   "fam": 1,
+   "aliases": [
+    "shaved ice machine",
+    "kakigori machine",
+    "ice shaver"
+   ]
+  },
+  {
+   "id": "chocolate_fountain",
+   "name": "Chocolate fountain",
+   "fam": 1
+  },
+  {
+   "id": "hot_dog_roller",
+   "name": "Hot dog roller",
+   "fam": 1,
+   "aliases": [
+    "hot dog cooker"
+   ]
+  },
+  {
+   "id": "bottle_warmer",
+   "name": "Bottle warmer",
+   "fam": 1,
+   "aliases": [
+    "baby bottle warmer"
+   ]
+  },
+  {
+   "id": "baby_food_maker",
+   "name": "Baby food maker",
+   "fam": 1
+  },
+  {
+   "id": "chocolate_tempering_machine",
+   "name": "Chocolate tempering machine",
+   "fam": 1,
+   "aliases": [
+    "chocolate melter"
+   ]
+  },
+  {
+   "id": "mochi_maker",
+   "name": "Mochi maker",
+   "fam": 1,
+   "aliases": [
+    "mochitsuki machine",
+    "mochi machine"
+   ]
+  },
+  {
+   "id": "grain_mill",
+   "name": "Grain mill",
+   "fam": 1,
+   "aliases": [
+    "electric grain mill",
+    "flour mill",
+    "electric flour mill"
+   ]
+  },
+  {
+   "id": "milkshake_maker",
+   "name": "Milkshake maker",
+   "fam": 1,
+   "aliases": [
+    "drink mixer",
+    "milkshake mixer",
+    "spindle mixer"
+   ]
+  },
+  {
+   "id": "kegerator",
+   "name": "Kegerator",
+   "fam": 1,
+   "aliases": [
+    "beer fridge",
+    "draft beer cooler"
+   ]
+  },
+  {
+   "id": "teppanyaki_grill",
+   "name": "Teppanyaki grill",
+   "fam": 1,
+   "aliases": [
+    "electric teppanyaki",
+    "teppanyaki hot plate"
+   ]
+  },
+  {
+   "id": "tilting_skillet",
+   "name": "Tilting skillet",
+   "fam": 1,
+   "aliases": [
+    "bratt pan",
+    "tilting braising pan"
+   ]
+  },
+  {
+   "id": "conveyor_toaster",
+   "name": "Conveyor toaster",
+   "fam": 1
+  },
+  {
+   "id": "deck_oven",
+   "name": "Deck oven",
+   "fam": 1
+  },
+  {
+   "id": "charbroiler",
+   "name": "Charbroiler",
+   "fam": 1,
+   "aliases": [
+    "chargrill",
+    "chargriller"
+   ]
+  },
+  {
+   "id": "hot_chocolate_maker",
+   "name": "Hot chocolate maker",
+   "fam": 1,
+   "aliases": [
+    "hot chocolate machine",
+    "Velvetiser"
+   ]
+  },
+  {
+   "id": "electric_tandoor",
+   "name": "Electric tandoor",
+   "fam": 1,
+   "aliases": [
+    "electric tandoor oven"
+   ]
+  },
+  {
+   "id": "electric_pressure_canner",
+   "name": "Electric pressure canner",
+   "fam": 1
+  },
+  {
+   "id": "blender",
+   "name": "Blender",
+   "fam": 5,
+   "aliases": [
+    "licuadora",
+    "batidora de vaso",
+    "mixeur",
+    "liquidificador",
+    "frullatore",
+    "liquidiser",
+    "liquidizer"
+   ]
+  },
+  {
+   "id": "immersion_blender",
+   "name": "Immersion blender",
+   "fam": 2,
+   "aliases": [
+    "hand blender",
+    "stick blender",
+    "wand blender",
+    "batidora de mano",
+    "mixeur plongeant",
+    "Pürierstab",
+    "Zauberstab"
+   ]
+  },
+  {
+   "id": "personal_blender",
+   "name": "Personal blender",
+   "fam": 1,
+   "aliases": [
+    "NutriBullet",
+    "bullet blender",
+    "single-serve blender",
+    "Magic Bullet"
+   ]
+  },
+  {
+   "id": "food_processor",
+   "name": "Food processor",
+   "fam": 4,
+   "aliases": [
+    "Cuisinart food processor",
+    "Magimix",
+    "robot de cocina",
+    "robot culinaire",
+    "processador de alimentos"
+   ]
+  },
+  {
+   "id": "stand_mixer",
+   "name": "Stand mixer",
+   "fam": 3,
+   "aliases": [
+    "KitchenAid mixer",
+    "KitchenAid stand mixer",
+    "planetary mixer",
+    "batidora de pie",
+    "robot pâtissier"
+   ]
+  },
+  {
+   "id": "hand_mixer",
+   "name": "Hand mixer",
+   "fam": 3,
+   "aliases": [
+    "electric hand mixer",
+    "handheld mixer",
+    "electric beater",
+    "electric whisk",
+    "batteur électrique"
+   ]
+  },
+  {
+   "id": "mixer",
+   "name": "Mixer",
+   "fam": 4
+  },
+  {
+   "id": "mixer_grinder",
+   "name": "Mixer grinder",
+   "fam": 1,
+   "aliases": [
+    "mixie",
+    "mixy"
+   ]
+  },
+  {
+   "id": "wet_grinder",
+   "name": "Wet grinder",
+   "fam": 1,
+   "aliases": [
+    "idli batter grinder"
+   ]
+  },
+  {
+   "id": "juicer",
+   "name": "Juicer",
+   "fam": 3,
+   "aliases": [
+    "juice extractor",
+    "centrifugal juicer",
+    "masticating juicer",
+    "cold press juicer",
+    "slow juicer",
+    "extractor de jugos",
+    "centrifugeuse",
+    "Entsafter"
+   ]
+  },
+  {
+   "id": "citrus_juicer",
+   "name": "Citrus juicer",
+   "fam": 1,
+   "aliases": [
+    "electric citrus press",
+    "electric juicer citrus",
+    "orange juicer"
+   ]
+  },
+  {
+   "id": "meat_grinder",
+   "name": "Meat grinder",
+   "fam": 2,
+   "aliases": [
+    "mincer",
+    "meat mincer",
+    "picadora de carne",
+    "Fleischwolf"
+   ]
+  },
+  {
+   "id": "meat_slicer",
+   "name": "Meat slicer",
+   "fam": 1,
+   "aliases": [
+    "deli slicer",
+    "food slicer",
+    "electric slicer"
+   ]
+  },
+  {
+   "id": "electric_knife",
+   "name": "Electric knife",
+   "fam": 1,
+   "aliases": [
+    "electric carving knife"
+   ]
+  },
+  {
+   "id": "electric_can_opener",
+   "name": "Electric can opener",
+   "fam": 1
+  },
+  {
+   "id": "electric_spiralizer",
+   "name": "Electric spiralizer",
+   "fam": 1
+  },
+  {
+   "id": "coffee_grinder",
+   "name": "Coffee grinder",
+   "fam": 2,
+   "aliases": [
+    "coffee mill electric",
+    "burr grinder",
+    "electric coffee grinder",
+    "spice grinder",
+    "molinillo de café"
+   ]
+  },
+  {
+   "id": "vacuum_sealer",
+   "name": "Vacuum sealer",
+   "fam": 1,
+   "aliases": [
+    "food vacuum sealer",
+    "vacuum packer",
+    "FoodSaver"
+   ]
+  },
+  {
+   "id": "dough_mixer",
+   "name": "Dough mixer",
+   "fam": 1,
+   "aliases": [
+    "spiral mixer",
+    "dough kneader"
+   ]
+  },
+  {
+   "id": "electric_pasta_maker",
+   "name": "Electric pasta maker",
+   "fam": 1,
+   "aliases": [
+    "pasta extruder"
+   ]
+  },
+  {
+   "id": "thermomix",
+   "name": "Thermomix",
+   "fam": 1,
+   "aliases": [
+    "thermal blender",
+    "Bimby",
+    "cooking blender"
+   ]
+  },
+  {
+   "id": "kettle",
+   "name": "Kettle",
+   "fam": 4,
+   "aliases": [
+    "electric kettle",
+    "electric jug",
+    "hervidor",
+    "bouilloire",
+    "Wasserkocher",
+    "chaleira elétrica",
+    "bollitore",
+    "jug kettle"
+   ]
+  },
+  {
+   "id": "coffee_maker",
+   "name": "Coffee maker",
+   "fam": 4,
+   "aliases": [
+    "coffee machine",
+    "drip coffee maker",
+    "coffee brewer",
+    "cafetera",
+    "cafetière électrique",
+    "Kaffeemaschine",
+    "cafeteira elétrica",
+    "macchina del caffè",
+    "Mr. Coffee",
+    "filter coffee machine"
+   ]
+  },
+  {
+   "id": "espresso_machine",
+   "name": "Espresso machine",
+   "fam": 3,
+   "aliases": [
+    "espresso maker",
+    "cappuccino machine",
+    "machine à expresso",
+    "Espressomaschine",
+    "cafetera espresso",
+    "bean-to-cup machine"
+   ]
+  },
+  {
+   "id": "pod_coffee_machine",
+   "name": "Pod coffee machine",
+   "fam": 2,
+   "aliases": [
+    "Nespresso",
+    "Keurig",
+    "capsule coffee machine",
+    "single-serve coffee maker",
+    "K-cup machine",
+    "Dolce Gusto",
+    "Tassimo",
+    "pod machine"
+   ]
+  },
+  {
+   "id": "percolator",
+   "name": "Percolator",
+   "fam": 1,
+   "aliases": [
+    "coffee percolator",
+    "electric percolator"
+   ]
+  },
+  {
+   "id": "coffee_roaster",
+   "name": "Coffee roaster",
+   "fam": 1,
+   "aliases": [
+    "home coffee roaster"
+   ]
+  },
+  {
+   "id": "milk_frother",
+   "name": "Milk frother",
+   "fam": 2,
+   "aliases": [
+    "frother",
+    "electric milk frother",
+    "milk steamer",
+    "Aeroccino"
+   ]
+  },
+  {
+   "id": "tea_maker",
+   "name": "Tea maker",
+   "fam": 1,
+   "aliases": [
+    "Teasmade",
+    "electric tea maker",
+    "tea brewer"
+   ]
+  },
+  {
+   "id": "samovar",
+   "name": "Samovar",
+   "fam": 1,
+   "aliases": [
+    "electric samovar"
+   ]
+  },
+  {
+   "id": "tea_urn",
+   "name": "Tea urn",
+   "fam": 1,
+   "aliases": [
+    "coffee urn"
+   ]
+  },
+  {
+   "id": "soda_maker",
+   "name": "Soda maker",
+   "fam": 1,
+   "aliases": [
+    "SodaStream",
+    "carbonator",
+    "soda machine",
+    "sparkling water maker"
+   ]
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Whisk",
+   "note": "hand tool"
+  },
+  {
+   "name": "Spatula",
+   "note": "hand tool"
+  },
+  {
+   "name": "Ladle",
+   "note": "hand tool"
+  },
+  {
+   "name": "Knife",
+   "note": "hand tool; an electric knife counts"
+  },
+  {
+   "name": "Peeler",
+   "note": "hand tool"
+  },
+  {
+   "name": "Grater",
+   "note": "hand tool"
+  },
+  {
+   "name": "Can opener",
+   "note": "usually a hand tool; an electric can opener counts"
+  },
+  {
+   "name": "Rolling pin",
+   "note": "hand tool"
+  },
+  {
+   "name": "Colander",
+   "note": "hand tool"
+  },
+  {
+   "name": "Sieve",
+   "note": "hand tool"
+  },
+  {
+   "name": "Strainer",
+   "note": "hand tool"
+  },
+  {
+   "name": "Mortar and pestle",
+   "note": "hand tool"
+  },
+  {
+   "name": "Cutting board",
+   "note": "not a device"
+  },
+  {
+   "name": "Chopping board",
+   "note": "not a device"
+  },
+  {
+   "name": "Tongs",
+   "note": "hand tool"
+  },
+  {
+   "name": "Corkscrew",
+   "note": "hand tool"
+  },
+  {
+   "name": "Garlic press",
+   "note": "hand tool"
+  },
+  {
+   "name": "Potato masher",
+   "note": "hand tool"
+  },
+  {
+   "name": "Mandoline",
+   "note": "hand tool"
+  },
+  {
+   "name": "Salad spinner",
+   "note": "hand-cranked tool"
+  },
+  {
+   "name": "Egg beater",
+   "note": "hand-cranked tool"
+  },
+  {
+   "name": "Rotary egg beater",
+   "note": "hand-cranked tool"
+  },
+  {
+   "name": "Pepper mill",
+   "note": "hand tool"
+  },
+  {
+   "name": "Salt shaker",
+   "note": "not a device"
+  },
+  {
+   "name": "Measuring cup",
+   "note": "hand tool"
+  },
+  {
+   "name": "Measuring spoon",
+   "note": "hand tool"
+  },
+  {
+   "name": "Thermometer",
+   "note": "measuring tool"
+  },
+  {
+   "name": "Meat thermometer",
+   "note": "measuring tool"
+  },
+  {
+   "name": "Timer",
+   "note": "not used to prepare food"
+  },
+  {
+   "name": "Kitchen timer",
+   "note": "not used to prepare food"
+  },
+  {
+   "name": "Frying pan",
+   "note": "cookware, not an appliance"
+  },
+  {
+   "name": "Pan",
+   "note": "cookware, not an appliance"
+  },
+  {
+   "name": "Pot",
+   "note": "cookware, not an appliance"
+  },
+  {
+   "name": "Saucepan",
+   "note": "cookware, not an appliance"
+  },
+  {
+   "name": "Skillet",
+   "note": "cookware; an electric skillet counts"
+  },
+  {
+   "name": "Cast iron skillet",
+   "note": "cookware"
+  },
+  {
+   "name": "Wok",
+   "note": "cookware; an electric wok counts"
+  },
+  {
+   "name": "Dutch oven",
+   "note": "cookware, not an appliance"
+  },
+  {
+   "name": "Casserole dish",
+   "note": "cookware"
+  },
+  {
+   "name": "Baking sheet",
+   "note": "bakeware"
+  },
+  {
+   "name": "Baking tray",
+   "note": "bakeware"
+  },
+  {
+   "name": "Muffin tin",
+   "note": "bakeware"
+  },
+  {
+   "name": "Cake tin",
+   "note": "bakeware"
+  },
+  {
+   "name": "Mixing bowl",
+   "note": "not a device"
+  },
+  {
+   "name": "Bowl",
+   "note": "not a device"
+  },
+  {
+   "name": "Plate",
+   "note": "not a device"
+  },
+  {
+   "name": "Cup",
+   "note": "not a device"
+  },
+  {
+   "name": "Mug",
+   "note": "not a device"
+  },
+  {
+   "name": "Glass",
+   "note": "not a device"
+  },
+  {
+   "name": "Fork",
+   "note": "utensil"
+  },
+  {
+   "name": "Spoon",
+   "note": "utensil"
+  },
+  {
+   "name": "Teapot",
+   "note": "not electric"
+  },
+  {
+   "name": "Tea kettle",
+   "note": "stovetop vessel; an electric kettle counts"
+  },
+  {
+   "name": "Stovetop kettle",
+   "note": "stovetop vessel, not electric"
+  },
+  {
+   "name": "French press",
+   "note": "manual brewer"
+  },
+  {
+   "name": "Cafetière",
+   "note": "manual French press"
+  },
+  {
+   "name": "Moka pot",
+   "note": "stovetop brewer, not electric"
+  },
+  {
+   "name": "Stovetop espresso maker",
+   "note": "stovetop brewer, not electric"
+  },
+  {
+   "name": "AeroPress",
+   "note": "manual brewer"
+  },
+  {
+   "name": "Pour-over",
+   "note": "manual brewing method"
+  },
+  {
+   "name": "Chemex",
+   "note": "manual brewer"
+  },
+  {
+   "name": "Tortilla press",
+   "note": "manual tool"
+  },
+  {
+   "name": "Comal",
+   "note": "cookware"
+  },
+  {
+   "name": "Tawa",
+   "note": "cookware"
+  },
+  {
+   "name": "Tava",
+   "note": "cookware"
+  },
+  {
+   "name": "Molcajete",
+   "note": "hand tool"
+  },
+  {
+   "name": "Metate",
+   "note": "hand tool"
+  },
+  {
+   "name": "Pasta roller",
+   "note": "manual tool"
+  },
+  {
+   "name": "Steamer basket",
+   "note": "cookware"
+  },
+  {
+   "name": "Bamboo steamer",
+   "note": "cookware"
+  },
+  {
+   "name": "Cheese grater",
+   "note": "hand tool"
+  },
+  {
+   "name": "Zester",
+   "note": "hand tool"
+  },
+  {
+   "name": "Scissors",
+   "note": "hand tool"
+  },
+  {
+   "name": "Kitchen scissors",
+   "note": "hand tool"
+  },
+  {
+   "name": "Lemon squeezer",
+   "note": "hand tool"
+  },
+  {
+   "name": "Nutcracker",
+   "note": "hand tool"
+  },
+  {
+   "name": "Ice cube tray",
+   "note": "not a device"
+  },
+  {
+   "name": "Ice pick",
+   "note": "hand tool"
+  },
+  {
+   "name": "Thermos",
+   "note": "vacuum flask, not electric"
+  },
+  {
+   "name": "Lunchbox",
+   "note": "container"
+  },
+  {
+   "name": "Tupperware",
+   "note": "containers"
+  },
+  {
+   "name": "Cooler",
+   "note": "an unpowered cooler is not an appliance"
+  },
+  {
+   "name": "Ice chest",
+   "note": "unpowered container"
+  },
+  {
+   "name": "Bread box",
+   "note": "container"
+  },
+  {
+   "name": "Bread bin",
+   "note": "container"
+  },
+  {
+   "name": "Spice rack",
+   "note": "storage"
+  },
+  {
+   "name": "Knife block",
+   "note": "storage"
+  },
+  {
+   "name": "Paper towel holder",
+   "note": "storage"
+  },
+  {
+   "name": "Oven mitt",
+   "note": "not a device"
+  },
+  {
+   "name": "Apron",
+   "note": "clothing"
+  },
+  {
+   "name": "Sink",
+   "note": "plumbing fixture"
+  },
+  {
+   "name": "Faucet",
+   "note": "plumbing fixture"
+  },
+  {
+   "name": "Tap",
+   "note": "plumbing fixture"
+  },
+  {
+   "name": "Kitchen sink",
+   "note": "plumbing fixture"
+  },
+  {
+   "name": "Cabinet",
+   "note": "furniture"
+  },
+  {
+   "name": "Cupboard",
+   "note": "furniture"
+  },
+  {
+   "name": "Counter",
+   "note": "furniture"
+  },
+  {
+   "name": "Countertop",
+   "note": "furniture"
+  },
+  {
+   "name": "Pantry",
+   "note": "a room or cupboard"
+  },
+  {
+   "name": "Table",
+   "note": "furniture"
+  },
+  {
+   "name": "Chair",
+   "note": "furniture"
+  },
+  {
+   "name": "Kitchen island",
+   "note": "furniture"
+  },
+  {
+   "name": "Trash can",
+   "note": "not electric"
+  },
+  {
+   "name": "Bin",
+   "note": "not electric"
+  },
+  {
+   "name": "Washing machine",
+   "note": "laundry appliance, not for food"
+  },
+  {
+   "name": "Washer",
+   "note": "laundry appliance, not for food"
+  },
+  {
+   "name": "Dryer",
+   "note": "laundry appliance, not for food"
+  },
+  {
+   "name": "Tumble dryer",
+   "note": "laundry appliance, not for food"
+  },
+  {
+   "name": "Vacuum cleaner",
+   "note": "cleaning appliance, not for food"
+  },
+  {
+   "name": "Vacuum",
+   "note": "cleaning appliance, not for food"
+  },
+  {
+   "name": "Roomba",
+   "note": "cleaning appliance"
+  },
+  {
+   "name": "Iron",
+   "note": "laundry appliance"
+  },
+  {
+   "name": "Hair dryer",
+   "note": "personal care appliance"
+  },
+  {
+   "name": "Television",
+   "note": "not a kitchen appliance"
+  },
+  {
+   "name": "TV",
+   "note": "not a kitchen appliance"
+  },
+  {
+   "name": "Radio",
+   "note": "not for food"
+  },
+  {
+   "name": "Air conditioner",
+   "note": "not for food"
+  },
+  {
+   "name": "Heater",
+   "note": "not for food"
+  },
+  {
+   "name": "Space heater",
+   "note": "not for food"
+  },
+  {
+   "name": "Fan",
+   "note": "not for food"
+  },
+  {
+   "name": "Ceiling fan",
+   "note": "not for food"
+  },
+  {
+   "name": "Dehumidifier",
+   "note": "not for food"
+  },
+  {
+   "name": "Humidifier",
+   "note": "not for food"
+  },
+  {
+   "name": "Air purifier",
+   "note": "not for food"
+  },
+  {
+   "name": "Water heater",
+   "note": "not for food"
+  },
+  {
+   "name": "Boiler",
+   "note": "heating system, not a kitchen appliance"
+  },
+  {
+   "name": "Furnace",
+   "note": "heating system"
+  },
+  {
+   "name": "Lamp",
+   "note": "not for food"
+  },
+  {
+   "name": "Light bulb",
+   "note": "not for food"
+  },
+  {
+   "name": "Sewing machine",
+   "note": "not for food"
+  },
+  {
+   "name": "Computer",
+   "note": "not for food"
+  },
+  {
+   "name": "Phone",
+   "note": "not for food"
+  },
+  {
+   "name": "Alexa",
+   "note": "smart speaker"
+  },
+  {
+   "name": "Smoke detector",
+   "note": "safety device"
+  },
+  {
+   "name": "Fire extinguisher",
+   "note": "safety device"
+  },
+  {
+   "name": "Wood stove",
+   "note": "not electric or gas"
+  },
+  {
+   "name": "Wood-burning stove",
+   "note": "not electric or gas"
+  },
+  {
+   "name": "Fireplace",
+   "note": "not a kitchen appliance"
+  },
+  {
+   "name": "Campfire",
+   "note": "not an appliance"
+  },
+  {
+   "name": "Charcoal grill",
+   "note": "not electric or gas"
+  },
+  {
+   "name": "Barbecue",
+   "note": "an outdoor grill, not a kitchen appliance"
+  },
+  {
+   "name": "BBQ",
+   "note": "an outdoor grill, not a kitchen appliance"
+  },
+  {
+   "name": "Solar cooker",
+   "note": "not electric or gas"
+  },
+  {
+   "name": "Haybox",
+   "note": "not electric or gas"
+  },
+  {
+   "name": "Kamado",
+   "note": "charcoal cooker"
+  },
+  {
+   "name": "KitchenAid",
+   "note": "a brand, not a device"
+  },
+  {
+   "name": "Cuisinart",
+   "note": "a brand, not a device"
+  },
+  {
+   "name": "Breville",
+   "note": "a brand"
+  },
+  {
+   "name": "Vitamix",
+   "note": "a brand of blenders"
+  },
+  {
+   "name": "Ninja",
+   "note": "a brand"
+  },
+  {
+   "name": "Smeg",
+   "note": "a brand"
+  },
+  {
+   "name": "Bosch",
+   "note": "a brand"
+  },
+  {
+   "name": "Whirlpool",
+   "note": "a brand"
+  },
+  {
+   "name": "Samsung",
+   "note": "a brand"
+  },
+  {
+   "name": "LG",
+   "note": "a brand"
+  },
+  {
+   "name": "GE",
+   "note": "a brand"
+  },
+  {
+   "name": "Frigidaire",
+   "note": "a brand"
+  },
+  {
+   "name": "Kenmore",
+   "note": "a brand"
+  },
+  {
+   "name": "Miele",
+   "note": "a brand"
+  },
+  {
+   "name": "Dyson",
+   "note": "a brand"
+  },
+  {
+   "name": "Tefal",
+   "note": "a brand"
+  },
+  {
+   "name": "Le Creuset",
+   "note": "cookware brand"
+  },
+  {
+   "name": "Pyrex",
+   "note": "glassware brand"
+  },
+  {
+   "name": "Kitchen",
+   "note": "the room itself"
+  },
+  {
+   "name": "Appliance",
+   "note": "the category itself"
+  },
+  {
+   "name": "Utensil",
+   "note": "generic"
+  },
+  {
+   "name": "Gadget",
+   "note": "generic"
+  },
+  {
+   "name": "Robot",
+   "note": "generic"
+  },
+  {
+   "name": "Mixer tap",
+   "note": "plumbing fixture"
+  },
+  {
+   "name": "Microwave popcorn",
+   "note": "food"
+  },
+  {
+   "name": "Toast",
+   "note": "food"
+  },
+  {
+   "name": "Toaster strudel",
+   "note": "food"
+  },
+  {
+   "name": "Ice",
+   "note": "not a device"
+  },
+  {
+   "name": "Freezer bag",
+   "note": "container"
+  },
+  {
+   "name": "Plastic wrap",
+   "note": "not a device"
+  },
+  {
+   "name": "Aluminum foil",
+   "note": "not a device"
+  },
+  {
+   "name": "Dish rack",
+   "note": "not a device"
+  },
+  {
+   "name": "Dish soap",
+   "note": "not a device"
+  },
+  {
+   "name": "Sponge",
+   "note": "not a device"
+  },
+  {
+   "name": "Mop",
+   "note": "cleaning tool"
+  },
+  {
+   "name": "Broom",
+   "note": "cleaning tool"
+  }
+ ],
+ "unsure": [
+  "Pasta maker",
+  "Griddle",
+  "Kitchen scale",
+  "Coffee pot",
+  "Tandoor",
+  "Trash compactor",
+  "Electric knife sharpener",
+  "Electric pepper mill",
+  "Water filter",
+  "Cold brew maker",
+  "Camping stove",
+  "Grill"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_home_appliances",
+  "https://en.wikipedia.org/wiki/Home_appliance",
+  "https://en.wikipedia.org/wiki/List_of_cooking_appliances"
+ ]
+}

@@ -1,0 +1,821 @@
+{
+ "start": "2026-11-23",
+ "days": [
+  [
+   "flightless_bird",
+   "landlocked_country",
+   "best_picture",
+   "string_instrument",
+   "element",
+   "ball_sport",
+   "wheels"
+  ],
+  [
+   "african_capital",
+   "citrus_fruit",
+   "solar_system_body",
+   "dog_breed",
+   "big_language",
+   "painter",
+   "board_game"
+  ],
+  [
+   "island_country",
+   "spice_herb",
+   "olympic_host",
+   "bone",
+   "music_genre",
+   "geometric_shape",
+   "sea_invertebrate"
+  ],
+  [
+   "mountain_range",
+   "cheese",
+   "greek_deity",
+   "tree",
+   "unit_of_measure",
+   "dance_style",
+   "toolbox_tool"
+  ],
+  [
+   "megacity",
+   "breakfast_food",
+   "gemstone",
+   "olympic_sport",
+   "shakespeare_play",
+   "reptile",
+   "furniture"
+  ],
+  [
+   "long_river",
+   "pasta_shape",
+   "constellation",
+   "bird_of_prey",
+   "martial_art",
+   "composer",
+   "yellow_thing"
+  ],
+  [
+   "country_s",
+   "bread",
+   "muscle",
+   "cat_breed",
+   "game_console",
+   "scientist",
+   "glass_thing"
+  ],
+  [
+   "us_state",
+   "dessert",
+   "flower",
+   "animated_film",
+   "card_game",
+   "programming_language",
+   "organ"
+  ],
+  [
+   "desert",
+   "hot_drink",
+   "insect",
+   "opera",
+   "ancient_civilization",
+   "rhymes_with_cat",
+   "kitchen_appliance"
+  ],
+  [
+   "lake",
+   "edible_nut_seed",
+   "norse_myth",
+   "winter_sport",
+   "famous_bridge",
+   "fish",
+   "japanese_loanword"
+  ],
+  [
+   "volcano",
+   "soup",
+   "dinosaur",
+   "woodwind",
+   "weather",
+   "famous_painting",
+   "car_brand"
+  ],
+  [
+   "euro_country",
+   "vegetable",
+   "primate",
+   "nobel_laureate",
+   "collective_noun",
+   "stage_musical",
+   "clothing"
+  ],
+  [
+   "mediterranean_city",
+   "rice_dish",
+   "marsupial",
+   "mythical_creature",
+   "brass_instrument",
+   "household_chemical",
+   "messaging_app"
+  ],
+  [
+   "world_cup_country",
+   "tea",
+   "seabird",
+   "castle_tower",
+   "roman_emperor",
+   "palindrome",
+   "beach_thing"
+  ]
+ ],
+ "prompts": {
+  "flightless_bird": {
+   "prompt": "A bird that can't fly",
+   "rules": "Extinct birds count. Species or whole groups both count. Birds that can manage short flights do not count.",
+   "category": "animals",
+   "region": "global",
+   "set": "semi"
+  },
+  "landlocked_country": {
+   "prompt": "A landlocked country",
+   "rules": "Sovereign states, plus Kosovo and Vatican City. The Caspian Sea counts as a lake, not a sea.",
+   "category": "geography",
+   "region": "global",
+   "set": "closed"
+  },
+  "best_picture": {
+   "prompt": "A film that won the Oscar for Best Picture",
+   "rules": "Any Best Picture winner from the first ceremony through the 2025 ceremony. Nominees that lost do not count.",
+   "category": "film",
+   "region": "US",
+   "set": "closed"
+  },
+  "string_instrument": {
+   "prompt": "A musical instrument with strings",
+   "rules": "Plucked, bowed or struck strings all count, from any culture.",
+   "category": "music",
+   "region": "global",
+   "set": "semi"
+  },
+  "element": {
+   "prompt": "An element on the periodic table",
+   "rules": "Any of the 118 named elements, in any common spelling. Compounds and alloys do not count.",
+   "category": "science",
+   "region": "global",
+   "set": "closed"
+  },
+  "ball_sport": {
+   "prompt": "A sport played with a ball",
+   "rules": "A ball has to be central to play. Sports played with a puck, disc, shuttlecock or stone do not count.",
+   "category": "sport",
+   "region": "global",
+   "set": "semi"
+  },
+  "wheels": {
+   "prompt": "Something with wheels",
+   "rules": "Things that roll on wheels or have a wheel as a working part.",
+   "category": "objects",
+   "region": "global",
+   "set": "open"
+  },
+  "african_capital": {
+   "prompt": "A capital city in Africa",
+   "rules": "Current national capitals. For countries with more than one capital, any of them counts.",
+   "category": "geography",
+   "region": "Africa",
+   "set": "closed"
+  },
+  "citrus_fruit": {
+   "prompt": "A citrus fruit",
+   "rules": "Any fruit of the citrus family, including hybrids and regional varieties.",
+   "category": "food",
+   "region": "global",
+   "set": "semi"
+  },
+  "solar_system_body": {
+   "prompt": "A planet, moon or dwarf planet in our solar system",
+   "rules": "Named planets, dwarf planets and natural moons. Asteroids that are not dwarf planets, and the Sun, do not count.",
+   "category": "science",
+   "region": "global",
+   "set": "semi"
+  },
+  "dog_breed": {
+   "prompt": "A dog breed",
+   "rules": "Breeds recognized by a major kennel club or widely known regional breeds. Mixes with a common name (like Labradoodle) count.",
+   "category": "animals",
+   "region": "global",
+   "set": "semi"
+  },
+  "big_language": {
+   "prompt": "A language with more than 10 million speakers",
+   "rules": "Native plus second-language speakers, by any major estimate. Sign languages count if they meet the number.",
+   "category": "language",
+   "region": "global",
+   "set": "semi"
+  },
+  "painter": {
+   "prompt": "A famous painter",
+   "rules": "A real person known mainly for painting, from any era or country. Surnames alone count when they point to one famous painter.",
+   "category": "art",
+   "region": "global",
+   "set": "open"
+  },
+  "board_game": {
+   "prompt": "A board game",
+   "rules": "Games played on a board, from any culture or era. Card-only games and video games do not count.",
+   "category": "games",
+   "region": "global",
+   "set": "open"
+  },
+  "island_country": {
+   "prompt": "A country made up entirely of islands",
+   "rules": "Sovereign states with no territory on a continental mainland. Countries that share an island with another country count.",
+   "category": "geography",
+   "region": "global",
+   "set": "closed"
+  },
+  "spice_herb": {
+   "prompt": "A spice or herb used in cooking",
+   "rules": "Single plant-based seasonings. Blends like curry powder or garam masala count. Salt does not.",
+   "category": "food",
+   "region": "global",
+   "set": "semi"
+  },
+  "olympic_host": {
+   "prompt": "A country that has hosted the Summer Olympics",
+   "rules": "Countries that hosted a Summer Games from 1896 through 2024, under the name it used then or now.",
+   "category": "sport",
+   "region": "global",
+   "set": "closed"
+  },
+  "bone": {
+   "prompt": "A bone in the human body",
+   "rules": "Individual bones or named groups of bones, by their medical or common name.",
+   "category": "body",
+   "region": "global",
+   "set": "semi"
+  },
+  "music_genre": {
+   "prompt": "A genre of music",
+   "rules": "Recognized genres and subgenres from any culture.",
+   "category": "music",
+   "region": "global",
+   "set": "open"
+  },
+  "geometric_shape": {
+   "prompt": "A named geometric shape",
+   "rules": "Flat shapes or solids with a mathematical name.",
+   "category": "math",
+   "region": "global",
+   "set": "semi"
+  },
+  "sea_invertebrate": {
+   "prompt": "A sea creature without a backbone",
+   "rules": "Marine invertebrates: anything living in the sea that is not a fish, mammal, reptile or bird.",
+   "category": "animals",
+   "region": "global",
+   "set": "open"
+  },
+  "mountain_range": {
+   "prompt": "A mountain range",
+   "rules": "Named ranges on land, on any continent. Single mountains do not count.",
+   "category": "geography",
+   "region": "global",
+   "set": "semi"
+  },
+  "cheese": {
+   "prompt": "A kind of cheese",
+   "rules": "Named cheeses or cheese styles from anywhere in the world.",
+   "category": "food",
+   "region": "global",
+   "set": "open"
+  },
+  "greek_deity": {
+   "prompt": "A god or goddess from Greek mythology",
+   "rules": "Olympians, Titans, primordial deities and minor gods. Heroes and monsters do not count.",
+   "category": "myth",
+   "region": "Europe",
+   "set": "semi"
+  },
+  "tree": {
+   "prompt": "A kind of tree",
+   "rules": "Tree species or common tree names. Shrubs and bushes do not count.",
+   "category": "nature",
+   "region": "global",
+   "set": "open"
+  },
+  "unit_of_measure": {
+   "prompt": "A unit of measurement",
+   "rules": "Units of length, mass, time, volume, energy and so on, from any system, modern or historical.",
+   "category": "science",
+   "region": "global",
+   "set": "semi"
+  },
+  "dance_style": {
+   "prompt": "A style of dance",
+   "rules": "Named dances or dance styles from any culture.",
+   "category": "arts",
+   "region": "global",
+   "set": "open"
+  },
+  "toolbox_tool": {
+   "prompt": "A hand tool you might find in a toolbox",
+   "rules": "Hand tools and small hand-held power tools. Large machines do not count.",
+   "category": "objects",
+   "region": "global",
+   "set": "semi"
+  },
+  "megacity": {
+   "prompt": "A city with more than 10 million people",
+   "rules": "Metro-area population above 10 million by any major estimate.",
+   "category": "geography",
+   "region": "global",
+   "set": "closed"
+  },
+  "breakfast_food": {
+   "prompt": "A breakfast food from anywhere in the world",
+   "rules": "Dishes or foods commonly eaten at breakfast somewhere in the world.",
+   "category": "food",
+   "region": "global",
+   "set": "open"
+  },
+  "gemstone": {
+   "prompt": "A gemstone",
+   "rules": "Precious and semi-precious stones, including organic gems like pearl and amber.",
+   "category": "nature",
+   "region": "global",
+   "set": "semi"
+  },
+  "olympic_sport": {
+   "prompt": "A sport that has been in the Olympics",
+   "rules": "Any sport or discipline ever contested at a Summer or Winter Olympics, including dropped ones.",
+   "category": "sport",
+   "region": "global",
+   "set": "semi"
+  },
+  "shakespeare_play": {
+   "prompt": "A play by Shakespeare",
+   "rules": "Plays attributed to Shakespeare, including collaborations. Poems and sonnets do not count.",
+   "category": "literature",
+   "region": "Europe",
+   "set": "closed"
+  },
+  "reptile": {
+   "prompt": "A reptile",
+   "rules": "Living or extinct reptiles. Amphibians do not count.",
+   "category": "animals",
+   "region": "global",
+   "set": "open"
+  },
+  "furniture": {
+   "prompt": "A piece of furniture",
+   "rules": "Movable furniture for sitting, sleeping, storing or working.",
+   "category": "objects",
+   "region": "global",
+   "set": "open"
+  },
+  "long_river": {
+   "prompt": "A river more than 2,000 km long",
+   "rules": "Rivers whose main length tops 2,000 km (about 1,240 miles) by any major estimate.",
+   "category": "geography",
+   "region": "global",
+   "set": "closed"
+  },
+  "pasta_shape": {
+   "prompt": "A shape or type of pasta",
+   "rules": "Named Italian pasta shapes, plus noodles from elsewhere if made from wheat dough.",
+   "category": "food",
+   "region": "Europe",
+   "set": "semi"
+  },
+  "constellation": {
+   "prompt": "A constellation",
+   "rules": "The 88 modern constellations, plus well-known asterisms like the Big Dipper.",
+   "category": "science",
+   "region": "global",
+   "set": "closed"
+  },
+  "bird_of_prey": {
+   "prompt": "A bird of prey",
+   "rules": "Raptors: eagles, hawks, falcons, owls, vultures, ospreys and their relatives.",
+   "category": "animals",
+   "region": "global",
+   "set": "semi"
+  },
+  "martial_art": {
+   "prompt": "A martial art or combat sport",
+   "rules": "Named fighting systems or combat sports from any culture.",
+   "category": "sport",
+   "region": "global",
+   "set": "semi"
+  },
+  "composer": {
+   "prompt": "A composer of classical music",
+   "rules": "Real people known for composing classical or concert music, from any era or country.",
+   "category": "music",
+   "region": "global",
+   "set": "open"
+  },
+  "yellow_thing": {
+   "prompt": "Something that's usually yellow",
+   "rules": "Things whose usual or standard color is yellow.",
+   "category": "everyday",
+   "region": "global",
+   "set": "open"
+  },
+  "country_s": {
+   "prompt": "A country whose name starts with S",
+   "rules": "Sovereign states, by common English name.",
+   "category": "geography",
+   "region": "global",
+   "set": "closed"
+  },
+  "bread": {
+   "prompt": "A type of bread",
+   "rules": "Named breads and flatbreads from any cuisine.",
+   "category": "food",
+   "region": "global",
+   "set": "open"
+  },
+  "muscle": {
+   "prompt": "A muscle in the human body",
+   "rules": "Named muscles or muscle groups.",
+   "category": "body",
+   "region": "global",
+   "set": "semi"
+  },
+  "cat_breed": {
+   "prompt": "A cat breed",
+   "rules": "Breeds recognized by a major cat registry, or widely known breeds.",
+   "category": "animals",
+   "region": "global",
+   "set": "semi"
+  },
+  "game_console": {
+   "prompt": "A video game console",
+   "rules": "Home or handheld consoles from any company or era. PCs and phones do not count.",
+   "category": "tech",
+   "region": "global",
+   "set": "semi"
+  },
+  "scientist": {
+   "prompt": "A famous scientist",
+   "rules": "Real people known mainly for scientific work, from any era or country.",
+   "category": "people",
+   "region": "global",
+   "set": "open"
+  },
+  "glass_thing": {
+   "prompt": "Something usually made of glass",
+   "rules": "Objects that are normally made mostly of glass.",
+   "category": "objects",
+   "region": "global",
+   "set": "open"
+  },
+  "us_state": {
+   "prompt": "A US state",
+   "rules": "The 50 states. DC and territories do not count.",
+   "category": "geography",
+   "region": "US",
+   "set": "closed"
+  },
+  "dessert": {
+   "prompt": "A dessert from anywhere in the world",
+   "rules": "Sweet dishes eaten as dessert somewhere in the world.",
+   "category": "food",
+   "region": "global",
+   "set": "open"
+  },
+  "flower": {
+   "prompt": "A kind of flower",
+   "rules": "Flowering plants known for their flowers.",
+   "category": "nature",
+   "region": "global",
+   "set": "open"
+  },
+  "animated_film": {
+   "prompt": "An animated feature film",
+   "rules": "Feature-length animated films from any studio or country.",
+   "category": "film",
+   "region": "global",
+   "set": "open"
+  },
+  "card_game": {
+   "prompt": "A card game",
+   "rules": "Games played mainly with cards, traditional or commercial.",
+   "category": "games",
+   "region": "global",
+   "set": "open"
+  },
+  "programming_language": {
+   "prompt": "A programming language",
+   "rules": "Languages used to write software. Markup languages like HTML count; file formats do not.",
+   "category": "tech",
+   "region": "global",
+   "set": "semi"
+  },
+  "organ": {
+   "prompt": "An organ in the human body",
+   "rules": "Internal or external organs, including glands.",
+   "category": "body",
+   "region": "global",
+   "set": "semi"
+  },
+  "desert": {
+   "prompt": "A desert",
+   "rules": "Named deserts anywhere on Earth, including polar deserts.",
+   "category": "geography",
+   "region": "global",
+   "set": "semi"
+  },
+  "hot_drink": {
+   "prompt": "A hot drink",
+   "rules": "Drinks usually served hot, from anywhere in the world.",
+   "category": "food",
+   "region": "global",
+   "set": "open"
+  },
+  "insect": {
+   "prompt": "An insect",
+   "rules": "True insects only. Spiders, scorpions and centipedes do not count.",
+   "category": "animals",
+   "region": "global",
+   "set": "open"
+  },
+  "opera": {
+   "prompt": "An opera",
+   "rules": "Named operas by any composer.",
+   "category": "music",
+   "region": "Europe",
+   "set": "semi"
+  },
+  "ancient_civilization": {
+   "prompt": "An ancient civilization",
+   "rules": "Civilizations, kingdoms or empires that flourished before about 500 AD.",
+   "category": "history",
+   "region": "global",
+   "set": "semi"
+  },
+  "rhymes_with_cat": {
+   "prompt": "A word that rhymes with \"cat\"",
+   "rules": "Real English words that rhyme fully with cat. Names do not count.",
+   "category": "words",
+   "region": "global",
+   "set": "semi",
+   "form": "exact"
+  },
+  "kitchen_appliance": {
+   "prompt": "A kitchen appliance",
+   "rules": "Electric or gas devices used for food or drink in a kitchen. Hand tools like whisks do not count.",
+   "category": "objects",
+   "region": "global",
+   "set": "semi"
+  },
+  "lake": {
+   "prompt": "A lake",
+   "rules": "Named natural or artificial lakes anywhere on Earth.",
+   "category": "geography",
+   "region": "global",
+   "set": "open"
+  },
+  "edible_nut_seed": {
+   "prompt": "A nut or seed people eat",
+   "rules": "Culinary nuts and edible seeds. Grains like rice and wheat do not count.",
+   "category": "food",
+   "region": "global",
+   "set": "semi"
+  },
+  "norse_myth": {
+   "prompt": "A god, being or place from Norse mythology",
+   "rules": "Gods, giants, creatures and realms from Norse myth.",
+   "category": "myth",
+   "region": "Europe",
+   "set": "semi"
+  },
+  "winter_sport": {
+   "prompt": "A sport played on ice or snow",
+   "rules": "Sports where ice or snow is the playing surface.",
+   "category": "sport",
+   "region": "global",
+   "set": "semi"
+  },
+  "famous_bridge": {
+   "prompt": "A famous bridge",
+   "rules": "Real named bridges anywhere in the world.",
+   "category": "places",
+   "region": "global",
+   "set": "open"
+  },
+  "fish": {
+   "prompt": "A fish",
+   "rules": "Real fish species or common fish names. Whales, dolphins and shellfish do not count.",
+   "category": "animals",
+   "region": "global",
+   "set": "open"
+  },
+  "japanese_loanword": {
+   "prompt": "An English word borrowed from Japanese",
+   "rules": "Words used in English that came from Japanese.",
+   "category": "words",
+   "region": "Asia",
+   "set": "semi"
+  },
+  "volcano": {
+   "prompt": "A volcano",
+   "rules": "Named volcanoes on Earth, active or extinct.",
+   "category": "geography",
+   "region": "global",
+   "set": "open"
+  },
+  "soup": {
+   "prompt": "A soup from anywhere in the world",
+   "rules": "Named soups and stews eaten with a spoon.",
+   "category": "food",
+   "region": "global",
+   "set": "open"
+  },
+  "dinosaur": {
+   "prompt": "A dinosaur",
+   "rules": "Dinosaur genera, including birds' extinct relatives. Pterosaurs and marine reptiles like plesiosaurs are not dinosaurs.",
+   "category": "animals",
+   "region": "global",
+   "set": "semi"
+  },
+  "woodwind": {
+   "prompt": "A woodwind instrument",
+   "rules": "Instruments played by blowing across an edge or through a reed. Saxophones count. Brass instruments do not.",
+   "category": "music",
+   "region": "global",
+   "set": "semi"
+  },
+  "weather": {
+   "prompt": "A type of weather or weather event",
+   "rules": "Named weather conditions, storms, clouds and precipitation types.",
+   "category": "science",
+   "region": "global",
+   "set": "semi"
+  },
+  "famous_painting": {
+   "prompt": "A famous painting",
+   "rules": "Real named paintings by known artists.",
+   "category": "art",
+   "region": "global",
+   "set": "open"
+  },
+  "car_brand": {
+   "prompt": "A car brand",
+   "rules": "Current or former makers of cars, from any country.",
+   "category": "tech",
+   "region": "global",
+   "set": "semi"
+  },
+  "euro_country": {
+   "prompt": "A country that uses the euro",
+   "rules": "Countries using the euro as official currency in 2026, including non-EU users like Montenegro.",
+   "category": "geography",
+   "region": "Europe",
+   "set": "closed"
+  },
+  "vegetable": {
+   "prompt": "A vegetable",
+   "rules": "Culinary vegetables: if people usually cook or eat it as a vegetable, it counts.",
+   "category": "food",
+   "region": "global",
+   "set": "open"
+  },
+  "primate": {
+   "prompt": "A primate",
+   "rules": "Living or extinct primates, including apes, monkeys, lemurs and lorises.",
+   "category": "animals",
+   "region": "global",
+   "set": "semi"
+  },
+  "nobel_laureate": {
+   "prompt": "A Nobel Prize winner",
+   "rules": "People or organizations who won any Nobel Prize, through 2025.",
+   "category": "people",
+   "region": "global",
+   "set": "open"
+  },
+  "collective_noun": {
+   "prompt": "A collective noun for a group of animals",
+   "rules": "Words like 'pride' for lions. The word alone counts.",
+   "category": "words",
+   "region": "global",
+   "set": "semi"
+  },
+  "stage_musical": {
+   "prompt": "A stage musical",
+   "rules": "Musicals written for the stage, from Broadway, the West End or anywhere else.",
+   "category": "theater",
+   "region": "global",
+   "set": "open"
+  },
+  "clothing": {
+   "prompt": "An item of clothing",
+   "rules": "Garments worn on the body, from any culture. Jewelry and bags do not count.",
+   "category": "objects",
+   "region": "global",
+   "set": "open"
+  },
+  "mediterranean_city": {
+   "prompt": "A city on the Mediterranean coast",
+   "rules": "Cities on the shore of the Mediterranean Sea or its arms, like the Adriatic and Aegean.",
+   "category": "geography",
+   "region": "global",
+   "set": "open"
+  },
+  "rice_dish": {
+   "prompt": "A dish made with rice",
+   "rules": "Named dishes where rice is a main ingredient.",
+   "category": "food",
+   "region": "global",
+   "set": "open"
+  },
+  "marsupial": {
+   "prompt": "A marsupial",
+   "rules": "Living or extinct marsupials.",
+   "category": "animals",
+   "region": "global",
+   "set": "semi"
+  },
+  "mythical_creature": {
+   "prompt": "A mythical creature",
+   "rules": "Creatures from myth, legend or folklore anywhere in the world. Characters invented for a single modern book or film do not count.",
+   "category": "myth",
+   "region": "global",
+   "set": "open"
+  },
+  "brass_instrument": {
+   "prompt": "A brass instrument",
+   "rules": "Instruments played by buzzing the lips into a mouthpiece. Saxophones are woodwinds, so they do not count.",
+   "category": "music",
+   "region": "global",
+   "set": "semi"
+  },
+  "household_chemical": {
+   "prompt": "A chemical compound found in most homes",
+   "rules": "Specific compounds or common household substances made mainly of one compound.",
+   "category": "science",
+   "region": "global",
+   "set": "semi"
+  },
+  "messaging_app": {
+   "prompt": "A messaging or social media app",
+   "rules": "Current or former apps and services people use to message or post.",
+   "category": "tech",
+   "region": "global",
+   "set": "open"
+  },
+  "world_cup_country": {
+   "prompt": "A country that has played at a men's FIFA World Cup",
+   "rules": "Countries that qualified for any men's World Cup finals through 2022, under the name it used then or now.",
+   "category": "sport",
+   "region": "global",
+   "set": "closed"
+  },
+  "tea": {
+   "prompt": "A kind of tea or herbal tea",
+   "rules": "Named teas, tea varieties and herbal infusions.",
+   "category": "food",
+   "region": "global",
+   "set": "open"
+  },
+  "seabird": {
+   "prompt": "A seabird",
+   "rules": "Birds that live mainly at sea or on coasts: gulls, albatrosses, puffins, penguins and their relatives.",
+   "category": "animals",
+   "region": "global",
+   "set": "semi"
+  },
+  "castle_tower": {
+   "prompt": "A famous castle, palace or tower",
+   "rules": "Real named castles, palaces or towers anywhere in the world.",
+   "category": "places",
+   "region": "global",
+   "set": "open"
+  },
+  "roman_emperor": {
+   "prompt": "A Roman emperor",
+   "rules": "Emperors of the Roman Empire, Western or Eastern, by common name.",
+   "category": "history",
+   "region": "Europe",
+   "set": "closed"
+  },
+  "palindrome": {
+   "prompt": "A word that reads the same backwards",
+   "rules": "Real single English words that are palindromes, three letters or longer.",
+   "category": "words",
+   "region": "global",
+   "set": "semi",
+   "form": "exact"
+  },
+  "beach_thing": {
+   "prompt": "Something you'd find at the beach",
+   "rules": "Things commonly found or brought to a beach.",
+   "category": "everyday",
+   "region": "global",
+   "set": "open"
+  }
+ }
+}

@@ -1,0 +1,5840 @@
+{
+ "promptId": "tree",
+ "entries": [
+  {
+   "id": "oak",
+   "name": "Oak",
+   "aliases": [
+    "Quercus",
+    "Roble",
+    "Chêne",
+    "Eiche",
+    "Carvalho",
+    "Quercia",
+    "Oak tree"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "pine",
+   "name": "Pine",
+   "aliases": [
+    "Pinus",
+    "Pino",
+    "Pin",
+    "Kiefer",
+    "Pinheiro",
+    "Matsu",
+    "Pine tree"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "maple",
+   "name": "Maple",
+   "aliases": [
+    "Acer",
+    "Arce",
+    "Érable",
+    "Ahorn",
+    "Bordo",
+    "Acero",
+    "Mapel",
+    "Maple tree"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "birch",
+   "name": "Birch",
+   "aliases": [
+    "Betula",
+    "Abedul",
+    "Bouleau",
+    "Birke",
+    "Betulla",
+    "Birch tree"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "willow",
+   "name": "Willow",
+   "aliases": [
+    "Salix",
+    "Sauce",
+    "Saule",
+    "Weide",
+    "Salgueiro",
+    "Salice",
+    "Willow tree"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "palm_tree",
+   "name": "Palm tree",
+   "aliases": [
+    "Palm",
+    "Palmera",
+    "Palmier",
+    "Palme",
+    "Palmeira",
+    "Palma",
+    "Arecaceae"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "elm",
+   "name": "Elm",
+   "aliases": [
+    "Ulmus",
+    "Olmo",
+    "Orme",
+    "Ulme",
+    "Ulmeiro",
+    "Elm tree"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "ash",
+   "name": "Ash",
+   "aliases": [
+    "Fraxinus",
+    "Fresno",
+    "Frêne",
+    "Esche",
+    "Frassino",
+    "Freixo",
+    "Ash tree"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "spruce",
+   "name": "Spruce",
+   "aliases": [
+    "Picea",
+    "Épicéa",
+    "Fichte",
+    "Abete rosso",
+    "Spruce tree"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "fir",
+   "name": "Fir",
+   "aliases": [
+    "Abies",
+    "Abeto",
+    "Sapin",
+    "Tanne",
+    "Abete",
+    "Fir tree"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "cedar",
+   "name": "Cedar",
+   "aliases": [
+    "Cedrus",
+    "Cedro",
+    "Cèdre",
+    "Zeder",
+    "Ceder",
+    "True cedar",
+    "Cedar tree"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "redwood",
+   "name": "Redwood",
+   "aliases": [
+    "Redwood tree"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "sequoia",
+   "name": "Sequoia",
+   "aliases": [
+    "Secoya",
+    "Sequoya",
+    "Sequoia tree"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "apple_tree",
+   "name": "Apple tree",
+   "aliases": [
+    "Apple",
+    "Malus domestica",
+    "Manzano",
+    "Pommier",
+    "Apfelbaum",
+    "Macieira",
+    "Melo"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "cherry_tree",
+   "name": "Cherry tree",
+   "aliases": [
+    "Cherry",
+    "Cerezo",
+    "Cerisier",
+    "Kirschbaum",
+    "Cerejeira",
+    "Ciliegio"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "poplar",
+   "name": "Poplar",
+   "aliases": [
+    "Populus",
+    "Álamo",
+    "Peuplier",
+    "Pappel",
+    "Pioppo",
+    "Choupo",
+    "Poplar tree"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "beech",
+   "name": "Beech",
+   "aliases": [
+    "Fagus",
+    "Haya",
+    "Hêtre",
+    "Buche",
+    "Faia",
+    "Faggio",
+    "Beech tree"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "cypress",
+   "name": "Cypress",
+   "aliases": [
+    "Cupressus",
+    "Ciprés",
+    "Cyprès",
+    "Zypresse",
+    "Cipresso",
+    "Cipreste",
+    "Cypress tree"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "eucalyptus",
+   "name": "Eucalyptus",
+   "aliases": [
+    "Eucalypt",
+    "Gum tree",
+    "Eucalipto",
+    "Eukalyptus",
+    "Eucaliptus",
+    "Eucalyptis",
+    "Eucalyptus tree"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "aspen",
+   "name": "Aspen",
+   "aliases": [
+    "Álamo temblón",
+    "Tremble",
+    "Espe",
+    "Zitterpappel",
+    "Aspen tree"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "baobab",
+   "name": "Baobab",
+   "aliases": [
+    "Adansonia",
+    "Baobá",
+    "Baobab tree"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "magnolia",
+   "name": "Magnolia",
+   "aliases": [
+    "Magnolie",
+    "Magnolia tree"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sycamore",
+   "name": "Sycamore",
+   "aliases": [
+    "Sicomoro",
+    "Sycamore tree"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "chestnut",
+   "name": "Chestnut",
+   "aliases": [
+    "Castanea",
+    "Castaño",
+    "Châtaignier",
+    "Kastanie",
+    "Castagno",
+    "Castanheiro",
+    "Chestnut tree"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "walnut",
+   "name": "Walnut",
+   "aliases": [
+    "Juglans",
+    "Nogal",
+    "Noyer",
+    "Walnussbaum",
+    "Noce",
+    "Nogueira",
+    "Walnut tree"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "olive_tree",
+   "name": "Olive tree",
+   "aliases": [
+    "Olive",
+    "Olea europaea",
+    "Olivo",
+    "Olivier",
+    "Olivenbaum",
+    "Oliveira",
+    "Ulivo"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "weeping_willow",
+   "name": "Weeping willow",
+   "aliases": [
+    "Salix babylonica",
+    "Babylon willow",
+    "Weeping willow tree"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "coconut_palm",
+   "name": "Coconut palm",
+   "aliases": [
+    "Coconut tree",
+    "Coconut",
+    "Cocos nucifera",
+    "Cocotero",
+    "Coqueiro",
+    "Cocotier",
+    "Nariyal",
+    "Coconut palm tree"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "banyan",
+   "name": "Banyan",
+   "aliases": [
+    "Banyan tree",
+    "Ficus benghalensis",
+    "Bargad",
+    "Indian banyan"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "mahogany",
+   "name": "Mahogany",
+   "aliases": [
+    "Swietenia",
+    "Caoba",
+    "Acajou",
+    "Mogno",
+    "Mahogany tree"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "teak",
+   "name": "Teak",
+   "aliases": [
+    "Tectona grandis",
+    "Teca",
+    "Sagwan",
+    "Sagaun",
+    "Teck",
+    "Teak tree"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "juniper",
+   "name": "Juniper",
+   "aliases": [
+    "Juniperus",
+    "Enebro",
+    "Genévrier",
+    "Wacholder",
+    "Ginepro",
+    "Zimbro",
+    "Juniper tree"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "hemlock",
+   "name": "Hemlock",
+   "aliases": [
+    "Tsuga",
+    "Hemlock tree"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "larch",
+   "name": "Larch",
+   "aliases": [
+    "Larix",
+    "Mélèze",
+    "Lärche",
+    "Larice",
+    "Lariço",
+    "Larch tree"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "yew",
+   "name": "Yew",
+   "aliases": [
+    "Taxus",
+    "Tejo",
+    "If",
+    "Eibe",
+    "Tasso",
+    "Teixo",
+    "Yew tree"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "holly",
+   "name": "Holly",
+   "aliases": [
+    "Ilex",
+    "Acebo",
+    "Houx",
+    "Stechpalme",
+    "Agrifoglio",
+    "Azevinho",
+    "Holly tree"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "hickory",
+   "name": "Hickory",
+   "aliases": [
+    "Carya",
+    "Hickory tree"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "dogwood",
+   "name": "Dogwood",
+   "aliases": [
+    "Cornus",
+    "Cornejo",
+    "Cornouiller",
+    "Dogwood tree"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "acacia",
+   "name": "Acacia",
+   "aliases": [
+    "Wattle",
+    "Akazie",
+    "Acacia tree"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "linden",
+   "name": "Linden",
+   "aliases": [
+    "Tilia",
+    "Basswood",
+    "Tilo",
+    "Tilleul",
+    "Linde",
+    "Tiglio",
+    "Linden tree"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "alder",
+   "name": "Alder",
+   "aliases": [
+    "Alnus",
+    "Aliso",
+    "Aulne",
+    "Erle",
+    "Ontano",
+    "Amieiro",
+    "Alder tree"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ginkgo",
+   "name": "Ginkgo",
+   "aliases": [
+    "Ginkgo biloba",
+    "Gingko",
+    "Maidenhair tree",
+    "Icho",
+    "Ginkyo",
+    "Ginkgo tree"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cottonwood",
+   "name": "Cottonwood",
+   "aliases": [
+    "Cottonwood tree"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "douglas_fir",
+   "name": "Douglas fir",
+   "aliases": [
+    "Pseudotsuga menziesii",
+    "Oregon pine",
+    "Doug fir",
+    "Douglas fir tree"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "giant_sequoia",
+   "name": "Giant sequoia",
+   "aliases": [
+    "Sequoiadendron giganteum",
+    "Sierra redwood",
+    "Wellingtonia",
+    "Giant redwood",
+    "Big tree",
+    "Giant sequoia tree"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "coast_redwood",
+   "name": "Coast redwood",
+   "aliases": [
+    "Sequoia sempervirens",
+    "California redwood",
+    "Coast redwood tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dawn_redwood",
+   "name": "Dawn redwood",
+   "aliases": [
+    "Metasequoia",
+    "Metasequoia glyptostroboides",
+    "Dawn redwood tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "joshua_tree",
+   "name": "Joshua tree",
+   "aliases": [
+    "Yucca brevifolia"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "jacaranda",
+   "name": "Jacaranda",
+   "aliases": [
+    "Jacaranda mimosifolia",
+    "Blue jacaranda",
+    "Jacaranda tree"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "fig_tree",
+   "name": "Fig tree",
+   "aliases": [
+    "Fig",
+    "Ficus",
+    "Ficus carica",
+    "Higuera",
+    "Figuier",
+    "Feigenbaum",
+    "Figueira",
+    "Fico"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "mango_tree",
+   "name": "Mango tree",
+   "aliases": [
+    "Mango",
+    "Mangifera indica",
+    "Manguier",
+    "Mangueira",
+    "Aam"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "orange_tree",
+   "name": "Orange tree",
+   "aliases": [
+    "Orange",
+    "Citrus sinensis",
+    "Naranjo",
+    "Oranger",
+    "Orangenbaum",
+    "Laranjeira"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lemon_tree",
+   "name": "Lemon tree",
+   "aliases": [
+    "Lemon",
+    "Citrus limon",
+    "Limonero",
+    "Citronnier",
+    "Zitronenbaum",
+    "Limoeiro"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pear_tree",
+   "name": "Pear tree",
+   "aliases": [
+    "Pear",
+    "Pyrus",
+    "Peral",
+    "Poirier",
+    "Birnbaum",
+    "Pereira"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "plum_tree",
+   "name": "Plum tree",
+   "aliases": [
+    "Plum",
+    "Prunus domestica",
+    "Ciruelo",
+    "Prunier",
+    "Pflaumenbaum"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "peach_tree",
+   "name": "Peach tree",
+   "aliases": [
+    "Peach",
+    "Prunus persica",
+    "Melocotonero",
+    "Duraznero",
+    "Pêcher",
+    "Pfirsichbaum"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cork_oak",
+   "name": "Cork oak",
+   "aliases": [
+    "Quercus suber",
+    "Alcornoque",
+    "Chêne-liège",
+    "Sobreiro",
+    "Sughera",
+    "Cork oak tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rubber_tree",
+   "name": "Rubber tree",
+   "aliases": [
+    "Hevea brasiliensis",
+    "Para rubber tree",
+    "Seringueira",
+    "Hevea"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sugar_maple",
+   "name": "Sugar maple",
+   "aliases": [
+    "Acer saccharum",
+    "Rock maple",
+    "Hard maple",
+    "Sugar maple tree"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "red_maple",
+   "name": "Red maple",
+   "aliases": [
+    "Acer rubrum",
+    "Swamp maple",
+    "Soft maple",
+    "Red maple tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "silver_maple",
+   "name": "Silver maple",
+   "aliases": [
+    "Acer saccharinum",
+    "Silver maple tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "japanese_maple",
+   "name": "Japanese maple",
+   "aliases": [
+    "Acer palmatum",
+    "Momiji",
+    "Palmate maple",
+    "Japanese maple tree"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "norway_maple",
+   "name": "Norway maple",
+   "aliases": [
+    "Acer platanoides",
+    "Norway maple tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sycamore_maple",
+   "name": "Sycamore maple",
+   "aliases": [
+    "Acer pseudoplatanus",
+    "Great maple",
+    "Sycamore maple tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "field_maple",
+   "name": "Field maple",
+   "aliases": [
+    "Acer campestre",
+    "Hedge maple",
+    "Field maple tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "paperbark_maple",
+   "name": "Paperbark maple",
+   "aliases": [
+    "Acer griseum",
+    "Paperbark maple tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bigleaf_maple",
+   "name": "Bigleaf maple",
+   "aliases": [
+    "Acer macrophyllum",
+    "Oregon maple",
+    "Bigleaf maple tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vine_maple",
+   "name": "Vine maple",
+   "aliases": [
+    "Acer circinatum",
+    "Vine maple tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "box_elder",
+   "name": "Box elder",
+   "aliases": [
+    "Acer negundo",
+    "Manitoba maple",
+    "Ash-leaved maple",
+    "Box elder tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "amur_maple",
+   "name": "Amur maple",
+   "aliases": [
+    "Acer ginnala",
+    "Acer tataricum ginnala",
+    "Amur maple tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "striped_maple",
+   "name": "Striped maple",
+   "aliases": [
+    "Acer pensylvanicum",
+    "Moosewood",
+    "Striped maple tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "trident_maple",
+   "name": "Trident maple",
+   "aliases": [
+    "Acer buergerianum",
+    "Trident maple tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "black_maple",
+   "name": "Black maple",
+   "aliases": [
+    "Acer nigrum",
+    "Black maple tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mountain_maple",
+   "name": "Mountain maple",
+   "aliases": [
+    "Acer spicatum",
+    "Mountain maple tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "white_oak",
+   "name": "White oak",
+   "aliases": [
+    "Quercus alba",
+    "White oak tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "red_oak",
+   "name": "Red oak",
+   "aliases": [
+    "Northern red oak",
+    "Quercus rubra",
+    "Red oak tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "live_oak",
+   "name": "Live oak",
+   "aliases": [
+    "Southern live oak",
+    "Quercus virginiana",
+    "Live oak tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "english_oak",
+   "name": "English oak",
+   "aliases": [
+    "Quercus robur",
+    "Pedunculate oak",
+    "Common oak",
+    "European oak",
+    "English oak tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sessile_oak",
+   "name": "Sessile oak",
+   "aliases": [
+    "Quercus petraea",
+    "Durmast oak",
+    "Sessile oak tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "holm_oak",
+   "name": "Holm oak",
+   "aliases": [
+    "Quercus ilex",
+    "Holly oak",
+    "Encina",
+    "Chêne vert",
+    "Azinheira",
+    "Leccio",
+    "Evergreen oak",
+    "Holm oak tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pin_oak",
+   "name": "Pin oak",
+   "aliases": [
+    "Quercus palustris",
+    "Pin oak tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bur_oak",
+   "name": "Bur oak",
+   "aliases": [
+    "Quercus macrocarpa",
+    "Burr oak",
+    "Mossycup oak",
+    "Bur oak tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "scarlet_oak",
+   "name": "Scarlet oak",
+   "aliases": [
+    "Quercus coccinea",
+    "Scarlet oak tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "black_oak",
+   "name": "Black oak",
+   "aliases": [
+    "Quercus velutina",
+    "Black oak tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "turkey_oak",
+   "name": "Turkey oak",
+   "aliases": [
+    "Quercus cerris",
+    "Turkey oak tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "valley_oak",
+   "name": "Valley oak",
+   "aliases": [
+    "Quercus lobata",
+    "Valley oak tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "coast_live_oak",
+   "name": "Coast live oak",
+   "aliases": [
+    "Quercus agrifolia",
+    "Coast live oak tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "post_oak",
+   "name": "Post oak",
+   "aliases": [
+    "Quercus stellata",
+    "Post oak tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "water_oak",
+   "name": "Water oak",
+   "aliases": [
+    "Quercus nigra",
+    "Water oak tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "willow_oak",
+   "name": "Willow oak",
+   "aliases": [
+    "Quercus phellos",
+    "Willow oak tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chestnut_oak",
+   "name": "Chestnut oak",
+   "aliases": [
+    "Quercus montana",
+    "Quercus prinus",
+    "Chestnut oak tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "swamp_white_oak",
+   "name": "Swamp white oak",
+   "aliases": [
+    "Quercus bicolor",
+    "Swamp white oak tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shumard_oak",
+   "name": "Shumard oak",
+   "aliases": [
+    "Quercus shumardii",
+    "Shumard oak tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "blue_oak",
+   "name": "Blue oak",
+   "aliases": [
+    "Quercus douglasii",
+    "Blue oak tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gambel_oak",
+   "name": "Gambel oak",
+   "aliases": [
+    "Quercus gambelii",
+    "Gambel oak tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sawtooth_oak",
+   "name": "Sawtooth oak",
+   "aliases": [
+    "Quercus acutissima",
+    "Sawtooth oak tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hungarian_oak",
+   "name": "Hungarian oak",
+   "aliases": [
+    "Quercus frainetto",
+    "Hungarian oak tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "downy_oak",
+   "name": "Downy oak",
+   "aliases": [
+    "Quercus pubescens",
+    "Pubescent oak",
+    "Downy oak tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mongolian_oak",
+   "name": "Mongolian oak",
+   "aliases": [
+    "Quercus mongolica",
+    "Mongolian oak tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "garry_oak",
+   "name": "Garry oak",
+   "aliases": [
+    "Oregon white oak",
+    "Quercus garryana",
+    "Garry oak tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tanoak",
+   "name": "Tanoak",
+   "aliases": [
+    "Notholithocarpus densiflorus",
+    "Tanbark oak",
+    "Tanoak tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "scots_pine",
+   "name": "Scots pine",
+   "aliases": [
+    "Pinus sylvestris",
+    "Scotch pine",
+    "Scots fir",
+    "Scots pine tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "eastern_white_pine",
+   "name": "Eastern white pine",
+   "aliases": [
+    "Pinus strobus",
+    "White pine",
+    "Weymouth pine",
+    "Eastern white pine tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ponderosa_pine",
+   "name": "Ponderosa pine",
+   "aliases": [
+    "Pinus ponderosa",
+    "Western yellow pine",
+    "Bull pine",
+    "Ponderosa pine tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lodgepole_pine",
+   "name": "Lodgepole pine",
+   "aliases": [
+    "Pinus contorta",
+    "Shore pine",
+    "Lodgepole pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "longleaf_pine",
+   "name": "Longleaf pine",
+   "aliases": [
+    "Pinus palustris",
+    "Longleaf pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "loblolly_pine",
+   "name": "Loblolly pine",
+   "aliases": [
+    "Pinus taeda",
+    "Loblolly pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "slash_pine",
+   "name": "Slash pine",
+   "aliases": [
+    "Pinus elliottii",
+    "Slash pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shortleaf_pine",
+   "name": "Shortleaf pine",
+   "aliases": [
+    "Pinus echinata",
+    "Shortleaf pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pitch_pine",
+   "name": "Pitch pine",
+   "aliases": [
+    "Pinus rigida",
+    "Pitch pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "red_pine",
+   "name": "Red pine",
+   "aliases": [
+    "Pinus resinosa",
+    "Norway pine",
+    "Red pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jack_pine",
+   "name": "Jack pine",
+   "aliases": [
+    "Pinus banksiana",
+    "Jack pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sugar_pine",
+   "name": "Sugar pine",
+   "aliases": [
+    "Pinus lambertiana",
+    "Sugar pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "western_white_pine",
+   "name": "Western white pine",
+   "aliases": [
+    "Pinus monticola",
+    "Western white pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bristlecone_pine",
+   "name": "Bristlecone pine",
+   "aliases": [
+    "Pinus longaeva",
+    "Great Basin bristlecone pine",
+    "Pinus aristata",
+    "Bristlecone pine tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pinyon_pine",
+   "name": "Pinyon pine",
+   "aliases": [
+    "Piñon",
+    "Pinon pine",
+    "Pinus edulis",
+    "Pinyon",
+    "Pinyon pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "monterey_pine",
+   "name": "Monterey pine",
+   "aliases": [
+    "Pinus radiata",
+    "Radiata pine",
+    "Monterey pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "austrian_pine",
+   "name": "Austrian pine",
+   "aliases": [
+    "Pinus nigra",
+    "Black pine",
+    "European black pine",
+    "Austrian pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "stone_pine",
+   "name": "Stone pine",
+   "aliases": [
+    "Pinus pinea",
+    "Italian stone pine",
+    "Parasol pine",
+    "Pino piñonero",
+    "Stone pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "aleppo_pine",
+   "name": "Aleppo pine",
+   "aliases": [
+    "Pinus halepensis",
+    "Aleppo pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "maritime_pine",
+   "name": "Maritime pine",
+   "aliases": [
+    "Pinus pinaster",
+    "Cluster pine",
+    "Maritime pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "japanese_black_pine",
+   "name": "Japanese black pine",
+   "aliases": [
+    "Pinus thunbergii",
+    "Kuromatsu",
+    "Japanese black pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "japanese_red_pine",
+   "name": "Japanese red pine",
+   "aliases": [
+    "Pinus densiflora",
+    "Akamatsu",
+    "Japanese red pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "korean_pine",
+   "name": "Korean pine",
+   "aliases": [
+    "Pinus koraiensis",
+    "Korean pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "swiss_pine",
+   "name": "Swiss pine",
+   "aliases": [
+    "Pinus cembra",
+    "Arolla pine",
+    "Swiss stone pine",
+    "Swiss pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "whitebark_pine",
+   "name": "Whitebark pine",
+   "aliases": [
+    "Pinus albicaulis",
+    "Whitebark pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "limber_pine",
+   "name": "Limber pine",
+   "aliases": [
+    "Pinus flexilis",
+    "Limber pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jeffrey_pine",
+   "name": "Jeffrey pine",
+   "aliases": [
+    "Pinus jeffreyi",
+    "Jeffrey pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "torrey_pine",
+   "name": "Torrey pine",
+   "aliases": [
+    "Pinus torreyana",
+    "Torrey pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "knobcone_pine",
+   "name": "Knobcone pine",
+   "aliases": [
+    "Pinus attenuata",
+    "Knobcone pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "virginia_pine",
+   "name": "Virginia pine",
+   "aliases": [
+    "Pinus virginiana",
+    "Virginia pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chir_pine",
+   "name": "Chir pine",
+   "aliases": [
+    "Pinus roxburghii",
+    "Chir pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "blue_pine",
+   "name": "Blue pine",
+   "aliases": [
+    "Pinus wallichiana",
+    "Himalayan pine",
+    "Bhutan pine",
+    "Blue pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "canary_island_pine",
+   "name": "Canary Island pine",
+   "aliases": [
+    "Pinus canariensis",
+    "Canary Island pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bosnian_pine",
+   "name": "Bosnian pine",
+   "aliases": [
+    "Pinus heldreichii",
+    "Bosnian pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "macedonian_pine",
+   "name": "Macedonian pine",
+   "aliases": [
+    "Pinus peuce",
+    "Macedonian pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "norfolk_island_pine",
+   "name": "Norfolk Island pine",
+   "aliases": [
+    "Araucaria heterophylla",
+    "Norfolk Island pine tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "monkey_puzzle",
+   "name": "Monkey puzzle",
+   "aliases": [
+    "Araucaria araucana",
+    "Monkey puzzle tree",
+    "Chilean pine",
+    "Pehuén"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bunya_pine",
+   "name": "Bunya pine",
+   "aliases": [
+    "Araucaria bidwillii",
+    "Bunya",
+    "Bunya pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hoop_pine",
+   "name": "Hoop pine",
+   "aliases": [
+    "Araucaria cunninghamii",
+    "Hoop pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "parana_pine",
+   "name": "Paraná pine",
+   "aliases": [
+    "Araucaria angustifolia",
+    "Brazilian pine",
+    "Araucaria",
+    "Paraná pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wollemi_pine",
+   "name": "Wollemi pine",
+   "aliases": [
+    "Wollemia nobilis",
+    "Wollemi pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "huon_pine",
+   "name": "Huon pine",
+   "aliases": [
+    "Lagarostrobos franklinii",
+    "Huon pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kauri",
+   "name": "Kauri",
+   "aliases": [
+    "Agathis australis",
+    "Kauri pine",
+    "Agathis",
+    "Kauri tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "norway_spruce",
+   "name": "Norway spruce",
+   "aliases": [
+    "Picea abies",
+    "European spruce",
+    "Norway spruce tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "white_spruce",
+   "name": "White spruce",
+   "aliases": [
+    "Picea glauca",
+    "White spruce tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "black_spruce",
+   "name": "Black spruce",
+   "aliases": [
+    "Picea mariana",
+    "Black spruce tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "red_spruce",
+   "name": "Red spruce",
+   "aliases": [
+    "Picea rubens",
+    "Red spruce tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sitka_spruce",
+   "name": "Sitka spruce",
+   "aliases": [
+    "Picea sitchensis",
+    "Sitka spruce tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "blue_spruce",
+   "name": "Blue spruce",
+   "aliases": [
+    "Colorado blue spruce",
+    "Picea pungens",
+    "Colorado spruce",
+    "Blue spruce tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "engelmann_spruce",
+   "name": "Engelmann spruce",
+   "aliases": [
+    "Picea engelmannii",
+    "Engelmann spruce tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "serbian_spruce",
+   "name": "Serbian spruce",
+   "aliases": [
+    "Picea omorika",
+    "Serbian spruce tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "balsam_fir",
+   "name": "Balsam fir",
+   "aliases": [
+    "Abies balsamea",
+    "Balsam fir tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fraser_fir",
+   "name": "Fraser fir",
+   "aliases": [
+    "Abies fraseri",
+    "Fraser fir tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "noble_fir",
+   "name": "Noble fir",
+   "aliases": [
+    "Abies procera",
+    "Noble fir tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "grand_fir",
+   "name": "Grand fir",
+   "aliases": [
+    "Abies grandis",
+    "Grand fir tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "white_fir",
+   "name": "White fir",
+   "aliases": [
+    "Abies concolor",
+    "Concolor fir",
+    "White fir tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "silver_fir",
+   "name": "Silver fir",
+   "aliases": [
+    "Abies alba",
+    "European silver fir",
+    "Silver fir tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nordmann_fir",
+   "name": "Nordmann fir",
+   "aliases": [
+    "Abies nordmanniana",
+    "Caucasian fir",
+    "Nordmann fir tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "subalpine_fir",
+   "name": "Subalpine fir",
+   "aliases": [
+    "Abies lasiocarpa",
+    "Subalpine fir tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "korean_fir",
+   "name": "Korean fir",
+   "aliases": [
+    "Abies koreana",
+    "Korean fir tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "greek_fir",
+   "name": "Greek fir",
+   "aliases": [
+    "Abies cephalonica",
+    "Greek fir tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spanish_fir",
+   "name": "Spanish fir",
+   "aliases": [
+    "Abies pinsapo",
+    "Pinsapo",
+    "Spanish fir tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eastern_hemlock",
+   "name": "Eastern hemlock",
+   "aliases": [
+    "Tsuga canadensis",
+    "Canadian hemlock",
+    "Eastern hemlock tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "western_hemlock",
+   "name": "Western hemlock",
+   "aliases": [
+    "Tsuga heterophylla",
+    "Western hemlock tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mountain_hemlock",
+   "name": "Mountain hemlock",
+   "aliases": [
+    "Tsuga mertensiana",
+    "Mountain hemlock tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "european_larch",
+   "name": "European larch",
+   "aliases": [
+    "Larix decidua",
+    "European larch tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tamarack",
+   "name": "Tamarack",
+   "aliases": [
+    "Larix laricina",
+    "Hackmatack",
+    "American larch",
+    "Tamarack tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "western_larch",
+   "name": "Western larch",
+   "aliases": [
+    "Larix occidentalis",
+    "Western larch tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "japanese_larch",
+   "name": "Japanese larch",
+   "aliases": [
+    "Larix kaempferi",
+    "Japanese larch tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "siberian_larch",
+   "name": "Siberian larch",
+   "aliases": [
+    "Larix sibirica",
+    "Siberian larch tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "golden_larch",
+   "name": "Golden larch",
+   "aliases": [
+    "Pseudolarix amabilis",
+    "Golden larch tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cedar_of_lebanon",
+   "name": "Cedar of Lebanon",
+   "aliases": [
+    "Cedrus libani",
+    "Lebanon cedar",
+    "Lebanese cedar",
+    "Cedar of Lebanon tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "atlas_cedar",
+   "name": "Atlas cedar",
+   "aliases": [
+    "Cedrus atlantica",
+    "Blue Atlas cedar",
+    "Atlas cedar tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "deodar",
+   "name": "Deodar",
+   "aliases": [
+    "Cedrus deodara",
+    "Deodar cedar",
+    "Himalayan cedar",
+    "Devdar",
+    "Deodar tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cyprus_cedar",
+   "name": "Cyprus cedar",
+   "aliases": [
+    "Cedrus brevifolia",
+    "Cyprus cedar tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "western_red_cedar",
+   "name": "Western red cedar",
+   "aliases": [
+    "Thuja plicata",
+    "Giant arborvitae",
+    "Western red cedar tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "eastern_red_cedar",
+   "name": "Eastern red cedar",
+   "aliases": [
+    "Juniperus virginiana",
+    "Red juniper",
+    "Pencil cedar",
+    "Eastern red cedar tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "incense_cedar",
+   "name": "Incense cedar",
+   "aliases": [
+    "Calocedrus decurrens",
+    "Incense cedar tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "japanese_cedar",
+   "name": "Japanese cedar",
+   "aliases": [
+    "Cryptomeria japonica",
+    "Sugi",
+    "Cryptomeria",
+    "Japanese cedar tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "alaska_cedar",
+   "name": "Alaska cedar",
+   "aliases": [
+    "Yellow cedar",
+    "Nootka cypress",
+    "Callitropsis nootkatensis",
+    "Alaska yellow cedar",
+    "Alaska cedar tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "port_orford_cedar",
+   "name": "Port Orford cedar",
+   "aliases": [
+    "Lawson cypress",
+    "Chamaecyparis lawsoniana",
+    "Port Orford cedar tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spanish_cedar",
+   "name": "Spanish cedar",
+   "aliases": [
+    "Cedrela odorata",
+    "Spanish cedar tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "atlantic_white_cedar",
+   "name": "Atlantic white cedar",
+   "aliases": [
+    "Chamaecyparis thyoides",
+    "Atlantic white cedar tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "northern_white_cedar",
+   "name": "Northern white cedar",
+   "aliases": [
+    "Thuja occidentalis",
+    "Eastern arborvitae",
+    "Eastern white cedar",
+    "Northern white cedar tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arborvitae",
+   "name": "Arborvitae",
+   "aliases": [
+    "Thuja",
+    "Arborvitae tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "italian_cypress",
+   "name": "Italian cypress",
+   "aliases": [
+    "Cupressus sempervirens",
+    "Mediterranean cypress",
+    "Pencil pine",
+    "Italian cypress tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "monterey_cypress",
+   "name": "Monterey cypress",
+   "aliases": [
+    "Cupressus macrocarpa",
+    "Hesperocyparis macrocarpa",
+    "Monterey cypress tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "leyland_cypress",
+   "name": "Leyland cypress",
+   "aliases": [
+    "Leylandii",
+    "Cupressus × leylandii",
+    "Leyland",
+    "Leyland cypress tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bald_cypress",
+   "name": "Bald cypress",
+   "aliases": [
+    "Taxodium distichum",
+    "Swamp cypress",
+    "Bald cypress tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pond_cypress",
+   "name": "Pond cypress",
+   "aliases": [
+    "Taxodium ascendens",
+    "Pond cypress tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "montezuma_cypress",
+   "name": "Montezuma cypress",
+   "aliases": [
+    "Taxodium mucronatum",
+    "Ahuehuete",
+    "Árbol del Tule",
+    "Montezuma cypress tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arizona_cypress",
+   "name": "Arizona cypress",
+   "aliases": [
+    "Cupressus arizonica",
+    "Arizona cypress tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hinoki_cypress",
+   "name": "Hinoki cypress",
+   "aliases": [
+    "Chamaecyparis obtusa",
+    "Hinoki",
+    "Hinoki cypress tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "false_cypress",
+   "name": "False cypress",
+   "aliases": [
+    "Chamaecyparis",
+    "False cypress tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chinese_fir",
+   "name": "Chinese fir",
+   "aliases": [
+    "Cunninghamia lanceolata",
+    "Chinese fir tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "japanese_umbrella_pine",
+   "name": "Japanese umbrella pine",
+   "aliases": [
+    "Sciadopitys verticillata",
+    "Koyamaki",
+    "Japanese umbrella pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "alerce",
+   "name": "Alerce",
+   "aliases": [
+    "Fitzroya cupressoides",
+    "Patagonian cypress",
+    "Alerce tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "english_yew",
+   "name": "English yew",
+   "aliases": [
+    "Taxus baccata",
+    "European yew",
+    "Common yew",
+    "English yew tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pacific_yew",
+   "name": "Pacific yew",
+   "aliases": [
+    "Taxus brevifolia",
+    "Western yew",
+    "Pacific yew tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rocky_mountain_juniper",
+   "name": "Rocky Mountain juniper",
+   "aliases": [
+    "Juniperus scopulorum",
+    "Rocky Mountain juniper tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "utah_juniper",
+   "name": "Utah juniper",
+   "aliases": [
+    "Juniperus osteosperma",
+    "Utah juniper tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "alligator_juniper",
+   "name": "Alligator juniper",
+   "aliases": [
+    "Juniperus deppeana",
+    "Alligator juniper tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "podocarpus",
+   "name": "Podocarpus",
+   "aliases": [
+    "Podocarp",
+    "Podocarpus tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "totara",
+   "name": "Totara",
+   "aliases": [
+    "Podocarpus totara",
+    "Totara tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rimu",
+   "name": "Rimu",
+   "aliases": [
+    "Dacrydium cupressinum",
+    "Rimu tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kahikatea",
+   "name": "Kahikatea",
+   "aliases": [
+    "Dacrycarpus dacrydioides",
+    "Kahikatea tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "matai",
+   "name": "Matai",
+   "aliases": [
+    "Prumnopitys taxifolia",
+    "Matai tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "miro",
+   "name": "Miro",
+   "aliases": [
+    "Pectinopitys ferruginea",
+    "Miro tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "king_billy_pine",
+   "name": "King Billy pine",
+   "aliases": [
+    "Athrotaxis selaginoides",
+    "King Billy pine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "silver_birch",
+   "name": "Silver birch",
+   "aliases": [
+    "Betula pendula",
+    "European white birch",
+    "Warty birch",
+    "Silver birch tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "paper_birch",
+   "name": "Paper birch",
+   "aliases": [
+    "Betula papyrifera",
+    "White birch",
+    "Canoe birch",
+    "Paper birch tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "river_birch",
+   "name": "River birch",
+   "aliases": [
+    "Betula nigra",
+    "River birch tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yellow_birch",
+   "name": "Yellow birch",
+   "aliases": [
+    "Betula alleghaniensis",
+    "Yellow birch tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sweet_birch",
+   "name": "Sweet birch",
+   "aliases": [
+    "Betula lenta",
+    "Black birch",
+    "Cherry birch",
+    "Sweet birch tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "downy_birch",
+   "name": "Downy birch",
+   "aliases": [
+    "Betula pubescens",
+    "Moor birch",
+    "Downy birch tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gray_birch",
+   "name": "Gray birch",
+   "aliases": [
+    "Betula populifolia",
+    "Grey birch",
+    "Gray birch tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "himalayan_birch",
+   "name": "Himalayan birch",
+   "aliases": [
+    "Betula utilis",
+    "Himalayan birch tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "european_beech",
+   "name": "European beech",
+   "aliases": [
+    "Fagus sylvatica",
+    "Common beech",
+    "European beech tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "american_beech",
+   "name": "American beech",
+   "aliases": [
+    "Fagus grandifolia",
+    "American beech tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "copper_beech",
+   "name": "Copper beech",
+   "aliases": [
+    "Purple beech",
+    "Copper beech tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "oriental_beech",
+   "name": "Oriental beech",
+   "aliases": [
+    "Fagus orientalis",
+    "Oriental beech tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "southern_beech",
+   "name": "Southern beech",
+   "aliases": [
+    "Nothofagus",
+    "Tawhai",
+    "Southern beech tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "red_alder",
+   "name": "Red alder",
+   "aliases": [
+    "Alnus rubra",
+    "Red alder tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "black_alder",
+   "name": "Black alder",
+   "aliases": [
+    "Alnus glutinosa",
+    "Common alder",
+    "European alder",
+    "Black alder tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hornbeam",
+   "name": "Hornbeam",
+   "aliases": [
+    "Carpinus",
+    "Carpe",
+    "Charme",
+    "Hainbuche",
+    "Hornbeam tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "european_hornbeam",
+   "name": "European hornbeam",
+   "aliases": [
+    "Carpinus betulus",
+    "Common hornbeam",
+    "European hornbeam tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "american_hornbeam",
+   "name": "American hornbeam",
+   "aliases": [
+    "Carpinus caroliniana",
+    "Musclewood",
+    "Blue beech",
+    "American hornbeam tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hophornbeam",
+   "name": "Hophornbeam",
+   "aliases": [
+    "Ostrya",
+    "Ostrya virginiana",
+    "Hophornbeam tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ironwood",
+   "name": "Ironwood",
+   "aliases": [
+    "Ironwood tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "persian_ironwood",
+   "name": "Persian ironwood",
+   "aliases": [
+    "Parrotia persica",
+    "Parrotia",
+    "Persian ironwood tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "desert_ironwood",
+   "name": "Desert ironwood",
+   "aliases": [
+    "Olneya tesota",
+    "Desert ironwood tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sweet_chestnut",
+   "name": "Sweet chestnut",
+   "aliases": [
+    "Castanea sativa",
+    "Spanish chestnut",
+    "European chestnut",
+    "Sweet chestnut tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "american_chestnut",
+   "name": "American chestnut",
+   "aliases": [
+    "Castanea dentata",
+    "American chestnut tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chinese_chestnut",
+   "name": "Chinese chestnut",
+   "aliases": [
+    "Castanea mollissima",
+    "Chinese chestnut tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chinquapin",
+   "name": "Chinquapin",
+   "aliases": [
+    "Chinkapin",
+    "Castanea pumila",
+    "Chinquapin tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "horse_chestnut",
+   "name": "Horse chestnut",
+   "aliases": [
+    "Aesculus hippocastanum",
+    "Conker tree",
+    "Marronnier",
+    "Rosskastanie",
+    "Castaño de Indias",
+    "Horse chestnut tree"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "buckeye",
+   "name": "Buckeye",
+   "aliases": [
+    "Aesculus",
+    "Ohio buckeye",
+    "Aesculus glabra",
+    "Buckeye tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "yellow_buckeye",
+   "name": "Yellow buckeye",
+   "aliases": [
+    "Aesculus flava",
+    "Yellow buckeye tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "california_buckeye",
+   "name": "California buckeye",
+   "aliases": [
+    "Aesculus californica",
+    "California buckeye tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "black_walnut",
+   "name": "Black walnut",
+   "aliases": [
+    "Juglans nigra",
+    "Eastern black walnut",
+    "Black walnut tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "english_walnut",
+   "name": "English walnut",
+   "aliases": [
+    "Juglans regia",
+    "Persian walnut",
+    "Common walnut",
+    "English walnut tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "butternut",
+   "name": "Butternut",
+   "aliases": [
+    "Juglans cinerea",
+    "White walnut",
+    "Butternut tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shagbark_hickory",
+   "name": "Shagbark hickory",
+   "aliases": [
+    "Carya ovata",
+    "Shagbark hickory tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pignut_hickory",
+   "name": "Pignut hickory",
+   "aliases": [
+    "Carya glabra",
+    "Pignut hickory tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mockernut_hickory",
+   "name": "Mockernut hickory",
+   "aliases": [
+    "Carya tomentosa",
+    "Mockernut hickory tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bitternut_hickory",
+   "name": "Bitternut hickory",
+   "aliases": [
+    "Carya cordiformis",
+    "Bitternut hickory tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pecan",
+   "name": "Pecan",
+   "aliases": [
+    "Carya illinoinensis",
+    "Pecan tree",
+    "Pacana"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "wingnut",
+   "name": "Wingnut",
+   "aliases": [
+    "Pterocarya",
+    "Caucasian wingnut",
+    "Wingnut tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "american_elm",
+   "name": "American elm",
+   "aliases": [
+    "Ulmus americana",
+    "White elm",
+    "American elm tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "english_elm",
+   "name": "English elm",
+   "aliases": [
+    "Ulmus procera",
+    "English elm tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wych_elm",
+   "name": "Wych elm",
+   "aliases": [
+    "Ulmus glabra",
+    "Scotch elm",
+    "Wych elm tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "slippery_elm",
+   "name": "Slippery elm",
+   "aliases": [
+    "Ulmus rubra",
+    "Red elm",
+    "Slippery elm tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "siberian_elm",
+   "name": "Siberian elm",
+   "aliases": [
+    "Ulmus pumila",
+    "Siberian elm tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chinese_elm",
+   "name": "Chinese elm",
+   "aliases": [
+    "Ulmus parvifolia",
+    "Lacebark elm",
+    "Chinese elm tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dutch_elm",
+   "name": "Dutch elm",
+   "aliases": [
+    "Ulmus × hollandica",
+    "Dutch elm tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zelkova",
+   "name": "Zelkova",
+   "aliases": [
+    "Japanese zelkova",
+    "Keyaki",
+    "Zelkova serrata",
+    "Zelkova tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "white_ash",
+   "name": "White ash",
+   "aliases": [
+    "Fraxinus americana",
+    "American ash",
+    "White ash tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "green_ash",
+   "name": "Green ash",
+   "aliases": [
+    "Fraxinus pennsylvanica",
+    "Green ash tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "black_ash",
+   "name": "Black ash",
+   "aliases": [
+    "Fraxinus nigra",
+    "Black ash tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "european_ash",
+   "name": "European ash",
+   "aliases": [
+    "Fraxinus excelsior",
+    "Common ash",
+    "European ash tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "manna_ash",
+   "name": "Manna ash",
+   "aliases": [
+    "Fraxinus ornus",
+    "Flowering ash",
+    "Manna ash tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "blue_ash",
+   "name": "Blue ash",
+   "aliases": [
+    "Fraxinus quadrangulata",
+    "Blue ash tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rowan",
+   "name": "Rowan",
+   "aliases": [
+    "Mountain ash",
+    "Sorbus aucuparia",
+    "Serbal",
+    "Sorbier",
+    "Eberesche",
+    "Rowan tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "whitebeam",
+   "name": "Whitebeam",
+   "aliases": [
+    "Sorbus aria",
+    "Whitebeam tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wild_service_tree",
+   "name": "Wild service tree",
+   "aliases": [
+    "Sorbus torminalis",
+    "Chequer tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "american_linden",
+   "name": "American linden",
+   "aliases": [
+    "Tilia americana",
+    "American basswood",
+    "American linden tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "small_leaved_lime",
+   "name": "Small-leaved lime",
+   "aliases": [
+    "Tilia cordata",
+    "Littleleaf linden",
+    "Small-leaved linden",
+    "Small-leaved lime tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "large_leaved_lime",
+   "name": "Large-leaved lime",
+   "aliases": [
+    "Tilia platyphyllos",
+    "Bigleaf linden",
+    "Large-leaved lime tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "common_lime",
+   "name": "Common lime",
+   "aliases": [
+    "Tilia × europaea",
+    "European linden",
+    "Common linden",
+    "Common lime tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "silver_linden",
+   "name": "Silver linden",
+   "aliases": [
+    "Tilia tomentosa",
+    "Silver lime",
+    "Silver linden tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "quaking_aspen",
+   "name": "Quaking aspen",
+   "aliases": [
+    "Populus tremuloides",
+    "Trembling aspen",
+    "Quakie",
+    "Quaking aspen tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "european_aspen",
+   "name": "European aspen",
+   "aliases": [
+    "Populus tremula",
+    "Common aspen",
+    "European aspen tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bigtooth_aspen",
+   "name": "Bigtooth aspen",
+   "aliases": [
+    "Populus grandidentata",
+    "Bigtooth aspen tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eastern_cottonwood",
+   "name": "Eastern cottonwood",
+   "aliases": [
+    "Populus deltoides",
+    "Eastern cottonwood tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fremont_cottonwood",
+   "name": "Fremont cottonwood",
+   "aliases": [
+    "Populus fremontii",
+    "Fremont cottonwood tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "black_cottonwood",
+   "name": "Black cottonwood",
+   "aliases": [
+    "Populus trichocarpa",
+    "Black cottonwood tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lombardy_poplar",
+   "name": "Lombardy poplar",
+   "aliases": [
+    "Populus nigra Italica",
+    "Lombardy poplar tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "black_poplar",
+   "name": "Black poplar",
+   "aliases": [
+    "Populus nigra",
+    "Black poplar tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "white_poplar",
+   "name": "White poplar",
+   "aliases": [
+    "Populus alba",
+    "Silver poplar",
+    "Abele",
+    "White poplar tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "balsam_poplar",
+   "name": "Balsam poplar",
+   "aliases": [
+    "Populus balsamifera",
+    "Balsam poplar tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "white_willow",
+   "name": "White willow",
+   "aliases": [
+    "Salix alba",
+    "White willow tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "crack_willow",
+   "name": "Crack willow",
+   "aliases": [
+    "Salix fragilis",
+    "Crack willow tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "black_willow",
+   "name": "Black willow",
+   "aliases": [
+    "Salix nigra",
+    "Black willow tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "goat_willow",
+   "name": "Goat willow",
+   "aliases": [
+    "Salix caprea",
+    "Sallow",
+    "Great sallow",
+    "Goat willow tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "plane_tree",
+   "name": "Plane tree",
+   "aliases": [
+    "Platanus",
+    "Plane",
+    "Platane",
+    "Plátano de sombra",
+    "Platano"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "london_plane",
+   "name": "London plane",
+   "aliases": [
+    "Platanus × acerifolia",
+    "Platanus × hispanica",
+    "London plane tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "oriental_plane",
+   "name": "Oriental plane",
+   "aliases": [
+    "Platanus orientalis",
+    "Chinar",
+    "Chinar tree",
+    "Oriental plane tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "american_sycamore",
+   "name": "American sycamore",
+   "aliases": [
+    "Platanus occidentalis",
+    "Buttonwood",
+    "American plane",
+    "American sycamore tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tulip_tree",
+   "name": "Tulip tree",
+   "aliases": [
+    "Liriodendron tulipifera",
+    "Tulip poplar",
+    "Yellow poplar"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sweetgum",
+   "name": "Sweetgum",
+   "aliases": [
+    "Liquidambar styraciflua",
+    "American sweetgum",
+    "Sweetgum tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "black_gum",
+   "name": "Black gum",
+   "aliases": [
+    "Nyssa sylvatica",
+    "Tupelo",
+    "Black tupelo",
+    "Sour gum",
+    "Black gum tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "water_tupelo",
+   "name": "Water tupelo",
+   "aliases": [
+    "Nyssa aquatica",
+    "Water tupelo tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sassafras",
+   "name": "Sassafras",
+   "aliases": [
+    "Sassafras albidum",
+    "Sassafras tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "southern_magnolia",
+   "name": "Southern magnolia",
+   "aliases": [
+    "Magnolia grandiflora",
+    "Bull bay",
+    "Southern magnolia tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cucumber_tree",
+   "name": "Cucumber tree",
+   "aliases": [
+    "Magnolia acuminata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sweetbay_magnolia",
+   "name": "Sweetbay magnolia",
+   "aliases": [
+    "Magnolia virginiana",
+    "Sweetbay",
+    "Sweetbay magnolia tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "flowering_dogwood",
+   "name": "Flowering dogwood",
+   "aliases": [
+    "Cornus florida",
+    "Flowering dogwood tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pacific_dogwood",
+   "name": "Pacific dogwood",
+   "aliases": [
+    "Cornus nuttallii",
+    "Pacific dogwood tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "redbud",
+   "name": "Redbud",
+   "aliases": [
+    "Eastern redbud",
+    "Cercis canadensis",
+    "Redbud tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "judas_tree",
+   "name": "Judas tree",
+   "aliases": [
+    "Cercis siliquastrum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "catalpa",
+   "name": "Catalpa",
+   "aliases": [
+    "Catalpa bignonioides",
+    "Southern catalpa",
+    "Indian bean tree",
+    "Catawba",
+    "Catalpa tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "black_locust",
+   "name": "Black locust",
+   "aliases": [
+    "Robinia pseudoacacia",
+    "False acacia",
+    "Robinia",
+    "Black locust tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "honey_locust",
+   "name": "Honey locust",
+   "aliases": [
+    "Gleditsia triacanthos",
+    "Honey locust tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "locust",
+   "name": "Locust",
+   "aliases": [
+    "Locust tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kentucky_coffeetree",
+   "name": "Kentucky coffeetree",
+   "aliases": [
+    "Gymnocladus dioicus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yellowwood",
+   "name": "Yellowwood",
+   "aliases": [
+    "Cladrastis kentukea",
+    "American yellowwood",
+    "Yellowwood tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hackberry",
+   "name": "Hackberry",
+   "aliases": [
+    "Celtis occidentalis",
+    "Nettle tree",
+    "Celtis",
+    "Hackberry tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "osage_orange",
+   "name": "Osage orange",
+   "aliases": [
+    "Maclura pomifera",
+    "Hedge apple",
+    "Bois d'arc",
+    "Osage orange tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "persimmon",
+   "name": "Persimmon",
+   "aliases": [
+    "Diospyros",
+    "Kaki",
+    "Caqui",
+    "Japanese persimmon",
+    "Diospyros kaki",
+    "Persimmon tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "american_persimmon",
+   "name": "American persimmon",
+   "aliases": [
+    "Diospyros virginiana",
+    "American persimmon tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pawpaw",
+   "name": "Pawpaw",
+   "aliases": [
+    "Asimina triloba",
+    "Pawpaw tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mulberry",
+   "name": "Mulberry",
+   "aliases": [
+    "Morus",
+    "Mora",
+    "Mûrier",
+    "Maulbeerbaum",
+    "Gelso",
+    "Mulberry tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "white_mulberry",
+   "name": "White mulberry",
+   "aliases": [
+    "Morus alba",
+    "White mulberry tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "black_mulberry",
+   "name": "Black mulberry",
+   "aliases": [
+    "Morus nigra",
+    "Black mulberry tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "red_mulberry",
+   "name": "Red mulberry",
+   "aliases": [
+    "Morus rubra",
+    "Red mulberry tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hawthorn",
+   "name": "Hawthorn",
+   "aliases": [
+    "Crataegus",
+    "Whitethorn",
+    "May tree",
+    "Majuelo",
+    "Aubépine",
+    "Weißdorn",
+    "Hawthorn tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "crabapple",
+   "name": "Crabapple",
+   "aliases": [
+    "Malus sylvestris",
+    "Wild apple",
+    "Crabapple tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sourwood",
+   "name": "Sourwood",
+   "aliases": [
+    "Oxydendrum arboreum",
+    "Sourwood tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "silverbell",
+   "name": "Silverbell",
+   "aliases": [
+    "Halesia",
+    "Silverbell tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fringe_tree",
+   "name": "Fringe tree",
+   "aliases": [
+    "Chionanthus virginicus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "franklin_tree",
+   "name": "Franklin tree",
+   "aliases": [
+    "Franklinia alatamaha",
+    "Franklinia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tree_of_heaven",
+   "name": "Tree of heaven",
+   "aliases": [
+    "Ailanthus altissima",
+    "Ailanthus",
+    "Stinking sumac"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "paulownia",
+   "name": "Paulownia",
+   "aliases": [
+    "Paulownia tomentosa",
+    "Princess tree",
+    "Empress tree",
+    "Foxglove tree",
+    "Kiri",
+    "Paulownia tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "katsura",
+   "name": "Katsura",
+   "aliases": [
+    "Cercidiphyllum japonicum",
+    "Katsura tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dove_tree",
+   "name": "Dove tree",
+   "aliases": [
+    "Davidia involucrata",
+    "Handkerchief tree",
+    "Ghost tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chinese_tallow",
+   "name": "Chinese tallow",
+   "aliases": [
+    "Triadica sebifera",
+    "Popcorn tree",
+    "Chinese tallow tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tung_tree",
+   "name": "Tung tree",
+   "aliases": [
+    "Vernicia fordii"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lacquer_tree",
+   "name": "Lacquer tree",
+   "aliases": [
+    "Toxicodendron vernicifluum",
+    "Varnish tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "camphor_tree",
+   "name": "Camphor tree",
+   "aliases": [
+    "Cinnamomum camphora",
+    "Camphor laurel"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "persian_silk_tree",
+   "name": "Persian silk tree",
+   "aliases": [
+    "Albizia julibrissin",
+    "Silk tree",
+    "Mimosa tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "golden_rain_tree",
+   "name": "Golden rain tree",
+   "aliases": [
+    "Koelreuteria paniculata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "laburnum",
+   "name": "Laburnum",
+   "aliases": [
+    "Golden chain tree",
+    "Golden chain",
+    "Laburnum tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "strawberry_tree",
+   "name": "Strawberry tree",
+   "aliases": [
+    "Arbutus unedo",
+    "Madroño"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pacific_madrone",
+   "name": "Pacific madrone",
+   "aliases": [
+    "Arbutus menziesii",
+    "Madrona",
+    "Madrone",
+    "Pacific madrone tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bay_laurel",
+   "name": "Bay laurel",
+   "aliases": [
+    "Laurus nobilis",
+    "Bay tree",
+    "Laurel",
+    "Laurel tree",
+    "Laurier",
+    "Bay laurel tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "california_bay_laurel",
+   "name": "California bay laurel",
+   "aliases": [
+    "Umbellularia californica",
+    "Oregon myrtle",
+    "California bay laurel tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "carob",
+   "name": "Carob",
+   "aliases": [
+    "Ceratonia siliqua",
+    "Algarrobo",
+    "Carob tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "almond_tree",
+   "name": "Almond tree",
+   "aliases": [
+    "Almond",
+    "Prunus dulcis",
+    "Almendro",
+    "Amandier"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "apricot_tree",
+   "name": "Apricot tree",
+   "aliases": [
+    "Apricot",
+    "Prunus armeniaca",
+    "Albaricoquero",
+    "Abricotier"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "japanese_apricot",
+   "name": "Japanese apricot",
+   "aliases": [
+    "Prunus mume",
+    "Ume",
+    "Mei",
+    "Chinese plum",
+    "Japanese apricot tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nectarine",
+   "name": "Nectarine",
+   "aliases": [
+    "Nectarine tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "quince",
+   "name": "Quince",
+   "aliases": [
+    "Cydonia oblonga",
+    "Membrillo",
+    "Cognassier",
+    "Quince tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "medlar",
+   "name": "Medlar",
+   "aliases": [
+    "Mespilus germanica",
+    "Níspero europeo",
+    "Medlar tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "loquat",
+   "name": "Loquat",
+   "aliases": [
+    "Eriobotrya japonica",
+    "Japanese medlar",
+    "Níspero",
+    "Loquat tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "callery_pear",
+   "name": "Callery pear",
+   "aliases": [
+    "Pyrus calleryana",
+    "Bradford pear",
+    "Callery pear tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "asian_pear",
+   "name": "Asian pear",
+   "aliases": [
+    "Pyrus pyrifolia",
+    "Nashi",
+    "Nashi pear",
+    "Asian pear tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "black_cherry",
+   "name": "Black cherry",
+   "aliases": [
+    "Prunus serotina",
+    "Wild black cherry",
+    "Rum cherry",
+    "Black cherry tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wild_cherry",
+   "name": "Wild cherry",
+   "aliases": [
+    "Prunus avium",
+    "Sweet cherry",
+    "Gean",
+    "Mazzard",
+    "Wild cherry tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sour_cherry",
+   "name": "Sour cherry",
+   "aliases": [
+    "Prunus cerasus",
+    "Tart cherry",
+    "Morello cherry",
+    "Sour cherry tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bird_cherry",
+   "name": "Bird cherry",
+   "aliases": [
+    "Prunus padus",
+    "Mayday tree",
+    "Bird cherry tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "japanese_cherry",
+   "name": "Japanese cherry",
+   "aliases": [
+    "Sakura",
+    "Cherry blossom",
+    "Cherry blossom tree",
+    "Prunus serrulata",
+    "Flowering cherry",
+    "Japanese cherry tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "yoshino_cherry",
+   "name": "Yoshino cherry",
+   "aliases": [
+    "Prunus × yedoensis",
+    "Somei-yoshino",
+    "Yoshino cherry tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jujube",
+   "name": "Jujube",
+   "aliases": [
+    "Ziziphus jujuba",
+    "Chinese date",
+    "Red date",
+    "Azufaifo",
+    "Jujube tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pistachio",
+   "name": "Pistachio",
+   "aliases": [
+    "Pistacia vera",
+    "Pistachio tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cashew",
+   "name": "Cashew",
+   "aliases": [
+    "Anacardium occidentale",
+    "Cashew tree",
+    "Caju"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "macadamia",
+   "name": "Macadamia",
+   "aliases": [
+    "Macadamia integrifolia",
+    "Queensland nut",
+    "Macadamia tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "brazil_nut",
+   "name": "Brazil nut",
+   "aliases": [
+    "Bertholletia excelsa",
+    "Castanha-do-pará",
+    "Brazil nut tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lime",
+   "name": "Lime",
+   "aliases": [
+    "Citrus aurantiifolia",
+    "Key lime",
+    "Lima",
+    "Limero",
+    "Lime tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "grapefruit",
+   "name": "Grapefruit",
+   "aliases": [
+    "Citrus paradisi",
+    "Grapefruit tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mandarin",
+   "name": "Mandarin",
+   "aliases": [
+    "Citrus reticulata",
+    "Tangerine",
+    "Mandarin orange",
+    "Mandarino",
+    "Mandarin tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pomelo",
+   "name": "Pomelo",
+   "aliases": [
+    "Citrus maxima",
+    "Shaddock",
+    "Pummelo",
+    "Pomelo tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kumquat",
+   "name": "Kumquat",
+   "aliases": [
+    "Fortunella",
+    "Cumquat",
+    "Kumquat tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "citron",
+   "name": "Citron",
+   "aliases": [
+    "Citrus medica",
+    "Cidra",
+    "Citron tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bergamot_orange",
+   "name": "Bergamot orange",
+   "aliases": [
+    "Citrus bergamia",
+    "Bergamot",
+    "Bergamot orange tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yuzu",
+   "name": "Yuzu",
+   "aliases": [
+    "Citrus junos",
+    "Yuzu tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bitter_orange",
+   "name": "Bitter orange",
+   "aliases": [
+    "Seville orange",
+    "Citrus aurantium",
+    "Naranjo amargo",
+    "Bitter orange tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "avocado",
+   "name": "Avocado",
+   "aliases": [
+    "Persea americana",
+    "Aguacate",
+    "Palta",
+    "Abacate",
+    "Avocatier",
+    "Avocado tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "papaya",
+   "name": "Papaya",
+   "aliases": [
+    "Carica papaya",
+    "Mamão",
+    "Lechosa",
+    "Papaya tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "guava",
+   "name": "Guava",
+   "aliases": [
+    "Psidium guajava",
+    "Guayaba",
+    "Goiaba",
+    "Amrood",
+    "Guava tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lychee",
+   "name": "Lychee",
+   "aliases": [
+    "Litchi chinensis",
+    "Litchi",
+    "Lichi",
+    "Lychee tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "longan",
+   "name": "Longan",
+   "aliases": [
+    "Dimocarpus longan",
+    "Longan tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rambutan",
+   "name": "Rambutan",
+   "aliases": [
+    "Nephelium lappaceum",
+    "Rambutan tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mangosteen",
+   "name": "Mangosteen",
+   "aliases": [
+    "Garcinia mangostana",
+    "Mangosteen tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "durian",
+   "name": "Durian",
+   "aliases": [
+    "Durio",
+    "Durio zibethinus",
+    "Durian tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jackfruit",
+   "name": "Jackfruit",
+   "aliases": [
+    "Artocarpus heterophyllus",
+    "Jack tree",
+    "Kathal",
+    "Jaca",
+    "Jackfruit tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "breadfruit",
+   "name": "Breadfruit",
+   "aliases": [
+    "Artocarpus altilis",
+    "Ulu",
+    "Breadfruit tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "starfruit",
+   "name": "Starfruit",
+   "aliases": [
+    "Averrhoa carambola",
+    "Carambola",
+    "Starfruit tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "custard_apple",
+   "name": "Custard apple",
+   "aliases": [
+    "Annona reticulata",
+    "Sugar apple",
+    "Sitaphal",
+    "Custard apple tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "soursop",
+   "name": "Soursop",
+   "aliases": [
+    "Annona muricata",
+    "Guanábana",
+    "Graviola",
+    "Soursop tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cherimoya",
+   "name": "Cherimoya",
+   "aliases": [
+    "Annona cherimola",
+    "Chirimoya",
+    "Cherimoya tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sapodilla",
+   "name": "Sapodilla",
+   "aliases": [
+    "Manilkara zapota",
+    "Chicle tree",
+    "Chikoo",
+    "Sapota",
+    "Sapodilla tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mamey_sapote",
+   "name": "Mamey sapote",
+   "aliases": [
+    "Pouteria sapota",
+    "Mamey",
+    "Mamey sapote tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jabuticaba",
+   "name": "Jabuticaba",
+   "aliases": [
+    "Plinia cauliflora",
+    "Brazilian grape tree",
+    "Jabuticaba tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ackee",
+   "name": "Ackee",
+   "aliases": [
+    "Blighia sapida",
+    "Akee",
+    "Ackee tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tamarind",
+   "name": "Tamarind",
+   "aliases": [
+    "Tamarindus indica",
+    "Tamarindo",
+    "Imli",
+    "Tamarind tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cacao",
+   "name": "Cacao",
+   "aliases": [
+    "Theobroma cacao",
+    "Cocoa tree",
+    "Cacao tree",
+    "Cocoa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nutmeg_tree",
+   "name": "Nutmeg tree",
+   "aliases": [
+    "Myristica fragrans",
+    "Nutmeg"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "clove_tree",
+   "name": "Clove tree",
+   "aliases": [
+    "Syzygium aromaticum",
+    "Clove"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cinnamon_tree",
+   "name": "Cinnamon tree",
+   "aliases": [
+    "Cinnamomum verum",
+    "Ceylon cinnamon",
+    "Cinnamon"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "allspice_tree",
+   "name": "Allspice tree",
+   "aliases": [
+    "Pimenta dioica",
+    "Pimento tree",
+    "Allspice"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kola_nut_tree",
+   "name": "Kola nut tree",
+   "aliases": [
+    "Cola acuminata",
+    "Cola nitida",
+    "Kola tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "moringa",
+   "name": "Moringa",
+   "aliases": [
+    "Moringa oleifera",
+    "Drumstick tree",
+    "Horseradish tree",
+    "Sahjan",
+    "Moringa tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "marula",
+   "name": "Marula",
+   "aliases": [
+    "Sclerocarya birrea",
+    "Marula tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shea_tree",
+   "name": "Shea tree",
+   "aliases": [
+    "Vitellaria paradoxa",
+    "Shea",
+    "Karité"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "argan",
+   "name": "Argan",
+   "aliases": [
+    "Argania spinosa",
+    "Argan tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jamun",
+   "name": "Jamun",
+   "aliases": [
+    "Syzygium cumini",
+    "Java plum",
+    "Black plum",
+    "Jambolan",
+    "Jamun tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "amla",
+   "name": "Amla",
+   "aliases": [
+    "Phyllanthus emblica",
+    "Indian gooseberry",
+    "Amalaki",
+    "Amla tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "money_tree",
+   "name": "Money tree",
+   "aliases": [
+    "Pachira aquatica",
+    "Malabar chestnut",
+    "Guiana chestnut",
+    "Pachira"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "date_palm",
+   "name": "Date palm",
+   "aliases": [
+    "Phoenix dactylifera",
+    "Date tree",
+    "Datilera",
+    "Palmier dattier",
+    "Khajoor",
+    "Date palm tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "oil_palm",
+   "name": "Oil palm",
+   "aliases": [
+    "Elaeis guineensis",
+    "African oil palm",
+    "Oil palm tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "royal_palm",
+   "name": "Royal palm",
+   "aliases": [
+    "Roystonea regia",
+    "Cuban royal palm",
+    "Roystonea",
+    "Royal palm tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "washingtonia",
+   "name": "Washingtonia",
+   "aliases": [
+    "California fan palm",
+    "Mexican fan palm",
+    "Washingtonia filifera",
+    "Washingtonia robusta",
+    "Fan palm",
+    "Washingtonia tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cabbage_palmetto",
+   "name": "Cabbage palmetto",
+   "aliases": [
+    "Sabal palmetto",
+    "Palmetto",
+    "Sabal palm",
+    "Cabbage palm",
+    "Cabbage palmetto tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "areca_palm",
+   "name": "Areca palm",
+   "aliases": [
+    "Areca catechu",
+    "Betel palm",
+    "Betel nut palm",
+    "Areca nut palm",
+    "Supari",
+    "Areca palm tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "acai_palm",
+   "name": "Açaí palm",
+   "aliases": [
+    "Euterpe oleracea",
+    "Açaí",
+    "Açaí palm tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "windmill_palm",
+   "name": "Windmill palm",
+   "aliases": [
+    "Trachycarpus fortunei",
+    "Chusan palm",
+    "Chinese windmill palm",
+    "Windmill palm tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "queen_palm",
+   "name": "Queen palm",
+   "aliases": [
+    "Syagrus romanzoffiana",
+    "Queen palm tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bismarck_palm",
+   "name": "Bismarck palm",
+   "aliases": [
+    "Bismarckia nobilis",
+    "Bismarck palm tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "talipot_palm",
+   "name": "Talipot palm",
+   "aliases": [
+    "Corypha umbraculifera",
+    "Talipot palm tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "coco_de_mer",
+   "name": "Coco de mer",
+   "aliases": [
+    "Lodoicea maldivica",
+    "Double coconut",
+    "Sea coconut",
+    "Coco de mer tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "doum_palm",
+   "name": "Doum palm",
+   "aliases": [
+    "Hyphaene thebaica",
+    "Gingerbread tree",
+    "Doum palm tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "raffia_palm",
+   "name": "Raffia palm",
+   "aliases": [
+    "Raphia",
+    "Raffia palm tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sugar_palm",
+   "name": "Sugar palm",
+   "aliases": [
+    "Arenga pinnata",
+    "Sugar palm tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "peach_palm",
+   "name": "Peach palm",
+   "aliases": [
+    "Bactris gasipaes",
+    "Pejibaye",
+    "Pupunha",
+    "Peach palm tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chilean_wine_palm",
+   "name": "Chilean wine palm",
+   "aliases": [
+    "Jubaea chilensis",
+    "Chilean wine palm tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "palmyra_palm",
+   "name": "Palmyra palm",
+   "aliases": [
+    "Borassus flabellifer",
+    "Toddy palm",
+    "Palmyra palm tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nikau",
+   "name": "Nikau",
+   "aliases": [
+    "Rhopalostylis sapida",
+    "Nikau palm",
+    "Nikau tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dragon_tree",
+   "name": "Dragon tree",
+   "aliases": [
+    "Dracaena draco",
+    "Canary Islands dragon tree",
+    "Drago"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dragon_s_blood_tree",
+   "name": "Dragon's blood tree",
+   "aliases": [
+    "Dracaena cinnabari",
+    "Socotra dragon tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cabbage_tree",
+   "name": "Cabbage tree",
+   "aliases": [
+    "Cordyline australis",
+    "Tī kōuka"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "quiver_tree",
+   "name": "Quiver tree",
+   "aliases": [
+    "Aloidendron dichotomum",
+    "Kokerboom",
+    "Aloe dichotoma"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kapok",
+   "name": "Kapok",
+   "aliases": [
+    "Ceiba pentandra",
+    "Ceiba",
+    "Kapok tree",
+    "Silk-cotton tree",
+    "Ceibo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "silk_floss_tree",
+   "name": "Silk floss tree",
+   "aliases": [
+    "Ceiba speciosa",
+    "Palo borracho"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "red_silk_cotton_tree",
+   "name": "Red silk-cotton tree",
+   "aliases": [
+    "Bombax ceiba",
+    "Semal",
+    "Simal",
+    "Cotton tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "balsa",
+   "name": "Balsa",
+   "aliases": [
+    "Ochroma pyramidale",
+    "Balsa tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rosewood",
+   "name": "Rosewood",
+   "aliases": [
+    "Dalbergia",
+    "Palisander",
+    "Palo de rosa",
+    "Rosewood tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "indian_rosewood",
+   "name": "Indian rosewood",
+   "aliases": [
+    "Dalbergia sissoo",
+    "Sheesham",
+    "Shisham",
+    "Sissoo",
+    "Indian rosewood tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ebony",
+   "name": "Ebony",
+   "aliases": [
+    "Diospyros ebenum",
+    "Ébano",
+    "Ebène",
+    "Ebony tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sandalwood",
+   "name": "Sandalwood",
+   "aliases": [
+    "Santalum album",
+    "Chandan",
+    "Indian sandalwood",
+    "Santalum",
+    "Sandalwood tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "brazilwood",
+   "name": "Brazilwood",
+   "aliases": [
+    "Paubrasilia echinata",
+    "Pau-brasil",
+    "Pernambuco",
+    "Brazilwood tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ipe",
+   "name": "Ipê",
+   "aliases": [
+    "Handroanthus",
+    "Lapacho",
+    "Tabebuia",
+    "Trumpet tree",
+    "Pau d'arco",
+    "Ipê tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "quebracho",
+   "name": "Quebracho",
+   "aliases": [
+    "Schinopsis",
+    "Quebracho colorado",
+    "Quebracho tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lignum_vitae",
+   "name": "Lignum vitae",
+   "aliases": [
+    "Guaiacum officinale",
+    "Guaiacum",
+    "Guayacán",
+    "Lignum vitae tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "guanacaste",
+   "name": "Guanacaste",
+   "aliases": [
+    "Enterolobium cyclocarpum",
+    "Elephant ear tree",
+    "Guanacaste tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cecropia",
+   "name": "Cecropia",
+   "aliases": [
+    "Yagrumo",
+    "Cecropia tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "strangler_fig",
+   "name": "Strangler fig",
+   "aliases": [
+    "Strangler fig tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sacred_fig",
+   "name": "Sacred fig",
+   "aliases": [
+    "Ficus religiosa",
+    "Bodhi tree",
+    "Bo tree",
+    "Peepal",
+    "Pipal",
+    "Pippala",
+    "Peepul",
+    "Ashvattha",
+    "Sacred fig tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sycamore_fig",
+   "name": "Sycamore fig",
+   "aliases": [
+    "Ficus sycomorus",
+    "Fig-mulberry",
+    "Sycamore fig tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "moreton_bay_fig",
+   "name": "Moreton Bay fig",
+   "aliases": [
+    "Ficus macrophylla",
+    "Australian banyan",
+    "Moreton Bay fig tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "weeping_fig",
+   "name": "Weeping fig",
+   "aliases": [
+    "Ficus benjamina",
+    "Benjamin fig",
+    "Ficus tree",
+    "Weeping fig tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rubber_fig",
+   "name": "Rubber fig",
+   "aliases": [
+    "Ficus elastica",
+    "Rubber plant",
+    "Indian rubber tree",
+    "Rubber fig tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fiddle_leaf_fig",
+   "name": "Fiddle-leaf fig",
+   "aliases": [
+    "Ficus lyrata",
+    "Fiddle-leaf fig tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "neem",
+   "name": "Neem",
+   "aliases": [
+    "Azadirachta indica",
+    "Nim",
+    "Nimba",
+    "Indian lilac",
+    "Margosa",
+    "Neem tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chinaberry",
+   "name": "Chinaberry",
+   "aliases": [
+    "Melia azedarach",
+    "Bead tree",
+    "Persian lilac",
+    "Pride of India",
+    "Chinaberry tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sal",
+   "name": "Sal",
+   "aliases": [
+    "Shorea robusta",
+    "Sal tree",
+    "Sakhua"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ashoka_tree",
+   "name": "Ashoka tree",
+   "aliases": [
+    "Saraca asoca",
+    "Ashoka",
+    "Asoka"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arjuna",
+   "name": "Arjuna",
+   "aliases": [
+    "Terminalia arjuna",
+    "Arjun tree",
+    "Arjuna tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kadamba",
+   "name": "Kadamba",
+   "aliases": [
+    "Neolamarckia cadamba",
+    "Kadam",
+    "Kadamba tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "golden_shower_tree",
+   "name": "Golden shower tree",
+   "aliases": [
+    "Cassia fistula",
+    "Indian laburnum",
+    "Amaltas"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "royal_poinciana",
+   "name": "Royal poinciana",
+   "aliases": [
+    "Delonix regia",
+    "Flamboyant",
+    "Flame tree",
+    "Gulmohar",
+    "Royal poinciana tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "flame_of_the_forest",
+   "name": "Flame of the forest",
+   "aliases": [
+    "Butea monosperma",
+    "Palash",
+    "Dhak",
+    "Flame of the forest tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mahua",
+   "name": "Mahua",
+   "aliases": [
+    "Madhuca longifolia",
+    "Mahwa",
+    "Mahua tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "khejri",
+   "name": "Khejri",
+   "aliases": [
+    "Prosopis cineraria",
+    "Ghaf",
+    "Jand",
+    "Khejri tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "babul",
+   "name": "Babul",
+   "aliases": [
+    "Vachellia nilotica",
+    "Gum arabic tree",
+    "Acacia nilotica",
+    "Babool",
+    "Babul tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rain_tree",
+   "name": "Rain tree",
+   "aliases": [
+    "Samanea saman",
+    "Monkeypod",
+    "Saman"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "indian_almond",
+   "name": "Indian almond",
+   "aliases": [
+    "Terminalia catappa",
+    "Tropical almond",
+    "Sea almond",
+    "Indian almond tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "champak",
+   "name": "Champak",
+   "aliases": [
+    "Magnolia champaca",
+    "Champa",
+    "Michelia champaca",
+    "Champak tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "agarwood",
+   "name": "Agarwood",
+   "aliases": [
+    "Aquilaria",
+    "Oud tree",
+    "Eaglewood",
+    "Agarwood tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "meranti",
+   "name": "Meranti",
+   "aliases": [
+    "Shorea",
+    "Lauan",
+    "Meranti tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "narra",
+   "name": "Narra",
+   "aliases": [
+    "Pterocarpus indicus",
+    "Amboyna",
+    "Burmese rosewood",
+    "Narra tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "molave",
+   "name": "Molave",
+   "aliases": [
+    "Vitex parviflora",
+    "Molave tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tualang",
+   "name": "Tualang",
+   "aliases": [
+    "Koompassia excelsa",
+    "Tualang tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "african_mahogany",
+   "name": "African mahogany",
+   "aliases": [
+    "Khaya",
+    "Khaya senegalensis",
+    "African mahogany tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sapele",
+   "name": "Sapele",
+   "aliases": [
+    "Entandrophragma cylindricum",
+    "Sapele tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "iroko",
+   "name": "Iroko",
+   "aliases": [
+    "Milicia excelsa",
+    "African teak",
+    "Iroko tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wenge",
+   "name": "Wenge",
+   "aliases": [
+    "Millettia laurentii",
+    "Wenge tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "okoume",
+   "name": "Okoume",
+   "aliases": [
+    "Aucoumea klaineana",
+    "Gaboon",
+    "Okoume tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "obeche",
+   "name": "Obeche",
+   "aliases": [
+    "Triplochiton scleroxylon",
+    "Ayous",
+    "Samba wood",
+    "Obeche tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bubinga",
+   "name": "Bubinga",
+   "aliases": [
+    "Guibourtia",
+    "Bubinga tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "african_blackwood",
+   "name": "African blackwood",
+   "aliases": [
+    "Dalbergia melanoxylon",
+    "Mpingo",
+    "African blackwood tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mopane",
+   "name": "Mopane",
+   "aliases": [
+    "Colophospermum mopane",
+    "Mopani",
+    "Mopane tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sausage_tree",
+   "name": "Sausage tree",
+   "aliases": [
+    "Kigelia africana",
+    "Kigelia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jackalberry",
+   "name": "Jackalberry",
+   "aliases": [
+    "Diospyros mespiliformis",
+    "African ebony",
+    "Jackalberry tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "leadwood",
+   "name": "Leadwood",
+   "aliases": [
+    "Combretum imberbe",
+    "Leadwood tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "stinkwood",
+   "name": "Stinkwood",
+   "aliases": [
+    "Ocotea bullata",
+    "Stinkwood tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "outeniqua_yellowwood",
+   "name": "Outeniqua yellowwood",
+   "aliases": [
+    "Afrocarpus falcatus",
+    "Real yellowwood",
+    "Podocarpus latifolius",
+    "Outeniqua yellowwood tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "umbrella_thorn_acacia",
+   "name": "Umbrella thorn acacia",
+   "aliases": [
+    "Vachellia tortilis",
+    "Umbrella thorn",
+    "Umbrella acacia",
+    "Acacia tortilis",
+    "Umbrella thorn acacia tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fever_tree",
+   "name": "Fever tree",
+   "aliases": [
+    "Vachellia xanthophloea",
+    "Fever-tree acacia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "camel_thorn",
+   "name": "Camel thorn",
+   "aliases": [
+    "Vachellia erioloba",
+    "Giraffe thorn",
+    "Acacia erioloba",
+    "Camel thorn tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "frankincense_tree",
+   "name": "Frankincense tree",
+   "aliases": [
+    "Boswellia sacra",
+    "Boswellia",
+    "Olibanum tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "palo_verde",
+   "name": "Palo verde",
+   "aliases": [
+    "Parkinsonia",
+    "Palo verde tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mesquite",
+   "name": "Mesquite",
+   "aliases": [
+    "Prosopis",
+    "Honey mesquite",
+    "Prosopis glandulosa",
+    "Mezquite",
+    "Mesquite tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "umbrella_tree",
+   "name": "Umbrella tree",
+   "aliases": [
+    "Schefflera actinophylla",
+    "Octopus tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "blue_gum",
+   "name": "Blue gum",
+   "aliases": [
+    "Tasmanian blue gum",
+    "Eucalyptus globulus",
+    "Southern blue gum",
+    "Blue gum tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "river_red_gum",
+   "name": "River red gum",
+   "aliases": [
+    "Eucalyptus camaldulensis",
+    "Red gum",
+    "River red gum tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rainbow_eucalyptus",
+   "name": "Rainbow eucalyptus",
+   "aliases": [
+    "Eucalyptus deglupta",
+    "Rainbow gum",
+    "Mindanao gum",
+    "Rainbow eucalyptus tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ghost_gum",
+   "name": "Ghost gum",
+   "aliases": [
+    "Corymbia aparrerinja",
+    "Corymbia papuana",
+    "Ghost gum tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "snow_gum",
+   "name": "Snow gum",
+   "aliases": [
+    "Eucalyptus pauciflora",
+    "Snow gum tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lemon_scented_gum",
+   "name": "Lemon-scented gum",
+   "aliases": [
+    "Corymbia citriodora",
+    "Lemon gum",
+    "Lemon-scented gum tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spotted_gum",
+   "name": "Spotted gum",
+   "aliases": [
+    "Corymbia maculata",
+    "Spotted gum tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jarrah",
+   "name": "Jarrah",
+   "aliases": [
+    "Eucalyptus marginata",
+    "Jarrah tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "karri",
+   "name": "Karri",
+   "aliases": [
+    "Eucalyptus diversicolor",
+    "Karri tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "coolabah",
+   "name": "Coolabah",
+   "aliases": [
+    "Coolibah",
+    "Eucalyptus coolabah",
+    "Coolabah tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "stringybark",
+   "name": "Stringybark",
+   "aliases": [
+    "Stringybark tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ironbark",
+   "name": "Ironbark",
+   "aliases": [
+    "Ironbark tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bloodwood",
+   "name": "Bloodwood",
+   "aliases": [
+    "Bloodwood tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "blackbutt",
+   "name": "Blackbutt",
+   "aliases": [
+    "Eucalyptus pilularis",
+    "Blackbutt tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tallowwood",
+   "name": "Tallowwood",
+   "aliases": [
+    "Eucalyptus microcorys",
+    "Tallowwood tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "golden_wattle",
+   "name": "Golden wattle",
+   "aliases": [
+    "Acacia pycnantha",
+    "Golden wattle tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "silver_wattle",
+   "name": "Silver wattle",
+   "aliases": [
+    "Acacia dealbata",
+    "Silver wattle tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "blackwood",
+   "name": "Blackwood",
+   "aliases": [
+    "Acacia melanoxylon",
+    "Australian blackwood",
+    "Blackwood tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mulga",
+   "name": "Mulga",
+   "aliases": [
+    "Acacia aneura",
+    "Mulga tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "brigalow",
+   "name": "Brigalow",
+   "aliases": [
+    "Acacia harpophylla",
+    "Brigalow tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "koa",
+   "name": "Koa",
+   "aliases": [
+    "Acacia koa",
+    "Koa tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bottle_tree",
+   "name": "Bottle tree",
+   "aliases": [
+    "Brachychiton rupestris",
+    "Queensland bottle tree",
+    "Brachychiton"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "illawarra_flame_tree",
+   "name": "Illawarra flame tree",
+   "aliases": [
+    "Brachychiton acerifolius"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kurrajong",
+   "name": "Kurrajong",
+   "aliases": [
+    "Brachychiton populneus",
+    "Kurrajong tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "boab",
+   "name": "Boab",
+   "aliases": [
+    "Adansonia gregorii",
+    "Australian baobab",
+    "Boab tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "paperbark",
+   "name": "Paperbark",
+   "aliases": [
+    "Melaleuca quinquenervia",
+    "Melaleuca",
+    "Broad-leaved paperbark",
+    "Paperbark tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "silky_oak",
+   "name": "Silky oak",
+   "aliases": [
+    "Grevillea robusta",
+    "Southern silky oak",
+    "Silky oak tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "she_oak",
+   "name": "She-oak",
+   "aliases": [
+    "Casuarina",
+    "Australian pine",
+    "She-oak tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "australian_red_cedar",
+   "name": "Australian red cedar",
+   "aliases": [
+    "Toona ciliata",
+    "Australian red cedar tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "quandong",
+   "name": "Quandong",
+   "aliases": [
+    "Santalum acuminatum",
+    "Desert quandong",
+    "Quandong tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lilly_pilly",
+   "name": "Lilly pilly",
+   "aliases": [
+    "Syzygium smithii",
+    "Lillipilli",
+    "Lilly pilly tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pohutukawa",
+   "name": "Pōhutukawa",
+   "aliases": [
+    "Metrosideros excelsa",
+    "New Zealand Christmas tree",
+    "Pōhutukawa tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "northern_rata",
+   "name": "Northern rātā",
+   "aliases": [
+    "Rata",
+    "Metrosideros robusta",
+    "Northern rātā tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kowhai",
+   "name": "Kōwhai",
+   "aliases": [
+    "Sophora",
+    "Kōwhai tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "puriri",
+   "name": "Puriri",
+   "aliases": [
+    "Vitex lucens",
+    "Puriri tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tawa",
+   "name": "Tawa",
+   "aliases": [
+    "Beilschmiedia tawa",
+    "Tawa tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "karaka",
+   "name": "Karaka",
+   "aliases": [
+    "Corynocarpus laevigatus",
+    "Karaka tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rewarewa",
+   "name": "Rewarewa",
+   "aliases": [
+    "Knightia excelsa",
+    "Rewarewa tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kanuka",
+   "name": "Kānuka",
+   "aliases": [
+    "Kunzea ericoides",
+    "Kānuka tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mangrove",
+   "name": "Mangrove",
+   "aliases": [
+    "Mangle",
+    "Mangrove tree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "red_mangrove",
+   "name": "Red mangrove",
+   "aliases": [
+    "Rhizophora mangle",
+    "Rhizophora",
+    "Red mangrove tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "japanese_pagoda_tree",
+   "name": "Japanese pagoda tree",
+   "aliases": [
+    "Styphnolobium japonicum",
+    "Sophora japonica",
+    "Pagoda tree",
+    "Chinese scholar tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "coral_tree",
+   "name": "Coral tree",
+   "aliases": [
+    "Erythrina",
+    "Erythrina variegata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "peruvian_pepper_tree",
+   "name": "Peruvian pepper tree",
+   "aliases": [
+    "Schinus molle",
+    "Pepper tree",
+    "California pepper tree",
+    "Pirul"
+   ],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Bamboo",
+   "note": "a grass, not a tree"
+  },
+  {
+   "name": "Banana",
+   "note": "a giant herb, not a tree"
+  },
+  {
+   "name": "Banana tree",
+   "note": "a giant herb, not a tree"
+  },
+  {
+   "name": "Rose",
+   "note": "shrub"
+  },
+  {
+   "name": "Rosebush",
+   "note": "shrub"
+  },
+  {
+   "name": "Hydrangea",
+   "note": "shrub"
+  },
+  {
+   "name": "Azalea",
+   "note": "shrub"
+  },
+  {
+   "name": "Rhododendron",
+   "note": "shrub"
+  },
+  {
+   "name": "Gardenia",
+   "note": "shrub"
+  },
+  {
+   "name": "Forsythia",
+   "note": "shrub"
+  },
+  {
+   "name": "Lavender",
+   "note": "shrub"
+  },
+  {
+   "name": "Rosemary",
+   "note": "shrub/herb"
+  },
+  {
+   "name": "Boxwood",
+   "note": "usually a shrub"
+  },
+  {
+   "name": "Box",
+   "note": "usually a shrub"
+  },
+  {
+   "name": "Heather",
+   "note": "shrub"
+  },
+  {
+   "name": "Gorse",
+   "note": "shrub"
+  },
+  {
+   "name": "Bougainvillea",
+   "note": "vine/shrub"
+  },
+  {
+   "name": "Poinsettia",
+   "note": "shrub"
+  },
+  {
+   "name": "Saw palmetto",
+   "note": "shrub palm"
+  },
+  {
+   "name": "Creosote bush",
+   "note": "shrub"
+  },
+  {
+   "name": "Sagebrush",
+   "note": "shrub"
+  },
+  {
+   "name": "Manzanita",
+   "note": "shrub"
+  },
+  {
+   "name": "Ocotillo",
+   "note": "shrub"
+  },
+  {
+   "name": "Blueberry",
+   "note": "shrub"
+  },
+  {
+   "name": "Raspberry",
+   "note": "shrub"
+  },
+  {
+   "name": "Blackberry",
+   "note": "bramble"
+  },
+  {
+   "name": "Gooseberry",
+   "note": "shrub"
+  },
+  {
+   "name": "Currant",
+   "note": "shrub"
+  },
+  {
+   "name": "Grape",
+   "note": "vine"
+  },
+  {
+   "name": "Grapevine",
+   "note": "vine"
+  },
+  {
+   "name": "Ivy",
+   "note": "vine"
+  },
+  {
+   "name": "Wisteria",
+   "note": "vine"
+  },
+  {
+   "name": "Kudzu",
+   "note": "vine"
+  },
+  {
+   "name": "Jade plant",
+   "note": "succulent"
+  },
+  {
+   "name": "Cactus",
+   "note": "cactus, not a tree"
+  },
+  {
+   "name": "Cholla",
+   "note": "cactus"
+  },
+  {
+   "name": "Prickly pear",
+   "note": "cactus"
+  },
+  {
+   "name": "Aloe vera",
+   "note": "succulent"
+  },
+  {
+   "name": "Fern",
+   "note": "fern"
+  },
+  {
+   "name": "Moss",
+   "note": "not a tree"
+  },
+  {
+   "name": "Tumbleweed",
+   "note": "not a tree"
+  },
+  {
+   "name": "Pineapple",
+   "note": "herb"
+  },
+  {
+   "name": "Strawberry",
+   "note": "herb (try Strawberry tree)"
+  },
+  {
+   "name": "Sunflower",
+   "note": "herb"
+  },
+  {
+   "name": "Tulip",
+   "note": "flower (try Tulip tree)"
+  },
+  {
+   "name": "Lily",
+   "note": "flower"
+  },
+  {
+   "name": "Orchid",
+   "note": "flower"
+  },
+  {
+   "name": "Daisy",
+   "note": "flower"
+  },
+  {
+   "name": "Papyrus",
+   "note": "sedge"
+  },
+  {
+   "name": "Sugarcane",
+   "note": "grass"
+  },
+  {
+   "name": "Corn",
+   "note": "grass"
+  },
+  {
+   "name": "Wheat",
+   "note": "grass"
+  },
+  {
+   "name": "Bonsai",
+   "note": "cultivation technique"
+  },
+  {
+   "name": "Shrub",
+   "note": "not a tree"
+  },
+  {
+   "name": "Bush",
+   "note": "not a tree"
+  },
+  {
+   "name": "Hedge",
+   "note": "not a tree"
+  },
+  {
+   "name": "Sapling",
+   "note": "young tree, not a kind"
+  },
+  {
+   "name": "Evergreen",
+   "note": "category, not a kind"
+  },
+  {
+   "name": "Deciduous",
+   "note": "category, not a kind"
+  },
+  {
+   "name": "Hardwood",
+   "note": "category, not a kind"
+  },
+  {
+   "name": "Softwood",
+   "note": "category, not a kind"
+  },
+  {
+   "name": "Broadleaf",
+   "note": "category, not a kind"
+  },
+  {
+   "name": "Family tree",
+   "note": "not a plant"
+  },
+  {
+   "name": "Shoe tree",
+   "note": "not a plant"
+  },
+  {
+   "name": "Phone tree",
+   "note": "not a plant"
+  },
+  {
+   "name": "Decision tree",
+   "note": "not a plant"
+  },
+  {
+   "name": "Tree of life",
+   "note": "concept, not a species"
+  },
+  {
+   "name": "Treehouse",
+   "note": "not a tree"
+  },
+  {
+   "name": "Groot",
+   "note": "fictional"
+  },
+  {
+   "name": "Whomping Willow",
+   "note": "fictional"
+  },
+  {
+   "name": "White Tree of Gondor",
+   "note": "fictional"
+  },
+  {
+   "name": "Truffula",
+   "note": "fictional"
+  },
+  {
+   "name": "Ent",
+   "note": "fictional"
+  },
+  {
+   "name": "Pando",
+   "note": "a single aspen clone, not a kind"
+  },
+  {
+   "name": "General Sherman",
+   "note": "a single tree, not a kind"
+  },
+  {
+   "name": "Hyperion",
+   "note": "a single tree, not a kind"
+  },
+  {
+   "name": "Methuselah",
+   "note": "a single tree, not a kind"
+  },
+  {
+   "name": "Major Oak",
+   "note": "a single tree, not a kind"
+  },
+  {
+   "name": "Oat",
+   "note": "grain, not oak"
+  },
+  {
+   "name": "Peanut",
+   "note": "legume herb"
+  },
+  {
+   "name": "Coffee bean",
+   "note": "seed"
+  },
+  {
+   "name": "Pepper",
+   "note": "plant/spice"
+  },
+  {
+   "name": "Vanilla",
+   "note": "orchid vine"
+  },
+  {
+   "name": "Black pepper",
+   "note": "vine"
+  },
+  {
+   "name": "Cotton",
+   "note": "shrub"
+  },
+  {
+   "name": "Hemp",
+   "note": "herb"
+  },
+  {
+   "name": "Tobacco",
+   "note": "herb"
+  },
+  {
+   "name": "Ginger",
+   "note": "herb"
+  },
+  {
+   "name": "Turmeric",
+   "note": "herb"
+  },
+  {
+   "name": "Basil",
+   "note": "herb"
+  },
+  {
+   "name": "Mint",
+   "note": "herb"
+  },
+  {
+   "name": "Holly bush",
+   "note": "shrub form"
+  },
+  {
+   "name": "Lilac bush",
+   "note": "shrub form"
+  },
+  {
+   "name": "Butterfly bush",
+   "note": "shrub"
+  },
+  {
+   "name": "Burning bush",
+   "note": "shrub"
+  },
+  {
+   "name": "Rose of Sharon",
+   "note": "shrub"
+  },
+  {
+   "name": "Privet hedge",
+   "note": "hedge"
+  },
+  {
+   "name": "Pinecone",
+   "note": "cone, not a tree"
+  },
+  {
+   "name": "Acorn",
+   "note": "seed"
+  },
+  {
+   "name": "Conker",
+   "note": "seed"
+  },
+  {
+   "name": "Mangrove swamp",
+   "note": "ecosystem"
+  },
+  {
+   "name": "Rainforest",
+   "note": "ecosystem"
+  },
+  {
+   "name": "Forest",
+   "note": "not a kind of tree"
+  }
+ ],
+ "unsure": [
+  "Christmas tree",
+  "Conifer",
+  "Fruit tree",
+  "Hazel",
+  "Elder",
+  "Blackthorn",
+  "Lilac",
+  "Hibiscus",
+  "Pomegranate",
+  "Coffee",
+  "Tea",
+  "Saguaro",
+  "Tree fern",
+  "Frangipani",
+  "Camellia",
+  "Manuka",
+  "Serviceberry",
+  "Myrtle",
+  "Crape myrtle",
+  "Witch hazel",
+  "Traveller's tree",
+  "Sago palm",
+  "Ombu",
+  "Tea tree",
+  "Sumac"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_tree_genera"
+ ]
+}

@@ -1,0 +1,353 @@
+{
+ "prompts": [
+  {
+   "id": "elements_20261122",
+   "prompt": "An element on the periodic table",
+   "rules": "Named elements.",
+   "pool": {
+    "entries": [
+     {
+      "id": "oxygen",
+      "name": "Oxygen",
+      "aliases": [],
+      "fam": 5
+     },
+     {
+      "id": "gold",
+      "name": "Gold",
+      "aliases": [],
+      "fam": 5
+     },
+     {
+      "id": "iron",
+      "name": "Iron",
+      "aliases": [],
+      "fam": 4
+     },
+     {
+      "id": "neon",
+      "name": "Neon",
+      "aliases": [],
+      "fam": 3
+     },
+     {
+      "id": "hafnium",
+      "name": "Hafnium",
+      "aliases": [],
+      "fam": 1
+     },
+     {
+      "id": "ytterbium",
+      "name": "Ytterbium",
+      "aliases": [],
+      "fam": 1
+     },
+     {
+      "id": "bismuth",
+      "name": "Bismuth",
+      "aliases": [],
+      "fam": 2
+     }
+    ],
+    "rejects": []
+   }
+  },
+  {
+   "id": "strings_20261122",
+   "prompt": "A musical instrument with strings",
+   "rules": "Any culture.",
+   "pool": {
+    "entries": [
+     {
+      "id": "guitar",
+      "name": "Guitar",
+      "aliases": [],
+      "fam": 5
+     },
+     {
+      "id": "violin",
+      "name": "Violin",
+      "aliases": [],
+      "fam": 5
+     },
+     {
+      "id": "harp",
+      "name": "Harp",
+      "aliases": [],
+      "fam": 4
+     },
+     {
+      "id": "koto",
+      "name": "Koto",
+      "aliases": [],
+      "fam": 1
+     },
+     {
+      "id": "oud",
+      "name": "Oud",
+      "aliases": [],
+      "fam": 1
+     },
+     {
+      "id": "erhu",
+      "name": "Erhu",
+      "aliases": [],
+      "fam": 2
+     }
+    ],
+    "rejects": []
+   }
+  },
+  {
+   "id": "capitals_20261122",
+   "prompt": "A capital city in Africa",
+   "rules": "Current capitals.",
+   "pool": {
+    "entries": [
+     {
+      "id": "cairo",
+      "name": "Cairo",
+      "aliases": [],
+      "fam": 5
+     },
+     {
+      "id": "nairobi",
+      "name": "Nairobi",
+      "aliases": [],
+      "fam": 4
+     },
+     {
+      "id": "gitega",
+      "name": "Gitega",
+      "aliases": [],
+      "fam": 1
+     },
+     {
+      "id": "moroni",
+      "name": "Moroni",
+      "aliases": [],
+      "fam": 1
+     },
+     {
+      "id": "praia",
+      "name": "Praia",
+      "aliases": [],
+      "fam": 2
+     }
+    ],
+    "rejects": []
+   }
+  },
+  {
+   "id": "sports_20261122",
+   "prompt": "A sport played with a ball",
+   "rules": "Ball is central.",
+   "pool": {
+    "entries": [
+     {
+      "id": "soccer",
+      "name": "Soccer",
+      "aliases": [
+       "Football"
+      ],
+      "fam": 5
+     },
+     {
+      "id": "tennis",
+      "name": "Tennis",
+      "aliases": [],
+      "fam": 5
+     },
+     {
+      "id": "korfball",
+      "name": "Korfball",
+      "aliases": [],
+      "fam": 1
+     },
+     {
+      "id": "hurling",
+      "name": "Hurling",
+      "aliases": [],
+      "fam": 2
+     },
+     {
+      "id": "teqball",
+      "name": "Teqball",
+      "aliases": [],
+      "fam": 1
+     }
+    ],
+    "rejects": []
+   }
+  },
+  {
+   "id": "wheels_20261122",
+   "prompt": "Something with wheels",
+   "rules": "Rolls on wheels.",
+   "pool": {
+    "entries": [
+     {
+      "id": "car",
+      "name": "Car",
+      "aliases": [],
+      "fam": 5
+     },
+     {
+      "id": "bicycle",
+      "name": "Bicycle",
+      "aliases": [
+       "bike"
+      ],
+      "fam": 5
+     },
+     {
+      "id": "gurney",
+      "name": "Gurney",
+      "aliases": [],
+      "fam": 1
+     },
+     {
+      "id": "pizza_cutter",
+      "name": "Pizza cutter",
+      "aliases": [],
+      "fam": 2
+     },
+     {
+      "id": "rickshaw",
+      "name": "Rickshaw",
+      "aliases": [],
+      "fam": 2
+     }
+    ],
+    "rejects": []
+   }
+  },
+  {
+   "id": "birds_20261122",
+   "prompt": "A bird that can't fly",
+   "rules": "Extinct birds count.",
+   "pool": {
+    "entries": [
+     {
+      "id": "penguin",
+      "name": "Penguin",
+      "aliases": [
+       "penguins"
+      ],
+      "fam": 5
+     },
+     {
+      "id": "ostrich",
+      "name": "Ostrich",
+      "aliases": [],
+      "fam": 5
+     },
+     {
+      "id": "emu",
+      "name": "Emu",
+      "aliases": [],
+      "fam": 4
+     },
+     {
+      "id": "kiwi",
+      "name": "Kiwi",
+      "aliases": [],
+      "fam": 4
+     },
+     {
+      "id": "dodo",
+      "name": "Dodo",
+      "aliases": [],
+      "fam": 3
+     },
+     {
+      "id": "cassowary",
+      "name": "Cassowary",
+      "aliases": [],
+      "fam": 3
+     },
+     {
+      "id": "kakapo",
+      "name": "Kakapo",
+      "aliases": [
+       "kakapo"
+      ],
+      "fam": 1
+     },
+     {
+      "id": "great_auk",
+      "name": "Great auk",
+      "aliases": [],
+      "fam": 2
+     },
+     {
+      "id": "elephant_bird",
+      "name": "Elephant bird",
+      "aliases": [],
+      "fam": 1
+     }
+    ],
+    "rejects": [
+     {
+      "name": "Chicken",
+      "note": "can fly short distances"
+     }
+    ]
+   }
+  },
+  {
+   "id": "landlocked_20261122",
+   "prompt": "A landlocked country",
+   "rules": "Sovereign states.",
+   "pool": {
+    "entries": [
+     {
+      "id": "switzerland",
+      "name": "Switzerland",
+      "aliases": [],
+      "fam": 5
+     },
+     {
+      "id": "austria",
+      "name": "Austria",
+      "aliases": [],
+      "fam": 4
+     },
+     {
+      "id": "nepal",
+      "name": "Nepal",
+      "aliases": [],
+      "fam": 4
+     },
+     {
+      "id": "bolivia",
+      "name": "Bolivia",
+      "aliases": [],
+      "fam": 3
+     },
+     {
+      "id": "lesotho",
+      "name": "Lesotho",
+      "aliases": [],
+      "fam": 2
+     },
+     {
+      "id": "eswatini",
+      "name": "Eswatini",
+      "aliases": [
+       "Swaziland"
+      ],
+      "fam": 1
+     },
+     {
+      "id": "andorra",
+      "name": "Andorra",
+      "aliases": [],
+      "fam": 2
+     }
+    ],
+    "rejects": []
+   }
+  }
+ ]
+}

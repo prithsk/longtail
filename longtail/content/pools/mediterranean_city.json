@@ -1,0 +1,3623 @@
+{
+ "promptId": "mediterranean_city",
+ "entries": [
+  {
+   "id": "barcelona",
+   "name": "Barcelona",
+   "aliases": [
+    "BCN"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "valencia",
+   "name": "Valencia",
+   "aliases": [
+    "València"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "malaga",
+   "name": "Málaga",
+   "aliases": [
+    "Malaga"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "alicante",
+   "name": "Alicante",
+   "aliases": [
+    "Alacant"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "palma_de_mallorca",
+   "name": "Palma de Mallorca",
+   "aliases": [
+    "Palma",
+    "Ciutat de Mallorca"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "marbella",
+   "name": "Marbella",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "benidorm",
+   "name": "Benidorm",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "ibiza",
+   "name": "Ibiza",
+   "aliases": [
+    "Eivissa",
+    "Ibiza Town",
+    "Ibiza City"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "almeria",
+   "name": "Almería",
+   "aliases": [
+    "Almeria"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cartagena",
+   "name": "Cartagena",
+   "aliases": [
+    "Cartagena Spain"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tarragona",
+   "name": "Tarragona",
+   "aliases": [
+    "Tarraco"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "torremolinos",
+   "name": "Torremolinos",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "algeciras",
+   "name": "Algeciras",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "castellon_de_la_plana",
+   "name": "Castellón de la Plana",
+   "aliases": [
+    "Castellón",
+    "Castellon",
+    "Castelló",
+    "Castelló de la Plana"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "estepona",
+   "name": "Estepona",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "fuengirola",
+   "name": "Fuengirola",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "benalmadena",
+   "name": "Benalmádena",
+   "aliases": [
+    "Benalmadena"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nerja",
+   "name": "Nerja",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "motril",
+   "name": "Motril",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "almunecar",
+   "name": "Almuñécar",
+   "aliases": [
+    "Almunecar"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "torrevieja",
+   "name": "Torrevieja",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gandia",
+   "name": "Gandia",
+   "aliases": [
+    "Gandía"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sitges",
+   "name": "Sitges",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "lloret_de_mar",
+   "name": "Lloret de Mar",
+   "aliases": [
+    "Lloret"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "salou",
+   "name": "Salou",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "badalona",
+   "name": "Badalona",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mataro",
+   "name": "Mataró",
+   "aliases": [
+    "Mataro"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "blanes",
+   "name": "Blanes",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "castelldefels",
+   "name": "Castelldefels",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "vilanova_i_la_geltru",
+   "name": "Vilanova i la Geltrú",
+   "aliases": [
+    "Vilanova"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "calella",
+   "name": "Calella",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tossa_de_mar",
+   "name": "Tossa de Mar",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sant_feliu_de_guixols",
+   "name": "Sant Feliu de Guíxols",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "palamos",
+   "name": "Palamós",
+   "aliases": [
+    "Palamos"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "roses",
+   "name": "Roses",
+   "aliases": [
+    "Rosas"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cadaques",
+   "name": "Cadaqués",
+   "aliases": [
+    "Cadaques"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "peniscola",
+   "name": "Peñíscola",
+   "aliases": [
+    "Peniscola",
+    "Peníscola"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "benicassim",
+   "name": "Benicàssim",
+   "aliases": [
+    "Benicasim",
+    "Benicassim"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vinaros",
+   "name": "Vinaròs",
+   "aliases": [
+    "Vinaros"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cullera",
+   "name": "Cullera",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "denia",
+   "name": "Dénia",
+   "aliases": [
+    "Denia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "javea",
+   "name": "Jávea",
+   "aliases": [
+    "Xàbia",
+    "Javea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "calp",
+   "name": "Calp",
+   "aliases": [
+    "Calpe"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "altea",
+   "name": "Altea",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "santa_pola",
+   "name": "Santa Pola",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "aguilas",
+   "name": "Águilas",
+   "aliases": [
+    "Aguilas"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "roquetas_de_mar",
+   "name": "Roquetas de Mar",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "adra",
+   "name": "Adra",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "la_linea_de_la_concepcion",
+   "name": "La Línea de la Concepción",
+   "aliases": [
+    "La Linea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mahon",
+   "name": "Mahón",
+   "aliases": [
+    "Maó",
+    "Mao",
+    "Mahon",
+    "Port Mahon"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ciutadella_de_menorca",
+   "name": "Ciutadella de Menorca",
+   "aliases": [
+    "Ciutadella",
+    "Ciudadela"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "alcudia",
+   "name": "Alcúdia",
+   "aliases": [
+    "Alcudia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sant_antoni_de_portmany",
+   "name": "Sant Antoni de Portmany",
+   "aliases": [
+    "San Antonio Abad",
+    "San Antonio Ibiza"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ceuta",
+   "name": "Ceuta",
+   "aliases": [
+    "Sebta"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "melilla",
+   "name": "Melilla",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "gibraltar",
+   "name": "Gibraltar",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "marseille",
+   "name": "Marseille",
+   "aliases": [
+    "Marseilles",
+    "Marsella",
+    "Marsiglia",
+    "Massilia"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "nice",
+   "name": "Nice",
+   "aliases": [
+    "Nizza",
+    "Niza"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "cannes",
+   "name": "Cannes",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "toulon",
+   "name": "Toulon",
+   "aliases": [
+    "Tolone"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "saint_tropez",
+   "name": "Saint-Tropez",
+   "aliases": [
+    "St Tropez",
+    "St. Tropez"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "antibes",
+   "name": "Antibes",
+   "aliases": [
+    "Juan-les-Pins"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "menton",
+   "name": "Menton",
+   "aliases": [
+    "Mentone"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ajaccio",
+   "name": "Ajaccio",
+   "aliases": [
+    "Aiacciu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bastia",
+   "name": "Bastia",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "sete",
+   "name": "Sète",
+   "aliases": [
+    "Sete",
+    "Cette"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "frejus",
+   "name": "Fréjus",
+   "aliases": [
+    "Frejus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "saint_raphael",
+   "name": "Saint-Raphaël",
+   "aliases": [
+    "Saint-Raphael",
+    "St Raphael"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "martigues",
+   "name": "Martigues",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "la_ciotat",
+   "name": "La Ciotat",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cassis",
+   "name": "Cassis",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "villefranche_sur_mer",
+   "name": "Villefranche-sur-Mer",
+   "aliases": [
+    "Villefranche"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cagnes_sur_mer",
+   "name": "Cagnes-sur-Mer",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "collioure",
+   "name": "Collioure",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "banyuls_sur_mer",
+   "name": "Banyuls-sur-Mer",
+   "aliases": [
+    "Banyuls"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "port_vendres",
+   "name": "Port-Vendres",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "agde",
+   "name": "Agde",
+   "aliases": [
+    "Cap d'Agde"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "calvi",
+   "name": "Calvi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "porto_vecchio",
+   "name": "Porto-Vecchio",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bonifacio",
+   "name": "Bonifacio",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "fos_sur_mer",
+   "name": "Fos-sur-Mer",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sainte_maxime",
+   "name": "Sainte-Maxime",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "saint_jean_cap_ferrat",
+   "name": "Saint-Jean-Cap-Ferrat",
+   "aliases": [
+    "Cap Ferrat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "beaulieu_sur_mer",
+   "name": "Beaulieu-sur-Mer",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "le_lavandou",
+   "name": "Le Lavandou",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bandol",
+   "name": "Bandol",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "la_seyne_sur_mer",
+   "name": "La Seyne-sur-Mer",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hyeres",
+   "name": "Hyères",
+   "aliases": [
+    "Hyeres"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "palavas_les_flots",
+   "name": "Palavas-les-Flots",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "la_grande_motte",
+   "name": "La Grande-Motte",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "le_grau_du_roi",
+   "name": "Le Grau-du-Roi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "canet_en_roussillon",
+   "name": "Canet-en-Roussillon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "argeles_sur_mer",
+   "name": "Argelès-sur-Mer",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "propriano",
+   "name": "Propriano",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "monaco",
+   "name": "Monaco",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "monte_carlo",
+   "name": "Monte Carlo",
+   "aliases": [
+    "Monte-Carlo"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "naples",
+   "name": "Naples",
+   "aliases": [
+    "Napoli",
+    "Nápoles",
+    "Naples Italy",
+    "Neapel",
+    "Neapolis"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "venice",
+   "name": "Venice",
+   "aliases": [
+    "Venezia",
+    "Venecia",
+    "Venise",
+    "Venedig",
+    "Veneza"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "genoa",
+   "name": "Genoa",
+   "aliases": [
+    "Genova",
+    "Génova",
+    "Gênes",
+    "Genua"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "palermo",
+   "name": "Palermo",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "bari",
+   "name": "Bari",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "trieste",
+   "name": "Trieste",
+   "aliases": [
+    "Triest",
+    "Trst"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "catania",
+   "name": "Catania",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "messina",
+   "name": "Messina",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "cagliari",
+   "name": "Cagliari",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "syracuse",
+   "name": "Syracuse",
+   "aliases": [
+    "Siracusa",
+    "Syracuse Italy",
+    "Siracusa Sicily"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "taranto",
+   "name": "Taranto",
+   "aliases": [
+    "Tarentum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "reggio_calabria",
+   "name": "Reggio Calabria",
+   "aliases": [
+    "Reggio di Calabria"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "brindisi",
+   "name": "Brindisi",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ancona",
+   "name": "Ancona",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "livorno",
+   "name": "Livorno",
+   "aliases": [
+    "Leghorn"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "la_spezia",
+   "name": "La Spezia",
+   "aliases": [
+    "Spezia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "salerno",
+   "name": "Salerno",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "amalfi",
+   "name": "Amalfi",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "positano",
+   "name": "Positano",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "sorrento",
+   "name": "Sorrento",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "rimini",
+   "name": "Rimini",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "pescara",
+   "name": "Pescara",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "sanremo",
+   "name": "Sanremo",
+   "aliases": [
+    "San Remo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "portofino",
+   "name": "Portofino",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "capri",
+   "name": "Capri",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "civitavecchia",
+   "name": "Civitavecchia",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "trapani",
+   "name": "Trapani",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "marsala",
+   "name": "Marsala",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "olbia",
+   "name": "Olbia",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "alghero",
+   "name": "Alghero",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "otranto",
+   "name": "Otranto",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gallipoli",
+   "name": "Gallipoli",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "monopoli",
+   "name": "Monopoli",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "polignano_a_mare",
+   "name": "Polignano a Mare",
+   "aliases": [
+    "Polignano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "trani",
+   "name": "Trani",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "barletta",
+   "name": "Barletta",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "molfetta",
+   "name": "Molfetta",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bisceglie",
+   "name": "Bisceglie",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "manfredonia",
+   "name": "Manfredonia",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "vieste",
+   "name": "Vieste",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "termoli",
+   "name": "Termoli",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "vasto",
+   "name": "Vasto",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ortona",
+   "name": "Ortona",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "san_benedetto_del_tronto",
+   "name": "San Benedetto del Tronto",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "civitanova_marche",
+   "name": "Civitanova Marche",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "senigallia",
+   "name": "Senigallia",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "fano",
+   "name": "Fano",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pesaro",
+   "name": "Pesaro",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cattolica",
+   "name": "Cattolica",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "riccione",
+   "name": "Riccione",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cesenatico",
+   "name": "Cesenatico",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chioggia",
+   "name": "Chioggia",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mestre",
+   "name": "Mestre",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jesolo",
+   "name": "Jesolo",
+   "aliases": [
+    "Lido di Jesolo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "caorle",
+   "name": "Caorle",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lignano_sabbiadoro",
+   "name": "Lignano Sabbiadoro",
+   "aliases": [
+    "Lignano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "grado",
+   "name": "Grado",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "monfalcone",
+   "name": "Monfalcone",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gaeta",
+   "name": "Gaeta",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "formia",
+   "name": "Formia",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "terracina",
+   "name": "Terracina",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "anzio",
+   "name": "Anzio",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nettuno",
+   "name": "Nettuno",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "fiumicino",
+   "name": "Fiumicino",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ostia",
+   "name": "Ostia",
+   "aliases": [
+    "Lido di Ostia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "piombino",
+   "name": "Piombino",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "portoferraio",
+   "name": "Portoferraio",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "follonica",
+   "name": "Follonica",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "viareggio",
+   "name": "Viareggio",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "forte_dei_marmi",
+   "name": "Forte dei Marmi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "massa",
+   "name": "Massa",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pozzuoli",
+   "name": "Pozzuoli",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ischia",
+   "name": "Ischia",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "torre_del_greco",
+   "name": "Torre del Greco",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "castellammare_di_stabia",
+   "name": "Castellammare di Stabia",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "vietri_sul_mare",
+   "name": "Vietri sul Mare",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "crotone",
+   "name": "Crotone",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tropea",
+   "name": "Tropea",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gioia_tauro",
+   "name": "Gioia Tauro",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cefalu",
+   "name": "Cefalù",
+   "aliases": [
+    "Cefalu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "taormina",
+   "name": "Taormina",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "milazzo",
+   "name": "Milazzo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lipari",
+   "name": "Lipari",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "augusta",
+   "name": "Augusta",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gela",
+   "name": "Gela",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "licata",
+   "name": "Licata",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sciacca",
+   "name": "Sciacca",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mazara_del_vallo",
+   "name": "Mazara del Vallo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "porto_empedocle",
+   "name": "Porto Empedocle",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pozzallo",
+   "name": "Pozzallo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "savona",
+   "name": "Savona",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "imperia",
+   "name": "Imperia",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ventimiglia",
+   "name": "Ventimiglia",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bordighera",
+   "name": "Bordighera",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "alassio",
+   "name": "Alassio",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "finale_ligure",
+   "name": "Finale Ligure",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rapallo",
+   "name": "Rapallo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "camogli",
+   "name": "Camogli",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chiavari",
+   "name": "Chiavari",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sestri_levante",
+   "name": "Sestri Levante",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "santa_margherita_ligure",
+   "name": "Santa Margherita Ligure",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lerici",
+   "name": "Lerici",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "porto_torres",
+   "name": "Porto Torres",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "valletta",
+   "name": "Valletta",
+   "aliases": [
+    "La Valletta",
+    "Valeta",
+    "Il-Belt"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sliema",
+   "name": "Sliema",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "st_julian_s",
+   "name": "St. Julian's",
+   "aliases": [
+    "Saint Julian's",
+    "San Ġiljan",
+    "San Giljan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "birgu",
+   "name": "Birgu",
+   "aliases": [
+    "Vittoriosa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "senglea",
+   "name": "Senglea",
+   "aliases": [
+    "L-Isla"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "marsaxlokk",
+   "name": "Marsaxlokk",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "st_paul_s_bay",
+   "name": "St. Paul's Bay",
+   "aliases": [
+    "San Pawl il-Baħar"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "koper",
+   "name": "Koper",
+   "aliases": [
+    "Capodistria"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "piran",
+   "name": "Piran",
+   "aliases": [
+    "Pirano"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "izola",
+   "name": "Izola",
+   "aliases": [
+    "Isola d'Istria"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "portoroz",
+   "name": "Portorož",
+   "aliases": [
+    "Portoroz",
+    "Portorose"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "split",
+   "name": "Split",
+   "aliases": [
+    "Spalato"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "dubrovnik",
+   "name": "Dubrovnik",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "zadar",
+   "name": "Zadar",
+   "aliases": [
+    "Zara"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rijeka",
+   "name": "Rijeka",
+   "aliases": [
+    "Fiume"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pula",
+   "name": "Pula",
+   "aliases": [
+    "Pola"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sibenik",
+   "name": "Šibenik",
+   "aliases": [
+    "Sibenik",
+    "Sebenico"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rovinj",
+   "name": "Rovinj",
+   "aliases": [
+    "Rovigno"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "trogir",
+   "name": "Trogir",
+   "aliases": [
+    "Traù"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "porec",
+   "name": "Poreč",
+   "aliases": [
+    "Porec",
+    "Parenzo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "makarska",
+   "name": "Makarska",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "opatija",
+   "name": "Opatija",
+   "aliases": [
+    "Abbazia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "umag",
+   "name": "Umag",
+   "aliases": [
+    "Umago"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "senj",
+   "name": "Senj",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hvar",
+   "name": "Hvar",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "korcula",
+   "name": "Korčula",
+   "aliases": [
+    "Korcula"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "omis",
+   "name": "Omiš",
+   "aliases": [
+    "Omis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "crikvenica",
+   "name": "Crikvenica",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kastela",
+   "name": "Kaštela",
+   "aliases": [
+    "Kastela"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "biograd_na_moru",
+   "name": "Biograd na Moru",
+   "aliases": [
+    "Biograd"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mali_losinj",
+   "name": "Mali Lošinj",
+   "aliases": [
+    "Mali Losinj"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "krk",
+   "name": "Krk",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "vodice",
+   "name": "Vodice",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ploce",
+   "name": "Ploče",
+   "aliases": [
+    "Ploce"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cavtat",
+   "name": "Cavtat",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "neum",
+   "name": "Neum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kotor",
+   "name": "Kotor",
+   "aliases": [
+    "Cattaro"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "budva",
+   "name": "Budva",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "herceg_novi",
+   "name": "Herceg Novi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bar",
+   "name": "Bar",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ulcinj",
+   "name": "Ulcinj",
+   "aliases": [
+    "Dulcigno"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tivat",
+   "name": "Tivat",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "durres",
+   "name": "Durrës",
+   "aliases": [
+    "Durres",
+    "Durazzo",
+    "Dyrrachium"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "vlore",
+   "name": "Vlorë",
+   "aliases": [
+    "Vlora",
+    "Valona"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sarande",
+   "name": "Sarandë",
+   "aliases": [
+    "Saranda"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "himare",
+   "name": "Himarë",
+   "aliases": [
+    "Himara"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "athens",
+   "name": "Athens",
+   "aliases": [
+    "Athina",
+    "Atenas",
+    "Athènes",
+    "Atene",
+    "Athen"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "piraeus",
+   "name": "Piraeus",
+   "aliases": [
+    "Pireas",
+    "Pireo",
+    "Le Pirée"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "thessaloniki",
+   "name": "Thessaloniki",
+   "aliases": [
+    "Salonica",
+    "Salonika",
+    "Thessalonica",
+    "Tesalónica",
+    "Selanik"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "patras",
+   "name": "Patras",
+   "aliases": [
+    "Patra"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "heraklion",
+   "name": "Heraklion",
+   "aliases": [
+    "Iraklio",
+    "Iraklion",
+    "Herakleion",
+    "Candia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chania",
+   "name": "Chania",
+   "aliases": [
+    "Hania",
+    "Canea"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rhodes",
+   "name": "Rhodes",
+   "aliases": [
+    "Rodos",
+    "Rhodes Town",
+    "Rodi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "corfu",
+   "name": "Corfu",
+   "aliases": [
+    "Kerkyra",
+    "Corfu Town"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mykonos",
+   "name": "Mykonos",
+   "aliases": [
+    "Mykonos Town",
+    "Chora Mykonos"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kavala",
+   "name": "Kavala",
+   "aliases": [
+    "Kavalla"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "volos",
+   "name": "Volos",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "kalamata",
+   "name": "Kalamata",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "corinth",
+   "name": "Corinth",
+   "aliases": [
+    "Korinthos"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "alexandroupoli",
+   "name": "Alexandroupoli",
+   "aliases": [
+    "Alexandroupolis",
+    "Dedeagatch"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rethymno",
+   "name": "Rethymno",
+   "aliases": [
+    "Rethymnon"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nafplio",
+   "name": "Nafplio",
+   "aliases": [
+    "Nauplia",
+    "Nafplion",
+    "Nauplion"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fira",
+   "name": "Fira",
+   "aliases": [
+    "Thira town"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "oia",
+   "name": "Oia",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ermoupoli",
+   "name": "Ermoupoli",
+   "aliases": [
+    "Hermoupolis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chios",
+   "name": "Chios",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mytilene",
+   "name": "Mytilene",
+   "aliases": [
+    "Mytilini"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kos",
+   "name": "Kos",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "preveza",
+   "name": "Preveza",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "igoumenitsa",
+   "name": "Igoumenitsa",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "agios_nikolaos",
+   "name": "Agios Nikolaos",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lindos",
+   "name": "Lindos",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "glyfada",
+   "name": "Glyfada",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "elefsina",
+   "name": "Elefsina",
+   "aliases": [
+    "Eleusis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "salamis",
+   "name": "Salamis",
+   "aliases": [
+    "Salamina"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "loutraki",
+   "name": "Loutraki",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chalcis",
+   "name": "Chalcis",
+   "aliases": [
+    "Chalkida",
+    "Halkida"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "argostoli",
+   "name": "Argostoli",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "zakynthos",
+   "name": "Zakynthos",
+   "aliases": [
+    "Zante"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lefkada",
+   "name": "Lefkada",
+   "aliases": [
+    "Lefkas"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "parga",
+   "name": "Parga",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "monemvasia",
+   "name": "Monemvasia",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gytheio",
+   "name": "Gytheio",
+   "aliases": [
+    "Gythio"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sitia",
+   "name": "Sitia",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ierapetra",
+   "name": "Ierapetra",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hydra",
+   "name": "Hydra",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "aegina",
+   "name": "Aegina",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nafpaktos",
+   "name": "Nafpaktos",
+   "aliases": [
+    "Lepanto"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "aigio",
+   "name": "Aigio",
+   "aliases": [
+    "Aegium"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pylos",
+   "name": "Pylos",
+   "aliases": [
+    "Navarino"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rafina",
+   "name": "Rafina",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lavrio",
+   "name": "Lavrio",
+   "aliases": [
+    "Laurium"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "artemida",
+   "name": "Artemida",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "skiathos",
+   "name": "Skiathos",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "izmir",
+   "name": "Izmir",
+   "aliases": [
+    "İzmir",
+    "Smyrna",
+    "Esmirna"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "antalya",
+   "name": "Antalya",
+   "aliases": [
+    "Adalia",
+    "Attaleia"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bodrum",
+   "name": "Bodrum",
+   "aliases": [
+    "Halicarnassus"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "mersin",
+   "name": "Mersin",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "alanya",
+   "name": "Alanya",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "marmaris",
+   "name": "Marmaris",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "fethiye",
+   "name": "Fethiye",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "kusadas",
+   "name": "Kuşadası",
+   "aliases": [
+    "Kusadasi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "iskenderun",
+   "name": "İskenderun",
+   "aliases": [
+    "Iskenderun",
+    "Alexandretta"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cesme",
+   "name": "Çeşme",
+   "aliases": [
+    "Cesme"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "didim",
+   "name": "Didim",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kas",
+   "name": "Kaş",
+   "aliases": [
+    "Kas"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kalkan",
+   "name": "Kalkan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kemer",
+   "name": "Kemer",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "side",
+   "name": "Side",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "datca",
+   "name": "Datça",
+   "aliases": [
+    "Datca"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gocek",
+   "name": "Göcek",
+   "aliases": [
+    "Gocek"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ayval_k",
+   "name": "Ayvalık",
+   "aliases": [
+    "Ayvalik"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dikili",
+   "name": "Dikili",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "foca",
+   "name": "Foça",
+   "aliases": [
+    "Foca"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "erdemli",
+   "name": "Erdemli",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "samandag",
+   "name": "Samandağ",
+   "aliases": [
+    "Samandag"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "finike",
+   "name": "Finike",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "limassol",
+   "name": "Limassol",
+   "aliases": [
+    "Lemesos"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "larnaca",
+   "name": "Larnaca",
+   "aliases": [
+    "Larnaka"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "paphos",
+   "name": "Paphos",
+   "aliases": [
+    "Pafos"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "famagusta",
+   "name": "Famagusta",
+   "aliases": [
+    "Gazimağusa",
+    "Gazimagusa",
+    "Ammochostos"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kyrenia",
+   "name": "Kyrenia",
+   "aliases": [
+    "Girne"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ayia_napa",
+   "name": "Ayia Napa",
+   "aliases": [
+    "Agia Napa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "polis_chrysochous",
+   "name": "Polis Chrysochous",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "beirut",
+   "name": "Beirut",
+   "aliases": [
+    "Beyrouth",
+    "Beirute",
+    "Bayrut"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "tripoli_lebanon",
+   "name": "Tripoli, Lebanon",
+   "aliases": [
+    "Tripoli Lebanon",
+    "Trablous",
+    "Tarabulus al-Sham"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sidon",
+   "name": "Sidon",
+   "aliases": [
+    "Saida",
+    "Sayda"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tyre",
+   "name": "Tyre",
+   "aliases": [
+    "Sour",
+    "Tyros"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "byblos",
+   "name": "Byblos",
+   "aliases": [
+    "Jbeil",
+    "Jubail Lebanon",
+    "Gebal"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jounieh",
+   "name": "Jounieh",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "batroun",
+   "name": "Batroun",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "latakia",
+   "name": "Latakia",
+   "aliases": [
+    "Lattakia",
+    "Laodicea",
+    "Latakieh"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tartus",
+   "name": "Tartus",
+   "aliases": [
+    "Tartous"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "baniyas",
+   "name": "Baniyas",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jableh",
+   "name": "Jableh",
+   "aliases": [
+    "Jableh Syria",
+    "Jebleh"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tel_aviv",
+   "name": "Tel Aviv",
+   "aliases": [
+    "Tel Aviv-Yafo",
+    "Tel-Aviv"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "haifa",
+   "name": "Haifa",
+   "aliases": [
+    "Hefa"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "jaffa",
+   "name": "Jaffa",
+   "aliases": [
+    "Yafo",
+    "Joppa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ashdod",
+   "name": "Ashdod",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ashkelon",
+   "name": "Ashkelon",
+   "aliases": [
+    "Ashqelon"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "netanya",
+   "name": "Netanya",
+   "aliases": [
+    "Natanya"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "acre",
+   "name": "Acre",
+   "aliases": [
+    "Akko",
+    "Akka",
+    "Saint-Jean d'Acre"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "herzliya",
+   "name": "Herzliya",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nahariya",
+   "name": "Nahariya",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bat_yam",
+   "name": "Bat Yam",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hadera",
+   "name": "Hadera",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "caesarea",
+   "name": "Caesarea",
+   "aliases": [
+    "Caesarea Maritima"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gaza",
+   "name": "Gaza",
+   "aliases": [
+    "Gaza City"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "deir_al_balah",
+   "name": "Deir al-Balah",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "alexandria",
+   "name": "Alexandria",
+   "aliases": [
+    "Alejandría",
+    "Alexandrie",
+    "Iskandariya",
+    "El Iskandariya",
+    "Alexandria Egypt"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "port_said",
+   "name": "Port Said",
+   "aliases": [
+    "Bur Said"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "marsa_matruh",
+   "name": "Marsa Matruh",
+   "aliases": [
+    "Mersa Matruh",
+    "Matruh"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "el_alamein",
+   "name": "El Alamein",
+   "aliases": [
+    "Alamein"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "new_alamein",
+   "name": "New Alamein",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "arish",
+   "name": "Arish",
+   "aliases": [
+    "El Arish",
+    "Al-Arish"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "damietta",
+   "name": "Damietta",
+   "aliases": [
+    "Dumyat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rosetta",
+   "name": "Rosetta",
+   "aliases": [
+    "Rashid"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "port_fuad",
+   "name": "Port Fuad",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "idku",
+   "name": "Idku",
+   "aliases": [
+    "Edku"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ras_el_bar",
+   "name": "Ras El Bar",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "baltim",
+   "name": "Baltim",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sallum",
+   "name": "Sallum",
+   "aliases": [
+    "Salloum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tripoli",
+   "name": "Tripoli",
+   "aliases": [
+    "Tripoli Libya",
+    "Tarabulus",
+    "Trípoli"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "benghazi",
+   "name": "Benghazi",
+   "aliases": [
+    "Bengasi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tobruk",
+   "name": "Tobruk",
+   "aliases": [
+    "Tubruq"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "misrata",
+   "name": "Misrata",
+   "aliases": [
+    "Misurata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "derna",
+   "name": "Derna",
+   "aliases": [
+    "Darnah"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sirte",
+   "name": "Sirte",
+   "aliases": [
+    "Surt"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zuwara",
+   "name": "Zuwara",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "al_khums",
+   "name": "Al-Khums",
+   "aliases": [
+    "Khoms",
+    "Al Khums"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zliten",
+   "name": "Zliten",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "zawiya",
+   "name": "Zawiya",
+   "aliases": [
+    "Az-Zawiya"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sabratha",
+   "name": "Sabratha",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "brega",
+   "name": "Brega",
+   "aliases": [
+    "Marsa el Brega"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ras_lanuf",
+   "name": "Ras Lanuf",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tunis",
+   "name": "Tunis",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "carthage",
+   "name": "Carthage",
+   "aliases": [
+    "Carthago"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sousse",
+   "name": "Sousse",
+   "aliases": [
+    "Soussa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sfax",
+   "name": "Sfax",
+   "aliases": [
+    "Safaqis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hammamet",
+   "name": "Hammamet",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "monastir",
+   "name": "Monastir",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bizerte",
+   "name": "Bizerte",
+   "aliases": [
+    "Bizerta",
+    "Banzart"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mahdia",
+   "name": "Mahdia",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gabes",
+   "name": "Gabès",
+   "aliases": [
+    "Gabes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nabeul",
+   "name": "Nabeul",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "la_marsa",
+   "name": "La Marsa",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sidi_bou_said",
+   "name": "Sidi Bou Said",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "la_goulette",
+   "name": "La Goulette",
+   "aliases": [
+    "Halq al-Wadi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kelibia",
+   "name": "Kelibia",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tabarka",
+   "name": "Tabarka",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "zarzis",
+   "name": "Zarzis",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "houmt_souk",
+   "name": "Houmt Souk",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ksar_hellal",
+   "name": "Ksar Hellal",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "algiers",
+   "name": "Algiers",
+   "aliases": [
+    "Alger",
+    "Argel",
+    "Algeri",
+    "El Djazair"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "oran",
+   "name": "Oran",
+   "aliases": [
+    "Wahran",
+    "Orán"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "annaba",
+   "name": "Annaba",
+   "aliases": [
+    "Bône",
+    "Bone",
+    "Bona"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bejaia",
+   "name": "Béjaïa",
+   "aliases": [
+    "Bejaia",
+    "Bougie",
+    "Bgayet"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "skikda",
+   "name": "Skikda",
+   "aliases": [
+    "Philippeville"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mostaganem",
+   "name": "Mostaganem",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jijel",
+   "name": "Jijel",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tipaza",
+   "name": "Tipaza",
+   "aliases": [
+    "Tipasa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cherchell",
+   "name": "Cherchell",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tenes",
+   "name": "Ténès",
+   "aliases": [
+    "Tenes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arzew",
+   "name": "Arzew",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ghazaouet",
+   "name": "Ghazaouet",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dellys",
+   "name": "Dellys",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "el_kala",
+   "name": "El Kala",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "boumerdes",
+   "name": "Boumerdès",
+   "aliases": [
+    "Boumerdes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ain_el_turk",
+   "name": "Aïn El Turk",
+   "aliases": [
+    "Ain El Turk"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tangier",
+   "name": "Tangier",
+   "aliases": [
+    "Tangiers",
+    "Tanger",
+    "Tánger",
+    "Tangeri",
+    "Tanja"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tetouan",
+   "name": "Tétouan",
+   "aliases": [
+    "Tetouan",
+    "Tetuán",
+    "Tetuan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nador",
+   "name": "Nador",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "al_hoceima",
+   "name": "Al Hoceima",
+   "aliases": [
+    "Alhucemas"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "martil",
+   "name": "Martil",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "m_diq",
+   "name": "M'diq",
+   "aliases": [
+    "Mdiq"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fnideq",
+   "name": "Fnideq",
+   "aliases": [
+    "Castillejos"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "saidia",
+   "name": "Saïdia",
+   "aliases": [
+    "Saidia"
+   ],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Florence",
+   "note": "inland on the Arno"
+  },
+  {
+   "name": "Milan",
+   "note": "inland"
+  },
+  {
+   "name": "Turin",
+   "note": "inland"
+  },
+  {
+   "name": "Verona",
+   "note": "inland"
+  },
+  {
+   "name": "Bologna",
+   "note": "inland"
+  },
+  {
+   "name": "Siena",
+   "note": "inland"
+  },
+  {
+   "name": "Padua",
+   "note": "inland near Venice"
+  },
+  {
+   "name": "Lucca",
+   "note": "inland"
+  },
+  {
+   "name": "Pompeii",
+   "note": "inland ruins"
+  },
+  {
+   "name": "Vatican City",
+   "note": "inland, inside Rome"
+  },
+  {
+   "name": "San Marino",
+   "note": "landlocked"
+  },
+  {
+   "name": "Madrid",
+   "note": "inland"
+  },
+  {
+   "name": "Seville",
+   "note": "inland on the Guadalquivir, Atlantic side"
+  },
+  {
+   "name": "Granada",
+   "note": "inland"
+  },
+  {
+   "name": "Córdoba",
+   "note": "inland"
+  },
+  {
+   "name": "Murcia",
+   "note": "inland"
+  },
+  {
+   "name": "Girona",
+   "note": "inland"
+  },
+  {
+   "name": "Zaragoza",
+   "note": "inland"
+  },
+  {
+   "name": "Cádiz",
+   "note": "Atlantic coast"
+  },
+  {
+   "name": "Huelva",
+   "note": "Atlantic coast"
+  },
+  {
+   "name": "Lisbon",
+   "note": "Atlantic coast"
+  },
+  {
+   "name": "Porto",
+   "note": "Atlantic coast"
+  },
+  {
+   "name": "Faro",
+   "note": "Atlantic coast"
+  },
+  {
+   "name": "Lagos",
+   "note": "Atlantic (Portugal) or Gulf of Guinea (Nigeria)"
+  },
+  {
+   "name": "Bilbao",
+   "note": "Bay of Biscay"
+  },
+  {
+   "name": "San Sebastián",
+   "note": "Bay of Biscay"
+  },
+  {
+   "name": "A Coruña",
+   "note": "Atlantic coast"
+  },
+  {
+   "name": "Bordeaux",
+   "note": "Atlantic side"
+  },
+  {
+   "name": "Biarritz",
+   "note": "Bay of Biscay"
+  },
+  {
+   "name": "Las Palmas",
+   "note": "Canary Islands, Atlantic"
+  },
+  {
+   "name": "Santa Cruz de Tenerife",
+   "note": "Canary Islands, Atlantic"
+  },
+  {
+   "name": "Funchal",
+   "note": "Madeira, Atlantic"
+  },
+  {
+   "name": "Paris",
+   "note": "inland"
+  },
+  {
+   "name": "Lyon",
+   "note": "inland"
+  },
+  {
+   "name": "Toulouse",
+   "note": "inland"
+  },
+  {
+   "name": "Montpellier",
+   "note": "about 10 km inland"
+  },
+  {
+   "name": "Perpignan",
+   "note": "inland"
+  },
+  {
+   "name": "Aix-en-Provence",
+   "note": "inland"
+  },
+  {
+   "name": "Avignon",
+   "note": "inland"
+  },
+  {
+   "name": "Nîmes",
+   "note": "inland"
+  },
+  {
+   "name": "Béziers",
+   "note": "inland"
+  },
+  {
+   "name": "Grasse",
+   "note": "inland above Cannes"
+  },
+  {
+   "name": "Casablanca",
+   "note": "Atlantic coast"
+  },
+  {
+   "name": "Rabat",
+   "note": "Atlantic coast"
+  },
+  {
+   "name": "Agadir",
+   "note": "Atlantic coast"
+  },
+  {
+   "name": "Essaouira",
+   "note": "Atlantic coast"
+  },
+  {
+   "name": "Asilah",
+   "note": "Atlantic coast"
+  },
+  {
+   "name": "Larache",
+   "note": "Atlantic coast"
+  },
+  {
+   "name": "Marrakesh",
+   "note": "inland"
+  },
+  {
+   "name": "Fez",
+   "note": "inland"
+  },
+  {
+   "name": "Chefchaouen",
+   "note": "inland, in the Rif mountains"
+  },
+  {
+   "name": "Constantine",
+   "note": "inland"
+  },
+  {
+   "name": "Tlemcen",
+   "note": "inland"
+  },
+  {
+   "name": "Kairouan",
+   "note": "inland"
+  },
+  {
+   "name": "Cairo",
+   "note": "inland on the Nile"
+  },
+  {
+   "name": "Giza",
+   "note": "inland on the Nile"
+  },
+  {
+   "name": "Luxor",
+   "note": "inland on the Nile"
+  },
+  {
+   "name": "Suez",
+   "note": "Red Sea"
+  },
+  {
+   "name": "Ismailia",
+   "note": "on the Suez Canal"
+  },
+  {
+   "name": "Hurghada",
+   "note": "Red Sea"
+  },
+  {
+   "name": "Sharm El Sheikh",
+   "note": "Red Sea"
+  },
+  {
+   "name": "Eilat",
+   "note": "Red Sea"
+  },
+  {
+   "name": "Aqaba",
+   "note": "Red Sea"
+  },
+  {
+   "name": "Jeddah",
+   "note": "Red Sea"
+  },
+  {
+   "name": "Port Sudan",
+   "note": "Red Sea"
+  },
+  {
+   "name": "Jerusalem",
+   "note": "inland"
+  },
+  {
+   "name": "Bethlehem",
+   "note": "inland"
+  },
+  {
+   "name": "Nazareth",
+   "note": "inland"
+  },
+  {
+   "name": "Ramallah",
+   "note": "inland"
+  },
+  {
+   "name": "Damascus",
+   "note": "inland"
+  },
+  {
+   "name": "Aleppo",
+   "note": "inland"
+  },
+  {
+   "name": "Homs",
+   "note": "inland (Syria)"
+  },
+  {
+   "name": "Amman",
+   "note": "inland"
+  },
+  {
+   "name": "Nicosia",
+   "note": "inland"
+  },
+  {
+   "name": "Ankara",
+   "note": "inland"
+  },
+  {
+   "name": "Bursa",
+   "note": "inland, near the Sea of Marmara"
+  },
+  {
+   "name": "Izmit",
+   "note": "Sea of Marmara"
+  },
+  {
+   "name": "Ephesus",
+   "note": "ruins now inland"
+  },
+  {
+   "name": "Troy",
+   "note": "ruins now inland"
+  },
+  {
+   "name": "Konya",
+   "note": "inland"
+  },
+  {
+   "name": "Adana",
+   "note": "inland"
+  },
+  {
+   "name": "Tarsus",
+   "note": "inland"
+  },
+  {
+   "name": "Trabzon",
+   "note": "Black Sea"
+  },
+  {
+   "name": "Samsun",
+   "note": "Black Sea"
+  },
+  {
+   "name": "Odesa",
+   "note": "Black Sea"
+  },
+  {
+   "name": "Odessa",
+   "note": "Black Sea"
+  },
+  {
+   "name": "Sochi",
+   "note": "Black Sea"
+  },
+  {
+   "name": "Sevastopol",
+   "note": "Black Sea"
+  },
+  {
+   "name": "Yalta",
+   "note": "Black Sea"
+  },
+  {
+   "name": "Varna",
+   "note": "Black Sea"
+  },
+  {
+   "name": "Burgas",
+   "note": "Black Sea"
+  },
+  {
+   "name": "Constanța",
+   "note": "Black Sea"
+  },
+  {
+   "name": "Batumi",
+   "note": "Black Sea"
+  },
+  {
+   "name": "Baku",
+   "note": "Caspian Sea"
+  },
+  {
+   "name": "Dubai",
+   "note": "Persian Gulf"
+  },
+  {
+   "name": "Sarajevo",
+   "note": "inland"
+  },
+  {
+   "name": "Mostar",
+   "note": "inland"
+  },
+  {
+   "name": "Podgorica",
+   "note": "inland"
+  },
+  {
+   "name": "Tirana",
+   "note": "inland"
+  },
+  {
+   "name": "Skopje",
+   "note": "inland"
+  },
+  {
+   "name": "Sofia",
+   "note": "inland"
+  },
+  {
+   "name": "Belgrade",
+   "note": "inland"
+  },
+  {
+   "name": "Zagreb",
+   "note": "inland"
+  },
+  {
+   "name": "Ljubljana",
+   "note": "inland"
+  },
+  {
+   "name": "Sparta",
+   "note": "inland"
+  },
+  {
+   "name": "Delphi",
+   "note": "inland"
+  },
+  {
+   "name": "Olympia",
+   "note": "inland"
+  },
+  {
+   "name": "Mycenae",
+   "note": "inland"
+  },
+  {
+   "name": "Knossos",
+   "note": "inland ruins"
+  },
+  {
+   "name": "Larissa",
+   "note": "inland"
+  },
+  {
+   "name": "Ioannina",
+   "note": "inland"
+  },
+  {
+   "name": "Mdina",
+   "note": "inland"
+  },
+  {
+   "name": "Sicily",
+   "note": "island, not a city"
+  },
+  {
+   "name": "Sardinia",
+   "note": "island, not a city"
+  },
+  {
+   "name": "Corsica",
+   "note": "island, not a city"
+  },
+  {
+   "name": "Crete",
+   "note": "island, not a city"
+  },
+  {
+   "name": "Cyprus",
+   "note": "country, not a city"
+  },
+  {
+   "name": "Malta",
+   "note": "country, not a city"
+  },
+  {
+   "name": "Lebanon",
+   "note": "country, not a city"
+  },
+  {
+   "name": "Tunisia",
+   "note": "country, not a city"
+  },
+  {
+   "name": "Greece",
+   "note": "country, not a city"
+  },
+  {
+   "name": "Mallorca",
+   "note": "island; the city is Palma"
+  },
+  {
+   "name": "Majorca",
+   "note": "island; the city is Palma"
+  },
+  {
+   "name": "Menorca",
+   "note": "island; the city is Mahón"
+  },
+  {
+   "name": "Minorca",
+   "note": "island; the city is Mahón"
+  },
+  {
+   "name": "Formentera",
+   "note": "island, not a city"
+  },
+  {
+   "name": "Santorini",
+   "note": "island; the main town is Fira"
+  },
+  {
+   "name": "Lesbos",
+   "note": "island; the main town is Mytilene"
+  },
+  {
+   "name": "Elba",
+   "note": "island, not a city"
+  },
+  {
+   "name": "Gozo",
+   "note": "island, not a city"
+  },
+  {
+   "name": "Djerba",
+   "note": "island; the main town is Houmt Souk"
+  },
+  {
+   "name": "Balearic Islands",
+   "note": "islands, not a city"
+  },
+  {
+   "name": "French Riviera",
+   "note": "region, not a city"
+  },
+  {
+   "name": "Côte d'Azur",
+   "note": "region, not a city"
+  },
+  {
+   "name": "Riviera",
+   "note": "region, not a city"
+  },
+  {
+   "name": "Amalfi Coast",
+   "note": "region, not a city"
+  },
+  {
+   "name": "Costa del Sol",
+   "note": "region, not a city"
+  },
+  {
+   "name": "Costa Brava",
+   "note": "region, not a city"
+  },
+  {
+   "name": "Cinque Terre",
+   "note": "group of villages, not a city"
+  },
+  {
+   "name": "Dalmatia",
+   "note": "region, not a city"
+  },
+  {
+   "name": "Provence",
+   "note": "region, not a city"
+  },
+  {
+   "name": "Tuscany",
+   "note": "region, not a city"
+  },
+  {
+   "name": "Andalusia",
+   "note": "region, not a city"
+  },
+  {
+   "name": "Catalonia",
+   "note": "region, not a city"
+  },
+  {
+   "name": "Puglia",
+   "note": "region, not a city"
+  },
+  {
+   "name": "Peloponnese",
+   "note": "region, not a city"
+  },
+  {
+   "name": "Venice Beach",
+   "note": "Los Angeles, Pacific coast"
+  },
+  {
+   "name": "Naples Florida",
+   "note": "Gulf of Mexico"
+  },
+  {
+   "name": "Alexandria Virginia",
+   "note": "on the Potomac, USA"
+  },
+  {
+   "name": "Cartagena Colombia",
+   "note": "Caribbean coast"
+  },
+  {
+   "name": "Valencia Venezuela",
+   "note": "inland, Venezuela"
+  },
+  {
+   "name": "Syracuse New York",
+   "note": "USA"
+  }
+ ],
+ "unsure": [
+  "Rome",
+  "Istanbul",
+  "Pisa",
+  "Ravenna",
+  "Tarifa",
+  "Çanakkale"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_coastal_settlements_of_the_Mediterranean_Sea",
+  "https://en.wikipedia.org/wiki/Mediterranean_Sea"
+ ]
+}

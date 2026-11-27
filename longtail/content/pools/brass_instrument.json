@@ -1,0 +1,895 @@
+{
+ "promptId": "brass_instrument",
+ "entries": [
+  {
+   "id": "trumpet",
+   "name": "Trumpet",
+   "aliases": [
+    "trompeta",
+    "trompette",
+    "Trompete",
+    "tromba"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "trombone",
+   "name": "Trombone",
+   "aliases": [
+    "tenor trombone",
+    "Posaune",
+    "trombón"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "tuba",
+   "name": "Tuba",
+   "aliases": [
+    "bass tuba"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "french_horn",
+   "name": "French horn",
+   "aliases": [
+    "horn",
+    "orchestral horn",
+    "corno",
+    "Waldhorn",
+    "trompa",
+    "double horn"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "cornet",
+   "name": "Cornet",
+   "aliases": [
+    "cornet à pistons",
+    "Kornett",
+    "corneta"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "bugle",
+   "name": "Bugle",
+   "aliases": [
+    "clairon"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "flugelhorn",
+   "name": "Flugelhorn",
+   "aliases": [
+    "flügelhorn",
+    "fluegelhorn",
+    "fliscorno",
+    "Flügelhorn"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "euphonium",
+   "name": "Euphonium",
+   "aliases": [
+    "tenor tuba",
+    "bombardino"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sousaphone",
+   "name": "Sousaphone",
+   "aliases": [
+    "sousafón",
+    "sousafono"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "baritone_horn",
+   "name": "Baritone horn",
+   "aliases": [
+    "baritone",
+    "Bariton"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mellophone",
+   "name": "Mellophone",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "alto_horn",
+   "name": "Alto horn",
+   "aliases": [
+    "tenor horn",
+    "E-flat horn",
+    "alto saxhorn"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "piccolo_trumpet",
+   "name": "Piccolo trumpet",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bass_trombone",
+   "name": "Bass trombone",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "alphorn",
+   "name": "Alphorn",
+   "aliases": [
+    "alpenhorn",
+    "cor des Alpes"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "shofar",
+   "name": "Shofar",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "didgeridoo",
+   "name": "Didgeridoo",
+   "aliases": [
+    "didjeridu",
+    "didgeridu",
+    "yidaki"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "vuvuzela",
+   "name": "Vuvuzela",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "conch",
+   "name": "Conch",
+   "aliases": [
+    "conch shell",
+    "conch trumpet",
+    "shankha"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "alto_trombone",
+   "name": "Alto trombone",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "contrabass_trombone",
+   "name": "Contrabass trombone",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "soprano_trombone",
+   "name": "Soprano trombone",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "valve_trombone",
+   "name": "Valve trombone",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bass_trumpet",
+   "name": "Bass trumpet",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pocket_trumpet",
+   "name": "Pocket trumpet",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "slide_trumpet",
+   "name": "Slide trumpet",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "herald_trumpet",
+   "name": "Herald trumpet",
+   "aliases": [
+    "fanfare trumpet"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "natural_trumpet",
+   "name": "Natural trumpet",
+   "aliases": [
+    "baroque trumpet"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "natural_horn",
+   "name": "Natural horn",
+   "aliases": [
+    "hand horn"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wagner_tuba",
+   "name": "Wagner tuba",
+   "aliases": [
+    "Wagnertuba"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cimbasso",
+   "name": "Cimbasso",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "helicon",
+   "name": "Helicon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "contrabass_tuba",
+   "name": "Contrabass tuba",
+   "aliases": [
+    "BBb tuba",
+    "double B-flat tuba"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "subcontrabass_tuba",
+   "name": "Subcontrabass tuba",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ophicleide",
+   "name": "Ophicleide",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "serpent",
+   "name": "Serpent",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bass_horn",
+   "name": "Bass horn",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "russian_bassoon",
+   "name": "Russian bassoon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cornett",
+   "name": "Cornett",
+   "aliases": [
+    "cornetto",
+    "Zink",
+    "zinck"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sackbut",
+   "name": "Sackbut",
+   "aliases": [
+    "sacbut"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "post_horn",
+   "name": "Post horn",
+   "aliases": [
+    "posthorn"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hunting_horn",
+   "name": "Hunting horn",
+   "aliases": [
+    "cor de chasse",
+    "corno da caccia",
+    "Jagdhorn"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vienna_horn",
+   "name": "Vienna horn",
+   "aliases": [
+    "Wiener horn"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "saxhorn",
+   "name": "Saxhorn",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "saxtuba",
+   "name": "Saxtuba",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "keyed_bugle",
+   "name": "Keyed bugle",
+   "aliases": [
+    "Kent bugle"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "keyed_trumpet",
+   "name": "Keyed trumpet",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mellophonium",
+   "name": "Mellophonium",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "flugabone",
+   "name": "Flugabone",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "superbone",
+   "name": "Superbone",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "soprano_cornet",
+   "name": "Soprano cornet",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "flumpet",
+   "name": "Flumpet",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "clarion",
+   "name": "Clarion",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "buccin",
+   "name": "Buccin",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lituus",
+   "name": "Lituus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cornu",
+   "name": "Cornu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "buccina",
+   "name": "Buccina",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "salpinx",
+   "name": "Salpinx",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "carnyx",
+   "name": "Carnyx",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lur",
+   "name": "Lur",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "horagai",
+   "name": "Horagai",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pututu",
+   "name": "Pututu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bucium",
+   "name": "Bucium",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "trembita",
+   "name": "Trembita",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "vladimirskiy_rozhok",
+   "name": "Vladimirskiy rozhok",
+   "aliases": [
+    "rozhok",
+    "Vladimir horn"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "olifant",
+   "name": "Olifant",
+   "aliases": [
+    "oliphant"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dungchen",
+   "name": "Dungchen",
+   "aliases": [
+    "dung chen",
+    "radong"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nafir",
+   "name": "Nafir",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "karnay",
+   "name": "Karnay",
+   "aliases": [
+    "karnai"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kakaki",
+   "name": "Kakaki",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ramsinga",
+   "name": "Ramsinga",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "narsinga",
+   "name": "Narsinga",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tutari",
+   "name": "Tutari",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kombu",
+   "name": "Kombu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "erke",
+   "name": "Erke",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "abeng",
+   "name": "Abeng",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bazooka",
+   "name": "Bazooka",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jazzophone",
+   "name": "Jazzophone",
+   "aliases": [],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Saxophone",
+   "note": "a woodwind"
+  },
+  {
+   "name": "Sax",
+   "note": "a woodwind"
+  },
+  {
+   "name": "Alto saxophone",
+   "note": "a woodwind"
+  },
+  {
+   "name": "Tenor saxophone",
+   "note": "a woodwind"
+  },
+  {
+   "name": "Soprano saxophone",
+   "note": "a woodwind"
+  },
+  {
+   "name": "Baritone saxophone",
+   "note": "a woodwind"
+  },
+  {
+   "name": "Clarinet",
+   "note": "a woodwind"
+  },
+  {
+   "name": "Bass clarinet",
+   "note": "a woodwind"
+  },
+  {
+   "name": "Flute",
+   "note": "a woodwind"
+  },
+  {
+   "name": "Piccolo",
+   "note": "a woodwind; the piccolo trumpet is brass"
+  },
+  {
+   "name": "Oboe",
+   "note": "a woodwind"
+  },
+  {
+   "name": "Bassoon",
+   "note": "a woodwind"
+  },
+  {
+   "name": "Contrabassoon",
+   "note": "a woodwind"
+  },
+  {
+   "name": "English horn",
+   "note": "a woodwind, despite the name"
+  },
+  {
+   "name": "Cor anglais",
+   "note": "a woodwind"
+  },
+  {
+   "name": "Basset horn",
+   "note": "a clarinet, despite the name"
+  },
+  {
+   "name": "Crumhorn",
+   "note": "a double-reed woodwind, despite the name"
+  },
+  {
+   "name": "Krummhorn",
+   "note": "a double-reed woodwind"
+  },
+  {
+   "name": "Shawm",
+   "note": "a double-reed woodwind"
+  },
+  {
+   "name": "Sarrusophone",
+   "note": "a metal double-reed woodwind"
+  },
+  {
+   "name": "Rothphone",
+   "note": "a reed instrument"
+  },
+  {
+   "name": "Heckelphone",
+   "note": "a woodwind"
+  },
+  {
+   "name": "Saxello",
+   "note": "a woodwind"
+  },
+  {
+   "name": "Tárogató",
+   "note": "a reed woodwind"
+  },
+  {
+   "name": "Alto flute",
+   "note": "a woodwind"
+  },
+  {
+   "name": "Recorder",
+   "note": "a woodwind"
+  },
+  {
+   "name": "Fife",
+   "note": "a woodwind"
+  },
+  {
+   "name": "Tin whistle",
+   "note": "a woodwind"
+  },
+  {
+   "name": "Pan flute",
+   "note": "a woodwind"
+  },
+  {
+   "name": "Ocarina",
+   "note": "a wind instrument without a mouthpiece buzz"
+  },
+  {
+   "name": "Bansuri",
+   "note": "a woodwind"
+  },
+  {
+   "name": "Shakuhachi",
+   "note": "a woodwind"
+  },
+  {
+   "name": "Duduk",
+   "note": "a double-reed woodwind"
+  },
+  {
+   "name": "Zurna",
+   "note": "a double-reed woodwind"
+  },
+  {
+   "name": "Shehnai",
+   "note": "a double-reed woodwind"
+  },
+  {
+   "name": "Nadaswaram",
+   "note": "a double-reed woodwind"
+  },
+  {
+   "name": "Bagpipes",
+   "note": "reed pipes"
+  },
+  {
+   "name": "Harmonica",
+   "note": "a free-reed instrument"
+  },
+  {
+   "name": "Melodica",
+   "note": "a free-reed instrument"
+  },
+  {
+   "name": "Accordion",
+   "note": "a free-reed instrument"
+  },
+  {
+   "name": "Concertina",
+   "note": "a free-reed instrument"
+  },
+  {
+   "name": "Harmonium",
+   "note": "a free-reed instrument"
+  },
+  {
+   "name": "Kazoo",
+   "note": "hummed, not lip-buzzed"
+  },
+  {
+   "name": "Slide whistle",
+   "note": "a whistle"
+  },
+  {
+   "name": "Whistle",
+   "note": "not lip-buzzed"
+  },
+  {
+   "name": "Air horn",
+   "note": "not a lip-buzzed instrument"
+  },
+  {
+   "name": "Car horn",
+   "note": "not an instrument"
+  },
+  {
+   "name": "Foghorn",
+   "note": "not lip-buzzed"
+  },
+  {
+   "name": "Tromba marina",
+   "note": "a bowed string instrument"
+  },
+  {
+   "name": "Trumpet marine",
+   "note": "a bowed string instrument"
+  },
+  {
+   "name": "Bell",
+   "note": "percussion"
+  },
+  {
+   "name": "Cymbals",
+   "note": "percussion, often made of brass"
+  },
+  {
+   "name": "Gong",
+   "note": "percussion"
+  },
+  {
+   "name": "Triangle",
+   "note": "percussion"
+  },
+  {
+   "name": "Glockenspiel",
+   "note": "percussion"
+  },
+  {
+   "name": "Xylophone",
+   "note": "percussion"
+  },
+  {
+   "name": "Vibraphone",
+   "note": "percussion"
+  },
+  {
+   "name": "Drum",
+   "note": "percussion"
+  },
+  {
+   "name": "Snare drum",
+   "note": "percussion"
+  },
+  {
+   "name": "Timpani",
+   "note": "percussion"
+  },
+  {
+   "name": "Tambourine",
+   "note": "percussion"
+  },
+  {
+   "name": "Cowbell",
+   "note": "percussion"
+  },
+  {
+   "name": "Steel drum",
+   "note": "percussion"
+  },
+  {
+   "name": "Handbell",
+   "note": "percussion"
+  },
+  {
+   "name": "Tubular bells",
+   "note": "percussion"
+  },
+  {
+   "name": "Theremin",
+   "note": "electronic"
+  },
+  {
+   "name": "Synthesizer",
+   "note": "electronic"
+  },
+  {
+   "name": "Piano",
+   "note": "a keyboard"
+  },
+  {
+   "name": "Organ",
+   "note": "a keyboard"
+  },
+  {
+   "name": "Pipe organ",
+   "note": "a keyboard"
+  },
+  {
+   "name": "Keyboard",
+   "note": "a keyboard"
+  },
+  {
+   "name": "Harp",
+   "note": "a string instrument"
+  },
+  {
+   "name": "Violin",
+   "note": "a string instrument"
+  },
+  {
+   "name": "Cello",
+   "note": "a string instrument"
+  },
+  {
+   "name": "Double bass",
+   "note": "a string instrument"
+  },
+  {
+   "name": "Guitar",
+   "note": "a string instrument"
+  },
+  {
+   "name": "Banjo",
+   "note": "a string instrument"
+  },
+  {
+   "name": "Ukulele",
+   "note": "a string instrument"
+  },
+  {
+   "name": "Mandolin",
+   "note": "a string instrument"
+  },
+  {
+   "name": "Lute",
+   "note": "a string instrument"
+  },
+  {
+   "name": "Brass",
+   "note": "a metal, not an instrument"
+  }
+ ],
+ "unsure": [],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Brass_instrument",
+  "https://en.wikipedia.org/wiki/List_of_brass_instruments",
+  "https://en.wikipedia.org/wiki/Labrosone"
+ ]
+}

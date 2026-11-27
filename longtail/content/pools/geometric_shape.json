@@ -1,0 +1,1816 @@
+{
+"promptId": "geometric_shape",
+"entries": [
+{
+"id": "monogon",
+"name": "Monogon",
+"fam": 1
+},
+{
+"id": "digon",
+"name": "Digon",
+"aliases": [
+"Bigon"
+],
+"fam": 1
+},
+{
+"id": "triangle",
+"name": "Triangle",
+"aliases": [
+"Trigon",
+"Triángulo",
+"Dreieck",
+"Triangolo",
+"Sankaku"
+],
+"fam": 5
+},
+{
+"id": "quadrilateral",
+"name": "Quadrilateral",
+"aliases": [
+"Tetragon",
+"Quadrangle",
+"Quadrilatero",
+"Cuadrilátero",
+"Quadrilatère",
+"Viereck"
+],
+"fam": 3
+},
+{
+"id": "pentagon",
+"name": "Pentagon",
+"aliases": [
+"Pentágono",
+"Pentagone",
+"Fünfeck"
+],
+"fam": 4
+},
+{
+"id": "hexagon",
+"name": "Hexagon",
+"aliases": [
+"Hexágono",
+"Hexagone",
+"Sechseck",
+"Esagono"
+],
+"fam": 4
+},
+{
+"id": "heptagon",
+"name": "Heptagon",
+"aliases": [
+"Septagon",
+"Heptágono",
+"Heptagone",
+"Siebeneck",
+"Ettagono"
+],
+"fam": 3
+},
+{
+"id": "octagon",
+"name": "Octagon",
+"aliases": [
+"Octogon",
+"Octágono",
+"Octogone",
+"Achteck",
+"Ottagono"
+],
+"fam": 4
+},
+{
+"id": "nonagon",
+"name": "Nonagon",
+"aliases": [
+"Enneagon",
+"Nonágono",
+"Eneágono",
+"Neuneck"
+],
+"fam": 3
+},
+{
+"id": "decagon",
+"name": "Decagon",
+"aliases": [
+"Decágono",
+"Décagone",
+"Zehneck"
+],
+"fam": 3
+},
+{
+"id": "hendecagon",
+"name": "Hendecagon",
+"aliases": [
+"Undecagon",
+"Endecagon",
+"Hendecágono",
+"Elfeck"
+],
+"fam": 2
+},
+{
+"id": "dodecagon",
+"name": "Dodecagon",
+"aliases": [
+"Duodecagon",
+"Dodecágono",
+"Dodécagone",
+"Zwölfeck"
+],
+"fam": 2
+},
+{
+"id": "tridecagon",
+"name": "Tridecagon",
+"aliases": [
+"Triskaidecagon"
+],
+"fam": 1
+},
+{
+"id": "tetradecagon",
+"name": "Tetradecagon",
+"aliases": [
+"Tetrakaidecagon"
+],
+"fam": 1
+},
+{
+"id": "pentadecagon",
+"name": "Pentadecagon",
+"aliases": [
+"Pentakaidecagon"
+],
+"fam": 1
+},
+{
+"id": "hexadecagon",
+"name": "Hexadecagon",
+"aliases": [
+"Hexakaidecagon"
+],
+"fam": 1
+},
+{
+"id": "heptadecagon",
+"name": "Heptadecagon",
+"aliases": [
+"Heptakaidecagon"
+],
+"fam": 1
+},
+{
+"id": "octadecagon",
+"name": "Octadecagon",
+"aliases": [
+"Octakaidecagon"
+],
+"fam": 1
+},
+{
+"id": "enneadecagon",
+"name": "Enneadecagon",
+"aliases": [
+"Enneakaidecagon",
+"Nonadecagon"
+],
+"fam": 1
+},
+{
+"id": "icosagon",
+"name": "Icosagon",
+"fam": 1
+},
+{
+"id": "icositrigon",
+"name": "Icositrigon",
+"aliases": [
+"Icosikaitrigon"
+],
+"fam": 1
+},
+{
+"id": "icositetragon",
+"name": "Icositetragon",
+"aliases": [
+"Icosikaitetragon"
+],
+"fam": 1
+},
+{
+"id": "icosipentagon",
+"name": "Icosipentagon",
+"aliases": [
+"Icosikaipentagon"
+],
+"fam": 1
+},
+{
+"id": "triacontagon",
+"name": "Triacontagon",
+"fam": 1
+},
+{
+"id": "tetracontagon",
+"name": "Tetracontagon",
+"aliases": [
+"Tessaracontagon"
+],
+"fam": 1
+},
+{
+"id": "pentacontagon",
+"name": "Pentacontagon",
+"aliases": [
+"Pentecontagon"
+],
+"fam": 1
+},
+{
+"id": "hexacontagon",
+"name": "Hexacontagon",
+"aliases": [
+"Hexecontagon"
+],
+"fam": 1
+},
+{
+"id": "heptacontagon",
+"name": "Heptacontagon",
+"aliases": [
+"Hebdomecontagon"
+],
+"fam": 1
+},
+{
+"id": "octacontagon",
+"name": "Octacontagon",
+"aliases": [
+"Ogdoecontagon"
+],
+"fam": 1
+},
+{
+"id": "enneacontagon",
+"name": "Enneacontagon",
+"aliases": [
+"Enenecontagon"
+],
+"fam": 1
+},
+{
+"id": "hectogon",
+"name": "Hectogon",
+"aliases": [
+"Hecatontagon"
+],
+"fam": 1
+},
+{
+"id": "chiliagon",
+"name": "Chiliagon",
+"fam": 1
+},
+{
+"id": "myriagon",
+"name": "Myriagon",
+"fam": 1
+},
+{
+"id": "megagon",
+"name": "Megagon",
+"fam": 1
+},
+{
+"id": "apeirogon",
+"name": "Apeirogon",
+"fam": 1
+},
+{
+"id": "polygon",
+"name": "Polygon",
+"aliases": [
+"Polígono",
+"Polygone",
+"Vieleck"
+],
+"fam": 3
+},
+{
+"id": "regular_polygon",
+"name": "Regular polygon",
+"fam": 2
+},
+{
+"id": "equilateral_triangle",
+"name": "Equilateral triangle",
+"aliases": [
+"Regular triangle",
+"Equiangular triangle"
+],
+"fam": 3
+},
+{
+"id": "isosceles_triangle",
+"name": "Isosceles triangle",
+"aliases": [
+"Isoceles triangle"
+],
+"fam": 3
+},
+{
+"id": "scalene_triangle",
+"name": "Scalene triangle",
+"fam": 3
+},
+{
+"id": "right_triangle",
+"name": "Right triangle",
+"aliases": [
+"Right-angled triangle",
+"Right angle triangle",
+"Rectangular triangle"
+],
+"fam": 3
+},
+{
+"id": "acute_triangle",
+"name": "Acute triangle",
+"aliases": [
+"Acute-angled triangle"
+],
+"fam": 2
+},
+{
+"id": "obtuse_triangle",
+"name": "Obtuse triangle",
+"aliases": [
+"Obtuse-angled triangle"
+],
+"fam": 2
+},
+{
+"id": "golden_triangle",
+"name": "Golden triangle",
+"aliases": [
+"Sublime triangle"
+],
+"fam": 1
+},
+{
+"id": "kepler_triangle",
+"name": "Kepler triangle",
+"fam": 1
+},
+{
+"id": "square",
+"name": "Square",
+"aliases": [
+"Cuadrado",
+"Carré",
+"Quadrat",
+"Quadrato",
+"Quadrado",
+"Regular quadrilateral"
+],
+"fam": 5
+},
+{
+"id": "rectangle",
+"name": "Rectangle",
+"aliases": [
+"Oblong",
+"Rectángulo",
+"Rechteck",
+"Rettangolo",
+"Retângulo"
+],
+"fam": 5
+},
+{
+"id": "rhombus",
+"name": "Rhombus",
+"aliases": [
+"Diamond",
+"Lozenge",
+"Rhomb",
+"Rombo",
+"Losange",
+"Raute",
+"Diamond shape"
+],
+"fam": 4
+},
+{
+"id": "parallelogram",
+"name": "Parallelogram",
+"aliases": [
+"Paralelogramo",
+"Parallélogramme",
+"Parallelogramm",
+"Parallelogramma"
+],
+"fam": 4
+},
+{
+"id": "trapezoid",
+"name": "Trapezoid",
+"aliases": [
+"Trapezium",
+"Trapecio",
+"Trapèze",
+"Trapez",
+"Trapezio"
+],
+"fam": 4
+},
+{
+"id": "isosceles_trapezoid",
+"name": "Isosceles trapezoid",
+"aliases": [
+"Isosceles trapezium"
+],
+"fam": 2
+},
+{
+"id": "right_trapezoid",
+"name": "Right trapezoid",
+"aliases": [
+"Right trapezium"
+],
+"fam": 1
+},
+{
+"id": "kite",
+"name": "Kite",
+"aliases": [
+"Deltoid quadrilateral"
+],
+"fam": 3
+},
+{
+"id": "dart",
+"name": "Dart",
+"aliases": [
+"Arrowhead",
+"Concave kite"
+],
+"fam": 1
+},
+{
+"id": "rhomboid",
+"name": "Rhomboid",
+"fam": 2
+},
+{
+"id": "golden_rectangle",
+"name": "Golden rectangle",
+"fam": 2
+},
+{
+"id": "cyclic_quadrilateral",
+"name": "Cyclic quadrilateral",
+"aliases": [
+"Inscribed quadrilateral"
+],
+"fam": 1
+},
+{
+"id": "tangential_quadrilateral",
+"name": "Tangential quadrilateral",
+"aliases": [
+"Circumscribed quadrilateral"
+],
+"fam": 1
+},
+{
+"id": "orthodiagonal_quadrilateral",
+"name": "Orthodiagonal quadrilateral",
+"fam": 1
+},
+{
+"id": "circle",
+"name": "Circle",
+"aliases": [
+"Círculo",
+"Cercle",
+"Kreis",
+"Cerchio"
+],
+"fam": 5
+},
+{
+"id": "disk",
+"name": "Disk",
+"aliases": [
+"Disc"
+],
+"fam": 1
+},
+{
+"id": "oval",
+"name": "Oval",
+"aliases": [
+"Óvalo",
+"Ovale"
+],
+"fam": 4
+},
+{
+"id": "ellipse",
+"name": "Ellipse",
+"aliases": [
+"Elipse",
+"Ellisse"
+],
+"fam": 3
+},
+{
+"id": "semicircle",
+"name": "Semicircle",
+"aliases": [
+"Half circle",
+"Semicírculo",
+"Demi-cercle"
+],
+"fam": 3
+},
+{
+"id": "quarter_circle",
+"name": "Quarter circle",
+"fam": 1
+},
+{
+"id": "circular_sector",
+"name": "Circular sector",
+"aliases": [
+"Sector",
+"Sector of a circle"
+],
+"fam": 2
+},
+{
+"id": "circular_segment",
+"name": "Circular segment",
+"aliases": [
+"Segment of a circle"
+],
+"fam": 1
+},
+{
+"id": "annulus",
+"name": "Annulus",
+"aliases": [
+"Annular region"
+],
+"fam": 2
+},
+{
+"id": "crescent",
+"name": "Crescent",
+"aliases": [
+"Crescent shape"
+],
+"fam": 3
+},
+{
+"id": "lune",
+"name": "Lune",
+"aliases": [
+"Lune of Hippocrates"
+],
+"fam": 1
+},
+{
+"id": "vesica_piscis",
+"name": "Vesica piscis",
+"aliases": [
+"Vesica",
+"Mandorla"
+],
+"fam": 1
+},
+{
+"id": "arbelos",
+"name": "Arbelos",
+"aliases": [
+"Shoemaker's knife"
+],
+"fam": 1
+},
+{
+"id": "salinon",
+"name": "Salinon",
+"fam": 1
+},
+{
+"id": "reuleaux_triangle",
+"name": "Reuleaux triangle",
+"fam": 2
+},
+{
+"id": "reuleaux_polygon",
+"name": "Reuleaux polygon",
+"fam": 1
+},
+{
+"id": "cardioid",
+"name": "Cardioid",
+"fam": 2
+},
+{
+"id": "lemniscate",
+"name": "Lemniscate",
+"aliases": [
+"Lemniscate of Bernoulli"
+],
+"fam": 1
+},
+{
+"id": "astroid",
+"name": "Astroid",
+"aliases": [
+"Tetracuspid"
+],
+"fam": 1
+},
+{
+"id": "deltoid_curve",
+"name": "Deltoid curve",
+"aliases": [
+"Tricuspoid",
+"Steiner curve",
+"Deltoid"
+],
+"fam": 1
+},
+{
+"id": "nephroid",
+"name": "Nephroid",
+"fam": 1
+},
+{
+"id": "limacon",
+"name": "Limaçon",
+"aliases": [
+"Limaçon of Pascal"
+],
+"fam": 1
+},
+{
+"id": "rose_curve",
+"name": "Rose curve",
+"aliases": [
+"Rhodonea curve"
+],
+"fam": 1
+},
+{
+"id": "superellipse",
+"name": "Superellipse",
+"aliases": [
+"Lamé curve"
+],
+"fam": 1
+},
+{
+"id": "squircle",
+"name": "Squircle",
+"fam": 1
+},
+{
+"id": "stadium",
+"name": "Stadium",
+"aliases": [
+"Discorectangle",
+"Obround"
+],
+"fam": 1
+},
+{
+"id": "ogive",
+"name": "Ogive",
+"fam": 1
+},
+{
+"id": "star_polygon",
+"name": "Star polygon",
+"aliases": [
+"Star",
+"Star shape"
+],
+"fam": 3
+},
+{
+"id": "pentagram",
+"name": "Pentagram",
+"aliases": [
+"Pentangle",
+"Star pentagon",
+"Five-pointed star"
+],
+"fam": 3
+},
+{
+"id": "hexagram",
+"name": "Hexagram",
+"aliases": [
+"Star of David",
+"Six-pointed star",
+"Seal of Solomon"
+],
+"fam": 2
+},
+{
+"id": "heptagram",
+"name": "Heptagram",
+"aliases": [
+"Septagram",
+"Seven-pointed star"
+],
+"fam": 1
+},
+{
+"id": "octagram",
+"name": "Octagram",
+"aliases": [
+"Eight-pointed star"
+],
+"fam": 1
+},
+{
+"id": "enneagram",
+"name": "Enneagram",
+"aliases": [
+"Nonagram",
+"Nine-pointed star"
+],
+"fam": 1
+},
+{
+"id": "decagram",
+"name": "Decagram",
+"aliases": [
+"Ten-pointed star"
+],
+"fam": 1
+},
+{
+"id": "koch_snowflake",
+"name": "Koch snowflake",
+"aliases": [
+"Koch star",
+"Koch island"
+],
+"fam": 1
+},
+{
+"id": "sierpinski_triangle",
+"name": "Sierpinski triangle",
+"aliases": [
+"Sierpinski gasket",
+"Sierpinski sieve"
+],
+"fam": 1
+},
+{
+"id": "sierpinski_carpet",
+"name": "Sierpinski carpet",
+"fam": 1
+},
+{
+"id": "menger_sponge",
+"name": "Menger sponge",
+"aliases": [
+"Menger cube",
+"Menger universal curve"
+],
+"fam": 1
+},
+{
+"id": "polyomino",
+"name": "Polyomino",
+"fam": 1
+},
+{
+"id": "tromino",
+"name": "Tromino",
+"aliases": [
+"Triomino"
+],
+"fam": 1
+},
+{
+"id": "tetromino",
+"name": "Tetromino",
+"aliases": [
+"Tetramino",
+"Tetrimino"
+],
+"fam": 1
+},
+{
+"id": "pentomino",
+"name": "Pentomino",
+"fam": 1
+},
+{
+"id": "sphere",
+"name": "Sphere",
+"aliases": [
+"Esfera",
+"Kugel",
+"Sfera"
+],
+"fam": 4
+},
+{
+"id": "ball",
+"name": "Ball",
+"aliases": [
+"Solid sphere"
+],
+"fam": 1
+},
+{
+"id": "cube",
+"name": "Cube",
+"aliases": [
+"Cubo",
+"Würfel",
+"Regular hexahedron",
+"Hexahedron"
+],
+"fam": 4
+},
+{
+"id": "cuboid",
+"name": "Cuboid",
+"aliases": [
+"Rectangular prism",
+"Rectangular cuboid",
+"Rectangular box",
+"Rectangular parallelepiped",
+"Ortoedro"
+],
+"fam": 3
+},
+{
+"id": "cylinder",
+"name": "Cylinder",
+"aliases": [
+"Cilindro",
+"Zylinder",
+"Cylindre",
+"Circular cylinder"
+],
+"fam": 4
+},
+{
+"id": "cone",
+"name": "Cone",
+"aliases": [
+"Cono",
+"Kegel",
+"Circular cone"
+],
+"fam": 4
+},
+{
+"id": "pyramid",
+"name": "Pyramid",
+"aliases": [
+"Pirámide",
+"Pyramide"
+],
+"fam": 4
+},
+{
+"id": "square_pyramid",
+"name": "Square pyramid",
+"aliases": [
+"Square-based pyramid"
+],
+"fam": 2
+},
+{
+"id": "pentagonal_pyramid",
+"name": "Pentagonal pyramid",
+"fam": 1
+},
+{
+"id": "hexagonal_pyramid",
+"name": "Hexagonal pyramid",
+"fam": 1
+},
+{
+"id": "prism",
+"name": "Prism",
+"aliases": [
+"Prisma",
+"Prisme"
+],
+"fam": 3
+},
+{
+"id": "triangular_prism",
+"name": "Triangular prism",
+"fam": 2
+},
+{
+"id": "pentagonal_prism",
+"name": "Pentagonal prism",
+"fam": 1
+},
+{
+"id": "hexagonal_prism",
+"name": "Hexagonal prism",
+"fam": 2
+},
+{
+"id": "octagonal_prism",
+"name": "Octagonal prism",
+"fam": 1
+},
+{
+"id": "hemisphere",
+"name": "Hemisphere",
+"aliases": [
+"Semisphere",
+"Half sphere",
+"Hemisferio"
+],
+"fam": 3
+},
+{
+"id": "torus",
+"name": "Torus",
+"aliases": [
+"Toroid",
+"Tore",
+"Toro",
+"Ring torus"
+],
+"fam": 2
+},
+{
+"id": "frustum",
+"name": "Frustum",
+"aliases": [
+"Frustrum",
+"Truncated cone",
+"Conical frustum",
+"Truncated pyramid"
+],
+"fam": 2
+},
+{
+"id": "ellipsoid",
+"name": "Ellipsoid",
+"aliases": [
+"Elipsoide"
+],
+"fam": 2
+},
+{
+"id": "spheroid",
+"name": "Spheroid",
+"aliases": [
+"Ellipsoid of revolution"
+],
+"fam": 1
+},
+{
+"id": "oblate_spheroid",
+"name": "Oblate spheroid",
+"fam": 1
+},
+{
+"id": "prolate_spheroid",
+"name": "Prolate spheroid",
+"fam": 1
+},
+{
+"id": "ovoid",
+"name": "Ovoid",
+"aliases": [
+"Egg shape"
+],
+"fam": 1
+},
+{
+"id": "paraboloid",
+"name": "Paraboloid",
+"fam": 1
+},
+{
+"id": "hyperboloid",
+"name": "Hyperboloid",
+"fam": 1
+},
+{
+"id": "spherical_cap",
+"name": "Spherical cap",
+"aliases": [
+"Spherical dome"
+],
+"fam": 1
+},
+{
+"id": "capsule",
+"name": "Capsule",
+"aliases": [
+"Spherocylinder"
+],
+"fam": 1
+},
+{
+"id": "bicone",
+"name": "Bicone",
+"aliases": [
+"Dicone"
+],
+"fam": 1
+},
+{
+"id": "steinmetz_solid",
+"name": "Steinmetz solid",
+"aliases": [
+"Bicylinder"
+],
+"fam": 1
+},
+{
+"id": "oloid",
+"name": "Oloid",
+"fam": 1
+},
+{
+"id": "sphericon",
+"name": "Sphericon",
+"fam": 1
+},
+{
+"id": "reuleaux_tetrahedron",
+"name": "Reuleaux tetrahedron",
+"fam": 1
+},
+{
+"id": "gomboc",
+"name": "Gömböc",
+"fam": 1
+},
+{
+"id": "parallelepiped",
+"name": "Parallelepiped",
+"aliases": [
+"Parallelopiped"
+],
+"fam": 1
+},
+{
+"id": "rhombohedron",
+"name": "Rhombohedron",
+"fam": 1
+},
+{
+"id": "antiprism",
+"name": "Antiprism",
+"fam": 1
+},
+{
+"id": "square_antiprism",
+"name": "Square antiprism",
+"fam": 1
+},
+{
+"id": "bipyramid",
+"name": "Bipyramid",
+"aliases": [
+"Dipyramid"
+],
+"fam": 1
+},
+{
+"id": "triangular_bipyramid",
+"name": "Triangular bipyramid",
+"aliases": [
+"Triangular dipyramid"
+],
+"fam": 1
+},
+{
+"id": "pentagonal_bipyramid",
+"name": "Pentagonal bipyramid",
+"aliases": [
+"Pentagonal dipyramid"
+],
+"fam": 1
+},
+{
+"id": "trapezohedron",
+"name": "Trapezohedron",
+"aliases": [
+"Deltohedron",
+"Antidipyramid"
+],
+"fam": 1
+},
+{
+"id": "pentagonal_trapezohedron",
+"name": "Pentagonal trapezohedron",
+"fam": 1
+},
+{
+"id": "pentahedron",
+"name": "Pentahedron",
+"fam": 1
+},
+{
+"id": "heptahedron",
+"name": "Heptahedron",
+"fam": 1
+},
+{
+"id": "decahedron",
+"name": "Decahedron",
+"fam": 1
+},
+{
+"id": "wedge",
+"name": "Wedge",
+"fam": 1
+},
+{
+"id": "polyhedron",
+"name": "Polyhedron",
+"aliases": [
+"Poliedro",
+"Polyèdre",
+"Polyeder"
+],
+"fam": 2
+},
+{
+"id": "platonic_solid",
+"name": "Platonic solid",
+"aliases": [
+"Regular polyhedron",
+"Regular solid"
+],
+"fam": 2
+},
+{
+"id": "tetrahedron",
+"name": "Tetrahedron",
+"aliases": [
+"Triangular pyramid",
+"Tetraedro",
+"Tétraèdre",
+"Tetraeder"
+],
+"fam": 3
+},
+{
+"id": "octahedron",
+"name": "Octahedron",
+"aliases": [
+"Octaedro",
+"Octaèdre",
+"Oktaeder",
+"Square bipyramid"
+],
+"fam": 3
+},
+{
+"id": "dodecahedron",
+"name": "Dodecahedron",
+"aliases": [
+"Dodecaedro",
+"Dodécaèdre",
+"Dodekaeder",
+"Pentagonal dodecahedron"
+],
+"fam": 3
+},
+{
+"id": "icosahedron",
+"name": "Icosahedron",
+"aliases": [
+"Icosaedro",
+"Icosaèdre",
+"Ikosaeder"
+],
+"fam": 3
+},
+{
+"id": "archimedean_solid",
+"name": "Archimedean solid",
+"aliases": [
+"Semiregular polyhedron"
+],
+"fam": 1
+},
+{
+"id": "truncated_tetrahedron",
+"name": "Truncated tetrahedron",
+"fam": 1
+},
+{
+"id": "cuboctahedron",
+"name": "Cuboctahedron",
+"fam": 1
+},
+{
+"id": "truncated_cube",
+"name": "Truncated cube",
+"aliases": [
+"Truncated hexahedron"
+],
+"fam": 1
+},
+{
+"id": "truncated_octahedron",
+"name": "Truncated octahedron",
+"fam": 1
+},
+{
+"id": "rhombicuboctahedron",
+"name": "Rhombicuboctahedron",
+"aliases": [
+"Small rhombicuboctahedron"
+],
+"fam": 1
+},
+{
+"id": "truncated_cuboctahedron",
+"name": "Truncated cuboctahedron",
+"aliases": [
+"Great rhombicuboctahedron"
+],
+"fam": 1
+},
+{
+"id": "snub_cube",
+"name": "Snub cube",
+"aliases": [
+"Snub cuboctahedron"
+],
+"fam": 1
+},
+{
+"id": "icosidodecahedron",
+"name": "Icosidodecahedron",
+"fam": 1
+},
+{
+"id": "truncated_dodecahedron",
+"name": "Truncated dodecahedron",
+"fam": 1
+},
+{
+"id": "truncated_icosahedron",
+"name": "Truncated icosahedron",
+"fam": 1
+},
+{
+"id": "rhombicosidodecahedron",
+"name": "Rhombicosidodecahedron",
+"aliases": [
+"Small rhombicosidodecahedron"
+],
+"fam": 1
+},
+{
+"id": "truncated_icosidodecahedron",
+"name": "Truncated icosidodecahedron",
+"aliases": [
+"Great rhombicosidodecahedron"
+],
+"fam": 1
+},
+{
+"id": "snub_dodecahedron",
+"name": "Snub dodecahedron",
+"aliases": [
+"Snub icosidodecahedron"
+],
+"fam": 1
+},
+{
+"id": "catalan_solid",
+"name": "Catalan solid",
+"fam": 1
+},
+{
+"id": "triakis_tetrahedron",
+"name": "Triakis tetrahedron",
+"fam": 1
+},
+{
+"id": "rhombic_dodecahedron",
+"name": "Rhombic dodecahedron",
+"fam": 1
+},
+{
+"id": "triakis_octahedron",
+"name": "Triakis octahedron",
+"fam": 1
+},
+{
+"id": "tetrakis_hexahedron",
+"name": "Tetrakis hexahedron",
+"fam": 1
+},
+{
+"id": "deltoidal_icositetrahedron",
+"name": "Deltoidal icositetrahedron",
+"aliases": [
+"Trapezoidal icositetrahedron"
+],
+"fam": 1
+},
+{
+"id": "disdyakis_dodecahedron",
+"name": "Disdyakis dodecahedron",
+"aliases": [
+"Hexakis octahedron"
+],
+"fam": 1
+},
+{
+"id": "pentagonal_icositetrahedron",
+"name": "Pentagonal icositetrahedron",
+"fam": 1
+},
+{
+"id": "rhombic_triacontahedron",
+"name": "Rhombic triacontahedron",
+"fam": 1
+},
+{
+"id": "triakis_icosahedron",
+"name": "Triakis icosahedron",
+"fam": 1
+},
+{
+"id": "pentakis_dodecahedron",
+"name": "Pentakis dodecahedron",
+"fam": 1
+},
+{
+"id": "deltoidal_hexecontahedron",
+"name": "Deltoidal hexecontahedron",
+"fam": 1
+},
+{
+"id": "disdyakis_triacontahedron",
+"name": "Disdyakis triacontahedron",
+"aliases": [
+"Hexakis icosahedron"
+],
+"fam": 1
+},
+{
+"id": "pentagonal_hexecontahedron",
+"name": "Pentagonal hexecontahedron",
+"fam": 1
+},
+{
+"id": "stellated_octahedron",
+"name": "Stellated octahedron",
+"aliases": [
+"Stella octangula"
+],
+"fam": 1
+},
+{
+"id": "small_stellated_dodecahedron",
+"name": "Small stellated dodecahedron",
+"fam": 1
+},
+{
+"id": "great_stellated_dodecahedron",
+"name": "Great stellated dodecahedron",
+"fam": 1
+},
+{
+"id": "great_dodecahedron",
+"name": "Great dodecahedron",
+"fam": 1
+},
+{
+"id": "great_icosahedron",
+"name": "Great icosahedron",
+"fam": 1
+},
+{
+"id": "kepler_poinsot_polyhedron",
+"name": "Kepler–Poinsot polyhedron",
+"aliases": [
+"Kepler-Poinsot solid"
+],
+"fam": 1
+},
+{
+"id": "johnson_solid",
+"name": "Johnson solid",
+"fam": 1
+},
+{
+"id": "cupola",
+"name": "Cupola",
+"fam": 1
+},
+{
+"id": "square_cupola",
+"name": "Square cupola",
+"fam": 1
+},
+{
+"id": "pentagonal_rotunda",
+"name": "Pentagonal rotunda",
+"aliases": [
+"Rotunda"
+],
+"fam": 1
+},
+{
+"id": "deltahedron",
+"name": "Deltahedron",
+"fam": 1
+}
+],
+"rejects": [
+{
+"name": "Point",
+"note": "a location, not a shape"
+},
+{
+"name": "Line",
+"note": "not a closed shape"
+},
+{
+"name": "Line segment",
+"note": "not a closed shape"
+},
+{
+"name": "Ray",
+"note": "not a closed shape"
+},
+{
+"name": "Angle",
+"note": "not a shape"
+},
+{
+"name": "Right angle",
+"note": "an angle, not a shape"
+},
+{
+"name": "Vertex",
+"note": "a corner point, not a shape"
+},
+{
+"name": "Edge",
+"note": "part of a shape"
+},
+{
+"name": "Face",
+"note": "part of a solid"
+},
+{
+"name": "Plane",
+"note": "an infinite flat surface, not a shape"
+},
+{
+"name": "Curve",
+"note": "not a named shape"
+},
+{
+"name": "Arc",
+"note": "part of a circle, not a closed shape"
+},
+{
+"name": "Chord",
+"note": "a line segment"
+},
+{
+"name": "Radius",
+"note": "a length, not a shape"
+},
+{
+"name": "Diameter",
+"note": "a length, not a shape"
+},
+{
+"name": "Circumference",
+"note": "a length, not a shape"
+},
+{
+"name": "Perimeter",
+"note": "a measurement"
+},
+{
+"name": "Area",
+"note": "a measurement"
+},
+{
+"name": "Volume",
+"note": "a measurement"
+},
+{
+"name": "Tangent",
+"note": "a line, not a shape"
+},
+{
+"name": "Hypotenuse",
+"note": "a side of a triangle"
+},
+{
+"name": "Diagonal",
+"note": "a line segment"
+},
+{
+"name": "Bisector",
+"note": "a line"
+},
+{
+"name": "Axis",
+"note": "a line"
+},
+{
+"name": "Vector",
+"note": "not a shape"
+},
+{
+"name": "Graph",
+"note": "not a shape"
+},
+{
+"name": "Grid",
+"note": "a pattern, not a shape"
+},
+{
+"name": "Sine wave",
+"note": "a curve, not a shape"
+},
+{
+"name": "Wave",
+"note": "not a mathematical shape"
+},
+{
+"name": "Zigzag",
+"note": "not a mathematical shape"
+},
+{
+"name": "Squiggle",
+"note": "not a mathematical shape"
+},
+{
+"name": "Blob",
+"note": "not a mathematical shape"
+},
+{
+"name": "Shape",
+"note": "not a named shape"
+},
+{
+"name": "Fractal",
+"note": "a class of sets, not a named shape"
+},
+{
+"name": "Infinity",
+"note": "a concept, not a shape"
+},
+{
+"name": "Pi",
+"note": "a number"
+},
+{
+"name": "Teardrop",
+"note": "not a mathematical shape"
+},
+{
+"name": "Arrow",
+"note": "not a mathematical shape"
+},
+{
+"name": "Cross",
+"note": "not a mathematical shape name"
+},
+{
+"name": "Moon",
+"note": "object; the crescent counts"
+},
+{
+"name": "Egg",
+"note": "object; the ovoid counts"
+},
+{
+"name": "Box",
+"note": "object; the cuboid counts"
+},
+{
+"name": "Dice",
+"note": "object; the cube counts"
+},
+{
+"name": "Pentacle",
+"note": "occult symbol; the pentagram counts"
+},
+{
+"name": "Spade",
+"note": "card suit, not a mathematical shape"
+},
+{
+"name": "Club",
+"note": "card suit, not a mathematical shape"
+},
+{
+"name": "Clover",
+"note": "not a mathematical shape"
+},
+{
+"name": "Trefoil",
+"note": "ornament or knot, not a named flat shape"
+},
+{
+"name": "Penrose triangle",
+"note": "impossible figure that cannot exist as a solid"
+},
+{
+"name": "Impossible triangle",
+"note": "Penrose triangle, an impossible figure"
+},
+{
+"name": "Tangram",
+"note": "a puzzle, not a shape"
+},
+{
+"name": "Rubik's cube",
+"note": "a puzzle; the cube counts"
+},
+{
+"name": "Tetris",
+"note": "a game; the tetromino counts"
+},
+{
+"name": "Obelisk",
+"note": "architecture, not a mathematical solid name"
+},
+{
+"name": "Dome",
+"note": "architecture; the hemisphere counts"
+},
+{
+"name": "Arch",
+"note": "architecture, not a mathematical shape"
+},
+{
+"name": "Pillar",
+"note": "architecture, not a mathematical shape"
+},
+{
+"name": "Column",
+"note": "architecture, not a mathematical shape"
+},
+{
+"name": "Tube",
+"note": "object; the cylinder counts"
+},
+{
+"name": "Pipe",
+"note": "object; the cylinder counts"
+},
+{
+"name": "Crystal",
+"note": "object, not a mathematical shape"
+},
+{
+"name": "Gem",
+"note": "object, not a mathematical shape"
+},
+{
+"name": "Hourglass",
+"note": "object, not a mathematical shape"
+},
+{
+"name": "Bowtie",
+"note": "not a mathematical shape name"
+},
+{
+"name": "Chevron",
+"note": "a symbol, not a named polygon"
+},
+{
+"name": "Ring",
+"note": "object; the annulus counts"
+},
+{
+"name": "Donut",
+"note": "food; the torus counts"
+},
+{
+"name": "Sun",
+"note": "object, not a shape"
+},
+{
+"name": "Triangular",
+"note": "adjective, not a shape name"
+},
+{
+"name": "Circular",
+"note": "adjective, not a shape name"
+},
+{
+"name": "Rectangular",
+"note": "adjective, not a shape name"
+},
+{
+"name": "Spherical",
+"note": "adjective, not a shape name"
+},
+{
+"name": "Cubic",
+"note": "adjective, not a shape name"
+},
+{
+"name": "Hexagonal",
+"note": "adjective, not a shape name"
+},
+{
+"name": "Pentagonal",
+"note": "adjective, not a shape name"
+},
+{
+"name": "Octagonal",
+"note": "adjective, not a shape name"
+},
+{
+"name": "Polygonal",
+"note": "adjective, not a shape name"
+},
+{
+"name": "Oblique",
+"note": "adjective, not a shape name"
+},
+{
+"name": "Concave",
+"note": "adjective, not a shape name"
+},
+{
+"name": "Convex",
+"note": "adjective, not a shape name"
+},
+{
+"name": "Symmetry",
+"note": "a property, not a shape"
+},
+{
+"name": "Tessellation",
+"note": "a tiling pattern, not a single shape"
+},
+{
+"name": "Lattice",
+"note": "a pattern, not a shape"
+},
+{
+"name": "Matrix",
+"note": "not a shape"
+},
+{
+"name": "Coordinate",
+"note": "not a shape"
+},
+{
+"name": "Degree",
+"note": "a unit of angle"
+},
+{
+"name": "Square root",
+"note": "an operation, not a shape"
+}
+],
+"unsure": [
+"Parabola",
+"Hyperbola",
+"Spiral",
+"Helix",
+"Möbius strip",
+"Klein bottle",
+"Tesseract",
+"Heart"
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Polygon",
+"https://en.wikipedia.org/wiki/Catalan_solid"
+]
+}

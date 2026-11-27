@@ -1,0 +1,648 @@
+{
+ "promptId": "country_s",
+ "entries": [
+  {
+   "id": "spain",
+   "name": "Spain",
+   "fam": 5,
+   "aliases": [
+    "España",
+    "Espagne",
+    "Spanien",
+    "Spagna",
+    "Espanha",
+    "Kingdom of Spain"
+   ]
+  },
+  {
+   "id": "sweden",
+   "name": "Sweden",
+   "fam": 5,
+   "aliases": [
+    "Sverige",
+    "Suecia",
+    "Schweden",
+    "Svezia",
+    "Sweeden",
+    "Kingdom of Sweden"
+   ]
+  },
+  {
+   "id": "switzerland",
+   "name": "Switzerland",
+   "fam": 5,
+   "aliases": [
+    "Schweiz",
+    "Suisse",
+    "Suiza",
+    "Svizzera",
+    "Suíça",
+    "Helvetia",
+    "Swiss Confederation",
+    "Switserland",
+    "Swizerland",
+    "Switzerlnad"
+   ]
+  },
+  {
+   "id": "south_africa",
+   "name": "South Africa",
+   "fam": 5,
+   "aliases": [
+    "RSA",
+    "Republic of South Africa",
+    "Sudáfrica",
+    "Afrique du Sud",
+    "Südafrika",
+    "África do Sul",
+    "Suid-Afrika",
+    "Mzansi"
+   ]
+  },
+  {
+   "id": "saudi_arabia",
+   "name": "Saudi Arabia",
+   "fam": 4,
+   "aliases": [
+    "Saudi",
+    "KSA",
+    "Kingdom of Saudi Arabia",
+    "Arabia Saudita",
+    "Arabie saoudite",
+    "Saudi-Arabien",
+    "Saudia Arabia"
+   ]
+  },
+  {
+   "id": "south_korea",
+   "name": "South Korea",
+   "fam": 4,
+   "aliases": [
+    "Republic of Korea",
+    "ROK",
+    "Corea del Sur",
+    "Corée du Sud",
+    "Südkorea",
+    "Coreia do Sul",
+    "Corea del Sud",
+    "Hanguk"
+   ]
+  },
+  {
+   "id": "singapore",
+   "name": "Singapore",
+   "fam": 4,
+   "aliases": [
+    "Singapura",
+    "Singapur",
+    "Singapour",
+    "Cingapura",
+    "Republic of Singapore",
+    "Singapoor"
+   ]
+  },
+  {
+   "id": "sri_lanka",
+   "name": "Sri Lanka",
+   "fam": 4,
+   "aliases": [
+    "Shri Lanka",
+    "Sri Lanca",
+    "Democratic Socialist Republic of Sri Lanka"
+   ]
+  },
+  {
+   "id": "syria",
+   "name": "Syria",
+   "fam": 4,
+   "aliases": [
+    "Siria",
+    "Syrie",
+    "Syrien",
+    "Syrian Arab Republic"
+   ]
+  },
+  {
+   "id": "sudan",
+   "name": "Sudan",
+   "fam": 3,
+   "aliases": [
+    "Soudan",
+    "Sudão",
+    "Republic of the Sudan",
+    "The Sudan"
+   ]
+  },
+  {
+   "id": "somalia",
+   "name": "Somalia",
+   "fam": 3,
+   "aliases": [
+    "Somalie",
+    "Somalien",
+    "Soomaaliya",
+    "Federal Republic of Somalia"
+   ]
+  },
+  {
+   "id": "serbia",
+   "name": "Serbia",
+   "fam": 3,
+   "aliases": [
+    "Srbija",
+    "Serbie",
+    "Serbien",
+    "Sérvia",
+    "Republic of Serbia"
+   ]
+  },
+  {
+   "id": "senegal",
+   "name": "Senegal",
+   "fam": 3,
+   "aliases": [
+    "Republic of Senegal",
+    "Senegall"
+   ]
+  },
+  {
+   "id": "south_sudan",
+   "name": "South Sudan",
+   "fam": 3,
+   "aliases": [
+    "Sudán del Sur",
+    "Soudan du Sud",
+    "Südsudan",
+    "Sudão do Sul",
+    "Republic of South Sudan"
+   ]
+  },
+  {
+   "id": "slovakia",
+   "name": "Slovakia",
+   "fam": 3,
+   "aliases": [
+    "Slovensko",
+    "Slovaquie",
+    "Slowakei",
+    "Eslovaquia",
+    "Slovacchia",
+    "Slovak Republic"
+   ]
+  },
+  {
+   "id": "slovenia",
+   "name": "Slovenia",
+   "fam": 3,
+   "aliases": [
+    "Slovenija",
+    "Slovénie",
+    "Slowenien",
+    "Eslovenia",
+    "Republic of Slovenia"
+   ]
+  },
+  {
+   "id": "sierra_leone",
+   "name": "Sierra Leone",
+   "fam": 3,
+   "aliases": [
+    "Sierra Leon",
+    "Serra Leoa",
+    "Sierre Leone",
+    "Republic of Sierra Leone"
+   ]
+  },
+  {
+   "id": "san_marino",
+   "name": "San Marino",
+   "fam": 2,
+   "aliases": [
+    "Republic of San Marino",
+    "Saint-Marin"
+   ]
+  },
+  {
+   "id": "samoa",
+   "name": "Samoa",
+   "fam": 2,
+   "aliases": [
+    "Western Samoa",
+    "Independent State of Samoa"
+   ]
+  },
+  {
+   "id": "seychelles",
+   "name": "Seychelles",
+   "fam": 2,
+   "aliases": [
+    "Seychelle",
+    "Seychells",
+    "Seychellen",
+    "Republic of Seychelles"
+   ]
+  },
+  {
+   "id": "suriname",
+   "name": "Suriname",
+   "fam": 2,
+   "aliases": [
+    "Surinam",
+    "Republic of Suriname"
+   ]
+  },
+  {
+   "id": "solomon_islands",
+   "name": "Solomon Islands",
+   "fam": 2,
+   "aliases": [
+    "Solomons",
+    "Îles Salomon",
+    "Islas Salomón",
+    "Salomonen",
+    "Solomon Island"
+   ]
+  },
+  {
+   "id": "saint_lucia",
+   "name": "Saint Lucia",
+   "fam": 2,
+   "aliases": [
+    "St Lucia",
+    "Santa Lucía",
+    "Sainte-Lucie"
+   ]
+  },
+  {
+   "id": "sao_tome_and_principe",
+   "name": "Sao Tome and Principe",
+   "fam": 1,
+   "aliases": [
+    "Sao Tome",
+    "Sao Tome & Principe",
+    "Santo Tomé y Príncipe",
+    "São Tomé e Príncipe",
+    "Democratic Republic of Sao Tome and Principe"
+   ]
+  },
+  {
+   "id": "saint_kitts_and_nevis",
+   "name": "Saint Kitts and Nevis",
+   "fam": 1,
+   "aliases": [
+    "St Kitts and Nevis",
+    "St Kitts & Nevis",
+    "Saint Kitts",
+    "St Kitts",
+    "Saint Christopher and Nevis",
+    "Federation of Saint Christopher and Nevis",
+    "San Cristóbal y Nieves"
+   ]
+  },
+  {
+   "id": "saint_vincent_and_the_grenadines",
+   "name": "Saint Vincent and the Grenadines",
+   "fam": 1,
+   "aliases": [
+    "St Vincent and the Grenadines",
+    "St Vincent & the Grenadines",
+    "Saint Vincent",
+    "St Vincent",
+    "San Vicente y las Granadinas"
+   ]
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Scotland",
+   "note": "constituent country of the UK, not a sovereign state"
+  },
+  {
+   "name": "Siam",
+   "note": "former name of Thailand"
+  },
+  {
+   "name": "Soviet Union",
+   "note": "dissolved in 1991"
+  },
+  {
+   "name": "USSR",
+   "note": "Soviet Union, dissolved in 1991"
+  },
+  {
+   "name": "Serbia and Montenegro",
+   "note": "former state, split in 2006"
+  },
+  {
+   "name": "Sikkim",
+   "note": "former kingdom, now an Indian state"
+  },
+  {
+   "name": "South Vietnam",
+   "note": "former state, unified with North Vietnam in 1976"
+  },
+  {
+   "name": "South Yemen",
+   "note": "former state, unified with North Yemen in 1990"
+  },
+  {
+   "name": "Southern Rhodesia",
+   "note": "former colony, now Zimbabwe"
+  },
+  {
+   "name": "South West Africa",
+   "note": "former name of Namibia"
+  },
+  {
+   "name": "Saar Protectorate",
+   "note": "former protectorate, now part of Germany"
+  },
+  {
+   "name": "Senegambia",
+   "note": "former confederation of Senegal and the Gambia"
+  },
+  {
+   "name": "Ceylon",
+   "note": "former name of Sri Lanka; does not start with S"
+  },
+  {
+   "name": "Suomi",
+   "note": "Finnish name for Finland; English name starts with F"
+  },
+  {
+   "name": "Shqipëria",
+   "note": "Albanian name for Albania; English name starts with A"
+  },
+  {
+   "name": "Sakartvelo",
+   "note": "Georgian name for Georgia; English name starts with G"
+  },
+  {
+   "name": "El Salvador",
+   "note": "common English name starts with E"
+  },
+  {
+   "name": "Salvador",
+   "note": "El Salvador starts with E; Salvador is also a Brazilian city"
+  },
+  {
+   "name": "State of Palestine",
+   "note": "common English name is Palestine (P)"
+  },
+  {
+   "name": "Korea",
+   "note": "ambiguous; South Korea counts"
+  },
+  {
+   "name": "Sicily",
+   "note": "Italian region and island"
+  },
+  {
+   "name": "Sardinia",
+   "note": "Italian region and island"
+  },
+  {
+   "name": "Siberia",
+   "note": "region of Russia"
+  },
+  {
+   "name": "Saxony",
+   "note": "German state"
+  },
+  {
+   "name": "Silesia",
+   "note": "historical region of Poland, Czechia and Germany"
+  },
+  {
+   "name": "Savoy",
+   "note": "historical region of France and Italy"
+  },
+  {
+   "name": "Slavonia",
+   "note": "region of Croatia"
+  },
+  {
+   "name": "Saarland",
+   "note": "German state"
+  },
+  {
+   "name": "Scandinavia",
+   "note": "region, not a country"
+  },
+  {
+   "name": "Sahara",
+   "note": "desert"
+  },
+  {
+   "name": "Sahel",
+   "note": "region of Africa"
+  },
+  {
+   "name": "Sinai",
+   "note": "Egyptian peninsula"
+  },
+  {
+   "name": "Saint Helena",
+   "note": "British overseas territory"
+  },
+  {
+   "name": "Saint Martin",
+   "note": "French overseas collectivity"
+  },
+  {
+   "name": "Sint Maarten",
+   "note": "constituent country of the Kingdom of the Netherlands, not sovereign"
+  },
+  {
+   "name": "Saint Barthélemy",
+   "note": "French overseas collectivity"
+  },
+  {
+   "name": "Saint Pierre and Miquelon",
+   "note": "French overseas collectivity"
+  },
+  {
+   "name": "Saba",
+   "note": "special municipality of the Netherlands"
+  },
+  {
+   "name": "Sint Eustatius",
+   "note": "special municipality of the Netherlands"
+  },
+  {
+   "name": "Svalbard",
+   "note": "Norwegian archipelago"
+  },
+  {
+   "name": "South Georgia",
+   "note": "British overseas territory"
+  },
+  {
+   "name": "Shetland",
+   "note": "Scottish islands"
+  },
+  {
+   "name": "Sark",
+   "note": "Channel Island, a British Crown dependency"
+  },
+  {
+   "name": "Saint Thomas",
+   "note": "US Virgin Islands island"
+  },
+  {
+   "name": "Saint Croix",
+   "note": "US Virgin Islands island"
+  },
+  {
+   "name": "American Samoa",
+   "note": "US territory; Samoa counts"
+  },
+  {
+   "name": "Society Islands",
+   "note": "part of French Polynesia"
+  },
+  {
+   "name": "Sandwich Islands",
+   "note": "old name for Hawaii"
+  },
+  {
+   "name": "Spice Islands",
+   "note": "Maluku Islands, part of Indonesia"
+  },
+  {
+   "name": "Socotra",
+   "note": "Yemeni island"
+  },
+  {
+   "name": "Sabah",
+   "note": "Malaysian state"
+  },
+  {
+   "name": "Sarawak",
+   "note": "Malaysian state"
+  },
+  {
+   "name": "Sumatra",
+   "note": "Indonesian island"
+  },
+  {
+   "name": "Sulawesi",
+   "note": "Indonesian island"
+  },
+  {
+   "name": "Sealand",
+   "note": "micronation, not recognized"
+  },
+  {
+   "name": "Seborga",
+   "note": "micronation, not recognized"
+  },
+  {
+   "name": "Sokovia",
+   "note": "fictional country (Marvel)"
+  },
+  {
+   "name": "Sparta",
+   "note": "ancient Greek city-state"
+  },
+  {
+   "name": "Sumer",
+   "note": "ancient civilization"
+  },
+  {
+   "name": "Scythia",
+   "note": "ancient region"
+  },
+  {
+   "name": "Sheba",
+   "note": "ancient kingdom"
+  },
+  {
+   "name": "Samarkand",
+   "note": "city in Uzbekistan"
+  },
+  {
+   "name": "Seoul",
+   "note": "capital city of South Korea"
+  },
+  {
+   "name": "Stockholm",
+   "note": "capital city of Sweden"
+  },
+  {
+   "name": "Santiago",
+   "note": "capital city of Chile"
+  },
+  {
+   "name": "Sydney",
+   "note": "Australian city"
+  },
+  {
+   "name": "Shanghai",
+   "note": "Chinese city"
+  },
+  {
+   "name": "Sao Paulo",
+   "note": "Brazilian city"
+  },
+  {
+   "name": "Sofia",
+   "note": "capital city of Bulgaria"
+  },
+  {
+   "name": "Sarajevo",
+   "note": "capital city of Bosnia and Herzegovina"
+  },
+  {
+   "name": "Skopje",
+   "note": "capital city of North Macedonia"
+  },
+  {
+   "name": "Santo Domingo",
+   "note": "capital city of the Dominican Republic"
+  },
+  {
+   "name": "San Salvador",
+   "note": "capital city of El Salvador"
+  },
+  {
+   "name": "San Juan",
+   "note": "capital city of Puerto Rico"
+  },
+  {
+   "name": "South Carolina",
+   "note": "US state"
+  },
+  {
+   "name": "South Dakota",
+   "note": "US state"
+  },
+  {
+   "name": "South Australia",
+   "note": "Australian state"
+  },
+  {
+   "name": "South America",
+   "note": "continent"
+  },
+  {
+   "name": "Sudetenland",
+   "note": "historical region of Czechia"
+  },
+  {
+   "name": "Spanish Sahara",
+   "note": "former Spanish colony, now Western Sahara"
+  }
+ ],
+ "unsure": [
+  "Swaziland",
+  "Somaliland",
+  "South Ossetia",
+  "Sahrawi Republic"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_sovereign_states",
+  "https://www.un.org/en/about-us/member-states",
+  "https://www.aljazeera.com/news/2025/12/26/israel-becomes-first-country-to-recognise-somaliland"
+ ]
+}

@@ -1,0 +1,3282 @@
+{
+ "promptId": "spice_herb",
+ "entries": [
+  {
+   "id": "basil",
+   "name": "Basil",
+   "aliases": [
+    "Sweet basil",
+    "Genovese basil",
+    "Great basil",
+    "Albahaca",
+    "Basilic",
+    "Basilikum",
+    "Basilico",
+    "Manjericão",
+    "Ocimum basilicum"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "thai_basil",
+   "name": "Thai basil",
+   "aliases": [
+    "Horapha",
+    "Anise basil",
+    "Ocimum basilicum var. thyrsiflora"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "holy_basil",
+   "name": "Holy basil",
+   "aliases": [
+    "Tulsi",
+    "Tulasi",
+    "Krapow",
+    "Kaphrao",
+    "Ocimum tenuiflorum",
+    "Ocimum sanctum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lemon_basil",
+   "name": "Lemon basil",
+   "aliases": [
+    "Kemangi",
+    "Ocimum citriodorum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "african_basil",
+   "name": "African basil",
+   "aliases": [
+    "Scent leaf",
+    "Clove basil",
+    "Efirin",
+    "Ocimum gratissimum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "oregano",
+   "name": "Oregano",
+   "aliases": [
+    "Origan",
+    "Origano",
+    "Wild marjoram",
+    "Origanum vulgare"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "mexican_oregano",
+   "name": "Mexican oregano",
+   "aliases": [
+    "Lippia graveolens"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cuban_oregano",
+   "name": "Cuban oregano",
+   "aliases": [
+    "Mexican mint",
+    "Indian borage",
+    "Spanish thyme",
+    "Coleus amboinicus",
+    "Plectranthus amboinicus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "thyme",
+   "name": "Thyme",
+   "aliases": [
+    "Tomillo",
+    "Thym",
+    "Thymian",
+    "Timo",
+    "Tomilho",
+    "Thymus vulgaris",
+    "Common thyme"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "lemon_thyme",
+   "name": "Lemon thyme",
+   "aliases": [
+    "Thymus citriodorus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wild_thyme",
+   "name": "Wild thyme",
+   "aliases": [
+    "Creeping thyme",
+    "Thymus serpyllum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rosemary",
+   "name": "Rosemary",
+   "aliases": [
+    "Romero",
+    "Romarin",
+    "Rosmarin",
+    "Rosmarino",
+    "Alecrim",
+    "Salvia rosmarinus",
+    "Rosmarinus officinalis"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "sage",
+   "name": "Sage",
+   "aliases": [
+    "Salvia",
+    "Sauge",
+    "Salbei",
+    "Common sage",
+    "Garden sage",
+    "Salvia officinalis"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "clary_sage",
+   "name": "Clary sage",
+   "aliases": [
+    "Clary",
+    "Salvia sclarea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "parsley",
+   "name": "Parsley",
+   "aliases": [
+    "Perejil",
+    "Persil",
+    "Petersilie",
+    "Prezzemolo",
+    "Flat-leaf parsley",
+    "Italian parsley",
+    "Curly parsley",
+    "Petroselinum crispum"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "japanese_parsley",
+   "name": "Japanese parsley",
+   "aliases": [
+    "Mitsuba",
+    "Japanese honewort",
+    "Cryptotaenia japonica"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "coriander",
+   "name": "Coriander",
+   "aliases": [
+    "Cilantro",
+    "Coriander leaf",
+    "Coriander seed",
+    "Chinese parsley",
+    "Dhania",
+    "Dhaniya",
+    "Coriandre",
+    "Koriander",
+    "Coentro",
+    "Coriandolo",
+    "Coriandrum sativum"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "vietnamese_coriander",
+   "name": "Vietnamese coriander",
+   "aliases": [
+    "Rau ram",
+    "Vietnamese mint",
+    "Laksa leaf",
+    "Daun kesum",
+    "Persicaria odorata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "culantro",
+   "name": "Culantro",
+   "aliases": [
+    "Recao",
+    "Long coriander",
+    "Sawtooth coriander",
+    "Ngo gai",
+    "Shadow beni",
+    "Mexican coriander",
+    "Eryngium foetidum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mint",
+   "name": "Mint",
+   "aliases": [
+    "Menta",
+    "Menthe",
+    "Minze",
+    "Hortelã",
+    "Pudina",
+    "Mentha"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "spearmint",
+   "name": "Spearmint",
+   "aliases": [
+    "Garden mint",
+    "Mentha spicata"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "peppermint",
+   "name": "Peppermint",
+   "aliases": [
+    "Mentha piperita"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pennyroyal",
+   "name": "Pennyroyal",
+   "aliases": [
+    "Poleo",
+    "Mentha pulegium"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yerba_buena",
+   "name": "Yerba buena",
+   "aliases": [
+    "Hierba buena"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dill",
+   "name": "Dill",
+   "aliases": [
+    "Dill weed",
+    "Dill seed",
+    "Eneldo",
+    "Aneth",
+    "Aneto",
+    "Endro",
+    "Anethum graveolens",
+    "Suva"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "chives",
+   "name": "Chives",
+   "aliases": [
+    "Cebollino",
+    "Ciboulette",
+    "Schnittlauch",
+    "Erba cipollina",
+    "Allium schoenoprasum"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "garlic_chives",
+   "name": "Garlic chives",
+   "aliases": [
+    "Chinese chives",
+    "Chinese leek",
+    "Nira",
+    "Gau choy",
+    "Allium tuberosum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tarragon",
+   "name": "Tarragon",
+   "aliases": [
+    "Estragon",
+    "Dragoncello",
+    "Artemisia dracunculus",
+    "French tarragon"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "marjoram",
+   "name": "Marjoram",
+   "aliases": [
+    "Sweet marjoram",
+    "Mejorana",
+    "Marjolaine",
+    "Majoran",
+    "Maggiorana",
+    "Origanum majorana"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bay_leaf",
+   "name": "Bay leaf",
+   "aliases": [
+    "Bay leaves",
+    "Bay laurel",
+    "Laurel",
+    "Laurel leaf",
+    "Bay",
+    "Laurier",
+    "Lorbeer",
+    "Alloro",
+    "Louro",
+    "Hoja de laurel",
+    "Laurus nobilis",
+    "Sweet bay"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "indian_bay_leaf",
+   "name": "Indian bay leaf",
+   "aliases": [
+    "Tejpat",
+    "Tej patta",
+    "Malabathrum",
+    "Cinnamomum tamala"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "indonesian_bay_leaf",
+   "name": "Indonesian bay leaf",
+   "aliases": [
+    "Salam leaf",
+    "Daun salam",
+    "Syzygium polyanthum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "california_bay_laurel",
+   "name": "California bay laurel",
+   "aliases": [
+    "California bay",
+    "Oregon myrtle",
+    "Umbellularia californica"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "west_indian_bay_leaf",
+   "name": "West Indian bay leaf",
+   "aliases": [
+    "Bay rum tree",
+    "Pimenta racemosa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mexican_bay_leaf",
+   "name": "Mexican bay leaf",
+   "aliases": [
+    "Litsea glaucescens"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lemongrass",
+   "name": "Lemongrass",
+   "aliases": [
+    "Citronella grass",
+    "Serai",
+    "Takrai",
+    "Hierba limón",
+    "Citronnelle",
+    "Zitronengras",
+    "Cymbopogon citratus"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lemon_balm",
+   "name": "Lemon balm",
+   "aliases": [
+    "Melissa",
+    "Toronjil",
+    "Mélisse",
+    "Zitronenmelisse",
+    "Melissa officinalis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lemon_verbena",
+   "name": "Lemon verbena",
+   "aliases": [
+    "Hierba luisa",
+    "Cedrón",
+    "Verveine",
+    "Aloysia citrodora"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lemon_myrtle",
+   "name": "Lemon myrtle",
+   "aliases": [
+    "Backhousia citriodora"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chervil",
+   "name": "Chervil",
+   "aliases": [
+    "Cerfeuil",
+    "Perifollo",
+    "Kerbel",
+    "Cerfoglio",
+    "French parsley",
+    "Anthriscus cerefolium"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lovage",
+   "name": "Lovage",
+   "aliases": [
+    "Levistico",
+    "Livèche",
+    "Liebstöckel",
+    "Maggi herb",
+    "Levisticum officinale"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "savory",
+   "name": "Savory",
+   "aliases": [
+    "Summer savory",
+    "Ajedrea",
+    "Sarriette",
+    "Bohnenkraut",
+    "Satureja",
+    "Satureja hortensis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "winter_savory",
+   "name": "Winter savory",
+   "aliases": [
+    "Satureja montana"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sorrel",
+   "name": "Sorrel",
+   "aliases": [
+    "Common sorrel",
+    "Acedera",
+    "Oseille",
+    "Sauerampfer",
+    "Rumex acetosa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "borage",
+   "name": "Borage",
+   "aliases": [
+    "Starflower",
+    "Borraja",
+    "Bourrache",
+    "Borretsch",
+    "Borago officinalis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "epazote",
+   "name": "Epazote",
+   "aliases": [
+    "Mexican tea",
+    "Wormseed",
+    "Jesuit's tea",
+    "Paico",
+    "Dysphania ambrosioides"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "curry_leaf",
+   "name": "Curry leaf",
+   "aliases": [
+    "Curry leaves",
+    "Kadi patta",
+    "Kari patta",
+    "Karuvepilai",
+    "Sweet neem",
+    "Murraya koenigii"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "kaffir_lime_leaf",
+   "name": "Kaffir lime leaf",
+   "aliases": [
+    "Kaffir lime leaves",
+    "Makrut lime leaf",
+    "Lime leaf",
+    "Lime leaves",
+    "Bai makrut",
+    "Daun jeruk purut",
+    "Citrus hystrix"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "curry_plant",
+   "name": "Curry plant",
+   "aliases": [
+    "Helichrysum italicum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lavender",
+   "name": "Lavender",
+   "aliases": [
+    "Culinary lavender",
+    "Lavanda",
+    "Lavande",
+    "Lavendel",
+    "Lavandula"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "shiso",
+   "name": "Shiso",
+   "aliases": [
+    "Perilla",
+    "Perilla leaf",
+    "Beefsteak plant",
+    "Kkaennip",
+    "Tia to",
+    "Perilla frutescens"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pandan",
+   "name": "Pandan",
+   "aliases": [
+    "Pandan leaf",
+    "Pandan leaves",
+    "Screwpine",
+    "Daun pandan",
+    "Bai toey",
+    "Pandanus amaryllifolius"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hoja_santa",
+   "name": "Hoja santa",
+   "aliases": [
+    "Hierba santa",
+    "Acuyo",
+    "Mexican pepperleaf",
+    "Root beer plant",
+    "Piper auritum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "avocado_leaf",
+   "name": "Avocado leaf",
+   "aliases": [
+    "Avocado leaves",
+    "Hoja de aguacate"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fenugreek_leaf",
+   "name": "Fenugreek leaf",
+   "aliases": [
+    "Kasuri methi",
+    "Methi leaves",
+    "Methi leaf",
+    "Dried fenugreek leaves"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fish_mint",
+   "name": "Fish mint",
+   "aliases": [
+    "Fish leaf",
+    "Chameleon plant",
+    "Diap ca",
+    "Dokudami",
+    "Houttuynia cordata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rice_paddy_herb",
+   "name": "Rice paddy herb",
+   "aliases": [
+    "Ngo om",
+    "Limnophila aromatica"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "papalo",
+   "name": "Pápalo",
+   "aliases": [
+    "Papaloquelite",
+    "Porophyllum ruderale"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "huacatay",
+   "name": "Huacatay",
+   "aliases": [
+    "Black mint",
+    "Peruvian black mint",
+    "Mexican marigold",
+    "Tagetes minuta"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "angelica",
+   "name": "Angelica",
+   "aliases": [
+    "Garden angelica",
+    "Angelica archangelica"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hyssop",
+   "name": "Hyssop",
+   "aliases": [
+    "Hyssopus officinalis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "za_atar_herb",
+   "name": "Za'atar herb",
+   "aliases": [
+    "Syrian oregano",
+    "Lebanese oregano",
+    "Bible hyssop",
+    "Origanum syriacum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rue",
+   "name": "Rue",
+   "aliases": [
+    "Herb of grace",
+    "Ruda",
+    "Ruta graveolens"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sweet_cicely",
+   "name": "Sweet cicely",
+   "aliases": [
+    "Cicely",
+    "Myrrhis odorata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sweet_woodruff",
+   "name": "Sweet woodruff",
+   "aliases": [
+    "Woodruff",
+    "Waldmeister",
+    "Galium odoratum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "salad_burnet",
+   "name": "Salad burnet",
+   "aliases": [
+    "Burnet",
+    "Sanguisorba minor"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "costmary",
+   "name": "Costmary",
+   "aliases": [
+    "Alecost",
+    "Bible leaf",
+    "Tanacetum balsamita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "alexanders",
+   "name": "Alexanders",
+   "aliases": [
+    "Horse parsley",
+    "Smyrnium olusatrum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lemon_ironbark",
+   "name": "Lemon ironbark",
+   "aliases": [
+    "Eucalyptus staigeriana"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "aniseed_myrtle",
+   "name": "Aniseed myrtle",
+   "aliases": [
+    "Anise myrtle",
+    "Syzygium anisatum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cinnamon_myrtle",
+   "name": "Cinnamon myrtle",
+   "aliases": [
+    "Backhousia myrtifolia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "strawberry_gum",
+   "name": "Strawberry gum",
+   "aliases": [
+    "Eucalyptus olida"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mountain_pepper",
+   "name": "Mountain pepper",
+   "aliases": [
+    "Tasmanian pepper",
+    "Tasmanian pepperberry",
+    "Pepperberry",
+    "Mountain pepperberry",
+    "Tasmannia lanceolata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wattleseed",
+   "name": "Wattleseed",
+   "aliases": [
+    "Acacia seed"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kutjera",
+   "name": "Kutjera",
+   "aliases": [
+    "Bush tomato",
+    "Akudjura",
+    "Desert raisin",
+    "Solanum centrale"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mugwort",
+   "name": "Mugwort",
+   "aliases": [
+    "Yomogi",
+    "Ssuk",
+    "Artemisia vulgaris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wormwood",
+   "name": "Wormwood",
+   "aliases": [
+    "Absinthe",
+    "Common wormwood",
+    "Artemisia absinthium"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "elderflower",
+   "name": "Elderflower",
+   "fam": 1
+  },
+  {
+   "id": "moldavian_dragonhead",
+   "name": "Moldavian dragonhead",
+   "aliases": [
+    "Dracocephalum moldavica"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "purslane",
+   "name": "Purslane",
+   "aliases": [
+    "Verdolaga",
+    "Portulaca oleracea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lesser_calamint",
+   "name": "Lesser calamint",
+   "aliases": [
+    "Nepitella",
+    "Nipitella",
+    "Calamint",
+    "Clinopodium nepeta"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kinh_gioi",
+   "name": "Kinh gioi",
+   "aliases": [
+    "Vietnamese balm",
+    "Elsholtzia ciliata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "koseret",
+   "name": "Koseret",
+   "aliases": [
+    "Koseret leaves",
+    "Lippia abyssinica"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jimbu",
+   "name": "Jimbu",
+   "aliases": [
+    "Allium hypsistum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ramsons",
+   "name": "Ramsons",
+   "aliases": [
+    "Wild garlic",
+    "Bear's garlic",
+    "Bärlauch",
+    "Allium ursinum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ramps",
+   "name": "Ramps",
+   "aliases": [
+    "Wild leek",
+    "Allium tricoccum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fennel_pollen",
+   "name": "Fennel pollen",
+   "fam": 1
+  },
+  {
+   "id": "bush_basil",
+   "name": "Bush basil",
+   "aliases": [
+    "Greek basil",
+    "Ocimum minimum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "black_pepper",
+   "name": "Black pepper",
+   "aliases": [
+    "Pepper",
+    "Peppercorn",
+    "Ground pepper",
+    "Pimienta",
+    "Poivre",
+    "Pfeffer",
+    "Pepe",
+    "Pimenta-do-reino",
+    "Kali mirch",
+    "Piper nigrum",
+    "Pimienta negra",
+    "Poivre noir"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "white_pepper",
+   "name": "White pepper",
+   "aliases": [
+    "Pimienta blanca",
+    "Poivre blanc"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "green_peppercorn",
+   "name": "Green peppercorn",
+   "aliases": [
+    "Poivre vert"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pink_peppercorn",
+   "name": "Pink peppercorn",
+   "aliases": [
+    "Pink pepper",
+    "Brazilian pepper",
+    "Peruvian pepper",
+    "Baie rose",
+    "Schinus terebinthifolius",
+    "Schinus molle"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "long_pepper",
+   "name": "Long pepper",
+   "aliases": [
+    "Pippali",
+    "Pipali",
+    "Indian long pepper",
+    "Piper longum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cubeb",
+   "name": "Cubeb",
+   "aliases": [
+    "Cubeb pepper",
+    "Tailed pepper",
+    "Java pepper",
+    "Piper cubeba"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sichuan_pepper",
+   "name": "Sichuan pepper",
+   "aliases": [
+    "Szechuan pepper",
+    "Szechwan pepper",
+    "Sichuan peppercorn",
+    "Szechuan peppercorn",
+    "Huajiao",
+    "Chinese prickly ash",
+    "Zanthoxylum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sansho",
+   "name": "Sansho",
+   "aliases": [
+    "Japanese pepper",
+    "Zanthoxylum piperitum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "timur",
+   "name": "Timur",
+   "aliases": [
+    "Timut pepper",
+    "Timur pepper",
+    "Nepal pepper",
+    "Zanthoxylum armatum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "teppal",
+   "name": "Teppal",
+   "aliases": [
+    "Tirphal",
+    "Zanthoxylum rhetsa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "grains_of_paradise",
+   "name": "Grains of paradise",
+   "aliases": [
+    "Melegueta pepper",
+    "Guinea grains",
+    "Aframomum melegueta"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "alligator_pepper",
+   "name": "Alligator pepper",
+   "aliases": [
+    "Mbongo spice",
+    "Hepper pepper",
+    "Aframomum danielli"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "grains_of_selim",
+   "name": "Grains of Selim",
+   "aliases": [
+    "Kani pepper",
+    "Uda",
+    "Senegal pepper",
+    "Ethiopian pepper",
+    "Xylopia aethiopica"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ashanti_pepper",
+   "name": "Ashanti pepper",
+   "aliases": [
+    "Uziza",
+    "Guinea cubeb",
+    "West African pepper",
+    "Piper guineense"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "voatsiperifery",
+   "name": "Voatsiperifery",
+   "aliases": [
+    "Wild Madagascar pepper",
+    "Piper borbonense"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "allspice",
+   "name": "Allspice",
+   "aliases": [
+    "Pimento berry",
+    "Jamaica pepper",
+    "Myrtle pepper",
+    "Pimienta de Jamaica",
+    "Piment de la Jamaïque",
+    "Pimenta dioica"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "cumin",
+   "name": "Cumin",
+   "aliases": [
+    "Jeera",
+    "Jira",
+    "Comino",
+    "Cumin seed",
+    "Kreuzkümmel",
+    "Cominho",
+    "Cumino",
+    "Cuminum cyminum",
+    "Zira"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "nigella",
+   "name": "Nigella",
+   "aliases": [
+    "Black cumin",
+    "Kalonji",
+    "Nigella seed",
+    "Black seed",
+    "Black onion seed",
+    "Charnushka",
+    "Fennel flower",
+    "Habbat al-barakah",
+    "Nigella sativa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "shahi_jeera",
+   "name": "Shahi jeera",
+   "aliases": [
+    "Kala jeera",
+    "Kala zeera",
+    "Royal cumin",
+    "Bunium persicum",
+    "Elwendia persica"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "caraway",
+   "name": "Caraway",
+   "aliases": [
+    "Caraway seed",
+    "Alcaravea",
+    "Carvi",
+    "Kümmel",
+    "Persian cumin",
+    "Carum carvi"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "fennel",
+   "name": "Fennel",
+   "aliases": [
+    "Fennel seed",
+    "Hinojo",
+    "Fenouil",
+    "Fenchel",
+    "Finocchio",
+    "Funcho",
+    "Saunf",
+    "Sonf",
+    "Foeniculum vulgare"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "anise",
+   "name": "Anise",
+   "aliases": [
+    "Aniseed",
+    "Anise seed",
+    "Anís",
+    "Matalahúga",
+    "Pimpinella anisum"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "star_anise",
+   "name": "Star anise",
+   "aliases": [
+    "Badian",
+    "Badiane",
+    "Anís estrellado",
+    "Chakra phool",
+    "Bajiao",
+    "Illicium verum"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ajwain",
+   "name": "Ajwain",
+   "aliases": [
+    "Carom seed",
+    "Carom",
+    "Ajowan",
+    "Bishop's weed",
+    "Omum",
+    "Thymol seed",
+    "Trachyspermum ammi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fenugreek",
+   "name": "Fenugreek",
+   "aliases": [
+    "Fenugreek seed",
+    "Methi",
+    "Methi seed",
+    "Alholva",
+    "Fenugrec",
+    "Bockshornklee",
+    "Trigonella foenum-graecum"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "blue_fenugreek",
+   "name": "Blue fenugreek",
+   "aliases": [
+    "Utskho suneli",
+    "Blue melilot",
+    "Trigonella caerulea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mustard_seed",
+   "name": "Mustard seed",
+   "aliases": [
+    "Mustard",
+    "Mustard powder",
+    "Yellow mustard seed",
+    "Brown mustard seed",
+    "Black mustard seed",
+    "Rai",
+    "Sarson",
+    "Mostaza",
+    "Moutarde",
+    "Senf",
+    "Senape",
+    "Mostarda",
+    "Dry mustard"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "celery_seed",
+   "name": "Celery seed",
+   "aliases": [
+    "Celery",
+    "Celery leaf",
+    "Apio",
+    "Céleri",
+    "Sellerie",
+    "Apium graveolens"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "poppy_seed",
+   "name": "Poppy seed",
+   "aliases": [
+    "Khus khus",
+    "Mohn",
+    "Amapola",
+    "Pavot",
+    "Papaver somniferum"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sesame",
+   "name": "Sesame",
+   "aliases": [
+    "Sesame seed",
+    "Benne",
+    "Benne seed",
+    "Til",
+    "Ajonjolí",
+    "Sésamo",
+    "Sesam",
+    "Goma",
+    "Sesamum indicum"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "black_sesame",
+   "name": "Black sesame",
+   "aliases": [
+    "Black sesame seed",
+    "Kurogoma"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cardamom",
+   "name": "Cardamom",
+   "aliases": [
+    "Green cardamom",
+    "Cardamon",
+    "Elaichi",
+    "Ilaichi",
+    "Cardamomo",
+    "Cardamome",
+    "Kardamom",
+    "Elettaria cardamomum"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "black_cardamom",
+   "name": "Black cardamom",
+   "aliases": [
+    "Badi elaichi",
+    "Brown cardamom",
+    "Nepal cardamom",
+    "Amomum subulatum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tsao_ko",
+   "name": "Tsao-ko",
+   "aliases": [
+    "Chinese black cardamom",
+    "Cao guo",
+    "Lanxangia tsaoko"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "korarima",
+   "name": "Korarima",
+   "aliases": [
+    "Ethiopian cardamom",
+    "False cardamom",
+    "Aframomum corrorima"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "juniper_berry",
+   "name": "Juniper berry",
+   "aliases": [
+    "Juniper",
+    "Enebro",
+    "Genièvre",
+    "Wacholder",
+    "Ginepro",
+    "Juniperus communis"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sumac",
+   "name": "Sumac",
+   "aliases": [
+    "Sumak",
+    "Sumach",
+    "Zumaque",
+    "Sicilian sumac",
+    "Rhus coriaria"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "annatto",
+   "name": "Annatto",
+   "aliases": [
+    "Achiote",
+    "Achiote seed",
+    "Roucou",
+    "Urucum",
+    "Bixa orellana",
+    "Annatto seed"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mahleb",
+   "name": "Mahleb",
+   "aliases": [
+    "Mahlab",
+    "Mahlepi",
+    "Mahaleb",
+    "St Lucie cherry",
+    "Prunus mahaleb"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "amchur",
+   "name": "Amchur",
+   "aliases": [
+    "Amchoor",
+    "Mango powder",
+    "Dried mango powder"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "anardana",
+   "name": "Anardana",
+   "aliases": [
+    "Dried pomegranate seed",
+    "Pomegranate seed powder"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kokum",
+   "name": "Kokum",
+   "aliases": [
+    "Garcinia indica",
+    "Bhirand"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "malabar_tamarind",
+   "name": "Malabar tamarind",
+   "aliases": [
+    "Kudampuli",
+    "Kodampuli",
+    "Gamboge",
+    "Garcinia gummi-gutta",
+    "Garcinia cambogia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tamarind",
+   "name": "Tamarind",
+   "aliases": [
+    "Imli",
+    "Tamarindo",
+    "Tamarin",
+    "Asam jawa",
+    "Tamarindus indica"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dried_lime",
+   "name": "Dried lime",
+   "aliases": [
+    "Loomi",
+    "Black lime",
+    "Limoo amani",
+    "Omani lime",
+    "Noomi basra"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "barberry",
+   "name": "Barberry",
+   "aliases": [
+    "Zereshk",
+    "Berberis vulgaris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vanilla",
+   "name": "Vanilla",
+   "aliases": [
+    "Vanilla bean",
+    "Vanilla pod",
+    "Vainilla",
+    "Vanille",
+    "Vaniglia",
+    "Baunilha",
+    "Vanilla planifolia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tonka_bean",
+   "name": "Tonka bean",
+   "aliases": [
+    "Tonka",
+    "Cumaru",
+    "Dipteryx odorata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "aidan_fruit",
+   "name": "Aidan fruit",
+   "aliases": [
+    "Prekese",
+    "Tetrapleura tetraptera"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "calabash_nutmeg",
+   "name": "Calabash nutmeg",
+   "aliases": [
+    "African nutmeg",
+    "Ehuru",
+    "Ariwo",
+    "Jamaican nutmeg",
+    "Monodora myristica"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "njangsa",
+   "name": "Njangsa",
+   "aliases": [
+    "Djansang",
+    "Akpi",
+    "Ricinodendron heudelotii"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "golpar",
+   "name": "Golpar",
+   "aliases": [
+    "Persian hogweed",
+    "Angelica seed",
+    "Heracleum persicum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "charoli",
+   "name": "Charoli",
+   "aliases": [
+    "Chironji",
+    "Charoli nut",
+    "Buchanania lanzan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mace",
+   "name": "Mace",
+   "aliases": [
+    "Javitri",
+    "Macis",
+    "Muskatblüte"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chenpi",
+   "name": "Chenpi",
+   "aliases": [
+    "Dried tangerine peel",
+    "Dried orange peel",
+    "Orange peel",
+    "Tangerine peel"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nutmeg",
+   "name": "Nutmeg",
+   "aliases": [
+    "Nuez moscada",
+    "Noix de muscade",
+    "Muskatnuss",
+    "Noce moscata",
+    "Noz-moscada",
+    "Jaiphal",
+    "Myristica fragrans"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "cloves",
+   "name": "Cloves",
+   "aliases": [
+    "Clove",
+    "Clavo",
+    "Clavo de olor",
+    "Clou de girofle",
+    "Gewürznelke",
+    "Chiodi di garofano",
+    "Cravinho",
+    "Laung",
+    "Lavang",
+    "Syzygium aromaticum"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "cinnamon",
+   "name": "Cinnamon",
+   "aliases": [
+    "Canela",
+    "Cannelle",
+    "Zimt",
+    "Cannella",
+    "Dalchini",
+    "True cinnamon",
+    "Ceylon cinnamon",
+    "Cinnamomum verum",
+    "Cinnamon stick"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "cassia",
+   "name": "Cassia",
+   "aliases": [
+    "Chinese cinnamon",
+    "Cassia cinnamon",
+    "Cassia bark",
+    "Cinnamomum cassia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "saigon_cinnamon",
+   "name": "Saigon cinnamon",
+   "aliases": [
+    "Vietnamese cinnamon",
+    "Cinnamomum loureiroi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "indonesian_cinnamon",
+   "name": "Indonesian cinnamon",
+   "aliases": [
+    "Korintje cinnamon",
+    "Padang cassia",
+    "Cinnamomum burmannii"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "white_cinnamon",
+   "name": "White cinnamon",
+   "aliases": [
+    "Canella",
+    "Wild cinnamon",
+    "Canella winterana"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "saffron",
+   "name": "Saffron",
+   "aliases": [
+    "Azafrán",
+    "Safran",
+    "Zafferano",
+    "Açafrão",
+    "Kesar",
+    "Zafran",
+    "Crocus sativus"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "safflower",
+   "name": "Safflower",
+   "aliases": [
+    "Bastard saffron",
+    "Cártamo",
+    "Carthamus tinctorius"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mastic",
+   "name": "Mastic",
+   "aliases": [
+    "Mastiha",
+    "Mastika",
+    "Gum mastic",
+    "Pistacia lentiscus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "capers",
+   "name": "Capers",
+   "aliases": [
+    "Caper",
+    "Caperberry",
+    "Alcaparra",
+    "Câpre",
+    "Kapern",
+    "Capperi",
+    "Capparis spinosa"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "orris_root",
+   "name": "Orris root",
+   "aliases": [
+    "Orris",
+    "Iris root"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "licorice_root",
+   "name": "Licorice root",
+   "aliases": [
+    "Liquorice root",
+    "Licorice",
+    "Liquorice",
+    "Regaliz",
+    "Réglisse",
+    "Glycyrrhiza glabra"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sassafras",
+   "name": "Sassafras",
+   "aliases": [
+    "Filé powder",
+    "Gumbo filé",
+    "Sassafras albidum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spikenard",
+   "name": "Spikenard",
+   "aliases": [
+    "Nard",
+    "Muskroot",
+    "Nardostachys jatamansi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ginger",
+   "name": "Ginger",
+   "aliases": [
+    "Jengibre",
+    "Gingembre",
+    "Ingwer",
+    "Zenzero",
+    "Gengibre",
+    "Adrak",
+    "Sonth",
+    "Saunth",
+    "Shoga",
+    "Zingiber officinale",
+    "Ginger root"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "turmeric",
+   "name": "Turmeric",
+   "aliases": [
+    "Cúrcuma",
+    "Haldi",
+    "Kurkuma",
+    "Indian saffron",
+    "Kunyit",
+    "Ukon",
+    "Curcuma longa"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "galangal",
+   "name": "Galangal",
+   "aliases": [
+    "Galanga",
+    "Greater galangal",
+    "Blue ginger",
+    "Thai ginger",
+    "Lengkuas",
+    "Kha",
+    "Alpinia galanga"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lesser_galangal",
+   "name": "Lesser galangal",
+   "aliases": [
+    "Alpinia officinarum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fingerroot",
+   "name": "Fingerroot",
+   "aliases": [
+    "Chinese keys",
+    "Krachai",
+    "Temu kunci",
+    "Boesenbergia rotunda"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sand_ginger",
+   "name": "Sand ginger",
+   "aliases": [
+    "Kencur",
+    "Aromatic ginger",
+    "Shan nai",
+    "Kaempferia galanga"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zedoary",
+   "name": "Zedoary",
+   "aliases": [
+    "White turmeric",
+    "Kachur",
+    "Curcuma zedoaria"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mango_ginger",
+   "name": "Mango ginger",
+   "aliases": [
+    "Amba haldi",
+    "Curcuma amada"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "torch_ginger",
+   "name": "Torch ginger",
+   "aliases": [
+    "Bunga kantan",
+    "Ginger flower",
+    "Etlingera elatior"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "black_turmeric",
+   "name": "Black turmeric",
+   "aliases": [
+    "Kali haldi",
+    "Curcuma caesia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "asafoetida",
+   "name": "Asafoetida",
+   "aliases": [
+    "Hing",
+    "Asafetida",
+    "Devil's dung",
+    "Stinking gum",
+    "Ferula assafoetida"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "horseradish",
+   "name": "Horseradish",
+   "aliases": [
+    "Rábano picante",
+    "Raifort",
+    "Meerrettich",
+    "Kren",
+    "Cren",
+    "Armoracia rusticana"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "wasabi",
+   "name": "Wasabi",
+   "aliases": [
+    "Japanese horseradish",
+    "Wasabia japonica",
+    "Eutrema japonicum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "garlic",
+   "name": "Garlic",
+   "aliases": [
+    "Ajo",
+    "Ail",
+    "Knoblauch",
+    "Aglio",
+    "Alho",
+    "Lahsun",
+    "Lasun",
+    "Garlic powder",
+    "Garlic clove",
+    "Allium sativum"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "black_garlic",
+   "name": "Black garlic",
+   "fam": 1
+  },
+  {
+   "id": "onion_powder",
+   "name": "Onion powder",
+   "aliases": [
+    "Dried onion",
+    "Onion flakes"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chili_pepper",
+   "name": "Chili pepper",
+   "aliases": [
+    "Chili",
+    "Chilli",
+    "Chile",
+    "Chile pepper",
+    "Chilli pepper",
+    "Hot pepper",
+    "Red pepper",
+    "Chili flakes",
+    "Chilli flakes",
+    "Red pepper flakes",
+    "Crushed red pepper",
+    "Mirch",
+    "Lal mirch",
+    "Ají",
+    "Piment",
+    "Peperoncino"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "paprika",
+   "name": "Paprika",
+   "aliases": [
+    "Pimentón",
+    "Sweet paprika",
+    "Hungarian paprika",
+    "Pimentão-doce"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "smoked_paprika",
+   "name": "Smoked paprika",
+   "aliases": [
+    "Pimentón de la Vera",
+    "Smoked pimentón"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cayenne_pepper",
+   "name": "Cayenne pepper",
+   "aliases": [
+    "Cayenne",
+    "Cayenne chili",
+    "Ground cayenne"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "jalapeno",
+   "name": "Jalapeño",
+   "aliases": [
+    "Jalapeño pepper"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chipotle",
+   "name": "Chipotle",
+   "aliases": [
+    "Chipotle pepper",
+    "Chipotle chili",
+    "Smoked jalapeño"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "habanero",
+   "name": "Habanero",
+   "aliases": [
+    "Habanero pepper",
+    "Habanero chili"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "scotch_bonnet",
+   "name": "Scotch bonnet",
+   "aliases": [
+    "Scotch bonnet pepper",
+    "Bonney pepper",
+    "Caribbean red pepper"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "serrano_pepper",
+   "name": "Serrano pepper",
+   "aliases": [
+    "Serrano",
+    "Serrano chili"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ancho_chili",
+   "name": "Ancho chili",
+   "aliases": [
+    "Ancho",
+    "Ancho pepper",
+    "Dried poblano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "guajillo",
+   "name": "Guajillo",
+   "aliases": [
+    "Guajillo chili",
+    "Guajillo pepper"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pasilla",
+   "name": "Pasilla",
+   "aliases": [
+    "Pasilla chili",
+    "Chile negro"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chile_de_arbol",
+   "name": "Chile de árbol",
+   "aliases": [
+    "Arbol chili",
+    "Arbol pepper"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cascabel_chili",
+   "name": "Cascabel chili",
+   "aliases": [
+    "Cascabel",
+    "Rattle chili"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mulato_chili",
+   "name": "Mulato chili",
+   "aliases": [
+    "Mulato"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "new_mexico_chile",
+   "name": "New Mexico chile",
+   "aliases": [
+    "Hatch chile",
+    "Hatch chili",
+    "Anaheim pepper",
+    "Anaheim chile"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pequin_pepper",
+   "name": "Pequin pepper",
+   "aliases": [
+    "Chile piquín",
+    "Piquin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chiltepin",
+   "name": "Chiltepin",
+   "aliases": [
+    "Bird pepper",
+    "Chile tepin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bird_s_eye_chili",
+   "name": "Bird's eye chili",
+   "aliases": [
+    "Thai chili",
+    "Thai chile",
+    "Bird's eye chilli",
+    "Prik kee noo",
+    "Cili padi",
+    "Siling labuyo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ghost_pepper",
+   "name": "Ghost pepper",
+   "aliases": [
+    "Bhut jolokia",
+    "Naga jolokia",
+    "Ghost chili"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "carolina_reaper",
+   "name": "Carolina Reaper",
+   "aliases": [
+    "Carolina reaper pepper"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kashmiri_chili",
+   "name": "Kashmiri chili",
+   "aliases": [
+    "Kashmiri mirch",
+    "Kashmiri chilli",
+    "Kashmiri red chili"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "byadgi_chili",
+   "name": "Byadgi chili",
+   "aliases": [
+    "Byadagi chilli",
+    "Byadgi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "guntur_chili",
+   "name": "Guntur chili",
+   "aliases": [
+    "Guntur sannam"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gochugaru",
+   "name": "Gochugaru",
+   "aliases": [
+    "Korean chili flakes",
+    "Korean red pepper flakes",
+    "Gochu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "aleppo_pepper",
+   "name": "Aleppo pepper",
+   "aliases": [
+    "Halaby pepper",
+    "Pul biber",
+    "Aleppo chili"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "marash_pepper",
+   "name": "Marash pepper",
+   "aliases": [
+    "Maraş biber",
+    "Maras pepper",
+    "Kirmizi biber"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "urfa_biber",
+   "name": "Urfa biber",
+   "aliases": [
+    "Isot pepper",
+    "Urfa pepper"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "piment_d_espelette",
+   "name": "Piment d'Espelette",
+   "aliases": [
+    "Espelette pepper",
+    "Espelette"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "peri_peri",
+   "name": "Peri-peri",
+   "aliases": [
+    "Piri piri",
+    "Pili pili",
+    "African bird's eye chili"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "aji_amarillo",
+   "name": "Ají amarillo",
+   "aliases": [
+    "Yellow chili pepper"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rocoto",
+   "name": "Rocoto",
+   "aliases": [
+    "Rocoto pepper",
+    "Locoto"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "aji_panca",
+   "name": "Ají panca",
+   "fam": 1
+  },
+  {
+   "id": "tabasco_pepper",
+   "name": "Tabasco pepper",
+   "aliases": [
+    "Tabasco chili"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fresno_chili",
+   "name": "Fresno chili",
+   "aliases": [
+    "Fresno pepper"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "togarashi",
+   "name": "Togarashi",
+   "aliases": [
+    "Japanese chili",
+    "Takanotsume"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "facing_heaven_pepper",
+   "name": "Facing heaven pepper",
+   "aliases": [
+    "Chaotian jiao",
+    "Tianjin pepper",
+    "Tien tsin pepper"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "guindilla",
+   "name": "Guindilla",
+   "aliases": [
+    "Guindilla pepper"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "curry_powder",
+   "name": "Curry powder",
+   "aliases": [
+    "Madras curry powder",
+    "Poudre de curry",
+    "Currypulver"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "garam_masala",
+   "name": "Garam masala",
+   "aliases": [
+    "Garam masala powder"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "chili_powder",
+   "name": "Chili powder",
+   "aliases": [
+    "Chilli powder",
+    "Chile powder",
+    "Chili seasoning"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "five_spice_powder",
+   "name": "Five-spice powder",
+   "aliases": [
+    "Chinese five-spice",
+    "Five spice",
+    "Wu xiang fen",
+    "Ngũ vị hương"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "za_atar",
+   "name": "Za'atar",
+   "aliases": [
+    "Zatar",
+    "Zahtar"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ras_el_hanout",
+   "name": "Ras el hanout",
+   "aliases": [
+    "Ras el hanut",
+    "Ras al hanout"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "herbes_de_provence",
+   "name": "Herbes de Provence",
+   "aliases": [
+    "Herbs de Provence",
+    "Provençal herbs"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "italian_seasoning",
+   "name": "Italian seasoning",
+   "aliases": [
+    "Italian herbs",
+    "Italian herb mix"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cajun_seasoning",
+   "name": "Cajun seasoning",
+   "aliases": [
+    "Cajun spice",
+    "Cajun spice mix",
+    "Creole seasoning",
+    "Tony Chachere's"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "old_bay",
+   "name": "Old Bay",
+   "aliases": [
+    "Old Bay seasoning"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jerk_seasoning",
+   "name": "Jerk seasoning",
+   "aliases": [
+    "Jerk spice",
+    "Jamaican jerk seasoning",
+    "Jerk rub",
+    "Jerk"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "berbere",
+   "name": "Berbere",
+   "aliases": [
+    "Ethiopian spice blend"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mitmita",
+   "name": "Mitmita",
+   "fam": 1
+  },
+  {
+   "id": "baharat",
+   "name": "Baharat",
+   "aliases": [
+    "Seven spice",
+    "Lebanese seven spice"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chaat_masala",
+   "name": "Chaat masala",
+   "aliases": [
+    "Chat masala"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "panch_phoron",
+   "name": "Panch phoron",
+   "aliases": [
+    "Panch phoran",
+    "Bengali five spice",
+    "Paanch phoron"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tandoori_masala",
+   "name": "Tandoori masala",
+   "aliases": [
+    "Tandoori spice",
+    "Tandoori seasoning"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sambar_powder",
+   "name": "Sambar powder",
+   "aliases": [
+    "Sambar masala",
+    "Sambhar powder"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rasam_powder",
+   "name": "Rasam powder",
+   "aliases": [
+    "Rasam podi",
+    "Rasam masala"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chana_masala_powder",
+   "name": "Chana masala powder",
+   "aliases": [
+    "Chole masala",
+    "Chana masala spice"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pav_bhaji_masala",
+   "name": "Pav bhaji masala",
+   "aliases": [
+    "Pav bhaji masala powder"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "biryani_masala",
+   "name": "Biryani masala",
+   "aliases": [
+    "Biryani spice mix"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "goda_masala",
+   "name": "Goda masala",
+   "aliases": [
+    "Kala masala",
+    "Kaala masala"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kitchen_king_masala",
+   "name": "Kitchen king masala",
+   "aliases": [
+    "Kitchen king"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bafat",
+   "name": "Bafat",
+   "aliases": [
+    "Bafat powder"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vadouvan",
+   "name": "Vadouvan",
+   "aliases": [
+    "Vadouvan curry"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "advieh",
+   "name": "Advieh",
+   "aliases": [
+    "Advieh spice"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hawaij",
+   "name": "Hawaij",
+   "aliases": [
+    "Hawayij",
+    "Hawaij spice"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dukkah",
+   "name": "Dukkah",
+   "aliases": [
+    "Duqqa",
+    "Dukka"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tabil",
+   "name": "Tabil",
+   "aliases": [
+    "Tabil spice"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "qalat_daqqa",
+   "name": "Qâlat daqqa",
+   "aliases": [
+    "Tunisian five spice"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "suya_spice",
+   "name": "Suya spice",
+   "aliases": [
+    "Yaji",
+    "Suya pepper",
+    "Suya seasoning"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "khmeli_suneli",
+   "name": "Khmeli suneli",
+   "fam": 1
+  },
+  {
+   "id": "shichimi_togarashi",
+   "name": "Shichimi togarashi",
+   "aliases": [
+    "Shichimi",
+    "Nanami togarashi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "furikake",
+   "name": "Furikake",
+   "aliases": [
+    "Furikake seasoning"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "thirteen_spice_powder",
+   "name": "Thirteen-spice powder",
+   "aliases": [
+    "Shisan xiang",
+    "13 spice"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hung_liu",
+   "name": "Húng lìu",
+   "fam": 1
+  },
+  {
+   "id": "bumbu",
+   "name": "Bumbu",
+   "aliases": [
+    "Bumbu dasar",
+    "Bumbu paste"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "thuna_paha",
+   "name": "Thuna paha",
+   "aliases": [
+    "Sri Lankan curry powder"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pumpkin_pie_spice",
+   "name": "Pumpkin pie spice",
+   "aliases": [
+    "Pumpkin spice",
+    "Pumpkin spice mix"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mixed_spice",
+   "name": "Mixed spice",
+   "aliases": [
+    "Pudding spice"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "apple_pie_spice",
+   "name": "Apple pie spice",
+   "aliases": [
+    "Apple pie spice mix"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mulling_spices",
+   "name": "Mulling spices",
+   "aliases": [
+    "Mulling spice"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "quatre_epices",
+   "name": "Quatre épices",
+   "aliases": [
+    "Four spice"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fines_herbes",
+   "name": "Fines herbes",
+   "aliases": [
+    "Fine herbs"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bouquet_garni",
+   "name": "Bouquet garni",
+   "aliases": [
+    "Bouquet garnie"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "persillade",
+   "name": "Persillade",
+   "fam": 1
+  },
+  {
+   "id": "pickling_spice",
+   "name": "Pickling spice",
+   "fam": 1
+  },
+  {
+   "id": "montreal_steak_spice",
+   "name": "Montreal steak spice",
+   "aliases": [
+    "Montreal steak seasoning"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lemon_pepper",
+   "name": "Lemon pepper",
+   "aliases": [
+    "Lemon pepper seasoning"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "poultry_seasoning",
+   "name": "Poultry seasoning",
+   "aliases": [
+    "Poultry spice"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "taco_seasoning",
+   "name": "Taco seasoning",
+   "aliases": [
+    "Taco spice",
+    "Taco mix"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fajita_seasoning",
+   "name": "Fajita seasoning",
+   "aliases": [
+    "Fajita spice"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "adobo_seasoning",
+   "name": "Adobo seasoning",
+   "aliases": [
+    "Adobo",
+    "Adobo powder"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sazon",
+   "name": "Sazón",
+   "aliases": [
+    "Sazón seasoning"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "recado_rojo",
+   "name": "Recado rojo",
+   "aliases": [
+    "Achiote paste"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "colombo_powder",
+   "name": "Colombo powder",
+   "aliases": [
+    "Poudre de colombo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "everything_bagel_seasoning",
+   "name": "Everything bagel seasoning",
+   "aliases": [
+    "Everything seasoning",
+    "Everything bagel spice"
+   ],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Salt",
+   "note": "mineral, excluded by the rules"
+  },
+  {
+   "name": "Sea salt",
+   "note": "salt, excluded by the rules"
+  },
+  {
+   "name": "Table salt",
+   "note": "salt, excluded by the rules"
+  },
+  {
+   "name": "Kosher salt",
+   "note": "salt, excluded by the rules"
+  },
+  {
+   "name": "Himalayan salt",
+   "note": "salt, excluded by the rules"
+  },
+  {
+   "name": "Pink salt",
+   "note": "salt, excluded by the rules"
+  },
+  {
+   "name": "Black salt",
+   "note": "mineral salt (kala namak), excluded by the rules"
+  },
+  {
+   "name": "Kala namak",
+   "note": "mineral salt, excluded by the rules"
+  },
+  {
+   "name": "Rock salt",
+   "note": "salt, excluded by the rules"
+  },
+  {
+   "name": "Fleur de sel",
+   "note": "salt, excluded by the rules"
+  },
+  {
+   "name": "MSG",
+   "note": "monosodium glutamate, not plant-based"
+  },
+  {
+   "name": "Monosodium glutamate",
+   "note": "flavor enhancer, not plant-based"
+  },
+  {
+   "name": "Ajinomoto",
+   "note": "MSG brand, not plant-based"
+  },
+  {
+   "name": "Sugar",
+   "note": "sweetener, not a spice or herb"
+  },
+  {
+   "name": "Brown sugar",
+   "note": "sweetener, not a spice or herb"
+  },
+  {
+   "name": "Honey",
+   "note": "animal product, not a spice or herb"
+  },
+  {
+   "name": "Maple syrup",
+   "note": "sweetener, not a spice or herb"
+  },
+  {
+   "name": "Stevia",
+   "note": "sweetener, not a seasoning"
+  },
+  {
+   "name": "Molasses",
+   "note": "sweetener, not a spice or herb"
+  },
+  {
+   "name": "Soy sauce",
+   "note": "condiment, not a spice or herb"
+  },
+  {
+   "name": "Fish sauce",
+   "note": "condiment, not plant-based"
+  },
+  {
+   "name": "Oyster sauce",
+   "note": "condiment, not plant-based"
+  },
+  {
+   "name": "Worcestershire sauce",
+   "note": "sauce, not a spice or herb"
+  },
+  {
+   "name": "Vinegar",
+   "note": "condiment, not a spice or herb"
+  },
+  {
+   "name": "Balsamic vinegar",
+   "note": "condiment, not a spice or herb"
+  },
+  {
+   "name": "Ketchup",
+   "note": "condiment, not a spice or herb"
+  },
+  {
+   "name": "Mayonnaise",
+   "note": "condiment, not a spice or herb"
+  },
+  {
+   "name": "Hot sauce",
+   "note": "sauce, not a spice or herb"
+  },
+  {
+   "name": "Sriracha",
+   "note": "sauce, not a spice or herb"
+  },
+  {
+   "name": "Tabasco sauce",
+   "note": "sauce, not a spice or herb"
+  },
+  {
+   "name": "Tabasco",
+   "note": "sauce brand; the tabasco pepper counts"
+  },
+  {
+   "name": "Salsa",
+   "note": "sauce, not a spice or herb"
+  },
+  {
+   "name": "Pesto",
+   "note": "sauce, not a spice or herb"
+  },
+  {
+   "name": "Chimichurri",
+   "note": "sauce, not a spice or herb"
+  },
+  {
+   "name": "Gochujang",
+   "note": "fermented paste, not a spice or herb"
+  },
+  {
+   "name": "Miso",
+   "note": "fermented paste, not a spice or herb"
+  },
+  {
+   "name": "Tahini",
+   "note": "sesame paste, not a seasoning"
+  },
+  {
+   "name": "Hummus",
+   "note": "dip, not a seasoning"
+  },
+  {
+   "name": "Chutney",
+   "note": "condiment, not a spice or herb"
+  },
+  {
+   "name": "Olive oil",
+   "note": "oil, not a spice or herb"
+  },
+  {
+   "name": "Butter",
+   "note": "dairy, not a spice or herb"
+  },
+  {
+   "name": "Lemon",
+   "note": "fruit; lemongrass, lemon balm and lemon verbena count"
+  },
+  {
+   "name": "Lime",
+   "note": "fruit; kaffir lime leaf and dried lime count"
+  },
+  {
+   "name": "Orange",
+   "note": "fruit, not a spice or herb"
+  },
+  {
+   "name": "Lemon juice",
+   "note": "juice, not a spice or herb"
+  },
+  {
+   "name": "Tomato",
+   "note": "vegetable, not a spice or herb"
+  },
+  {
+   "name": "Onion",
+   "note": "vegetable; onion powder counts"
+  },
+  {
+   "name": "Shallot",
+   "note": "vegetable, not a spice or herb"
+  },
+  {
+   "name": "Leek",
+   "note": "vegetable, not a spice or herb"
+  },
+  {
+   "name": "Scallion",
+   "note": "vegetable, not a spice or herb"
+  },
+  {
+   "name": "Green onion",
+   "note": "vegetable, not a spice or herb"
+  },
+  {
+   "name": "Spring onion",
+   "note": "vegetable, not a spice or herb"
+  },
+  {
+   "name": "Bell pepper",
+   "note": "vegetable; paprika counts"
+  },
+  {
+   "name": "Carrot",
+   "note": "vegetable"
+  },
+  {
+   "name": "Potato",
+   "note": "vegetable"
+  },
+  {
+   "name": "Spinach",
+   "note": "leafy vegetable, not an herb"
+  },
+  {
+   "name": "Lettuce",
+   "note": "salad green, not an herb"
+  },
+  {
+   "name": "Kale",
+   "note": "vegetable"
+  },
+  {
+   "name": "Cabbage",
+   "note": "vegetable"
+  },
+  {
+   "name": "Mushroom",
+   "note": "fungus, not a plant seasoning"
+  },
+  {
+   "name": "Seaweed",
+   "note": "algae, not a plant seasoning"
+  },
+  {
+   "name": "Nori",
+   "note": "seaweed, not a plant seasoning"
+  },
+  {
+   "name": "Kombu",
+   "note": "seaweed, not a plant seasoning"
+  },
+  {
+   "name": "Bonito flakes",
+   "note": "fish, not plant-based"
+  },
+  {
+   "name": "Katsuobushi",
+   "note": "fish, not plant-based"
+  },
+  {
+   "name": "Dashi",
+   "note": "stock, not a spice or herb"
+  },
+  {
+   "name": "Bouillon",
+   "note": "stock, not a spice or herb"
+  },
+  {
+   "name": "Stock cube",
+   "note": "stock, not a spice or herb"
+  },
+  {
+   "name": "Cocoa",
+   "note": "not a spice or herb"
+  },
+  {
+   "name": "Chocolate",
+   "note": "not a spice or herb"
+  },
+  {
+   "name": "Coffee",
+   "note": "beverage, not a spice or herb"
+  },
+  {
+   "name": "Tea",
+   "note": "beverage, not a spice or herb"
+  },
+  {
+   "name": "Matcha",
+   "note": "tea powder, not a seasoning"
+  },
+  {
+   "name": "Flour",
+   "note": "staple, not a seasoning"
+  },
+  {
+   "name": "Cornstarch",
+   "note": "thickener, not a seasoning"
+  },
+  {
+   "name": "Baking soda",
+   "note": "leavening, not a seasoning"
+  },
+  {
+   "name": "Baking powder",
+   "note": "leavening, not a seasoning"
+  },
+  {
+   "name": "Yeast",
+   "note": "fungus, not a seasoning"
+  },
+  {
+   "name": "Nutritional yeast",
+   "note": "fungus, not a plant seasoning"
+  },
+  {
+   "name": "Gelatin",
+   "note": "animal product"
+  },
+  {
+   "name": "Rice",
+   "note": "grain, not a seasoning"
+  },
+  {
+   "name": "Peanut",
+   "note": "nut, not a seasoning"
+  },
+  {
+   "name": "Almond",
+   "note": "nut, not a seasoning"
+  },
+  {
+   "name": "Walnut",
+   "note": "nut, not a seasoning"
+  },
+  {
+   "name": "Pine nut",
+   "note": "nut, not a seasoning"
+  },
+  {
+   "name": "Coconut",
+   "note": "fruit, not a seasoning"
+  },
+  {
+   "name": "Pistachio",
+   "note": "nut, not a seasoning"
+  },
+  {
+   "name": "Cannabis",
+   "note": "not a culinary herb"
+  },
+  {
+   "name": "Marijuana",
+   "note": "not a culinary herb"
+  },
+  {
+   "name": "Weed",
+   "note": "not a culinary herb"
+  },
+  {
+   "name": "Tobacco",
+   "note": "not a culinary herb"
+  },
+  {
+   "name": "Catnip",
+   "note": "not a culinary herb"
+  },
+  {
+   "name": "Aloe vera",
+   "note": "not a culinary herb"
+  },
+  {
+   "name": "Echinacea",
+   "note": "medicinal herb, not used in cooking"
+  },
+  {
+   "name": "St John's wort",
+   "note": "medicinal herb, not used in cooking"
+  },
+  {
+   "name": "Valerian",
+   "note": "medicinal herb, not used in cooking"
+  },
+  {
+   "name": "Ginkgo",
+   "note": "medicinal, not used as a seasoning"
+  },
+  {
+   "name": "Ginseng",
+   "note": "medicinal root, not a seasoning"
+  },
+  {
+   "name": "Kratom",
+   "note": "not a culinary herb"
+  },
+  {
+   "name": "Sagebrush",
+   "note": "not culinary sage"
+  },
+  {
+   "name": "Mint sauce",
+   "note": "sauce; mint counts"
+  },
+  {
+   "name": "Garlic bread",
+   "note": "dish; garlic counts"
+  },
+  {
+   "name": "Ginger ale",
+   "note": "drink; ginger counts"
+  },
+  {
+   "name": "Cinnamon roll",
+   "note": "pastry; cinnamon counts"
+  },
+  {
+   "name": "Pepperoni",
+   "note": "sausage, not a spice"
+  },
+  {
+   "name": "Pimento",
+   "note": "the cherry pepper is a vegetable; allspice counts"
+  },
+  {
+   "name": "Rose water",
+   "note": "flavoring water, not a spice or herb"
+  },
+  {
+   "name": "Orange blossom water",
+   "note": "flavoring water, not a spice or herb"
+  },
+  {
+   "name": "Liquid smoke",
+   "note": "flavoring, not a spice or herb"
+  },
+  {
+   "name": "Maggi",
+   "note": "seasoning sauce brand, not a spice or herb"
+  },
+  {
+   "name": "Bovril",
+   "note": "meat extract"
+  },
+  {
+   "name": "Marmite",
+   "note": "yeast extract, not plant-based"
+  },
+  {
+   "name": "Vegemite",
+   "note": "yeast extract, not plant-based"
+  },
+  {
+   "name": "Spice",
+   "note": "not a named spice"
+  },
+  {
+   "name": "Herb",
+   "note": "not a named herb"
+  },
+  {
+   "name": "Seasoning",
+   "note": "not a named seasoning"
+  },
+  {
+   "name": "Potpourri",
+   "note": "dried flowers for scent, not cooking"
+  }
+ ],
+ "unsure": [
+  "Celery salt",
+  "Garlic salt",
+  "Seasoned salt",
+  "Tajín",
+  "Harissa",
+  "Truffle",
+  "Masala"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_culinary_herbs_and_spices",
+  "https://en.wikipedia.org/wiki/Spice_mix"
+ ]
+}

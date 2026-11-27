@@ -1,0 +1,6545 @@
+{
+ "promptId": "animated_film",
+ "entries": [
+  {
+   "id": "toy_story",
+   "name": "Toy Story",
+   "aliases": [
+    "Toy Story 1",
+    "Toy Story (1995)"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "frozen",
+   "name": "Frozen",
+   "aliases": [
+    "Frozen (2013)",
+    "La Reine des neiges",
+    "Die Eiskönigin",
+    "Frozen: El reino del hielo",
+    "Frozen – Il regno di ghiaccio",
+    "Frozen: Uma Aventura Congelante"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "the_lion_king",
+   "name": "The Lion King",
+   "aliases": [
+    "Lion King",
+    "El Rey León",
+    "Le Roi lion",
+    "Der König der Löwen",
+    "Il re leone",
+    "O Rei Leão",
+    "The Lion King (1994)"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "shrek",
+   "name": "Shrek",
+   "aliases": [
+    "Shrek (2001)",
+    "Shrek 1"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "finding_nemo",
+   "name": "Finding Nemo",
+   "aliases": [
+    "Buscando a Nemo",
+    "Le Monde de Nemo",
+    "Findet Nemo",
+    "Alla ricerca di Nemo",
+    "Procurando Nemo"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "aladdin",
+   "name": "Aladdin",
+   "aliases": [
+    "Aladdin (1992)",
+    "Aladino"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "beauty_and_the_beast",
+   "name": "Beauty and the Beast",
+   "aliases": [
+    "Beauty and the Beast (1991)",
+    "La Bella y la Bestia",
+    "La Belle et la Bête",
+    "Die Schöne und das Biest",
+    "La bella e la bestia",
+    "A Bela e a Fera"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "the_little_mermaid",
+   "name": "The Little Mermaid",
+   "aliases": [
+    "Little Mermaid",
+    "The Little Mermaid (1989)",
+    "La Sirenita",
+    "La Petite Sirène",
+    "Arielle die Meerjungfrau",
+    "La sirenetta",
+    "A Pequena Sereia"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "snow_white_and_the_seven_dwarfs",
+   "name": "Snow White and the Seven Dwarfs",
+   "aliases": [
+    "Snow White",
+    "Blancanieves y los siete enanitos",
+    "Blanche-Neige et les Sept Nains",
+    "Schneewittchen und die sieben Zwerge",
+    "Biancaneve e i sette nani",
+    "Branca de Neve e os Sete Anões"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "cinderella",
+   "name": "Cinderella",
+   "aliases": [
+    "Cinderella (1950)",
+    "La Cenicienta",
+    "Cendrillon",
+    "Cenerentola",
+    "Cinderela",
+    "Aschenputtel"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "up",
+   "name": "Up",
+   "aliases": [
+    "Up (2009)",
+    "Là-haut",
+    "Up: Altas Aventuras",
+    "Up: Una aventura de altura"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "cars",
+   "name": "Cars",
+   "aliases": [
+    "Cars (2006)",
+    "Cars: Una aventura sobre ruedas",
+    "Carros"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "moana",
+   "name": "Moana",
+   "aliases": [
+    "Vaiana",
+    "Moana (2016)",
+    "Moana: Um Mar de Aventuras"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "coco",
+   "name": "Coco",
+   "aliases": [
+    "Coco (2017)",
+    "Viva – A Vida é uma Festa"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "inside_out",
+   "name": "Inside Out",
+   "aliases": [
+    "Intensa-Mente",
+    "Del revés",
+    "Alles steht Kopf",
+    "Divertida Mente",
+    "Inside Out (2015)"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "despicable_me",
+   "name": "Despicable Me",
+   "aliases": [
+    "Mi villano favorito",
+    "Moi, moche et méchant",
+    "Ich – Einfach unverbesserlich",
+    "Cattivissimo me",
+    "Meu Malvado Favorito"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "minions",
+   "name": "Minions",
+   "aliases": [
+    "Minions (2015)",
+    "Los Minions",
+    "Les Minions"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "kung_fu_panda",
+   "name": "Kung Fu Panda",
+   "aliases": [
+    "Kung Fu Panda (2008)",
+    "Kung Fu Panda 1"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "madagascar",
+   "name": "Madagascar",
+   "aliases": [
+    "Madagascar (2005)",
+    "Madagascar 1"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "ice_age",
+   "name": "Ice Age",
+   "aliases": [
+    "Ice Age (2002)",
+    "La era de hielo",
+    "L'Âge de glace",
+    "Ice Age: La edad de hielo",
+    "A Era do Gelo",
+    "L'era glaciale"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "monsters_inc",
+   "name": "Monsters, Inc.",
+   "aliases": [
+    "Monsters Incorporated",
+    "Monstruos, S.A.",
+    "Monstres et Cie",
+    "Die Monster AG",
+    "Monsters & Co.",
+    "Monstros S.A."
+   ],
+   "fam": 4
+  },
+  {
+   "id": "the_incredibles",
+   "name": "The Incredibles",
+   "aliases": [
+    "Incredibles",
+    "Los Increíbles",
+    "Les Indestructibles",
+    "Die Unglaublichen",
+    "Gli Incredibili",
+    "Os Incríveis"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "zootopia",
+   "name": "Zootopia",
+   "aliases": [
+    "Zootropolis",
+    "Zoomania",
+    "Zootopie",
+    "Zootopia (2016)"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "tangled",
+   "name": "Tangled",
+   "aliases": [
+    "Enredados",
+    "Rapunzel – Neu verföhnt",
+    "Raiponce",
+    "Rapunzel – L'intreccio della torre",
+    "Enrolados"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "ratatouille",
+   "name": "Ratatouille",
+   "aliases": [
+    "Ratatouille (2007)"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "wall_e",
+   "name": "WALL-E",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "spirited_away",
+   "name": "Spirited Away",
+   "aliases": [
+    "Sen to Chihiro no Kamikakushi",
+    "Sen to Chihiro",
+    "El viaje de Chihiro",
+    "Le Voyage de Chihiro",
+    "Chihiros Reise ins Zauberland",
+    "La città incantata",
+    "A Viagem de Chihiro"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "encanto",
+   "name": "Encanto",
+   "aliases": [
+    "Encanto (2021)"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "bambi",
+   "name": "Bambi",
+   "aliases": [
+    "Bambi (1942)"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "toy_story_2",
+   "name": "Toy Story 2",
+   "aliases": [
+    "Toy Story II"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "toy_story_3",
+   "name": "Toy Story 3",
+   "aliases": [
+    "Toy Story III"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "shrek_2",
+   "name": "Shrek 2",
+   "aliases": [
+    "Shrek II"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "frozen_ii",
+   "name": "Frozen II",
+   "aliases": [
+    "Frozen 2",
+    "La Reine des neiges 2",
+    "Die Eiskönigin 2"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "mulan",
+   "name": "Mulan",
+   "aliases": [
+    "Mulan (1998)"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "the_jungle_book",
+   "name": "The Jungle Book",
+   "aliases": [
+    "Jungle Book",
+    "The Jungle Book (1967)",
+    "El libro de la selva",
+    "Le Livre de la jungle",
+    "Das Dschungelbuch",
+    "Il libro della giungla",
+    "Mogli – O Menino Lobo"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "lilo_and_stitch",
+   "name": "Lilo & Stitch",
+   "aliases": [
+    "Lilo and Stitch",
+    "Lilo & Stitch (2002)",
+    "Lilo y Stitch"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "how_to_train_your_dragon",
+   "name": "How to Train Your Dragon",
+   "aliases": [
+    "How to Train Your Dragon (2010)",
+    "Cómo entrenar a tu dragón",
+    "Drachenzähmen leicht gemacht",
+    "Como Treinar o Seu Dragão"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "the_nightmare_before_christmas",
+   "name": "The Nightmare Before Christmas",
+   "aliases": [
+    "Nightmare Before Christmas",
+    "Tim Burton's The Nightmare Before Christmas",
+    "Pesadilla antes de Navidad",
+    "L'Étrange Noël de monsieur Jack"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "spider_man_into_the_spider_verse",
+   "name": "Spider-Man: Into the Spider-Verse",
+   "aliases": [
+    "Into the Spider-Verse",
+    "Spider-Man: Un nuevo universo"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "toy_story_4",
+   "name": "Toy Story 4",
+   "aliases": [
+    "Toy Story IV"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "toy_story_5",
+   "name": "Toy Story 5",
+   "aliases": [
+    "Toy Story V"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pinocchio",
+   "name": "Pinocchio",
+   "aliases": [
+    "Pinocchio (1940)",
+    "Pinocho",
+    "Pinóquio"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "dumbo",
+   "name": "Dumbo",
+   "aliases": [
+    "Dumbo (1941)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "peter_pan",
+   "name": "Peter Pan",
+   "aliases": [
+    "Peter Pan (1953)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "alice_in_wonderland",
+   "name": "Alice in Wonderland",
+   "aliases": [
+    "Alice in Wonderland (1951)",
+    "Alicia en el país de las maravillas",
+    "Alice au pays des merveilles"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lady_and_the_tramp",
+   "name": "Lady and the Tramp",
+   "aliases": [
+    "Lady and the Tramp (1955)",
+    "La dama y el vagabundo",
+    "La Belle et le Clochard"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sleeping_beauty",
+   "name": "Sleeping Beauty",
+   "aliases": [
+    "Sleeping Beauty (1959)",
+    "La bella durmiente",
+    "La Belle au bois dormant",
+    "Dornröschen"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "one_hundred_and_one_dalmatians",
+   "name": "One Hundred and One Dalmatians",
+   "aliases": [
+    "101 Dalmatians",
+    "101 Dalmatians (1961)",
+    "One Hundred and One Dalmations",
+    "101 dálmatas",
+    "Les 101 Dalmatiens"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "fantasia",
+   "name": "Fantasia",
+   "aliases": [
+    "Fantasia (1940)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "hercules",
+   "name": "Hercules",
+   "aliases": [
+    "Hercules (1997)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tarzan",
+   "name": "Tarzan",
+   "aliases": [
+    "Tarzan (1999)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pocahontas",
+   "name": "Pocahontas",
+   "aliases": [
+    "Pocahontas (1995)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "the_hunchback_of_notre_dame",
+   "name": "The Hunchback of Notre Dame",
+   "aliases": [
+    "Hunchback of Notre Dame",
+    "El jorobado de Notre Dame",
+    "Le Bossu de Notre-Dame"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "the_emperor_s_new_groove",
+   "name": "The Emperor's New Groove",
+   "aliases": [
+    "Emperor's New Groove",
+    "Las locuras del emperador",
+    "Kuzco l'empereur mégalo"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "robin_hood",
+   "name": "Robin Hood",
+   "aliases": [
+    "Robin Hood (1973)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "the_aristocats",
+   "name": "The Aristocats",
+   "aliases": [
+    "Aristocats",
+    "Los aristogatos",
+    "Les Aristochats"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "the_fox_and_the_hound",
+   "name": "The Fox and the Hound",
+   "aliases": [
+    "Fox and the Hound",
+    "Tod y Toby",
+    "Rox et Rouky"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "the_princess_and_the_frog",
+   "name": "The Princess and the Frog",
+   "aliases": [
+    "Princess and the Frog",
+    "Tiana y el sapo",
+    "La Princesse et la Grenouille"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "wreck_it_ralph",
+   "name": "Wreck-It Ralph",
+   "aliases": [
+    "Ralph el demoledor",
+    "Les Mondes de Ralph",
+    "Ralph Reichts"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ralph_breaks_the_internet",
+   "name": "Ralph Breaks the Internet",
+   "aliases": [
+    "Wreck-It Ralph 2",
+    "Ralph Breaks the Internet: Wreck-It Ralph 2",
+    "WiFi Ralph"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "big_hero_6",
+   "name": "Big Hero 6",
+   "aliases": [
+    "Big Hero Six",
+    "Grandes héroes",
+    "Les Nouveaux Héros",
+    "Baymax – Riesiges Robowabohu"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "moana_2",
+   "name": "Moana 2",
+   "aliases": [
+    "Vaiana 2"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "zootopia_2",
+   "name": "Zootopia 2",
+   "aliases": [
+    "Zootropolis 2",
+    "Zoomania 2",
+    "Zootopie 2"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "raya_and_the_last_dragon",
+   "name": "Raya and the Last Dragon",
+   "aliases": [
+    "Raya y el último dragón"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "wish",
+   "name": "Wish",
+   "aliases": [
+    "Wish (2023)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "strange_world",
+   "name": "Strange World",
+   "aliases": [
+    "Strange World (2022)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "brave",
+   "name": "Brave",
+   "aliases": [
+    "Brave (2012)",
+    "Merida – Legende der Highlands",
+    "Ribelle – The Brave"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "a_bug_s_life",
+   "name": "A Bug's Life",
+   "aliases": [
+    "Bug's Life",
+    "1001 pattes",
+    "Das große Krabbeln"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "finding_dory",
+   "name": "Finding Dory",
+   "aliases": [
+    "Buscando a Dory",
+    "Le Monde de Dory",
+    "Findet Dorie"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "monsters_university",
+   "name": "Monsters University",
+   "aliases": [
+    "Monsters U",
+    "Monstruos University"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "incredibles_2",
+   "name": "Incredibles 2",
+   "aliases": [
+    "The Incredibles 2",
+    "Los Increíbles 2",
+    "Les Indestructibles 2"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "inside_out_2",
+   "name": "Inside Out 2",
+   "aliases": [
+    "Intensa-Mente 2",
+    "Del revés 2",
+    "Alles steht Kopf 2",
+    "Divertida Mente 2"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cars_2",
+   "name": "Cars 2",
+   "aliases": [
+    "Cars II"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cars_3",
+   "name": "Cars 3",
+   "aliases": [
+    "Cars III"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "soul",
+   "name": "Soul",
+   "aliases": [
+    "Soul (2020)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "luca",
+   "name": "Luca",
+   "aliases": [
+    "Luca (2021)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "onward",
+   "name": "Onward",
+   "aliases": [
+    "Onward (2020)",
+    "Onward: Keine halben Sachen"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "turning_red",
+   "name": "Turning Red",
+   "aliases": [
+    "Red (2022)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "elemental",
+   "name": "Elemental",
+   "aliases": [
+    "Elemental (2023)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lightyear",
+   "name": "Lightyear",
+   "aliases": [
+    "Lightyear (2022)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "the_good_dinosaur",
+   "name": "The Good Dinosaur",
+   "aliases": [
+    "Good Dinosaur",
+    "Un gran dinosaurio"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "elio",
+   "name": "Elio",
+   "aliases": [
+    "Elio (2025)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hoppers",
+   "name": "Hoppers",
+   "aliases": [
+    "Hoppers (2026)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "despicable_me_2",
+   "name": "Despicable Me 2",
+   "aliases": [
+    "Mi villano favorito 2"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "despicable_me_3",
+   "name": "Despicable Me 3",
+   "aliases": [
+    "Mi villano favorito 3"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "despicable_me_4",
+   "name": "Despicable Me 4",
+   "aliases": [
+    "Mi villano favorito 4"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "minions_the_rise_of_gru",
+   "name": "Minions: The Rise of Gru",
+   "aliases": [
+    "Minions 2",
+    "The Rise of Gru",
+    "Minions: Nace un villano"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "minions_and_monsters",
+   "name": "Minions & Monsters",
+   "aliases": [
+    "Minions and Monsters",
+    "Minions 3"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_secret_life_of_pets",
+   "name": "The Secret Life of Pets",
+   "aliases": [
+    "Secret Life of Pets",
+    "Mascotas",
+    "Comme des bêtes"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "the_secret_life_of_pets_2",
+   "name": "The Secret Life of Pets 2",
+   "aliases": [
+    "Secret Life of Pets 2",
+    "Mascotas 2"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sing",
+   "name": "Sing",
+   "aliases": [
+    "Sing (2016)",
+    "¡Canta!"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sing_2",
+   "name": "Sing 2",
+   "aliases": [
+    "Sing 2 (2021)",
+    "¡Canta! 2"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_lorax",
+   "name": "The Lorax",
+   "aliases": [
+    "Dr. Seuss' The Lorax",
+    "The Lorax (2012)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "the_grinch",
+   "name": "The Grinch",
+   "aliases": [
+    "Dr. Seuss' The Grinch",
+    "The Grinch (2018)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "the_super_mario_bros_movie",
+   "name": "The Super Mario Bros. Movie",
+   "aliases": [
+    "Super Mario Bros. Movie",
+    "Mario Movie",
+    "Super Mario Bros. La película",
+    "Super Mario Movie"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "the_super_mario_galaxy_movie",
+   "name": "The Super Mario Galaxy Movie",
+   "aliases": [
+    "Super Mario Galaxy Movie",
+    "Mario Galaxy Movie",
+    "Super Mario Bros. Movie 2"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "migration",
+   "name": "Migration",
+   "aliases": [
+    "Migration (2023)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "shrek_the_third",
+   "name": "Shrek the Third",
+   "aliases": [
+    "Shrek 3",
+    "Shrek III"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "shrek_forever_after",
+   "name": "Shrek Forever After",
+   "aliases": [
+    "Shrek 4",
+    "Shrek: The Final Chapter",
+    "Shrek para siempre"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "puss_in_boots",
+   "name": "Puss in Boots",
+   "aliases": [
+    "Puss in Boots (2011)",
+    "El gato con botas"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "puss_in_boots_the_last_wish",
+   "name": "Puss in Boots: The Last Wish",
+   "aliases": [
+    "Puss in Boots 2",
+    "El gato con botas: el último deseo"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "kung_fu_panda_2",
+   "name": "Kung Fu Panda 2",
+   "aliases": [
+    "Kung Fu Panda II"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "kung_fu_panda_3",
+   "name": "Kung Fu Panda 3",
+   "aliases": [
+    "Kung Fu Panda III"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kung_fu_panda_4",
+   "name": "Kung Fu Panda 4",
+   "aliases": [
+    "Kung Fu Panda IV"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "madagascar_escape_2_africa",
+   "name": "Madagascar: Escape 2 Africa",
+   "aliases": [
+    "Madagascar 2"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "madagascar_3_europe_s_most_wanted",
+   "name": "Madagascar 3: Europe's Most Wanted",
+   "aliases": [
+    "Madagascar 3"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "how_to_train_your_dragon_2",
+   "name": "How to Train Your Dragon 2",
+   "aliases": [
+    "HTTYD 2",
+    "Cómo entrenar a tu dragón 2"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "how_to_train_your_dragon_the_hidden_world",
+   "name": "How to Train Your Dragon: The Hidden World",
+   "aliases": [
+    "How to Train Your Dragon 3",
+    "HTTYD 3"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_prince_of_egypt",
+   "name": "The Prince of Egypt",
+   "aliases": [
+    "Prince of Egypt",
+    "El príncipe de Egipto"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "the_road_to_el_dorado",
+   "name": "The Road to El Dorado",
+   "aliases": [
+    "Road to El Dorado",
+    "El Dorado (2000)",
+    "La ruta hacia El Dorado"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "antz",
+   "name": "Antz",
+   "aliases": [
+    "Hormigaz",
+    "Fourmiz"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shark_tale",
+   "name": "Shark Tale",
+   "aliases": [
+    "El espantatiburones",
+    "Gang de requins"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bee_movie",
+   "name": "Bee Movie",
+   "aliases": [
+    "Bee Movie (2007)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "megamind",
+   "name": "Megamind",
+   "aliases": [
+    "Megamente"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "over_the_hedge",
+   "name": "Over the Hedge",
+   "aliases": [
+    "Vecinos invasores"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "monsters_vs_aliens",
+   "name": "Monsters vs. Aliens",
+   "aliases": [
+    "Monstruos contra alienígenas"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_croods",
+   "name": "The Croods",
+   "aliases": [
+    "Croods",
+    "Los Croods"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "the_boss_baby",
+   "name": "The Boss Baby",
+   "aliases": [
+    "Boss Baby",
+    "Un jefe en pañales",
+    "Baby Boss"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "trolls",
+   "name": "Trolls",
+   "aliases": [
+    "Trolls (2016)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "the_bad_guys",
+   "name": "The Bad Guys",
+   "aliases": [
+    "Bad Guys",
+    "Los tipos malos"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "the_wild_robot",
+   "name": "The Wild Robot",
+   "aliases": [
+    "Wild Robot",
+    "Robot salvaje",
+    "Le Robot sauvage",
+    "Der wilde Roboter"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "spirit_stallion_of_the_cimarron",
+   "name": "Spirit: Stallion of the Cimarron",
+   "aliases": [
+    "Spirit: El corcel indomable"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chicken_run",
+   "name": "Chicken Run",
+   "aliases": [
+    "Chicken Run (2000)",
+    "Pollitos en fuga"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ice_age_the_meltdown",
+   "name": "Ice Age: The Meltdown",
+   "aliases": [
+    "Ice Age 2",
+    "La era de hielo 2"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ice_age_dawn_of_the_dinosaurs",
+   "name": "Ice Age: Dawn of the Dinosaurs",
+   "aliases": [
+    "Ice Age 3",
+    "La era de hielo 3"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ice_age_continental_drift",
+   "name": "Ice Age: Continental Drift",
+   "aliases": [
+    "Ice Age 4",
+    "La era de hielo 4"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rio",
+   "name": "Rio",
+   "aliases": [
+    "Rio (2011)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "robots",
+   "name": "Robots",
+   "aliases": [
+    "Robots (2005)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "horton_hears_a_who",
+   "name": "Horton Hears a Who!",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hotel_transylvania",
+   "name": "Hotel Transylvania",
+   "aliases": [
+    "Hotel Transylvania (2012)",
+    "Hotel Transilvania"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "hotel_transylvania_2",
+   "name": "Hotel Transylvania 2",
+   "aliases": [
+    "Hotel Transilvania 2"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cloudy_with_a_chance_of_meatballs",
+   "name": "Cloudy with a Chance of Meatballs",
+   "aliases": [
+    "Cloudy with a Chance of Meatballs 1",
+    "Lluvia de hamburguesas"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "spider_man_across_the_spider_verse",
+   "name": "Spider-Man: Across the Spider-Verse",
+   "aliases": [
+    "Across the Spider-Verse",
+    "Spider-Verse 2",
+    "Spider-Man: A través del Spider-Verso"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "kpop_demon_hunters",
+   "name": "KPop Demon Hunters",
+   "aliases": [
+    "Las guerreras k-pop",
+    "KPop Demon Hunters (2025)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "the_mitchells_vs_the_machines",
+   "name": "The Mitchells vs. the Machines",
+   "aliases": [
+    "Mitchells vs the Machines"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "surf_s_up",
+   "name": "Surf's Up",
+   "aliases": [
+    "Locos por el surf"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_angry_birds_movie",
+   "name": "The Angry Birds Movie",
+   "aliases": [
+    "Angry Birds Movie",
+    "Angry Birds: La película"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "the_lego_movie",
+   "name": "The Lego Movie",
+   "aliases": [
+    "Lego Movie",
+    "La gran aventura Lego"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "the_lego_batman_movie",
+   "name": "The Lego Batman Movie",
+   "aliases": [
+    "Lego Batman Movie"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "the_iron_giant",
+   "name": "The Iron Giant",
+   "aliases": [
+    "Iron Giant",
+    "El gigante de hierro"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "happy_feet",
+   "name": "Happy Feet",
+   "aliases": [
+    "Happy Feet (2006)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "the_polar_express",
+   "name": "The Polar Express",
+   "aliases": [
+    "Polar Express",
+    "El expreso polar"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "corpse_bride",
+   "name": "Corpse Bride",
+   "aliases": [
+    "Tim Burton's Corpse Bride",
+    "El cadáver de la novia",
+    "Les Noces funèbres"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "coraline",
+   "name": "Coraline",
+   "aliases": [
+    "Coraline (2009)",
+    "Los mundos de Coraline"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "fantastic_mr_fox",
+   "name": "Fantastic Mr. Fox",
+   "aliases": [
+    "El fantástico Sr. Fox"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "isle_of_dogs",
+   "name": "Isle of Dogs",
+   "aliases": [
+    "Isle of Dogs (2018)",
+    "Isla de perros"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_simpsons_movie",
+   "name": "The Simpsons Movie",
+   "aliases": [
+    "Simpsons Movie",
+    "Los Simpson: la película",
+    "Les Simpson, le film"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "the_spongebob_squarepants_movie",
+   "name": "The SpongeBob SquarePants Movie",
+   "aliases": [
+    "SpongeBob Movie",
+    "SpongeBob SquarePants Movie",
+    "Bob Esponja: la película"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "south_park_bigger_longer_and_uncut",
+   "name": "South Park: Bigger, Longer & Uncut",
+   "aliases": [
+    "South Park Movie",
+    "South Park: Bigger Longer and Uncut"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rango",
+   "name": "Rango",
+   "aliases": [
+    "Rango (2011)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "the_land_before_time",
+   "name": "The Land Before Time",
+   "aliases": [
+    "Land Before Time",
+    "En busca del valle encantado"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "an_american_tail",
+   "name": "An American Tail",
+   "aliases": [
+    "American Tail",
+    "Fievel y el nuevo mundo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "anastasia",
+   "name": "Anastasia",
+   "aliases": [
+    "Anastasia (1997)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "all_dogs_go_to_heaven",
+   "name": "All Dogs Go to Heaven",
+   "aliases": [
+    "Todos los perros van al cielo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_secret_of_nimh",
+   "name": "The Secret of NIMH",
+   "aliases": [
+    "Secret of NIMH",
+    "La ratoncita valiente"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "watership_down",
+   "name": "Watership Down",
+   "aliases": [
+    "Watership Down (1978)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "my_neighbor_totoro",
+   "name": "My Neighbor Totoro",
+   "aliases": [
+    "Tonari no Totoro",
+    "Mi vecino Totoro",
+    "Mon voisin Totoro",
+    "Mein Nachbar Totoro",
+    "Il mio vicino Totoro",
+    "Meu Amigo Totoro",
+    "My Neighbour Totoro"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "princess_mononoke",
+   "name": "Princess Mononoke",
+   "aliases": [
+    "Mononoke-hime",
+    "La princesa Mononoke",
+    "Princesse Mononoké",
+    "Prinzessin Mononoke"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "howl_s_moving_castle",
+   "name": "Howl's Moving Castle",
+   "aliases": [
+    "Hauru no Ugoku Shiro",
+    "El castillo ambulante",
+    "Le Château ambulant",
+    "Das wandelnde Schloss",
+    "Il castello errante di Howl"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "kiki_s_delivery_service",
+   "name": "Kiki's Delivery Service",
+   "aliases": [
+    "Majo no Takkyūbin",
+    "Kiki's Delivery",
+    "Nicky, la aprendiz de bruja",
+    "Kiki la petite sorcière"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "grave_of_the_fireflies",
+   "name": "Grave of the Fireflies",
+   "aliases": [
+    "Hotaru no Haka",
+    "La tumba de las luciérnagas",
+    "Le Tombeau des lucioles"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ponyo",
+   "name": "Ponyo",
+   "aliases": [
+    "Ponyo on the Cliff by the Sea",
+    "Gake no Ue no Ponyo",
+    "Ponyo en el acantilado"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "the_boy_and_the_heron",
+   "name": "The Boy and the Heron",
+   "aliases": [
+    "Kimitachi wa Dō Ikiru ka",
+    "El niño y la garza",
+    "Le Garçon et le Héron"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "your_name",
+   "name": "Your Name",
+   "aliases": [
+    "Kimi no Na wa"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "akira",
+   "name": "Akira",
+   "aliases": [
+    "Akira (1988)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ghost_in_the_shell",
+   "name": "Ghost in the Shell",
+   "aliases": [
+    "Ghost in the Shell (1995)",
+    "Kōkaku Kidōtai"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "suzume",
+   "name": "Suzume",
+   "aliases": [
+    "Suzume no Tojimari",
+    "Suzume (2022)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "demon_slayer_kimetsu_no_yaiba_the_movie_mugen_train",
+   "name": "Demon Slayer: Kimetsu no Yaiba – The Movie: Mugen Train",
+   "aliases": [
+    "Mugen Train",
+    "Demon Slayer: Mugen Train",
+    "Kimetsu no Yaiba: Mugen Ressha-hen",
+    "Demon Slayer the Movie: Mugen Train"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "demon_slayer_kimetsu_no_yaiba_infinity_castle",
+   "name": "Demon Slayer: Kimetsu no Yaiba – Infinity Castle",
+   "aliases": [
+    "Infinity Castle",
+    "Demon Slayer: Infinity Castle",
+    "Kimetsu no Yaiba: Mugen-jō-hen"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ne_zha_2",
+   "name": "Ne Zha 2",
+   "aliases": [
+    "Ne Zha 2 (2025)",
+    "Nezha zhi Mo Tong Nao Hai"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "klaus",
+   "name": "Klaus",
+   "aliases": [
+    "Klaus (2019)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "flow",
+   "name": "Flow",
+   "aliases": [
+    "Flow (2024)",
+    "Straume"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "persepolis",
+   "name": "Persepolis",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "wallace_and_gromit_the_curse_of_the_were_rabbit",
+   "name": "Wallace & Gromit: The Curse of the Were-Rabbit",
+   "aliases": [
+    "Curse of the Were-Rabbit",
+    "Wallace and Gromit: The Curse of the Were-Rabbit",
+    "The Curse of the Were-Rabbit"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "shaun_the_sheep_movie",
+   "name": "Shaun the Sheep Movie",
+   "aliases": [
+    "Shaun the Sheep: The Movie",
+    "La oveja Shaun: la película"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arthur_christmas",
+   "name": "Arthur Christmas",
+   "aliases": [
+    "Arthur Christmas (2011)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_peanuts_movie",
+   "name": "The Peanuts Movie",
+   "aliases": [
+    "Peanuts Movie",
+    "Snoopy and Charlie Brown: The Peanuts Movie",
+    "Carlitos y Snoopy: la película"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sausage_party",
+   "name": "Sausage Party",
+   "aliases": [
+    "Sausage Party (2016)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "guillermo_del_toro_s_pinocchio",
+   "name": "Guillermo del Toro's Pinocchio",
+   "aliases": [
+    "Pinocchio (2022)",
+    "del Toro's Pinocchio",
+    "Pinocchio by Guillermo del Toro",
+    "Pinocho de Guillermo del Toro"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "transformers_one",
+   "name": "Transformers One",
+   "aliases": [
+    "Transformers One (2024)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "teenage_mutant_ninja_turtles_mutant_mayhem",
+   "name": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
+   "aliases": [
+    "TMNT: Mutant Mayhem",
+    "Mutant Mayhem"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dog_man",
+   "name": "Dog Man",
+   "aliases": [
+    "Dog Man (2025)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_bad_guys_2",
+   "name": "The Bad Guys 2",
+   "aliases": [
+    "Bad Guys 2"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "saludos_amigos",
+   "name": "Saludos Amigos",
+   "aliases": [
+    "Saludos Amigos (1942)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_three_caballeros",
+   "name": "The Three Caballeros",
+   "aliases": [
+    "Three Caballeros",
+    "Los tres caballeros"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "make_mine_music",
+   "name": "Make Mine Music",
+   "aliases": [
+    "Make Mine Music (1946)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fun_and_fancy_free",
+   "name": "Fun and Fancy Free",
+   "aliases": [
+    "Fun & Fancy Free"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "melody_time",
+   "name": "Melody Time",
+   "aliases": [
+    "Melody Time (1948)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_adventures_of_ichabod_and_mr_toad",
+   "name": "The Adventures of Ichabod and Mr. Toad",
+   "aliases": [
+    "Ichabod and Mr. Toad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_sword_in_the_stone",
+   "name": "The Sword in the Stone",
+   "aliases": [
+    "Sword in the Stone",
+    "Merlín el encantador",
+    "Merlin l'Enchanteur"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_many_adventures_of_winnie_the_pooh",
+   "name": "The Many Adventures of Winnie the Pooh",
+   "aliases": [
+    "Many Adventures of Winnie the Pooh",
+    "Las aventuras de Winnie the Pooh"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_rescuers",
+   "name": "The Rescuers",
+   "aliases": [
+    "Rescuers",
+    "Los rescatadores",
+    "Les Aventures de Bernard et Bianca"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_black_cauldron",
+   "name": "The Black Cauldron",
+   "aliases": [
+    "Black Cauldron",
+    "Taran y el caldero mágico"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_great_mouse_detective",
+   "name": "The Great Mouse Detective",
+   "aliases": [
+    "Great Mouse Detective",
+    "Basil, the Great Mouse Detective",
+    "Basil el ratón superdetective"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "oliver_and_company",
+   "name": "Oliver & Company",
+   "aliases": [
+    "Oliver and Company",
+    "Oliver y su pandilla"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_rescuers_down_under",
+   "name": "The Rescuers Down Under",
+   "aliases": [
+    "Rescuers Down Under",
+    "Bernardo y Bianca en Cangurolandia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fantasia_2000",
+   "name": "Fantasia 2000",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "dinosaur",
+   "name": "Dinosaur",
+   "aliases": [
+    "Dinosaur (2000)",
+    "Dinosaurio"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "atlantis_the_lost_empire",
+   "name": "Atlantis: The Lost Empire",
+   "aliases": [
+    "Atlantis: El imperio perdido",
+    "Atlantis, l'empire perdu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "treasure_planet",
+   "name": "Treasure Planet",
+   "aliases": [
+    "El planeta del tesoro",
+    "La Planète au trésor"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "brother_bear",
+   "name": "Brother Bear",
+   "aliases": [
+    "Hermano oso",
+    "Frère des ours"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "home_on_the_range",
+   "name": "Home on the Range",
+   "aliases": [
+    "Vacas vaqueras"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chicken_little",
+   "name": "Chicken Little",
+   "aliases": [
+    "Chicken Little (2005)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "meet_the_robinsons",
+   "name": "Meet the Robinsons",
+   "aliases": [
+    "Meet the Robinsons (2007)",
+    "La familia del futuro",
+    "Bienvenue chez les Robinson"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bolt",
+   "name": "Bolt",
+   "aliases": [
+    "Bolt (2008)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "winnie_the_pooh",
+   "name": "Winnie the Pooh",
+   "aliases": [
+    "Winnie the Pooh (2011)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "a_goofy_movie",
+   "name": "A Goofy Movie",
+   "aliases": [
+    "Goofy Movie",
+    "La película de Goofy",
+    "Dingo et Max"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "an_extremely_goofy_movie",
+   "name": "An Extremely Goofy Movie",
+   "aliases": [
+    "Extremely Goofy Movie"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ducktales_the_movie_treasure_of_the_lost_lamp",
+   "name": "DuckTales the Movie: Treasure of the Lost Lamp",
+   "aliases": [
+    "DuckTales the Movie",
+    "DuckTales Movie",
+    "Treasure of the Lost Lamp"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_tigger_movie",
+   "name": "The Tigger Movie",
+   "aliases": [
+    "Tigger Movie"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "piglet_s_big_movie",
+   "name": "Piglet's Big Movie",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pooh_s_heffalump_movie",
+   "name": "Pooh's Heffalump Movie",
+   "aliases": [
+    "Heffalump Movie"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "return_to_never_land",
+   "name": "Return to Never Land",
+   "aliases": [
+    "Peter Pan: Return to Never Land"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_jungle_book_2",
+   "name": "The Jungle Book 2",
+   "aliases": [
+    "Jungle Book 2"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_lion_king_ii_simba_s_pride",
+   "name": "The Lion King II: Simba's Pride",
+   "aliases": [
+    "Lion King 2",
+    "The Lion King 2",
+    "Simba's Pride",
+    "El rey león 2"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_lion_king_1",
+   "name": "The Lion King 1½",
+   "aliases": [
+    "The Lion King 1 1/2",
+    "Lion King 3",
+    "The Lion King 3: Hakuna Matata"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "aladdin_the_return_of_jafar",
+   "name": "Aladdin: The Return of Jafar",
+   "aliases": [
+    "The Return of Jafar",
+    "Return of Jafar",
+    "Aladdin 2"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "aladdin_and_the_king_of_thieves",
+   "name": "Aladdin and the King of Thieves",
+   "aliases": [
+    "Aladdin 3"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_little_mermaid_ii_return_to_the_sea",
+   "name": "The Little Mermaid II: Return to the Sea",
+   "aliases": [
+    "Little Mermaid 2",
+    "The Little Mermaid 2"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cinderella_ii_dreams_come_true",
+   "name": "Cinderella II: Dreams Come True",
+   "aliases": [
+    "Cinderella 2",
+    "Cinderella II"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cinderella_iii_a_twist_in_time",
+   "name": "Cinderella III: A Twist in Time",
+   "aliases": [
+    "Cinderella 3"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bambi_ii",
+   "name": "Bambi II",
+   "aliases": [
+    "Bambi 2"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mulan_ii",
+   "name": "Mulan II",
+   "aliases": [
+    "Mulan 2"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lady_and_the_tramp_ii_scamp_s_adventure",
+   "name": "Lady and the Tramp II: Scamp's Adventure",
+   "aliases": [
+    "Lady and the Tramp 2",
+    "Scamp's Adventure"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pocahontas_ii_journey_to_a_new_world",
+   "name": "Pocahontas II: Journey to a New World",
+   "aliases": [
+    "Pocahontas 2"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_hunchback_of_notre_dame_ii",
+   "name": "The Hunchback of Notre Dame II",
+   "aliases": [
+    "Hunchback of Notre Dame 2"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tarzan_ii",
+   "name": "Tarzan II",
+   "aliases": [
+    "Tarzan 2"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "brother_bear_2",
+   "name": "Brother Bear 2",
+   "aliases": [
+    "Brother Bear II"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_fox_and_the_hound_2",
+   "name": "The Fox and the Hound 2",
+   "aliases": [
+    "Fox and the Hound 2"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kronk_s_new_groove",
+   "name": "Kronk's New Groove",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lilo_and_stitch_2_stitch_has_a_glitch",
+   "name": "Lilo & Stitch 2: Stitch Has a Glitch",
+   "aliases": [
+    "Lilo and Stitch 2",
+    "Stitch Has a Glitch"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "stitch_the_movie",
+   "name": "Stitch! The Movie",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "leroy_and_stitch",
+   "name": "Leroy & Stitch",
+   "aliases": [
+    "Leroy and Stitch"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "atlantis_milo_s_return",
+   "name": "Atlantis: Milo's Return",
+   "aliases": [
+    "Milo's Return"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "beauty_and_the_beast_the_enchanted_christmas",
+   "name": "Beauty and the Beast: The Enchanted Christmas",
+   "aliases": [
+    "The Enchanted Christmas"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mickey_donald_goofy_the_three_musketeers",
+   "name": "Mickey, Donald, Goofy: The Three Musketeers",
+   "aliases": [
+    "The Three Musketeers (2004 Disney)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tinker_bell",
+   "name": "Tinker Bell",
+   "aliases": [
+    "Tinker Bell (2008)",
+    "Tinkerbell movie"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_pirate_fairy",
+   "name": "The Pirate Fairy",
+   "aliases": [
+    "Pirate Fairy",
+    "Tinker Bell and the Pirate Fairy"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tinker_bell_and_the_legend_of_the_neverbeast",
+   "name": "Tinker Bell and the Legend of the NeverBeast",
+   "aliases": [
+    "Legend of the NeverBeast"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "planes",
+   "name": "Planes",
+   "aliases": [
+    "Planes (2013)",
+    "Aviones"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "planes_fire_and_rescue",
+   "name": "Planes: Fire & Rescue",
+   "aliases": [
+    "Planes 2",
+    "Planes: Fire and Rescue"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "teacher_s_pet",
+   "name": "Teacher's Pet",
+   "aliases": [
+    "Teachers Pet movie"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "recess_school_s_out",
+   "name": "Recess: School's Out",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "doug_s_1st_movie",
+   "name": "Doug's 1st Movie",
+   "aliases": [
+    "Dougs First Movie"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ice_age_collision_course",
+   "name": "Ice Age: Collision Course",
+   "aliases": [
+    "Ice Age 5",
+    "La era de hielo 5"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ice_age_the_adventures_of_buck_wild",
+   "name": "Ice Age: The Adventures of Buck Wild",
+   "aliases": [
+    "The Adventures of Buck Wild"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rio_2",
+   "name": "Rio 2",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "epic",
+   "name": "Epic",
+   "aliases": [
+    "Epic (2013)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ferdinand",
+   "name": "Ferdinand",
+   "aliases": [
+    "Ferdinand (2017)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "spies_in_disguise",
+   "name": "Spies in Disguise",
+   "aliases": [
+    "Spies in Disguise (2019)",
+    "Espías a escondidas"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mr_peabody_and_sherman",
+   "name": "Mr. Peabody & Sherman",
+   "aliases": [
+    "Mr. Peabody and Sherman"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "penguins_of_madagascar",
+   "name": "Penguins of Madagascar",
+   "aliases": [
+    "Penguins of Madagascar (2014)",
+    "Los pingüinos de Madagascar"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rise_of_the_guardians",
+   "name": "Rise of the Guardians",
+   "aliases": [
+    "El origen de los guardianes",
+    "Les Cinq Légendes"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "turbo",
+   "name": "Turbo",
+   "aliases": [
+    "Turbo (2013)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "home",
+   "name": "Home",
+   "aliases": [
+    "Home (2015)",
+    "Home: No hay lugar como el hogar"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "captain_underpants_the_first_epic_movie",
+   "name": "Captain Underpants: The First Epic Movie",
+   "aliases": [
+    "Las aventuras del Capitán Calzoncillos"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "abominable",
+   "name": "Abominable",
+   "aliases": [
+    "Abominable (2019)",
+    "Un amigo abominable"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "trolls_world_tour",
+   "name": "Trolls World Tour",
+   "aliases": [
+    "Trolls 2",
+    "Trolls World Tour (2020)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "trolls_band_together",
+   "name": "Trolls Band Together",
+   "aliases": [
+    "Trolls 3",
+    "Trolls Band Together (2023)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_croods_a_new_age",
+   "name": "The Croods: A New Age",
+   "aliases": [
+    "The Croods 2",
+    "Croods 2",
+    "Croods: A New Age"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_boss_baby_family_business",
+   "name": "The Boss Baby: Family Business",
+   "aliases": [
+    "Boss Baby 2",
+    "The Boss Baby 2",
+    "Boss Baby: Family Business"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "spirit_untamed",
+   "name": "Spirit Untamed",
+   "aliases": [
+    "Spirit Untamed (2021)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ruby_gillman_teenage_kraken",
+   "name": "Ruby Gillman, Teenage Kraken",
+   "aliases": [
+    "Ruby Gillman"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sinbad_legend_of_the_seven_seas",
+   "name": "Sinbad: Legend of the Seven Seas",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "flushed_away",
+   "name": "Flushed Away",
+   "aliases": [
+    "Flushed Away (2006)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "joseph_king_of_dreams",
+   "name": "Joseph: King of Dreams",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "forgotten_island",
+   "name": "Forgotten Island",
+   "aliases": [
+    "Forgotten Island (2026)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hotel_transylvania_3_summer_vacation",
+   "name": "Hotel Transylvania 3: Summer Vacation",
+   "aliases": [
+    "Hotel Transylvania 3",
+    "Summer Vacation Hotel Transylvania"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hotel_transylvania_transformania",
+   "name": "Hotel Transylvania: Transformania",
+   "aliases": [
+    "Hotel Transylvania 4",
+    "Transformania"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cloudy_with_a_chance_of_meatballs_2",
+   "name": "Cloudy with a Chance of Meatballs 2",
+   "aliases": [
+    "Cloudy 2",
+    "Cloudy with a Chance of Meatballs 2 (2013)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "open_season",
+   "name": "Open Season",
+   "aliases": [
+    "Open Season (2006)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "smurfs_the_lost_village",
+   "name": "Smurfs: The Lost Village",
+   "aliases": [
+    "The Smurfs: The Lost Village",
+    "Smurfs Lost Village"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "smurfs",
+   "name": "Smurfs",
+   "aliases": [
+    "Smurfs (2025)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_smurfs_and_the_magic_flute",
+   "name": "The Smurfs and the Magic Flute",
+   "aliases": [
+    "Smurfs and the Magic Flute",
+    "La Flûte à six schtroumpfs"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_emoji_movie",
+   "name": "The Emoji Movie",
+   "aliases": [
+    "Emoji Movie",
+    "Emoji: La película"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_star",
+   "name": "The Star",
+   "aliases": [
+    "The Star (2017)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_angry_birds_movie_2",
+   "name": "The Angry Birds Movie 2",
+   "aliases": [
+    "Angry Birds Movie 2",
+    "Angry Birds 2"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "vivo",
+   "name": "Vivo",
+   "aliases": [
+    "Vivo (2021)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "goat",
+   "name": "Goat",
+   "aliases": [
+    "GOAT (2026)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_lego_ninjago_movie",
+   "name": "The Lego Ninjago Movie",
+   "aliases": [
+    "Lego Ninjago Movie",
+    "Ninjago Movie"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_lego_movie_2_the_second_part",
+   "name": "The Lego Movie 2: The Second Part",
+   "aliases": [
+    "The Lego Movie 2",
+    "Lego Movie 2"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "storks",
+   "name": "Storks",
+   "aliases": [
+    "Storks (2016)",
+    "Cigüeñas"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "smallfoot",
+   "name": "Smallfoot",
+   "aliases": [
+    "Smallfoot (2018)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "happy_feet_two",
+   "name": "Happy Feet Two",
+   "aliases": [
+    "Happy Feet 2"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "legend_of_the_guardians_the_owls_of_ga_hoole",
+   "name": "Legend of the Guardians: The Owls of Ga'Hoole",
+   "aliases": [
+    "Legend of the Guardians"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "scoob",
+   "name": "Scoob!",
+   "aliases": [
+    "Scoob! (2020)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dc_league_of_super_pets",
+   "name": "DC League of Super-Pets",
+   "aliases": [
+    "League of Super-Pets"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "teen_titans_go_to_the_movies",
+   "name": "Teen Titans Go! To the Movies",
+   "aliases": [
+    "Teen Titans Go! Movie"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_cat_in_the_hat",
+   "name": "The Cat in the Hat",
+   "aliases": [
+    "The Cat in the Hat (2026)",
+    "Dr. Seuss' The Cat in the Hat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "quest_for_camelot",
+   "name": "Quest for Camelot",
+   "aliases": [
+    "The Magic Sword: Quest for Camelot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cats_don_t_dance",
+   "name": "Cats Don't Dance",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "the_lord_of_the_rings_the_war_of_the_rohirrim",
+   "name": "The Lord of the Rings: The War of the Rohirrim",
+   "aliases": [
+    "The War of the Rohirrim",
+    "War of the Rohirrim",
+    "LOTR: The War of the Rohirrim"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "space_chimps",
+   "name": "Space Chimps",
+   "aliases": [
+    "Space Chimps (2008)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_rugrats_movie",
+   "name": "The Rugrats Movie",
+   "aliases": [
+    "Rugrats Movie"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rugrats_in_paris_the_movie",
+   "name": "Rugrats in Paris: The Movie",
+   "aliases": [
+    "Rugrats in Paris"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rugrats_go_wild",
+   "name": "Rugrats Go Wild",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "jimmy_neutron_boy_genius",
+   "name": "Jimmy Neutron: Boy Genius",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "the_wild_thornberrys_movie",
+   "name": "The Wild Thornberrys Movie",
+   "aliases": [
+    "Wild Thornberrys Movie"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hey_arnold_the_movie",
+   "name": "Hey Arnold!: The Movie",
+   "aliases": [
+    "Hey Arnold Movie"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "barnyard",
+   "name": "Barnyard",
+   "aliases": [
+    "Barnyard (2006)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "charlotte_s_web",
+   "name": "Charlotte's Web",
+   "aliases": [
+    "Charlotte's Web (1973)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "beavis_and_butt_head_do_america",
+   "name": "Beavis and Butt-Head Do America",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "anomalisa",
+   "name": "Anomalisa",
+   "aliases": [
+    "Anomalisa (2015)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sherlock_gnomes",
+   "name": "Sherlock Gnomes",
+   "aliases": [
+    "Sherlock Gnomes (2018)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gnomeo_and_juliet",
+   "name": "Gnomeo & Juliet",
+   "aliases": [
+    "Gnomeo and Juliet"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "wonder_park",
+   "name": "Wonder Park",
+   "aliases": [
+    "Wonder Park (2019)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_spongebob_movie_sponge_on_the_run",
+   "name": "The SpongeBob Movie: Sponge on the Run",
+   "aliases": [
+    "Sponge on the Run",
+    "SpongeBob Movie: Sponge on the Run"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_spongebob_movie_search_for_squarepants",
+   "name": "The SpongeBob Movie: Search for SquarePants",
+   "aliases": [
+    "Search for SquarePants",
+    "SpongeBob Movie: Search for SquarePants"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "paw_patrol_the_movie",
+   "name": "PAW Patrol: The Movie",
+   "aliases": [
+    "Paw Patrol Movie",
+    "PAW Patrol: La película"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "paw_patrol_the_mighty_movie",
+   "name": "PAW Patrol: The Mighty Movie",
+   "aliases": [
+    "Paw Patrol Mighty Movie"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_legend_of_aang_the_last_airbender",
+   "name": "The Legend of Aang: The Last Airbender",
+   "aliases": [
+    "The Legend of Aang",
+    "Legend of Aang",
+    "Avatar: The Last Airbender movie 2026",
+    "Aang: The Last Airbender"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_transformers_the_movie",
+   "name": "The Transformers: The Movie",
+   "aliases": [
+    "Transformers: The Movie",
+    "Transformers The Movie (1986)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "my_little_pony_the_movie",
+   "name": "My Little Pony: The Movie",
+   "aliases": [
+    "My Little Pony: The Movie (2017)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_care_bears_movie",
+   "name": "The Care Bears Movie",
+   "aliases": [
+    "Care Bears Movie"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "heavy_metal",
+   "name": "Heavy Metal",
+   "aliases": [
+    "Heavy Metal (1981)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rock_a_doodle",
+   "name": "Rock-a-Doodle",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "thumbelina",
+   "name": "Thumbelina",
+   "aliases": [
+    "Thumbelina (1994)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "a_troll_in_central_park",
+   "name": "A Troll in Central Park",
+   "aliases": [
+    "Troll in Central Park"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_pebble_and_the_penguin",
+   "name": "The Pebble and the Penguin",
+   "aliases": [
+    "Pebble and the Penguin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bartok_the_magnificent",
+   "name": "Bartok the Magnificent",
+   "aliases": [
+    "Bartok"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "titan_a_e",
+   "name": "Titan A.E.",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ferngully_the_last_rainforest",
+   "name": "FernGully: The Last Rainforest",
+   "aliases": [
+    "FernGully"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "an_american_tail_fievel_goes_west",
+   "name": "An American Tail: Fievel Goes West",
+   "aliases": [
+    "Fievel Goes West",
+    "American Tail 2"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_swan_princess",
+   "name": "The Swan Princess",
+   "aliases": [
+    "Swan Princess",
+    "La princesa encantada"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "balto",
+   "name": "Balto",
+   "aliases": [
+    "Balto (1995)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "we_re_back_a_dinosaur_s_story",
+   "name": "We're Back! A Dinosaur's Story",
+   "aliases": [
+    "We're Back"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "once_upon_a_forest",
+   "name": "Once Upon a Forest",
+   "aliases": [
+    "Once Upon a Forest (1993)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tom_and_jerry_the_movie",
+   "name": "Tom and Jerry: The Movie",
+   "aliases": [
+    "Tom & Jerry: The Movie"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jetsons_the_movie",
+   "name": "Jetsons: The Movie",
+   "aliases": [
+    "The Jetsons Movie",
+    "Jetsons Movie"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hey_there_it_s_yogi_bear",
+   "name": "Hey There, It's Yogi Bear!",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "the_man_called_flintstone",
+   "name": "The Man Called Flintstone",
+   "aliases": [
+    "Man Called Flintstone"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "a_boy_named_charlie_brown",
+   "name": "A Boy Named Charlie Brown",
+   "aliases": [
+    "Boy Named Charlie Brown"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "snoopy_come_home",
+   "name": "Snoopy Come Home",
+   "aliases": [
+    "Snoopy Come Home (1972)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "race_for_your_life_charlie_brown",
+   "name": "Race for Your Life, Charlie Brown",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bon_voyage_charlie_brown_and_don_t_come_back",
+   "name": "Bon Voyage, Charlie Brown (and Don't Come Back!!)",
+   "aliases": [
+    "Bon Voyage Charlie Brown"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_brave_little_toaster",
+   "name": "The Brave Little Toaster",
+   "aliases": [
+    "Brave Little Toaster"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_chipmunk_adventure",
+   "name": "The Chipmunk Adventure",
+   "aliases": [
+    "Chipmunk Adventure"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "little_nemo_adventures_in_slumberland",
+   "name": "Little Nemo: Adventures in Slumberland",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "happily_ever_after",
+   "name": "Happily Ever After",
+   "aliases": [
+    "Happily Ever After (1990)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_princess_and_the_goblin",
+   "name": "The Princess and the Goblin",
+   "aliases": [
+    "Princess and the Goblin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bebe_s_kids",
+   "name": "Bebe's Kids",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "batman_mask_of_the_phantasm",
+   "name": "Batman: Mask of the Phantasm",
+   "aliases": [
+    "Mask of the Phantasm"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "batman_the_killing_joke",
+   "name": "Batman: The Killing Joke",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "batman_under_the_red_hood",
+   "name": "Batman: Under the Red Hood",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "justice_league_the_flashpoint_paradox",
+   "name": "Justice League: The Flashpoint Paradox",
+   "aliases": [
+    "The Flashpoint Paradox",
+    "Flashpoint Paradox"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "superman_doomsday",
+   "name": "Superman: Doomsday",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "scooby_doo_on_zombie_island",
+   "name": "Scooby-Doo on Zombie Island",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "scooby_doo_and_the_witch_s_ghost",
+   "name": "Scooby-Doo! and the Witch's Ghost",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "barbie_in_the_nutcracker",
+   "name": "Barbie in the Nutcracker",
+   "aliases": [
+    "Barbie Nutcracker"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "barbie_as_rapunzel",
+   "name": "Barbie as Rapunzel",
+   "aliases": [
+    "Barbie Rapunzel"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "barbie_of_swan_lake",
+   "name": "Barbie of Swan Lake",
+   "aliases": [
+    "Barbie Swan Lake"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "barbie_as_the_princess_and_the_pauper",
+   "name": "Barbie as the Princess and the Pauper",
+   "aliases": [
+    "Barbie Princess and the Pauper",
+    "Barbie: The Princess and the Pauper"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "barbie_in_the_12_dancing_princesses",
+   "name": "Barbie in the 12 Dancing Princesses",
+   "aliases": [
+    "Barbie 12 Dancing Princesses",
+    "Barbie in the Twelve Dancing Princesses"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "barbie_and_the_diamond_castle",
+   "name": "Barbie and the Diamond Castle",
+   "aliases": [
+    "Barbie Diamond Castle"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "final_fantasy_the_spirits_within",
+   "name": "Final Fantasy: The Spirits Within",
+   "aliases": [
+    "The Spirits Within"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "monster_house",
+   "name": "Monster House",
+   "aliases": [
+    "Monster House (2006)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_ant_bully",
+   "name": "The Ant Bully",
+   "aliases": [
+    "Ant Bully"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hoodwinked",
+   "name": "Hoodwinked!",
+   "aliases": [
+    "La increíble pero cierta historia de Caperucita Roja"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "valiant",
+   "name": "Valiant",
+   "aliases": [
+    "Valiant (2005)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "igor",
+   "name": "Igor",
+   "aliases": [
+    "Igor (2008)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "astro_boy",
+   "name": "Astro Boy",
+   "aliases": [
+    "Astro Boy (2009)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "9",
+   "name": "9",
+   "aliases": [
+    "9 (2009)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "planet_51",
+   "name": "Planet 51",
+   "aliases": [
+    "Planet 51 (2009)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "alpha_and_omega",
+   "name": "Alpha and Omega",
+   "aliases": [
+    "Alpha and Omega (2010)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mars_needs_moms",
+   "name": "Mars Needs Moms",
+   "aliases": [
+    "Mars Needs Moms (2011)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_adventures_of_tintin",
+   "name": "The Adventures of Tintin",
+   "aliases": [
+    "The Adventures of Tintin: The Secret of the Unicorn",
+    "Las aventuras de Tintín"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "free_birds",
+   "name": "Free Birds",
+   "aliases": [
+    "Free Birds (2013)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_book_of_life",
+   "name": "The Book of Life",
+   "aliases": [
+    "Book of Life",
+    "El libro de la vida"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_nut_job",
+   "name": "The Nut Job",
+   "aliases": [
+    "Nut Job",
+    "The Nut Job (2014)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_nut_job_2_nutty_by_nature",
+   "name": "The Nut Job 2: Nutty by Nature",
+   "aliases": [
+    "The Nut Job 2",
+    "Nut Job 2"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rock_dog",
+   "name": "Rock Dog",
+   "aliases": [
+    "Rock Dog (2016)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "leap",
+   "name": "Leap!",
+   "aliases": [
+    "Ballerina (2016)",
+    "Leap (2016)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_addams_family",
+   "name": "The Addams Family",
+   "aliases": [
+    "The Addams Family (2019)",
+    "Addams Family 2019"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_addams_family_2",
+   "name": "The Addams Family 2",
+   "aliases": [
+    "Addams Family 2"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "uglydolls",
+   "name": "UglyDolls",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "arctic_dogs",
+   "name": "Arctic Dogs",
+   "aliases": [
+    "Arctic Dogs (2019)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "playmobil_the_movie",
+   "name": "Playmobil: The Movie",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ron_s_gone_wrong",
+   "name": "Ron's Gone Wrong",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "wish_dragon",
+   "name": "Wish Dragon",
+   "aliases": [
+    "Wish Dragon (2021)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "back_to_the_outback",
+   "name": "Back to the Outback",
+   "aliases": [
+    "Back to the Outback (2021)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_bob_s_burgers_movie",
+   "name": "The Bob's Burgers Movie",
+   "aliases": [
+    "Bob's Burgers Movie"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "marcel_the_shell_with_shoes_on",
+   "name": "Marcel the Shell with Shoes On",
+   "aliases": [
+    "Marcel the Shell (2021)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_sea_beast",
+   "name": "The Sea Beast",
+   "aliases": [
+    "Sea Beast"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nimona",
+   "name": "Nimona",
+   "aliases": [
+    "Nimona (2023)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "leo",
+   "name": "Leo",
+   "aliases": [
+    "Leo (2023)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "wendell_and_wild",
+   "name": "Wendell & Wild",
+   "aliases": [
+    "Wendell and Wild"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "my_father_s_dragon",
+   "name": "My Father's Dragon",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "the_willoughbys",
+   "name": "The Willoughbys",
+   "aliases": [
+    "Willoughbys"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_magician_s_elephant",
+   "name": "The Magician's Elephant",
+   "aliases": [
+    "Magicians Elephant"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "over_the_moon",
+   "name": "Over the Moon",
+   "aliases": [
+    "Over the Moon (2020)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "orion_and_the_dark",
+   "name": "Orion and the Dark",
+   "aliases": [
+    "Orion and the Dark (2024)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "thelma_the_unicorn",
+   "name": "Thelma the Unicorn",
+   "aliases": [
+    "Thelma the Unicorn (2024)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ultraman_rising",
+   "name": "Ultraman: Rising",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "in_your_dreams",
+   "name": "In Your Dreams",
+   "aliases": [
+    "In Your Dreams (2025)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_twits",
+   "name": "The Twits",
+   "aliases": [
+    "The Twits (2025)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "plankton_the_movie",
+   "name": "Plankton: The Movie",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "chicken_run_dawn_of_the_nugget",
+   "name": "Chicken Run: Dawn of the Nugget",
+   "aliases": [
+    "Chicken Run 2",
+    "Dawn of the Nugget"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "wallace_and_gromit_vengeance_most_fowl",
+   "name": "Wallace & Gromit: Vengeance Most Fowl",
+   "aliases": [
+    "Vengeance Most Fowl",
+    "Wallace and Gromit: Vengeance Most Fowl"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_pirates_in_an_adventure_with_scientists",
+   "name": "The Pirates! In an Adventure with Scientists!",
+   "aliases": [
+    "The Pirates! Band of Misfits",
+    "Pirates! Band of Misfits",
+    "The Pirates!"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "early_man",
+   "name": "Early Man",
+   "aliases": [
+    "Early Man (2018)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "a_shaun_the_sheep_movie_farmageddon",
+   "name": "A Shaun the Sheep Movie: Farmageddon",
+   "aliases": [
+    "Farmageddon",
+    "Shaun the Sheep Movie: Farmageddon",
+    "Shaun the Sheep 2"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "paranorman",
+   "name": "ParaNorman",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "the_boxtrolls",
+   "name": "The Boxtrolls",
+   "aliases": [
+    "Boxtrolls"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kubo_and_the_two_strings",
+   "name": "Kubo and the Two Strings",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "missing_link",
+   "name": "Missing Link",
+   "aliases": [
+    "Missing Link (2019)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "frankenweenie",
+   "name": "Frankenweenie",
+   "aliases": [
+    "Frankenweenie (2012)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fritz_the_cat",
+   "name": "Fritz the Cat",
+   "aliases": [
+    "Fritz the Cat (1972)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "heavy_traffic",
+   "name": "Heavy Traffic",
+   "aliases": [
+    "Heavy Traffic (1973)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wizards",
+   "name": "Wizards",
+   "aliases": [
+    "Wizards (1977)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_lord_of_the_rings",
+   "name": "The Lord of the Rings",
+   "aliases": [
+    "The Lord of the Rings (1978)",
+    "Bakshi's Lord of the Rings"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "american_pop",
+   "name": "American Pop",
+   "aliases": [
+    "American Pop (1981)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fire_and_ice",
+   "name": "Fire and Ice",
+   "aliases": [
+    "Fire and Ice (1983)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_last_unicorn",
+   "name": "The Last Unicorn",
+   "aliases": [
+    "Last Unicorn",
+    "El último unicornio"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_hobbit",
+   "name": "The Hobbit",
+   "aliases": [
+    "The Hobbit (1977)",
+    "Rankin/Bass The Hobbit"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_return_of_the_king",
+   "name": "The Return of the King",
+   "aliases": [
+    "The Return of the King (1980)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_flight_of_dragons",
+   "name": "The Flight of Dragons",
+   "aliases": [
+    "Flight of Dragons"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mad_monster_party",
+   "name": "Mad Monster Party?",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gulliver_s_travels",
+   "name": "Gulliver's Travels",
+   "aliases": [
+    "Gulliver's Travels (1939)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mr_bug_goes_to_town",
+   "name": "Mr. Bug Goes to Town",
+   "aliases": [
+    "Hoppity Goes to Town"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "1001_arabian_nights",
+   "name": "1001 Arabian Nights",
+   "aliases": [
+    "1001 Arabian Nights (1959)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gay_purr_ee",
+   "name": "Gay Purr-ee",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "yellow_submarine",
+   "name": "Yellow Submarine",
+   "aliases": [
+    "Yellow Submarine (1968)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "animal_farm",
+   "name": "Animal Farm",
+   "aliases": [
+    "Animal Farm (1954)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_plague_dogs",
+   "name": "The Plague Dogs",
+   "aliases": [
+    "Plague Dogs"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "when_the_wind_blows",
+   "name": "When the Wind Blows",
+   "aliases": [
+    "When the Wind Blows (1986)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_thief_and_the_cobbler",
+   "name": "The Thief and the Cobbler",
+   "aliases": [
+    "Thief and the Cobbler",
+    "Arabian Knight"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rock_and_rule",
+   "name": "Rock & Rule",
+   "aliases": [
+    "Rock and Rule"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "waking_life",
+   "name": "Waking Life",
+   "aliases": [
+    "Waking Life (2001)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "a_scanner_darkly",
+   "name": "A Scanner Darkly",
+   "aliases": [
+    "Scanner Darkly"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "it_s_such_a_beautiful_day",
+   "name": "It's Such a Beautiful Day",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mary_and_max",
+   "name": "Mary and Max",
+   "aliases": [
+    "Mary & Max"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "memoir_of_a_snail",
+   "name": "Memoir of a Snail",
+   "aliases": [
+    "Memoir of a Snail (2024)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dot_and_the_kangaroo",
+   "name": "Dot and the Kangaroo",
+   "aliases": [
+    "Dot and the Kangaroo (1977)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_magic_pudding",
+   "name": "The Magic Pudding",
+   "aliases": [
+    "Magic Pudding"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "blinky_bill_the_movie",
+   "name": "Blinky Bill the Movie",
+   "aliases": [
+    "Blinky Bill movie"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "khumba",
+   "name": "Khumba",
+   "aliases": [
+    "Khumba (2013)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "adventures_in_zambezia",
+   "name": "Adventures in Zambezia",
+   "aliases": [
+    "Zambezia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bilal_a_new_breed_of_hero",
+   "name": "Bilal: A New Breed of Hero",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "disney_s_a_christmas_carol",
+   "name": "Disney's A Christmas Carol",
+   "aliases": [
+    "A Christmas Carol (2009)",
+    "Christmas Carol 2009 animated"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "beowulf",
+   "name": "Beowulf",
+   "aliases": [
+    "Beowulf (2007)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_tale_of_despereaux",
+   "name": "The Tale of Despereaux",
+   "aliases": [
+    "Tale of Despereaux"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "star_wars_the_clone_wars",
+   "name": "Star Wars: The Clone Wars",
+   "aliases": [
+    "Star Wars: The Clone Wars (2008)",
+    "The Clone Wars movie"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "eight_crazy_nights",
+   "name": "Eight Crazy Nights",
+   "aliases": [
+    "Adam Sandler's Eight Crazy Nights"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "doogal",
+   "name": "Doogal",
+   "aliases": [
+    "Doogal (2006)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "everyone_s_hero",
+   "name": "Everyone's Hero",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tmnt",
+   "name": "TMNT",
+   "aliases": [
+    "TMNT (2007)",
+    "Teenage Mutant Ninja Turtles (2007)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "battle_for_terra",
+   "name": "Battle for Terra",
+   "aliases": [
+    "Terra (2007)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fly_me_to_the_moon",
+   "name": "Fly Me to the Moon",
+   "aliases": [
+    "Fly Me to the Moon (2008)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_king_of_kings",
+   "name": "The King of Kings",
+   "aliases": [
+    "The King of Kings (2025)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nausicaa_of_the_valley_of_the_wind",
+   "name": "Nausicaä of the Valley of the Wind",
+   "aliases": [
+    "Kaze no Tani no Naushika",
+    "Nausicaä del Valle del Viento"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "castle_in_the_sky",
+   "name": "Castle in the Sky",
+   "aliases": [
+    "Laputa: Castle in the Sky",
+    "Tenkū no Shiro Rapyuta",
+    "El castillo en el cielo",
+    "Le Château dans le ciel"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "only_yesterday",
+   "name": "Only Yesterday",
+   "aliases": [
+    "Omoide Poro Poro",
+    "Recuerdos del ayer"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "porco_rosso",
+   "name": "Porco Rosso",
+   "aliases": [
+    "Kurenai no Buta",
+    "Porco Rosso (1992)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ocean_waves",
+   "name": "Ocean Waves",
+   "aliases": [
+    "Umi ga Kikoeru",
+    "I Can Hear the Sea"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pom_poko",
+   "name": "Pom Poko",
+   "aliases": [
+    "Heisei Tanuki Gassen Ponpoko"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "whisper_of_the_heart",
+   "name": "Whisper of the Heart",
+   "aliases": [
+    "Mimi o Sumaseba",
+    "Susurros del corazón"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "my_neighbors_the_yamadas",
+   "name": "My Neighbors the Yamadas",
+   "aliases": [
+    "Hōhokekyo Tonari no Yamada-kun",
+    "My Neighbours the Yamadas"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_cat_returns",
+   "name": "The Cat Returns",
+   "aliases": [
+    "Cat Returns",
+    "Neko no Ongaeshi",
+    "Haru en el reino de los gatos"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tales_from_earthsea",
+   "name": "Tales from Earthsea",
+   "aliases": [
+    "Gedo Senki",
+    "Cuentos de Terramar"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_secret_world_of_arrietty",
+   "name": "The Secret World of Arrietty",
+   "aliases": [
+    "Arrietty",
+    "Karigurashi no Arrietty",
+    "Arrietty y el mundo de los diminutos"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "from_up_on_poppy_hill",
+   "name": "From Up on Poppy Hill",
+   "aliases": [
+    "Kokuriko-zaka kara",
+    "La colina de las amapolas"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_wind_rises",
+   "name": "The Wind Rises",
+   "aliases": [
+    "Kaze Tachinu",
+    "El viento se levanta",
+    "Le vent se lève"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_tale_of_the_princess_kaguya",
+   "name": "The Tale of the Princess Kaguya",
+   "aliases": [
+    "Princess Kaguya",
+    "Kaguya-hime no Monogatari",
+    "El cuento de la princesa Kaguya"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "when_marnie_was_there",
+   "name": "When Marnie Was There",
+   "aliases": [
+    "Omoide no Marnie",
+    "El recuerdo de Marnie"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_red_turtle",
+   "name": "The Red Turtle",
+   "aliases": [
+    "La Tortue rouge",
+    "Red Turtle",
+    "La tortuga roja"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "earwig_and_the_witch",
+   "name": "Earwig and the Witch",
+   "aliases": [
+    "Āya to Majo",
+    "Aya and the Witch"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mary_and_the_witch_s_flower",
+   "name": "Mary and the Witch's Flower",
+   "aliases": [
+    "Meari to Majo no Hana",
+    "Mary y la flor de la bruja"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_imaginary",
+   "name": "The Imaginary",
+   "aliases": [
+    "Yane Ura no Rādā",
+    "The Imaginary (2023)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "weathering_with_you",
+   "name": "Weathering with You",
+   "aliases": [
+    "Tenki no Ko",
+    "El tiempo contigo",
+    "Les Enfants du temps"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "5_centimeters_per_second",
+   "name": "5 Centimeters per Second",
+   "aliases": [
+    "Five Centimeters per Second",
+    "Byōsoku 5 Senchimētoru",
+    "5 cm per second"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_garden_of_words",
+   "name": "The Garden of Words",
+   "aliases": [
+    "Garden of Words",
+    "Kotonoha no Niwa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "children_who_chase_lost_voices",
+   "name": "Children Who Chase Lost Voices",
+   "aliases": [
+    "Hoshi o Ou Kodomo",
+    "Journey to Agartha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_place_promised_in_our_early_days",
+   "name": "The Place Promised in Our Early Days",
+   "aliases": [
+    "Kumo no Mukō, Yakusoku no Basho"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "a_silent_voice",
+   "name": "A Silent Voice",
+   "aliases": [
+    "Koe no Katachi",
+    "A Silent Voice: The Movie",
+    "Una voz silenciosa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_girl_who_leapt_through_time",
+   "name": "The Girl Who Leapt Through Time",
+   "aliases": [
+    "Toki o Kakeru Shōjo",
+    "The Girl Who Leapt Through Time (2006)",
+    "La chica que saltaba a través del tiempo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "summer_wars",
+   "name": "Summer Wars",
+   "aliases": [
+    "Samā Wōzu",
+    "Summer Wars (2009)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "wolf_children",
+   "name": "Wolf Children",
+   "aliases": [
+    "Ōkami Kodomo no Ame to Yuki",
+    "Wolf Children Ame and Yuki",
+    "Los niños lobo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_boy_and_the_beast",
+   "name": "The Boy and the Beast",
+   "aliases": [
+    "Bakemono no Ko",
+    "El niño y la bestia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mirai",
+   "name": "Mirai",
+   "aliases": [
+    "Mirai no Mirai",
+    "Mirai (2018)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "belle",
+   "name": "Belle",
+   "aliases": [
+    "Ryū to Sobakasu no Hime",
+    "Belle (2021)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "scarlet",
+   "name": "Scarlet",
+   "aliases": [
+    "Hateshinaki Sukāretto",
+    "Scarlet (2025)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "perfect_blue",
+   "name": "Perfect Blue",
+   "aliases": [
+    "Pāfekuto Burū",
+    "Perfect Blue (1997)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "millennium_actress",
+   "name": "Millennium Actress",
+   "aliases": [
+    "Sennen Joyū"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tokyo_godfathers",
+   "name": "Tokyo Godfathers",
+   "aliases": [
+    "Tokyo Godfathers (2003)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "paprika",
+   "name": "Paprika",
+   "aliases": [
+    "Papurika",
+    "Paprika (2006)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ghost_in_the_shell_2_innocence",
+   "name": "Ghost in the Shell 2: Innocence",
+   "aliases": [
+    "Ghost in the Shell Innocence"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "neon_genesis_evangelion_the_end_of_evangelion",
+   "name": "Neon Genesis Evangelion: The End of Evangelion",
+   "aliases": [
+    "The End of Evangelion",
+    "End of Evangelion"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "evangelion_3_0_plus_1_0_thrice_upon_a_time",
+   "name": "Evangelion: 3.0+1.0 Thrice Upon a Time",
+   "aliases": [
+    "Evangelion 3.0+1.0",
+    "Thrice Upon a Time",
+    "Shin Evangelion"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "evangelion_1_0_you_are_not_alone",
+   "name": "Evangelion: 1.0 You Are (Not) Alone",
+   "aliases": [
+    "Evangelion 1.0",
+    "Evangelion 1.11"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "evangelion_2_0_you_can_not_advance",
+   "name": "Evangelion: 2.0 You Can (Not) Advance",
+   "aliases": [
+    "Evangelion 2.0",
+    "Evangelion 2.22"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "evangelion_3_0_you_can_not_redo",
+   "name": "Evangelion: 3.0 You Can (Not) Redo",
+   "aliases": [
+    "Evangelion 3.0",
+    "Evangelion 3.33"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "patlabor_the_movie",
+   "name": "Patlabor: The Movie",
+   "aliases": [
+    "Patlabor 1"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "patlabor_2_the_movie",
+   "name": "Patlabor 2: The Movie",
+   "aliases": [
+    "Patlabor 2"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lupin_iii_the_castle_of_cagliostro",
+   "name": "Lupin III: The Castle of Cagliostro",
+   "aliases": [
+    "The Castle of Cagliostro",
+    "Castle of Cagliostro",
+    "Rupan Sansei: Kariosutoro no Shiro"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mobile_suit_gundam_char_s_counterattack",
+   "name": "Mobile Suit Gundam: Char's Counterattack",
+   "aliases": [
+    "Char's Counterattack"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "macross_do_you_remember_love",
+   "name": "Macross: Do You Remember Love?",
+   "aliases": [
+    "Do You Remember Love?",
+    "Super Dimension Fortress Macross: Do You Remember Love?"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "royal_space_force_the_wings_of_honneamise",
+   "name": "Royal Space Force: The Wings of Honnêamise",
+   "aliases": [
+    "The Wings of Honneamise",
+    "Wings of Honnêamise",
+    "Royal Space Force"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cowboy_bebop_the_movie",
+   "name": "Cowboy Bebop: The Movie",
+   "aliases": [
+    "Cowboy Bebop: Knockin' on Heaven's Door",
+    "Knockin' on Heaven's Door (2001)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ninja_scroll",
+   "name": "Ninja Scroll",
+   "aliases": [
+    "Jūbē Ninpūchō",
+    "Ninja Scroll (1993)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "vampire_hunter_d_bloodlust",
+   "name": "Vampire Hunter D: Bloodlust",
+   "aliases": [
+    "Bloodlust Vampire Hunter D"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vampire_hunter_d",
+   "name": "Vampire Hunter D",
+   "aliases": [
+    "Vampire Hunter D (1985)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jin_roh_the_wolf_brigade",
+   "name": "Jin-Roh: The Wolf Brigade",
+   "aliases": [
+    "Jin-Roh"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "angel_s_egg",
+   "name": "Angel's Egg",
+   "aliases": [
+    "Tenshi no Tamago"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "barefoot_gen",
+   "name": "Barefoot Gen",
+   "aliases": [
+    "Hadashi no Gen"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "in_this_corner_of_the_world",
+   "name": "In This Corner of the World",
+   "aliases": [
+    "Kono Sekai no Katasumi ni"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "okko_s_inn",
+   "name": "Okko's Inn",
+   "aliases": [
+    "Waka Okami wa Shōgakusei!"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "penguin_highway",
+   "name": "Penguin Highway",
+   "aliases": [
+    "Pengin Haiwei"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "maquia_when_the_promised_flower_blooms",
+   "name": "Maquia: When the Promised Flower Blooms",
+   "aliases": [
+    "Maquia",
+    "Sayonara no Asa ni Yakusoku no Hana o Kazarō"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "promare",
+   "name": "Promare",
+   "aliases": [
+    "Promare (2019)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_deer_king",
+   "name": "The Deer King",
+   "aliases": [
+    "Shika no Ō"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mind_game",
+   "name": "Mind Game",
+   "aliases": [
+    "Mind Game (2004)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "inu_oh",
+   "name": "Inu-Oh",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "the_night_is_short_walk_on_girl",
+   "name": "The Night Is Short, Walk On Girl",
+   "aliases": [
+    "Night Is Short Walk On Girl",
+    "Yoru wa Mijikashi Arukeyo Otome"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lu_over_the_wall",
+   "name": "Lu Over the Wall",
+   "aliases": [
+    "Yoake Tsugeru Lu no Uta"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ride_your_wave",
+   "name": "Ride Your Wave",
+   "aliases": [
+    "Kimi to, Nami ni Noretara"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "josee_the_tiger_and_the_fish",
+   "name": "Josee, the Tiger and the Fish",
+   "aliases": [
+    "Josee to Tora to Sakana-tachi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "i_want_to_eat_your_pancreas",
+   "name": "I Want to Eat Your Pancreas",
+   "aliases": [
+    "Kimi no Suizō o Tabetai",
+    "I Want to Eat Your Pancreas (2018 anime)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "liz_and_the_blue_bird",
+   "name": "Liz and the Blue Bird",
+   "aliases": [
+    "Liz to Aoi Tori"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "violet_evergarden_the_movie",
+   "name": "Violet Evergarden: The Movie",
+   "aliases": [
+    "Gekijōban Violet Evergarden"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "redline",
+   "name": "Redline",
+   "aliases": [
+    "Redline (2009)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "steamboy",
+   "name": "Steamboy",
+   "aliases": [
+    "Suchīmubōi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tekkonkinkreet",
+   "name": "Tekkonkinkreet",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sword_of_the_stranger",
+   "name": "Sword of the Stranger",
+   "aliases": [
+    "Stranja Mukō Hadan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "origin_spirits_of_the_past",
+   "name": "Origin: Spirits of the Past",
+   "aliases": [
+    "Gin-iro no Kami no Agito"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "appleseed",
+   "name": "Appleseed",
+   "aliases": [
+    "Appleseed (2004)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "brave_story",
+   "name": "Brave Story",
+   "aliases": [
+    "Brave Story (2006)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "summer_days_with_coo",
+   "name": "Summer Days with Coo",
+   "aliases": [
+    "Kappa no Kū to Natsuyasumi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "a_letter_to_momo",
+   "name": "A Letter to Momo",
+   "aliases": [
+    "Momo e no Tegami"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "giovanni_s_island",
+   "name": "Giovanni's Island",
+   "aliases": [
+    "Jovanni no Shima"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_anthem_of_the_heart",
+   "name": "The Anthem of the Heart",
+   "aliases": [
+    "Kokoro ga Sakebitagatterunda"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "her_blue_sky",
+   "name": "Her Blue Sky",
+   "aliases": [
+    "Sora no Aosa o Shiru Hito yo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "words_bubble_up_like_soda_pop",
+   "name": "Words Bubble Up Like Soda Pop",
+   "aliases": [
+    "Cider no Yō ni Kotoba ga Wakiagaru"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pompo_the_cinephile",
+   "name": "Pompo the Cinéphile",
+   "aliases": [
+    "Eiga Daisuki Pompo-san"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_tunnel_to_summer_the_exit_of_goodbyes",
+   "name": "The Tunnel to Summer, the Exit of Goodbyes",
+   "aliases": [
+    "Natsu e no Tunnel, Sayonara no Deguchi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "children_of_the_sea",
+   "name": "Children of the Sea",
+   "aliases": [
+    "Kaijū no Kodomo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "totto_chan_the_little_girl_at_the_window",
+   "name": "Totto-chan: The Little Girl at the Window",
+   "aliases": [
+    "Totto-chan",
+    "Madogiwa no Totto-chan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_colors_within",
+   "name": "The Colors Within",
+   "aliases": [
+    "Kimi no Iro"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ghost_cat_anzu",
+   "name": "Ghost Cat Anzu",
+   "aliases": [
+    "Bakeneko Anzu-chan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "belladonna_of_sadness",
+   "name": "Belladonna of Sadness",
+   "aliases": [
+    "Kanashimi no Belladonna"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wicked_city",
+   "name": "Wicked City",
+   "aliases": [
+    "Yōjū Toshi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jujutsu_kaisen_0",
+   "name": "Jujutsu Kaisen 0",
+   "aliases": [
+    "Jujutsu Kaisen 0: The Movie",
+    "JJK 0"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chainsaw_man_the_movie_reze_arc",
+   "name": "Chainsaw Man – The Movie: Reze Arc",
+   "aliases": [
+    "Chainsaw Man: Reze Arc",
+    "Reze Arc",
+    "Chainsaw Man Movie"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_first_slam_dunk",
+   "name": "The First Slam Dunk",
+   "aliases": [
+    "First Slam Dunk",
+    "Slam Dunk movie 2022"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "haikyu_the_dumpster_battle",
+   "name": "Haikyu!! The Dumpster Battle",
+   "aliases": [
+    "Haikyu Dumpster Battle",
+    "The Dumpster Battle"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spy_family_code_white",
+   "name": "Spy × Family Code: White",
+   "aliases": [
+    "Spy x Family Code: White"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "blue_giant",
+   "name": "Blue Giant",
+   "aliases": [
+    "Blue Giant (2023)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dragon_ball_super_broly",
+   "name": "Dragon Ball Super: Broly",
+   "aliases": [
+    "DBS Broly"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dragon_ball_super_super_hero",
+   "name": "Dragon Ball Super: Super Hero",
+   "aliases": [
+    "DBS Super Hero"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dragon_ball_z_battle_of_gods",
+   "name": "Dragon Ball Z: Battle of Gods",
+   "aliases": [
+    "Battle of Gods",
+    "DBZ Battle of Gods"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dragon_ball_z_resurrection_f",
+   "name": "Dragon Ball Z: Resurrection 'F'",
+   "aliases": [
+    "Resurrection F",
+    "DBZ Resurrection F"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dragon_ball_z_broly_the_legendary_super_saiyan",
+   "name": "Dragon Ball Z: Broly – The Legendary Super Saiyan",
+   "aliases": [
+    "Broly – The Legendary Super Saiyan",
+    "The Legendary Super Saiyan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "one_piece_film_red",
+   "name": "One Piece Film: Red",
+   "aliases": [
+    "One Piece Red"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "one_piece_stampede",
+   "name": "One Piece: Stampede",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "one_piece_film_gold",
+   "name": "One Piece Film: Gold",
+   "aliases": [
+    "One Piece Gold"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "one_piece_film_z",
+   "name": "One Piece Film: Z",
+   "aliases": [
+    "One Piece Z"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "one_piece_film_strong_world",
+   "name": "One Piece Film: Strong World",
+   "aliases": [
+    "One Piece Strong World"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_last_naruto_the_movie",
+   "name": "The Last: Naruto the Movie",
+   "aliases": [
+    "The Last Naruto",
+    "Naruto the Last"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "boruto_naruto_the_movie",
+   "name": "Boruto: Naruto the Movie",
+   "aliases": [
+    "Boruto the Movie"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "road_to_ninja_naruto_the_movie",
+   "name": "Road to Ninja: Naruto the Movie",
+   "aliases": [
+    "Road to Ninja"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "my_hero_academia_two_heroes",
+   "name": "My Hero Academia: Two Heroes",
+   "aliases": [
+    "Two Heroes",
+    "Boku no Hero Academia: Two Heroes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "my_hero_academia_heroes_rising",
+   "name": "My Hero Academia: Heroes Rising",
+   "aliases": [
+    "Heroes Rising"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "my_hero_academia_world_heroes_mission",
+   "name": "My Hero Academia: World Heroes' Mission",
+   "aliases": [
+    "World Heroes' Mission"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "my_hero_academia_you_re_next",
+   "name": "My Hero Academia: You're Next",
+   "aliases": [
+    "You're Next MHA"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pokemon_the_first_movie",
+   "name": "Pokémon: The First Movie",
+   "aliases": [
+    "Pokémon: Mewtwo Strikes Back",
+    "Mewtwo Strikes Back",
+    "Pokemon the Movie 1998"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pokemon_the_movie_2000",
+   "name": "Pokémon: The Movie 2000",
+   "aliases": [
+    "Pokemon 2000"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pokemon_3_the_movie",
+   "name": "Pokémon 3: The Movie",
+   "aliases": [
+    "Pokemon 3",
+    "Spell of the Unown"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pokemon_the_movie_i_choose_you",
+   "name": "Pokémon the Movie: I Choose You!",
+   "aliases": [
+    "Pokemon I Choose You",
+    "I Choose You!"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pokemon_mewtwo_strikes_back_evolution",
+   "name": "Pokémon: Mewtwo Strikes Back—Evolution",
+   "aliases": [
+    "Mewtwo Strikes Back Evolution"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "stand_by_me_doraemon",
+   "name": "Stand by Me Doraemon",
+   "aliases": [
+    "Stand by Me Doraemon (2014)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "doraemon_nobita_s_dinosaur",
+   "name": "Doraemon: Nobita's Dinosaur",
+   "aliases": [
+    "Nobita's Dinosaur"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "case_closed_the_time_bombed_skyscraper",
+   "name": "Case Closed: The Time Bombed Skyscraper",
+   "aliases": [
+    "Detective Conan: The Time Bombed Skyscraper",
+    "The Time Bombed Skyscraper"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "detective_conan_the_million_dollar_pentagram",
+   "name": "Detective Conan: The Million-dollar Pentagram",
+   "aliases": [
+    "The Million-dollar Pentagram",
+    "Detective Conan 2024"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "crayon_shin_chan_the_storm_called_the_adult_empire_strikes_back",
+   "name": "Crayon Shin-chan: The Storm Called: The Adult Empire Strikes Back",
+   "aliases": [
+    "Crayon Shin-chan: The Adult Empire Strikes Back",
+    "Adult Empire Strikes Back"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sailor_moon_r_the_movie",
+   "name": "Sailor Moon R: The Movie",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "digimon_the_movie",
+   "name": "Digimon: The Movie",
+   "aliases": [
+    "Digimon The Movie (2000)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yu_gi_oh_the_movie_pyramid_of_light",
+   "name": "Yu-Gi-Oh!: The Movie – Pyramid of Light",
+   "aliases": [
+    "Pyramid of Light",
+    "Yu-Gi-Oh The Movie"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mobile_suit_gundam_seed_freedom",
+   "name": "Mobile Suit Gundam SEED Freedom",
+   "aliases": [
+    "Gundam SEED Freedom"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ne_zha",
+   "name": "Ne Zha",
+   "aliases": [
+    "Ne Zha (2019)",
+    "Nezha zhi Mo Tong Jiang Shi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "monkey_king_hero_is_back",
+   "name": "Monkey King: Hero Is Back",
+   "aliases": [
+    "Xi You Ji zhi Da Sheng Gui Lai"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "big_fish_and_begonia",
+   "name": "Big Fish & Begonia",
+   "aliases": [
+    "Big Fish and Begonia",
+    "Da Yu Hai Tang"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "white_snake",
+   "name": "White Snake",
+   "aliases": [
+    "White Snake (2019)",
+    "Bai She: Yuan Qi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jiang_ziya",
+   "name": "Jiang Ziya",
+   "aliases": [
+    "Jiang Ziya (2020)",
+    "Legend of Deification"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "deep_sea",
+   "name": "Deep Sea",
+   "aliases": [
+    "Deep Sea (2023)",
+    "Shen Hai"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chang_an",
+   "name": "Chang An",
+   "aliases": [
+    "Chang An (2023)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "new_gods_nezha_reborn",
+   "name": "New Gods: Nezha Reborn",
+   "aliases": [
+    "Nezha Reborn"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_legend_of_hei",
+   "name": "The Legend of Hei",
+   "aliases": [
+    "Legend of Hei",
+    "Luo Xiao Hei Zhan Ji"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "i_am_what_i_am",
+   "name": "I Am What I Am",
+   "aliases": [
+    "I Am What I Am (2021)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "havoc_in_heaven",
+   "name": "Havoc in Heaven",
+   "aliases": [
+    "Uproar in Heaven",
+    "Danao Tiangong"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "princess_iron_fan",
+   "name": "Princess Iron Fan",
+   "aliases": [
+    "Tieshan Gongzhu",
+    "Princess Iron Fan (1941)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "my_life_as_mcdull",
+   "name": "My Life as McDull",
+   "aliases": [
+    "Mai Dou Gu Shi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "leafie_a_hen_into_the_wild",
+   "name": "Leafie, A Hen into the Wild",
+   "aliases": [
+    "Leafie",
+    "A Hen into the Wild",
+    "Madang-eul Naon Amtak"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_king_of_pigs",
+   "name": "The King of Pigs",
+   "aliases": [
+    "King of Pigs",
+    "Dwae-ji-ui Wang"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "seoul_station",
+   "name": "Seoul Station",
+   "aliases": [
+    "Seoul Station (2016)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hanuman",
+   "name": "Hanuman",
+   "aliases": [
+    "Hanuman (2005)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mahavatar_narsimha",
+   "name": "Mahavatar Narsimha",
+   "aliases": [
+    "Mahavatar Narsimha (2025)",
+    "Mahavatar Narasimha"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ramayana_the_legend_of_prince_rama",
+   "name": "Ramayana: The Legend of Prince Rama",
+   "aliases": [
+    "The Legend of Prince Rama",
+    "Ramayana (1992)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arjun_the_warrior_prince",
+   "name": "Arjun: The Warrior Prince",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "roadside_romeo",
+   "name": "Roadside Romeo",
+   "aliases": [
+    "Roadside Romeo (2008)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kochadaiiyaan",
+   "name": "Kochadaiiyaan",
+   "aliases": [
+    "Kochadaiyaan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "waltz_with_bashir",
+   "name": "Waltz with Bashir",
+   "aliases": [
+    "Vals Im Bashir",
+    "Waltz With Bashir (2008)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_triplets_of_belleville",
+   "name": "The Triplets of Belleville",
+   "aliases": [
+    "Triplets of Belleville",
+    "Les Triplettes de Belleville",
+    "Belleville Rendez-vous"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ernest_and_celestine",
+   "name": "Ernest & Celestine",
+   "aliases": [
+    "Ernest and Celestine",
+    "Ernest et Célestine"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_illusionist",
+   "name": "The Illusionist",
+   "aliases": [
+    "L'Illusionniste",
+    "The Illusionist (2010)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "a_cat_in_paris",
+   "name": "A Cat in Paris",
+   "aliases": [
+    "Une vie de chat",
+    "Cat in Paris"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kirikou_and_the_sorceress",
+   "name": "Kirikou and the Sorceress",
+   "aliases": [
+    "Kirikou et la Sorcière"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "azur_and_asmar",
+   "name": "Azur & Asmar",
+   "aliases": [
+    "Azur et Asmar",
+    "Azur and Asmar"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "i_lost_my_body",
+   "name": "I Lost My Body",
+   "aliases": [
+    "J'ai perdu mon corps"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "phantom_boy",
+   "name": "Phantom Boy",
+   "aliases": [
+    "Phantom Boy (2015)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "april_and_the_extraordinary_world",
+   "name": "April and the Extraordinary World",
+   "aliases": [
+    "Avril et le Monde truqué"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_little_prince",
+   "name": "The Little Prince",
+   "aliases": [
+    "The Little Prince (2015)",
+    "Le Petit Prince (2015)",
+    "El principito (2015)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fantastic_planet",
+   "name": "Fantastic Planet",
+   "aliases": [
+    "La Planète sauvage",
+    "Fantastic Planet (1973)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_king_and_the_mockingbird",
+   "name": "The King and the Mockingbird",
+   "aliases": [
+    "Le Roi et l'Oiseau",
+    "King and the Mockingbird"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "asterix_the_gaul",
+   "name": "Asterix the Gaul",
+   "aliases": [
+    "Astérix le Gaulois",
+    "Asterix the Gaul (1967)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_twelve_tasks_of_asterix",
+   "name": "The Twelve Tasks of Asterix",
+   "aliases": [
+    "Les Douze Travaux d'Astérix",
+    "Twelve Tasks of Asterix"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "asterix_and_cleopatra",
+   "name": "Asterix and Cleopatra",
+   "aliases": [
+    "Astérix et Cléopâtre (1968)",
+    "Asterix and Cleopatra (1968)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "asterix_the_mansions_of_the_gods",
+   "name": "Asterix: The Mansions of the Gods",
+   "aliases": [
+    "Astérix: Le Domaine des dieux",
+    "Asterix and the Mansions of the Gods"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "asterix_the_secret_of_the_magic_potion",
+   "name": "Asterix: The Secret of the Magic Potion",
+   "aliases": [
+    "Astérix: Le Secret de la potion magique"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lucky_luke_daisy_town",
+   "name": "Lucky Luke: Daisy Town",
+   "aliases": [
+    "Daisy Town"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tintin_and_the_temple_of_the_sun",
+   "name": "Tintin and the Temple of the Sun",
+   "aliases": [
+    "Tintin et le Temple du Soleil"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tintin_and_the_lake_of_sharks",
+   "name": "Tintin and the Lake of Sharks",
+   "aliases": [
+    "Tintin et le Lac aux requins"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_painting",
+   "name": "The Painting",
+   "aliases": [
+    "Le Tableau",
+    "The Painting (2011)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mune_guardian_of_the_moon",
+   "name": "Mune: Guardian of the Moon",
+   "aliases": [
+    "Mune, le gardien de la lune"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zarafa",
+   "name": "Zarafa",
+   "aliases": [
+    "Zarafa (2012)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_rabbi_s_cat",
+   "name": "The Rabbi's Cat",
+   "aliases": [
+    "Le Chat du rabbin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "josep",
+   "name": "Josep",
+   "aliases": [
+    "Josep (2020)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_summit_of_the_gods",
+   "name": "The Summit of the Gods",
+   "aliases": [
+    "Le Sommet des dieux"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_swallows_of_kabul",
+   "name": "The Swallows of Kabul",
+   "aliases": [
+    "Les Hirondelles de Kaboul"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "calamity_a_childhood_of_martha_jane_cannary",
+   "name": "Calamity, a Childhood of Martha Jane Cannary",
+   "aliases": [
+    "Calamity Jane animated"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "my_life_as_a_zucchini",
+   "name": "My Life as a Zucchini",
+   "aliases": [
+    "Ma vie de Courgette",
+    "My Life as a Courgette"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "minuscule_valley_of_the_lost_ants",
+   "name": "Minuscule: Valley of the Lost Ants",
+   "aliases": [
+    "Minuscule: La vallée des fourmis perdues"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arco",
+   "name": "Arco",
+   "aliases": [
+    "Arco (2025)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "little_amelie_or_the_character_of_rain",
+   "name": "Little Amélie or the Character of Rain",
+   "aliases": [
+    "Little Amélie",
+    "Amélie et la métaphysique des tubes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mars_express",
+   "name": "Mars Express",
+   "aliases": [
+    "Mars Express (2023)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "a_town_called_panic",
+   "name": "A Town Called Panic",
+   "aliases": [
+    "Panique au village"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_secret_of_kells",
+   "name": "The Secret of Kells",
+   "aliases": [
+    "Secret of Kells"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "song_of_the_sea",
+   "name": "Song of the Sea",
+   "aliases": [
+    "Song of the Sea (2014)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_breadwinner",
+   "name": "The Breadwinner",
+   "aliases": [
+    "Breadwinner"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "wolfwalkers",
+   "name": "Wolfwalkers",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "chico_and_rita",
+   "name": "Chico & Rita",
+   "aliases": [
+    "Chico and Rita"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "robot_dreams",
+   "name": "Robot Dreams",
+   "aliases": [
+    "Robot Dreams (2023)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "birdboy_the_forgotten_children",
+   "name": "Birdboy: The Forgotten Children",
+   "aliases": [
+    "Psiconautas, los niños olvidados"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tad_the_lost_explorer",
+   "name": "Tad, the Lost Explorer",
+   "aliases": [
+    "Las aventuras de Tadeo Jones"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wrinkles",
+   "name": "Wrinkles",
+   "aliases": [
+    "Arrugas"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bunuel_in_the_labyrinth_of_the_turtles",
+   "name": "Buñuel in the Labyrinth of the Turtles",
+   "aliases": [
+    "Buñuel en el laberinto de las tortugas"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "unicorn_wars",
+   "name": "Unicorn Wars",
+   "aliases": [
+    "Unicorn Wars (2022)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "they_shot_the_piano_player",
+   "name": "They Shot the Piano Player",
+   "aliases": [
+    "Dispararon al pianista"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cinderella_the_cat",
+   "name": "Cinderella the Cat",
+   "aliases": [
+    "Gatta Cenerentola"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "allegro_non_troppo",
+   "name": "Allegro Non Troppo",
+   "aliases": [
+    "Allegro non troppo (1976)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "west_and_soda",
+   "name": "West and Soda",
+   "aliases": [
+    "West and Soda (1965)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lucky_and_zorba",
+   "name": "Lucky and Zorba",
+   "aliases": [
+    "La gabbianella e il gatto",
+    "The Story of a Seagull and the Cat Who Taught Her to Fly"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_adventures_of_prince_achmed",
+   "name": "The Adventures of Prince Achmed",
+   "aliases": [
+    "Die Abenteuer des Prinzen Achmed"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_little_polar_bear",
+   "name": "The Little Polar Bear",
+   "aliases": [
+    "Der kleine Eisbär"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "help_i_m_a_fish",
+   "name": "Help! I'm a Fish",
+   "aliases": [
+    "Hjælp, jeg er en fisk"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jungledyret_hugo",
+   "name": "Jungledyret Hugo",
+   "aliases": [
+    "Hugo the Jungle Animal"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "flee",
+   "name": "Flee",
+   "aliases": [
+    "Flugt",
+    "Flee (2021)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pinchcliffe_grand_prix",
+   "name": "Pinchcliffe Grand Prix",
+   "aliases": [
+    "Flåklypa Grand Prix",
+    "The Pinchcliffe Grand Prix"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "peter_no_tail",
+   "name": "Peter-No-Tail",
+   "aliases": [
+    "Pelle Svanslös"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "loving_vincent",
+   "name": "Loving Vincent",
+   "aliases": [
+    "Loving Vincent (2017)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_peasants",
+   "name": "The Peasants",
+   "aliases": [
+    "Chłopi",
+    "The Peasants (2023)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "son_of_the_white_mare",
+   "name": "Son of the White Mare",
+   "aliases": [
+    "Fehérlófia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cat_city",
+   "name": "Cat City",
+   "aliases": [
+    "Macskafogó"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vuk",
+   "name": "Vuk",
+   "aliases": [
+    "Vuk (1981)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "johnny_corncob",
+   "name": "Johnny Corncob",
+   "aliases": [
+    "János vitéz (1973)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_snow_queen",
+   "name": "The Snow Queen",
+   "aliases": [
+    "The Snow Queen (1957)",
+    "Snezhnaya Koroleva",
+    "The Snow Queen (2012)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_humpbacked_horse",
+   "name": "The Humpbacked Horse",
+   "aliases": [
+    "Konyok-Gorbunok",
+    "The Little Humpbacked Horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ivan_tsarevich_and_the_gray_wolf",
+   "name": "Ivan Tsarevich and the Gray Wolf",
+   "aliases": [
+    "Ivan Tsarevich i Seryy Volk"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "belka_and_strelka_star_dogs",
+   "name": "Belka and Strelka: Star Dogs",
+   "aliases": [
+    "Space Dogs (2010)",
+    "Belka i Strelka: Zvyozdnye sobaki"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "boy_and_the_world",
+   "name": "Boy and the World",
+   "aliases": [
+    "O Menino e o Mundo",
+    "The Boy and the World"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rio_2096_a_story_of_love_and_fury",
+   "name": "Rio 2096: A Story of Love and Fury",
+   "aliases": [
+    "Uma História de Amor e Fúria",
+    "Rio 2096"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tito_and_the_birds",
+   "name": "Tito and the Birds",
+   "aliases": [
+    "Tito e os Pássaros"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "perlimps",
+   "name": "Perlimps",
+   "aliases": [
+    "Perlimps (2022)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "el_apostol",
+   "name": "El Apóstol",
+   "aliases": [
+    "El Apostol (1917)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "un_gallo_con_muchos_huevos",
+   "name": "Un gallo con muchos huevos",
+   "aliases": [
+    "A Rooster with Many Eggs"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ana_y_bruno",
+   "name": "Ana y Bruno",
+   "aliases": [
+    "Ana and Bruno"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "la_leyenda_de_la_nahuala",
+   "name": "La leyenda de la Nahuala",
+   "aliases": [
+    "The Legend of Nahuala"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_wolf_house",
+   "name": "The Wolf House",
+   "aliases": [
+    "La casa lobo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kensuke_s_kingdom",
+   "name": "Kensuke's Kingdom",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mad_god",
+   "name": "Mad God",
+   "aliases": [
+    "Mad God (2021)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fixed",
+   "name": "Fixed",
+   "aliases": [
+    "Fixed (2025)"
+   ],
+   "fam": 2
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Toy Story Toons",
+   "note": "series of shorts"
+  },
+  {
+   "name": "Frozen Fever",
+   "note": "short film"
+  },
+  {
+   "name": "Olaf's Frozen Adventure",
+   "note": "featurette, not feature-length"
+  },
+  {
+   "name": "Toy Story of Terror!",
+   "note": "TV special"
+  },
+  {
+   "name": "Toy Story That Time Forgot",
+   "note": "TV special"
+  },
+  {
+   "name": "Mary Poppins",
+   "note": "live-action film with animated sequences"
+  },
+  {
+   "name": "Mary Poppins Returns",
+   "note": "live-action film"
+  },
+  {
+   "name": "Enchanted",
+   "note": "mostly live-action"
+  },
+  {
+   "name": "Song of the South",
+   "note": "mostly live-action"
+  },
+  {
+   "name": "Bedknobs and Broomsticks",
+   "note": "mostly live-action"
+  },
+  {
+   "name": "Pete's Dragon",
+   "note": "live-action film"
+  },
+  {
+   "name": "Paddington",
+   "note": "live-action film"
+  },
+  {
+   "name": "Paddington 2",
+   "note": "live-action film"
+  },
+  {
+   "name": "Sonic the Hedgehog",
+   "note": "live-action film"
+  },
+  {
+   "name": "Sonic the Hedgehog 2",
+   "note": "live-action film"
+  },
+  {
+   "name": "Sonic the Hedgehog 3",
+   "note": "live-action film"
+  },
+  {
+   "name": "Detective Pikachu",
+   "note": "live-action film"
+  },
+  {
+   "name": "Pokémon Detective Pikachu",
+   "note": "live-action film"
+  },
+  {
+   "name": "Alvin and the Chipmunks",
+   "note": "live-action and CGI hybrid"
+  },
+  {
+   "name": "Stuart Little",
+   "note": "live-action film"
+  },
+  {
+   "name": "Babe",
+   "note": "live-action film"
+  },
+  {
+   "name": "Avatar",
+   "note": "live-action and motion-capture film"
+  },
+  {
+   "name": "Avatar: The Way of Water",
+   "note": "live-action and motion-capture film"
+  },
+  {
+   "name": "Avatar: Fire and Ash",
+   "note": "live-action and motion-capture film"
+  },
+  {
+   "name": "Avatar: The Last Airbender",
+   "note": "TV series"
+  },
+  {
+   "name": "Godzilla Minus One",
+   "note": "live-action film"
+  },
+  {
+   "name": "Godzilla Minus Zero",
+   "note": "live-action film"
+  },
+  {
+   "name": "Jurassic Park",
+   "note": "live-action film"
+  },
+  {
+   "name": "The Wizard of Oz",
+   "note": "live-action film"
+  },
+  {
+   "name": "Harry Potter",
+   "note": "live-action film series"
+  },
+  {
+   "name": "Star Wars",
+   "note": "live-action film series"
+  },
+  {
+   "name": "The Matrix",
+   "note": "live-action film"
+  },
+  {
+   "name": "Wicked",
+   "note": "live-action film"
+  },
+  {
+   "name": "Wicked: For Good",
+   "note": "live-action film"
+  },
+  {
+   "name": "Barbie",
+   "note": "live-action film"
+  },
+  {
+   "name": "A Minecraft Movie",
+   "note": "live-action film"
+  },
+  {
+   "name": "Five Nights at Freddy's",
+   "note": "live-action film"
+  },
+  {
+   "name": "Elf",
+   "note": "live-action film"
+  },
+  {
+   "name": "Home Alone",
+   "note": "live-action film"
+  },
+  {
+   "name": "Hook",
+   "note": "live-action film"
+  },
+  {
+   "name": "Jumanji",
+   "note": "live-action film"
+  },
+  {
+   "name": "Charlie and the Chocolate Factory",
+   "note": "live-action film"
+  },
+  {
+   "name": "Willy Wonka & the Chocolate Factory",
+   "note": "live-action film"
+  },
+  {
+   "name": "Wonka",
+   "note": "live-action film"
+  },
+  {
+   "name": "Hop",
+   "note": "live-action and CGI hybrid"
+  },
+  {
+   "name": "The Smurfs 2",
+   "note": "live-action and CGI hybrid"
+  },
+  {
+   "name": "Peter Rabbit",
+   "note": "live-action and CGI hybrid"
+  },
+  {
+   "name": "Looney Tunes: Back in Action",
+   "note": "live-action and animation hybrid"
+  },
+  {
+   "name": "Space Jam: A New Legacy",
+   "note": "live-action and animation hybrid"
+  },
+  {
+   "name": "Garfield: The Movie",
+   "note": "live-action and CGI hybrid"
+  },
+  {
+   "name": "Scooby-Doo",
+   "note": "live-action film"
+  },
+  {
+   "name": "The Muppet Movie",
+   "note": "puppetry, not animation"
+  },
+  {
+   "name": "The Muppets",
+   "note": "puppetry, not animation"
+  },
+  {
+   "name": "The Muppet Christmas Carol",
+   "note": "puppetry, not animation"
+  },
+  {
+   "name": "The Dark Crystal",
+   "note": "puppetry, not animation"
+  },
+  {
+   "name": "Labyrinth",
+   "note": "live-action and puppetry"
+  },
+  {
+   "name": "Team America: World Police",
+   "note": "marionette puppetry, not animation"
+  },
+  {
+   "name": "Kung Fu Hustle",
+   "note": "live-action film"
+  },
+  {
+   "name": "Speed Racer",
+   "note": "live-action film"
+  },
+  {
+   "name": "Into the Woods",
+   "note": "live-action film"
+  },
+  {
+   "name": "Ghostbusters",
+   "note": "live-action film"
+  },
+  {
+   "name": "Mortal Kombat",
+   "note": "live-action film"
+  },
+  {
+   "name": "Super Mario Bros. (1993)",
+   "note": "live-action film"
+  },
+  {
+   "name": "Transformers (2007)",
+   "note": "live-action film"
+  },
+  {
+   "name": "Aquaman",
+   "note": "live-action film"
+  },
+  {
+   "name": "Spider-Man",
+   "note": "live-action film"
+  },
+  {
+   "name": "Spider-Man: No Way Home",
+   "note": "live-action film"
+  },
+  {
+   "name": "Beetlejuice",
+   "note": "live-action film"
+  },
+  {
+   "name": "Edward Scissorhands",
+   "note": "live-action film"
+  },
+  {
+   "name": "Spirited",
+   "note": "live-action film"
+  },
+  {
+   "name": "The Jungle Book (2016)",
+   "note": "live-action remake"
+  },
+  {
+   "name": "Aladdin (2019)",
+   "note": "live-action remake"
+  },
+  {
+   "name": "The Lion King (2019)",
+   "note": "photorealistic remake"
+  },
+  {
+   "name": "Mulan (2020)",
+   "note": "live-action remake"
+  },
+  {
+   "name": "The Little Mermaid (2023)",
+   "note": "live-action remake"
+  },
+  {
+   "name": "Lilo & Stitch (2025)",
+   "note": "live-action remake"
+  },
+  {
+   "name": "Snow White (2025)",
+   "note": "live-action remake"
+  },
+  {
+   "name": "How to Train Your Dragon (2025)",
+   "note": "live-action remake"
+  },
+  {
+   "name": "Moana (2026)",
+   "note": "live-action remake"
+  },
+  {
+   "name": "Maleficent",
+   "note": "live-action film"
+  },
+  {
+   "name": "Cruella",
+   "note": "live-action film"
+  },
+  {
+   "name": "Christopher Robin",
+   "note": "live-action film"
+  },
+  {
+   "name": "Bluey",
+   "note": "TV series"
+  },
+  {
+   "name": "Peppa Pig",
+   "note": "TV series"
+  },
+  {
+   "name": "Adventure Time",
+   "note": "TV series"
+  },
+  {
+   "name": "Arcane",
+   "note": "TV series"
+  },
+  {
+   "name": "Rick and Morty",
+   "note": "TV series"
+  },
+  {
+   "name": "Family Guy",
+   "note": "TV series"
+  },
+  {
+   "name": "BoJack Horseman",
+   "note": "TV series"
+  },
+  {
+   "name": "Gravity Falls",
+   "note": "TV series"
+  },
+  {
+   "name": "Steven Universe",
+   "note": "TV series"
+  },
+  {
+   "name": "The Simpsons",
+   "note": "TV series; The Simpsons Movie counts"
+  },
+  {
+   "name": "Futurama",
+   "note": "TV series"
+  },
+  {
+   "name": "Archer",
+   "note": "TV series"
+  },
+  {
+   "name": "Bob's Burgers",
+   "note": "TV series; The Bob's Burgers Movie counts"
+  },
+  {
+   "name": "South Park",
+   "note": "TV series; the South Park movie counts"
+  },
+  {
+   "name": "SpongeBob SquarePants",
+   "note": "TV series; name a SpongeBob film"
+  },
+  {
+   "name": "PAW Patrol",
+   "note": "TV series; the PAW Patrol films count"
+  },
+  {
+   "name": "Looney Tunes",
+   "note": "series of shorts"
+  },
+  {
+   "name": "Animaniacs",
+   "note": "TV series"
+  },
+  {
+   "name": "Phineas and Ferb",
+   "note": "TV series"
+  },
+  {
+   "name": "The Legend of Korra",
+   "note": "TV series"
+  },
+  {
+   "name": "Naruto",
+   "note": "TV series; name a Naruto film"
+  },
+  {
+   "name": "Dragon Ball Z",
+   "note": "TV series; name a Dragon Ball film"
+  },
+  {
+   "name": "Attack on Titan",
+   "note": "TV series"
+  },
+  {
+   "name": "Neon Genesis Evangelion",
+   "note": "TV series; the Evangelion films count"
+  },
+  {
+   "name": "Cowboy Bebop",
+   "note": "TV series; Cowboy Bebop: The Movie counts"
+  },
+  {
+   "name": "Sailor Moon",
+   "note": "TV series"
+  },
+  {
+   "name": "Hilda",
+   "note": "TV series"
+  },
+  {
+   "name": "Invincible",
+   "note": "TV series"
+  },
+  {
+   "name": "Big Mouth",
+   "note": "TV series"
+  },
+  {
+   "name": "Steamboat Willie",
+   "note": "short film"
+  },
+  {
+   "name": "The Snowman",
+   "note": "short film"
+  },
+  {
+   "name": "Paperman",
+   "note": "short film"
+  },
+  {
+   "name": "Bao",
+   "note": "short film"
+  },
+  {
+   "name": "Piper",
+   "note": "short film"
+  },
+  {
+   "name": "Feast",
+   "note": "short film"
+  },
+  {
+   "name": "Hair Love",
+   "note": "short film"
+  },
+  {
+   "name": "Luxo Jr.",
+   "note": "short film"
+  },
+  {
+   "name": "For the Birds",
+   "note": "short film"
+  },
+  {
+   "name": "Geri's Game",
+   "note": "short film"
+  },
+  {
+   "name": "The Gruffalo",
+   "note": "short film"
+  },
+  {
+   "name": "The Man Who Planted Trees",
+   "note": "short film"
+  },
+  {
+   "name": "Hedgehog in the Fog",
+   "note": "short film"
+  },
+  {
+   "name": "Kitbull",
+   "note": "short film"
+  },
+  {
+   "name": "Lou",
+   "note": "short film"
+  },
+  {
+   "name": "Purl",
+   "note": "short film"
+  },
+  {
+   "name": "Day & Night",
+   "note": "short film"
+  },
+  {
+   "name": "La Luna",
+   "note": "short film"
+  },
+  {
+   "name": "Partly Cloudy",
+   "note": "short film"
+  },
+  {
+   "name": "Presto",
+   "note": "short film"
+  },
+  {
+   "name": "Get a Horse!",
+   "note": "short film"
+  },
+  {
+   "name": "The Lost Thing",
+   "note": "short film"
+  },
+  {
+   "name": "Logorama",
+   "note": "short film"
+  },
+  {
+   "name": "Gertie the Dinosaur",
+   "note": "short film"
+  },
+  {
+   "name": "Fantasmagorie",
+   "note": "short film"
+  },
+  {
+   "name": "Flowers and Trees",
+   "note": "short film"
+  },
+  {
+   "name": "The Old Mill",
+   "note": "short film"
+  },
+  {
+   "name": "A Grand Day Out",
+   "note": "short film"
+  },
+  {
+   "name": "The Wrong Trousers",
+   "note": "short film"
+  },
+  {
+   "name": "A Close Shave",
+   "note": "short film"
+  },
+  {
+   "name": "A Matter of Loaf and Death",
+   "note": "short film"
+  },
+  {
+   "name": "The Boy, the Mole, the Fox and the Horse",
+   "note": "short film"
+  },
+  {
+   "name": "Look Back",
+   "note": "medium-length film under an hour"
+  },
+  {
+   "name": "Mickey Mouse",
+   "note": "cartoon character"
+  },
+  {
+   "name": "Bugs Bunny",
+   "note": "cartoon character"
+  },
+  {
+   "name": "Pikachu",
+   "note": "character"
+  },
+  {
+   "name": "Elsa",
+   "note": "character"
+  },
+  {
+   "name": "Olaf",
+   "note": "character"
+  },
+  {
+   "name": "Simba",
+   "note": "character"
+  },
+  {
+   "name": "Woody",
+   "note": "character"
+  },
+  {
+   "name": "Pixar",
+   "note": "studio"
+  },
+  {
+   "name": "Disney",
+   "note": "studio"
+  },
+  {
+   "name": "Walt Disney",
+   "note": "person"
+  },
+  {
+   "name": "DreamWorks",
+   "note": "studio"
+  },
+  {
+   "name": "Studio Ghibli",
+   "note": "studio"
+  },
+  {
+   "name": "Ghibli",
+   "note": "studio"
+  },
+  {
+   "name": "Illumination",
+   "note": "studio"
+  },
+  {
+   "name": "Laika",
+   "note": "studio"
+  },
+  {
+   "name": "Aardman",
+   "note": "studio"
+  },
+  {
+   "name": "Hayao Miyazaki",
+   "note": "director"
+  },
+  {
+   "name": "Shrek 5",
+   "note": "not yet released"
+  },
+  {
+   "name": "Frozen III",
+   "note": "not yet released"
+  },
+  {
+   "name": "Frozen 3",
+   "note": "not yet released"
+  },
+  {
+   "name": "Spider-Man: Beyond the Spider-Verse",
+   "note": "not yet released"
+  },
+  {
+   "name": "Hexed",
+   "note": "not yet released"
+  },
+  {
+   "name": "Ice Age: Boiling Point",
+   "note": "not yet released"
+  },
+  {
+   "name": "Ice Age 6",
+   "note": "not yet released"
+  },
+  {
+   "name": "The Angry Birds Movie 3",
+   "note": "not yet released"
+  },
+  {
+   "name": "Toy Story 6",
+   "note": "no such film"
+  },
+  {
+   "name": "Cars 4",
+   "note": "no such film"
+  },
+  {
+   "name": "Up 2",
+   "note": "no such film"
+  },
+  {
+   "name": "Coco 2",
+   "note": "no such film"
+  },
+  {
+   "name": "Moana 3",
+   "note": "no such film"
+  },
+  {
+   "name": "Finding Nemo 2",
+   "note": "no such film; Finding Dory is the sequel"
+  },
+  {
+   "name": "The Incredibles 3",
+   "note": "no such film"
+  },
+  {
+   "name": "Fortnite",
+   "note": "video game"
+  },
+  {
+   "name": "Minecraft",
+   "note": "video game"
+  }
+ ],
+ "unsure": [
+  "Who Framed Roger Rabbit",
+  "Space Jam",
+  "James and the Giant Peach",
+  "Mufasa: The Lion King",
+  "Osmosis Jones",
+  "The SpongeBob Movie: Sponge Out of Water",
+  "Garfield",
+  "The Animatrix",
+  "Coyote vs. Acme"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_animated_feature_films",
+  "https://en.wikipedia.org/wiki/List_of_Walt_Disney_Animation_Studios_films",
+  "https://en.wikipedia.org/wiki/List_of_Pixar_films",
+  "https://en.wikipedia.org/wiki/List_of_DreamWorks_Animation_productions",
+  "https://en.wikipedia.org/wiki/List_of_Studio_Ghibli_works",
+  "https://www.wikiwand.com/en/articles/List_of_animated_feature_films_of_2026",
+  "https://www.wikiwand.com/en/articles/2026_in_animation",
+  "https://abc7.com/post/toy-story-5-rakes-biggest-box-office-debut-year-franchise-best-160-million/19355547/",
+  "https://www.pasadenanow.com/weekendr/what-were-watching-minions-monsters-opens-with-36-4-million-to-lead-box-office/",
+  "https://www.slashfilm.com/2312346/the-cat-in-the-hat-box-office-flop-warner-bros/",
+  "https://slashfilm.com/2271162/forgotten-island-acclaimed-2026-animated-movie-box-office-flop"
+ ]
+}

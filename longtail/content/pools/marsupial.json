@@ -1,0 +1,1989 @@
+{
+ "promptId": "marsupial",
+ "entries": [
+  {
+   "id": "kangaroo",
+   "name": "Kangaroo",
+   "aliases": [
+    "kangeroo",
+    "roo",
+    "canguro",
+    "kangourou",
+    "Känguru",
+    "canguru"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "koala",
+   "name": "Koala",
+   "aliases": [
+    "koala bear",
+    "Phascolarctos cinereus"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "wombat",
+   "name": "Wombat",
+   "aliases": [
+    "vombat",
+    "wombate"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "opossum",
+   "name": "Opossum",
+   "aliases": [
+    "opposum",
+    "zarigüeya",
+    "zarigueya",
+    "tlacuache",
+    "gambá",
+    "sarigue",
+    "didelphid"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "wallaby",
+   "name": "Wallaby",
+   "aliases": [
+    "wallabee",
+    "ualabi"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "tasmanian_devil",
+   "name": "Tasmanian devil",
+   "aliases": [
+    "tassie devil",
+    "Sarcophilus harrisii",
+    "diable de Tasmanie"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "thylacine",
+   "name": "Thylacine",
+   "aliases": [
+    "Tasmanian tiger",
+    "Tasmanian wolf",
+    "marsupial wolf",
+    "Thylacinus cynocephalus"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "possum",
+   "name": "Possum",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "sugar_glider",
+   "name": "Sugar glider",
+   "aliases": [
+    "Petaurus breviceps"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "quokka",
+   "name": "Quokka",
+   "aliases": [
+    "Setonix brachyurus"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bandicoot",
+   "name": "Bandicoot",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "red_kangaroo",
+   "name": "Red kangaroo",
+   "aliases": [
+    "Osphranter rufus",
+    "Macropus rufus"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "virginia_opossum",
+   "name": "Virginia opossum",
+   "aliases": [
+    "North American opossum",
+    "Didelphis virginiana"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "grey_kangaroo",
+   "name": "Grey kangaroo",
+   "aliases": [
+    "gray kangaroo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "numbat",
+   "name": "Numbat",
+   "aliases": [
+    "banded anteater",
+    "walpurti",
+    "Myrmecobius fasciatus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bilby",
+   "name": "Bilby",
+   "aliases": [
+    "greater bilby",
+    "rabbit-eared bandicoot",
+    "dalgyte",
+    "ninu",
+    "Macrotis lagotis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "quoll",
+   "name": "Quoll",
+   "aliases": [
+    "native cat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "wallaroo",
+   "name": "Wallaroo",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "tree_kangaroo",
+   "name": "Tree-kangaroo",
+   "aliases": [
+    "tree kangaroo",
+    "Dendrolagus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pademelon",
+   "name": "Pademelon",
+   "aliases": [
+    "Thylogale"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "potoroo",
+   "name": "Potoroo",
+   "aliases": [
+    "Potorous"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bettong",
+   "name": "Bettong",
+   "aliases": [
+    "Bettongia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cuscus",
+   "name": "Cuscus",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "brushtail_possum",
+   "name": "Brushtail possum",
+   "aliases": [
+    "brush-tailed possum",
+    "Trichosurus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rat_kangaroo",
+   "name": "Rat-kangaroo",
+   "aliases": [
+    "rat kangaroo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rock_wallaby",
+   "name": "Rock-wallaby",
+   "aliases": [
+    "rock wallaby",
+    "Petrogale"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hare_wallaby",
+   "name": "Hare-wallaby",
+   "aliases": [
+    "hare wallaby"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nail_tail_wallaby",
+   "name": "Nail-tail wallaby",
+   "aliases": [
+    "nailtail wallaby",
+    "Onychogalea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dorcopsis",
+   "name": "Dorcopsis",
+   "aliases": [
+    "forest wallaby"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dunnart",
+   "name": "Dunnart",
+   "aliases": [
+    "Sminthopsis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "antechinus",
+   "name": "Antechinus",
+   "aliases": [
+    "marsupial mouse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "phascogale",
+   "name": "Phascogale",
+   "aliases": [
+    "wambenger"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "planigale",
+   "name": "Planigale",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ningaui",
+   "name": "Ningaui",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dasyure",
+   "name": "Dasyure",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mulgara",
+   "name": "Mulgara",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ringtail_possum",
+   "name": "Ringtail possum",
+   "aliases": [
+    "ring-tailed possum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pygmy_possum",
+   "name": "Pygmy possum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "greater_glider",
+   "name": "Greater glider",
+   "aliases": [
+    "Petauroides"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "triok",
+   "name": "Triok",
+   "aliases": [
+    "Dactylopsila"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "marsupial_mole",
+   "name": "Marsupial mole",
+   "aliases": [
+    "Notoryctes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shrew_opossum",
+   "name": "Shrew opossum",
+   "aliases": [
+    "rat opossum",
+    "caenolestid"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "monito_del_monte",
+   "name": "Monito del monte",
+   "aliases": [
+    "colocolo opossum",
+    "Dromiciops gliroides"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mouse_opossum",
+   "name": "Mouse opossum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "woolly_opossum",
+   "name": "Woolly opossum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "four_eyed_opossum",
+   "name": "Four-eyed opossum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "short_tailed_opossum",
+   "name": "Short-tailed opossum",
+   "aliases": [
+    "Monodelphis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gracile_opossum",
+   "name": "Gracile opossum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "slender_opossum",
+   "name": "Slender opossum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "fat_tailed_mouse_opossum",
+   "name": "Fat-tailed mouse opossum",
+   "aliases": [
+    "Thylamys"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eastern_grey_kangaroo",
+   "name": "Eastern grey kangaroo",
+   "aliases": [
+    "eastern gray kangaroo",
+    "forester kangaroo",
+    "Macropus giganteus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "western_grey_kangaroo",
+   "name": "Western grey kangaroo",
+   "aliases": [
+    "western gray kangaroo",
+    "Macropus fuliginosus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "antilopine_kangaroo",
+   "name": "Antilopine kangaroo",
+   "aliases": [
+    "antilopine wallaroo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "common_wallaroo",
+   "name": "Common wallaroo",
+   "aliases": [
+    "euro",
+    "hill wallaroo",
+    "Osphranter robustus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "black_wallaroo",
+   "name": "Black wallaroo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "red_necked_wallaby",
+   "name": "Red-necked wallaby",
+   "aliases": [
+    "Bennett's wallaby"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "agile_wallaby",
+   "name": "Agile wallaby",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "swamp_wallaby",
+   "name": "Swamp wallaby",
+   "aliases": [
+    "black wallaby",
+    "Wallabia bicolor"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tammar_wallaby",
+   "name": "Tammar wallaby",
+   "aliases": [
+    "tammar",
+    "dama wallaby"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "parma_wallaby",
+   "name": "Parma wallaby",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "whiptail_wallaby",
+   "name": "Whiptail wallaby",
+   "aliases": [
+    "pretty-faced wallaby"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "black_striped_wallaby",
+   "name": "Black-striped wallaby",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "western_brush_wallaby",
+   "name": "Western brush wallaby",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "toolache_wallaby",
+   "name": "Toolache wallaby",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "brush_tailed_rock_wallaby",
+   "name": "Brush-tailed rock-wallaby",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "yellow_footed_rock_wallaby",
+   "name": "Yellow-footed rock-wallaby",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "black_flanked_rock_wallaby",
+   "name": "Black-flanked rock-wallaby",
+   "aliases": [
+    "black-footed rock-wallaby",
+    "warru"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "proserpine_rock_wallaby",
+   "name": "Proserpine rock-wallaby",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "short_eared_rock_wallaby",
+   "name": "Short-eared rock-wallaby",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "monjon",
+   "name": "Monjon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nabarlek",
+   "name": "Nabarlek",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bridled_nail_tail_wallaby",
+   "name": "Bridled nail-tail wallaby",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "northern_nail_tail_wallaby",
+   "name": "Northern nail-tail wallaby",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "crescent_nail_tail_wallaby",
+   "name": "Crescent nail-tail wallaby",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rufous_hare_wallaby",
+   "name": "Rufous hare-wallaby",
+   "aliases": [
+    "mala"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spectacled_hare_wallaby",
+   "name": "Spectacled hare-wallaby",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "banded_hare_wallaby",
+   "name": "Banded hare-wallaby",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "eastern_hare_wallaby",
+   "name": "Eastern hare-wallaby",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lake_mackay_hare_wallaby",
+   "name": "Lake Mackay hare-wallaby",
+   "aliases": [
+    "central hare-wallaby"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "red_legged_pademelon",
+   "name": "Red-legged pademelon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "red_necked_pademelon",
+   "name": "Red-necked pademelon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tasmanian_pademelon",
+   "name": "Tasmanian pademelon",
+   "aliases": [
+    "rufous-bellied pademelon"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dusky_pademelon",
+   "name": "Dusky pademelon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lumholtz_s_tree_kangaroo",
+   "name": "Lumholtz's tree-kangaroo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bennett_s_tree_kangaroo",
+   "name": "Bennett's tree-kangaroo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "goodfellow_s_tree_kangaroo",
+   "name": "Goodfellow's tree-kangaroo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "matschie_s_tree_kangaroo",
+   "name": "Matschie's tree-kangaroo",
+   "aliases": [
+    "Huon tree-kangaroo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "doria_s_tree_kangaroo",
+   "name": "Doria's tree-kangaroo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "golden_mantled_tree_kangaroo",
+   "name": "Golden-mantled tree-kangaroo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "grizzled_tree_kangaroo",
+   "name": "Grizzled tree-kangaroo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tenkile",
+   "name": "Tenkile",
+   "aliases": [
+    "Scott's tree-kangaroo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dingiso",
+   "name": "Dingiso",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ifola",
+   "name": "Ifola",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "musky_rat_kangaroo",
+   "name": "Musky rat-kangaroo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rufous_rat_kangaroo",
+   "name": "Rufous rat-kangaroo",
+   "aliases": [
+    "rufous bettong"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "desert_rat_kangaroo",
+   "name": "Desert rat-kangaroo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "woylie",
+   "name": "Woylie",
+   "aliases": [
+    "brush-tailed bettong"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "boodie",
+   "name": "Boodie",
+   "aliases": [
+    "burrowing bettong"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eastern_bettong",
+   "name": "Eastern bettong",
+   "aliases": [
+    "Tasmanian bettong"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "northern_bettong",
+   "name": "Northern bettong",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "desert_bettong",
+   "name": "Desert bettong",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nullarbor_dwarf_bettong",
+   "name": "Nullarbor dwarf bettong",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "long_nosed_potoroo",
+   "name": "Long-nosed potoroo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "long_footed_potoroo",
+   "name": "Long-footed potoroo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gilbert_s_potoroo",
+   "name": "Gilbert's potoroo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "broad_faced_potoroo",
+   "name": "Broad-faced potoroo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "common_wombat",
+   "name": "Common wombat",
+   "aliases": [
+    "bare-nosed wombat",
+    "Vombatus ursinus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "northern_hairy_nosed_wombat",
+   "name": "Northern hairy-nosed wombat",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "southern_hairy_nosed_wombat",
+   "name": "Southern hairy-nosed wombat",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "common_brushtail_possum",
+   "name": "Common brushtail possum",
+   "aliases": [
+    "Trichosurus vulpecula"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mountain_brushtail_possum",
+   "name": "Mountain brushtail possum",
+   "aliases": [
+    "bobuck"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "short_eared_possum",
+   "name": "Short-eared possum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "coppery_brushtail_possum",
+   "name": "Coppery brushtail possum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "scaly_tailed_possum",
+   "name": "Scaly-tailed possum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "common_ringtail_possum",
+   "name": "Common ringtail possum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "western_ringtail_possum",
+   "name": "Western ringtail possum",
+   "aliases": [
+    "ngwayir"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "green_ringtail_possum",
+   "name": "Green ringtail possum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lemuroid_ringtail_possum",
+   "name": "Lemuroid ringtail possum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "herbert_river_ringtail_possum",
+   "name": "Herbert River ringtail possum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rock_haunting_ringtail_possum",
+   "name": "Rock-haunting ringtail possum",
+   "aliases": [
+    "rock ringtail possum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "daintree_river_ringtail_possum",
+   "name": "Daintree River ringtail possum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "southern_greater_glider",
+   "name": "Southern greater glider",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "central_greater_glider",
+   "name": "Central greater glider",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "northern_greater_glider",
+   "name": "Northern greater glider",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "squirrel_glider",
+   "name": "Squirrel glider",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mahogany_glider",
+   "name": "Mahogany glider",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "yellow_bellied_glider",
+   "name": "Yellow-bellied glider",
+   "aliases": [
+    "fluffy glider"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "krefft_s_glider",
+   "name": "Krefft's glider",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "savanna_glider",
+   "name": "Savanna glider",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "biak_glider",
+   "name": "Biak glider",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "northern_glider",
+   "name": "Northern glider",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "feathertail_glider",
+   "name": "Feathertail glider",
+   "aliases": [
+    "feather-tailed glider",
+    "pygmy glider",
+    "Acrobates pygmaeus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "feather_tailed_possum",
+   "name": "Feather-tailed possum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "leadbeater_s_possum",
+   "name": "Leadbeater's possum",
+   "aliases": [
+    "fairy possum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "striped_possum",
+   "name": "Striped possum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "honey_possum",
+   "name": "Honey possum",
+   "aliases": [
+    "noolbenger",
+    "Tarsipes rostratus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mountain_pygmy_possum",
+   "name": "Mountain pygmy possum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "eastern_pygmy_possum",
+   "name": "Eastern pygmy possum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "western_pygmy_possum",
+   "name": "Western pygmy possum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "little_pygmy_possum",
+   "name": "Little pygmy possum",
+   "aliases": [
+    "Tasmanian pygmy possum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "long_tailed_pygmy_possum",
+   "name": "Long-tailed pygmy possum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "common_spotted_cuscus",
+   "name": "Common spotted cuscus",
+   "aliases": [
+    "spotted cuscus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sulawesi_bear_cuscus",
+   "name": "Sulawesi bear cuscus",
+   "aliases": [
+    "bear cuscus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "talaud_bear_cuscus",
+   "name": "Talaud bear cuscus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "southern_common_cuscus",
+   "name": "Southern common cuscus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "northern_common_cuscus",
+   "name": "Northern common cuscus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "black_spotted_cuscus",
+   "name": "Black-spotted cuscus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ground_cuscus",
+   "name": "Ground cuscus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mountain_cuscus",
+   "name": "Mountain cuscus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sulawesi_dwarf_cuscus",
+   "name": "Sulawesi dwarf cuscus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "silky_cuscus",
+   "name": "Silky cuscus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "admiralty_island_cuscus",
+   "name": "Admiralty Island cuscus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "woodlark_cuscus",
+   "name": "Woodlark cuscus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "stein_s_cuscus",
+   "name": "Stein's cuscus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "eastern_quoll",
+   "name": "Eastern quoll",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "western_quoll",
+   "name": "Western quoll",
+   "aliases": [
+    "chuditch"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "northern_quoll",
+   "name": "Northern quoll",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tiger_quoll",
+   "name": "Tiger quoll",
+   "aliases": [
+    "spotted-tailed quoll",
+    "spot-tailed quoll"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bronze_quoll",
+   "name": "Bronze quoll",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "new_guinean_quoll",
+   "name": "New Guinean quoll",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kowari",
+   "name": "Kowari",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "brush_tailed_mulgara",
+   "name": "Brush-tailed mulgara",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "crest_tailed_mulgara",
+   "name": "Crest-tailed mulgara",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dibbler",
+   "name": "Dibbler",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "little_red_kaluta",
+   "name": "Little red kaluta",
+   "aliases": [
+    "kaluta"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kultarr",
+   "name": "Kultarr",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "fat_tailed_dunnart",
+   "name": "Fat-tailed dunnart",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kangaroo_island_dunnart",
+   "name": "Kangaroo Island dunnart",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sandhill_dunnart",
+   "name": "Sandhill dunnart",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "stripe_faced_dunnart",
+   "name": "Stripe-faced dunnart",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "julia_creek_dunnart",
+   "name": "Julia Creek dunnart",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "slender_tailed_dunnart",
+   "name": "Slender-tailed dunnart",
+   "aliases": [
+    "common dunnart"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "white_footed_dunnart",
+   "name": "White-footed dunnart",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gilbert_s_dunnart",
+   "name": "Gilbert's dunnart",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kakadu_dunnart",
+   "name": "Kakadu dunnart",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "long_tailed_dunnart",
+   "name": "Long-tailed dunnart",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "brown_antechinus",
+   "name": "Brown antechinus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "yellow_footed_antechinus",
+   "name": "Yellow-footed antechinus",
+   "aliases": [
+    "mardo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dusky_antechinus",
+   "name": "Dusky antechinus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "agile_antechinus",
+   "name": "Agile antechinus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "swamp_antechinus",
+   "name": "Swamp antechinus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "atherton_antechinus",
+   "name": "Atherton antechinus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "brush_tailed_phascogale",
+   "name": "Brush-tailed phascogale",
+   "aliases": [
+    "tuan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "red_tailed_phascogale",
+   "name": "Red-tailed phascogale",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "long_tailed_planigale",
+   "name": "Long-tailed planigale",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "common_planigale",
+   "name": "Common planigale",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pilbara_ningaui",
+   "name": "Pilbara ningaui",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "southern_ningaui",
+   "name": "Southern ningaui",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "speckled_dasyure",
+   "name": "Speckled dasyure",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "three_striped_dasyure",
+   "name": "Three-striped dasyure",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "false_antechinus",
+   "name": "False antechinus",
+   "aliases": [
+    "Pseudantechinus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eastern_barred_bandicoot",
+   "name": "Eastern barred bandicoot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "western_barred_bandicoot",
+   "name": "Western barred bandicoot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "southern_brown_bandicoot",
+   "name": "Southern brown bandicoot",
+   "aliases": [
+    "quenda"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "northern_brown_bandicoot",
+   "name": "Northern brown bandicoot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "long_nosed_bandicoot",
+   "name": "Long-nosed bandicoot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "golden_bandicoot",
+   "name": "Golden bandicoot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pig_footed_bandicoot",
+   "name": "Pig-footed bandicoot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "desert_bandicoot",
+   "name": "Desert bandicoot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "giant_bandicoot",
+   "name": "Giant bandicoot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "raffray_s_bandicoot",
+   "name": "Raffray's bandicoot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mouse_bandicoot",
+   "name": "Mouse bandicoot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "striped_bandicoot",
+   "name": "Striped bandicoot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "seram_bandicoot",
+   "name": "Seram bandicoot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "echymipera",
+   "name": "Echymipera",
+   "aliases": [
+    "spiny bandicoot"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lesser_bilby",
+   "name": "Lesser bilby",
+   "aliases": [
+    "yallara"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "southern_marsupial_mole",
+   "name": "Southern marsupial mole",
+   "aliases": [
+    "itjaritjari"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "northern_marsupial_mole",
+   "name": "Northern marsupial mole",
+   "aliases": [
+    "kakarratul"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "common_opossum",
+   "name": "Common opossum",
+   "aliases": [
+    "southern opossum",
+    "Didelphis marsupialis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "white_eared_opossum",
+   "name": "White-eared opossum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "big_eared_opossum",
+   "name": "Big-eared opossum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "water_opossum",
+   "name": "Water opossum",
+   "aliases": [
+    "yapok",
+    "Chironectes minimus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gray_short_tailed_opossum",
+   "name": "Gray short-tailed opossum",
+   "aliases": [
+    "grey short-tailed opossum",
+    "laboratory opossum",
+    "Monodelphis domestica"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gray_four_eyed_opossum",
+   "name": "Gray four-eyed opossum",
+   "aliases": [
+    "grey four-eyed opossum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "brown_four_eyed_opossum",
+   "name": "Brown four-eyed opossum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bare_tailed_woolly_opossum",
+   "name": "Bare-tailed woolly opossum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "black_shouldered_opossum",
+   "name": "Black-shouldered opossum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "patagonian_opossum",
+   "name": "Patagonian opossum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "robinson_s_mouse_opossum",
+   "name": "Robinson's mouse opossum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mexican_mouse_opossum",
+   "name": "Mexican mouse opossum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "elegant_fat_tailed_mouse_opossum",
+   "name": "Elegant fat-tailed mouse opossum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lutrine_opossum",
+   "name": "Lutrine opossum",
+   "aliases": [
+    "thick-tailed opossum",
+    "big lutrine opossum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bushy_tailed_opossum",
+   "name": "Bushy-tailed opossum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "marsupial_lion",
+   "name": "Marsupial lion",
+   "aliases": [
+    "Thylacoleo",
+    "Thylacoleo carnifex"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "diprotodon",
+   "name": "Diprotodon",
+   "aliases": [
+    "Diprotodon optatum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "procoptodon",
+   "name": "Procoptodon",
+   "aliases": [
+    "giant short-faced kangaroo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "phascolonus",
+   "name": "Phascolonus",
+   "aliases": [
+    "giant wombat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "palorchestes",
+   "name": "Palorchestes",
+   "aliases": [
+    "marsupial tapir"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zygomaturus",
+   "name": "Zygomaturus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sthenurus",
+   "name": "Sthenurus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "protemnodon",
+   "name": "Protemnodon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "propleopus",
+   "name": "Propleopus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ekaltadeta",
+   "name": "Ekaltadeta",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "wakaleo",
+   "name": "Wakaleo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nimbadon",
+   "name": "Nimbadon",
+   "aliases": [],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Platypus",
+   "note": "a monotreme, not a marsupial"
+  },
+  {
+   "name": "Duck-billed platypus",
+   "note": "a monotreme"
+  },
+  {
+   "name": "Echidna",
+   "note": "a monotreme, not a marsupial"
+  },
+  {
+   "name": "Monotreme",
+   "note": "a different group of mammals"
+  },
+  {
+   "name": "Dingo",
+   "note": "a placental dog"
+  },
+  {
+   "name": "Kiwi",
+   "note": "a bird"
+  },
+  {
+   "name": "Emu",
+   "note": "a bird"
+  },
+  {
+   "name": "Cassowary",
+   "note": "a bird"
+  },
+  {
+   "name": "Kookaburra",
+   "note": "a bird"
+  },
+  {
+   "name": "Lyrebird",
+   "note": "a bird"
+  },
+  {
+   "name": "Lemur",
+   "note": "a placental primate"
+  },
+  {
+   "name": "Sloth",
+   "note": "a placental mammal"
+  },
+  {
+   "name": "Armadillo",
+   "note": "a placental mammal"
+  },
+  {
+   "name": "Aardvark",
+   "note": "a placental mammal"
+  },
+  {
+   "name": "Anteater",
+   "note": "a placental mammal; the numbat is the marsupial one"
+  },
+  {
+   "name": "Pangolin",
+   "note": "a placental mammal"
+  },
+  {
+   "name": "Tenrec",
+   "note": "a placental mammal"
+  },
+  {
+   "name": "Shrew",
+   "note": "a placental mammal"
+  },
+  {
+   "name": "Hedgehog",
+   "note": "a placental mammal"
+  },
+  {
+   "name": "Mole",
+   "note": "a placental mammal; marsupial moles are separate"
+  },
+  {
+   "name": "Flying squirrel",
+   "note": "a rodent that looks like a sugar glider"
+  },
+  {
+   "name": "Colugo",
+   "note": "a placental mammal"
+  },
+  {
+   "name": "Flying lemur",
+   "note": "a colugo, a placental mammal"
+  },
+  {
+   "name": "Flying fox",
+   "note": "a bat"
+  },
+  {
+   "name": "Bat",
+   "note": "a placental mammal"
+  },
+  {
+   "name": "Rabbit",
+   "note": "a placental mammal"
+  },
+  {
+   "name": "Hare",
+   "note": "a placental mammal"
+  },
+  {
+   "name": "Rat",
+   "note": "a rodent"
+  },
+  {
+   "name": "Mouse",
+   "note": "a rodent"
+  },
+  {
+   "name": "Jerboa",
+   "note": "a hopping rodent"
+  },
+  {
+   "name": "Kangaroo rat",
+   "note": "a rodent"
+  },
+  {
+   "name": "Kangaroo mouse",
+   "note": "a rodent"
+  },
+  {
+   "name": "Springhare",
+   "note": "a hopping rodent"
+  },
+  {
+   "name": "Mara",
+   "note": "a rodent"
+  },
+  {
+   "name": "Capybara",
+   "note": "a rodent"
+  },
+  {
+   "name": "Pouched rat",
+   "note": "a rodent"
+  },
+  {
+   "name": "Bandicoot rat",
+   "note": "a rodent"
+  },
+  {
+   "name": "Pocket gopher",
+   "note": "a rodent"
+  },
+  {
+   "name": "Hamster",
+   "note": "a rodent with cheek pouches"
+  },
+  {
+   "name": "Gerbil",
+   "note": "a rodent"
+  },
+  {
+   "name": "Chinchilla",
+   "note": "a rodent"
+  },
+  {
+   "name": "Guinea pig",
+   "note": "a rodent"
+  },
+  {
+   "name": "Prairie dog",
+   "note": "a rodent"
+  },
+  {
+   "name": "Marmot",
+   "note": "a rodent"
+  },
+  {
+   "name": "Groundhog",
+   "note": "a rodent"
+  },
+  {
+   "name": "Beaver",
+   "note": "a rodent"
+  },
+  {
+   "name": "Lemming",
+   "note": "a rodent"
+  },
+  {
+   "name": "Raccoon",
+   "note": "a placental mammal"
+  },
+  {
+   "name": "Ringtail",
+   "note": "a raccoon relative; the ringtail possum is the marsupial"
+  },
+  {
+   "name": "Coati",
+   "note": "a raccoon relative"
+  },
+  {
+   "name": "Kinkajou",
+   "note": "a raccoon relative"
+  },
+  {
+   "name": "Red panda",
+   "note": "a placental mammal"
+  },
+  {
+   "name": "Panda",
+   "note": "a bear"
+  },
+  {
+   "name": "Sun bear",
+   "note": "a bear"
+  },
+  {
+   "name": "Skunk",
+   "note": "a placental mammal"
+  },
+  {
+   "name": "Ferret",
+   "note": "a placental mammal"
+  },
+  {
+   "name": "Weasel",
+   "note": "a placental mammal"
+  },
+  {
+   "name": "Otter",
+   "note": "a placental mammal"
+  },
+  {
+   "name": "Meerkat",
+   "note": "a placental mammal"
+  },
+  {
+   "name": "Mongoose",
+   "note": "a placental mammal"
+  },
+  {
+   "name": "Fossa",
+   "note": "a placental mammal"
+  },
+  {
+   "name": "Binturong",
+   "note": "a placental mammal"
+  },
+  {
+   "name": "Bushbaby",
+   "note": "a primate"
+  },
+  {
+   "name": "Galago",
+   "note": "a primate"
+  },
+  {
+   "name": "Tarsier",
+   "note": "a primate"
+  },
+  {
+   "name": "Loris",
+   "note": "a primate"
+  },
+  {
+   "name": "Aye-aye",
+   "note": "a primate"
+  },
+  {
+   "name": "Mouse deer",
+   "note": "a placental mammal"
+  },
+  {
+   "name": "Tapir",
+   "note": "a placental mammal"
+  },
+  {
+   "name": "Seahorse",
+   "note": "a fish; the male carries the young"
+  },
+  {
+   "name": "Pelican",
+   "note": "a bird with a pouch"
+  },
+  {
+   "name": "Megalania",
+   "note": "a giant lizard"
+  },
+  {
+   "name": "Dodo",
+   "note": "a bird"
+  },
+  {
+   "name": "Moa",
+   "note": "a bird"
+  },
+  {
+   "name": "Woolly mammoth",
+   "note": "a placental mammal"
+  },
+  {
+   "name": "Smilodon",
+   "note": "a placental cat, not the sparassodont Thylacosmilus"
+  },
+  {
+   "name": "Sabre-toothed tiger",
+   "note": "a placental cat"
+  },
+  {
+   "name": "Glyptodon",
+   "note": "a giant armadillo relative"
+  },
+  {
+   "name": "Megatherium",
+   "note": "a giant ground sloth"
+  },
+  {
+   "name": "Quagga",
+   "note": "a zebra"
+  },
+  {
+   "name": "Bunyip",
+   "note": "a mythical creature"
+  },
+  {
+   "name": "Drop bear",
+   "note": "a joke animal"
+  },
+  {
+   "name": "Yowie",
+   "note": "a mythical creature"
+  }
+ ],
+ "unsure": [
+  "Thylacosmilus",
+  "Borhyaena",
+  "Joey"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_macropodiformes",
+  "https://en.wikipedia.org/wiki/List_of_phalangeriformes",
+  "https://en.wikipedia.org/wiki/List_of_dasyuromorphs",
+  "https://en.wikipedia.org/wiki/List_of_didelphimorphs",
+  "https://en.wikipedia.org/wiki/List_of_peramelemorphs"
+ ]
+}

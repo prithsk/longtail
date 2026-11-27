@@ -1,0 +1,5187 @@
+{
+ "promptId": "music_genre",
+ "entries": [
+  {
+   "id": "rock",
+   "name": "Rock",
+   "aliases": [
+    "Rock music"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "rock_and_roll",
+   "name": "Rock and roll",
+   "aliases": [
+    "Rock 'n' roll",
+    "Rock & roll"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "hard_rock",
+   "name": "Hard rock",
+   "fam": 3
+  },
+  {
+   "id": "soft_rock",
+   "name": "Soft rock",
+   "fam": 3
+  },
+  {
+   "id": "classic_rock",
+   "name": "Classic rock",
+   "fam": 3
+  },
+  {
+   "id": "punk_rock",
+   "name": "Punk rock",
+   "aliases": [
+    "Punk"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "alternative_rock",
+   "name": "Alternative rock",
+   "aliases": [
+    "Alternative",
+    "Alt rock",
+    "Alternative music"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "indie_rock",
+   "name": "Indie rock",
+   "aliases": [
+    "Indie",
+    "Indie music"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "grunge",
+   "name": "Grunge",
+   "aliases": [
+    "Seattle sound"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "progressive_rock",
+   "name": "Progressive rock",
+   "aliases": [
+    "Prog rock",
+    "Prog"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "psychedelic_rock",
+   "name": "Psychedelic rock",
+   "aliases": [
+    "Psych rock",
+    "Psychedelia",
+    "Acid rock"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "glam_rock",
+   "name": "Glam rock",
+   "aliases": [
+    "Glitter rock"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "garage_rock",
+   "name": "Garage rock",
+   "fam": 2
+  },
+  {
+   "id": "surf_rock",
+   "name": "Surf rock",
+   "aliases": [
+    "Surf music",
+    "Surf"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "folk_rock",
+   "name": "Folk rock",
+   "fam": 2
+  },
+  {
+   "id": "blues_rock",
+   "name": "Blues rock",
+   "fam": 2
+  },
+  {
+   "id": "southern_rock",
+   "name": "Southern rock",
+   "fam": 2
+  },
+  {
+   "id": "arena_rock",
+   "name": "Arena rock",
+   "aliases": [
+    "Stadium rock"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "art_rock",
+   "name": "Art rock",
+   "fam": 1
+  },
+  {
+   "id": "krautrock",
+   "name": "Krautrock",
+   "aliases": [
+    "Kosmische Musik",
+    "Kosmische"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "post_rock",
+   "name": "Post-rock",
+   "fam": 2
+  },
+  {
+   "id": "math_rock",
+   "name": "Math rock",
+   "fam": 2
+  },
+  {
+   "id": "noise_rock",
+   "name": "Noise rock",
+   "fam": 1
+  },
+  {
+   "id": "shoegaze",
+   "name": "Shoegaze",
+   "aliases": [
+    "Shoegazing"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "britpop",
+   "name": "Britpop",
+   "fam": 3
+  },
+  {
+   "id": "post_punk",
+   "name": "Post-punk",
+   "fam": 2
+  },
+  {
+   "id": "new_wave",
+   "name": "New wave",
+   "aliases": [
+    "New wave music"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "emo",
+   "name": "Emo",
+   "aliases": [
+    "Emocore",
+    "Emotional hardcore"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "midwest_emo",
+   "name": "Midwest emo",
+   "fam": 1
+  },
+  {
+   "id": "screamo",
+   "name": "Screamo",
+   "fam": 2
+  },
+  {
+   "id": "pop_punk",
+   "name": "Pop punk",
+   "fam": 3
+  },
+  {
+   "id": "ska_punk",
+   "name": "Ska punk",
+   "fam": 2
+  },
+  {
+   "id": "hardcore_punk",
+   "name": "Hardcore punk",
+   "aliases": [
+    "Hardcore"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "post_hardcore",
+   "name": "Post-hardcore",
+   "fam": 2
+  },
+  {
+   "id": "stoner_rock",
+   "name": "Stoner rock",
+   "aliases": [
+    "Stoner"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "space_rock",
+   "name": "Space rock",
+   "fam": 1
+  },
+  {
+   "id": "yacht_rock",
+   "name": "Yacht rock",
+   "fam": 2
+  },
+  {
+   "id": "heartland_rock",
+   "name": "Heartland rock",
+   "fam": 1
+  },
+  {
+   "id": "rockabilly",
+   "name": "Rockabilly",
+   "fam": 2
+  },
+  {
+   "id": "psychobilly",
+   "name": "Psychobilly",
+   "fam": 1
+  },
+  {
+   "id": "jangle_pop",
+   "name": "Jangle pop",
+   "fam": 1
+  },
+  {
+   "id": "dream_pop",
+   "name": "Dream pop",
+   "fam": 2
+  },
+  {
+   "id": "slowcore",
+   "name": "Slowcore",
+   "aliases": [
+    "Sadcore"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "noise_pop",
+   "name": "Noise pop",
+   "fam": 1
+  },
+  {
+   "id": "power_pop",
+   "name": "Power pop",
+   "fam": 2
+  },
+  {
+   "id": "college_rock",
+   "name": "College rock",
+   "fam": 1
+  },
+  {
+   "id": "madchester",
+   "name": "Madchester",
+   "aliases": [
+    "Baggy"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "desert_rock",
+   "name": "Desert rock",
+   "fam": 1
+  },
+  {
+   "id": "visual_kei",
+   "name": "Visual kei",
+   "fam": 2
+  },
+  {
+   "id": "j_rock",
+   "name": "J-rock",
+   "aliases": [
+    "Japanese rock"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rock_en_espanol",
+   "name": "Rock en español",
+   "aliases": [
+    "Rock latino",
+    "Latin rock"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "anatolian_rock",
+   "name": "Anatolian rock",
+   "aliases": [
+    "Anadolu rock"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zamrock",
+   "name": "Zamrock",
+   "fam": 1
+  },
+  {
+   "id": "cambodian_rock",
+   "name": "Cambodian rock",
+   "fam": 1
+  },
+  {
+   "id": "christian_rock",
+   "name": "Christian rock",
+   "fam": 2
+  },
+  {
+   "id": "gothic_rock",
+   "name": "Gothic rock",
+   "aliases": [
+    "Goth rock",
+    "Goth"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "deathrock",
+   "name": "Deathrock",
+   "fam": 1
+  },
+  {
+   "id": "riot_grrrl",
+   "name": "Riot grrrl",
+   "aliases": [
+    "Riot grrl"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "oi",
+   "name": "Oi!",
+   "aliases": [
+    "Street punk"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "crust_punk",
+   "name": "Crust punk",
+   "aliases": [
+    "Crust"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "anarcho_punk",
+   "name": "Anarcho-punk",
+   "fam": 1
+  },
+  {
+   "id": "skate_punk",
+   "name": "Skate punk",
+   "fam": 1
+  },
+  {
+   "id": "horror_punk",
+   "name": "Horror punk",
+   "fam": 1
+  },
+  {
+   "id": "folk_punk",
+   "name": "Folk punk",
+   "fam": 1
+  },
+  {
+   "id": "celtic_punk",
+   "name": "Celtic punk",
+   "fam": 1
+  },
+  {
+   "id": "cowpunk",
+   "name": "Cowpunk",
+   "fam": 1
+  },
+  {
+   "id": "dance_punk",
+   "name": "Dance-punk",
+   "fam": 1
+  },
+  {
+   "id": "garage_punk",
+   "name": "Garage punk",
+   "fam": 1
+  },
+  {
+   "id": "neo_psychedelia",
+   "name": "Neo-psychedelia",
+   "fam": 1
+  },
+  {
+   "id": "freakbeat",
+   "name": "Freakbeat",
+   "fam": 1
+  },
+  {
+   "id": "beat_music",
+   "name": "Beat music",
+   "aliases": [
+    "Merseybeat",
+    "Mersey sound"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "raga_rock",
+   "name": "Raga rock",
+   "fam": 1
+  },
+  {
+   "id": "baroque_pop",
+   "name": "Baroque pop",
+   "fam": 1
+  },
+  {
+   "id": "sunshine_pop",
+   "name": "Sunshine pop",
+   "fam": 1
+  },
+  {
+   "id": "chamber_pop",
+   "name": "Chamber pop",
+   "fam": 1
+  },
+  {
+   "id": "twee_pop",
+   "name": "Twee pop",
+   "aliases": [
+    "Twee"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "indie_pop",
+   "name": "Indie pop",
+   "fam": 2
+  },
+  {
+   "id": "lo_fi",
+   "name": "Lo-fi",
+   "aliases": [
+    "Low fidelity"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "experimental_rock",
+   "name": "Experimental rock",
+   "aliases": [
+    "Avant-rock"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "avant_prog",
+   "name": "Avant-prog",
+   "fam": 1
+  },
+  {
+   "id": "zeuhl",
+   "name": "Zeuhl",
+   "fam": 1
+  },
+  {
+   "id": "canterbury_scene",
+   "name": "Canterbury scene",
+   "aliases": [
+    "Canterbury sound"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "symphonic_rock",
+   "name": "Symphonic rock",
+   "fam": 1
+  },
+  {
+   "id": "pub_rock",
+   "name": "Pub rock",
+   "fam": 1
+  },
+  {
+   "id": "proto_punk",
+   "name": "Proto-punk",
+   "fam": 1
+  },
+  {
+   "id": "no_wave",
+   "name": "No wave",
+   "fam": 1
+  },
+  {
+   "id": "coldwave",
+   "name": "Coldwave",
+   "fam": 1
+  },
+  {
+   "id": "darkwave",
+   "name": "Darkwave",
+   "fam": 1
+  },
+  {
+   "id": "post_grunge",
+   "name": "Post-grunge",
+   "fam": 2
+  },
+  {
+   "id": "rap_rock",
+   "name": "Rap rock",
+   "fam": 2
+  },
+  {
+   "id": "funk_rock",
+   "name": "Funk rock",
+   "fam": 2
+  },
+  {
+   "id": "industrial_rock",
+   "name": "Industrial rock",
+   "fam": 1
+  },
+  {
+   "id": "pop_rock",
+   "name": "Pop rock",
+   "fam": 2
+  },
+  {
+   "id": "country_rock",
+   "name": "Country rock",
+   "fam": 2
+  },
+  {
+   "id": "jam_band",
+   "name": "Jam band",
+   "aliases": [
+    "Jam rock"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "instrumental_rock",
+   "name": "Instrumental rock",
+   "fam": 1
+  },
+  {
+   "id": "celtic_rock",
+   "name": "Celtic rock",
+   "fam": 1
+  },
+  {
+   "id": "rock_in_opposition",
+   "name": "Rock in opposition",
+   "fam": 1
+  },
+  {
+   "id": "heavy_metal",
+   "name": "Heavy metal",
+   "aliases": [
+    "Metal"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "thrash_metal",
+   "name": "Thrash metal",
+   "aliases": [
+    "Thrash"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "death_metal",
+   "name": "Death metal",
+   "fam": 3
+  },
+  {
+   "id": "black_metal",
+   "name": "Black metal",
+   "fam": 3
+  },
+  {
+   "id": "doom_metal",
+   "name": "Doom metal",
+   "aliases": [
+    "Doom"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "power_metal",
+   "name": "Power metal",
+   "fam": 2
+  },
+  {
+   "id": "speed_metal",
+   "name": "Speed metal",
+   "fam": 2
+  },
+  {
+   "id": "glam_metal",
+   "name": "Glam metal",
+   "aliases": [
+    "Hair metal",
+    "Pop metal"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nu_metal",
+   "name": "Nu metal",
+   "fam": 3
+  },
+  {
+   "id": "metalcore",
+   "name": "Metalcore",
+   "fam": 2
+  },
+  {
+   "id": "deathcore",
+   "name": "Deathcore",
+   "fam": 2
+  },
+  {
+   "id": "djent",
+   "name": "Djent",
+   "fam": 1
+  },
+  {
+   "id": "sludge_metal",
+   "name": "Sludge metal",
+   "aliases": [
+    "Sludge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "stoner_metal",
+   "name": "Stoner metal",
+   "fam": 1
+  },
+  {
+   "id": "symphonic_metal",
+   "name": "Symphonic metal",
+   "fam": 2
+  },
+  {
+   "id": "folk_metal",
+   "name": "Folk metal",
+   "fam": 2
+  },
+  {
+   "id": "viking_metal",
+   "name": "Viking metal",
+   "fam": 1
+  },
+  {
+   "id": "pagan_metal",
+   "name": "Pagan metal",
+   "fam": 1
+  },
+  {
+   "id": "celtic_metal",
+   "name": "Celtic metal",
+   "fam": 1
+  },
+  {
+   "id": "gothic_metal",
+   "name": "Gothic metal",
+   "fam": 1
+  },
+  {
+   "id": "progressive_metal",
+   "name": "Progressive metal",
+   "aliases": [
+    "Prog metal"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "industrial_metal",
+   "name": "Industrial metal",
+   "fam": 2
+  },
+  {
+   "id": "groove_metal",
+   "name": "Groove metal",
+   "fam": 1
+  },
+  {
+   "id": "new_wave_of_british_heavy_metal",
+   "name": "New wave of British heavy metal",
+   "aliases": [
+    "NWOBHM"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "drone_metal",
+   "name": "Drone metal",
+   "aliases": [
+    "Drone doom"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "post_metal",
+   "name": "Post-metal",
+   "fam": 1
+  },
+  {
+   "id": "mathcore",
+   "name": "Mathcore",
+   "fam": 1
+  },
+  {
+   "id": "grindcore",
+   "name": "Grindcore",
+   "aliases": [
+    "Grind"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "crossover_thrash",
+   "name": "Crossover thrash",
+   "fam": 1
+  },
+  {
+   "id": "kawaii_metal",
+   "name": "Kawaii metal",
+   "aliases": [
+    "Idol metal"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "neoclassical_metal",
+   "name": "Neoclassical metal",
+   "fam": 1
+  },
+  {
+   "id": "avant_garde_metal",
+   "name": "Avant-garde metal",
+   "fam": 1
+  },
+  {
+   "id": "blackgaze",
+   "name": "Blackgaze",
+   "fam": 1
+  },
+  {
+   "id": "melodic_death_metal",
+   "name": "Melodic death metal",
+   "aliases": [
+    "Melodeath"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "technical_death_metal",
+   "name": "Technical death metal",
+   "aliases": [
+    "Tech death"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "funeral_doom",
+   "name": "Funeral doom",
+   "fam": 1
+  },
+  {
+   "id": "christian_metal",
+   "name": "Christian metal",
+   "aliases": [
+    "Unblack metal"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "alternative_metal",
+   "name": "Alternative metal",
+   "aliases": [
+    "Alt metal"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rap_metal",
+   "name": "Rap metal",
+   "fam": 1
+  },
+  {
+   "id": "trap_metal",
+   "name": "Trap metal",
+   "aliases": [
+    "Scream rap"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pirate_metal",
+   "name": "Pirate metal",
+   "fam": 1
+  },
+  {
+   "id": "pop",
+   "name": "Pop",
+   "aliases": [
+    "Pop music",
+    "Popular music"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "synth_pop",
+   "name": "Synth-pop",
+   "aliases": [
+    "Technopop"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "electropop",
+   "name": "Electropop",
+   "fam": 2
+  },
+  {
+   "id": "ye_ye",
+   "name": "Yé-yé",
+   "fam": 1
+  },
+  {
+   "id": "disco_polo",
+   "name": "Disco polo",
+   "fam": 1
+  },
+  {
+   "id": "shidaiqu",
+   "name": "Shidaiqu",
+   "aliases": [
+    "Shanghai jazz"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "italo_dance",
+   "name": "Italo dance",
+   "fam": 1
+  },
+  {
+   "id": "dance_pop",
+   "name": "Dance-pop",
+   "fam": 2
+  },
+  {
+   "id": "teen_pop",
+   "name": "Teen pop",
+   "fam": 2
+  },
+  {
+   "id": "bubblegum_pop",
+   "name": "Bubblegum pop",
+   "aliases": [
+    "Bubblegum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "k_pop",
+   "name": "K-pop",
+   "aliases": [
+    "Korean pop"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "j_pop",
+   "name": "J-pop",
+   "aliases": [
+    "Japanese pop"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "c_pop",
+   "name": "C-pop",
+   "aliases": [
+    "Chinese pop"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mandopop",
+   "name": "Mandopop",
+   "aliases": [
+    "Mandarin pop"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cantopop",
+   "name": "Cantopop",
+   "aliases": [
+    "Cantonese pop"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "europop",
+   "name": "Europop",
+   "fam": 1
+  },
+  {
+   "id": "latin_pop",
+   "name": "Latin pop",
+   "aliases": [
+    "Pop latino"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "art_pop",
+   "name": "Art pop",
+   "fam": 1
+  },
+  {
+   "id": "hyperpop",
+   "name": "Hyperpop",
+   "fam": 2
+  },
+  {
+   "id": "bedroom_pop",
+   "name": "Bedroom pop",
+   "fam": 1
+  },
+  {
+   "id": "city_pop",
+   "name": "City pop",
+   "fam": 2
+  },
+  {
+   "id": "sophisti_pop",
+   "name": "Sophisti-pop",
+   "fam": 1
+  },
+  {
+   "id": "italo_disco",
+   "name": "Italo disco",
+   "fam": 2
+  },
+  {
+   "id": "schlager",
+   "name": "Schlager",
+   "fam": 2
+  },
+  {
+   "id": "chanson",
+   "name": "Chanson",
+   "aliases": [
+    "French chanson",
+    "Chanson française"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "opm",
+   "name": "OPM",
+   "aliases": [
+    "Original Pilipino Music",
+    "Pinoy pop",
+    "P-pop"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "t_pop",
+   "name": "T-pop",
+   "aliases": [
+    "Thai pop"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "v_pop",
+   "name": "V-pop",
+   "aliases": [
+    "Vietnamese pop"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arabic_pop",
+   "name": "Arabic pop",
+   "aliases": [
+    "Arab pop"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "persian_pop",
+   "name": "Persian pop",
+   "aliases": [
+    "Iranian pop"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "turkish_pop",
+   "name": "Turkish pop",
+   "fam": 1
+  },
+  {
+   "id": "indipop",
+   "name": "Indipop",
+   "aliases": [
+    "Indian pop"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "afropop",
+   "name": "Afropop",
+   "aliases": [
+    "African popular music"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "shibuya_kei",
+   "name": "Shibuya-kei",
+   "fam": 1
+  },
+  {
+   "id": "kayokyoku",
+   "name": "Kayōkyoku",
+   "fam": 1
+  },
+  {
+   "id": "enka",
+   "name": "Enka",
+   "fam": 2
+  },
+  {
+   "id": "idol_music",
+   "name": "Idol music",
+   "aliases": [
+    "Idol pop"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "anison",
+   "name": "Anison",
+   "aliases": [
+    "Anime song"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "trot",
+   "name": "Trot",
+   "aliases": [
+    "Teuroteu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dangdut",
+   "name": "Dangdut",
+   "fam": 2
+  },
+  {
+   "id": "kroncong",
+   "name": "Kroncong",
+   "aliases": [
+    "Keroncong"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "luk_thung",
+   "name": "Luk thung",
+   "aliases": [
+    "Look thung"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mor_lam",
+   "name": "Mor lam",
+   "aliases": [
+    "Molam"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "manila_sound",
+   "name": "Manila sound",
+   "fam": 1
+  },
+  {
+   "id": "kundiman",
+   "name": "Kundiman",
+   "fam": 1
+  },
+  {
+   "id": "nhac_vang",
+   "name": "Nhạc vàng",
+   "fam": 1
+  },
+  {
+   "id": "pop_rap",
+   "name": "Pop rap",
+   "fam": 1
+  },
+  {
+   "id": "country_pop",
+   "name": "Country pop",
+   "fam": 2
+  },
+  {
+   "id": "hip_hop",
+   "name": "Hip hop",
+   "aliases": [
+    "Rap",
+    "Rap music",
+    "Hip hop music"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "trap",
+   "name": "Trap",
+   "aliases": [
+    "Trap music"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "drill",
+   "name": "Drill",
+   "aliases": [
+    "Drill music",
+    "Chicago drill"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "uk_drill",
+   "name": "UK drill",
+   "aliases": [
+    "Brooklyn drill",
+    "NY drill"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "grime",
+   "name": "Grime",
+   "fam": 3
+  },
+  {
+   "id": "gangsta_rap",
+   "name": "Gangsta rap",
+   "aliases": [
+    "Gangster rap"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "boom_bap",
+   "name": "Boom bap",
+   "fam": 2
+  },
+  {
+   "id": "conscious_hip_hop",
+   "name": "Conscious hip hop",
+   "aliases": [
+    "Conscious rap"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mumble_rap",
+   "name": "Mumble rap",
+   "fam": 2
+  },
+  {
+   "id": "crunk",
+   "name": "Crunk",
+   "fam": 2
+  },
+  {
+   "id": "horrorcore",
+   "name": "Horrorcore",
+   "fam": 1
+  },
+  {
+   "id": "emo_rap",
+   "name": "Emo rap",
+   "fam": 2
+  },
+  {
+   "id": "cloud_rap",
+   "name": "Cloud rap",
+   "fam": 1
+  },
+  {
+   "id": "jazz_rap",
+   "name": "Jazz rap",
+   "aliases": [
+    "Jazz hip hop"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "g_funk",
+   "name": "G-funk",
+   "aliases": [
+    "Gangsta funk"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chopped_and_screwed",
+   "name": "Chopped and screwed",
+   "aliases": [
+    "Screw music"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "phonk",
+   "name": "Phonk",
+   "aliases": [
+    "Drift phonk"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "memphis_rap",
+   "name": "Memphis rap",
+   "fam": 1
+  },
+  {
+   "id": "hyphy",
+   "name": "Hyphy",
+   "fam": 1
+  },
+  {
+   "id": "bounce_music",
+   "name": "Bounce music",
+   "aliases": [
+    "New Orleans bounce"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "snap_music",
+   "name": "Snap music",
+   "fam": 1
+  },
+  {
+   "id": "latin_trap",
+   "name": "Latin trap",
+   "aliases": [
+    "Trap latino"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lo_fi_hip_hop",
+   "name": "Lo-fi hip hop",
+   "aliases": [
+    "Chillhop",
+    "Lo-fi beats"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "alternative_hip_hop",
+   "name": "Alternative hip hop",
+   "aliases": [
+    "Alt hip hop"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hardcore_hip_hop",
+   "name": "Hardcore hip hop",
+   "fam": 1
+  },
+  {
+   "id": "east_coast_hip_hop",
+   "name": "East Coast hip hop",
+   "aliases": [
+    "East Coast rap"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "west_coast_hip_hop",
+   "name": "West Coast hip hop",
+   "aliases": [
+    "West Coast rap"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "southern_hip_hop",
+   "name": "Southern hip hop",
+   "aliases": [
+    "Dirty South",
+    "Southern rap"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "miami_bass",
+   "name": "Miami bass",
+   "aliases": [
+    "Booty bass"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nerdcore",
+   "name": "Nerdcore",
+   "fam": 1
+  },
+  {
+   "id": "christian_hip_hop",
+   "name": "Christian hip hop",
+   "aliases": [
+    "Holy hip hop"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chicano_rap",
+   "name": "Chicano rap",
+   "fam": 1
+  },
+  {
+   "id": "afro_trap",
+   "name": "Afro trap",
+   "fam": 1
+  },
+  {
+   "id": "plugg",
+   "name": "Plugg",
+   "fam": 1
+  },
+  {
+   "id": "rage_rap",
+   "name": "Rage rap",
+   "fam": 1
+  },
+  {
+   "id": "abstract_hip_hop",
+   "name": "Abstract hip hop",
+   "fam": 1
+  },
+  {
+   "id": "turntablism",
+   "name": "Turntablism",
+   "fam": 1
+  },
+  {
+   "id": "road_rap",
+   "name": "Road rap",
+   "fam": 1
+  },
+  {
+   "id": "bongo_flava",
+   "name": "Bongo Flava",
+   "fam": 2
+  },
+  {
+   "id": "hiplife",
+   "name": "Hiplife",
+   "fam": 1
+  },
+  {
+   "id": "desi_hip_hop",
+   "name": "Desi hip hop",
+   "aliases": [
+    "Gully rap"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hip_house",
+   "name": "Hip house",
+   "fam": 1
+  },
+  {
+   "id": "comedy_hip_hop",
+   "name": "Comedy hip hop",
+   "fam": 1
+  },
+  {
+   "id": "political_hip_hop",
+   "name": "Political hip hop",
+   "fam": 1
+  },
+  {
+   "id": "old_school_hip_hop",
+   "name": "Old-school hip hop",
+   "aliases": [
+    "Old school rap"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "golden_age_hip_hop",
+   "name": "Golden age hip hop",
+   "fam": 1
+  },
+  {
+   "id": "instrumental_hip_hop",
+   "name": "Instrumental hip hop",
+   "fam": 1
+  },
+  {
+   "id": "industrial_hip_hop",
+   "name": "Industrial hip hop",
+   "fam": 1
+  },
+  {
+   "id": "country_rap",
+   "name": "Country rap",
+   "aliases": [
+    "Hick-hop"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "r_b",
+   "name": "R&B",
+   "aliases": [
+    "Rhythm and blues",
+    "RnB",
+    "R and B",
+    "Contemporary R&B",
+    "Rhythm & blues"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "soul",
+   "name": "Soul",
+   "aliases": [
+    "Soul music"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "neo_soul",
+   "name": "Neo soul",
+   "fam": 2
+  },
+  {
+   "id": "northern_soul",
+   "name": "Northern soul",
+   "fam": 1
+  },
+  {
+   "id": "southern_soul",
+   "name": "Southern soul",
+   "fam": 1
+  },
+  {
+   "id": "motown_sound",
+   "name": "Motown sound",
+   "aliases": [
+    "Motown"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "philly_soul",
+   "name": "Philly soul",
+   "aliases": [
+    "Philadelphia soul"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "memphis_soul",
+   "name": "Memphis soul",
+   "fam": 1
+  },
+  {
+   "id": "deep_soul",
+   "name": "Deep soul",
+   "fam": 1
+  },
+  {
+   "id": "blue_eyed_soul",
+   "name": "Blue-eyed soul",
+   "fam": 1
+  },
+  {
+   "id": "psychedelic_soul",
+   "name": "Psychedelic soul",
+   "fam": 1
+  },
+  {
+   "id": "quiet_storm",
+   "name": "Quiet storm",
+   "fam": 1
+  },
+  {
+   "id": "new_jack_swing",
+   "name": "New jack swing",
+   "aliases": [
+    "Swingbeat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "funk",
+   "name": "Funk",
+   "aliases": [
+    "Funk music"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "p_funk",
+   "name": "P-Funk",
+   "fam": 1
+  },
+  {
+   "id": "go_go",
+   "name": "Go-go",
+   "fam": 2
+  },
+  {
+   "id": "disco",
+   "name": "Disco",
+   "fam": 4
+  },
+  {
+   "id": "boogie",
+   "name": "Boogie",
+   "aliases": [
+    "Post-disco"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "doo_wop",
+   "name": "Doo-wop",
+   "fam": 3
+  },
+  {
+   "id": "gospel",
+   "name": "Gospel",
+   "aliases": [
+    "Gospel music"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "southern_gospel",
+   "name": "Southern gospel",
+   "fam": 1
+  },
+  {
+   "id": "urban_contemporary_gospel",
+   "name": "Urban contemporary gospel",
+   "fam": 1
+  },
+  {
+   "id": "contemporary_christian_music",
+   "name": "Contemporary Christian music",
+   "aliases": [
+    "CCM",
+    "Christian music",
+    "Christian pop"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "worship_music",
+   "name": "Worship music",
+   "aliases": [
+    "Praise and worship",
+    "Contemporary worship music"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "spirituals",
+   "name": "Spirituals",
+   "aliases": [
+    "Negro spirituals"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "alternative_r_b",
+   "name": "Alternative R&B",
+   "aliases": [
+    "Alt R&B",
+    "PBR&B"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "soul_jazz",
+   "name": "Soul jazz",
+   "fam": 1
+  },
+  {
+   "id": "funk_metal",
+   "name": "Funk metal",
+   "fam": 1
+  },
+  {
+   "id": "jazz_funk",
+   "name": "Jazz-funk",
+   "fam": 1
+  },
+  {
+   "id": "jazz",
+   "name": "Jazz",
+   "aliases": [
+    "Jazz music"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "bebop",
+   "name": "Bebop",
+   "aliases": [
+    "Bop"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "hard_bop",
+   "name": "Hard bop",
+   "fam": 2
+  },
+  {
+   "id": "cool_jazz",
+   "name": "Cool jazz",
+   "aliases": [
+    "West Coast jazz"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "free_jazz",
+   "name": "Free jazz",
+   "fam": 2
+  },
+  {
+   "id": "swing",
+   "name": "Swing",
+   "aliases": [
+    "Swing music",
+    "Swing jazz"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "big_band",
+   "name": "Big band",
+   "aliases": [
+    "Big band music"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "smooth_jazz",
+   "name": "Smooth jazz",
+   "fam": 3
+  },
+  {
+   "id": "jazz_fusion",
+   "name": "Jazz fusion",
+   "aliases": [
+    "Fusion",
+    "Jazz rock"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "acid_jazz",
+   "name": "Acid jazz",
+   "fam": 2
+  },
+  {
+   "id": "latin_jazz",
+   "name": "Latin jazz",
+   "fam": 2
+  },
+  {
+   "id": "afro_cuban_jazz",
+   "name": "Afro-Cuban jazz",
+   "aliases": [
+    "Cubop"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bossa_nova",
+   "name": "Bossa nova",
+   "fam": 3
+  },
+  {
+   "id": "dixieland",
+   "name": "Dixieland",
+   "aliases": [
+    "New Orleans jazz",
+    "Trad jazz",
+    "Traditional jazz",
+    "Hot jazz"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ragtime",
+   "name": "Ragtime",
+   "fam": 3
+  },
+  {
+   "id": "gypsy_jazz",
+   "name": "Gypsy jazz",
+   "aliases": [
+    "Jazz manouche",
+    "Manouche jazz",
+    "Gypsy swing"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "modal_jazz",
+   "name": "Modal jazz",
+   "fam": 1
+  },
+  {
+   "id": "post_bop",
+   "name": "Post-bop",
+   "fam": 1
+  },
+  {
+   "id": "avant_garde_jazz",
+   "name": "Avant-garde jazz",
+   "fam": 1
+  },
+  {
+   "id": "nu_jazz",
+   "name": "Nu jazz",
+   "aliases": [
+    "Electro jazz"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vocal_jazz",
+   "name": "Vocal jazz",
+   "fam": 1
+  },
+  {
+   "id": "kansas_city_jazz",
+   "name": "Kansas City jazz",
+   "fam": 1
+  },
+  {
+   "id": "stride",
+   "name": "Stride",
+   "aliases": [
+    "Stride piano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "boogie_woogie",
+   "name": "Boogie-woogie",
+   "fam": 2
+  },
+  {
+   "id": "ethio_jazz",
+   "name": "Ethio-jazz",
+   "aliases": [
+    "Ethiopian jazz"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spiritual_jazz",
+   "name": "Spiritual jazz",
+   "fam": 1
+  },
+  {
+   "id": "third_stream",
+   "name": "Third stream",
+   "fam": 1
+  },
+  {
+   "id": "chamber_jazz",
+   "name": "Chamber jazz",
+   "fam": 1
+  },
+  {
+   "id": "crossover_jazz",
+   "name": "Crossover jazz",
+   "fam": 1
+  },
+  {
+   "id": "mainstream_jazz",
+   "name": "Mainstream jazz",
+   "fam": 1
+  },
+  {
+   "id": "jazz_blues",
+   "name": "Jazz blues",
+   "fam": 1
+  },
+  {
+   "id": "chicago_jazz",
+   "name": "Chicago jazz",
+   "fam": 1
+  },
+  {
+   "id": "blues",
+   "name": "Blues",
+   "aliases": [
+    "Blues music",
+    "The blues"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "delta_blues",
+   "name": "Delta blues",
+   "fam": 2
+  },
+  {
+   "id": "chicago_blues",
+   "name": "Chicago blues",
+   "fam": 2
+  },
+  {
+   "id": "electric_blues",
+   "name": "Electric blues",
+   "fam": 1
+  },
+  {
+   "id": "texas_blues",
+   "name": "Texas blues",
+   "fam": 1
+  },
+  {
+   "id": "piedmont_blues",
+   "name": "Piedmont blues",
+   "fam": 1
+  },
+  {
+   "id": "jump_blues",
+   "name": "Jump blues",
+   "fam": 1
+  },
+  {
+   "id": "country_blues",
+   "name": "Country blues",
+   "aliases": [
+    "Acoustic blues"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "soul_blues",
+   "name": "Soul blues",
+   "fam": 1
+  },
+  {
+   "id": "desert_blues",
+   "name": "Desert blues",
+   "aliases": [
+    "Tuareg rock",
+    "Assouf",
+    "Tishoumaren"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hill_country_blues",
+   "name": "Hill country blues",
+   "fam": 1
+  },
+  {
+   "id": "swamp_blues",
+   "name": "Swamp blues",
+   "fam": 1
+  },
+  {
+   "id": "jug_band",
+   "name": "Jug band",
+   "aliases": [
+    "Jug band music"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "memphis_blues",
+   "name": "Memphis blues",
+   "fam": 1
+  },
+  {
+   "id": "swamp_pop",
+   "name": "Swamp pop",
+   "fam": 1
+  },
+  {
+   "id": "country",
+   "name": "Country",
+   "aliases": [
+    "Country music",
+    "Country and western",
+    "Country & western",
+    "C&W"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "bluegrass",
+   "name": "Bluegrass",
+   "fam": 3
+  },
+  {
+   "id": "honky_tonk",
+   "name": "Honky-tonk",
+   "fam": 2
+  },
+  {
+   "id": "western_swing",
+   "name": "Western swing",
+   "fam": 2
+  },
+  {
+   "id": "outlaw_country",
+   "name": "Outlaw country",
+   "fam": 2
+  },
+  {
+   "id": "alt_country",
+   "name": "Alt-country",
+   "aliases": [
+    "Alternative country",
+    "Insurgent country"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "americana",
+   "name": "Americana",
+   "fam": 2
+  },
+  {
+   "id": "bro_country",
+   "name": "Bro-country",
+   "fam": 1
+  },
+  {
+   "id": "nashville_sound",
+   "name": "Nashville sound",
+   "aliases": [
+    "Countrypolitan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bakersfield_sound",
+   "name": "Bakersfield sound",
+   "fam": 1
+  },
+  {
+   "id": "red_dirt",
+   "name": "Red dirt",
+   "fam": 1
+  },
+  {
+   "id": "texas_country",
+   "name": "Texas country",
+   "fam": 1
+  },
+  {
+   "id": "western_music",
+   "name": "Western music",
+   "aliases": [
+    "Cowboy music"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "old_time_music",
+   "name": "Old-time music",
+   "aliases": [
+    "Old-time"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cajun_music",
+   "name": "Cajun music",
+   "aliases": [
+    "Cajun"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "zydeco",
+   "name": "Zydeco",
+   "fam": 2
+  },
+  {
+   "id": "folk",
+   "name": "Folk",
+   "aliases": [
+    "Folk music"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "contemporary_folk",
+   "name": "Contemporary folk",
+   "fam": 1
+  },
+  {
+   "id": "indie_folk",
+   "name": "Indie folk",
+   "fam": 2
+  },
+  {
+   "id": "freak_folk",
+   "name": "Freak folk",
+   "fam": 1
+  },
+  {
+   "id": "anti_folk",
+   "name": "Anti-folk",
+   "fam": 1
+  },
+  {
+   "id": "neofolk",
+   "name": "Neofolk",
+   "fam": 1
+  },
+  {
+   "id": "psychedelic_folk",
+   "name": "Psychedelic folk",
+   "aliases": [
+    "Psych folk"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "celtic_music",
+   "name": "Celtic music",
+   "aliases": [
+    "Celtic"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "irish_traditional_music",
+   "name": "Irish traditional music",
+   "aliases": [
+    "Irish folk",
+    "Irish trad",
+    "Trad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "scottish_folk_music",
+   "name": "Scottish folk music",
+   "aliases": [
+    "Scottish traditional music"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sea_shanty",
+   "name": "Sea shanty",
+   "aliases": [
+    "Shanty",
+    "Chantey",
+    "Chanty"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "skiffle",
+   "name": "Skiffle",
+   "fam": 1
+  },
+  {
+   "id": "gothic_country",
+   "name": "Gothic country",
+   "aliases": [
+    "Gothabilly"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "newgrass",
+   "name": "Newgrass",
+   "aliases": [
+    "Progressive bluegrass"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "appalachian_music",
+   "name": "Appalachian music",
+   "aliases": [
+    "Appalachian folk"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "singer_songwriter",
+   "name": "Singer-songwriter",
+   "fam": 1
+  },
+  {
+   "id": "folk_pop",
+   "name": "Folk-pop",
+   "fam": 1
+  },
+  {
+   "id": "truck_driving_country",
+   "name": "Truck-driving country",
+   "fam": 1
+  },
+  {
+   "id": "electronic_music",
+   "name": "Electronic music",
+   "aliases": [
+    "Electronic",
+    "Electronica"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "edm",
+   "name": "EDM",
+   "aliases": [
+    "Electronic dance music",
+    "Dance music"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "house",
+   "name": "House",
+   "aliases": [
+    "House music"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "deep_house",
+   "name": "Deep house",
+   "fam": 2
+  },
+  {
+   "id": "tech_house",
+   "name": "Tech house",
+   "fam": 2
+  },
+  {
+   "id": "progressive_house",
+   "name": "Progressive house",
+   "fam": 2
+  },
+  {
+   "id": "acid_house",
+   "name": "Acid house",
+   "fam": 2
+  },
+  {
+   "id": "chicago_house",
+   "name": "Chicago house",
+   "fam": 1
+  },
+  {
+   "id": "electro_house",
+   "name": "Electro house",
+   "fam": 2
+  },
+  {
+   "id": "tropical_house",
+   "name": "Tropical house",
+   "fam": 2
+  },
+  {
+   "id": "future_house",
+   "name": "Future house",
+   "fam": 1
+  },
+  {
+   "id": "bass_house",
+   "name": "Bass house",
+   "fam": 1
+  },
+  {
+   "id": "french_house",
+   "name": "French house",
+   "aliases": [
+    "French touch",
+    "Filter house"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "uk_garage",
+   "name": "UK garage",
+   "aliases": [
+    "UKG"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "2_step",
+   "name": "2-step",
+   "aliases": [
+    "Two-step garage",
+    "2-step garage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "speed_garage",
+   "name": "Speed garage",
+   "fam": 1
+  },
+  {
+   "id": "techno",
+   "name": "Techno",
+   "aliases": [
+    "Techno music"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "detroit_techno",
+   "name": "Detroit techno",
+   "fam": 1
+  },
+  {
+   "id": "minimal_techno",
+   "name": "Minimal techno",
+   "fam": 1
+  },
+  {
+   "id": "acid_techno",
+   "name": "Acid techno",
+   "fam": 1
+  },
+  {
+   "id": "hard_techno",
+   "name": "Hard techno",
+   "fam": 1
+  },
+  {
+   "id": "trance",
+   "name": "Trance",
+   "aliases": [
+    "Trance music"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "psytrance",
+   "name": "Psytrance",
+   "aliases": [
+    "Psychedelic trance"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "goa_trance",
+   "name": "Goa trance",
+   "fam": 1
+  },
+  {
+   "id": "progressive_trance",
+   "name": "Progressive trance",
+   "fam": 1
+  },
+  {
+   "id": "uplifting_trance",
+   "name": "Uplifting trance",
+   "fam": 1
+  },
+  {
+   "id": "vocal_trance",
+   "name": "Vocal trance",
+   "fam": 1
+  },
+  {
+   "id": "drum_and_bass",
+   "name": "Drum and bass",
+   "aliases": [
+    "Drum & bass",
+    "DnB",
+    "D&B",
+    "Drum n bass"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "jungle",
+   "name": "Jungle",
+   "aliases": [
+    "Jungle music"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "liquid_funk",
+   "name": "Liquid funk",
+   "aliases": [
+    "Liquid drum and bass"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "neurofunk",
+   "name": "Neurofunk",
+   "fam": 1
+  },
+  {
+   "id": "dubstep",
+   "name": "Dubstep",
+   "fam": 3
+  },
+  {
+   "id": "brostep",
+   "name": "Brostep",
+   "fam": 1
+  },
+  {
+   "id": "riddim_dubstep",
+   "name": "Riddim dubstep",
+   "fam": 1
+  },
+  {
+   "id": "future_bass",
+   "name": "Future bass",
+   "fam": 2
+  },
+  {
+   "id": "trap_edm",
+   "name": "Trap EDM",
+   "aliases": [
+    "EDM trap",
+    "Festival trap"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hardstyle",
+   "name": "Hardstyle",
+   "fam": 2
+  },
+  {
+   "id": "gabber",
+   "name": "Gabber",
+   "aliases": [
+    "Hardcore techno",
+    "Gabba"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "happy_hardcore",
+   "name": "Happy hardcore",
+   "fam": 1
+  },
+  {
+   "id": "breakbeat",
+   "name": "Breakbeat",
+   "aliases": [
+    "Breaks"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "big_beat",
+   "name": "Big beat",
+   "fam": 1
+  },
+  {
+   "id": "breakcore",
+   "name": "Breakcore",
+   "fam": 1
+  },
+  {
+   "id": "idm",
+   "name": "IDM",
+   "aliases": [
+    "Intelligent dance music"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ambient",
+   "name": "Ambient",
+   "aliases": [
+    "Ambient music"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "chillout",
+   "name": "Chillout",
+   "fam": 2
+  },
+  {
+   "id": "downtempo",
+   "name": "Downtempo",
+   "fam": 2
+  },
+  {
+   "id": "trip_hop",
+   "name": "Trip hop",
+   "aliases": [
+    "Bristol sound"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chillwave",
+   "name": "Chillwave",
+   "aliases": [
+    "Glo-fi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vaporwave",
+   "name": "Vaporwave",
+   "fam": 2
+  },
+  {
+   "id": "synthwave",
+   "name": "Synthwave",
+   "aliases": [
+    "Retrowave",
+    "Outrun"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "darksynth",
+   "name": "Darksynth",
+   "fam": 1
+  },
+  {
+   "id": "electro",
+   "name": "Electro",
+   "aliases": [
+    "Electro-funk"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "electroclash",
+   "name": "Electroclash",
+   "fam": 1
+  },
+  {
+   "id": "industrial",
+   "name": "Industrial",
+   "aliases": [
+    "Industrial music"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ebm",
+   "name": "EBM",
+   "aliases": [
+    "Electronic body music"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "electro_industrial",
+   "name": "Electro-industrial",
+   "fam": 1
+  },
+  {
+   "id": "aggrotech",
+   "name": "Aggrotech",
+   "fam": 1
+  },
+  {
+   "id": "futurepop",
+   "name": "Futurepop",
+   "fam": 1
+  },
+  {
+   "id": "glitch",
+   "name": "Glitch",
+   "fam": 1
+  },
+  {
+   "id": "glitch_hop",
+   "name": "Glitch hop",
+   "fam": 1
+  },
+  {
+   "id": "nu_disco",
+   "name": "Nu-disco",
+   "fam": 1
+  },
+  {
+   "id": "hi_nrg",
+   "name": "Hi-NRG",
+   "aliases": [
+    "High energy"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eurodance",
+   "name": "Eurodance",
+   "aliases": [
+    "Euro house"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "eurobeat",
+   "name": "Eurobeat",
+   "fam": 1
+  },
+  {
+   "id": "euro_disco",
+   "name": "Euro disco",
+   "fam": 1
+  },
+  {
+   "id": "moombahton",
+   "name": "Moombahton",
+   "fam": 1
+  },
+  {
+   "id": "footwork",
+   "name": "Footwork",
+   "aliases": [
+    "Juke"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "baltimore_club",
+   "name": "Baltimore club",
+   "aliases": [
+    "Bmore club"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jersey_club",
+   "name": "Jersey club",
+   "fam": 1
+  },
+  {
+   "id": "gqom",
+   "name": "Gqom",
+   "fam": 2
+  },
+  {
+   "id": "amapiano",
+   "name": "Amapiano",
+   "fam": 3
+  },
+  {
+   "id": "kuduro",
+   "name": "Kuduro",
+   "fam": 1
+  },
+  {
+   "id": "afro_house",
+   "name": "Afro house",
+   "fam": 1
+  },
+  {
+   "id": "baile_funk",
+   "name": "Baile funk",
+   "aliases": [
+    "Funk carioca",
+    "Brazilian funk",
+    "Funk brasileiro",
+    "Favela funk"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "electro_swing",
+   "name": "Electro swing",
+   "fam": 1
+  },
+  {
+   "id": "big_room_house",
+   "name": "Big room house",
+   "aliases": [
+    "Big room"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "melbourne_bounce",
+   "name": "Melbourne bounce",
+   "fam": 1
+  },
+  {
+   "id": "jumpstyle",
+   "name": "Jumpstyle",
+   "fam": 1
+  },
+  {
+   "id": "witch_house",
+   "name": "Witch house",
+   "fam": 1
+  },
+  {
+   "id": "dark_ambient",
+   "name": "Dark ambient",
+   "fam": 1
+  },
+  {
+   "id": "drone",
+   "name": "Drone",
+   "aliases": [
+    "Drone music"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "noise",
+   "name": "Noise",
+   "aliases": [
+    "Noise music"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "harsh_noise_wall",
+   "name": "Harsh noise wall",
+   "aliases": [
+    "Harsh noise"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "power_electronics",
+   "name": "Power electronics",
+   "fam": 1
+  },
+  {
+   "id": "musique_concrete",
+   "name": "Musique concrète",
+   "fam": 1
+  },
+  {
+   "id": "electroacoustic_music",
+   "name": "Electroacoustic music",
+   "aliases": [
+    "Electroacoustic"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chiptune",
+   "name": "Chiptune",
+   "aliases": [
+    "8-bit music",
+    "Chip music",
+    "8-bit"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "plunderphonics",
+   "name": "Plunderphonics",
+   "fam": 1
+  },
+  {
+   "id": "hauntology",
+   "name": "Hauntology",
+   "fam": 1
+  },
+  {
+   "id": "microhouse",
+   "name": "Microhouse",
+   "fam": 1
+  },
+  {
+   "id": "dub_techno",
+   "name": "Dub techno",
+   "fam": 1
+  },
+  {
+   "id": "balearic_beat",
+   "name": "Balearic beat",
+   "aliases": [
+    "Balearic"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "future_garage",
+   "name": "Future garage",
+   "fam": 1
+  },
+  {
+   "id": "bassline",
+   "name": "Bassline",
+   "fam": 1
+  },
+  {
+   "id": "uk_funky",
+   "name": "UK funky",
+   "fam": 1
+  },
+  {
+   "id": "speedcore",
+   "name": "Speedcore",
+   "fam": 1
+  },
+  {
+   "id": "frenchcore",
+   "name": "Frenchcore",
+   "fam": 1
+  },
+  {
+   "id": "hands_up",
+   "name": "Hands up",
+   "fam": 1
+  },
+  {
+   "id": "complextro",
+   "name": "Complextro",
+   "fam": 1
+  },
+  {
+   "id": "slap_house",
+   "name": "Slap house",
+   "fam": 1
+  },
+  {
+   "id": "berlin_school",
+   "name": "Berlin School",
+   "fam": 1
+  },
+  {
+   "id": "space_music",
+   "name": "Space music",
+   "aliases": [
+    "Space ambient"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "minimal_wave",
+   "name": "Minimal wave",
+   "fam": 1
+  },
+  {
+   "id": "digicore",
+   "name": "Digicore",
+   "fam": 1
+  },
+  {
+   "id": "glitchcore",
+   "name": "Glitchcore",
+   "fam": 1
+  },
+  {
+   "id": "nightcore",
+   "name": "Nightcore",
+   "fam": 1
+  },
+  {
+   "id": "psybient",
+   "name": "Psybient",
+   "fam": 1
+  },
+  {
+   "id": "wonky",
+   "name": "Wonky",
+   "fam": 1
+  },
+  {
+   "id": "bass_music",
+   "name": "Bass music",
+   "fam": 1
+  },
+  {
+   "id": "lowercase",
+   "name": "Lowercase",
+   "fam": 1
+  },
+  {
+   "id": "folktronica",
+   "name": "Folktronica",
+   "fam": 1
+  },
+  {
+   "id": "livetronica",
+   "name": "Livetronica",
+   "fam": 1
+  },
+  {
+   "id": "reggae",
+   "name": "Reggae",
+   "aliases": [
+    "Reggae music"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "ska",
+   "name": "Ska",
+   "fam": 3
+  },
+  {
+   "id": "rocksteady",
+   "name": "Rocksteady",
+   "fam": 1
+  },
+  {
+   "id": "dub",
+   "name": "Dub",
+   "aliases": [
+    "Dub music"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dancehall",
+   "name": "Dancehall",
+   "fam": 3
+  },
+  {
+   "id": "roots_reggae",
+   "name": "Roots reggae",
+   "fam": 2
+  },
+  {
+   "id": "lovers_rock",
+   "name": "Lovers rock",
+   "fam": 1
+  },
+  {
+   "id": "ragga",
+   "name": "Ragga",
+   "aliases": [
+    "Raggamuffin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "reggaeton",
+   "name": "Reggaeton",
+   "aliases": [
+    "Reguetón",
+    "Perreo"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "soca",
+   "name": "Soca",
+   "fam": 2
+  },
+  {
+   "id": "calypso",
+   "name": "Calypso",
+   "aliases": [
+    "Kaiso"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mento",
+   "name": "Mento",
+   "fam": 1
+  },
+  {
+   "id": "zouk",
+   "name": "Zouk",
+   "fam": 2
+  },
+  {
+   "id": "kompa",
+   "name": "Kompa",
+   "aliases": [
+    "Konpa",
+    "Compas",
+    "Compas direct"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "merengue",
+   "name": "Merengue",
+   "fam": 3
+  },
+  {
+   "id": "bachata",
+   "name": "Bachata",
+   "fam": 3
+  },
+  {
+   "id": "bouyon",
+   "name": "Bouyon",
+   "fam": 1
+  },
+  {
+   "id": "cadence_lypso",
+   "name": "Cadence-lypso",
+   "fam": 1
+  },
+  {
+   "id": "chutney_music",
+   "name": "Chutney music",
+   "aliases": [
+    "Chutney soca"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dembow",
+   "name": "Dembow",
+   "fam": 1
+  },
+  {
+   "id": "rapso",
+   "name": "Rapso",
+   "fam": 1
+  },
+  {
+   "id": "two_tone",
+   "name": "Two-tone",
+   "aliases": [
+    "2 Tone"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "reggae_fusion",
+   "name": "Reggae fusion",
+   "fam": 1
+  },
+  {
+   "id": "dub_poetry",
+   "name": "Dub poetry",
+   "fam": 1
+  },
+  {
+   "id": "punta",
+   "name": "Punta",
+   "aliases": [
+    "Punta rock"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gwo_ka",
+   "name": "Gwo ka",
+   "fam": 1
+  },
+  {
+   "id": "biguine",
+   "name": "Biguine",
+   "aliases": [
+    "Beguine"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "steelpan_music",
+   "name": "Steelpan music",
+   "aliases": [
+    "Steel band",
+    "Steel drum music",
+    "Pan music"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jawaiian",
+   "name": "Jawaiian",
+   "fam": 1
+  },
+  {
+   "id": "pacific_reggae",
+   "name": "Pacific reggae",
+   "aliases": [
+    "Island reggae"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "salsa",
+   "name": "Salsa",
+   "aliases": [
+    "Salsa music"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "cumbia",
+   "name": "Cumbia",
+   "fam": 3
+  },
+  {
+   "id": "vallenato",
+   "name": "Vallenato",
+   "fam": 2
+  },
+  {
+   "id": "tango",
+   "name": "Tango",
+   "aliases": [
+    "Tango music"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "samba",
+   "name": "Samba",
+   "fam": 4
+  },
+  {
+   "id": "pagode",
+   "name": "Pagode",
+   "fam": 1
+  },
+  {
+   "id": "axe",
+   "name": "Axé",
+   "aliases": [
+    "Axe music"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "forro",
+   "name": "Forró",
+   "fam": 2
+  },
+  {
+   "id": "sertanejo",
+   "name": "Sertanejo",
+   "aliases": [
+    "Sertanejo universitário"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mpb",
+   "name": "MPB",
+   "aliases": [
+    "Música popular brasileira",
+    "Brazilian popular music"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tropicalia",
+   "name": "Tropicália",
+   "aliases": [
+    "Tropicalismo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "choro",
+   "name": "Choro",
+   "aliases": [
+    "Chorinho"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "frevo",
+   "name": "Frevo",
+   "fam": 1
+  },
+  {
+   "id": "maracatu",
+   "name": "Maracatu",
+   "fam": 1
+  },
+  {
+   "id": "baiao",
+   "name": "Baião",
+   "fam": 1
+  },
+  {
+   "id": "brega",
+   "name": "Brega",
+   "fam": 1
+  },
+  {
+   "id": "tecnobrega",
+   "name": "Tecnobrega",
+   "fam": 1
+  },
+  {
+   "id": "lambada",
+   "name": "Lambada",
+   "fam": 2
+  },
+  {
+   "id": "mariachi",
+   "name": "Mariachi",
+   "fam": 3
+  },
+  {
+   "id": "ranchera",
+   "name": "Ranchera",
+   "aliases": [
+    "Canción ranchera",
+    "Música ranchera"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "norteno",
+   "name": "Norteño",
+   "aliases": [
+    "Música norteña"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "banda",
+   "name": "Banda",
+   "aliases": [
+    "Banda music",
+    "Banda sinaloense"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "corrido",
+   "name": "Corrido",
+   "aliases": [
+    "Narcocorrido"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cumbia_villera",
+   "name": "Cumbia villera",
+   "fam": 1
+  },
+  {
+   "id": "corridos_tumbados",
+   "name": "Corridos tumbados",
+   "aliases": [
+    "Corridos bélicos"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tejano",
+   "name": "Tejano",
+   "aliases": [
+    "Tejano music"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "regional_mexican",
+   "name": "Regional Mexican",
+   "aliases": [
+    "Música mexicana",
+    "Regional mexicano",
+    "Musica regional mexicana"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "son_jarocho",
+   "name": "Son jarocho",
+   "fam": 1
+  },
+  {
+   "id": "huapango",
+   "name": "Huapango",
+   "fam": 1
+  },
+  {
+   "id": "duranguense",
+   "name": "Duranguense",
+   "fam": 1
+  },
+  {
+   "id": "grupera",
+   "name": "Grupera",
+   "aliases": [
+    "Música grupera"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bolero",
+   "name": "Bolero",
+   "fam": 2
+  },
+  {
+   "id": "trova",
+   "name": "Trova",
+   "aliases": [
+    "Nueva trova",
+    "Trova cubana"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nueva_cancion",
+   "name": "Nueva canción",
+   "fam": 1
+  },
+  {
+   "id": "cueca",
+   "name": "Cueca",
+   "fam": 1
+  },
+  {
+   "id": "chamame",
+   "name": "Chamamé",
+   "fam": 1
+  },
+  {
+   "id": "zamba",
+   "name": "Zamba",
+   "fam": 1
+  },
+  {
+   "id": "chacarera",
+   "name": "Chacarera",
+   "fam": 1
+  },
+  {
+   "id": "candombe",
+   "name": "Candombe",
+   "fam": 1
+  },
+  {
+   "id": "murga",
+   "name": "Murga",
+   "fam": 1
+  },
+  {
+   "id": "milonga",
+   "name": "Milonga",
+   "fam": 1
+  },
+  {
+   "id": "cuarteto",
+   "name": "Cuarteto",
+   "fam": 1
+  },
+  {
+   "id": "champeta",
+   "name": "Champeta",
+   "fam": 1
+  },
+  {
+   "id": "joropo",
+   "name": "Joropo",
+   "aliases": [
+    "Música llanera"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "porro",
+   "name": "Porro",
+   "fam": 1
+  },
+  {
+   "id": "bambuco",
+   "name": "Bambuco",
+   "fam": 1
+  },
+  {
+   "id": "currulao",
+   "name": "Currulao",
+   "fam": 1
+  },
+  {
+   "id": "chicha",
+   "name": "Chicha",
+   "aliases": [
+    "Peruvian cumbia",
+    "Cumbia peruana"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "huayno",
+   "name": "Huayno",
+   "aliases": [
+    "Huaino",
+    "Wayno"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "marinera",
+   "name": "Marinera",
+   "fam": 1
+  },
+  {
+   "id": "musica_criolla",
+   "name": "Música criolla",
+   "fam": 1
+  },
+  {
+   "id": "festejo",
+   "name": "Festejo",
+   "fam": 1
+  },
+  {
+   "id": "andean_music",
+   "name": "Andean music",
+   "aliases": [
+    "Andean folk",
+    "Música andina"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "son_cubano",
+   "name": "Son cubano",
+   "aliases": [
+    "Cuban son"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rumba",
+   "name": "Rumba",
+   "aliases": [
+    "Cuban rumba"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mambo",
+   "name": "Mambo",
+   "fam": 3
+  },
+  {
+   "id": "cha_cha_cha",
+   "name": "Cha-cha-chá",
+   "aliases": [
+    "Cha-cha"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "guaracha",
+   "name": "Guaracha",
+   "fam": 1
+  },
+  {
+   "id": "timba",
+   "name": "Timba",
+   "fam": 1
+  },
+  {
+   "id": "danzon",
+   "name": "Danzón",
+   "fam": 1
+  },
+  {
+   "id": "songo",
+   "name": "Songo",
+   "fam": 1
+  },
+  {
+   "id": "guajira",
+   "name": "Guajira",
+   "fam": 1
+  },
+  {
+   "id": "pasillo",
+   "name": "Pasillo",
+   "fam": 1
+  },
+  {
+   "id": "plena",
+   "name": "Plena",
+   "fam": 1
+  },
+  {
+   "id": "bomba",
+   "name": "Bomba",
+   "fam": 1
+  },
+  {
+   "id": "boogaloo",
+   "name": "Boogaloo",
+   "aliases": [
+    "Latin boogaloo",
+    "Bugalú"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "freestyle",
+   "name": "Freestyle",
+   "aliases": [
+    "Latin freestyle"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nueva_ola",
+   "name": "Nueva ola",
+   "fam": 1
+  },
+  {
+   "id": "salsa_romantica",
+   "name": "Salsa romántica",
+   "fam": 1
+  },
+  {
+   "id": "musica_jibara",
+   "name": "Música jíbara",
+   "aliases": [
+    "Jibaro music"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tamborito",
+   "name": "Tamborito",
+   "fam": 1
+  },
+  {
+   "id": "rasguido_doble",
+   "name": "Rasguido doble",
+   "fam": 1
+  },
+  {
+   "id": "afrobeat",
+   "name": "Afrobeat",
+   "fam": 3
+  },
+  {
+   "id": "afrobeats",
+   "name": "Afrobeats",
+   "aliases": [
+    "Naija pop",
+    "Afro-fusion"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "afroswing",
+   "name": "Afroswing",
+   "fam": 1
+  },
+  {
+   "id": "highlife",
+   "name": "Highlife",
+   "fam": 2
+  },
+  {
+   "id": "juju_music",
+   "name": "Jùjú music",
+   "fam": 1
+  },
+  {
+   "id": "fuji_music",
+   "name": "Fuji music",
+   "fam": 1
+  },
+  {
+   "id": "apala",
+   "name": "Apala",
+   "fam": 1
+  },
+  {
+   "id": "makossa",
+   "name": "Makossa",
+   "fam": 1
+  },
+  {
+   "id": "soukous",
+   "name": "Soukous",
+   "aliases": [
+    "Congolese rumba",
+    "Rumba congolaise",
+    "African rumba"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ndombolo",
+   "name": "Ndombolo",
+   "fam": 1
+  },
+  {
+   "id": "mbalax",
+   "name": "Mbalax",
+   "fam": 1
+  },
+  {
+   "id": "mbaqanga",
+   "name": "Mbaqanga",
+   "fam": 1
+  },
+  {
+   "id": "kwaito",
+   "name": "Kwaito",
+   "fam": 1
+  },
+  {
+   "id": "isicathamiya",
+   "name": "Isicathamiya",
+   "fam": 1
+  },
+  {
+   "id": "marabi",
+   "name": "Marabi",
+   "fam": 1
+  },
+  {
+   "id": "maskandi",
+   "name": "Maskandi",
+   "aliases": [
+    "Maskanda"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chimurenga",
+   "name": "Chimurenga",
+   "fam": 1
+  },
+  {
+   "id": "sungura",
+   "name": "Sungura",
+   "fam": 1
+  },
+  {
+   "id": "benga",
+   "name": "Benga",
+   "fam": 1
+  },
+  {
+   "id": "taarab",
+   "name": "Taarab",
+   "fam": 1
+  },
+  {
+   "id": "genge",
+   "name": "Genge",
+   "fam": 1
+  },
+  {
+   "id": "gengetone",
+   "name": "Gengetone",
+   "fam": 1
+  },
+  {
+   "id": "kizomba",
+   "name": "Kizomba",
+   "fam": 2
+  },
+  {
+   "id": "semba",
+   "name": "Semba",
+   "fam": 1
+  },
+  {
+   "id": "morna",
+   "name": "Morna",
+   "fam": 1
+  },
+  {
+   "id": "coladeira",
+   "name": "Coladeira",
+   "fam": 1
+  },
+  {
+   "id": "funana",
+   "name": "Funaná",
+   "fam": 1
+  },
+  {
+   "id": "gnawa",
+   "name": "Gnawa",
+   "aliases": [
+    "Gnaoua"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rai",
+   "name": "Raï",
+   "aliases": [
+    "Rai music"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chaabi",
+   "name": "Chaabi",
+   "aliases": [
+    "Shaabi",
+    "Sha'bi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "malouf",
+   "name": "Malouf",
+   "aliases": [
+    "Maalouf"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mahraganat",
+   "name": "Mahraganat",
+   "aliases": [
+    "Electro chaabi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wassoulou",
+   "name": "Wassoulou",
+   "fam": 1
+  },
+  {
+   "id": "coupe_decale",
+   "name": "Coupé-décalé",
+   "fam": 1
+  },
+  {
+   "id": "zouglou",
+   "name": "Zouglou",
+   "fam": 1
+  },
+  {
+   "id": "bikutsi",
+   "name": "Bikutsi",
+   "fam": 1
+  },
+  {
+   "id": "palm_wine_music",
+   "name": "Palm-wine music",
+   "fam": 1
+  },
+  {
+   "id": "kalindula",
+   "name": "Kalindula",
+   "fam": 1
+  },
+  {
+   "id": "marrabenta",
+   "name": "Marrabenta",
+   "fam": 1
+  },
+  {
+   "id": "sega",
+   "name": "Séga",
+   "aliases": [
+    "Sega music"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "maloya",
+   "name": "Maloya",
+   "fam": 1
+  },
+  {
+   "id": "salegy",
+   "name": "Salegy",
+   "fam": 1
+  },
+  {
+   "id": "azonto",
+   "name": "Azonto",
+   "fam": 1
+  },
+  {
+   "id": "alte",
+   "name": "Alté",
+   "fam": 1
+  },
+  {
+   "id": "asakaa",
+   "name": "Asakaa",
+   "aliases": [
+    "Ghana drill"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shangaan_electro",
+   "name": "Shangaan electro",
+   "fam": 1
+  },
+  {
+   "id": "mapouka",
+   "name": "Mapouka",
+   "fam": 1
+  },
+  {
+   "id": "griot_music",
+   "name": "Griot music",
+   "aliases": [
+    "Jali music"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "afro_jazz",
+   "name": "Afro-jazz",
+   "fam": 1
+  },
+  {
+   "id": "khaleeji",
+   "name": "Khaleeji",
+   "fam": 1
+  },
+  {
+   "id": "mizrahi_music",
+   "name": "Mizrahi music",
+   "aliases": [
+    "Musika Mizrahit"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dabke",
+   "name": "Dabke",
+   "fam": 1
+  },
+  {
+   "id": "arabesk",
+   "name": "Arabesk",
+   "aliases": [
+    "Arabesque music",
+    "Turkish arabesque"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "turku",
+   "name": "Türkü",
+   "aliases": [
+    "Turkish folk music"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "persian_classical_music",
+   "name": "Persian classical music",
+   "aliases": [
+    "Dastgah"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "iraqi_maqam",
+   "name": "Iraqi maqam",
+   "aliases": [
+    "Maqam al-iraqi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "qawwali",
+   "name": "Qawwali",
+   "fam": 2
+  },
+  {
+   "id": "ghazal",
+   "name": "Ghazal",
+   "fam": 2
+  },
+  {
+   "id": "sufi_music",
+   "name": "Sufi music",
+   "fam": 1
+  },
+  {
+   "id": "sufi_rock",
+   "name": "Sufi rock",
+   "fam": 1
+  },
+  {
+   "id": "bhangra",
+   "name": "Bhangra",
+   "fam": 3
+  },
+  {
+   "id": "bollywood_music",
+   "name": "Bollywood music",
+   "aliases": [
+    "Filmi",
+    "Filmi music",
+    "Indian film music"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "hindustani_classical_music",
+   "name": "Hindustani classical music",
+   "aliases": [
+    "Hindustani music",
+    "North Indian classical music"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "carnatic_music",
+   "name": "Carnatic music",
+   "aliases": [
+    "Carnatic",
+    "Karnatic music",
+    "South Indian classical music"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "indian_classical_music",
+   "name": "Indian classical music",
+   "fam": 2
+  },
+  {
+   "id": "bhajan",
+   "name": "Bhajan",
+   "fam": 2
+  },
+  {
+   "id": "kirtan",
+   "name": "Kirtan",
+   "aliases": [
+    "Kirtana"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "thumri",
+   "name": "Thumri",
+   "fam": 1
+  },
+  {
+   "id": "dhrupad",
+   "name": "Dhrupad",
+   "fam": 1
+  },
+  {
+   "id": "khyal",
+   "name": "Khyal",
+   "aliases": [
+    "Khayal"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "baul",
+   "name": "Baul",
+   "fam": 1
+  },
+  {
+   "id": "rabindra_sangeet",
+   "name": "Rabindra Sangeet",
+   "aliases": [
+    "Tagore songs"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lavani",
+   "name": "Lavani",
+   "fam": 1
+  },
+  {
+   "id": "baila",
+   "name": "Baila",
+   "fam": 1
+  },
+  {
+   "id": "gaana",
+   "name": "Gaana",
+   "fam": 1
+  },
+  {
+   "id": "kuthu",
+   "name": "Kuthu",
+   "aliases": [
+    "Dappankuthu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "asian_underground",
+   "name": "Asian Underground",
+   "fam": 1
+  },
+  {
+   "id": "nasheed",
+   "name": "Nasheed",
+   "aliases": [
+    "Anasheed"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mugham",
+   "name": "Mugham",
+   "aliases": [
+    "Mugam"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shashmaqam",
+   "name": "Shashmaqam",
+   "fam": 1
+  },
+  {
+   "id": "laiko",
+   "name": "Laïko",
+   "fam": 1
+  },
+  {
+   "id": "klezmer",
+   "name": "Klezmer",
+   "fam": 1
+  },
+  {
+   "id": "rebetiko",
+   "name": "Rebetiko",
+   "aliases": [
+    "Rembetiko",
+    "Rebetika"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gagaku",
+   "name": "Gagaku",
+   "fam": 1
+  },
+  {
+   "id": "min_yo",
+   "name": "Min'yō",
+   "fam": 1
+  },
+  {
+   "id": "chinese_opera",
+   "name": "Chinese opera",
+   "fam": 1
+  },
+  {
+   "id": "peking_opera",
+   "name": "Peking opera",
+   "aliases": [
+    "Beijing opera",
+    "Jingju"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cantonese_opera",
+   "name": "Cantonese opera",
+   "aliases": [
+    "Yueju"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pansori",
+   "name": "Pansori",
+   "fam": 1
+  },
+  {
+   "id": "gugak",
+   "name": "Gugak",
+   "aliases": [
+    "Korean traditional music"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sanjo",
+   "name": "Sanjo",
+   "fam": 1
+  },
+  {
+   "id": "pungmul",
+   "name": "Pungmul",
+   "aliases": [
+    "Nongak"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gamelan",
+   "name": "Gamelan",
+   "aliases": [
+    "Gamelan music"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jaipongan",
+   "name": "Jaipongan",
+   "fam": 1
+  },
+  {
+   "id": "campursari",
+   "name": "Campursari",
+   "fam": 1
+  },
+  {
+   "id": "ca_tru",
+   "name": "Ca trù",
+   "fam": 1
+  },
+  {
+   "id": "cai_luong",
+   "name": "Cải lương",
+   "fam": 1
+  },
+  {
+   "id": "quan_ho",
+   "name": "Quan họ",
+   "fam": 1
+  },
+  {
+   "id": "guoyue",
+   "name": "Guoyue",
+   "aliases": [
+    "Chinese traditional music"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hokkien_pop",
+   "name": "Hokkien pop",
+   "aliases": [
+    "Taiwanese pop"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kecak",
+   "name": "Kecak",
+   "fam": 1
+  },
+  {
+   "id": "classical_music",
+   "name": "Classical music",
+   "aliases": [
+    "Classical",
+    "Música clásica",
+    "Musique classique",
+    "Klassik",
+    "Musica classica",
+    "Western classical music"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "baroque_music",
+   "name": "Baroque music",
+   "aliases": [
+    "Baroque"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "romantic_music",
+   "name": "Romantic music",
+   "aliases": [
+    "Romanticism in music"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "opera",
+   "name": "Opera",
+   "aliases": [
+    "Oper"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "operetta",
+   "name": "Operetta",
+   "aliases": [
+    "Opérette",
+    "Light opera"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chamber_music",
+   "name": "Chamber music",
+   "fam": 2
+  },
+  {
+   "id": "gregorian_chant",
+   "name": "Gregorian chant",
+   "aliases": [
+    "Plainchant",
+    "Plainsong"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "byzantine_chant",
+   "name": "Byzantine chant",
+   "fam": 1
+  },
+  {
+   "id": "medieval_music",
+   "name": "Medieval music",
+   "fam": 1
+  },
+  {
+   "id": "renaissance_music",
+   "name": "Renaissance music",
+   "fam": 1
+  },
+  {
+   "id": "impressionism_in_music",
+   "name": "Impressionism in music",
+   "aliases": [
+    "Musical impressionism",
+    "Impressionist music"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "minimalism",
+   "name": "Minimalism",
+   "aliases": [
+    "Minimal music",
+    "Minimalist music"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "serialism",
+   "name": "Serialism",
+   "aliases": [
+    "Twelve-tone music",
+    "Twelve-tone",
+    "Dodecaphony"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "neoclassicism",
+   "name": "Neoclassicism",
+   "aliases": [
+    "Neoclassical music",
+    "Neoclassical"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "contemporary_classical_music",
+   "name": "Contemporary classical music",
+   "aliases": [
+    "Contemporary classical",
+    "Modern classical"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "avant_garde_music",
+   "name": "Avant-garde music",
+   "aliases": [
+    "Avant-garde"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spectral_music",
+   "name": "Spectral music",
+   "aliases": [
+    "Spectralism"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "experimental_music",
+   "name": "Experimental music",
+   "aliases": [
+    "Experimental"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "choral_music",
+   "name": "Choral music",
+   "aliases": [
+    "Choral"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sacred_music",
+   "name": "Sacred music",
+   "aliases": [
+    "Church music",
+    "Religious music"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "art_song",
+   "name": "Art song",
+   "aliases": [
+    "Lied",
+    "Lieder"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "flamenco",
+   "name": "Flamenco",
+   "aliases": [
+    "Cante jondo"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "fado",
+   "name": "Fado",
+   "fam": 2
+  },
+  {
+   "id": "copla",
+   "name": "Copla",
+   "aliases": [
+    "Canción española"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rumba_catalana",
+   "name": "Rumba catalana",
+   "aliases": [
+    "Rumba flamenca"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sevillanas",
+   "name": "Sevillanas",
+   "fam": 1
+  },
+  {
+   "id": "pasodoble",
+   "name": "Pasodoble",
+   "fam": 1
+  },
+  {
+   "id": "jota",
+   "name": "Jota",
+   "fam": 1
+  },
+  {
+   "id": "musette",
+   "name": "Musette",
+   "aliases": [
+    "Bal-musette"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "volksmusik",
+   "name": "Volksmusik",
+   "aliases": [
+    "Volkstümliche Musik"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "polka",
+   "name": "Polka",
+   "fam": 3
+  },
+  {
+   "id": "turbo_folk",
+   "name": "Turbo-folk",
+   "fam": 1
+  },
+  {
+   "id": "manele",
+   "name": "Manele",
+   "fam": 1
+  },
+  {
+   "id": "chalga",
+   "name": "Chalga",
+   "fam": 1
+  },
+  {
+   "id": "sevdalinka",
+   "name": "Sevdalinka",
+   "fam": 1
+  },
+  {
+   "id": "neapolitan_song",
+   "name": "Neapolitan song",
+   "aliases": [
+    "Canzone napoletana"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tarantella",
+   "name": "Tarantella",
+   "fam": 1
+  },
+  {
+   "id": "joik",
+   "name": "Joik",
+   "aliases": [
+    "Yoik"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hardbass",
+   "name": "Hardbass",
+   "fam": 1
+  },
+  {
+   "id": "russian_chanson",
+   "name": "Russian chanson",
+   "aliases": [
+    "Blatnaya pesnya"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bard_music",
+   "name": "Bard music",
+   "aliases": [
+    "Author song",
+    "Avtorskaya pesnya"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "romani_music",
+   "name": "Romani music",
+   "aliases": [
+    "Gypsy music"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "csardas",
+   "name": "Csárdás",
+   "fam": 1
+  },
+  {
+   "id": "verbunkos",
+   "name": "Verbunkos",
+   "fam": 1
+  },
+  {
+   "id": "nordic_folk_music",
+   "name": "Nordic folk music",
+   "aliases": [
+    "Nordic folk"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "canzone_d_autore",
+   "name": "Canzone d'autore",
+   "aliases": [
+    "Cantautori music"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "balkan_brass",
+   "name": "Balkan brass",
+   "aliases": [
+    "Balkan brass band",
+    "Fanfare music"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "brass_band",
+   "name": "Brass band",
+   "aliases": [
+    "Brass band music"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "marching_music",
+   "name": "Marching music",
+   "aliases": [
+    "Military march",
+    "Marching band",
+    "Marching band music"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "waltz",
+   "name": "Waltz",
+   "aliases": [
+    "Viennese waltz",
+    "Vals",
+    "Walzer"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "mazurka",
+   "name": "Mazurka",
+   "fam": 1
+  },
+  {
+   "id": "polonaise",
+   "name": "Polonaise",
+   "fam": 1
+  },
+  {
+   "id": "celtic_fusion",
+   "name": "Celtic fusion",
+   "fam": 1
+  },
+  {
+   "id": "morris_music",
+   "name": "Morris music",
+   "fam": 1
+  },
+  {
+   "id": "pibroch",
+   "name": "Pibroch",
+   "aliases": [
+    "Piobaireachd"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bagpipe_music",
+   "name": "Bagpipe music",
+   "aliases": [
+    "Pipe band"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "landler",
+   "name": "Ländler",
+   "fam": 1
+  },
+  {
+   "id": "oberek",
+   "name": "Oberek",
+   "fam": 1
+  },
+  {
+   "id": "entechno",
+   "name": "Entechno",
+   "fam": 1
+  },
+  {
+   "id": "nederpop",
+   "name": "Nederpop",
+   "fam": 1
+  },
+  {
+   "id": "levenslied",
+   "name": "Levenslied",
+   "fam": 1
+  },
+  {
+   "id": "dansband",
+   "name": "Dansband",
+   "fam": 1
+  },
+  {
+   "id": "hawaiian_music",
+   "name": "Hawaiian music",
+   "aliases": [
+    "Mele"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "slack_key_guitar",
+   "name": "Slack-key guitar",
+   "aliases": [
+    "Kī hōʻalu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hapa_haole",
+   "name": "Hapa haole",
+   "fam": 1
+  },
+  {
+   "id": "powwow_music",
+   "name": "Powwow music",
+   "fam": 1
+  },
+  {
+   "id": "new_age_music",
+   "name": "New-age music",
+   "aliases": [
+    "New age"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "world_music",
+   "name": "World music",
+   "aliases": [
+    "World beat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "easy_listening",
+   "name": "Easy listening",
+   "aliases": [
+    "Elevator music",
+    "Muzak"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lounge",
+   "name": "Lounge",
+   "aliases": [
+    "Lounge music"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "exotica",
+   "name": "Exotica",
+   "fam": 1
+  },
+  {
+   "id": "space_age_pop",
+   "name": "Space age pop",
+   "fam": 1
+  },
+  {
+   "id": "musical_theatre",
+   "name": "Musical theatre",
+   "aliases": [
+    "Show tunes",
+    "Musicals",
+    "Musical theater",
+    "Broadway music"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cabaret",
+   "name": "Cabaret",
+   "fam": 1
+  },
+  {
+   "id": "music_hall",
+   "name": "Music hall",
+   "fam": 1
+  },
+  {
+   "id": "vaudeville",
+   "name": "Vaudeville",
+   "fam": 1
+  },
+  {
+   "id": "zarzuela",
+   "name": "Zarzuela",
+   "fam": 1
+  },
+  {
+   "id": "singspiel",
+   "name": "Singspiel",
+   "fam": 1
+  },
+  {
+   "id": "hip_hop_soul",
+   "name": "Hip hop soul",
+   "fam": 1
+  },
+  {
+   "id": "barbershop",
+   "name": "Barbershop",
+   "aliases": [
+    "Barbershop music",
+    "Barbershop quartet"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "a_cappella",
+   "name": "A cappella",
+   "aliases": [
+    "Acapella"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "children_s_music",
+   "name": "Children's music",
+   "aliases": [
+    "Kids music",
+    "Kindie"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "novelty_song",
+   "name": "Novelty song",
+   "aliases": [
+    "Novelty music"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "comedy_music",
+   "name": "Comedy music",
+   "aliases": [
+    "Comedy rock",
+    "Musical comedy song"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "adult_contemporary",
+   "name": "Adult contemporary",
+   "aliases": [
+    "Adult contemporary music"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "traditional_pop",
+   "name": "Traditional pop",
+   "aliases": [
+    "Great American Songbook"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sacred_harp",
+   "name": "Sacred Harp",
+   "aliases": [
+    "Shape note singing",
+    "Shape note"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "psychedelic_music",
+   "name": "Psychedelic music",
+   "fam": 1
+  },
+  {
+   "id": "tin_pan_alley",
+   "name": "Tin Pan Alley",
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Guitar",
+   "note": "instrument, not a genre"
+  },
+  {
+   "name": "Piano",
+   "note": "instrument, not a genre"
+  },
+  {
+   "name": "Drums",
+   "note": "instrument, not a genre"
+  },
+  {
+   "name": "Violin",
+   "note": "instrument, not a genre"
+  },
+  {
+   "name": "Saxophone",
+   "note": "instrument, not a genre"
+  },
+  {
+   "name": "Trumpet",
+   "note": "instrument, not a genre"
+  },
+  {
+   "name": "Ukulele",
+   "note": "instrument, not a genre"
+  },
+  {
+   "name": "Banjo",
+   "note": "instrument, not a genre"
+  },
+  {
+   "name": "Bass guitar",
+   "note": "instrument, not a genre"
+  },
+  {
+   "name": "Synthesizer",
+   "note": "instrument, not a genre"
+  },
+  {
+   "name": "Organ",
+   "note": "instrument, not a genre"
+  },
+  {
+   "name": "Harmonica",
+   "note": "instrument, not a genre"
+  },
+  {
+   "name": "Flute",
+   "note": "instrument, not a genre"
+  },
+  {
+   "name": "Cello",
+   "note": "instrument, not a genre"
+  },
+  {
+   "name": "Accordion",
+   "note": "instrument, not a genre"
+  },
+  {
+   "name": "Bagpipes",
+   "note": "instrument; bagpipe music counts"
+  },
+  {
+   "name": "Sitar",
+   "note": "instrument, not a genre"
+  },
+  {
+   "name": "Didgeridoo",
+   "note": "instrument, not a genre"
+  },
+  {
+   "name": "Turntable",
+   "note": "equipment, not a genre"
+  },
+  {
+   "name": "Beatles",
+   "note": "band, not a genre"
+  },
+  {
+   "name": "The Beatles",
+   "note": "band, not a genre"
+  },
+  {
+   "name": "Elvis",
+   "note": "artist, not a genre"
+  },
+  {
+   "name": "Elvis Presley",
+   "note": "artist, not a genre"
+  },
+  {
+   "name": "Taylor Swift",
+   "note": "artist, not a genre"
+  },
+  {
+   "name": "Beyoncé",
+   "note": "artist, not a genre"
+  },
+  {
+   "name": "Drake",
+   "note": "artist, not a genre"
+  },
+  {
+   "name": "BTS",
+   "note": "band, not a genre"
+  },
+  {
+   "name": "Mozart",
+   "note": "composer, not a genre"
+  },
+  {
+   "name": "Beethoven",
+   "note": "composer, not a genre"
+  },
+  {
+   "name": "Bach",
+   "note": "composer, not a genre"
+  },
+  {
+   "name": "Michael Jackson",
+   "note": "artist, not a genre"
+  },
+  {
+   "name": "Madonna",
+   "note": "artist, not a genre"
+  },
+  {
+   "name": "Eminem",
+   "note": "artist, not a genre"
+  },
+  {
+   "name": "Metallica",
+   "note": "band, not a genre"
+  },
+  {
+   "name": "Nirvana",
+   "note": "band, not a genre"
+  },
+  {
+   "name": "Bob Marley",
+   "note": "artist, not a genre"
+  },
+  {
+   "name": "Queen",
+   "note": "band, not a genre"
+  },
+  {
+   "name": "Bad Bunny",
+   "note": "artist, not a genre"
+  },
+  {
+   "name": "ABBA",
+   "note": "band, not a genre"
+  },
+  {
+   "name": "Spotify",
+   "note": "streaming service, not a genre"
+  },
+  {
+   "name": "Song",
+   "note": "not a genre"
+  },
+  {
+   "name": "Album",
+   "note": "not a genre"
+  },
+  {
+   "name": "Single",
+   "note": "not a genre"
+  },
+  {
+   "name": "EP",
+   "note": "not a genre"
+  },
+  {
+   "name": "Playlist",
+   "note": "not a genre"
+  },
+  {
+   "name": "Mixtape",
+   "note": "a release format, not a genre"
+  },
+  {
+   "name": "Remix",
+   "note": "a technique, not a genre"
+  },
+  {
+   "name": "Cover song",
+   "note": "not a genre"
+  },
+  {
+   "name": "Melody",
+   "note": "musical element, not a genre"
+  },
+  {
+   "name": "Harmony",
+   "note": "musical element, not a genre"
+  },
+  {
+   "name": "Rhythm",
+   "note": "musical element, not a genre"
+  },
+  {
+   "name": "Tempo",
+   "note": "musical element, not a genre"
+  },
+  {
+   "name": "Chorus",
+   "note": "part of a song, not a genre"
+  },
+  {
+   "name": "Verse",
+   "note": "part of a song, not a genre"
+  },
+  {
+   "name": "Beat drop",
+   "note": "not a genre"
+  },
+  {
+   "name": "Bass drop",
+   "note": "not a genre"
+  },
+  {
+   "name": "Orchestra",
+   "note": "ensemble, not a genre"
+  },
+  {
+   "name": "Choir",
+   "note": "ensemble; choral music counts"
+  },
+  {
+   "name": "Band",
+   "note": "ensemble, not a genre"
+  },
+  {
+   "name": "Quartet",
+   "note": "ensemble, not a genre"
+  },
+  {
+   "name": "Instrumental",
+   "note": "a format; any genre can be instrumental"
+  },
+  {
+   "name": "Acoustic",
+   "note": "a performance style, not a genre"
+  },
+  {
+   "name": "Unplugged",
+   "note": "a performance format, not a genre"
+  },
+  {
+   "name": "Live",
+   "note": "a performance format, not a genre"
+  },
+  {
+   "name": "Karaoke",
+   "note": "an activity, not a genre"
+  },
+  {
+   "name": "Busking",
+   "note": "an activity, not a genre"
+  },
+  {
+   "name": "Beatboxing",
+   "note": "a vocal technique, not a genre"
+  },
+  {
+   "name": "Scat",
+   "note": "a jazz vocal technique, not a genre"
+  },
+  {
+   "name": "Freestyle rap",
+   "note": "an improvisation technique; hip hop counts"
+  },
+  {
+   "name": "Oldies",
+   "note": "radio format, not a genre"
+  },
+  {
+   "name": "Top 40",
+   "note": "radio format, not a genre"
+  },
+  {
+   "name": "Mainstream",
+   "note": "not a genre"
+  },
+  {
+   "name": "Underground",
+   "note": "not a genre"
+  },
+  {
+   "name": "Sad music",
+   "note": "a mood, not a genre"
+  },
+  {
+   "name": "Happy music",
+   "note": "a mood, not a genre"
+  },
+  {
+   "name": "Love song",
+   "note": "a theme, not a genre"
+  },
+  {
+   "name": "Breakup songs",
+   "note": "a theme, not a genre"
+  },
+  {
+   "name": "Ballet",
+   "note": "a dance art form; its music is not a genre name"
+  },
+  {
+   "name": "Breakdance",
+   "note": "dance, not a genre"
+  },
+  {
+   "name": "Breakdancing",
+   "note": "dance, not a genre"
+  },
+  {
+   "name": "Hip hop dance",
+   "note": "dance; hip hop music counts"
+  },
+  {
+   "name": "Twerk",
+   "note": "dance, not a genre"
+  },
+  {
+   "name": "Moonwalk",
+   "note": "dance move, not a genre"
+  },
+  {
+   "name": "Macarena",
+   "note": "a song, not a genre"
+  },
+  {
+   "name": "Gangnam Style",
+   "note": "a song, not a genre"
+  },
+  {
+   "name": "Grammy",
+   "note": "award, not a genre"
+  },
+  {
+   "name": "MTV",
+   "note": "channel, not a genre"
+  },
+  {
+   "name": "Motown Records",
+   "note": "record label; the Motown sound counts"
+  },
+  {
+   "name": "Def Jam",
+   "note": "record label, not a genre"
+  },
+  {
+   "name": "Woodstock",
+   "note": "festival, not a genre"
+  },
+  {
+   "name": "Coachella",
+   "note": "festival, not a genre"
+  },
+  {
+   "name": "Eurovision",
+   "note": "contest, not a genre"
+  },
+  {
+   "name": "Guitar Hero",
+   "note": "game, not a genre"
+  },
+  {
+   "name": "Rockstar",
+   "note": "not a genre"
+  },
+  {
+   "name": "Folklore",
+   "note": "traditions in general, or a Taylor Swift album"
+  },
+  {
+   "name": "Rap battle",
+   "note": "an event; hip hop counts"
+  },
+  {
+   "name": "DJ",
+   "note": "a role, not a genre"
+  },
+  {
+   "name": "Producer",
+   "note": "a role, not a genre"
+  },
+  {
+   "name": "Vinyl",
+   "note": "a format, not a genre"
+  },
+  {
+   "name": "Cassette",
+   "note": "a format, not a genre"
+  },
+  {
+   "name": "Radio",
+   "note": "a medium, not a genre"
+  },
+  {
+   "name": "Podcast",
+   "note": "not music"
+  },
+  {
+   "name": "ASMR",
+   "note": "not a music genre"
+  },
+  {
+   "name": "White noise",
+   "note": "sound, not a music genre"
+  }
+ ],
+ "unsure": [
+  "Film score",
+  "Soundtrack",
+  "Video game music",
+  "Christmas music",
+  "Symphony",
+  "Concerto",
+  "Sonata",
+  "Ballad",
+  "Orchestral"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_electronic_music_genres"
+ ]
+}

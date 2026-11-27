@@ -1,0 +1,691 @@
+{
+ "note": "Every prompt already scheduled in Longtail. New prompts must not reuse an id or a prompt text.",
+ "prompts": [
+  {
+   "id": "flightless_bird",
+   "prompt": "A bird that can't fly",
+   "category": "animals",
+   "region": "global",
+   "day": "2026-11-23"
+  },
+  {
+   "id": "landlocked_country",
+   "prompt": "A landlocked country",
+   "category": "geography",
+   "region": "global",
+   "day": "2026-11-23"
+  },
+  {
+   "id": "best_picture",
+   "prompt": "A film that won the Oscar for Best Picture",
+   "category": "film",
+   "region": "US",
+   "day": "2026-11-23"
+  },
+  {
+   "id": "string_instrument",
+   "prompt": "A musical instrument with strings",
+   "category": "music",
+   "region": "global",
+   "day": "2026-11-23"
+  },
+  {
+   "id": "element",
+   "prompt": "An element on the periodic table",
+   "category": "science",
+   "region": "global",
+   "day": "2026-11-23"
+  },
+  {
+   "id": "ball_sport",
+   "prompt": "A sport played with a ball",
+   "category": "sport",
+   "region": "global",
+   "day": "2026-11-23"
+  },
+  {
+   "id": "wheels",
+   "prompt": "Something with wheels",
+   "category": "objects",
+   "region": "global",
+   "day": "2026-11-23"
+  },
+  {
+   "id": "african_capital",
+   "prompt": "A capital city in Africa",
+   "category": "geography",
+   "region": "Africa",
+   "day": "2026-11-24"
+  },
+  {
+   "id": "citrus_fruit",
+   "prompt": "A citrus fruit",
+   "category": "food",
+   "region": "global",
+   "day": "2026-11-24"
+  },
+  {
+   "id": "solar_system_body",
+   "prompt": "A planet, moon or dwarf planet in our solar system",
+   "category": "science",
+   "region": "global",
+   "day": "2026-11-24"
+  },
+  {
+   "id": "dog_breed",
+   "prompt": "A dog breed",
+   "category": "animals",
+   "region": "global",
+   "day": "2026-11-24"
+  },
+  {
+   "id": "big_language",
+   "prompt": "A language with more than 10 million speakers",
+   "category": "language",
+   "region": "global",
+   "day": "2026-11-24"
+  },
+  {
+   "id": "painter",
+   "prompt": "A famous painter",
+   "category": "art",
+   "region": "global",
+   "day": "2026-11-24"
+  },
+  {
+   "id": "board_game",
+   "prompt": "A board game",
+   "category": "games",
+   "region": "global",
+   "day": "2026-11-24"
+  },
+  {
+   "id": "island_country",
+   "prompt": "A country made up entirely of islands",
+   "category": "geography",
+   "region": "global",
+   "day": "2026-11-25"
+  },
+  {
+   "id": "spice_herb",
+   "prompt": "A spice or herb used in cooking",
+   "category": "food",
+   "region": "global",
+   "day": "2026-11-25"
+  },
+  {
+   "id": "olympic_host",
+   "prompt": "A country that has hosted the Summer Olympics",
+   "category": "sport",
+   "region": "global",
+   "day": "2026-11-25"
+  },
+  {
+   "id": "bone",
+   "prompt": "A bone in the human body",
+   "category": "body",
+   "region": "global",
+   "day": "2026-11-25"
+  },
+  {
+   "id": "music_genre",
+   "prompt": "A genre of music",
+   "category": "music",
+   "region": "global",
+   "day": "2026-11-25"
+  },
+  {
+   "id": "geometric_shape",
+   "prompt": "A named geometric shape",
+   "category": "math",
+   "region": "global",
+   "day": "2026-11-25"
+  },
+  {
+   "id": "sea_invertebrate",
+   "prompt": "A sea creature without a backbone",
+   "category": "animals",
+   "region": "global",
+   "day": "2026-11-25"
+  },
+  {
+   "id": "mountain_range",
+   "prompt": "A mountain range",
+   "category": "geography",
+   "region": "global",
+   "day": "2026-11-26"
+  },
+  {
+   "id": "cheese",
+   "prompt": "A kind of cheese",
+   "category": "food",
+   "region": "global",
+   "day": "2026-11-26"
+  },
+  {
+   "id": "greek_deity",
+   "prompt": "A god or goddess from Greek mythology",
+   "category": "myth",
+   "region": "Europe",
+   "day": "2026-11-26"
+  },
+  {
+   "id": "tree",
+   "prompt": "A kind of tree",
+   "category": "nature",
+   "region": "global",
+   "day": "2026-11-26"
+  },
+  {
+   "id": "unit_of_measure",
+   "prompt": "A unit of measurement",
+   "category": "science",
+   "region": "global",
+   "day": "2026-11-26"
+  },
+  {
+   "id": "dance_style",
+   "prompt": "A style of dance",
+   "category": "arts",
+   "region": "global",
+   "day": "2026-11-26"
+  },
+  {
+   "id": "toolbox_tool",
+   "prompt": "A hand tool you might find in a toolbox",
+   "category": "objects",
+   "region": "global",
+   "day": "2026-11-26"
+  },
+  {
+   "id": "megacity",
+   "prompt": "A city with more than 10 million people",
+   "category": "geography",
+   "region": "global",
+   "day": "2026-11-27"
+  },
+  {
+   "id": "breakfast_food",
+   "prompt": "A breakfast food from anywhere in the world",
+   "category": "food",
+   "region": "global",
+   "day": "2026-11-27"
+  },
+  {
+   "id": "gemstone",
+   "prompt": "A gemstone",
+   "category": "nature",
+   "region": "global",
+   "day": "2026-11-27"
+  },
+  {
+   "id": "olympic_sport",
+   "prompt": "A sport that has been in the Olympics",
+   "category": "sport",
+   "region": "global",
+   "day": "2026-11-27"
+  },
+  {
+   "id": "shakespeare_play",
+   "prompt": "A play by Shakespeare",
+   "category": "literature",
+   "region": "Europe",
+   "day": "2026-11-27"
+  },
+  {
+   "id": "reptile",
+   "prompt": "A reptile",
+   "category": "animals",
+   "region": "global",
+   "day": "2026-11-27"
+  },
+  {
+   "id": "furniture",
+   "prompt": "A piece of furniture",
+   "category": "objects",
+   "region": "global",
+   "day": "2026-11-27"
+  },
+  {
+   "id": "long_river",
+   "prompt": "A river more than 2,000 km long",
+   "category": "geography",
+   "region": "global",
+   "day": "2026-11-28"
+  },
+  {
+   "id": "pasta_shape",
+   "prompt": "A shape or type of pasta",
+   "category": "food",
+   "region": "Europe",
+   "day": "2026-11-28"
+  },
+  {
+   "id": "constellation",
+   "prompt": "A constellation",
+   "category": "science",
+   "region": "global",
+   "day": "2026-11-28"
+  },
+  {
+   "id": "bird_of_prey",
+   "prompt": "A bird of prey",
+   "category": "animals",
+   "region": "global",
+   "day": "2026-11-28"
+  },
+  {
+   "id": "martial_art",
+   "prompt": "A martial art or combat sport",
+   "category": "sport",
+   "region": "global",
+   "day": "2026-11-28"
+  },
+  {
+   "id": "composer",
+   "prompt": "A composer of classical music",
+   "category": "music",
+   "region": "global",
+   "day": "2026-11-28"
+  },
+  {
+   "id": "yellow_thing",
+   "prompt": "Something that's usually yellow",
+   "category": "everyday",
+   "region": "global",
+   "day": "2026-11-28"
+  },
+  {
+   "id": "country_s",
+   "prompt": "A country whose name starts with S",
+   "category": "geography",
+   "region": "global",
+   "day": "2026-11-29"
+  },
+  {
+   "id": "bread",
+   "prompt": "A type of bread",
+   "category": "food",
+   "region": "global",
+   "day": "2026-11-29"
+  },
+  {
+   "id": "muscle",
+   "prompt": "A muscle in the human body",
+   "category": "body",
+   "region": "global",
+   "day": "2026-11-29"
+  },
+  {
+   "id": "cat_breed",
+   "prompt": "A cat breed",
+   "category": "animals",
+   "region": "global",
+   "day": "2026-11-29"
+  },
+  {
+   "id": "game_console",
+   "prompt": "A video game console",
+   "category": "tech",
+   "region": "global",
+   "day": "2026-11-29"
+  },
+  {
+   "id": "scientist",
+   "prompt": "A famous scientist",
+   "category": "people",
+   "region": "global",
+   "day": "2026-11-29"
+  },
+  {
+   "id": "glass_thing",
+   "prompt": "Something usually made of glass",
+   "category": "objects",
+   "region": "global",
+   "day": "2026-11-29"
+  },
+  {
+   "id": "us_state",
+   "prompt": "A US state",
+   "category": "geography",
+   "region": "US",
+   "day": "2026-11-30"
+  },
+  {
+   "id": "dessert",
+   "prompt": "A dessert from anywhere in the world",
+   "category": "food",
+   "region": "global",
+   "day": "2026-11-30"
+  },
+  {
+   "id": "flower",
+   "prompt": "A kind of flower",
+   "category": "nature",
+   "region": "global",
+   "day": "2026-11-30"
+  },
+  {
+   "id": "animated_film",
+   "prompt": "An animated feature film",
+   "category": "film",
+   "region": "global",
+   "day": "2026-11-30"
+  },
+  {
+   "id": "card_game",
+   "prompt": "A card game",
+   "category": "games",
+   "region": "global",
+   "day": "2026-11-30"
+  },
+  {
+   "id": "programming_language",
+   "prompt": "A programming language",
+   "category": "tech",
+   "region": "global",
+   "day": "2026-11-30"
+  },
+  {
+   "id": "organ",
+   "prompt": "An organ in the human body",
+   "category": "body",
+   "region": "global",
+   "day": "2026-11-30"
+  },
+  {
+   "id": "desert",
+   "prompt": "A desert",
+   "category": "geography",
+   "region": "global",
+   "day": "2026-12-01"
+  },
+  {
+   "id": "hot_drink",
+   "prompt": "A hot drink",
+   "category": "food",
+   "region": "global",
+   "day": "2026-12-01"
+  },
+  {
+   "id": "insect",
+   "prompt": "An insect",
+   "category": "animals",
+   "region": "global",
+   "day": "2026-12-01"
+  },
+  {
+   "id": "opera",
+   "prompt": "An opera",
+   "category": "music",
+   "region": "Europe",
+   "day": "2026-12-01"
+  },
+  {
+   "id": "ancient_civilization",
+   "prompt": "An ancient civilization",
+   "category": "history",
+   "region": "global",
+   "day": "2026-12-01"
+  },
+  {
+   "id": "rhymes_with_cat",
+   "prompt": "A word that rhymes with \"cat\"",
+   "category": "words",
+   "region": "global",
+   "day": "2026-12-01"
+  },
+  {
+   "id": "kitchen_appliance",
+   "prompt": "A kitchen appliance",
+   "category": "objects",
+   "region": "global",
+   "day": "2026-12-01"
+  },
+  {
+   "id": "lake",
+   "prompt": "A lake",
+   "category": "geography",
+   "region": "global",
+   "day": "2026-12-02"
+  },
+  {
+   "id": "edible_nut_seed",
+   "prompt": "A nut or seed people eat",
+   "category": "food",
+   "region": "global",
+   "day": "2026-12-02"
+  },
+  {
+   "id": "norse_myth",
+   "prompt": "A god, being or place from Norse mythology",
+   "category": "myth",
+   "region": "Europe",
+   "day": "2026-12-02"
+  },
+  {
+   "id": "winter_sport",
+   "prompt": "A sport played on ice or snow",
+   "category": "sport",
+   "region": "global",
+   "day": "2026-12-02"
+  },
+  {
+   "id": "famous_bridge",
+   "prompt": "A famous bridge",
+   "category": "places",
+   "region": "global",
+   "day": "2026-12-02"
+  },
+  {
+   "id": "fish",
+   "prompt": "A fish",
+   "category": "animals",
+   "region": "global",
+   "day": "2026-12-02"
+  },
+  {
+   "id": "japanese_loanword",
+   "prompt": "An English word borrowed from Japanese",
+   "category": "words",
+   "region": "Asia",
+   "day": "2026-12-02"
+  },
+  {
+   "id": "volcano",
+   "prompt": "A volcano",
+   "category": "geography",
+   "region": "global",
+   "day": "2026-12-03"
+  },
+  {
+   "id": "soup",
+   "prompt": "A soup from anywhere in the world",
+   "category": "food",
+   "region": "global",
+   "day": "2026-12-03"
+  },
+  {
+   "id": "dinosaur",
+   "prompt": "A dinosaur",
+   "category": "animals",
+   "region": "global",
+   "day": "2026-12-03"
+  },
+  {
+   "id": "woodwind",
+   "prompt": "A woodwind instrument",
+   "category": "music",
+   "region": "global",
+   "day": "2026-12-03"
+  },
+  {
+   "id": "weather",
+   "prompt": "A type of weather or weather event",
+   "category": "science",
+   "region": "global",
+   "day": "2026-12-03"
+  },
+  {
+   "id": "famous_painting",
+   "prompt": "A famous painting",
+   "category": "art",
+   "region": "global",
+   "day": "2026-12-03"
+  },
+  {
+   "id": "car_brand",
+   "prompt": "A car brand",
+   "category": "tech",
+   "region": "global",
+   "day": "2026-12-03"
+  },
+  {
+   "id": "euro_country",
+   "prompt": "A country that uses the euro",
+   "category": "geography",
+   "region": "Europe",
+   "day": "2026-12-04"
+  },
+  {
+   "id": "vegetable",
+   "prompt": "A vegetable",
+   "category": "food",
+   "region": "global",
+   "day": "2026-12-04"
+  },
+  {
+   "id": "primate",
+   "prompt": "A primate",
+   "category": "animals",
+   "region": "global",
+   "day": "2026-12-04"
+  },
+  {
+   "id": "nobel_laureate",
+   "prompt": "A Nobel Prize winner",
+   "category": "people",
+   "region": "global",
+   "day": "2026-12-04"
+  },
+  {
+   "id": "collective_noun",
+   "prompt": "A collective noun for a group of animals",
+   "category": "words",
+   "region": "global",
+   "day": "2026-12-04"
+  },
+  {
+   "id": "stage_musical",
+   "prompt": "A stage musical",
+   "category": "theater",
+   "region": "global",
+   "day": "2026-12-04"
+  },
+  {
+   "id": "clothing",
+   "prompt": "An item of clothing",
+   "category": "objects",
+   "region": "global",
+   "day": "2026-12-04"
+  },
+  {
+   "id": "mediterranean_city",
+   "prompt": "A city on the Mediterranean coast",
+   "category": "geography",
+   "region": "global",
+   "day": "2026-12-05"
+  },
+  {
+   "id": "rice_dish",
+   "prompt": "A dish made with rice",
+   "category": "food",
+   "region": "global",
+   "day": "2026-12-05"
+  },
+  {
+   "id": "marsupial",
+   "prompt": "A marsupial",
+   "category": "animals",
+   "region": "global",
+   "day": "2026-12-05"
+  },
+  {
+   "id": "mythical_creature",
+   "prompt": "A mythical creature",
+   "category": "myth",
+   "region": "global",
+   "day": "2026-12-05"
+  },
+  {
+   "id": "brass_instrument",
+   "prompt": "A brass instrument",
+   "category": "music",
+   "region": "global",
+   "day": "2026-12-05"
+  },
+  {
+   "id": "household_chemical",
+   "prompt": "A chemical compound found in most homes",
+   "category": "science",
+   "region": "global",
+   "day": "2026-12-05"
+  },
+  {
+   "id": "messaging_app",
+   "prompt": "A messaging or social media app",
+   "category": "tech",
+   "region": "global",
+   "day": "2026-12-05"
+  },
+  {
+   "id": "world_cup_country",
+   "prompt": "A country that has played at a men's FIFA World Cup",
+   "category": "sport",
+   "region": "global",
+   "day": "2026-12-06"
+  },
+  {
+   "id": "tea",
+   "prompt": "A kind of tea or herbal tea",
+   "category": "food",
+   "region": "global",
+   "day": "2026-12-06"
+  },
+  {
+   "id": "seabird",
+   "prompt": "A seabird",
+   "category": "animals",
+   "region": "global",
+   "day": "2026-12-06"
+  },
+  {
+   "id": "castle_tower",
+   "prompt": "A famous castle, palace or tower",
+   "category": "places",
+   "region": "global",
+   "day": "2026-12-06"
+  },
+  {
+   "id": "roman_emperor",
+   "prompt": "A Roman emperor",
+   "category": "history",
+   "region": "Europe",
+   "day": "2026-12-06"
+  },
+  {
+   "id": "palindrome",
+   "prompt": "A word that reads the same backwards",
+   "category": "words",
+   "region": "global",
+   "day": "2026-12-06"
+  },
+  {
+   "id": "beach_thing",
+   "prompt": "Something you'd find at the beach",
+   "category": "everyday",
+   "region": "global",
+   "day": "2026-12-06"
+  }
+ ]
+}

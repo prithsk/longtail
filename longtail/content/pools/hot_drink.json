@@ -1,0 +1,2631 @@
+{
+ "promptId": "hot_drink",
+ "entries": [
+  {
+   "id": "coffee",
+   "name": "Coffee",
+   "fam": 5,
+   "aliases": [
+    "hot coffee",
+    "black coffee",
+    "café",
+    "kaffee",
+    "caffè",
+    "decaf",
+    "decaf coffee",
+    "decaffeinated coffee",
+    "cuppa joe",
+    "cup of joe"
+   ]
+  },
+  {
+   "id": "espresso",
+   "name": "Espresso",
+   "fam": 4,
+   "aliases": [
+    "expresso",
+    "espresso shot",
+    "caffè espresso",
+    "café solo",
+    "bica",
+    "short black"
+   ]
+  },
+  {
+   "id": "cappuccino",
+   "name": "Cappuccino",
+   "fam": 4,
+   "aliases": [
+    "capuccino",
+    "cappucino",
+    "cappuchino",
+    "capuchino",
+    "cappuccino coffee"
+   ]
+  },
+  {
+   "id": "latte",
+   "name": "Latte",
+   "fam": 4,
+   "aliases": [
+    "caffè latte",
+    "cafe latte",
+    "coffee latte"
+   ]
+  },
+  {
+   "id": "americano",
+   "name": "Americano",
+   "fam": 3,
+   "aliases": [
+    "caffè americano",
+    "cafe americano"
+   ]
+  },
+  {
+   "id": "mocha",
+   "name": "Mocha",
+   "fam": 3,
+   "aliases": [
+    "caffè mocha",
+    "cafe mocha",
+    "mochaccino",
+    "mocha latte",
+    "moccha"
+   ]
+  },
+  {
+   "id": "macchiato",
+   "name": "Macchiato",
+   "fam": 3,
+   "aliases": [
+    "espresso macchiato",
+    "caffè macchiato",
+    "machiato",
+    "cafe macchiato"
+   ]
+  },
+  {
+   "id": "latte_macchiato",
+   "name": "Latte macchiato",
+   "fam": 2
+  },
+  {
+   "id": "caramel_macchiato",
+   "name": "Caramel macchiato",
+   "fam": 2
+  },
+  {
+   "id": "flat_white",
+   "name": "Flat white",
+   "fam": 3
+  },
+  {
+   "id": "cortado",
+   "name": "Cortado",
+   "fam": 2,
+   "aliases": [
+    "café cortado"
+   ]
+  },
+  {
+   "id": "cortadito",
+   "name": "Cortadito",
+   "fam": 1
+  },
+  {
+   "id": "ristretto",
+   "name": "Ristretto",
+   "fam": 2,
+   "aliases": [
+    "caffè ristretto"
+   ]
+  },
+  {
+   "id": "lungo",
+   "name": "Lungo",
+   "fam": 2,
+   "aliases": [
+    "caffè lungo"
+   ]
+  },
+  {
+   "id": "doppio",
+   "name": "Doppio",
+   "fam": 2,
+   "aliases": [
+    "double espresso",
+    "espresso doppio"
+   ]
+  },
+  {
+   "id": "long_black",
+   "name": "Long black",
+   "fam": 2
+  },
+  {
+   "id": "red_eye",
+   "name": "Red eye",
+   "fam": 1,
+   "aliases": [
+    "shot in the dark"
+   ]
+  },
+  {
+   "id": "piccolo_latte",
+   "name": "Piccolo latte",
+   "fam": 1,
+   "aliases": [
+    "piccolo"
+   ]
+  },
+  {
+   "id": "breve",
+   "name": "Breve",
+   "fam": 1,
+   "aliases": [
+    "café breve",
+    "caffè breve",
+    "breve latte"
+   ]
+  },
+  {
+   "id": "cafe_au_lait",
+   "name": "Café au lait",
+   "fam": 3,
+   "aliases": [
+    "café au lait coffee"
+   ]
+  },
+  {
+   "id": "cafe_con_leche",
+   "name": "Café con leche",
+   "fam": 2
+  },
+  {
+   "id": "cafe_creme",
+   "name": "Café crème",
+   "fam": 1
+  },
+  {
+   "id": "cafe_noisette",
+   "name": "Café noisette",
+   "fam": 1,
+   "aliases": [
+    "noisette"
+   ]
+  },
+  {
+   "id": "galao",
+   "name": "Galão",
+   "fam": 1
+  },
+  {
+   "id": "marocchino",
+   "name": "Marocchino",
+   "fam": 1,
+   "aliases": [
+    "caffè marocchino"
+   ]
+  },
+  {
+   "id": "caffe_corretto",
+   "name": "Caffè corretto",
+   "fam": 1,
+   "aliases": [
+    "corretto",
+    "cafe corretto"
+   ]
+  },
+  {
+   "id": "cafe_bombon",
+   "name": "Café bombón",
+   "fam": 1
+  },
+  {
+   "id": "cafe_cubano",
+   "name": "Café cubano",
+   "fam": 2,
+   "aliases": [
+    "Cuban coffee",
+    "cafecito",
+    "Cuban espresso"
+   ]
+  },
+  {
+   "id": "cafe_de_olla",
+   "name": "Café de olla",
+   "fam": 2
+  },
+  {
+   "id": "turkish_coffee",
+   "name": "Turkish coffee",
+   "fam": 3,
+   "aliases": [
+    "Türk kahvesi",
+    "kahve"
+   ]
+  },
+  {
+   "id": "greek_coffee",
+   "name": "Greek coffee",
+   "fam": 1,
+   "aliases": [
+    "ellinikos kafes"
+   ]
+  },
+  {
+   "id": "bosnian_coffee",
+   "name": "Bosnian coffee",
+   "fam": 1,
+   "aliases": [
+    "bosanska kafa"
+   ]
+  },
+  {
+   "id": "arabic_coffee",
+   "name": "Arabic coffee",
+   "fam": 2,
+   "aliases": [
+    "qahwa",
+    "gahwa",
+    "qahwah",
+    "Saudi coffee",
+    "Gulf coffee"
+   ]
+  },
+  {
+   "id": "ethiopian_coffee",
+   "name": "Ethiopian coffee",
+   "fam": 1,
+   "aliases": [
+    "buna",
+    "jebena buna",
+    "Ethiopian coffee ceremony"
+   ]
+  },
+  {
+   "id": "qishr",
+   "name": "Qishr",
+   "fam": 1,
+   "aliases": [
+    "qishr coffee",
+    "Yemeni qishr"
+   ]
+  },
+  {
+   "id": "cafe_touba",
+   "name": "Café Touba",
+   "fam": 1,
+   "aliases": [
+    "Touba coffee"
+   ]
+  },
+  {
+   "id": "south_indian_filter_coffee",
+   "name": "South Indian filter coffee",
+   "fam": 2,
+   "aliases": [
+    "filter kaapi",
+    "kaapi",
+    "kapi",
+    "Madras filter coffee",
+    "Mysore filter coffee"
+   ]
+  },
+  {
+   "id": "filter_coffee",
+   "name": "Filter coffee",
+   "fam": 2,
+   "aliases": [
+    "drip coffee",
+    "pour-over coffee",
+    "pour over",
+    "brewed coffee",
+    "filtered coffee"
+   ]
+  },
+  {
+   "id": "instant_coffee",
+   "name": "Instant coffee",
+   "fam": 2,
+   "aliases": [
+    "soluble coffee"
+   ]
+  },
+  {
+   "id": "cowboy_coffee",
+   "name": "Cowboy coffee",
+   "fam": 1
+  },
+  {
+   "id": "vienna_coffee",
+   "name": "Vienna coffee",
+   "fam": 1,
+   "aliases": [
+    "Einspänner",
+    "Wiener Kaffee"
+   ]
+  },
+  {
+   "id": "wiener_melange",
+   "name": "Wiener Melange",
+   "fam": 1
+  },
+  {
+   "id": "kopi",
+   "name": "Kopi",
+   "fam": 1,
+   "aliases": [
+    "Nanyang coffee",
+    "kopi-o",
+    "kopi-c",
+    "Malaysian kopi",
+    "Singapore kopi"
+   ]
+  },
+  {
+   "id": "kopi_tubruk",
+   "name": "Kopi tubruk",
+   "fam": 1,
+   "aliases": [
+    "tubruk"
+   ]
+  },
+  {
+   "id": "kopi_joss",
+   "name": "Kopi joss",
+   "fam": 1,
+   "aliases": [
+    "charcoal coffee"
+   ]
+  },
+  {
+   "id": "kopi_luwak",
+   "name": "Kopi luwak",
+   "fam": 1,
+   "aliases": [
+    "civet coffee",
+    "luwak coffee"
+   ]
+  },
+  {
+   "id": "yuenyeung",
+   "name": "Yuenyeung",
+   "fam": 1,
+   "aliases": [
+    "yuanyang",
+    "yin yong",
+    "coffee with tea",
+    "kopi cham"
+   ]
+  },
+  {
+   "id": "vietnamese_egg_coffee",
+   "name": "Vietnamese egg coffee",
+   "fam": 2,
+   "aliases": [
+    "egg coffee",
+    "cà phê trứng"
+   ]
+  },
+  {
+   "id": "bulletproof_coffee",
+   "name": "Bulletproof coffee",
+   "fam": 2,
+   "aliases": [
+    "butter coffee",
+    "keto coffee"
+   ]
+  },
+  {
+   "id": "mushroom_coffee",
+   "name": "Mushroom coffee",
+   "fam": 1
+  },
+  {
+   "id": "pumpkin_spice_latte",
+   "name": "Pumpkin spice latte",
+   "fam": 3,
+   "aliases": [
+    "PSL",
+    "pumpkin latte"
+   ]
+  },
+  {
+   "id": "gingerbread_latte",
+   "name": "Gingerbread latte",
+   "fam": 1
+  },
+  {
+   "id": "eggnog_latte",
+   "name": "Eggnog latte",
+   "fam": 1
+  },
+  {
+   "id": "white_chocolate_mocha",
+   "name": "White chocolate mocha",
+   "fam": 1,
+   "aliases": [
+    "white mocha"
+   ]
+  },
+  {
+   "id": "peppermint_mocha",
+   "name": "Peppermint mocha",
+   "fam": 1
+  },
+  {
+   "id": "honey_latte",
+   "name": "Honey latte",
+   "fam": 1
+  },
+  {
+   "id": "lavender_latte",
+   "name": "Lavender latte",
+   "fam": 1
+  },
+  {
+   "id": "dirty_chai",
+   "name": "Dirty chai",
+   "fam": 1,
+   "aliases": [
+    "dirty chai latte"
+   ]
+  },
+  {
+   "id": "cascara_tea",
+   "name": "Cascara tea",
+   "fam": 1,
+   "aliases": [
+    "coffee cherry tea"
+   ]
+  },
+  {
+   "id": "chicory_coffee",
+   "name": "Chicory coffee",
+   "fam": 1,
+   "aliases": [
+    "café de chicorée",
+    "Ricoré"
+   ]
+  },
+  {
+   "id": "barley_coffee",
+   "name": "Barley coffee",
+   "fam": 1,
+   "aliases": [
+    "caffè d'orzo",
+    "orzo coffee"
+   ]
+  },
+  {
+   "id": "grain_coffee",
+   "name": "Grain coffee",
+   "fam": 1,
+   "aliases": [
+    "coffee substitute",
+    "Caro",
+    "Inka coffee",
+    "Kaffee-Ersatz",
+    "Ersatzkaffee",
+    "Barleycup",
+    "Postum"
+   ]
+  },
+  {
+   "id": "dandelion_coffee",
+   "name": "Dandelion coffee",
+   "fam": 1,
+   "aliases": [
+    "dandelion root coffee"
+   ]
+  },
+  {
+   "id": "acorn_coffee",
+   "name": "Acorn coffee",
+   "fam": 1,
+   "aliases": [
+    "Eichelkaffee"
+   ]
+  },
+  {
+   "id": "ipoh_white_coffee",
+   "name": "Ipoh white coffee",
+   "fam": 1,
+   "aliases": [
+    "Malaysian white coffee",
+    "white coffee Ipoh"
+   ]
+  },
+  {
+   "id": "bicerin",
+   "name": "Bicerin",
+   "fam": 1,
+   "aliases": [
+    "bicerin di Torino"
+   ]
+  },
+  {
+   "id": "mexican_hot_chocolate",
+   "name": "Mexican hot chocolate",
+   "fam": 2,
+   "aliases": [
+    "chocolate mexicano"
+   ]
+  },
+  {
+   "id": "chocolate_a_la_taza",
+   "name": "Chocolate a la taza",
+   "fam": 1,
+   "aliases": [
+    "Spanish hot chocolate"
+   ]
+  },
+  {
+   "id": "cafe_royal",
+   "name": "Café royal",
+   "fam": 1,
+   "aliases": [
+    "café royale"
+   ]
+  },
+  {
+   "id": "irish_coffee",
+   "name": "Irish coffee",
+   "fam": 3,
+   "aliases": [
+    "Gaelic coffee"
+   ]
+  },
+  {
+   "id": "carajillo",
+   "name": "Carajillo",
+   "fam": 2
+  },
+  {
+   "id": "spanish_coffee",
+   "name": "Spanish coffee",
+   "fam": 1
+  },
+  {
+   "id": "cafe_brulot",
+   "name": "Café brûlot",
+   "fam": 1,
+   "aliases": [
+    "café brûlot diabolique"
+   ]
+  },
+  {
+   "id": "rudesheimer_kaffee",
+   "name": "Rüdesheimer Kaffee",
+   "fam": 1,
+   "aliases": [
+    "Rudesheimer coffee"
+   ]
+  },
+  {
+   "id": "pharisaer",
+   "name": "Pharisäer",
+   "fam": 1,
+   "aliases": [
+    "Pharisäerkaffee"
+   ]
+  },
+  {
+   "id": "kaffee_fertig",
+   "name": "Kaffee Fertig",
+   "fam": 1,
+   "aliases": [
+    "Kafi Fertig",
+    "Kafi Schnaps"
+   ]
+  },
+  {
+   "id": "baileys_coffee",
+   "name": "Baileys coffee",
+   "fam": 1,
+   "aliases": [
+    "Irish cream coffee"
+   ]
+  },
+  {
+   "id": "tea",
+   "name": "Tea",
+   "fam": 5,
+   "aliases": [
+    "hot tea",
+    "cup of tea",
+    "cuppa",
+    "chá",
+    "té",
+    "chaa",
+    "ocha"
+   ]
+  },
+  {
+   "id": "black_tea",
+   "name": "Black tea",
+   "fam": 3,
+   "aliases": [
+    "hongcha"
+   ]
+  },
+  {
+   "id": "green_tea",
+   "name": "Green tea",
+   "fam": 4,
+   "aliases": [
+    "thé vert",
+    "té verde",
+    "grüner Tee",
+    "lü cha",
+    "ryokucha"
+   ]
+  },
+  {
+   "id": "white_tea",
+   "name": "White tea",
+   "fam": 2,
+   "aliases": [
+    "bai cha"
+   ]
+  },
+  {
+   "id": "yellow_tea",
+   "name": "Yellow tea",
+   "fam": 1,
+   "aliases": [
+    "huang cha"
+   ]
+  },
+  {
+   "id": "oolong",
+   "name": "Oolong",
+   "fam": 3,
+   "aliases": [
+    "oolong tea",
+    "wulong",
+    "oolong cha"
+   ]
+  },
+  {
+   "id": "pu_erh",
+   "name": "Pu-erh",
+   "fam": 2,
+   "aliases": [
+    "pu'er",
+    "pu-erh tea",
+    "bolay"
+   ]
+  },
+  {
+   "id": "earl_grey",
+   "name": "Earl Grey",
+   "fam": 3,
+   "aliases": [
+    "Earl Grey tea",
+    "Earl Gray"
+   ]
+  },
+  {
+   "id": "lady_grey",
+   "name": "Lady Grey",
+   "fam": 1,
+   "aliases": [
+    "Lady Grey tea"
+   ]
+  },
+  {
+   "id": "english_breakfast_tea",
+   "name": "English breakfast tea",
+   "fam": 2,
+   "aliases": [
+    "English breakfast",
+    "breakfast tea"
+   ]
+  },
+  {
+   "id": "irish_breakfast_tea",
+   "name": "Irish breakfast tea",
+   "fam": 1,
+   "aliases": [
+    "Irish breakfast"
+   ]
+  },
+  {
+   "id": "builders_tea",
+   "name": "Builder's tea",
+   "fam": 1,
+   "aliases": [
+    "builder's brew"
+   ]
+  },
+  {
+   "id": "darjeeling",
+   "name": "Darjeeling",
+   "fam": 2,
+   "aliases": [
+    "Darjeeling tea"
+   ]
+  },
+  {
+   "id": "assam_tea",
+   "name": "Assam tea",
+   "fam": 2,
+   "aliases": [
+    "Assam"
+   ]
+  },
+  {
+   "id": "ceylon_tea",
+   "name": "Ceylon tea",
+   "fam": 1,
+   "aliases": [
+    "Ceylon",
+    "Sri Lankan tea"
+   ]
+  },
+  {
+   "id": "nilgiri_tea",
+   "name": "Nilgiri tea",
+   "fam": 1,
+   "aliases": [
+    "Nilgiri"
+   ]
+  },
+  {
+   "id": "lapsang_souchong",
+   "name": "Lapsang souchong",
+   "fam": 1,
+   "aliases": [
+    "lapsang",
+    "smoked tea",
+    "souchong"
+   ]
+  },
+  {
+   "id": "keemun",
+   "name": "Keemun",
+   "fam": 1,
+   "aliases": [
+    "Keemun tea",
+    "Qimen",
+    "Qimen hongcha"
+   ]
+  },
+  {
+   "id": "dianhong",
+   "name": "Dianhong",
+   "fam": 1,
+   "aliases": [
+    "Yunnan black tea"
+   ]
+  },
+  {
+   "id": "jasmine_tea",
+   "name": "Jasmine tea",
+   "fam": 3,
+   "aliases": [
+    "jasmine green tea",
+    "mo li hua cha"
+   ]
+  },
+  {
+   "id": "gunpowder_tea",
+   "name": "Gunpowder tea",
+   "fam": 1,
+   "aliases": [
+    "gunpowder green tea",
+    "zhu cha"
+   ]
+  },
+  {
+   "id": "longjing",
+   "name": "Longjing",
+   "fam": 1,
+   "aliases": [
+    "Dragon Well",
+    "Longjing tea",
+    "Lung Ching"
+   ]
+  },
+  {
+   "id": "tieguanyin",
+   "name": "Tieguanyin",
+   "fam": 1,
+   "aliases": [
+    "Iron Goddess",
+    "Iron Goddess of Mercy",
+    "Ti Kuan Yin"
+   ]
+  },
+  {
+   "id": "da_hong_pao",
+   "name": "Da Hong Pao",
+   "fam": 1,
+   "aliases": [
+    "Big Red Robe"
+   ]
+  },
+  {
+   "id": "silver_needle",
+   "name": "Silver Needle",
+   "fam": 1,
+   "aliases": [
+    "Baihao Yinzhen"
+   ]
+  },
+  {
+   "id": "bai_mudan",
+   "name": "Bai Mudan",
+   "fam": 1,
+   "aliases": [
+    "White Peony tea",
+    "Pai Mu Tan"
+   ]
+  },
+  {
+   "id": "biluochun",
+   "name": "Biluochun",
+   "fam": 1,
+   "aliases": [
+    "Pi Lo Chun"
+   ]
+  },
+  {
+   "id": "milk_oolong",
+   "name": "Milk oolong",
+   "fam": 1,
+   "aliases": [
+    "Jin Xuan"
+   ]
+  },
+  {
+   "id": "matcha",
+   "name": "Matcha",
+   "fam": 4,
+   "aliases": [
+    "matcha tea",
+    "maccha",
+    "macha"
+   ]
+  },
+  {
+   "id": "sencha",
+   "name": "Sencha",
+   "fam": 2
+  },
+  {
+   "id": "gyokuro",
+   "name": "Gyokuro",
+   "fam": 1
+  },
+  {
+   "id": "genmaicha",
+   "name": "Genmaicha",
+   "fam": 2,
+   "aliases": [
+    "brown rice tea",
+    "popcorn tea"
+   ]
+  },
+  {
+   "id": "hojicha",
+   "name": "Hojicha",
+   "fam": 2,
+   "aliases": [
+    "houjicha",
+    "roasted green tea"
+   ]
+  },
+  {
+   "id": "bancha",
+   "name": "Bancha",
+   "fam": 1
+  },
+  {
+   "id": "kukicha",
+   "name": "Kukicha",
+   "fam": 1,
+   "aliases": [
+    "twig tea",
+    "bocha"
+   ]
+  },
+  {
+   "id": "kombu_tea",
+   "name": "Kombu tea",
+   "fam": 1,
+   "aliases": [
+    "kobucha",
+    "kelp tea"
+   ]
+  },
+  {
+   "id": "sakura_tea",
+   "name": "Sakura tea",
+   "fam": 1,
+   "aliases": [
+    "sakurayu",
+    "cherry blossom tea"
+   ]
+  },
+  {
+   "id": "masala_chai",
+   "name": "Masala chai",
+   "fam": 4,
+   "aliases": [
+    "chai",
+    "chai tea",
+    "masala tea",
+    "spiced tea",
+    "chaha",
+    "elaichi chai",
+    "adrak chai",
+    "cutting chai"
+   ]
+  },
+  {
+   "id": "chai_latte",
+   "name": "Chai latte",
+   "fam": 3,
+   "aliases": [
+    "chai tea latte"
+   ]
+  },
+  {
+   "id": "irani_chai",
+   "name": "Irani chai",
+   "fam": 1,
+   "aliases": [
+    "Hyderabadi Irani chai"
+   ]
+  },
+  {
+   "id": "noon_chai",
+   "name": "Noon chai",
+   "fam": 1,
+   "aliases": [
+    "pink tea",
+    "Kashmiri chai",
+    "sheer chai",
+    "gulabi chai",
+    "Kashmiri pink tea"
+   ]
+  },
+  {
+   "id": "kahwa",
+   "name": "Kahwa",
+   "fam": 1,
+   "aliases": [
+    "kehwa",
+    "Kashmiri kahwa"
+   ]
+  },
+  {
+   "id": "sulaimani",
+   "name": "Sulaimani",
+   "fam": 1,
+   "aliases": [
+    "sulaimani chai",
+    "suleimani"
+   ]
+  },
+  {
+   "id": "karak_chai",
+   "name": "Karak chai",
+   "fam": 1,
+   "aliases": [
+    "karak",
+    "karak tea"
+   ]
+  },
+  {
+   "id": "doodh_patti",
+   "name": "Doodh patti",
+   "fam": 1,
+   "aliases": [
+    "doodh pati chai",
+    "doodh patti chai"
+   ]
+  },
+  {
+   "id": "teh_tarik",
+   "name": "Teh tarik",
+   "fam": 2,
+   "aliases": [
+    "pulled tea",
+    "teh tarik tea"
+   ]
+  },
+  {
+   "id": "hong_kong_milk_tea",
+   "name": "Hong Kong milk tea",
+   "fam": 2,
+   "aliases": [
+    "HK milk tea",
+    "pantyhose tea",
+    "silk stocking milk tea",
+    "lai cha"
+   ]
+  },
+  {
+   "id": "royal_milk_tea",
+   "name": "Royal milk tea",
+   "fam": 1
+  },
+  {
+   "id": "london_fog",
+   "name": "London fog",
+   "fam": 2,
+   "aliases": [
+    "Earl Grey latte",
+    "tea latte London fog"
+   ]
+  },
+  {
+   "id": "butter_tea",
+   "name": "Butter tea",
+   "fam": 2,
+   "aliases": [
+    "po cha",
+    "Tibetan tea",
+    "yak butter tea",
+    "gur gur cha",
+    "cha suma",
+    "Tibetan butter tea"
+   ]
+  },
+  {
+   "id": "suutei_tsai",
+   "name": "Suutei tsai",
+   "fam": 1,
+   "aliases": [
+    "Mongolian milk tea",
+    "suutei tsai tea"
+   ]
+  },
+  {
+   "id": "kalmyk_tea",
+   "name": "Kalmyk tea",
+   "fam": 1,
+   "aliases": [
+    "jomba"
+   ]
+  },
+  {
+   "id": "moroccan_mint_tea",
+   "name": "Moroccan mint tea",
+   "fam": 2,
+   "aliases": [
+    "Maghrebi mint tea",
+    "atay",
+    "Touareg tea",
+    "Tuareg tea",
+    "thé à la menthe",
+    "Moroccan tea"
+   ]
+  },
+  {
+   "id": "mint_tea",
+   "name": "Mint tea",
+   "fam": 3,
+   "aliases": [
+    "peppermint tea",
+    "spearmint tea",
+    "mint infusion",
+    "té de menta",
+    "Pfefferminztee",
+    "nana tea"
+   ]
+  },
+  {
+   "id": "chamomile_tea",
+   "name": "Chamomile tea",
+   "fam": 4,
+   "aliases": [
+    "chamomile",
+    "camomile",
+    "camomile tea",
+    "té de manzanilla",
+    "Kamillentee",
+    "tisane de camomille"
+   ]
+  },
+  {
+   "id": "herbal_tea",
+   "name": "Herbal tea",
+   "fam": 3,
+   "aliases": [
+    "tisane",
+    "infusion",
+    "herbal infusion",
+    "Kräutertee",
+    "té de hierbas"
+   ]
+  },
+  {
+   "id": "fruit_tea",
+   "name": "Fruit tea",
+   "fam": 2,
+   "aliases": [
+    "fruit infusion",
+    "Früchtetee"
+   ]
+  },
+  {
+   "id": "rooibos",
+   "name": "Rooibos",
+   "fam": 3,
+   "aliases": [
+    "rooibos tea",
+    "red bush tea",
+    "redbush",
+    "rooibosch"
+   ]
+  },
+  {
+   "id": "honeybush_tea",
+   "name": "Honeybush tea",
+   "fam": 1,
+   "aliases": [
+    "honeybush"
+   ]
+  },
+  {
+   "id": "hibiscus_tea",
+   "name": "Hibiscus tea",
+   "fam": 2,
+   "aliases": [
+    "karkadé",
+    "roselle tea",
+    "flor de jamaica tea"
+   ]
+  },
+  {
+   "id": "ginger_tea",
+   "name": "Ginger tea",
+   "fam": 3,
+   "aliases": [
+    "ginger infusion",
+    "salabat",
+    "saenggang-cha",
+    "teh halia",
+    "adrak tea",
+    "shogayu",
+    "ginger lemon tea"
+   ]
+  },
+  {
+   "id": "turkish_tea",
+   "name": "Turkish tea",
+   "fam": 2,
+   "aliases": [
+    "çay",
+    "Turkish çay",
+    "rize tea"
+   ]
+  },
+  {
+   "id": "apple_tea",
+   "name": "Apple tea",
+   "fam": 1,
+   "aliases": [
+    "elma çayı",
+    "elma cayi",
+    "Turkish apple tea"
+   ]
+  },
+  {
+   "id": "lemon_balm_tea",
+   "name": "Lemon balm tea",
+   "fam": 1,
+   "aliases": [
+    "melissa tea",
+    "Melissentee"
+   ]
+  },
+  {
+   "id": "echinacea_tea",
+   "name": "Echinacea tea",
+   "fam": 1
+  },
+  {
+   "id": "lavender_tea",
+   "name": "Lavender tea",
+   "fam": 1
+  },
+  {
+   "id": "lemon_tea",
+   "name": "Lemon tea",
+   "fam": 2,
+   "aliases": [
+    "tea with lemon",
+    "lemon and honey tea"
+   ]
+  },
+  {
+   "id": "lemongrass_tea",
+   "name": "Lemongrass tea",
+   "fam": 1,
+   "aliases": [
+    "fever grass tea"
+   ]
+  },
+  {
+   "id": "nettle_tea",
+   "name": "Nettle tea",
+   "fam": 1,
+   "aliases": [
+    "stinging nettle tea"
+   ]
+  },
+  {
+   "id": "fennel_tea",
+   "name": "Fennel tea",
+   "fam": 1
+  },
+  {
+   "id": "sage_tea",
+   "name": "Sage tea",
+   "fam": 1
+  },
+  {
+   "id": "rosehip_tea",
+   "name": "Rosehip tea",
+   "fam": 1,
+   "aliases": [
+    "hagebuttentee"
+   ]
+  },
+  {
+   "id": "linden_tea",
+   "name": "Linden tea",
+   "fam": 1,
+   "aliases": [
+    "tilleul",
+    "lime blossom tea",
+    "tila",
+    "Lindenblütentee"
+   ]
+  },
+  {
+   "id": "lemon_verbena_tea",
+   "name": "Lemon verbena tea",
+   "fam": 1,
+   "aliases": [
+    "verveine",
+    "verbena tea",
+    "cedrón"
+   ]
+  },
+  {
+   "id": "tulsi_tea",
+   "name": "Tulsi tea",
+   "fam": 1,
+   "aliases": [
+    "holy basil tea"
+   ]
+  },
+  {
+   "id": "rose_tea",
+   "name": "Rose tea",
+   "fam": 1,
+   "aliases": [
+    "rosebud tea"
+   ]
+  },
+  {
+   "id": "turmeric_tea",
+   "name": "Turmeric tea",
+   "fam": 1
+  },
+  {
+   "id": "mountain_tea",
+   "name": "Mountain tea",
+   "fam": 1,
+   "aliases": [
+    "Greek mountain tea",
+    "sideritis",
+    "tsai tou vounou"
+   ]
+  },
+  {
+   "id": "chrysanthemum_tea",
+   "name": "Chrysanthemum tea",
+   "fam": 2,
+   "aliases": [
+    "ju hua cha",
+    "gukhwa-cha"
+   ]
+  },
+  {
+   "id": "blooming_tea",
+   "name": "Blooming tea",
+   "fam": 1,
+   "aliases": [
+    "flowering tea",
+    "flower tea balls"
+   ]
+  },
+  {
+   "id": "barley_tea",
+   "name": "Barley tea",
+   "fam": 2,
+   "aliases": [
+    "boricha",
+    "mugicha",
+    "mai cha",
+    "damai cha"
+   ]
+  },
+  {
+   "id": "corn_tea",
+   "name": "Corn tea",
+   "fam": 1,
+   "aliases": [
+    "oksusu-cha"
+   ]
+  },
+  {
+   "id": "buckwheat_tea",
+   "name": "Buckwheat tea",
+   "fam": 1,
+   "aliases": [
+    "sobacha",
+    "soba tea",
+    "kuqiao cha"
+   ]
+  },
+  {
+   "id": "sungnyung",
+   "name": "Sungnyung",
+   "fam": 1,
+   "aliases": [
+    "scorched rice tea",
+    "nurungji tea"
+   ]
+  },
+  {
+   "id": "yuja_tea",
+   "name": "Yuja tea",
+   "fam": 2,
+   "aliases": [
+    "yuja-cha",
+    "citron tea",
+    "yuzu tea",
+    "honey citron tea"
+   ]
+  },
+  {
+   "id": "ginseng_tea",
+   "name": "Ginseng tea",
+   "fam": 2,
+   "aliases": [
+    "insam-cha"
+   ]
+  },
+  {
+   "id": "jujube_tea",
+   "name": "Jujube tea",
+   "fam": 1,
+   "aliases": [
+    "daechu-cha",
+    "red date tea"
+   ]
+  },
+  {
+   "id": "ssanghwa_tea",
+   "name": "Ssanghwa tea",
+   "fam": 1,
+   "aliases": [
+    "ssanghwa-tang"
+   ]
+  },
+  {
+   "id": "yerba_mate",
+   "name": "Yerba mate",
+   "fam": 3,
+   "aliases": [
+    "mate",
+    "chimarrão",
+    "mate cocido",
+    "erva-mate"
+   ]
+  },
+  {
+   "id": "guayusa",
+   "name": "Guayusa",
+   "fam": 1,
+   "aliases": [
+    "guayusa tea"
+   ]
+  },
+  {
+   "id": "coca_tea",
+   "name": "Coca tea",
+   "fam": 1,
+   "aliases": [
+    "mate de coca",
+    "coca leaf tea"
+   ]
+  },
+  {
+   "id": "muna_tea",
+   "name": "Muña tea",
+   "fam": 1,
+   "aliases": [
+    "mate de muña"
+   ]
+  },
+  {
+   "id": "labrador_tea",
+   "name": "Labrador tea",
+   "fam": 1
+  },
+  {
+   "id": "bush_tea",
+   "name": "Bush tea",
+   "fam": 1
+  },
+  {
+   "id": "cocoa_tea",
+   "name": "Cocoa tea",
+   "fam": 1,
+   "aliases": [
+    "St Lucian cocoa tea",
+    "cacao tea"
+   ]
+  },
+  {
+   "id": "hot_chocolate",
+   "name": "Hot chocolate",
+   "fam": 5,
+   "aliases": [
+    "hot cocoa",
+    "cocoa",
+    "drinking chocolate",
+    "chocolate caliente",
+    "chocolat chaud",
+    "heiße Schokolade",
+    "heisse Schokolade",
+    "cioccolata calda",
+    "chocolate quente",
+    "hot choc",
+    "Swiss Miss"
+   ]
+  },
+  {
+   "id": "champurrado",
+   "name": "Champurrado",
+   "fam": 2,
+   "aliases": [
+    "chocolate atole"
+   ]
+  },
+  {
+   "id": "atole",
+   "name": "Atole",
+   "fam": 2,
+   "aliases": [
+    "atol",
+    "atole de elote"
+   ]
+  },
+  {
+   "id": "tsokolate",
+   "name": "Tsokolate",
+   "fam": 1,
+   "aliases": [
+    "sikwate",
+    "tablea chocolate"
+   ]
+  },
+  {
+   "id": "submarino",
+   "name": "Submarino",
+   "fam": 1
+  },
+  {
+   "id": "chocolate_santafereno",
+   "name": "Chocolate santafereño",
+   "fam": 1
+  },
+  {
+   "id": "milo",
+   "name": "Milo",
+   "fam": 2,
+   "aliases": [
+    "hot Milo",
+    "Milo panas"
+   ]
+  },
+  {
+   "id": "ovaltine",
+   "name": "Ovaltine",
+   "fam": 2,
+   "aliases": [
+    "Ovomaltine"
+   ]
+  },
+  {
+   "id": "horlicks",
+   "name": "Horlicks",
+   "fam": 2
+  },
+  {
+   "id": "bournvita",
+   "name": "Bournvita",
+   "fam": 1,
+   "aliases": [
+    "Cadbury Bournvita"
+   ]
+  },
+  {
+   "id": "hot_milk",
+   "name": "Hot milk",
+   "fam": 3,
+   "aliases": [
+    "warm milk",
+    "steamed milk",
+    "leche caliente",
+    "lait chaud"
+   ]
+  },
+  {
+   "id": "steamer",
+   "name": "Steamer",
+   "fam": 1,
+   "aliases": [
+    "steamed milk with syrup",
+    "vanilla steamer"
+   ]
+  },
+  {
+   "id": "babyccino",
+   "name": "Babyccino",
+   "fam": 1,
+   "aliases": [
+    "babycino"
+   ]
+  },
+  {
+   "id": "golden_milk",
+   "name": "Golden milk",
+   "fam": 2,
+   "aliases": [
+    "turmeric milk",
+    "haldi doodh",
+    "turmeric latte",
+    "golden latte",
+    "haldi wala doodh"
+   ]
+  },
+  {
+   "id": "sahlab",
+   "name": "Sahlab",
+   "fam": 2,
+   "aliases": [
+    "salep",
+    "sahlep",
+    "saloop"
+   ]
+  },
+  {
+   "id": "masala_milk",
+   "name": "Masala milk",
+   "fam": 1,
+   "aliases": [
+    "masala doodh"
+   ]
+  },
+  {
+   "id": "kesar_doodh",
+   "name": "Kesar doodh",
+   "fam": 1,
+   "aliases": [
+    "saffron milk",
+    "kesar milk"
+   ]
+  },
+  {
+   "id": "bajigur",
+   "name": "Bajigur",
+   "fam": 1
+  },
+  {
+   "id": "bandrek",
+   "name": "Bandrek",
+   "fam": 1
+  },
+  {
+   "id": "wedang_jahe",
+   "name": "Wedang jahe",
+   "fam": 1
+  },
+  {
+   "id": "wedang_ronde",
+   "name": "Wedang ronde",
+   "fam": 1
+  },
+  {
+   "id": "sekoteng",
+   "name": "Sekoteng",
+   "fam": 1
+  },
+  {
+   "id": "teh_talua",
+   "name": "Teh talua",
+   "fam": 1,
+   "aliases": [
+    "egg tea"
+   ]
+  },
+  {
+   "id": "amazake",
+   "name": "Amazake",
+   "fam": 1
+  },
+  {
+   "id": "mulled_wine",
+   "name": "Mulled wine",
+   "fam": 4,
+   "aliases": [
+    "Glühwein",
+    "Gluehwein",
+    "vin chaud",
+    "vin brulé",
+    "vino caliente",
+    "vinho quente",
+    "Grzaniec",
+    "svařák",
+    "forralt bor",
+    "kuhano vino",
+    "greyano vino",
+    "vin fiert",
+    "hõõgvein",
+    "bisschopswijn",
+    "navegado",
+    "vino navegado",
+    "spiced wine",
+    "hot wine",
+    "vin chaud aux épices"
+   ]
+  },
+  {
+   "id": "glogg",
+   "name": "Glögg",
+   "fam": 2,
+   "aliases": [
+    "gløgg",
+    "glöggi"
+   ]
+  },
+  {
+   "id": "mulled_cider",
+   "name": "Mulled cider",
+   "fam": 3,
+   "aliases": [
+    "hot cider",
+    "hot apple cider",
+    "spiced cider",
+    "warm cider",
+    "hot spiced cider"
+   ]
+  },
+  {
+   "id": "wassail",
+   "name": "Wassail",
+   "fam": 2
+  },
+  {
+   "id": "hot_toddy",
+   "name": "Hot toddy",
+   "fam": 3,
+   "aliases": [
+    "hot whiskey",
+    "hot whisky"
+   ]
+  },
+  {
+   "id": "hot_buttered_rum",
+   "name": "Hot buttered rum",
+   "fam": 2,
+   "aliases": [
+    "buttered rum"
+   ]
+  },
+  {
+   "id": "tom_and_jerry",
+   "name": "Tom and Jerry",
+   "fam": 1
+  },
+  {
+   "id": "grog",
+   "name": "Grog",
+   "fam": 2
+  },
+  {
+   "id": "feuerzangenbowle",
+   "name": "Feuerzangenbowle",
+   "fam": 1,
+   "aliases": [
+    "fire tongs punch"
+   ]
+  },
+  {
+   "id": "jagertee",
+   "name": "Jagertee",
+   "fam": 1,
+   "aliases": [
+    "Jagatee",
+    "hunter's tea"
+   ]
+  },
+  {
+   "id": "bombardino",
+   "name": "Bombardino",
+   "fam": 1
+  },
+  {
+   "id": "lumumba",
+   "name": "Lumumba",
+   "fam": 1
+  },
+  {
+   "id": "hot_sake",
+   "name": "Hot sake",
+   "fam": 2,
+   "aliases": [
+    "atsukan",
+    "kanzake",
+    "warm sake",
+    "nurukan"
+   ]
+  },
+  {
+   "id": "tamagozake",
+   "name": "Tamagozake",
+   "fam": 1,
+   "aliases": [
+    "egg sake"
+   ]
+  },
+  {
+   "id": "canelazo",
+   "name": "Canelazo",
+   "fam": 1
+  },
+  {
+   "id": "hervido",
+   "name": "Hervido",
+   "fam": 1,
+   "aliases": [
+    "hervido de maracuyá"
+   ]
+  },
+  {
+   "id": "quentao",
+   "name": "Quentão",
+   "fam": 1
+  },
+  {
+   "id": "ponche_navideno",
+   "name": "Ponche navideño",
+   "fam": 1,
+   "aliases": [
+    "Mexican Christmas punch",
+    "ponche mexicano",
+    "ponche de frutas"
+   ]
+  },
+  {
+   "id": "colada_morada",
+   "name": "Colada morada",
+   "fam": 1
+  },
+  {
+   "id": "api",
+   "name": "Api",
+   "fam": 1,
+   "aliases": [
+    "api morado",
+    "api blanco"
+   ]
+  },
+  {
+   "id": "sbiten",
+   "name": "Sbiten",
+   "fam": 1,
+   "aliases": [
+    "sbitn"
+   ]
+  },
+  {
+   "id": "gluhbier",
+   "name": "Glühbier",
+   "fam": 1,
+   "aliases": [
+    "mulled beer",
+    "hot beer"
+   ]
+  },
+  {
+   "id": "negus",
+   "name": "Negus",
+   "fam": 1
+  },
+  {
+   "id": "smoking_bishop",
+   "name": "Smoking Bishop",
+   "fam": 1
+  },
+  {
+   "id": "purl",
+   "name": "Purl",
+   "fam": 1
+  },
+  {
+   "id": "caudle",
+   "name": "Caudle",
+   "fam": 1
+  },
+  {
+   "id": "eierpunsch",
+   "name": "Eierpunsch",
+   "fam": 1,
+   "aliases": [
+    "egg punch"
+   ]
+  },
+  {
+   "id": "blue_blazer",
+   "name": "Blue Blazer",
+   "fam": 1
+  },
+  {
+   "id": "hot_gin",
+   "name": "Hot gin",
+   "fam": 1,
+   "aliases": [
+    "hot gin punch"
+   ]
+  },
+  {
+   "id": "hot_water_with_lemon",
+   "name": "Hot water with lemon",
+   "fam": 2,
+   "aliases": [
+    "hot lemon water",
+    "hot lemon",
+    "honey lemon",
+    "honey and lemon",
+    "hot honey lemon"
+   ]
+  },
+  {
+   "id": "hot_water",
+   "name": "Hot water",
+   "fam": 1,
+   "aliases": [
+    "boiled water",
+    "kaishui",
+    "warm water",
+    "sayu"
+   ]
+  },
+  {
+   "id": "bovril",
+   "name": "Bovril",
+   "fam": 1
+  },
+  {
+   "id": "beef_tea",
+   "name": "Beef tea",
+   "fam": 1
+  },
+  {
+   "id": "hot_vimto",
+   "name": "Hot Vimto",
+   "fam": 1
+  },
+  {
+   "id": "hot_ribena",
+   "name": "Hot Ribena",
+   "fam": 1
+  },
+  {
+   "id": "lemsip",
+   "name": "Lemsip",
+   "fam": 1
+  },
+  {
+   "id": "samovar_tea",
+   "name": "Samovar tea",
+   "fam": 1,
+   "aliases": [
+    "Russian tea",
+    "zavarka"
+   ]
+  },
+  {
+   "id": "hot_dr_pepper",
+   "name": "Hot Dr Pepper",
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Iced coffee",
+   "note": "served cold"
+  },
+  {
+   "name": "Iced tea",
+   "note": "served cold"
+  },
+  {
+   "name": "Iced latte",
+   "note": "served cold"
+  },
+  {
+   "name": "Iced americano",
+   "note": "served cold"
+  },
+  {
+   "name": "Cold brew",
+   "note": "served cold"
+  },
+  {
+   "name": "Nitro cold brew",
+   "note": "served cold"
+  },
+  {
+   "name": "Frappuccino",
+   "note": "blended iced drink"
+  },
+  {
+   "name": "Frappé",
+   "note": "served cold"
+  },
+  {
+   "name": "Freddo espresso",
+   "note": "served cold"
+  },
+  {
+   "name": "Mazagran",
+   "note": "iced coffee drink"
+  },
+  {
+   "name": "Affogato",
+   "note": "dessert of espresso over ice cream"
+  },
+  {
+   "name": "Espresso martini",
+   "note": "chilled cocktail"
+  },
+  {
+   "name": "Espresso tonic",
+   "note": "served cold"
+  },
+  {
+   "name": "Dalgona",
+   "note": "usually served over iced milk"
+  },
+  {
+   "name": "Vietnamese iced coffee",
+   "note": "served cold"
+  },
+  {
+   "name": "Ca phe sua da",
+   "note": "iced Vietnamese coffee"
+  },
+  {
+   "name": "Thai iced tea",
+   "note": "served cold"
+  },
+  {
+   "name": "Thai tea",
+   "note": "usually served iced"
+  },
+  {
+   "name": "Bubble tea",
+   "note": "usually served cold"
+  },
+  {
+   "name": "Boba",
+   "note": "usually served cold"
+  },
+  {
+   "name": "Sweet tea",
+   "note": "Southern iced tea, served cold"
+  },
+  {
+   "name": "Arnold Palmer",
+   "note": "iced tea and lemonade"
+  },
+  {
+   "name": "Kombucha",
+   "note": "fermented tea served cold"
+  },
+  {
+   "name": "Tereré",
+   "note": "cold-brewed yerba mate"
+  },
+  {
+   "name": "Horchata",
+   "note": "served cold"
+  },
+  {
+   "name": "Agua de jamaica",
+   "note": "cold hibiscus drink"
+  },
+  {
+   "name": "Bissap",
+   "note": "usually served cold"
+  },
+  {
+   "name": "Sorrel",
+   "note": "Caribbean drink served cold"
+  },
+  {
+   "name": "Mauby",
+   "note": "served cold"
+  },
+  {
+   "name": "Ginger beer",
+   "note": "served cold"
+  },
+  {
+   "name": "Ginger ale",
+   "note": "served cold"
+  },
+  {
+   "name": "Root beer",
+   "note": "served cold"
+  },
+  {
+   "name": "Lemonade",
+   "note": "served cold"
+  },
+  {
+   "name": "Iced chocolate",
+   "note": "served cold"
+  },
+  {
+   "name": "Chocolate milk",
+   "note": "usually cold"
+  },
+  {
+   "name": "Milkshake",
+   "note": "served cold"
+  },
+  {
+   "name": "Smoothie",
+   "note": "served cold"
+  },
+  {
+   "name": "Lassi",
+   "note": "served cold"
+  },
+  {
+   "name": "Ayran",
+   "note": "served cold"
+  },
+  {
+   "name": "Kefir",
+   "note": "served cold"
+  },
+  {
+   "name": "Boza",
+   "note": "fermented drink served cool"
+  },
+  {
+   "name": "Kvass",
+   "note": "served cold"
+  },
+  {
+   "name": "Chicha morada",
+   "note": "served cold"
+  },
+  {
+   "name": "Chicha",
+   "note": "served cold or at room temperature"
+  },
+  {
+   "name": "Tejate",
+   "note": "served cold"
+  },
+  {
+   "name": "Pozol",
+   "note": "served cold"
+  },
+  {
+   "name": "Tejuino",
+   "note": "served cold"
+  },
+  {
+   "name": "Sikhye",
+   "note": "served cold"
+  },
+  {
+   "name": "Sujeonggwa",
+   "note": "served cold"
+  },
+  {
+   "name": "Omija tea",
+   "note": "usually served cold"
+  },
+  {
+   "name": "Eggnog",
+   "note": "usually served chilled"
+  },
+  {
+   "name": "Coquito",
+   "note": "served cold"
+  },
+  {
+   "name": "Rompope",
+   "note": "served cold"
+  },
+  {
+   "name": "Sangria",
+   "note": "served cold"
+  },
+  {
+   "name": "Mojito",
+   "note": "served cold"
+  },
+  {
+   "name": "Pina colada",
+   "note": "served cold"
+  },
+  {
+   "name": "Margarita",
+   "note": "served cold"
+  },
+  {
+   "name": "Beer",
+   "note": "served cold"
+  },
+  {
+   "name": "Café liégeois",
+   "note": "iced coffee dessert"
+  },
+  {
+   "name": "Kava",
+   "note": "served at room temperature"
+  },
+  {
+   "name": "Wine",
+   "note": "not usually served hot; mulled wine counts"
+  },
+  {
+   "name": "Sake",
+   "note": "served warm or cold; hot sake counts"
+  },
+  {
+   "name": "Whiskey",
+   "note": "not served hot; hot toddy counts"
+  },
+  {
+   "name": "Rum",
+   "note": "not served hot"
+  },
+  {
+   "name": "Vodka",
+   "note": "not served hot"
+  },
+  {
+   "name": "Soda",
+   "note": "served cold"
+  },
+  {
+   "name": "Cola",
+   "note": "served cold"
+  },
+  {
+   "name": "Coke",
+   "note": "served cold"
+  },
+  {
+   "name": "Pepsi",
+   "note": "served cold"
+  },
+  {
+   "name": "Sprite",
+   "note": "served cold"
+  },
+  {
+   "name": "Red Bull",
+   "note": "served cold"
+  },
+  {
+   "name": "Energy drink",
+   "note": "served cold"
+  },
+  {
+   "name": "Water",
+   "note": "not usually served hot; hot water counts"
+  },
+  {
+   "name": "Orange juice",
+   "note": "served cold"
+  },
+  {
+   "name": "Apple juice",
+   "note": "served cold"
+  },
+  {
+   "name": "Milk",
+   "note": "usually cold; hot milk counts"
+  },
+  {
+   "name": "Soy milk",
+   "note": "usually cold"
+  },
+  {
+   "name": "Almond milk",
+   "note": "usually cold"
+  },
+  {
+   "name": "Oat milk",
+   "note": "usually cold"
+  },
+  {
+   "name": "Hot sauce",
+   "note": "a condiment"
+  },
+  {
+   "name": "Hot dog",
+   "note": "food"
+  },
+  {
+   "name": "Hot pot",
+   "note": "a dish"
+  },
+  {
+   "name": "Soup",
+   "note": "a dish, not a drink"
+  },
+  {
+   "name": "Miso soup",
+   "note": "soup"
+  },
+  {
+   "name": "Ramen",
+   "note": "a dish"
+  },
+  {
+   "name": "Pho",
+   "note": "soup"
+  },
+  {
+   "name": "Chowder",
+   "note": "soup"
+  },
+  {
+   "name": "Stew",
+   "note": "a dish"
+  },
+  {
+   "name": "Gravy",
+   "note": "a sauce"
+  },
+  {
+   "name": "Oatmeal",
+   "note": "food"
+  },
+  {
+   "name": "Porridge",
+   "note": "food"
+  },
+  {
+   "name": "Champorado",
+   "note": "chocolate rice porridge; the drink is champurrado"
+  },
+  {
+   "name": "Congee",
+   "note": "food"
+  },
+  {
+   "name": "Hot cross bun",
+   "note": "food"
+  },
+  {
+   "name": "Hot pocket",
+   "note": "food"
+  },
+  {
+   "name": "Hot wings",
+   "note": "food"
+  },
+  {
+   "name": "Hot tub",
+   "note": "not a drink"
+  },
+  {
+   "name": "Starbucks",
+   "note": "coffee chain"
+  },
+  {
+   "name": "Costa",
+   "note": "coffee chain"
+  },
+  {
+   "name": "Tim Hortons",
+   "note": "coffee chain"
+  },
+  {
+   "name": "Dunkin",
+   "note": "coffee chain"
+  },
+  {
+   "name": "Nescafé",
+   "note": "coffee brand"
+  },
+  {
+   "name": "Nespresso",
+   "note": "coffee machine brand"
+  },
+  {
+   "name": "Folgers",
+   "note": "coffee brand"
+  },
+  {
+   "name": "Maxwell House",
+   "note": "coffee brand"
+  },
+  {
+   "name": "Lipton",
+   "note": "tea brand"
+  },
+  {
+   "name": "Twinings",
+   "note": "tea brand"
+  },
+  {
+   "name": "PG Tips",
+   "note": "tea brand"
+  },
+  {
+   "name": "Tetley",
+   "note": "tea brand"
+  },
+  {
+   "name": "Yorkshire Tea",
+   "note": "tea brand"
+  },
+  {
+   "name": "Coffee bean",
+   "note": "not a drink"
+  },
+  {
+   "name": "Tea bag",
+   "note": "not a drink"
+  },
+  {
+   "name": "Teapot",
+   "note": "a vessel"
+  },
+  {
+   "name": "Kettle",
+   "note": "an appliance"
+  },
+  {
+   "name": "Mug",
+   "note": "a vessel"
+  },
+  {
+   "name": "Cream tea",
+   "note": "a meal of tea with scones"
+  },
+  {
+   "name": "High tea",
+   "note": "a meal"
+  },
+  {
+   "name": "Afternoon tea",
+   "note": "a meal"
+  },
+  {
+   "name": "Tea party",
+   "note": "an event"
+  },
+  {
+   "name": "Coffee cake",
+   "note": "food"
+  },
+  {
+   "name": "Tiramisu",
+   "note": "dessert"
+  },
+  {
+   "name": "Cocoa butter",
+   "note": "not a drink"
+  },
+  {
+   "name": "Cacao",
+   "note": "a plant and bean"
+  },
+  {
+   "name": "Nutella",
+   "note": "a spread"
+  },
+  {
+   "name": "Toddy",
+   "note": "palm toddy is a cold fermented sap; hot toddy counts"
+  },
+  {
+   "name": "Palm wine",
+   "note": "served cool"
+  },
+  {
+   "name": "Mead",
+   "note": "not usually served hot"
+  },
+  {
+   "name": "Cider",
+   "note": "usually served cold; mulled cider counts"
+  },
+  {
+   "name": "Apple cider vinegar",
+   "note": "not a drink"
+  },
+  {
+   "name": "Punch",
+   "note": "usually cold; name a hot punch"
+  },
+  {
+   "name": "Sake bomb",
+   "note": "beer and sake shot"
+  },
+  {
+   "name": "Slushie",
+   "note": "frozen drink"
+  },
+  {
+   "name": "Frozen hot chocolate",
+   "note": "served frozen"
+  },
+  {
+   "name": "Milo dinosaur",
+   "note": "iced Milo drink"
+  },
+  {
+   "name": "Teh ais",
+   "note": "iced tea"
+  },
+  {
+   "name": "Kopi ais",
+   "note": "iced coffee"
+  },
+  {
+   "name": "Cha yen",
+   "note": "Thai iced tea"
+  },
+  {
+   "name": "Café frappé",
+   "note": "served cold"
+  },
+  {
+   "name": "Granita",
+   "note": "frozen dessert"
+  },
+  {
+   "name": "Ice cream",
+   "note": "dessert"
+  },
+  {
+   "name": "Cappuccino freddo",
+   "note": "served cold"
+  },
+  {
+   "name": "Shakerato",
+   "note": "shaken iced espresso"
+  },
+  {
+   "name": "Matcha frappe",
+   "note": "served cold"
+  },
+  {
+   "name": "Coffee milk",
+   "note": "Rhode Island cold drink"
+  },
+  {
+   "name": "Egg cream",
+   "note": "cold soda fountain drink"
+  },
+  {
+   "name": "Yakult",
+   "note": "served cold"
+  },
+  {
+   "name": "Jello",
+   "note": "food"
+  },
+  {
+   "name": "Tang",
+   "note": "usually cold"
+  },
+  {
+   "name": "Kool-Aid",
+   "note": "served cold"
+  },
+  {
+   "name": "Gatorade",
+   "note": "served cold"
+  },
+  {
+   "name": "Powerade",
+   "note": "served cold"
+  },
+  {
+   "name": "Chocolate",
+   "note": "food unless named as hot chocolate"
+  },
+  {
+   "name": "Coffee liqueur",
+   "note": "not served hot"
+  },
+  {
+   "name": "Kahlua",
+   "note": "coffee liqueur"
+  },
+  {
+   "name": "Baileys",
+   "note": "cream liqueur, not served hot"
+  },
+  {
+   "name": "Amaretto",
+   "note": "liqueur"
+  },
+  {
+   "name": "Jägermeister",
+   "note": "liqueur, served cold"
+  },
+  {
+   "name": "Caffeine",
+   "note": "a substance"
+  },
+  {
+   "name": "Mocha Frappuccino",
+   "note": "blended iced drink"
+  },
+  {
+   "name": "Ice",
+   "note": "not a drink"
+  },
+  {
+   "name": "Iced matcha latte",
+   "note": "served cold"
+  },
+  {
+   "name": "Cold chai",
+   "note": "served cold"
+  }
+ ],
+ "unsure": [
+  "Krupnik",
+  "Krambambula",
+  "Varenukha",
+  "Agua de panela",
+  "Cola Cao",
+  "Bone broth",
+  "Broth",
+  "Bouillon",
+  "Milk tea",
+  "Dalgona coffee",
+  "Vietnamese coffee",
+  "Soy milk (doujiang)",
+  "Posset",
+  "Hot cacao"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_coffee_drinks",
+  "https://en.wikipedia.org/wiki/List_of_hot_beverages",
+  "https://en.wikipedia.org/wiki/Mulled_wine",
+  "https://en.wikipedia.org/wiki/List_of_Korean_beverages",
+  "https://en.wikipedia.org/wiki/List_of_tea_drinks"
+ ]
+}

@@ -1,0 +1,3829 @@
+{
+ "promptId": "insect",
+ "entries": [
+  {
+   "id": "ant",
+   "name": "Ant",
+   "fam": 5,
+   "aliases": [
+    "hormiga",
+    "fourmi",
+    "Ameise",
+    "formiga",
+    "chinti",
+    "cheenti",
+    "mayi",
+    "namla"
+   ]
+  },
+  {
+   "id": "bee",
+   "name": "Bee",
+   "fam": 5,
+   "aliases": [
+    "abeja",
+    "abeille",
+    "Biene",
+    "abelha"
+   ]
+  },
+  {
+   "id": "butterfly",
+   "name": "Butterfly",
+   "fam": 5,
+   "aliases": [
+    "mariposa",
+    "Schmetterling",
+    "borboleta",
+    "farfalla",
+    "titli",
+    "hudie",
+    "farasha"
+   ]
+  },
+  {
+   "id": "fly",
+   "name": "Fly",
+   "fam": 5,
+   "aliases": [
+    "mouche",
+    "Fliege",
+    "makkhi",
+    "dhubaba"
+   ]
+  },
+  {
+   "id": "mosquito",
+   "name": "Mosquito",
+   "fam": 5,
+   "aliases": [
+    "mozzie",
+    "skeeter",
+    "moustique",
+    "Mücke",
+    "Stechmücke",
+    "zanzara",
+    "machhar",
+    "wenzi",
+    "baouda",
+    "mossie",
+    "musquito",
+    "mosquitoe"
+   ]
+  },
+  {
+   "id": "beetle",
+   "name": "Beetle",
+   "fam": 4,
+   "aliases": [
+    "Käfer",
+    "escarabajo",
+    "coleoptera",
+    "besouro"
+   ]
+  },
+  {
+   "id": "grasshopper",
+   "name": "Grasshopper",
+   "fam": 4,
+   "aliases": [
+    "saltamontes",
+    "sauterelle",
+    "Grashüpfer",
+    "gafanhoto",
+    "cavalletta",
+    "tidda"
+   ]
+  },
+  {
+   "id": "cricket",
+   "name": "Cricket",
+   "fam": 4,
+   "aliases": [
+    "grillo",
+    "grillon",
+    "grilo",
+    "jhingur"
+   ]
+  },
+  {
+   "id": "cockroach",
+   "name": "Cockroach",
+   "fam": 4,
+   "aliases": [
+    "roach",
+    "cucaracha",
+    "Kakerlake",
+    "barata",
+    "scarafaggio",
+    "tilchatta",
+    "cockaroach",
+    "kakkerlak"
+   ]
+  },
+  {
+   "id": "moth",
+   "name": "Moth",
+   "fam": 4,
+   "aliases": [
+    "polilla",
+    "papillon de nuit",
+    "Motte",
+    "mariposa nocturna",
+    "falena"
+   ]
+  },
+  {
+   "id": "wasp",
+   "name": "Wasp",
+   "fam": 4,
+   "aliases": [
+    "avispa",
+    "guêpe",
+    "Wespe",
+    "marimbondo"
+   ]
+  },
+  {
+   "id": "dragonfly",
+   "name": "Dragonfly",
+   "fam": 4,
+   "aliases": [
+    "libélula",
+    "libellule",
+    "Libelle",
+    "libellula",
+    "tonbo",
+    "qingting",
+    "anisoptera",
+    "darning needle",
+    "devil's darning needle"
+   ]
+  },
+  {
+   "id": "ladybug",
+   "name": "Ladybug",
+   "fam": 4,
+   "aliases": [
+    "ladybird",
+    "lady beetle",
+    "ladybird beetle",
+    "ladybug beetle",
+    "coccinellid",
+    "mariquita",
+    "coccinelle",
+    "Marienkäfer",
+    "joaninha",
+    "coccinella",
+    "vaquita de San Antonio"
+   ]
+  },
+  {
+   "id": "termite",
+   "name": "Termite",
+   "fam": 3,
+   "aliases": [
+    "white ant",
+    "termita",
+    "cupim",
+    "deemak",
+    "dimak"
+   ]
+  },
+  {
+   "id": "flea",
+   "name": "Flea",
+   "fam": 3,
+   "aliases": [
+    "pulga",
+    "Floh",
+    "pulce"
+   ]
+  },
+  {
+   "id": "louse",
+   "name": "Louse",
+   "fam": 3,
+   "aliases": [
+    "lice",
+    "piojo",
+    "Laus",
+    "piolho",
+    "pidocchio"
+   ]
+  },
+  {
+   "id": "firefly",
+   "name": "Firefly",
+   "fam": 4,
+   "aliases": [
+    "lightning bug",
+    "luciérnaga",
+    "luciole",
+    "Glühwürmchen",
+    "vaga-lume",
+    "lucciola",
+    "jugnu",
+    "hotaru"
+   ]
+  },
+  {
+   "id": "praying_mantis",
+   "name": "Praying mantis",
+   "fam": 4,
+   "aliases": [
+    "mantis",
+    "praying mantid",
+    "mantid",
+    "mantis religiosa",
+    "Gottesanbeterin",
+    "louva-a-deus",
+    "mante religieuse",
+    "kamakiri"
+   ]
+  },
+  {
+   "id": "stick_insect",
+   "name": "Stick insect",
+   "fam": 3,
+   "aliases": [
+    "walking stick",
+    "stick bug",
+    "phasmid",
+    "phasmatodea",
+    "Stabschrecke",
+    "insecto palo"
+   ]
+  },
+  {
+   "id": "cicada",
+   "name": "Cicada",
+   "fam": 3,
+   "aliases": [
+    "cigarra",
+    "cigale",
+    "Zikade",
+    "cicala"
+   ]
+  },
+  {
+   "id": "earwig",
+   "name": "Earwig",
+   "fam": 3,
+   "aliases": [
+    "pincher bug",
+    "tijereta",
+    "perce-oreille",
+    "Ohrwurm",
+    "dermaptera"
+   ]
+  },
+  {
+   "id": "silverfish",
+   "name": "Silverfish",
+   "fam": 3,
+   "aliases": [
+    "lepisma",
+    "fishmoth"
+   ]
+  },
+  {
+   "id": "aphid",
+   "name": "Aphid",
+   "fam": 3,
+   "aliases": [
+    "greenfly",
+    "plant louse",
+    "pulgón",
+    "puceron",
+    "Blattlaus",
+    "afídio"
+   ]
+  },
+  {
+   "id": "bed_bug",
+   "name": "Bed bug",
+   "fam": 3,
+   "aliases": [
+    "chinche",
+    "punaise de lit",
+    "Bettwanze",
+    "percevejo",
+    "khatmal"
+   ]
+  },
+  {
+   "id": "hornet",
+   "name": "Hornet",
+   "fam": 3,
+   "aliases": [
+    "avispón",
+    "frelon",
+    "Hornisse",
+    "vespa crabro",
+    "calabrone"
+   ]
+  },
+  {
+   "id": "bumblebee",
+   "name": "Bumblebee",
+   "fam": 3,
+   "aliases": [
+    "humblebee",
+    "abejorro",
+    "bourdon",
+    "Hummel",
+    "bombus",
+    "mamangava"
+   ]
+  },
+  {
+   "id": "honeybee",
+   "name": "Honeybee",
+   "fam": 3,
+   "aliases": [
+    "western honey bee",
+    "apis mellifera",
+    "European honeybee",
+    "madhumakhi"
+   ]
+  },
+  {
+   "id": "housefly",
+   "name": "Housefly",
+   "fam": 3,
+   "aliases": [
+    "musca domestica",
+    "mosca doméstica",
+    "common housefly"
+   ]
+  },
+  {
+   "id": "fruit_fly",
+   "name": "Fruit fly",
+   "fam": 3,
+   "aliases": [
+    "drosophila",
+    "vinegar fly",
+    "Drosophila melanogaster",
+    "mosca de la fruta",
+    "Fruchtfliege"
+   ]
+  },
+  {
+   "id": "gnat",
+   "name": "Gnat",
+   "fam": 3,
+   "aliases": [
+    "jején"
+   ]
+  },
+  {
+   "id": "midge",
+   "name": "Midge",
+   "fam": 2,
+   "aliases": [
+    "no-see-um",
+    "biting midge",
+    "punkie"
+   ]
+  },
+  {
+   "id": "locust",
+   "name": "Locust",
+   "fam": 3,
+   "aliases": [
+    "plague locust",
+    "criquet",
+    "Wanderheuschrecke",
+    "gafanhoto migratório",
+    "tiddi"
+   ]
+  },
+  {
+   "id": "caterpillar",
+   "name": "Caterpillar",
+   "fam": 3,
+   "aliases": [
+    "oruga",
+    "chenille",
+    "Raupe",
+    "lagarta",
+    "bruco"
+   ]
+  },
+  {
+   "id": "maggot",
+   "name": "Maggot",
+   "fam": 2,
+   "aliases": [
+    "fly larva"
+   ]
+  },
+  {
+   "id": "grub",
+   "name": "Grub",
+   "fam": 2,
+   "aliases": [
+    "white grub",
+    "beetle grub",
+    "curl grub"
+   ]
+  },
+  {
+   "id": "mayfly",
+   "name": "Mayfly",
+   "fam": 2,
+   "aliases": [
+    "shadfly",
+    "dayfly",
+    "ephemeroptera",
+    "ephemera",
+    "drake fly"
+   ]
+  },
+  {
+   "id": "damselfly",
+   "name": "Damselfly",
+   "fam": 2,
+   "aliases": [
+    "zygoptera",
+    "demoiselle"
+   ]
+  },
+  {
+   "id": "horsefly",
+   "name": "Horsefly",
+   "fam": 2,
+   "aliases": [
+    "gadfly",
+    "tabanid",
+    "cleg",
+    "clegg",
+    "breeze fly",
+    "tábano",
+    "taon"
+   ]
+  },
+  {
+   "id": "tsetse_fly",
+   "name": "Tsetse fly",
+   "fam": 2,
+   "aliases": [
+    "tsetse",
+    "tik-tik fly"
+   ]
+  },
+  {
+   "id": "weevil",
+   "name": "Weevil",
+   "fam": 2,
+   "aliases": [
+    "snout beetle",
+    "gorgojo",
+    "charançon",
+    "Rüsselkäfer"
+   ]
+  },
+  {
+   "id": "scarab",
+   "name": "Scarab",
+   "fam": 2,
+   "aliases": [
+    "scarab beetle",
+    "sacred scarab",
+    "scarabée",
+    "scarabaeus"
+   ]
+  },
+  {
+   "id": "dung_beetle",
+   "name": "Dung beetle",
+   "fam": 2,
+   "aliases": [
+    "tumblebug",
+    "dung roller",
+    "escarabajo pelotero",
+    "bousier",
+    "Mistkäfer"
+   ]
+  },
+  {
+   "id": "stag_beetle",
+   "name": "Stag beetle",
+   "fam": 2,
+   "aliases": [
+    "lucanus",
+    "Hirschkäfer",
+    "ciervo volante",
+    "kuwagata"
+   ]
+  },
+  {
+   "id": "rhinoceros_beetle",
+   "name": "Rhinoceros beetle",
+   "fam": 2,
+   "aliases": [
+    "rhino beetle",
+    "kabutomushi",
+    "kabuto beetle",
+    "Japanese rhinoceros beetle"
+   ]
+  },
+  {
+   "id": "hercules_beetle",
+   "name": "Hercules beetle",
+   "fam": 2,
+   "aliases": [
+    "dynastes hercules"
+   ]
+  },
+  {
+   "id": "goliath_beetle",
+   "name": "Goliath beetle",
+   "fam": 2,
+   "aliases": [
+    "goliathus"
+   ]
+  },
+  {
+   "id": "atlas_beetle",
+   "name": "Atlas beetle",
+   "fam": 1,
+   "aliases": [
+    "chalcosoma atlas"
+   ]
+  },
+  {
+   "id": "japanese_beetle",
+   "name": "Japanese beetle",
+   "fam": 2,
+   "aliases": [
+    "popillia japonica"
+   ]
+  },
+  {
+   "id": "cockchafer",
+   "name": "Cockchafer",
+   "fam": 1,
+   "aliases": [
+    "May bug",
+    "Maikäfer",
+    "melolontha"
+   ]
+  },
+  {
+   "id": "asian_lady_beetle",
+   "name": "Asian lady beetle",
+   "fam": 1,
+   "aliases": [
+    "harlequin ladybird",
+    "harmonia axyridis",
+    "multicolored Asian lady beetle"
+   ]
+  },
+  {
+   "id": "actaeon_beetle",
+   "name": "Actaeon beetle",
+   "fam": 1,
+   "aliases": [
+    "megasoma actaeon"
+   ]
+  },
+  {
+   "id": "elephant_beetle",
+   "name": "Elephant beetle",
+   "fam": 1,
+   "aliases": [
+    "megasoma elephas"
+   ]
+  },
+  {
+   "id": "giraffe_weevil",
+   "name": "Giraffe weevil",
+   "fam": 1,
+   "aliases": [
+    "trachelophorus giraffa"
+   ]
+  },
+  {
+   "id": "tortoise_beetle",
+   "name": "Tortoise beetle",
+   "fam": 1,
+   "aliases": [
+    "golden tortoise beetle"
+   ]
+  },
+  {
+   "id": "cardinal_beetle",
+   "name": "Cardinal beetle",
+   "fam": 1,
+   "aliases": [
+    "pyrochroid"
+   ]
+  },
+  {
+   "id": "water_penny",
+   "name": "Water penny",
+   "fam": 1,
+   "aliases": [
+    "water penny beetle",
+    "psephenid"
+   ]
+  },
+  {
+   "id": "june_bug",
+   "name": "June bug",
+   "fam": 2,
+   "aliases": [
+    "June beetle"
+   ]
+  },
+  {
+   "id": "colorado_potato_beetle",
+   "name": "Colorado potato beetle",
+   "fam": 2,
+   "aliases": [
+    "potato beetle",
+    "Colorado beetle",
+    "doryphore",
+    "Kartoffelkäfer"
+   ]
+  },
+  {
+   "id": "boll_weevil",
+   "name": "Boll weevil",
+   "fam": 2,
+   "aliases": [
+    "cotton boll weevil"
+   ]
+  },
+  {
+   "id": "emerald_ash_borer",
+   "name": "Emerald ash borer",
+   "fam": 1,
+   "aliases": [
+    "EAB",
+    "agrilus planipennis"
+   ]
+  },
+  {
+   "id": "bark_beetle",
+   "name": "Bark beetle",
+   "fam": 1,
+   "aliases": [
+    "engraver beetle"
+   ]
+  },
+  {
+   "id": "mountain_pine_beetle",
+   "name": "Mountain pine beetle",
+   "fam": 1
+  },
+  {
+   "id": "longhorn_beetle",
+   "name": "Longhorn beetle",
+   "fam": 1,
+   "aliases": [
+    "longhorned beetle",
+    "longicorn",
+    "cerambycid",
+    "Asian longhorned beetle"
+   ]
+  },
+  {
+   "id": "click_beetle",
+   "name": "Click beetle",
+   "fam": 1,
+   "aliases": [
+    "elaterid",
+    "snapping beetle",
+    "skipjack beetle"
+   ]
+  },
+  {
+   "id": "ground_beetle",
+   "name": "Ground beetle",
+   "fam": 1,
+   "aliases": [
+    "carabid"
+   ]
+  },
+  {
+   "id": "tiger_beetle",
+   "name": "Tiger beetle",
+   "fam": 1,
+   "aliases": [
+    "cicindela"
+   ]
+  },
+  {
+   "id": "diving_beetle",
+   "name": "Diving beetle",
+   "fam": 1,
+   "aliases": [
+    "water beetle",
+    "predaceous diving beetle",
+    "dytiscid"
+   ]
+  },
+  {
+   "id": "whirligig_beetle",
+   "name": "Whirligig beetle",
+   "fam": 1,
+   "aliases": [
+    "whirligig",
+    "gyrinid"
+   ]
+  },
+  {
+   "id": "rove_beetle",
+   "name": "Rove beetle",
+   "fam": 1,
+   "aliases": [
+    "staphylinid",
+    "devil's coach horse"
+   ]
+  },
+  {
+   "id": "blister_beetle",
+   "name": "Blister beetle",
+   "fam": 1,
+   "aliases": [
+    "Spanish fly",
+    "cantharid",
+    "meloid"
+   ]
+  },
+  {
+   "id": "bombardier_beetle",
+   "name": "Bombardier beetle",
+   "fam": 1
+  },
+  {
+   "id": "jewel_beetle",
+   "name": "Jewel beetle",
+   "fam": 1,
+   "aliases": [
+    "buprestid",
+    "metallic wood-boring beetle"
+   ]
+  },
+  {
+   "id": "soldier_beetle",
+   "name": "Soldier beetle",
+   "fam": 1,
+   "aliases": [
+    "leatherwing"
+   ]
+  },
+  {
+   "id": "carrion_beetle",
+   "name": "Carrion beetle",
+   "fam": 1,
+   "aliases": [
+    "burying beetle",
+    "sexton beetle",
+    "silphid"
+   ]
+  },
+  {
+   "id": "darkling_beetle",
+   "name": "Darkling beetle",
+   "fam": 1,
+   "aliases": [
+    "tenebrionid"
+   ]
+  },
+  {
+   "id": "flour_beetle",
+   "name": "Flour beetle",
+   "fam": 1,
+   "aliases": [
+    "red flour beetle",
+    "tribolium"
+   ]
+  },
+  {
+   "id": "hide_beetle",
+   "name": "Hide beetle",
+   "fam": 1,
+   "aliases": [
+    "dermestid",
+    "skin beetle",
+    "carpet beetle",
+    "larder beetle"
+   ]
+  },
+  {
+   "id": "deathwatch_beetle",
+   "name": "Deathwatch beetle",
+   "fam": 1
+  },
+  {
+   "id": "furniture_beetle",
+   "name": "Furniture beetle",
+   "fam": 1,
+   "aliases": [
+    "woodworm beetle"
+   ]
+  },
+  {
+   "id": "leaf_beetle",
+   "name": "Leaf beetle",
+   "fam": 1,
+   "aliases": [
+    "chrysomelid"
+   ]
+  },
+  {
+   "id": "flea_beetle",
+   "name": "Flea beetle",
+   "fam": 1
+  },
+  {
+   "id": "cucumber_beetle",
+   "name": "Cucumber beetle",
+   "fam": 1
+  },
+  {
+   "id": "asparagus_beetle",
+   "name": "Asparagus beetle",
+   "fam": 1
+  },
+  {
+   "id": "lily_beetle",
+   "name": "Lily beetle",
+   "fam": 1,
+   "aliases": [
+    "scarlet lily beetle"
+   ]
+  },
+  {
+   "id": "rice_weevil",
+   "name": "Rice weevil",
+   "fam": 1
+  },
+  {
+   "id": "grain_weevil",
+   "name": "Grain weevil",
+   "fam": 1,
+   "aliases": [
+    "wheat weevil"
+   ]
+  },
+  {
+   "id": "palm_weevil",
+   "name": "Palm weevil",
+   "fam": 1,
+   "aliases": [
+    "red palm weevil"
+   ]
+  },
+  {
+   "id": "titan_beetle",
+   "name": "Titan beetle",
+   "fam": 1,
+   "aliases": [
+    "titanus giganteus"
+   ]
+  },
+  {
+   "id": "violin_beetle",
+   "name": "Violin beetle",
+   "fam": 1,
+   "aliases": [
+    "mormolyce"
+   ]
+  },
+  {
+   "id": "glowworm",
+   "name": "Glowworm",
+   "fam": 2
+  },
+  {
+   "id": "mealworm",
+   "name": "Mealworm",
+   "fam": 2,
+   "aliases": [
+    "mealworm beetle",
+    "yellow mealworm"
+   ]
+  },
+  {
+   "id": "superworm",
+   "name": "Superworm",
+   "fam": 1,
+   "aliases": [
+    "zophobas"
+   ]
+  },
+  {
+   "id": "woodworm",
+   "name": "Woodworm",
+   "fam": 1
+  },
+  {
+   "id": "wireworm",
+   "name": "Wireworm",
+   "fam": 1
+  },
+  {
+   "id": "hornworm",
+   "name": "Hornworm",
+   "fam": 1,
+   "aliases": [
+    "tomato hornworm",
+    "tobacco hornworm"
+   ]
+  },
+  {
+   "id": "silkworm",
+   "name": "Silkworm",
+   "fam": 3,
+   "aliases": [
+    "silk moth",
+    "bombyx mori",
+    "domestic silkworm",
+    "gusano de seda",
+    "ver à soie"
+   ]
+  },
+  {
+   "id": "inchworm",
+   "name": "Inchworm",
+   "fam": 2,
+   "aliases": [
+    "looper",
+    "measuring worm",
+    "spanworm",
+    "geometer caterpillar"
+   ]
+  },
+  {
+   "id": "armyworm",
+   "name": "Armyworm",
+   "fam": 1,
+   "aliases": [
+    "fall armyworm"
+   ]
+  },
+  {
+   "id": "cutworm",
+   "name": "Cutworm",
+   "fam": 1
+  },
+  {
+   "id": "bollworm",
+   "name": "Bollworm",
+   "fam": 1,
+   "aliases": [
+    "cotton bollworm",
+    "pink bollworm"
+   ]
+  },
+  {
+   "id": "bagworm",
+   "name": "Bagworm",
+   "fam": 1,
+   "aliases": [
+    "bagworm moth"
+   ]
+  },
+  {
+   "id": "waxworm",
+   "name": "Waxworm",
+   "fam": 1,
+   "aliases": [
+    "wax moth",
+    "greater wax moth"
+   ]
+  },
+  {
+   "id": "woolly_bear",
+   "name": "Woolly bear",
+   "fam": 1,
+   "aliases": [
+    "woolly bear caterpillar",
+    "woolly worm"
+   ]
+  },
+  {
+   "id": "bookworm",
+   "name": "Bookworm",
+   "fam": 1
+  },
+  {
+   "id": "mopane_worm",
+   "name": "Mopane worm",
+   "fam": 1,
+   "aliases": [
+    "mopani worm",
+    "mopane caterpillar"
+   ]
+  },
+  {
+   "id": "witchetty_grub",
+   "name": "Witchetty grub",
+   "fam": 1,
+   "aliases": [
+    "witjuti grub"
+   ]
+  },
+  {
+   "id": "leafcutter_ant",
+   "name": "Leafcutter ant",
+   "fam": 2,
+   "aliases": [
+    "atta",
+    "parasol ant"
+   ]
+  },
+  {
+   "id": "fire_ant",
+   "name": "Fire ant",
+   "fam": 2,
+   "aliases": [
+    "red imported fire ant",
+    "red fire ant",
+    "solenopsis"
+   ]
+  },
+  {
+   "id": "carpenter_ant",
+   "name": "Carpenter ant",
+   "fam": 2,
+   "aliases": [
+    "camponotus"
+   ]
+  },
+  {
+   "id": "army_ant",
+   "name": "Army ant",
+   "fam": 2,
+   "aliases": [
+    "legionary ant"
+   ]
+  },
+  {
+   "id": "driver_ant",
+   "name": "Driver ant",
+   "fam": 1,
+   "aliases": [
+    "siafu",
+    "safari ant",
+    "dorylus"
+   ]
+  },
+  {
+   "id": "bullet_ant",
+   "name": "Bullet ant",
+   "fam": 2,
+   "aliases": [
+    "paraponera",
+    "conga ant",
+    "24-hour ant"
+   ]
+  },
+  {
+   "id": "bulldog_ant",
+   "name": "Bulldog ant",
+   "fam": 1,
+   "aliases": [
+    "bull ant",
+    "myrmecia"
+   ]
+  },
+  {
+   "id": "jack_jumper_ant",
+   "name": "Jack jumper ant",
+   "fam": 1,
+   "aliases": [
+    "jack jumper",
+    "hopper ant"
+   ]
+  },
+  {
+   "id": "weaver_ant",
+   "name": "Weaver ant",
+   "fam": 1,
+   "aliases": [
+    "green ant",
+    "oecophylla",
+    "tailor ant"
+   ]
+  },
+  {
+   "id": "honeypot_ant",
+   "name": "Honeypot ant",
+   "fam": 1,
+   "aliases": [
+    "honey ant",
+    "repletes"
+   ]
+  },
+  {
+   "id": "argentine_ant",
+   "name": "Argentine ant",
+   "fam": 1
+  },
+  {
+   "id": "pharaoh_ant",
+   "name": "Pharaoh ant",
+   "fam": 1
+  },
+  {
+   "id": "sugar_ant",
+   "name": "Sugar ant",
+   "fam": 1,
+   "aliases": [
+    "banded sugar ant"
+   ]
+  },
+  {
+   "id": "trap_jaw_ant",
+   "name": "Trap-jaw ant",
+   "fam": 1,
+   "aliases": [
+    "odontomachus"
+   ]
+  },
+  {
+   "id": "velvet_ant",
+   "name": "Velvet ant",
+   "fam": 1,
+   "aliases": [
+    "cow killer",
+    "mutillid"
+   ]
+  },
+  {
+   "id": "odorous_house_ant",
+   "name": "Odorous house ant",
+   "fam": 1
+  },
+  {
+   "id": "crazy_ant",
+   "name": "Crazy ant",
+   "fam": 1,
+   "aliases": [
+    "yellow crazy ant",
+    "tawny crazy ant",
+    "rasberry crazy ant"
+   ]
+  },
+  {
+   "id": "pavement_ant",
+   "name": "Pavement ant",
+   "fam": 1
+  },
+  {
+   "id": "black_garden_ant",
+   "name": "Black garden ant",
+   "fam": 1,
+   "aliases": [
+    "lasius niger"
+   ]
+  },
+  {
+   "id": "wood_ant",
+   "name": "Wood ant",
+   "fam": 1,
+   "aliases": [
+    "red wood ant",
+    "formica rufa"
+   ]
+  },
+  {
+   "id": "harvester_ant",
+   "name": "Harvester ant",
+   "fam": 1
+  },
+  {
+   "id": "slave_maker_ant",
+   "name": "Slave-maker ant",
+   "fam": 1,
+   "aliases": [
+    "polyergus"
+   ]
+  },
+  {
+   "id": "africanized_bee",
+   "name": "Africanized bee",
+   "fam": 2,
+   "aliases": [
+    "killer bee",
+    "Africanized honey bee"
+   ]
+  },
+  {
+   "id": "carpenter_bee",
+   "name": "Carpenter bee",
+   "fam": 2,
+   "aliases": [
+    "xylocopa"
+   ]
+  },
+  {
+   "id": "mason_bee",
+   "name": "Mason bee",
+   "fam": 1,
+   "aliases": [
+    "osmia",
+    "orchard mason bee"
+   ]
+  },
+  {
+   "id": "leafcutter_bee",
+   "name": "Leafcutter bee",
+   "fam": 1,
+   "aliases": [
+    "megachile"
+   ]
+  },
+  {
+   "id": "sweat_bee",
+   "name": "Sweat bee",
+   "fam": 1,
+   "aliases": [
+    "halictid"
+   ]
+  },
+  {
+   "id": "mining_bee",
+   "name": "Mining bee",
+   "fam": 1,
+   "aliases": [
+    "andrena"
+   ]
+  },
+  {
+   "id": "orchid_bee",
+   "name": "Orchid bee",
+   "fam": 1,
+   "aliases": [
+    "euglossine"
+   ]
+  },
+  {
+   "id": "stingless_bee",
+   "name": "Stingless bee",
+   "fam": 1,
+   "aliases": [
+    "meliponine"
+   ]
+  },
+  {
+   "id": "wallaces_giant_bee",
+   "name": "Wallace's giant bee",
+   "fam": 1,
+   "aliases": [
+    "megachile pluto"
+   ]
+  },
+  {
+   "id": "cuckoo_bee",
+   "name": "Cuckoo bee",
+   "fam": 1,
+   "aliases": [
+    "nomada"
+   ]
+  },
+  {
+   "id": "blue_banded_bee",
+   "name": "Blue-banded bee",
+   "fam": 1,
+   "aliases": [
+    "amegilla"
+   ]
+  },
+  {
+   "id": "wool_carder_bee",
+   "name": "Wool carder bee",
+   "fam": 1,
+   "aliases": [
+    "anthidium"
+   ]
+  },
+  {
+   "id": "yellowjacket",
+   "name": "Yellowjacket",
+   "fam": 2
+  },
+  {
+   "id": "paper_wasp",
+   "name": "Paper wasp",
+   "fam": 2,
+   "aliases": [
+    "polistes"
+   ]
+  },
+  {
+   "id": "mud_dauber",
+   "name": "Mud dauber",
+   "fam": 1,
+   "aliases": [
+    "dirt dauber",
+    "mud wasp",
+    "organ pipe mud dauber"
+   ]
+  },
+  {
+   "id": "potter_wasp",
+   "name": "Potter wasp",
+   "fam": 1
+  },
+  {
+   "id": "tarantula_hawk",
+   "name": "Tarantula hawk",
+   "fam": 1,
+   "aliases": [
+    "tarantula hawk wasp",
+    "pepsis"
+   ]
+  },
+  {
+   "id": "cicada_killer",
+   "name": "Cicada killer",
+   "fam": 1,
+   "aliases": [
+    "cicada killer wasp"
+   ]
+  },
+  {
+   "id": "spider_wasp",
+   "name": "Spider wasp",
+   "fam": 1,
+   "aliases": [
+    "pompilid"
+   ]
+  },
+  {
+   "id": "ichneumon_wasp",
+   "name": "Ichneumon wasp",
+   "fam": 1,
+   "aliases": [
+    "ichneumon",
+    "ichneumonid"
+   ]
+  },
+  {
+   "id": "parasitoid_wasp",
+   "name": "Parasitoid wasp",
+   "fam": 1,
+   "aliases": [
+    "parasitic wasp"
+   ]
+  },
+  {
+   "id": "braconid_wasp",
+   "name": "Braconid wasp",
+   "fam": 1,
+   "aliases": [
+    "braconid"
+   ]
+  },
+  {
+   "id": "fig_wasp",
+   "name": "Fig wasp",
+   "fam": 1
+  },
+  {
+   "id": "gall_wasp",
+   "name": "Gall wasp",
+   "fam": 1,
+   "aliases": [
+    "cynipid"
+   ]
+  },
+  {
+   "id": "jewel_wasp",
+   "name": "Jewel wasp",
+   "fam": 1,
+   "aliases": [
+    "emerald cockroach wasp",
+    "ampulex"
+   ]
+  },
+  {
+   "id": "sand_wasp",
+   "name": "Sand wasp",
+   "fam": 1
+  },
+  {
+   "id": "digger_wasp",
+   "name": "Digger wasp",
+   "fam": 1,
+   "aliases": [
+    "sphecid"
+   ]
+  },
+  {
+   "id": "sawfly",
+   "name": "Sawfly",
+   "fam": 1
+  },
+  {
+   "id": "horntail",
+   "name": "Horntail",
+   "fam": 1,
+   "aliases": [
+    "wood wasp"
+   ]
+  },
+  {
+   "id": "asian_giant_hornet",
+   "name": "Asian giant hornet",
+   "fam": 2,
+   "aliases": [
+    "murder hornet",
+    "northern giant hornet",
+    "vespa mandarinia",
+    "giant hornet"
+   ]
+  },
+  {
+   "id": "european_hornet",
+   "name": "European hornet",
+   "fam": 1
+  },
+  {
+   "id": "asian_hornet",
+   "name": "Asian hornet",
+   "fam": 1,
+   "aliases": [
+    "yellow-legged hornet",
+    "vespa velutina"
+   ]
+  },
+  {
+   "id": "bald_faced_hornet",
+   "name": "Bald-faced hornet",
+   "fam": 1,
+   "aliases": [
+    "white-faced hornet"
+   ]
+  },
+  {
+   "id": "german_wasp",
+   "name": "German wasp",
+   "fam": 1
+  },
+  {
+   "id": "common_wasp",
+   "name": "Common wasp",
+   "fam": 1,
+   "aliases": [
+    "vespula vulgaris"
+   ]
+  },
+  {
+   "id": "cuckoo_wasp",
+   "name": "Cuckoo wasp",
+   "fam": 1,
+   "aliases": [
+    "ruby-tailed wasp",
+    "chrysidid"
+   ]
+  },
+  {
+   "id": "twisted_wing_parasite",
+   "name": "Twisted-wing parasite",
+   "fam": 1,
+   "aliases": [
+    "strepsiptera",
+    "stylops",
+    "twisted-winged insect"
+   ]
+  },
+  {
+   "id": "blowfly",
+   "name": "Blowfly",
+   "fam": 2,
+   "aliases": [
+    "carrion fly"
+   ]
+  },
+  {
+   "id": "bluebottle",
+   "name": "Bluebottle",
+   "fam": 2,
+   "aliases": [
+    "bluebottle fly"
+   ]
+  },
+  {
+   "id": "greenbottle",
+   "name": "Greenbottle",
+   "fam": 1,
+   "aliases": [
+    "greenbottle fly"
+   ]
+  },
+  {
+   "id": "botfly",
+   "name": "Botfly",
+   "fam": 1,
+   "aliases": [
+    "human botfly",
+    "warble fly"
+   ]
+  },
+  {
+   "id": "deer_fly",
+   "name": "Deer fly",
+   "fam": 1
+  },
+  {
+   "id": "sand_fly",
+   "name": "Sand fly",
+   "fam": 1,
+   "aliases": [
+    "phlebotomine"
+   ]
+  },
+  {
+   "id": "black_fly",
+   "name": "Black fly",
+   "fam": 1,
+   "aliases": [
+    "buffalo gnat",
+    "simuliid"
+   ]
+  },
+  {
+   "id": "crane_fly",
+   "name": "Crane fly",
+   "fam": 2,
+   "aliases": [
+    "mosquito eater",
+    "tipulid"
+   ]
+  },
+  {
+   "id": "hoverfly",
+   "name": "Hoverfly",
+   "fam": 2,
+   "aliases": [
+    "flower fly",
+    "syrphid fly",
+    "drone fly"
+   ]
+  },
+  {
+   "id": "robber_fly",
+   "name": "Robber fly",
+   "fam": 1,
+   "aliases": [
+    "assassin fly",
+    "asilid"
+   ]
+  },
+  {
+   "id": "bee_fly",
+   "name": "Bee fly",
+   "fam": 1,
+   "aliases": [
+    "bombyliid"
+   ]
+  },
+  {
+   "id": "flesh_fly",
+   "name": "Flesh fly",
+   "fam": 1,
+   "aliases": [
+    "sarcophagid"
+   ]
+  },
+  {
+   "id": "stable_fly",
+   "name": "Stable fly",
+   "fam": 1,
+   "aliases": [
+    "biting house fly"
+   ]
+  },
+  {
+   "id": "horn_fly",
+   "name": "Horn fly",
+   "fam": 1
+  },
+  {
+   "id": "screwworm",
+   "name": "Screwworm",
+   "fam": 1,
+   "aliases": [
+    "New World screwworm",
+    "screwworm fly"
+   ]
+  },
+  {
+   "id": "fungus_gnat",
+   "name": "Fungus gnat",
+   "fam": 1,
+   "aliases": [
+    "sciarid"
+   ]
+  },
+  {
+   "id": "drain_fly",
+   "name": "Drain fly",
+   "fam": 1,
+   "aliases": [
+    "moth fly",
+    "sewer fly",
+    "filter fly"
+   ]
+  },
+  {
+   "id": "cluster_fly",
+   "name": "Cluster fly",
+   "fam": 1
+  },
+  {
+   "id": "lovebug",
+   "name": "Lovebug",
+   "fam": 1,
+   "aliases": [
+    "honeymoon fly",
+    "double-headed bug"
+   ]
+  },
+  {
+   "id": "march_fly",
+   "name": "March fly",
+   "fam": 1,
+   "aliases": [
+    "St Mark's fly",
+    "bibionid"
+   ]
+  },
+  {
+   "id": "soldier_fly",
+   "name": "Soldier fly",
+   "fam": 1,
+   "aliases": [
+    "black soldier fly",
+    "BSF"
+   ]
+  },
+  {
+   "id": "tachinid_fly",
+   "name": "Tachinid fly",
+   "fam": 1,
+   "aliases": [
+    "tachinid"
+   ]
+  },
+  {
+   "id": "snipe_fly",
+   "name": "Snipe fly",
+   "fam": 1
+  },
+  {
+   "id": "long_legged_fly",
+   "name": "Long-legged fly",
+   "fam": 1,
+   "aliases": [
+    "dolichopodid"
+   ]
+  },
+  {
+   "id": "dance_fly",
+   "name": "Dance fly",
+   "fam": 1,
+   "aliases": [
+    "empidid"
+   ]
+  },
+  {
+   "id": "stalk_eyed_fly",
+   "name": "Stalk-eyed fly",
+   "fam": 1,
+   "aliases": [
+    "diopsid"
+   ]
+  },
+  {
+   "id": "phorid_fly",
+   "name": "Phorid fly",
+   "fam": 1,
+   "aliases": [
+    "scuttle fly",
+    "humpbacked fly",
+    "coffin fly"
+   ]
+  },
+  {
+   "id": "shore_fly",
+   "name": "Shore fly",
+   "fam": 1
+  },
+  {
+   "id": "kelp_fly",
+   "name": "Kelp fly",
+   "fam": 1,
+   "aliases": [
+    "seaweed fly"
+   ]
+  },
+  {
+   "id": "hessian_fly",
+   "name": "Hessian fly",
+   "fam": 1
+  },
+  {
+   "id": "medfly",
+   "name": "Medfly",
+   "fam": 1,
+   "aliases": [
+    "Mediterranean fruit fly",
+    "ceratitis capitata"
+   ]
+  },
+  {
+   "id": "olive_fruit_fly",
+   "name": "Olive fruit fly",
+   "fam": 1,
+   "aliases": [
+    "olive fly"
+   ]
+  },
+  {
+   "id": "apple_maggot",
+   "name": "Apple maggot",
+   "fam": 1,
+   "aliases": [
+    "railroad worm"
+   ]
+  },
+  {
+   "id": "leafminer",
+   "name": "Leafminer",
+   "fam": 1
+  },
+  {
+   "id": "gall_midge",
+   "name": "Gall midge",
+   "fam": 1,
+   "aliases": [
+    "gall gnat"
+   ]
+  },
+  {
+   "id": "chironomid",
+   "name": "Chironomid",
+   "fam": 1,
+   "aliases": [
+    "non-biting midge",
+    "lake fly",
+    "blind mosquito"
+   ]
+  },
+  {
+   "id": "phantom_midge",
+   "name": "Phantom midge",
+   "fam": 1,
+   "aliases": [
+    "glassworm"
+   ]
+  },
+  {
+   "id": "anopheles_mosquito",
+   "name": "Anopheles mosquito",
+   "fam": 2,
+   "aliases": [
+    "anopheles",
+    "malaria mosquito"
+   ]
+  },
+  {
+   "id": "aedes_mosquito",
+   "name": "Aedes mosquito",
+   "fam": 2,
+   "aliases": [
+    "aedes",
+    "aedes aegypti",
+    "yellow fever mosquito",
+    "tiger mosquito",
+    "Asian tiger mosquito"
+   ]
+  },
+  {
+   "id": "culex_mosquito",
+   "name": "Culex mosquito",
+   "fam": 1,
+   "aliases": [
+    "culex",
+    "common house mosquito"
+   ]
+  },
+  {
+   "id": "elephant_mosquito",
+   "name": "Elephant mosquito",
+   "fam": 1,
+   "aliases": [
+    "toxorhynchites"
+   ]
+  },
+  {
+   "id": "mosquito_larva",
+   "name": "Mosquito larva",
+   "fam": 1,
+   "aliases": [
+    "wriggler",
+    "mosquito wiggler"
+   ]
+  },
+  {
+   "id": "true_bug",
+   "name": "True bug",
+   "fam": 2,
+   "aliases": [
+    "hemipteran",
+    "hemiptera",
+    "heteroptera"
+   ]
+  },
+  {
+   "id": "stink_bug",
+   "name": "Stink bug",
+   "fam": 2,
+   "aliases": [
+    "shield bug",
+    "brown marmorated stink bug",
+    "pentatomid"
+   ]
+  },
+  {
+   "id": "assassin_bug",
+   "name": "Assassin bug",
+   "fam": 2,
+   "aliases": [
+    "reduviid"
+   ]
+  },
+  {
+   "id": "kissing_bug",
+   "name": "Kissing bug",
+   "fam": 1,
+   "aliases": [
+    "triatomine",
+    "conenose bug",
+    "vinchuca",
+    "barbeiro"
+   ]
+  },
+  {
+   "id": "wheel_bug",
+   "name": "Wheel bug",
+   "fam": 1
+  },
+  {
+   "id": "ambush_bug",
+   "name": "Ambush bug",
+   "fam": 1
+  },
+  {
+   "id": "boxelder_bug",
+   "name": "Boxelder bug",
+   "fam": 1
+  },
+  {
+   "id": "squash_bug",
+   "name": "Squash bug",
+   "fam": 1
+  },
+  {
+   "id": "chinch_bug",
+   "name": "Chinch bug",
+   "fam": 1
+  },
+  {
+   "id": "lace_bug",
+   "name": "Lace bug",
+   "fam": 1
+  },
+  {
+   "id": "milkweed_bug",
+   "name": "Milkweed bug",
+   "fam": 1,
+   "aliases": [
+    "large milkweed bug"
+   ]
+  },
+  {
+   "id": "leaf_footed_bug",
+   "name": "Leaf-footed bug",
+   "fam": 1
+  },
+  {
+   "id": "seed_bug",
+   "name": "Seed bug",
+   "fam": 1,
+   "aliases": [
+    "lygaeid"
+   ]
+  },
+  {
+   "id": "plant_bug",
+   "name": "Plant bug",
+   "fam": 1,
+   "aliases": [
+    "mirid",
+    "capsid bug",
+    "tarnished plant bug"
+   ]
+  },
+  {
+   "id": "firebug",
+   "name": "Firebug",
+   "fam": 1,
+   "aliases": [
+    "red firebug",
+    "pyrrhocoris"
+   ]
+  },
+  {
+   "id": "cotton_stainer",
+   "name": "Cotton stainer",
+   "fam": 1
+  },
+  {
+   "id": "water_strider",
+   "name": "Water strider",
+   "fam": 2,
+   "aliases": [
+    "pond skater",
+    "water skater",
+    "Jesus bug",
+    "water skipper",
+    "gerrid"
+   ]
+  },
+  {
+   "id": "water_boatman",
+   "name": "Water boatman",
+   "fam": 1,
+   "aliases": [
+    "corixid"
+   ]
+  },
+  {
+   "id": "backswimmer",
+   "name": "Backswimmer",
+   "fam": 1,
+   "aliases": [
+    "notonectid"
+   ]
+  },
+  {
+   "id": "giant_water_bug",
+   "name": "Giant water bug",
+   "fam": 1,
+   "aliases": [
+    "toe-biter",
+    "electric light bug",
+    "belostomatid"
+   ]
+  },
+  {
+   "id": "water_scorpion",
+   "name": "Water scorpion",
+   "fam": 1,
+   "aliases": [
+    "nepa",
+    "ranatra"
+   ]
+  },
+  {
+   "id": "water_measurer",
+   "name": "Water measurer",
+   "fam": 1
+  },
+  {
+   "id": "leafhopper",
+   "name": "Leafhopper",
+   "fam": 1,
+   "aliases": [
+    "cicadellid",
+    "sharpshooter"
+   ]
+  },
+  {
+   "id": "planthopper",
+   "name": "Planthopper",
+   "fam": 1,
+   "aliases": [
+    "fulgorid"
+   ]
+  },
+  {
+   "id": "treehopper",
+   "name": "Treehopper",
+   "fam": 1,
+   "aliases": [
+    "thornbug",
+    "membracid"
+   ]
+  },
+  {
+   "id": "froghopper",
+   "name": "Froghopper",
+   "fam": 1,
+   "aliases": [
+    "spittlebug"
+   ]
+  },
+  {
+   "id": "spotted_lanternfly",
+   "name": "Spotted lanternfly",
+   "fam": 2,
+   "aliases": [
+    "lanternfly",
+    "lycorma delicatula"
+   ]
+  },
+  {
+   "id": "peanut_headed_lanternfly",
+   "name": "Peanut-headed lanternfly",
+   "fam": 1,
+   "aliases": [
+    "peanut bug",
+    "machaca",
+    "fulgora laternaria"
+   ]
+  },
+  {
+   "id": "whitefly",
+   "name": "Whitefly",
+   "fam": 1
+  },
+  {
+   "id": "scale_insect",
+   "name": "Scale insect",
+   "fam": 1,
+   "aliases": [
+    "scale bug",
+    "coccid",
+    "armored scale",
+    "soft scale"
+   ]
+  },
+  {
+   "id": "mealybug",
+   "name": "Mealybug",
+   "fam": 1
+  },
+  {
+   "id": "cochineal",
+   "name": "Cochineal",
+   "fam": 1,
+   "aliases": [
+    "cochineal insect",
+    "dactylopius coccus"
+   ]
+  },
+  {
+   "id": "lac_insect",
+   "name": "Lac insect",
+   "fam": 1,
+   "aliases": [
+    "lac bug"
+   ]
+  },
+  {
+   "id": "psyllid",
+   "name": "Psyllid",
+   "fam": 1,
+   "aliases": [
+    "jumping plant louse",
+    "lerp insect"
+   ]
+  },
+  {
+   "id": "phylloxera",
+   "name": "Phylloxera",
+   "fam": 1,
+   "aliases": [
+    "grape phylloxera"
+   ]
+  },
+  {
+   "id": "woolly_aphid",
+   "name": "Woolly aphid",
+   "fam": 1,
+   "aliases": [
+    "woolly apple aphid"
+   ]
+  },
+  {
+   "id": "periodical_cicada",
+   "name": "Periodical cicada",
+   "fam": 1,
+   "aliases": [
+    "17-year cicada",
+    "magicicada"
+   ]
+  },
+  {
+   "id": "katydid",
+   "name": "Katydid",
+   "fam": 2,
+   "aliases": [
+    "bush cricket",
+    "long-horned grasshopper"
+   ]
+  },
+  {
+   "id": "mole_cricket",
+   "name": "Mole cricket",
+   "fam": 1,
+   "aliases": [
+    "gryllotalpa"
+   ]
+  },
+  {
+   "id": "cave_cricket",
+   "name": "Cave cricket",
+   "fam": 1,
+   "aliases": [
+    "camel cricket",
+    "spider cricket",
+    "sprickets",
+    "cave weta"
+   ]
+  },
+  {
+   "id": "jerusalem_cricket",
+   "name": "Jerusalem cricket",
+   "fam": 1,
+   "aliases": [
+    "niño de la tierra",
+    "stenopelmatus"
+   ]
+  },
+  {
+   "id": "house_cricket",
+   "name": "House cricket",
+   "fam": 1,
+   "aliases": [
+    "acheta domesticus"
+   ]
+  },
+  {
+   "id": "field_cricket",
+   "name": "Field cricket",
+   "fam": 1,
+   "aliases": [
+    "gryllus"
+   ]
+  },
+  {
+   "id": "bell_cricket",
+   "name": "Bell cricket",
+   "fam": 1,
+   "aliases": [
+    "suzumushi"
+   ]
+  },
+  {
+   "id": "tree_cricket",
+   "name": "Tree cricket",
+   "fam": 1,
+   "aliases": [
+    "snowy tree cricket"
+   ]
+  },
+  {
+   "id": "weta",
+   "name": "Weta",
+   "fam": 1,
+   "aliases": [
+    "giant weta",
+    "wetapunga"
+   ]
+  },
+  {
+   "id": "king_cricket",
+   "name": "King cricket",
+   "fam": 1,
+   "aliases": [
+    "Parktown prawn"
+   ]
+  },
+  {
+   "id": "lubber_grasshopper",
+   "name": "Lubber grasshopper",
+   "fam": 1
+  },
+  {
+   "id": "desert_locust",
+   "name": "Desert locust",
+   "fam": 1,
+   "aliases": [
+    "schistocerca gregaria"
+   ]
+  },
+  {
+   "id": "migratory_locust",
+   "name": "Migratory locust",
+   "fam": 1,
+   "aliases": [
+    "locusta migratoria"
+   ]
+  },
+  {
+   "id": "pygmy_grasshopper",
+   "name": "Pygmy grasshopper",
+   "fam": 1,
+   "aliases": [
+    "groundhopper"
+   ]
+  },
+  {
+   "id": "leaf_mimic_katydid",
+   "name": "Leaf-mimic katydid",
+   "fam": 1
+  },
+  {
+   "id": "american_cockroach",
+   "name": "American cockroach",
+   "fam": 1,
+   "aliases": [
+    "palmetto bug",
+    "periplaneta americana"
+   ]
+  },
+  {
+   "id": "german_cockroach",
+   "name": "German cockroach",
+   "fam": 1,
+   "aliases": [
+    "blattella germanica",
+    "croton bug"
+   ]
+  },
+  {
+   "id": "oriental_cockroach",
+   "name": "Oriental cockroach",
+   "fam": 1
+  },
+  {
+   "id": "madagascar_hissing_cockroach",
+   "name": "Madagascar hissing cockroach",
+   "fam": 2,
+   "aliases": [
+    "hissing cockroach",
+    "hisser"
+   ]
+  },
+  {
+   "id": "giant_burrowing_cockroach",
+   "name": "Giant burrowing cockroach",
+   "fam": 1,
+   "aliases": [
+    "rhinoceros cockroach",
+    "macropanesthia"
+   ]
+  },
+  {
+   "id": "smokybrown_cockroach",
+   "name": "Smokybrown cockroach",
+   "fam": 1
+  },
+  {
+   "id": "orchid_mantis",
+   "name": "Orchid mantis",
+   "fam": 1,
+   "aliases": [
+    "flower mantis",
+    "hymenopus coronatus"
+   ]
+  },
+  {
+   "id": "ghost_mantis",
+   "name": "Ghost mantis",
+   "fam": 1
+  },
+  {
+   "id": "chinese_mantis",
+   "name": "Chinese mantis",
+   "fam": 1,
+   "aliases": [
+    "tenodera sinensis"
+   ]
+  },
+  {
+   "id": "leaf_insect",
+   "name": "Leaf insect",
+   "fam": 1,
+   "aliases": [
+    "walking leaf",
+    "phyllium"
+   ]
+  },
+  {
+   "id": "lord_howe_island_stick_insect",
+   "name": "Lord Howe Island stick insect",
+   "fam": 1,
+   "aliases": [
+    "tree lobster",
+    "dryococelus"
+   ]
+  },
+  {
+   "id": "giant_stick_insect",
+   "name": "Giant stick insect",
+   "fam": 1,
+   "aliases": [
+    "phobaeticus",
+    "Chan's megastick"
+   ]
+  },
+  {
+   "id": "spiny_leaf_insect",
+   "name": "Spiny leaf insect",
+   "fam": 1,
+   "aliases": [
+    "macleay's spectre"
+   ]
+  },
+  {
+   "id": "antlion",
+   "name": "Antlion",
+   "fam": 2,
+   "aliases": [
+    "doodlebug",
+    "myrmeleontid"
+   ]
+  },
+  {
+   "id": "lacewing",
+   "name": "Lacewing",
+   "fam": 2,
+   "aliases": [
+    "green lacewing",
+    "aphid lion",
+    "chrysopid"
+   ]
+  },
+  {
+   "id": "owlfly",
+   "name": "Owlfly",
+   "fam": 1,
+   "aliases": [
+    "ascalaphid"
+   ]
+  },
+  {
+   "id": "mantidfly",
+   "name": "Mantidfly",
+   "fam": 1,
+   "aliases": [
+    "mantispid",
+    "mantis fly"
+   ]
+  },
+  {
+   "id": "dobsonfly",
+   "name": "Dobsonfly",
+   "fam": 1,
+   "aliases": [
+    "hellgrammite",
+    "corydalus"
+   ]
+  },
+  {
+   "id": "alderfly",
+   "name": "Alderfly",
+   "fam": 1,
+   "aliases": [
+    "sialis"
+   ]
+  },
+  {
+   "id": "fishfly",
+   "name": "Fishfly",
+   "fam": 1
+  },
+  {
+   "id": "snakefly",
+   "name": "Snakefly",
+   "fam": 1,
+   "aliases": [
+    "raphidioptera"
+   ]
+  },
+  {
+   "id": "scorpionfly",
+   "name": "Scorpionfly",
+   "fam": 1,
+   "aliases": [
+    "mecoptera",
+    "panorpa"
+   ]
+  },
+  {
+   "id": "hangingfly",
+   "name": "Hangingfly",
+   "fam": 1
+  },
+  {
+   "id": "caddisfly",
+   "name": "Caddisfly",
+   "fam": 2,
+   "aliases": [
+    "caddis",
+    "sedge fly",
+    "trichoptera",
+    "caddisworm"
+   ]
+  },
+  {
+   "id": "stonefly",
+   "name": "Stonefly",
+   "fam": 1,
+   "aliases": [
+    "plecoptera"
+   ]
+  },
+  {
+   "id": "thrips",
+   "name": "Thrips",
+   "fam": 1,
+   "aliases": [
+    "thunderfly",
+    "thunderbug",
+    "thysanoptera",
+    "corn lice"
+   ]
+  },
+  {
+   "id": "booklouse",
+   "name": "Booklouse",
+   "fam": 1,
+   "aliases": [
+    "barklouse",
+    "psocid",
+    "psocoptera"
+   ]
+  },
+  {
+   "id": "head_louse",
+   "name": "Head louse",
+   "fam": 1,
+   "aliases": [
+    "head lice",
+    "pediculus capitis"
+   ]
+  },
+  {
+   "id": "body_louse",
+   "name": "Body louse",
+   "fam": 1,
+   "aliases": [
+    "body lice",
+    "clothes louse"
+   ]
+  },
+  {
+   "id": "crab_louse",
+   "name": "Crab louse",
+   "fam": 1,
+   "aliases": [
+    "pubic louse",
+    "pubic lice",
+    "crab lice"
+   ]
+  },
+  {
+   "id": "bird_louse",
+   "name": "Bird louse",
+   "fam": 1,
+   "aliases": [
+    "chewing louse",
+    "feather louse"
+   ]
+  },
+  {
+   "id": "cat_flea",
+   "name": "Cat flea",
+   "fam": 1,
+   "aliases": [
+    "ctenocephalides felis"
+   ]
+  },
+  {
+   "id": "dog_flea",
+   "name": "Dog flea",
+   "fam": 1
+  },
+  {
+   "id": "rat_flea",
+   "name": "Rat flea",
+   "fam": 1,
+   "aliases": [
+    "oriental rat flea",
+    "xenopsylla cheopis"
+   ]
+  },
+  {
+   "id": "chigoe_flea",
+   "name": "Chigoe flea",
+   "fam": 1,
+   "aliases": [
+    "jigger",
+    "chigoe",
+    "tunga penetrans",
+    "nigua"
+   ]
+  },
+  {
+   "id": "firebrat",
+   "name": "Firebrat",
+   "fam": 1,
+   "aliases": [
+    "thermobia"
+   ]
+  },
+  {
+   "id": "jumping_bristletail",
+   "name": "Jumping bristletail",
+   "fam": 1,
+   "aliases": [
+    "bristletail",
+    "archaeognatha"
+   ]
+  },
+  {
+   "id": "webspinner",
+   "name": "Webspinner",
+   "fam": 1,
+   "aliases": [
+    "embiid",
+    "embioptera"
+   ]
+  },
+  {
+   "id": "ice_crawler",
+   "name": "Ice crawler",
+   "fam": 1,
+   "aliases": [
+    "rock crawler",
+    "grylloblattid"
+   ]
+  },
+  {
+   "id": "gladiator_insect",
+   "name": "Gladiator insect",
+   "fam": 1,
+   "aliases": [
+    "heelwalker",
+    "mantophasmatodea"
+   ]
+  },
+  {
+   "id": "angel_insect",
+   "name": "Angel insect",
+   "fam": 1,
+   "aliases": [
+    "zorapteran",
+    "zoraptera"
+   ]
+  },
+  {
+   "id": "griffinfly",
+   "name": "Griffinfly",
+   "fam": 1,
+   "aliases": [
+    "meganeura"
+   ]
+  },
+  {
+   "id": "monarch_butterfly",
+   "name": "Monarch butterfly",
+   "fam": 3,
+   "aliases": [
+    "monarch",
+    "danaus plexippus",
+    "mariposa monarca"
+   ]
+  },
+  {
+   "id": "swallowtail",
+   "name": "Swallowtail",
+   "fam": 2,
+   "aliases": [
+    "swallowtail butterfly",
+    "papilionid",
+    "tiger swallowtail",
+    "eastern tiger swallowtail"
+   ]
+  },
+  {
+   "id": "painted_lady",
+   "name": "Painted lady",
+   "fam": 2,
+   "aliases": [
+    "vanessa cardui",
+    "cosmopolitan butterfly"
+   ]
+  },
+  {
+   "id": "red_admiral",
+   "name": "Red admiral",
+   "fam": 2,
+   "aliases": [
+    "vanessa atalanta"
+   ]
+  },
+  {
+   "id": "blue_morpho",
+   "name": "Blue morpho",
+   "fam": 2,
+   "aliases": [
+    "morpho",
+    "morpho butterfly",
+    "morpho peleides"
+   ]
+  },
+  {
+   "id": "birdwing",
+   "name": "Birdwing",
+   "fam": 1,
+   "aliases": [
+    "birdwing butterfly",
+    "Queen Alexandra's birdwing",
+    "ornithoptera"
+   ]
+  },
+  {
+   "id": "cabbage_white",
+   "name": "Cabbage white",
+   "fam": 2,
+   "aliases": [
+    "cabbage butterfly",
+    "small white",
+    "large white",
+    "pieris rapae"
+   ]
+  },
+  {
+   "id": "peacock_butterfly",
+   "name": "Peacock butterfly",
+   "fam": 1,
+   "aliases": [
+    "European peacock",
+    "aglais io"
+   ]
+  },
+  {
+   "id": "viceroy_butterfly",
+   "name": "Viceroy butterfly",
+   "fam": 1,
+   "aliases": [
+    "limenitis archippus"
+   ]
+  },
+  {
+   "id": "mourning_cloak",
+   "name": "Mourning cloak",
+   "fam": 1,
+   "aliases": [
+    "Camberwell beauty"
+   ]
+  },
+  {
+   "id": "brimstone_butterfly",
+   "name": "Brimstone butterfly",
+   "fam": 1
+  },
+  {
+   "id": "glasswing_butterfly",
+   "name": "Glasswing butterfly",
+   "fam": 1,
+   "aliases": [
+    "glasswing",
+    "greta oto"
+   ]
+  },
+  {
+   "id": "zebra_longwing",
+   "name": "Zebra longwing",
+   "fam": 1,
+   "aliases": [
+    "zebra heliconian",
+    "heliconius charithonia"
+   ]
+  },
+  {
+   "id": "postman_butterfly",
+   "name": "Postman butterfly",
+   "fam": 1,
+   "aliases": [
+    "heliconius melpomene"
+   ]
+  },
+  {
+   "id": "gulf_fritillary",
+   "name": "Gulf fritillary",
+   "fam": 1,
+   "aliases": [
+    "passion butterfly"
+   ]
+  },
+  {
+   "id": "fritillary_butterfly",
+   "name": "Fritillary butterfly",
+   "fam": 1
+  },
+  {
+   "id": "common_buckeye",
+   "name": "Common buckeye",
+   "fam": 1,
+   "aliases": [
+    "buckeye butterfly"
+   ]
+  },
+  {
+   "id": "question_mark_butterfly",
+   "name": "Question mark butterfly",
+   "fam": 1,
+   "aliases": [
+    "polygonia interrogationis"
+   ]
+  },
+  {
+   "id": "comma_butterfly",
+   "name": "Comma butterfly",
+   "fam": 1,
+   "aliases": [
+    "polygonia c-album"
+   ]
+  },
+  {
+   "id": "small_tortoiseshell",
+   "name": "Small tortoiseshell",
+   "fam": 1,
+   "aliases": [
+    "tortoiseshell butterfly"
+   ]
+  },
+  {
+   "id": "orange_tip",
+   "name": "Orange-tip",
+   "fam": 1,
+   "aliases": [
+    "orange tip butterfly"
+   ]
+  },
+  {
+   "id": "skipper_butterfly",
+   "name": "Skipper butterfly",
+   "fam": 1,
+   "aliases": [
+    "hesperiid"
+   ]
+  },
+  {
+   "id": "hairstreak",
+   "name": "Hairstreak",
+   "fam": 1,
+   "aliases": [
+    "hairstreak butterfly"
+   ]
+  },
+  {
+   "id": "copper_butterfly",
+   "name": "Copper butterfly",
+   "fam": 1,
+   "aliases": [
+    "large copper",
+    "small copper"
+   ]
+  },
+  {
+   "id": "blue_butterfly",
+   "name": "Blue butterfly",
+   "fam": 1,
+   "aliases": [
+    "common blue",
+    "lycaenid",
+    "Karner blue"
+   ]
+  },
+  {
+   "id": "sulphur_butterfly",
+   "name": "Sulphur butterfly",
+   "fam": 1,
+   "aliases": [
+    "clouded sulphur",
+    "clouded yellow"
+   ]
+  },
+  {
+   "id": "ulysses_butterfly",
+   "name": "Ulysses butterfly",
+   "fam": 1,
+   "aliases": [
+    "blue mountain swallowtail",
+    "papilio ulysses"
+   ]
+  },
+  {
+   "id": "owl_butterfly",
+   "name": "Owl butterfly",
+   "fam": 1,
+   "aliases": [
+    "caligo"
+   ]
+  },
+  {
+   "id": "purple_emperor",
+   "name": "Purple emperor",
+   "fam": 1,
+   "aliases": [
+    "apatura iris"
+   ]
+  },
+  {
+   "id": "julia_butterfly",
+   "name": "Julia butterfly",
+   "fam": 1,
+   "aliases": [
+    "dryas iulia"
+   ]
+  },
+  {
+   "id": "malachite_butterfly",
+   "name": "Malachite butterfly",
+   "fam": 1,
+   "aliases": [
+    "siproeta stelenes"
+   ]
+  },
+  {
+   "id": "luna_moth",
+   "name": "Luna moth",
+   "fam": 2,
+   "aliases": [
+    "actias luna",
+    "American moon moth"
+   ]
+  },
+  {
+   "id": "atlas_moth",
+   "name": "Atlas moth",
+   "fam": 2,
+   "aliases": [
+    "attacus atlas"
+   ]
+  },
+  {
+   "id": "gypsy_moth",
+   "name": "Gypsy moth",
+   "fam": 2,
+   "aliases": [
+    "spongy moth",
+    "lymantria dispar"
+   ]
+  },
+  {
+   "id": "hawk_moth",
+   "name": "Hawk moth",
+   "fam": 2,
+   "aliases": [
+    "sphinx moth",
+    "sphingid"
+   ]
+  },
+  {
+   "id": "deaths_head_hawkmoth",
+   "name": "Death's-head hawkmoth",
+   "fam": 1,
+   "aliases": [
+    "deaths head moth",
+    "acherontia"
+   ]
+  },
+  {
+   "id": "hummingbird_hawk_moth",
+   "name": "Hummingbird hawk-moth",
+   "fam": 1,
+   "aliases": [
+    "hummingbird moth",
+    "macroglossum stellatarum"
+   ]
+  },
+  {
+   "id": "clothes_moth",
+   "name": "Clothes moth",
+   "fam": 1,
+   "aliases": [
+    "clothing moth",
+    "webbing clothes moth",
+    "tineola"
+   ]
+  },
+  {
+   "id": "codling_moth",
+   "name": "Codling moth",
+   "fam": 1,
+   "aliases": [
+    "codlin moth"
+   ]
+  },
+  {
+   "id": "tiger_moth",
+   "name": "Tiger moth",
+   "fam": 1,
+   "aliases": [
+    "garden tiger moth",
+    "arctiid"
+   ]
+  },
+  {
+   "id": "bogong_moth",
+   "name": "Bogong moth",
+   "fam": 1
+  },
+  {
+   "id": "cecropia_moth",
+   "name": "Cecropia moth",
+   "fam": 1,
+   "aliases": [
+    "hyalophora cecropia"
+   ]
+  },
+  {
+   "id": "polyphemus_moth",
+   "name": "Polyphemus moth",
+   "fam": 1
+  },
+  {
+   "id": "io_moth",
+   "name": "Io moth",
+   "fam": 1
+  },
+  {
+   "id": "rosy_maple_moth",
+   "name": "Rosy maple moth",
+   "fam": 1
+  },
+  {
+   "id": "emperor_moth",
+   "name": "Emperor moth",
+   "fam": 1
+  },
+  {
+   "id": "peppered_moth",
+   "name": "Peppered moth",
+   "fam": 1,
+   "aliases": [
+    "biston betularia"
+   ]
+  },
+  {
+   "id": "indian_meal_moth",
+   "name": "Indian meal moth",
+   "fam": 1,
+   "aliases": [
+    "pantry moth",
+    "plodia"
+   ]
+  },
+  {
+   "id": "diamondback_moth",
+   "name": "Diamondback moth",
+   "fam": 1
+  },
+  {
+   "id": "comet_moth",
+   "name": "Comet moth",
+   "fam": 1,
+   "aliases": [
+    "Madagascan moon moth",
+    "argema mittrei"
+   ]
+  },
+  {
+   "id": "hercules_moth",
+   "name": "Hercules moth",
+   "fam": 1,
+   "aliases": [
+    "coscinocera hercules"
+   ]
+  },
+  {
+   "id": "white_witch_moth",
+   "name": "White witch moth",
+   "fam": 1,
+   "aliases": [
+    "thysania agrippina"
+   ]
+  },
+  {
+   "id": "black_witch_moth",
+   "name": "Black witch moth",
+   "fam": 1,
+   "aliases": [
+    "ascalapha odorata"
+   ]
+  },
+  {
+   "id": "owlet_moth",
+   "name": "Owlet moth",
+   "fam": 1,
+   "aliases": [
+    "noctuid",
+    "miller moth"
+   ]
+  },
+  {
+   "id": "cinnabar_moth",
+   "name": "Cinnabar moth",
+   "fam": 1
+  },
+  {
+   "id": "puss_moth",
+   "name": "Puss moth",
+   "fam": 1
+  },
+  {
+   "id": "leopard_moth",
+   "name": "Leopard moth",
+   "fam": 1,
+   "aliases": [
+    "giant leopard moth"
+   ]
+  },
+  {
+   "id": "oak_processionary_moth",
+   "name": "Oak processionary moth",
+   "fam": 1,
+   "aliases": [
+    "processionary caterpillar",
+    "processionary moth"
+   ]
+  },
+  {
+   "id": "tent_caterpillar",
+   "name": "Tent caterpillar",
+   "fam": 1,
+   "aliases": [
+    "tent caterpillar moth",
+    "eastern tent caterpillar"
+   ]
+  },
+  {
+   "id": "corn_earworm",
+   "name": "Corn earworm",
+   "fam": 1,
+   "aliases": [
+    "earworm moth"
+   ]
+  },
+  {
+   "id": "european_corn_borer",
+   "name": "European corn borer",
+   "fam": 1,
+   "aliases": [
+    "corn borer"
+   ]
+  },
+  {
+   "id": "vampire_moth",
+   "name": "Vampire moth",
+   "fam": 1,
+   "aliases": [
+    "calyptra"
+   ]
+  },
+  {
+   "id": "ghost_moth",
+   "name": "Ghost moth",
+   "fam": 1,
+   "aliases": [
+    "swift moth",
+    "hepialid"
+   ]
+  },
+  {
+   "id": "plume_moth",
+   "name": "Plume moth",
+   "fam": 1,
+   "aliases": [
+    "pterophorid"
+   ]
+  },
+  {
+   "id": "burnet_moth",
+   "name": "Burnet moth",
+   "fam": 1,
+   "aliases": [
+    "six-spot burnet"
+   ]
+  },
+  {
+   "id": "wild_silk_moth",
+   "name": "Wild silk moth",
+   "fam": 1,
+   "aliases": [
+    "tussar silk moth",
+    "muga silk moth",
+    "eri silk moth"
+   ]
+  },
+  {
+   "id": "yucca_moth",
+   "name": "Yucca moth",
+   "fam": 1
+  },
+  {
+   "id": "clearwing_moth",
+   "name": "Clearwing moth",
+   "fam": 1,
+   "aliases": [
+    "hornet moth",
+    "sesiid"
+   ]
+  },
+  {
+   "id": "elephant_hawk_moth",
+   "name": "Elephant hawk-moth",
+   "fam": 1,
+   "aliases": [
+    "deilephila elpenor"
+   ]
+  },
+  {
+   "id": "queen_bee",
+   "name": "Queen bee",
+   "fam": 2
+  },
+  {
+   "id": "drone_bee",
+   "name": "Drone bee",
+   "fam": 1
+  },
+  {
+   "id": "worker_bee",
+   "name": "Worker bee",
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Spider",
+   "note": "arachnid, not an insect"
+  },
+  {
+   "name": "Scorpion",
+   "note": "arachnid, not an insect"
+  },
+  {
+   "name": "Centipede",
+   "note": "myriapod, not an insect"
+  },
+  {
+   "name": "Millipede",
+   "note": "myriapod, not an insect"
+  },
+  {
+   "name": "Tick",
+   "note": "arachnid, not an insect"
+  },
+  {
+   "name": "Mite",
+   "note": "arachnid, not an insect"
+  },
+  {
+   "name": "Chigger",
+   "note": "larval mite, not an insect"
+  },
+  {
+   "name": "Dust mite",
+   "note": "arachnid, not an insect"
+  },
+  {
+   "name": "Harvestman",
+   "note": "arachnid, not an insect"
+  },
+  {
+   "name": "Tarantula",
+   "note": "spider, not an insect"
+  },
+  {
+   "name": "Black widow",
+   "note": "spider, not an insect"
+  },
+  {
+   "name": "Black widow spider",
+   "note": "spider, not an insect"
+  },
+  {
+   "name": "Wolf spider",
+   "note": "spider, not an insect"
+  },
+  {
+   "name": "Jumping spider",
+   "note": "spider, not an insect"
+  },
+  {
+   "name": "Camel spider",
+   "note": "arachnid (solifuge), not an insect"
+  },
+  {
+   "name": "Solifuge",
+   "note": "arachnid, not an insect"
+  },
+  {
+   "name": "Sun spider",
+   "note": "arachnid, not an insect"
+  },
+  {
+   "name": "Whip scorpion",
+   "note": "arachnid, not an insect"
+  },
+  {
+   "name": "Vinegaroon",
+   "note": "arachnid, not an insect"
+  },
+  {
+   "name": "Pseudoscorpion",
+   "note": "arachnid, not an insect"
+  },
+  {
+   "name": "Book scorpion",
+   "note": "arachnid, not an insect"
+  },
+  {
+   "name": "Woodlouse",
+   "note": "crustacean, not an insect"
+  },
+  {
+   "name": "Pill bug",
+   "note": "crustacean, not an insect"
+  },
+  {
+   "name": "Roly-poly",
+   "note": "crustacean, not an insect"
+  },
+  {
+   "name": "Sow bug",
+   "note": "crustacean, not an insect"
+  },
+  {
+   "name": "Slater",
+   "note": "crustacean, not an insect"
+  },
+  {
+   "name": "Sea louse",
+   "note": "crustacean or copepod, not an insect"
+  },
+  {
+   "name": "Sand hopper",
+   "note": "crustacean, not an insect"
+  },
+  {
+   "name": "Beach flea",
+   "note": "crustacean, not an insect"
+  },
+  {
+   "name": "Water flea",
+   "note": "crustacean, not an insect"
+  },
+  {
+   "name": "Krill",
+   "note": "crustacean"
+  },
+  {
+   "name": "Mantis shrimp",
+   "note": "crustacean, not an insect"
+  },
+  {
+   "name": "Larva",
+   "note": "a life stage; name the insect"
+  },
+  {
+   "name": "Nymph",
+   "note": "a life stage or a mythical spirit; name the insect"
+  },
+  {
+   "name": "Shrimp",
+   "note": "crustacean"
+  },
+  {
+   "name": "Crab",
+   "note": "crustacean"
+  },
+  {
+   "name": "Lobster",
+   "note": "crustacean"
+  },
+  {
+   "name": "Barnacle",
+   "note": "crustacean"
+  },
+  {
+   "name": "Earthworm",
+   "note": "annelid worm, not an insect"
+  },
+  {
+   "name": "Worm",
+   "note": "annelid; name a specific insect larva such as a mealworm"
+  },
+  {
+   "name": "Leech",
+   "note": "annelid, not an insect"
+  },
+  {
+   "name": "Slug",
+   "note": "mollusc"
+  },
+  {
+   "name": "Snail",
+   "note": "mollusc"
+  },
+  {
+   "name": "Springtail",
+   "note": "six-legged hexapod but not an insect"
+  },
+  {
+   "name": "Collembola",
+   "note": "six-legged hexapod but not an insect"
+  },
+  {
+   "name": "Proturan",
+   "note": "hexapod but not an insect"
+  },
+  {
+   "name": "Dipluran",
+   "note": "hexapod but not an insect"
+  },
+  {
+   "name": "Velvet worm",
+   "note": "onychophoran, not an insect"
+  },
+  {
+   "name": "Tardigrade",
+   "note": "water bear, not an insect"
+  },
+  {
+   "name": "Water bear",
+   "note": "tardigrade, not an insect"
+  },
+  {
+   "name": "Nematode",
+   "note": "roundworm"
+  },
+  {
+   "name": "Tapeworm",
+   "note": "flatworm"
+  },
+  {
+   "name": "Flatworm",
+   "note": "not an insect"
+  },
+  {
+   "name": "Scolopendra",
+   "note": "centipede"
+  },
+  {
+   "name": "House centipede",
+   "note": "myriapod"
+  },
+  {
+   "name": "Sea spider",
+   "note": "pycnogonid, not an insect"
+  },
+  {
+   "name": "Horseshoe crab",
+   "note": "chelicerate, not an insect"
+  },
+  {
+   "name": "Trilobite",
+   "note": "extinct arthropod, not an insect"
+  },
+  {
+   "name": "Eurypterid",
+   "note": "sea scorpion, not an insect"
+  },
+  {
+   "name": "Sea scorpion",
+   "note": "extinct arthropod, not an insect"
+  },
+  {
+   "name": "Arachnid",
+   "note": "not an insect"
+  },
+  {
+   "name": "Arthropod",
+   "note": "too broad; includes spiders and crustaceans"
+  },
+  {
+   "name": "Invertebrate",
+   "note": "too broad"
+  },
+  {
+   "name": "Insect",
+   "note": "the category itself"
+  },
+  {
+   "name": "Bug",
+   "note": "generic; name a specific insect"
+  },
+  {
+   "name": "Creepy crawly",
+   "note": "generic"
+  },
+  {
+   "name": "Hexapod",
+   "note": "too broad"
+  },
+  {
+   "name": "Cellar spider",
+   "note": "spider, not an insect"
+  },
+  {
+   "name": "Bat",
+   "note": "mammal"
+  },
+  {
+   "name": "Hummingbird",
+   "note": "bird"
+  },
+  {
+   "name": "Swift",
+   "note": "bird"
+  },
+  {
+   "name": "Swallow",
+   "note": "bird"
+  },
+  {
+   "name": "Frog",
+   "note": "amphibian"
+  },
+  {
+   "name": "Lizard",
+   "note": "reptile"
+  },
+  {
+   "name": "Gecko",
+   "note": "reptile"
+  },
+  {
+   "name": "Coral",
+   "note": "cnidarian"
+  },
+  {
+   "name": "Jellyfish",
+   "note": "cnidarian"
+  },
+  {
+   "name": "Sea urchin",
+   "note": "echinoderm"
+  },
+  {
+   "name": "Starfish",
+   "note": "echinoderm"
+  },
+  {
+   "name": "Mothra",
+   "note": "fictional monster"
+  },
+  {
+   "name": "Jiminy Cricket",
+   "note": "fictional character"
+  },
+  {
+   "name": "Beetlejuice",
+   "note": "film character"
+  },
+  {
+   "name": "Spider-Man",
+   "note": "fictional character"
+  },
+  {
+   "name": "Ant-Man",
+   "note": "fictional character"
+  },
+  {
+   "name": "The Beatles",
+   "note": "band"
+  },
+  {
+   "name": "Beatles",
+   "note": "band"
+  },
+  {
+   "name": "Bumble",
+   "note": "dating app"
+  },
+  {
+   "name": "Moth ball",
+   "note": "mothball, not an insect"
+  },
+  {
+   "name": "Butterfly knife",
+   "note": "not an insect"
+  },
+  {
+   "name": "Bee sting",
+   "note": "not an insect"
+  },
+  {
+   "name": "Honey",
+   "note": "product, not an insect"
+  },
+  {
+   "name": "Beeswax",
+   "note": "product, not an insect"
+  },
+  {
+   "name": "Silk",
+   "note": "product, not an insect"
+  },
+  {
+   "name": "Cocoon",
+   "note": "a structure, not an insect"
+  },
+  {
+   "name": "Chrysalis",
+   "note": "a pupa casing; name the insect"
+  },
+  {
+   "name": "Pupa",
+   "note": "a life stage; name the insect"
+  },
+  {
+   "name": "Egg",
+   "note": "not an insect"
+  },
+  {
+   "name": "Hive",
+   "note": "structure"
+  },
+  {
+   "name": "Anthill",
+   "note": "structure"
+  },
+  {
+   "name": "Termite mound",
+   "note": "structure"
+  },
+  {
+   "name": "Web",
+   "note": "structure"
+  },
+  {
+   "name": "Ant farm",
+   "note": "not an insect"
+  },
+  {
+   "name": "Beetle car",
+   "note": "Volkswagen Beetle is a car"
+  },
+  {
+   "name": "Volkswagen Beetle",
+   "note": "a car"
+  },
+  {
+   "name": "Butterfly stroke",
+   "note": "swimming stroke"
+  },
+  {
+   "name": "Dragon",
+   "note": "mythical"
+  },
+  {
+   "name": "Fairy",
+   "note": "mythical"
+  },
+  {
+   "name": "Moth-man",
+   "note": "cryptid"
+  },
+  {
+   "name": "Pokemon",
+   "note": "fictional"
+  },
+  {
+   "name": "Scyther",
+   "note": "fictional"
+  },
+  {
+   "name": "Grasshopper sparrow",
+   "note": "bird"
+  },
+  {
+   "name": "Cricket bat",
+   "note": "sports equipment"
+  },
+  {
+   "name": "Cricket ball",
+   "note": "sports equipment"
+  },
+  {
+   "name": "Cricket frog",
+   "note": "amphibian"
+  },
+  {
+   "name": "Mole",
+   "note": "mammal"
+  },
+  {
+   "name": "Mole rat",
+   "note": "mammal"
+  },
+  {
+   "name": "Ant bear",
+   "note": "aardvark, a mammal"
+  },
+  {
+   "name": "Anteater",
+   "note": "mammal"
+  },
+  {
+   "name": "Aardvark",
+   "note": "mammal"
+  },
+  {
+   "name": "Antelope",
+   "note": "mammal"
+  },
+  {
+   "name": "Bee hummingbird",
+   "note": "bird"
+  },
+  {
+   "name": "Hornbill",
+   "note": "bird"
+  },
+  {
+   "name": "Flycatcher",
+   "note": "bird"
+  },
+  {
+   "name": "Dragonet",
+   "note": "fish"
+  },
+  {
+   "name": "Butterflyfish",
+   "note": "fish"
+  },
+  {
+   "name": "Scorpionfish",
+   "note": "fish"
+  },
+  {
+   "name": "Lionfish",
+   "note": "fish"
+  },
+  {
+   "name": "Sea moth",
+   "note": "fish"
+  },
+  {
+   "name": "Firefish",
+   "note": "fish"
+  },
+  {
+   "name": "Flying fish",
+   "note": "fish"
+  },
+  {
+   "name": "Sea butterfly",
+   "note": "sea snail (pteropod)"
+  },
+  {
+   "name": "Sea slug",
+   "note": "mollusc"
+  },
+  {
+   "name": "Sea cucumber",
+   "note": "echinoderm"
+  },
+  {
+   "name": "Sea mouse",
+   "note": "annelid worm"
+  },
+  {
+   "name": "Fireworm",
+   "note": "annelid worm"
+  },
+  {
+   "name": "Bristle worm",
+   "note": "annelid worm"
+  },
+  {
+   "name": "Earwax",
+   "note": "not an insect"
+  },
+  {
+   "name": "Ent",
+   "note": "fictional tree being"
+  },
+  {
+   "name": "Aunt",
+   "note": "relative, not an insect; did you mean ant?"
+  },
+  {
+   "name": "Mosquitofish",
+   "note": "fish"
+  },
+  {
+   "name": "Gnatcatcher",
+   "note": "bird"
+  },
+  {
+   "name": "Bee-eater",
+   "note": "bird"
+  },
+  {
+   "name": "Antshrike",
+   "note": "bird"
+  },
+  {
+   "name": "Antbird",
+   "note": "bird"
+  },
+  {
+   "name": "Antpitta",
+   "note": "bird"
+  },
+  {
+   "name": "Cicadabird",
+   "note": "bird"
+  },
+  {
+   "name": "Moth orchid",
+   "note": "plant"
+  },
+  {
+   "name": "Butterfly bush",
+   "note": "plant"
+  },
+  {
+   "name": "Dragon fruit",
+   "note": "fruit"
+  },
+  {
+   "name": "Flytrap",
+   "note": "plant"
+  },
+  {
+   "name": "Venus flytrap",
+   "note": "plant"
+  },
+  {
+   "name": "Fly agaric",
+   "note": "mushroom"
+  },
+  {
+   "name": "Honeydew",
+   "note": "melon or aphid secretion"
+  },
+  {
+   "name": "Locust tree",
+   "note": "tree"
+  },
+  {
+   "name": "Grasshopper cocktail",
+   "note": "cocktail"
+  },
+  {
+   "name": "Firefox",
+   "note": "software"
+  },
+  {
+   "name": "Cockatoo",
+   "note": "bird"
+  },
+  {
+   "name": "Cockatiel",
+   "note": "bird"
+  },
+  {
+   "name": "Roach fish",
+   "note": "the roach is also a fish; cockroach counts"
+  },
+  {
+   "name": "Weasel",
+   "note": "mammal"
+  }
+ ],
+ "unsure": [
+  "Daddy longlegs",
+  "Potato bug",
+  "Water bug",
+  "Sand flea"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_insects_by_common_name",
+  "https://en.wikipedia.org/wiki/Insect",
+  "https://en.wikipedia.org/wiki/List_of_insect_orders"
+ ]
+}

@@ -1,0 +1,9 @@
+node_modules/
+*.zip
+longtail.html
+local/site/
+.vault/
+*.enc
+.env
+.env.*
+content/scratch/

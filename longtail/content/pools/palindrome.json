@@ -1,0 +1,1205 @@
+{
+ "promptId": "palindrome",
+ "entries": [
+  {
+   "id": "racecar",
+   "name": "racecar",
+   "fam": 5
+  },
+  {
+   "id": "kayak",
+   "name": "kayak",
+   "aliases": [
+    "kaiak"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "level",
+   "name": "level",
+   "fam": 5
+  },
+  {
+   "id": "radar",
+   "name": "radar",
+   "fam": 5
+  },
+  {
+   "id": "mom",
+   "name": "mom",
+   "fam": 5
+  },
+  {
+   "id": "madam",
+   "name": "madam",
+   "fam": 5
+  },
+  {
+   "id": "civic",
+   "name": "civic",
+   "fam": 4
+  },
+  {
+   "id": "noon",
+   "name": "noon",
+   "fam": 4
+  },
+  {
+   "id": "wow",
+   "name": "wow",
+   "fam": 4
+  },
+  {
+   "id": "dad",
+   "name": "dad",
+   "fam": 4
+  },
+  {
+   "id": "refer",
+   "name": "refer",
+   "fam": 4
+  },
+  {
+   "id": "eye",
+   "name": "eye",
+   "fam": 4
+  },
+  {
+   "id": "pop",
+   "name": "pop",
+   "fam": 4
+  },
+  {
+   "id": "nun",
+   "name": "nun",
+   "fam": 4
+  },
+  {
+   "id": "did",
+   "name": "did",
+   "fam": 4
+  },
+  {
+   "id": "deed",
+   "name": "deed",
+   "fam": 4
+  },
+  {
+   "id": "rotor",
+   "name": "rotor",
+   "fam": 3
+  },
+  {
+   "id": "tenet",
+   "name": "tenet",
+   "fam": 3
+  },
+  {
+   "id": "peep",
+   "name": "peep",
+   "fam": 3
+  },
+  {
+   "id": "poop",
+   "name": "poop",
+   "fam": 3
+  },
+  {
+   "id": "pup",
+   "name": "pup",
+   "fam": 3
+  },
+  {
+   "id": "bob",
+   "name": "bob",
+   "fam": 3
+  },
+  {
+   "id": "eve",
+   "name": "eve",
+   "fam": 3
+  },
+  {
+   "id": "ewe",
+   "name": "ewe",
+   "fam": 3
+  },
+  {
+   "id": "gag",
+   "name": "gag",
+   "fam": 3
+  },
+  {
+   "id": "gig",
+   "name": "gig",
+   "fam": 3
+  },
+  {
+   "id": "tot",
+   "name": "tot",
+   "fam": 3
+  },
+  {
+   "id": "tut",
+   "name": "tut",
+   "fam": 3
+  },
+  {
+   "id": "toot",
+   "name": "toot",
+   "fam": 3
+  },
+  {
+   "id": "boob",
+   "name": "boob",
+   "fam": 3
+  },
+  {
+   "id": "sees",
+   "name": "sees",
+   "fam": 3
+  },
+  {
+   "id": "sis",
+   "name": "sis",
+   "fam": 3
+  },
+  {
+   "id": "mum",
+   "name": "mum",
+   "fam": 3
+  },
+  {
+   "id": "stats",
+   "name": "stats",
+   "fam": 3
+  },
+  {
+   "id": "redder",
+   "name": "redder",
+   "fam": 3
+  },
+  {
+   "id": "deified",
+   "name": "deified",
+   "fam": 3
+  },
+  {
+   "id": "bib",
+   "name": "bib",
+   "fam": 3
+  },
+  {
+   "id": "dud",
+   "name": "dud",
+   "fam": 3
+  },
+  {
+   "id": "pep",
+   "name": "pep",
+   "fam": 3
+  },
+  {
+   "id": "pip",
+   "name": "pip",
+   "fam": 3
+  },
+  {
+   "id": "aha",
+   "name": "aha",
+   "fam": 3
+  },
+  {
+   "id": "huh",
+   "name": "huh",
+   "fam": 3
+  },
+  {
+   "id": "yay",
+   "name": "yay",
+   "fam": 3
+  },
+  {
+   "id": "solos",
+   "name": "solos",
+   "fam": 2
+  },
+  {
+   "id": "sagas",
+   "name": "sagas",
+   "fam": 2
+  },
+  {
+   "id": "reviver",
+   "name": "reviver",
+   "fam": 2
+  },
+  {
+   "id": "rotator",
+   "name": "rotator",
+   "fam": 2
+  },
+  {
+   "id": "repaper",
+   "name": "repaper",
+   "fam": 2
+  },
+  {
+   "id": "sexes",
+   "name": "sexes",
+   "fam": 2
+  },
+  {
+   "id": "minim",
+   "name": "minim",
+   "fam": 2
+  },
+  {
+   "id": "shahs",
+   "name": "shahs",
+   "fam": 2
+  },
+  {
+   "id": "tat",
+   "name": "tat",
+   "fam": 2
+  },
+  {
+   "id": "tit",
+   "name": "tit",
+   "fam": 2
+  },
+  {
+   "id": "pap",
+   "name": "pap",
+   "fam": 2
+  },
+  {
+   "id": "hah",
+   "name": "hah",
+   "fam": 2
+  },
+  {
+   "id": "heh",
+   "name": "heh",
+   "fam": 2
+  },
+  {
+   "id": "eke",
+   "name": "eke",
+   "fam": 2
+  },
+  {
+   "id": "ere",
+   "name": "ere",
+   "fam": 2
+  },
+  {
+   "id": "kook",
+   "name": "kook",
+   "fam": 2
+  },
+  {
+   "id": "naan",
+   "name": "naan",
+   "fam": 2
+  },
+  {
+   "id": "nan",
+   "name": "nan",
+   "fam": 2
+  },
+  {
+   "id": "pullup",
+   "name": "pullup",
+   "fam": 2
+  },
+  {
+   "id": "sus",
+   "name": "sus",
+   "fam": 2
+  },
+  {
+   "id": "anna",
+   "name": "anna",
+   "fam": 1
+  },
+  {
+   "id": "abba",
+   "name": "abba",
+   "fam": 1
+  },
+  {
+   "id": "aba",
+   "name": "aba",
+   "fam": 1
+  },
+  {
+   "id": "aga",
+   "name": "aga",
+   "fam": 1
+  },
+  {
+   "id": "ala",
+   "name": "ala",
+   "fam": 1
+  },
+  {
+   "id": "alula",
+   "name": "alula",
+   "fam": 1
+  },
+  {
+   "id": "ama",
+   "name": "ama",
+   "fam": 1
+  },
+  {
+   "id": "ana",
+   "name": "ana",
+   "fam": 1
+  },
+  {
+   "id": "ava",
+   "name": "ava",
+   "fam": 1
+  },
+  {
+   "id": "awa",
+   "name": "awa",
+   "fam": 1
+  },
+  {
+   "id": "bub",
+   "name": "bub",
+   "fam": 1
+  },
+  {
+   "id": "deked",
+   "name": "deked",
+   "fam": 1
+  },
+  {
+   "id": "deled",
+   "name": "deled",
+   "fam": 1
+  },
+  {
+   "id": "denned",
+   "name": "denned",
+   "fam": 1
+  },
+  {
+   "id": "dewed",
+   "name": "dewed",
+   "fam": 1
+  },
+  {
+   "id": "eme",
+   "name": "eme",
+   "fam": 1
+  },
+  {
+   "id": "halalah",
+   "name": "halalah",
+   "fam": 1
+  },
+  {
+   "id": "hallah",
+   "name": "hallah",
+   "fam": 1
+  },
+  {
+   "id": "keek",
+   "name": "keek",
+   "fam": 1
+  },
+  {
+   "id": "mam",
+   "name": "mam",
+   "fam": 1
+  },
+  {
+   "id": "marram",
+   "name": "marram",
+   "fam": 1
+  },
+  {
+   "id": "mem",
+   "name": "mem",
+   "fam": 1
+  },
+  {
+   "id": "mim",
+   "name": "mim",
+   "fam": 1
+  },
+  {
+   "id": "oho",
+   "name": "oho",
+   "fam": 1
+  },
+  {
+   "id": "oppo",
+   "name": "oppo",
+   "fam": 1
+  },
+  {
+   "id": "otto",
+   "name": "otto",
+   "fam": 1
+  },
+  {
+   "id": "oxo",
+   "name": "oxo",
+   "fam": 1
+  },
+  {
+   "id": "reifier",
+   "name": "reifier",
+   "fam": 1
+  },
+  {
+   "id": "rotavator",
+   "name": "rotavator",
+   "fam": 1
+  },
+  {
+   "id": "selles",
+   "name": "selles",
+   "fam": 1
+  },
+  {
+   "id": "sememes",
+   "name": "sememes",
+   "fam": 1
+  },
+  {
+   "id": "semes",
+   "name": "semes",
+   "fam": 1
+  },
+  {
+   "id": "seres",
+   "name": "seres",
+   "fam": 1
+  },
+  {
+   "id": "sos",
+   "name": "sos",
+   "fam": 1
+  },
+  {
+   "id": "stets",
+   "name": "stets",
+   "fam": 1
+  },
+  {
+   "id": "succus",
+   "name": "succus",
+   "fam": 1
+  },
+  {
+   "id": "sulus",
+   "name": "sulus",
+   "fam": 1
+  },
+  {
+   "id": "terret",
+   "name": "terret",
+   "fam": 1
+  },
+  {
+   "id": "tet",
+   "name": "tet",
+   "fam": 1
+  },
+  {
+   "id": "torot",
+   "name": "torot",
+   "fam": 1
+  },
+  {
+   "id": "ulu",
+   "name": "ulu",
+   "fam": 1
+  },
+  {
+   "id": "vav",
+   "name": "vav",
+   "fam": 1
+  },
+  {
+   "id": "waw",
+   "name": "waw",
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "stressed",
+   "note": "reversed it reads desserts, not itself"
+  },
+  {
+   "name": "desserts",
+   "note": "reversed it reads stressed, not itself"
+  },
+  {
+   "name": "evil",
+   "note": "reversed it reads live"
+  },
+  {
+   "name": "live",
+   "note": "reversed it reads evil"
+  },
+  {
+   "name": "star",
+   "note": "reversed it reads rats"
+  },
+  {
+   "name": "rats",
+   "note": "reversed it reads star"
+  },
+  {
+   "name": "stop",
+   "note": "reversed it reads pots"
+  },
+  {
+   "name": "pots",
+   "note": "reversed it reads stop"
+  },
+  {
+   "name": "spot",
+   "note": "reversed it reads tops"
+  },
+  {
+   "name": "tops",
+   "note": "reversed it reads spot"
+  },
+  {
+   "name": "god",
+   "note": "reversed it reads dog"
+  },
+  {
+   "name": "dog",
+   "note": "reversed it reads god"
+  },
+  {
+   "name": "drawer",
+   "note": "reversed it reads reward"
+  },
+  {
+   "name": "reward",
+   "note": "reversed it reads drawer"
+  },
+  {
+   "name": "diaper",
+   "note": "reversed it reads repaid"
+  },
+  {
+   "name": "repaid",
+   "note": "reversed it reads diaper"
+  },
+  {
+   "name": "lived",
+   "note": "reversed it reads devil"
+  },
+  {
+   "name": "devil",
+   "note": "reversed it reads lived"
+  },
+  {
+   "name": "parts",
+   "note": "reversed it reads strap"
+  },
+  {
+   "name": "strap",
+   "note": "reversed it reads parts"
+  },
+  {
+   "name": "regal",
+   "note": "reversed it reads lager"
+  },
+  {
+   "name": "lager",
+   "note": "reversed it reads regal"
+  },
+  {
+   "name": "straw",
+   "note": "reversed it reads warts"
+  },
+  {
+   "name": "warts",
+   "note": "reversed it reads straw"
+  },
+  {
+   "name": "keep",
+   "note": "reversed it reads peek"
+  },
+  {
+   "name": "peek",
+   "note": "reversed it reads keep"
+  },
+  {
+   "name": "loop",
+   "note": "reversed it reads pool"
+  },
+  {
+   "name": "pool",
+   "note": "reversed it reads loop"
+  },
+  {
+   "name": "ward",
+   "note": "reversed it reads draw"
+  },
+  {
+   "name": "draw",
+   "note": "reversed it reads ward"
+  },
+  {
+   "name": "flow",
+   "note": "reversed it reads wolf"
+  },
+  {
+   "name": "wolf",
+   "note": "reversed it reads flow"
+  },
+  {
+   "name": "nap",
+   "note": "reversed it reads pan"
+  },
+  {
+   "name": "pan",
+   "note": "reversed it reads nap"
+  },
+  {
+   "name": "tip",
+   "note": "reversed it reads pit"
+  },
+  {
+   "name": "pit",
+   "note": "reversed it reads tip"
+  },
+  {
+   "name": "ten",
+   "note": "reversed it reads net"
+  },
+  {
+   "name": "net",
+   "note": "reversed it reads ten"
+  },
+  {
+   "name": "tub",
+   "note": "reversed it reads but"
+  },
+  {
+   "name": "part",
+   "note": "reversed it reads trap"
+  },
+  {
+   "name": "trap",
+   "note": "reversed it reads part"
+  },
+  {
+   "name": "spat",
+   "note": "reversed it reads taps"
+  },
+  {
+   "name": "emit",
+   "note": "reversed it reads time"
+  },
+  {
+   "name": "time",
+   "note": "reversed it reads emit"
+  },
+  {
+   "name": "knits",
+   "note": "reversed it reads stink"
+  },
+  {
+   "name": "denim",
+   "note": "reversed it reads mined"
+  },
+  {
+   "name": "avid",
+   "note": "reversed it reads diva"
+  },
+  {
+   "name": "diva",
+   "note": "reversed it reads avid"
+  },
+  {
+   "name": "gnat",
+   "note": "reversed it reads tang"
+  },
+  {
+   "name": "deliver",
+   "note": "reversed it reads reviled"
+  },
+  {
+   "name": "reed",
+   "note": "reversed it reads deer"
+  },
+  {
+   "name": "deer",
+   "note": "reversed it reads reed"
+  },
+  {
+   "name": "spoons",
+   "note": "reversed it reads snoops"
+  },
+  {
+   "name": "doom",
+   "note": "reversed it reads mood"
+  },
+  {
+   "name": "mood",
+   "note": "reversed it reads doom"
+  },
+  {
+   "name": "step",
+   "note": "reversed it reads pets"
+  },
+  {
+   "name": "pets",
+   "note": "reversed it reads step"
+  },
+  {
+   "name": "pals",
+   "note": "reversed it reads slap"
+  },
+  {
+   "name": "dial",
+   "note": "reversed it reads laid"
+  },
+  {
+   "name": "bat",
+   "note": "reversed it reads tab"
+  },
+  {
+   "name": "rat",
+   "note": "reversed it reads tar"
+  },
+  {
+   "name": "won",
+   "note": "reversed it reads now"
+  },
+  {
+   "name": "was",
+   "note": "reversed it reads saw"
+  },
+  {
+   "name": "saw",
+   "note": "reversed it reads was"
+  },
+  {
+   "name": "bus",
+   "note": "reversed it reads sub"
+  },
+  {
+   "name": "gum",
+   "note": "reversed it reads mug"
+  },
+  {
+   "name": "mad",
+   "note": "reversed it reads dam"
+  },
+  {
+   "name": "pat",
+   "note": "reversed it reads tap"
+  },
+  {
+   "name": "pot",
+   "note": "reversed it reads top"
+  },
+  {
+   "name": "top",
+   "note": "reversed it reads pot"
+  },
+  {
+   "name": "war",
+   "note": "reversed it reads raw"
+  },
+  {
+   "name": "raw",
+   "note": "reversed it reads war"
+  },
+  {
+   "name": "door",
+   "note": "reversed it reads rood"
+  },
+  {
+   "name": "Hannah",
+   "note": "a name, not a dictionary word"
+  },
+  {
+   "name": "Ada",
+   "note": "a name, not a dictionary word"
+  },
+  {
+   "name": "Elle",
+   "note": "a name or French word, not an English dictionary word"
+  },
+  {
+   "name": "Natan",
+   "note": "a name"
+  },
+  {
+   "name": "Aviva",
+   "note": "a name"
+  },
+  {
+   "name": "Asa",
+   "note": "a name"
+  },
+  {
+   "name": "Viv",
+   "note": "a name"
+  },
+  {
+   "name": "Lil",
+   "note": "a name"
+  },
+  {
+   "name": "Malayalam",
+   "note": "the name of a language, a proper noun"
+  },
+  {
+   "name": "Glenelg",
+   "note": "a place name"
+  },
+  {
+   "name": "Wassamassaw",
+   "note": "a place name"
+  },
+  {
+   "name": "Navan",
+   "note": "a place name"
+  },
+  {
+   "name": "Laval",
+   "note": "a place name"
+  },
+  {
+   "name": "Tacocat",
+   "note": "two words (taco cat), not a single word"
+  },
+  {
+   "name": "Never odd or even",
+   "note": "a phrase, not a single word"
+  },
+  {
+   "name": "A man a plan a canal Panama",
+   "note": "a phrase, not a single word"
+  },
+  {
+   "name": "Madam I'm Adam",
+   "note": "a phrase, not a single word"
+  },
+  {
+   "name": "Was it a car or a cat I saw",
+   "note": "a phrase, not a single word"
+  },
+  {
+   "name": "Step on no pets",
+   "note": "a phrase, not a single word"
+  },
+  {
+   "name": "Nurses run",
+   "note": "a phrase, not a single word"
+  },
+  {
+   "name": "Top spot",
+   "note": "two words, not a single word"
+  },
+  {
+   "name": "No lemon no melon",
+   "note": "a phrase, not a single word"
+  },
+  {
+   "name": "Red rum",
+   "note": "two words, not a single word"
+  },
+  {
+   "name": "Senile felines",
+   "note": "a phrase, not a single word"
+  },
+  {
+   "name": "Don't nod",
+   "note": "a phrase, not a single word"
+  },
+  {
+   "name": "Aibohphobia",
+   "note": "joke coinage, not a dictionary word"
+  },
+  {
+   "name": "aa",
+   "note": "only two letters"
+  },
+  {
+   "name": "mm",
+   "note": "only two letters"
+  },
+  {
+   "name": "oo",
+   "note": "only two letters"
+  },
+  {
+   "name": "ee",
+   "note": "only two letters"
+  },
+  {
+   "name": "a",
+   "note": "only one letter"
+  },
+  {
+   "name": "I",
+   "note": "only one letter"
+  },
+  {
+   "name": "TNT",
+   "note": "an abbreviation, not a word"
+  },
+  {
+   "name": "LOL",
+   "note": "an abbreviation, not a word"
+  },
+  {
+   "name": "DVD",
+   "note": "an abbreviation, not a word"
+  },
+  {
+   "name": "hmm",
+   "note": "reversed it reads mmh, so not a palindrome"
+  },
+  {
+   "name": "shh",
+   "note": "reversed it reads hhs, so not a palindrome"
+  },
+  {
+   "name": "brr",
+   "note": "reversed it reads rrb, so not a palindrome"
+  },
+  {
+   "name": "oso",
+   "note": "Spanish, not English"
+  },
+  {
+   "name": "ojo",
+   "note": "Spanish, not English"
+  },
+  {
+   "name": "somos",
+   "note": "Spanish, not English"
+  },
+  {
+   "name": "reconocer",
+   "note": "Spanish, not English"
+  },
+  {
+   "name": "anilina",
+   "note": "Spanish or Portuguese, not English"
+  },
+  {
+   "name": "salas",
+   "note": "Spanish, not English"
+  },
+  {
+   "name": "ressasser",
+   "note": "French, not English"
+  },
+  {
+   "name": "Saippuakivikauppias",
+   "note": "Finnish, not English"
+  },
+  {
+   "name": "Reliefpfeiler",
+   "note": "German, not English"
+  },
+  {
+   "name": "racecars",
+   "note": "the plural is not a palindrome"
+  },
+  {
+   "name": "kayaks",
+   "note": "the plural is not a palindrome"
+  },
+  {
+   "name": "radars",
+   "note": "the plural is not a palindrome"
+  },
+  {
+   "name": "levels",
+   "note": "the plural is not a palindrome"
+  },
+  {
+   "name": "rotors",
+   "note": "the plural is not a palindrome"
+  },
+  {
+   "name": "refers",
+   "note": "not a palindrome"
+  },
+  {
+   "name": "madams",
+   "note": "the plural is not a palindrome"
+  },
+  {
+   "name": "tenets",
+   "note": "the plural is not a palindrome"
+  },
+  {
+   "name": "minims",
+   "note": "the plural is not a palindrome"
+  },
+  {
+   "name": "civics",
+   "note": "not a palindrome"
+  },
+  {
+   "name": "moms",
+   "note": "the plural is not a palindrome"
+  },
+  {
+   "name": "dads",
+   "note": "the plural is not a palindrome"
+  },
+  {
+   "name": "deeds",
+   "note": "the plural is not a palindrome"
+  },
+  {
+   "name": "noons",
+   "note": "the plural is not a palindrome"
+  },
+  {
+   "name": "kayaker",
+   "note": "not a palindrome"
+  },
+  {
+   "name": "leveled",
+   "note": "not a palindrome"
+  },
+  {
+   "name": "madame",
+   "note": "not a palindrome"
+  },
+  {
+   "name": "lever",
+   "note": "not a palindrome"
+  },
+  {
+   "name": "label",
+   "note": "not a palindrome"
+  },
+  {
+   "name": "revive",
+   "note": "not a palindrome"
+  },
+  {
+   "name": "deify",
+   "note": "not a palindrome"
+  },
+  {
+   "name": "civil",
+   "note": "not a palindrome"
+  },
+  {
+   "name": "rotate",
+   "note": "not a palindrome"
+  },
+  {
+   "name": "minimum",
+   "note": "not a palindrome"
+  },
+  {
+   "name": "Adam",
+   "note": "not a palindrome"
+  },
+  {
+   "name": "noun",
+   "note": "not a palindrome"
+  },
+  {
+   "name": "neon",
+   "note": "not a palindrome"
+  },
+  {
+   "name": "pope",
+   "note": "not a palindrome"
+  },
+  {
+   "name": "dead",
+   "note": "not a palindrome"
+  },
+  {
+   "name": "tooth",
+   "note": "not a palindrome"
+  },
+  {
+   "name": "eerie",
+   "note": "not a palindrome"
+  },
+  {
+   "name": "banana",
+   "note": "not a palindrome"
+  },
+  {
+   "name": "stat",
+   "note": "not a palindrome (reverses to tats)"
+  },
+  {
+   "name": "solo",
+   "note": "not a palindrome"
+  },
+  {
+   "name": "saga",
+   "note": "not a palindrome"
+  },
+  {
+   "name": "shah",
+   "note": "not a palindrome"
+  },
+  {
+   "name": "mama",
+   "note": "not a palindrome"
+  },
+  {
+   "name": "papa",
+   "note": "not a palindrome"
+  },
+  {
+   "name": "dada",
+   "note": "not a palindrome"
+  },
+  {
+   "name": "nana",
+   "note": "not a palindrome"
+  },
+  {
+   "name": "tutu",
+   "note": "not a palindrome"
+  },
+  {
+   "name": "yoyo",
+   "note": "not a palindrome"
+  },
+  {
+   "name": "bobo",
+   "note": "not a palindrome"
+  }
+ ],
+ "unsure": [
+  "redivider",
+  "detartrated",
+  "tattarrattat",
+  "kinnikinnik",
+  "zzz",
+  "tut-tut"
+ ],
+ "sources": [
+  "https://raw.githubusercontent.com/dolph/dictionary/master/enable1.txt",
+  "https://raw.githubusercontent.com/jesstess/Scrabble/master/scrabble/sowpods.txt",
+  "https://en.wiktionary.org/wiki/Appendix:English_palindromes"
+ ]
+}

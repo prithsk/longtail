@@ -1,0 +1,2844 @@
+{
+ "promptId": "beach_thing",
+ "entries": [
+  {
+   "id": "sunrise",
+   "name": "Sunrise",
+   "fam": 1
+  },
+  {
+   "id": "sky",
+   "name": "Sky",
+   "aliases": [
+    "blue sky"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cockles",
+   "name": "Cockles",
+   "aliases": [
+    "cockle",
+    "cockle shell",
+    "cockle shells"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ghost_nets",
+   "name": "Ghost nets",
+   "aliases": [
+    "abandoned fishing nets",
+    "old fishing nets"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "parking_lot",
+   "name": "Parking lot",
+   "aliases": [
+    "car park",
+    "beach parking"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "banana_boat",
+   "name": "Banana boat",
+   "aliases": [
+    "banana boat ride"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sand",
+   "name": "Sand",
+   "aliases": [
+    "areia",
+    "sabbia"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "seashell",
+   "name": "Seashell",
+   "aliases": [
+    "shell",
+    "shells",
+    "seashells",
+    "concha",
+    "coquillage",
+    "Muschel",
+    "conchiglia"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "towel",
+   "name": "Towel",
+   "aliases": [
+    "beach towel",
+    "toalla",
+    "serviette de plage",
+    "Handtuch",
+    "toalha",
+    "asciugamano"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "sunscreen",
+   "name": "Sunscreen",
+   "aliases": [
+    "sun cream",
+    "sunblock",
+    "sun lotion",
+    "suntan lotion",
+    "sunscreen lotion",
+    "SPF",
+    "protector solar",
+    "crème solaire",
+    "Sonnencreme",
+    "protetor solar",
+    "crema solare"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "beach_umbrella",
+   "name": "Beach umbrella",
+   "aliases": [
+    "umbrella",
+    "parasol",
+    "sun umbrella",
+    "sunshade umbrella",
+    "sombrilla",
+    "parasol de plage",
+    "Sonnenschirm",
+    "guarda-sol",
+    "ombrellone"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "waves",
+   "name": "Waves",
+   "aliases": [
+    "wave",
+    "ola",
+    "olas",
+    "vagues",
+    "Wellen",
+    "ondas",
+    "onde",
+    "surf"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "water",
+   "name": "Water",
+   "aliases": [
+    "seawater",
+    "agua",
+    "eau"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "ocean",
+   "name": "Ocean",
+   "aliases": [
+    "sea",
+    "the sea",
+    "mar",
+    "mer",
+    "Meer",
+    "oceano"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "sandcastle",
+   "name": "Sandcastle",
+   "aliases": [
+    "castillo de arena",
+    "château de sable",
+    "Sandburg",
+    "castelo de areia",
+    "castello di sabbia"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "seagull",
+   "name": "Seagull",
+   "aliases": [
+    "gull",
+    "seagulls",
+    "gaviota",
+    "mouette",
+    "Möwe",
+    "gabbiano"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "bucket",
+   "name": "Bucket",
+   "aliases": [
+    "pail",
+    "sand bucket",
+    "bucket and spade",
+    "cubo",
+    "seau"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "spade",
+   "name": "Spade",
+   "aliases": [
+    "shovel",
+    "sand shovel",
+    "plastic spade",
+    "pala",
+    "pelle"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "crab",
+   "name": "Crab",
+   "aliases": [
+    "crabs",
+    "cangrejo",
+    "crabe",
+    "Krabbe",
+    "caranguejo",
+    "granchio"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "sunglasses",
+   "name": "Sunglasses",
+   "aliases": [
+    "shades",
+    "sunnies",
+    "gafas de sol",
+    "lunettes de soleil",
+    "Sonnenbrille",
+    "óculos de sol",
+    "occhiali da sole"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "swimsuit",
+   "name": "Swimsuit",
+   "aliases": [
+    "bathing suit",
+    "swimming costume",
+    "cossie",
+    "swimwear",
+    "traje de baño",
+    "maillot de bain",
+    "Badeanzug"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "beach_ball",
+   "name": "Beach ball",
+   "aliases": [
+    "pelota de playa",
+    "ballon de plage",
+    "Wasserball",
+    "ball"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "lifeguard",
+   "name": "Lifeguard",
+   "aliases": [
+    "lifeguards",
+    "lifesaver",
+    "socorrista",
+    "maître-nageur",
+    "Rettungsschwimmer",
+    "salva-vidas",
+    "bagnino"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "surfboard",
+   "name": "Surfboard",
+   "aliases": [
+    "tabla de surf",
+    "planche de surf"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "flip_flops",
+   "name": "Flip-flops",
+   "aliases": [
+    "thongs",
+    "jandals",
+    "chanclas",
+    "chinelos",
+    "infradito"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "sun",
+   "name": "Sun",
+   "aliases": [
+    "sunshine",
+    "sunlight",
+    "sol",
+    "soleil",
+    "Sonne"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "seaweed",
+   "name": "Seaweed",
+   "aliases": [
+    "kelp",
+    "algae",
+    "wrack",
+    "algas",
+    "algues",
+    "Seetang"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "starfish",
+   "name": "Starfish",
+   "aliases": [
+    "sea star",
+    "estrella de mar",
+    "étoile de mer",
+    "Seestern",
+    "stella marina"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "rocks",
+   "name": "Rocks",
+   "aliases": [
+    "rock",
+    "boulders",
+    "rocas",
+    "rochers"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pebbles",
+   "name": "Pebbles",
+   "aliases": [
+    "pebble",
+    "stones",
+    "shingle",
+    "cobbles",
+    "guijarros",
+    "galets"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bikini",
+   "name": "Bikini",
+   "fam": 3
+  },
+  {
+   "id": "jellyfish",
+   "name": "Jellyfish",
+   "aliases": [
+    "méduse",
+    "Qualle",
+    "água-viva"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ice_cream",
+   "name": "Ice cream",
+   "aliases": [
+    "ice cream cone",
+    "helado",
+    "gelato",
+    "sorvete"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "beachgoers",
+   "name": "Beachgoers",
+   "aliases": [
+    "sunbathers",
+    "sunbather",
+    "sunbathing",
+    "tourists",
+    "people",
+    "crowds"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "surfers",
+   "name": "Surfers",
+   "aliases": [
+    "surfer",
+    "surfista"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sunburn",
+   "name": "Sunburn",
+   "aliases": [
+    "sunburnt"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tan",
+   "name": "Tan",
+   "aliases": [
+    "suntan",
+    "tan lines",
+    "bronzage"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hat",
+   "name": "Hat",
+   "aliases": [
+    "sun hat",
+    "straw hat",
+    "beach hat",
+    "sombrero"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cooler",
+   "name": "Cooler",
+   "aliases": [
+    "cool box",
+    "esky",
+    "chilly bin",
+    "ice chest",
+    "cool bag",
+    "nevera"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "beach_chair",
+   "name": "Beach chair",
+   "aliases": [
+    "folding chair",
+    "beach chairs",
+    "silla de playa"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "deck_chair",
+   "name": "Deck chair",
+   "aliases": [
+    "deck chairs"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sun_lounger",
+   "name": "Sun lounger",
+   "aliases": [
+    "lounger",
+    "sunbed",
+    "chaise longue",
+    "lounge chair",
+    "transat",
+    "tumbona",
+    "hamaca de playa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "beach_bag",
+   "name": "Beach bag",
+   "aliases": [
+    "tote bag",
+    "beach tote"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "beach_blanket",
+   "name": "Beach blanket",
+   "aliases": [
+    "picnic blanket",
+    "beach mat",
+    "blanket",
+    "mat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "boogie_board",
+   "name": "Boogie board",
+   "aliases": [
+    "bodyboard"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "frisbee",
+   "name": "Frisbee",
+   "aliases": [
+    "flying disc",
+    "frisbee disc"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "volleyball",
+   "name": "Volleyball",
+   "aliases": [
+    "beach volleyball",
+    "volleyball net",
+    "voleibol de playa"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "kite",
+   "name": "Kite",
+   "aliases": [
+    "kites",
+    "cerf-volant",
+    "pipa"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sand_dunes",
+   "name": "Sand dunes",
+   "aliases": [
+    "dune",
+    "dunes",
+    "sand dune",
+    "dunas"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "driftwood",
+   "name": "Driftwood",
+   "aliases": [
+    "washed-up wood"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sand_dollar",
+   "name": "Sand dollar",
+   "aliases": [
+    "sand dollars"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sea_glass",
+   "name": "Sea glass",
+   "aliases": [
+    "beach glass",
+    "mermaid's tears"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "palm_tree",
+   "name": "Palm tree",
+   "aliases": [
+    "palm trees",
+    "palm",
+    "coconut palm",
+    "palmera",
+    "palmier"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "coconut",
+   "name": "Coconut",
+   "aliases": [
+    "coconuts",
+    "coco"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "boardwalk",
+   "name": "Boardwalk",
+   "aliases": [
+    "promenade",
+    "esplanade",
+    "seafront",
+    "malecón",
+    "paseo marítimo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pier",
+   "name": "Pier",
+   "aliases": [
+    "jetty",
+    "wharf",
+    "muelle",
+    "jetée",
+    "Seebrücke",
+    "molhe"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lighthouse",
+   "name": "Lighthouse",
+   "aliases": [
+    "faro",
+    "phare",
+    "Leuchtturm",
+    "farol"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "boat",
+   "name": "Boat",
+   "aliases": [
+    "boats",
+    "sailboat",
+    "sailing boat",
+    "yacht",
+    "dinghy",
+    "rowing boat",
+    "barco",
+    "bateau"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "fishing_boat",
+   "name": "Fishing boat",
+   "aliases": [
+    "trawler",
+    "fishing trawler"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jet_ski",
+   "name": "Jet ski",
+   "aliases": [
+    "personal watercraft",
+    "waverunner",
+    "sea-doo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "buoy",
+   "name": "Buoy",
+   "aliases": [
+    "buoys",
+    "marker buoy",
+    "boya"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "snorkel",
+   "name": "Snorkel",
+   "aliases": [
+    "snorkel mask",
+    "snorkeling gear",
+    "snorkelling gear",
+    "esnórquel"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "goggles",
+   "name": "Goggles",
+   "aliases": [
+    "swim goggles",
+    "swimming goggles",
+    "gafas de natación"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "diving_mask",
+   "name": "Diving mask",
+   "aliases": [
+    "dive mask",
+    "scuba mask"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "flippers",
+   "name": "Flippers",
+   "aliases": [
+    "swim fins",
+    "fins",
+    "aletas",
+    "palmes"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "wetsuit",
+   "name": "Wetsuit",
+   "aliases": [
+    "neoprene suit"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rash_guard",
+   "name": "Rash guard",
+   "aliases": [
+    "rash vest",
+    "rashie",
+    "swim shirt"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "swim_trunks",
+   "name": "Swim trunks",
+   "aliases": [
+    "trunks",
+    "board shorts",
+    "swimming trunks",
+    "bathing trunks",
+    "swim shorts",
+    "Speedo",
+    "budgie smugglers"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cover_up",
+   "name": "Cover-up",
+   "aliases": [
+    "beach cover-up",
+    "kaftan",
+    "beach dress"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sarong",
+   "name": "Sarong",
+   "aliases": [
+    "pareo",
+    "pareu",
+    "lava-lava",
+    "kanga"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sandals",
+   "name": "Sandals",
+   "aliases": [
+    "sandal",
+    "slides",
+    "sliders"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "water_shoes",
+   "name": "Water shoes",
+   "aliases": [
+    "aqua shoes",
+    "reef shoes",
+    "jelly shoes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "visor",
+   "name": "Visor",
+   "aliases": [
+    "sun visor"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "baseball_cap",
+   "name": "Baseball cap",
+   "aliases": [
+    "cap"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "aloe_vera",
+   "name": "Aloe vera",
+   "aliases": [
+    "aloe",
+    "aloe gel",
+    "after-sun",
+    "after sun lotion"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lip_balm",
+   "name": "Lip balm",
+   "aliases": [
+    "chapstick",
+    "lip salve"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "water_bottle",
+   "name": "Water bottle",
+   "aliases": [
+    "bottle of water",
+    "drinking water",
+    "bottled water"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sandwiches",
+   "name": "Sandwiches",
+   "aliases": [
+    "sandwich",
+    "sarnies"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "picnic",
+   "name": "Picnic",
+   "aliases": [
+    "picnic basket",
+    "picnic hamper",
+    "packed lunch",
+    "hamper"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "snacks",
+   "name": "Snacks",
+   "aliases": [
+    "snack",
+    "crisps",
+    "chips"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fruit",
+   "name": "Fruit",
+   "aliases": [
+    "fruit salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "watermelon",
+   "name": "Watermelon",
+   "aliases": [
+    "sandía",
+    "pastèque",
+    "anguria",
+    "melancia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "beer",
+   "name": "Beer",
+   "aliases": [
+    "beers",
+    "cerveza",
+    "bière"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "soda",
+   "name": "Soda",
+   "aliases": [
+    "soft drinks",
+    "pop",
+    "fizzy drinks",
+    "cans of soda"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cocktail",
+   "name": "Cocktail",
+   "aliases": [
+    "cocktails",
+    "piña colada",
+    "margarita",
+    "daiquiri",
+    "mojito"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "coconut_water",
+   "name": "Coconut water",
+   "fam": 1
+  },
+  {
+   "id": "lemonade",
+   "name": "Lemonade",
+   "fam": 1
+  },
+  {
+   "id": "hot_dog",
+   "name": "Hot dog",
+   "aliases": [
+    "hot dogs"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fish_and_chips",
+   "name": "Fish and chips",
+   "aliases": [
+    "fish & chips"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ice_lolly",
+   "name": "Ice lolly",
+   "aliases": [
+    "popsicle",
+    "ice pop",
+    "ice lollies",
+    "paleta"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "snow_cone",
+   "name": "Snow cone",
+   "aliases": [
+    "shaved ice",
+    "shave ice",
+    "raspado",
+    "granita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cotton_candy",
+   "name": "Cotton candy",
+   "aliases": [
+    "candy floss",
+    "fairy floss"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "funnel_cake",
+   "name": "Funnel cake",
+   "fam": 1
+  },
+  {
+   "id": "saltwater_taffy",
+   "name": "Saltwater taffy",
+   "aliases": [
+    "taffy"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ice_cream_van",
+   "name": "Ice cream van",
+   "aliases": [
+    "ice cream truck",
+    "Mr. Whippy",
+    "Mister Softee",
+    "ice cream stand",
+    "ice cream kiosk"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "food_truck",
+   "name": "Food truck",
+   "aliases": [
+    "snack bar",
+    "beach shack",
+    "kiosk",
+    "refreshment stand",
+    "concession stand"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "beach_bar",
+   "name": "Beach bar",
+   "aliases": [
+    "tiki bar",
+    "chiringuito",
+    "beach club"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "beach_hut",
+   "name": "Beach hut",
+   "aliases": [
+    "beach huts",
+    "beach house",
+    "bathing hut",
+    "beach cabin"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cabana",
+   "name": "Cabana",
+   "aliases": [
+    "beach tent",
+    "sun shelter",
+    "beach shelter",
+    "pop-up tent",
+    "beach cabana",
+    "beach shade",
+    "shade tent",
+    "sun shade"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "windbreak",
+   "name": "Windbreak",
+   "aliases": [
+    "paravent"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hammock",
+   "name": "Hammock",
+   "aliases": [
+    "hamaca",
+    "hamac"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lifeguard_tower",
+   "name": "Lifeguard tower",
+   "aliases": [
+    "lifeguard chair",
+    "lifeguard stand",
+    "lifeguard hut",
+    "lifeguard station",
+    "lifeguard post"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lifebuoy",
+   "name": "Lifebuoy",
+   "aliases": [
+    "life ring",
+    "life preserver",
+    "lifebelt",
+    "ring buoy",
+    "rescue ring",
+    "flotador salvavidas"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rescue_board",
+   "name": "Rescue board",
+   "aliases": [
+    "rescue tube",
+    "rescue can",
+    "torpedo buoy"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "life_jacket",
+   "name": "Life jacket",
+   "aliases": [
+    "life vest",
+    "buoyancy aid",
+    "personal flotation device",
+    "PFD"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "warning_flags",
+   "name": "Warning flags",
+   "aliases": [
+    "flag",
+    "flags",
+    "red flag",
+    "beach flags",
+    "lifeguard flags",
+    "surf flags"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "whistle",
+   "name": "Whistle",
+   "aliases": [
+    "lifeguard whistle"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "signs",
+   "name": "Signs",
+   "aliases": [
+    "beach signs",
+    "no swimming sign",
+    "warning sign"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "showers",
+   "name": "Showers",
+   "aliases": [
+    "beach shower",
+    "outdoor shower",
+    "foot shower",
+    "foot wash"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "changing_rooms",
+   "name": "Changing rooms",
+   "aliases": [
+    "changing room",
+    "changing hut",
+    "changing cubicle",
+    "bathing box"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "toilets",
+   "name": "Toilets",
+   "aliases": [
+    "public toilets",
+    "restrooms",
+    "restroom",
+    "bathrooms",
+    "washrooms"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "trash_can",
+   "name": "Trash can",
+   "aliases": [
+    "bin",
+    "rubbish bin",
+    "garbage can",
+    "litter bin",
+    "waste bin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "litter",
+   "name": "Litter",
+   "aliases": [
+    "trash",
+    "rubbish",
+    "garbage",
+    "plastic",
+    "plastic waste",
+    "plastic bottles",
+    "cigarette butts"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "footprints",
+   "name": "Footprints",
+   "aliases": [
+    "footprint",
+    "footsteps"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tide",
+   "name": "Tide",
+   "aliases": [
+    "tides",
+    "high tide",
+    "low tide",
+    "tideline",
+    "marea"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tide_pools",
+   "name": "Tide pools",
+   "aliases": [
+    "tide pool",
+    "rock pools",
+    "rock pool",
+    "rockpooling"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sea_foam",
+   "name": "Sea foam",
+   "aliases": [
+    "foam",
+    "spume",
+    "sea froth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wind",
+   "name": "Wind",
+   "aliases": [
+    "sea breeze",
+    "breeze",
+    "ocean breeze"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sunset",
+   "name": "Sunset",
+   "aliases": [
+    "sunsets"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "clouds",
+   "name": "Clouds",
+   "aliases": [
+    "cloud"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "horizon",
+   "name": "Horizon",
+   "fam": 1
+  },
+  {
+   "id": "sandbar",
+   "name": "Sandbar",
+   "aliases": [
+    "sandbank",
+    "shoal"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cliffs",
+   "name": "Cliffs",
+   "aliases": [
+    "cliff",
+    "sea cliffs",
+    "bluffs"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "caves",
+   "name": "Caves",
+   "aliases": [
+    "sea cave",
+    "cave",
+    "grotto"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "coral",
+   "name": "Coral",
+   "aliases": [
+    "corals",
+    "coral reef",
+    "reef"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mussels",
+   "name": "Mussels",
+   "aliases": [
+    "mussel",
+    "mussel shells"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "clams",
+   "name": "Clams",
+   "aliases": [
+    "clam",
+    "clam shells",
+    "clamshell"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "oysters",
+   "name": "Oysters",
+   "aliases": [
+    "oyster",
+    "oyster shells"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "scallop_shell",
+   "name": "Scallop shell",
+   "aliases": [
+    "scallops",
+    "scallop"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "conch",
+   "name": "Conch",
+   "aliases": [
+    "conch shell",
+    "conches"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cowrie",
+   "name": "Cowrie",
+   "aliases": [
+    "cowrie shell",
+    "cowry"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "whelk",
+   "name": "Whelk",
+   "aliases": [
+    "whelks",
+    "whelk shell"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "periwinkle",
+   "name": "Periwinkle",
+   "aliases": [
+    "periwinkles",
+    "winkles",
+    "winkle"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "limpet",
+   "name": "Limpet",
+   "aliases": [
+    "limpets"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "barnacles",
+   "name": "Barnacles",
+   "aliases": [
+    "barnacle"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "razor_clam",
+   "name": "Razor clam",
+   "aliases": [
+    "razor shell",
+    "razor clams",
+    "razor shells"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sea_urchin",
+   "name": "Sea urchin",
+   "aliases": [
+    "urchin",
+    "sea urchins",
+    "erizo de mar"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sea_anemone",
+   "name": "Sea anemone",
+   "aliases": [
+    "anemone",
+    "anemones"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sea_cucumber",
+   "name": "Sea cucumber",
+   "aliases": [
+    "sea cucumbers"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sponge",
+   "name": "Sponge",
+   "aliases": [
+    "sea sponge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hermit_crab",
+   "name": "Hermit crab",
+   "aliases": [
+    "hermit crabs"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ghost_crab",
+   "name": "Ghost crab",
+   "fam": 1
+  },
+  {
+   "id": "sand_crab",
+   "name": "Sand crab",
+   "aliases": [
+    "mole crab",
+    "sand crabs"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "horseshoe_crab",
+   "name": "Horseshoe crab",
+   "aliases": [
+    "horseshoe crabs"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sand_hopper",
+   "name": "Sand hopper",
+   "aliases": [
+    "sand flea",
+    "beach flea",
+    "sand fleas"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lugworm",
+   "name": "Lugworm",
+   "aliases": [
+    "lugworm casts",
+    "worm casts",
+    "lugworms"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cuttlebone",
+   "name": "Cuttlebone",
+   "aliases": [
+    "cuttlefish bone"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mermaid_s_purse",
+   "name": "Mermaid's purse",
+   "aliases": [
+    "shark egg case",
+    "egg case",
+    "skate egg case"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fish",
+   "name": "Fish",
+   "aliases": [
+    "fishes",
+    "small fish",
+    "minnows"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "shrimp",
+   "name": "Shrimp",
+   "aliases": [
+    "shrimps",
+    "prawns"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "octopus",
+   "name": "Octopus",
+   "aliases": [
+    "octopi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "seal",
+   "name": "Seal",
+   "aliases": [
+    "seals",
+    "grey seal",
+    "harbor seal",
+    "harbour seal"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sea_lion",
+   "name": "Sea lion",
+   "aliases": [
+    "sea lions"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sea_turtle",
+   "name": "Sea turtle",
+   "aliases": [
+    "turtle",
+    "turtles",
+    "turtle nest",
+    "turtle eggs"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dolphins",
+   "name": "Dolphins",
+   "aliases": [
+    "dolphin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pelican",
+   "name": "Pelican",
+   "aliases": [
+    "pelicans"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sandpiper",
+   "name": "Sandpiper",
+   "aliases": [
+    "sandpipers",
+    "sanderling",
+    "sanderlings"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "plover",
+   "name": "Plover",
+   "aliases": [
+    "plovers"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "oystercatcher",
+   "name": "Oystercatcher",
+   "aliases": [
+    "oystercatchers"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tern",
+   "name": "Tern",
+   "aliases": [
+    "terns"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cormorant",
+   "name": "Cormorant",
+   "aliases": [
+    "cormorants"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "iguana",
+   "name": "Iguana",
+   "aliases": [
+    "iguanas",
+    "marine iguana"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lizard",
+   "name": "Lizard",
+   "aliases": [
+    "lizards"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "flies",
+   "name": "Flies",
+   "aliases": [
+    "fly",
+    "beach flies",
+    "sand flies",
+    "midges"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mosquitoes",
+   "name": "Mosquitoes",
+   "aliases": [
+    "mosquito",
+    "mozzies"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dog",
+   "name": "Dog",
+   "aliases": [
+    "dogs"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "horse",
+   "name": "Horse",
+   "aliases": [
+    "horses",
+    "horse riding on the beach"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "donkey",
+   "name": "Donkey",
+   "aliases": [
+    "donkeys",
+    "donkey rides"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "camel",
+   "name": "Camel",
+   "aliases": [
+    "camels",
+    "camel rides"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "beach_grass",
+   "name": "Beach grass",
+   "aliases": [
+    "marram grass",
+    "marram",
+    "sea oats",
+    "dune grass",
+    "beach grass dunes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sea_grapes",
+   "name": "Sea grapes",
+   "aliases": [
+    "sea grape"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mangroves",
+   "name": "Mangroves",
+   "aliases": [
+    "mangrove"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "stingray",
+   "name": "Stingray",
+   "aliases": [
+    "stingrays",
+    "ray"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fishing_rod",
+   "name": "Fishing rod",
+   "aliases": [
+    "fishing pole",
+    "rod and reel",
+    "fishing line",
+    "fishing"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bait",
+   "name": "Bait",
+   "aliases": [
+    "bait bucket",
+    "fishing bait"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "crab_net",
+   "name": "Crab net",
+   "aliases": [
+    "shrimp net",
+    "dip net",
+    "fishing net",
+    "net"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "crab_line",
+   "name": "Crab line",
+   "aliases": [
+    "crabbing line",
+    "crab pot",
+    "crabbing bucket"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "metal_detector",
+   "name": "Metal detector",
+   "aliases": [
+    "metal detecting",
+    "metal detectorist"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rake",
+   "name": "Rake",
+   "aliases": [
+    "sand rake",
+    "beach rake"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sand_molds",
+   "name": "Sand molds",
+   "aliases": [
+    "sand moulds",
+    "sand toys",
+    "beach toys",
+    "sandcastle molds"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sieve",
+   "name": "Sieve",
+   "aliases": [
+    "sand sieve",
+    "sifter"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "watering_can",
+   "name": "Watering can",
+   "fam": 1
+  },
+  {
+   "id": "water_gun",
+   "name": "Water gun",
+   "aliases": [
+    "water pistol",
+    "squirt gun",
+    "super soaker"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pool_noodle",
+   "name": "Pool noodle",
+   "aliases": [
+    "foam noodle"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "inflatable",
+   "name": "Inflatable",
+   "aliases": [
+    "inflatables",
+    "pool float",
+    "float",
+    "floatie",
+    "floaties",
+    "lilo",
+    "air mattress",
+    "inflatable mattress",
+    "rubber ring",
+    "swim ring",
+    "inner tube",
+    "rubber dinghy",
+    "inflatable flamingo",
+    "inflatable unicorn"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "armbands",
+   "name": "Armbands",
+   "aliases": [
+    "water wings",
+    "arm floats",
+    "puddle jumper"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "swim_cap",
+   "name": "Swim cap",
+   "aliases": [
+    "swimming cap",
+    "bathing cap"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "paddleboard",
+   "name": "Paddleboard",
+   "aliases": [
+    "SUP",
+    "stand-up paddleboard"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kayak",
+   "name": "Kayak",
+   "aliases": [
+    "kayaks"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "skimboard",
+   "name": "Skimboard",
+   "aliases": [
+    "skimboarding"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kiteboard",
+   "name": "Kiteboard",
+   "aliases": [
+    "kitesurfing",
+    "kitesurf",
+    "kiteboarding",
+    "kitesurfer"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "windsurfer",
+   "name": "Windsurfer",
+   "aliases": [
+    "windsurfing",
+    "windsurf board",
+    "sailboard"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "surf_wax",
+   "name": "Surf wax",
+   "aliases": [
+    "board wax",
+    "surfboard wax"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "surf_leash",
+   "name": "Surf leash",
+   "aliases": [
+    "leg rope"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bodyboarders",
+   "name": "Bodyboarders",
+   "aliases": [
+    "bodyboarder"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "paddle_ball",
+   "name": "Paddle ball",
+   "aliases": [
+    "beach tennis",
+    "matkot",
+    "frescobol",
+    "beach bats",
+    "bat and ball"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "football",
+   "name": "Football",
+   "aliases": [
+    "soccer ball",
+    "beach soccer",
+    "American football"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bocce",
+   "name": "Bocce",
+   "aliases": [
+    "boules",
+    "pétanque"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cornhole",
+   "name": "Cornhole",
+   "aliases": [
+    "bean bag toss"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spikeball",
+   "name": "Spikeball",
+   "aliases": [
+    "roundnet"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "beach_cricket",
+   "name": "Beach cricket",
+   "fam": 1
+  },
+  {
+   "id": "sand_sculpture",
+   "name": "Sand sculpture",
+   "aliases": [
+    "sand sculptures",
+    "sand art",
+    "sandcastle competition"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bonfire",
+   "name": "Bonfire",
+   "aliases": [
+    "beach bonfire",
+    "campfire",
+    "fire pit"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "barbecue",
+   "name": "Barbecue",
+   "aliases": [
+    "BBQ",
+    "barbeque",
+    "grill",
+    "disposable barbecue",
+    "braai",
+    "asado"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fireworks",
+   "name": "Fireworks",
+   "fam": 1
+  },
+  {
+   "id": "radio",
+   "name": "Radio",
+   "aliases": [
+    "boombox",
+    "portable speaker",
+    "speaker",
+    "bluetooth speaker",
+    "music"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "book",
+   "name": "Book",
+   "aliases": [
+    "books",
+    "novel",
+    "paperback",
+    "magazine",
+    "magazines",
+    "beach read"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "camera",
+   "name": "Camera",
+   "aliases": [
+    "photos",
+    "selfie"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "phone",
+   "name": "Phone",
+   "aliases": [
+    "mobile phone",
+    "cell phone",
+    "smartphone"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "headphones",
+   "name": "Headphones",
+   "aliases": [
+    "earbuds"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sunscreen_stick",
+   "name": "Sunscreen stick",
+   "aliases": [
+    "zinc",
+    "zinc oxide",
+    "zinc cream"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bug_spray",
+   "name": "Bug spray",
+   "aliases": [
+    "insect repellent",
+    "mosquito repellent"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tissues",
+   "name": "Tissues",
+   "aliases": [
+    "wet wipes",
+    "baby wipes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "thermos",
+   "name": "Thermos",
+   "aliases": [
+    "flask",
+    "vacuum flask"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ice",
+   "name": "Ice",
+   "aliases": [
+    "ice packs",
+    "ice pack",
+    "ice cubes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "umbrella_stand",
+   "name": "Umbrella stand",
+   "aliases": [
+    "umbrella anchor",
+    "umbrella base"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "beach_cart",
+   "name": "Beach cart",
+   "aliases": [
+    "beach wagon",
+    "wagon",
+    "beach trolley"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bicycle",
+   "name": "Bicycle",
+   "aliases": [
+    "bike",
+    "bikes",
+    "beach cruiser"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "beach_buggy",
+   "name": "Beach buggy",
+   "aliases": [
+    "dune buggy",
+    "ATV",
+    "quad bike"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "car",
+   "name": "Car",
+   "aliases": [
+    "cars"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "surf_school",
+   "name": "Surf school",
+   "aliases": [
+    "surf lessons",
+    "surf instructor"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "swimmers",
+   "name": "Swimmers",
+   "aliases": [
+    "swimming"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "children",
+   "name": "Children",
+   "aliases": [
+    "kids"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fishermen",
+   "name": "Fishermen",
+   "aliases": [
+    "fisherman",
+    "anglers",
+    "angler"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vendors",
+   "name": "Vendors",
+   "aliases": [
+    "beach vendors",
+    "hawkers",
+    "sellers"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lifeboat",
+   "name": "Lifeboat",
+   "aliases": [
+    "lifeboats",
+    "lifeboat station",
+    "RNLI"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "speedboat",
+   "name": "Speedboat",
+   "aliases": [
+    "motorboat",
+    "jet boat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "parasailing",
+   "name": "Parasailing",
+   "aliases": [
+    "parasail",
+    "parasailer"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sea_wall",
+   "name": "Sea wall",
+   "aliases": [
+    "breakwater",
+    "groyne",
+    "groynes",
+    "jetty rocks"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "beach_cleaner",
+   "name": "Beach cleaner",
+   "aliases": [
+    "beach cleaning tractor",
+    "beach rake machine"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arcade",
+   "name": "Arcade",
+   "aliases": [
+    "amusement arcade",
+    "arcades",
+    "penny arcade"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "amusement_park",
+   "name": "Amusement park",
+   "aliases": [
+    "fairground",
+    "funfair",
+    "pier rides",
+    "Ferris wheel",
+    "carousel",
+    "roller coaster"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "punch_and_judy",
+   "name": "Punch and Judy",
+   "aliases": [
+    "Punch and Judy show"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mini_golf",
+   "name": "Mini golf",
+   "aliases": [
+    "crazy golf",
+    "miniature golf",
+    "putt-putt"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "souvenir_shop",
+   "name": "Souvenir shop",
+   "aliases": [
+    "gift shop",
+    "souvenirs",
+    "surf shop"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "postcards",
+   "name": "Postcards",
+   "aliases": [
+    "postcard"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "message_in_a_bottle",
+   "name": "Message in a bottle",
+   "aliases": [
+    "bottle with a message"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rope",
+   "name": "Rope",
+   "aliases": [
+    "ropes",
+    "fishing rope"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "coconut_shell",
+   "name": "Coconut shell",
+   "fam": 1
+  },
+  {
+   "id": "bottle_caps",
+   "name": "Bottle caps",
+   "aliases": [
+    "bottle cap"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tent",
+   "name": "Tent",
+   "aliases": [
+    "tents"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "skimming_stones",
+   "name": "Skimming stones",
+   "aliases": [
+    "skipping stones",
+    "stone skimming",
+    "stone skipping",
+    "flat stones"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "moat",
+   "name": "Moat",
+   "aliases": [
+    "sandcastle moat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hole",
+   "name": "Hole",
+   "aliases": [
+    "holes",
+    "holes in the sand",
+    "digging"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sand_angel",
+   "name": "Sand angel",
+   "aliases": [
+    "sand angels"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "seaside_rock",
+   "name": "Seaside rock",
+   "aliases": [
+    "stick of rock"
+   ],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Snow",
+   "note": "not found at a beach in normal conditions"
+  },
+  {
+   "name": "Snowman",
+   "note": "a winter thing, not a beach thing"
+  },
+  {
+   "name": "Snowball",
+   "note": "a winter thing"
+  },
+  {
+   "name": "Snowboard",
+   "note": "a winter sport board; the beach board is a surfboard"
+  },
+  {
+   "name": "Snowmobile",
+   "note": "a winter vehicle"
+  },
+  {
+   "name": "Snow shovel",
+   "note": "a winter tool; the beach tool is a spade"
+  },
+  {
+   "name": "Sled",
+   "note": "a winter thing"
+  },
+  {
+   "name": "Sledge",
+   "note": "a winter thing"
+  },
+  {
+   "name": "Toboggan",
+   "note": "a winter thing"
+  },
+  {
+   "name": "Skis",
+   "note": "a winter sport item"
+  },
+  {
+   "name": "Ski",
+   "note": "a winter sport item"
+  },
+  {
+   "name": "Ski lift",
+   "note": "a mountain thing"
+  },
+  {
+   "name": "Ice skates",
+   "note": "a winter sport item"
+  },
+  {
+   "name": "Hockey stick",
+   "note": "not a beach thing"
+  },
+  {
+   "name": "Hockey puck",
+   "note": "not a beach thing"
+  },
+  {
+   "name": "Igloo",
+   "note": "a snow house"
+  },
+  {
+   "name": "Icicle",
+   "note": "a winter thing"
+  },
+  {
+   "name": "Iceberg",
+   "note": "found in polar seas, not at a beach"
+  },
+  {
+   "name": "Glacier",
+   "note": "a mountain or polar feature"
+  },
+  {
+   "name": "Mittens",
+   "note": "winter clothing"
+  },
+  {
+   "name": "Earmuffs",
+   "note": "winter clothing"
+  },
+  {
+   "name": "Parka",
+   "note": "winter clothing"
+  },
+  {
+   "name": "Winter coat",
+   "note": "winter clothing"
+  },
+  {
+   "name": "Wool sweater",
+   "note": "winter clothing"
+  },
+  {
+   "name": "Thermal underwear",
+   "note": "winter clothing"
+  },
+  {
+   "name": "Snow boots",
+   "note": "winter footwear"
+  },
+  {
+   "name": "Fireplace",
+   "note": "an indoor thing"
+  },
+  {
+   "name": "Radiator",
+   "note": "an indoor thing"
+  },
+  {
+   "name": "Christmas tree",
+   "note": "a holiday decoration"
+  },
+  {
+   "name": "Pumpkin",
+   "note": "an autumn thing"
+  },
+  {
+   "name": "Scarecrow",
+   "note": "a farm thing"
+  },
+  {
+   "name": "Haystack",
+   "note": "a farm thing"
+  },
+  {
+   "name": "Tractor",
+   "note": "a farm vehicle"
+  },
+  {
+   "name": "Barn",
+   "note": "a farm building"
+  },
+  {
+   "name": "Sheep",
+   "note": "a farm animal"
+  },
+  {
+   "name": "Tumbleweed",
+   "note": "a desert plant"
+  },
+  {
+   "name": "Sandstorm",
+   "note": "a desert event"
+  },
+  {
+   "name": "Sandpaper",
+   "note": "an abrasive, not a beach thing"
+  },
+  {
+   "name": "Sand trap",
+   "note": "a golf bunker"
+  },
+  {
+   "name": "Sandbox",
+   "note": "a playground thing"
+  },
+  {
+   "name": "Sandman",
+   "note": "a folklore figure"
+  },
+  {
+   "name": "Mountain",
+   "note": "not a beach thing"
+  },
+  {
+   "name": "Volcano",
+   "note": "not a beach thing"
+  },
+  {
+   "name": "Moose",
+   "note": "a forest animal"
+  },
+  {
+   "name": "Polar bear",
+   "note": "an Arctic animal"
+  },
+  {
+   "name": "Squirrel",
+   "note": "a park and forest animal"
+  },
+  {
+   "name": "Elephant",
+   "note": "not a beach thing"
+  },
+  {
+   "name": "Giraffe",
+   "note": "not a beach thing"
+  },
+  {
+   "name": "Lion",
+   "note": "not a beach thing"
+  },
+  {
+   "name": "Tiger",
+   "note": "not a beach thing"
+  },
+  {
+   "name": "Zebra",
+   "note": "not a beach thing"
+  },
+  {
+   "name": "Mermaid",
+   "note": "mythical"
+  },
+  {
+   "name": "Kraken",
+   "note": "mythical"
+  },
+  {
+   "name": "Loch Ness Monster",
+   "note": "mythical"
+  },
+  {
+   "name": "Office",
+   "note": "not a beach thing"
+  },
+  {
+   "name": "Desk",
+   "note": "an office thing"
+  },
+  {
+   "name": "Cubicle",
+   "note": "an office thing"
+  },
+  {
+   "name": "Stapler",
+   "note": "an office thing"
+  },
+  {
+   "name": "Filing cabinet",
+   "note": "an office thing"
+  },
+  {
+   "name": "Computer",
+   "note": "not commonly found at a beach"
+  },
+  {
+   "name": "Printer",
+   "note": "an office thing"
+  },
+  {
+   "name": "Chalkboard",
+   "note": "a classroom thing"
+  },
+  {
+   "name": "Homework",
+   "note": "not a beach thing"
+  },
+  {
+   "name": "Textbook",
+   "note": "not a beach thing"
+  },
+  {
+   "name": "Television",
+   "note": "an indoor thing"
+  },
+  {
+   "name": "Couch",
+   "note": "an indoor thing"
+  },
+  {
+   "name": "Sofa",
+   "note": "an indoor thing"
+  },
+  {
+   "name": "Bed",
+   "note": "an indoor thing"
+  },
+  {
+   "name": "Bathtub",
+   "note": "an indoor thing"
+  },
+  {
+   "name": "Refrigerator",
+   "note": "an indoor thing; a cooler goes to the beach"
+  },
+  {
+   "name": "Fridge",
+   "note": "an indoor thing; a cooler goes to the beach"
+  },
+  {
+   "name": "Oven",
+   "note": "an indoor thing"
+  },
+  {
+   "name": "Microwave",
+   "note": "an indoor thing"
+  },
+  {
+   "name": "Dishwasher",
+   "note": "an indoor thing"
+  },
+  {
+   "name": "Washing machine",
+   "note": "an indoor thing"
+  },
+  {
+   "name": "Vacuum cleaner",
+   "note": "an indoor thing"
+  },
+  {
+   "name": "Elevator",
+   "note": "not a beach thing"
+  },
+  {
+   "name": "Escalator",
+   "note": "not a beach thing"
+  },
+  {
+   "name": "Subway",
+   "note": "not a beach thing"
+  },
+  {
+   "name": "Skyscraper",
+   "note": "not a beach thing"
+  },
+  {
+   "name": "Traffic light",
+   "note": "not a beach thing"
+  },
+  {
+   "name": "Bowling ball",
+   "note": "not a beach thing"
+  },
+  {
+   "name": "Ice rink",
+   "note": "not a beach thing"
+  },
+  {
+   "name": "Treadmill",
+   "note": "not a beach thing"
+  },
+  {
+   "name": "Hot water bottle",
+   "note": "not a beach thing"
+  },
+  {
+   "name": "Electric blanket",
+   "note": "not a beach thing"
+  },
+  {
+   "name": "Tuxedo",
+   "note": "formal wear"
+  },
+  {
+   "name": "Wedding dress",
+   "note": "formal wear"
+  },
+  {
+   "name": "High heels",
+   "note": "not beach footwear"
+  },
+  {
+   "name": "Necktie",
+   "note": "formal wear"
+  },
+  {
+   "name": "Briefcase",
+   "note": "an office thing"
+  },
+  {
+   "name": "Lawn mower",
+   "note": "a garden tool"
+  },
+  {
+   "name": "Leaf blower",
+   "note": "a garden tool"
+  },
+  {
+   "name": "Snow chains",
+   "note": "a winter car item"
+  },
+  {
+   "name": "Swimming pool",
+   "note": "a pool is not a beach"
+  },
+  {
+   "name": "Pool table",
+   "note": "not a beach thing"
+  },
+  {
+   "name": "Hot chocolate",
+   "note": "a winter drink"
+  },
+  {
+   "name": "Soup",
+   "note": "not a beach thing"
+  },
+  {
+   "name": "Sunflower",
+   "note": "a field plant"
+  },
+  {
+   "name": "Sunday",
+   "note": "a day of the week"
+  },
+  {
+   "name": "Beech",
+   "note": "a tree; the word you want is beach"
+  },
+  {
+   "name": "Beech tree",
+   "note": "a forest tree"
+  }
+ ],
+ "unsure": [
+  "Shark",
+  "Penguin",
+  "Laptop",
+  "Buried treasure"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Beach",
+  "https://en.wikipedia.org/wiki/Seashell"
+ ]
+}

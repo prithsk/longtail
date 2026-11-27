@@ -1,0 +1,3589 @@
+{
+"promptId": "programming_language",
+"entries": [
+{
+"id": "python",
+"name": "Python",
+"aliases": [
+"Pyhton",
+"Phyton",
+"Pyton",
+"Python 3",
+"Python 2"
+],
+"fam": 5
+},
+{
+"id": "javascript",
+"name": "JavaScript",
+"aliases": [
+"JS",
+"ECMAScript",
+"ES6",
+"ES2015",
+"Javascipt",
+"Javscript",
+"Javasript"
+],
+"fam": 5
+},
+{
+"id": "java",
+"name": "Java",
+"aliases": [
+"Java SE"
+],
+"fam": 5
+},
+{
+"id": "c_plus_plus",
+"name": "C plus plus",
+"aliases": [
+"CPP",
+"Cxx",
+"C plus plus programming"
+],
+"fam": 5
+},
+{
+"id": "c",
+"name": "C",
+"aliases": [
+"ANSI C",
+"C89",
+"C99",
+"C language",
+"C programming language"
+],
+"fam": 5
+},
+{
+"id": "c_sharp",
+"name": "C sharp",
+"aliases": [
+"C sharp .NET",
+"Csharp language"
+],
+"fam": 4
+},
+{
+"id": "html",
+"name": "HTML",
+"aliases": [
+"HTML5",
+"Hypertext Markup Language",
+"HyperText Markup Language 5"
+],
+"fam": 4
+},
+{
+"id": "sql",
+"name": "SQL",
+"aliases": [
+"Structured Query Language",
+"Standard SQL",
+"ANSI SQL"
+],
+"fam": 4
+},
+{
+"id": "ruby",
+"name": "Ruby",
+"aliases": [
+"Ruby lang"
+],
+"fam": 4
+},
+{
+"id": "php",
+"name": "PHP",
+"aliases": [
+"PHP: Hypertext Preprocessor",
+"Personal Home Page",
+"PHP 8"
+],
+"fam": 4
+},
+{
+"id": "swift",
+"name": "Swift",
+"aliases": [
+"Swift lang",
+"Apple Swift"
+],
+"fam": 4
+},
+{
+"id": "go",
+"name": "Go",
+"aliases": [
+"Golang"
+],
+"fam": 4
+},
+{
+"id": "rust",
+"name": "Rust",
+"aliases": [
+"Rustlang"
+],
+"fam": 4
+},
+{
+"id": "typescript",
+"name": "TypeScript",
+"aliases": [
+"TS"
+],
+"fam": 4
+},
+{
+"id": "kotlin",
+"name": "Kotlin",
+"aliases": [
+"Kotlin lang"
+],
+"fam": 4
+},
+{
+"id": "css",
+"name": "CSS",
+"aliases": [
+"CSS3",
+"Cascading Style Sheets"
+],
+"fam": 4
+},
+{
+"id": "r",
+"name": "R",
+"aliases": [
+"R language",
+"R lang"
+],
+"fam": 3
+},
+{
+"id": "assembly_language",
+"name": "Assembly language",
+"aliases": [
+"Assembly",
+"Assembler",
+"Assembler language",
+"asm",
+"Assembly code"
+],
+"fam": 3
+},
+{
+"id": "perl",
+"name": "Perl",
+"aliases": [
+"Perl 5"
+],
+"fam": 3
+},
+{
+"id": "matlab",
+"name": "MATLAB",
+"aliases": [
+"Matlab language",
+"MATrix LABoratory"
+],
+"fam": 3
+},
+{
+"id": "scratch",
+"name": "Scratch",
+"aliases": [
+"MIT Scratch",
+"Scratch 3"
+],
+"fam": 3
+},
+{
+"id": "basic",
+"name": "BASIC",
+"aliases": [
+"Beginner's All-purpose Symbolic Instruction Code",
+"Basic language",
+"Dartmouth BASIC"
+],
+"fam": 3
+},
+{
+"id": "visual_basic",
+"name": "Visual Basic",
+"aliases": [
+"VB",
+"VB6",
+"Visual Basic 6",
+"Visual Basic classic",
+"Classic Visual Basic"
+],
+"fam": 3
+},
+{
+"id": "fortran",
+"name": "Fortran",
+"aliases": [
+"Formula Translation",
+"Fortran 77",
+"Fortran 90",
+"Fortran 95",
+"F77",
+"F90"
+],
+"fam": 3
+},
+{
+"id": "cobol",
+"name": "COBOL",
+"aliases": [
+"Common Business-Oriented Language",
+"Cobol 85"
+],
+"fam": 3
+},
+{
+"id": "lua",
+"name": "Lua",
+"aliases": [
+"Lua lang"
+],
+"fam": 3
+},
+{
+"id": "scala",
+"name": "Scala",
+"aliases": [
+"Scala lang"
+],
+"fam": 3
+},
+{
+"id": "haskell",
+"name": "Haskell",
+"aliases": [
+"Haskel",
+"Haskell98",
+"Haskell 2010"
+],
+"fam": 3
+},
+{
+"id": "objective_c",
+"name": "Objective-C",
+"aliases": [
+"ObjC"
+],
+"fam": 3
+},
+{
+"id": "pascal",
+"name": "Pascal",
+"aliases": [
+"Turbo Pascal",
+"Pascal language"
+],
+"fam": 3
+},
+{
+"id": "lisp",
+"name": "Lisp",
+"aliases": [
+"LISP 1.5",
+"Lisp language"
+],
+"fam": 3
+},
+{
+"id": "bash",
+"name": "Bash",
+"aliases": [
+"Bourne Again Shell",
+"Bash script",
+"Bash scripting",
+"GNU Bash"
+],
+"fam": 3
+},
+{
+"id": "dart",
+"name": "Dart",
+"aliases": [
+"Dartlang"
+],
+"fam": 3
+},
+{
+"id": "xml",
+"name": "XML",
+"aliases": [
+"Extensible Markup Language"
+],
+"fam": 3
+},
+{
+"id": "julia",
+"name": "Julia",
+"aliases": [
+"Julia lang"
+],
+"fam": 3
+},
+{
+"id": "shell_script",
+"name": "Shell script",
+"aliases": [
+"sh",
+"Bourne shell",
+"Shell scripting",
+"Unix shell",
+"Unix shell script",
+"POSIX shell"
+],
+"fam": 3
+},
+{
+"id": "powershell",
+"name": "PowerShell",
+"aliases": [
+"Windows PowerShell",
+"pwsh"
+],
+"fam": 2
+},
+{
+"id": "object_pascal",
+"name": "Object Pascal",
+"aliases": [
+"Delphi",
+"Delphi language",
+"Embarcadero Delphi",
+"Borland Delphi"
+],
+"fam": 2
+},
+{
+"id": "elixir",
+"name": "Elixir",
+"aliases": [
+"Elixer",
+"Elixir lang"
+],
+"fam": 2
+},
+{
+"id": "erlang",
+"name": "Erlang",
+"aliases": [
+"Erlang OTP"
+],
+"fam": 2
+},
+{
+"id": "clojure",
+"name": "Clojure",
+"aliases": [
+"Clojure lang"
+],
+"fam": 2
+},
+{
+"id": "f_sharp",
+"name": "F sharp",
+"aliases": [
+"F#"
+],
+"fam": 2
+},
+{
+"id": "groovy",
+"name": "Groovy",
+"aliases": [
+"Apache Groovy",
+"Groovy lang"
+],
+"fam": 2
+},
+{
+"id": "prolog",
+"name": "Prolog",
+"aliases": [
+"SWI-Prolog",
+"Programming in Logic"
+],
+"fam": 2
+},
+{
+"id": "ada",
+"name": "Ada",
+"aliases": [
+"Ada 95",
+"Ada 2012",
+"Ada83"
+],
+"fam": 2
+},
+{
+"id": "scheme",
+"name": "Scheme",
+"aliases": [
+"Scheme language",
+"MIT Scheme"
+],
+"fam": 2
+},
+{
+"id": "racket",
+"name": "Racket",
+"aliases": [
+"PLT Scheme"
+],
+"fam": 1
+},
+{
+"id": "ocaml",
+"name": "OCaml",
+"aliases": [
+"Objective Caml",
+"Ocaml lang"
+],
+"fam": 2
+},
+{
+"id": "smalltalk",
+"name": "Smalltalk",
+"aliases": [
+"Smalltalk-80"
+],
+"fam": 2
+},
+{
+"id": "logo",
+"name": "Logo",
+"aliases": [
+"Logo language",
+"Turtle Logo",
+"LOGO programming"
+],
+"fam": 2
+},
+{
+"id": "visual_basic_net",
+"name": "Visual Basic .NET",
+"aliases": [
+"VB.NET",
+"Visual Basic dotnet"
+],
+"fam": 2
+},
+{
+"id": "vba",
+"name": "VBA",
+"aliases": [
+"Visual Basic for Applications",
+"Excel VBA",
+"Excel macros VBA"
+],
+"fam": 2
+},
+{
+"id": "vbscript",
+"name": "VBScript",
+"aliases": [
+"Visual Basic Scripting Edition"
+],
+"fam": 1
+},
+{
+"id": "solidity",
+"name": "Solidity",
+"aliases": [
+"Solidity lang"
+],
+"fam": 2
+},
+{
+"id": "markdown",
+"name": "Markdown",
+"aliases": [
+"Markdown language"
+],
+"fam": 2
+},
+{
+"id": "latex",
+"name": "LaTeX",
+"aliases": [
+"LaTeX2e",
+"Lamport TeX"
+],
+"fam": 2
+},
+{
+"id": "common_lisp",
+"name": "Common Lisp",
+"aliases": [
+"ANSI Common Lisp"
+],
+"fam": 2
+},
+{
+"id": "tex",
+"name": "TeX",
+"aliases": [
+"Knuth TeX",
+"Plain TeX"
+],
+"fam": 1
+},
+{
+"id": "actionscript",
+"name": "ActionScript",
+"aliases": [
+"AS3",
+"ActionScript 3"
+],
+"fam": 2
+},
+{
+"id": "elm",
+"name": "Elm",
+"aliases": [
+"Elm lang"
+],
+"fam": 1
+},
+{
+"id": "crystal",
+"name": "Crystal",
+"aliases": [
+"Crystal lang"
+],
+"fam": 1
+},
+{
+"id": "nim",
+"name": "Nim",
+"aliases": [
+"Nimrod",
+"Nim lang"
+],
+"fam": 1
+},
+{
+"id": "zig",
+"name": "Zig",
+"aliases": [
+"Ziglang"
+],
+"fam": 2
+},
+{
+"id": "haxe",
+"name": "Haxe",
+"aliases": [
+"Haxe lang"
+],
+"fam": 1
+},
+{
+"id": "coffeescript",
+"name": "CoffeeScript",
+"aliases": [],
+"fam": 2
+},
+{
+"id": "wolfram_language",
+"name": "Wolfram Language",
+"aliases": [
+"Mathematica",
+"Mathematica language",
+"Wolfram Mathematica"
+],
+"fam": 2
+},
+{
+"id": "sas",
+"name": "SAS",
+"aliases": [
+"SAS language",
+"Statistical Analysis System"
+],
+"fam": 2
+},
+{
+"id": "apex",
+"name": "Apex",
+"aliases": [
+"Salesforce Apex"
+],
+"fam": 1
+},
+{
+"id": "abap",
+"name": "ABAP",
+"aliases": [
+"Advanced Business Application Programming",
+"SAP ABAP"
+],
+"fam": 1
+},
+{
+"id": "pl_sql",
+"name": "PL/SQL",
+"aliases": [
+"Oracle PL/SQL"
+],
+"fam": 2
+},
+{
+"id": "t_sql",
+"name": "T-SQL",
+"aliases": [
+"Transact-SQL"
+],
+"fam": 1
+},
+{
+"id": "graphql",
+"name": "GraphQL",
+"aliases": [],
+"fam": 2
+},
+{
+"id": "vhdl",
+"name": "VHDL",
+"aliases": [
+"VHSIC Hardware Description Language"
+],
+"fam": 2
+},
+{
+"id": "verilog",
+"name": "Verilog",
+"aliases": [
+"Verilog HDL"
+],
+"fam": 2
+},
+{
+"id": "tcl",
+"name": "Tcl",
+"aliases": [
+"Tool Command Language",
+"Tcl/Tk"
+],
+"fam": 2
+},
+{
+"id": "awk",
+"name": "AWK",
+"aliases": [
+"gawk",
+"GNU Awk",
+"nawk"
+],
+"fam": 2
+},
+{
+"id": "applescript",
+"name": "AppleScript",
+"aliases": [],
+"fam": 2
+},
+{
+"id": "raku",
+"name": "Raku",
+"aliases": [
+"Perl 6",
+"Rakudo"
+],
+"fam": 1
+},
+{
+"id": "hack",
+"name": "Hack",
+"aliases": [
+"Hack lang"
+],
+"fam": 1
+},
+{
+"id": "mojo",
+"name": "Mojo",
+"aliases": [
+"Mojo lang"
+],
+"fam": 1
+},
+{
+"id": "d",
+"name": "D",
+"aliases": [
+"D language",
+"Dlang",
+"D programming language"
+],
+"fam": 2
+},
+{
+"id": "lean",
+"name": "Lean",
+"aliases": [
+"Lean 4",
+"Lean prover",
+"Lean theorem prover"
+],
+"fam": 1
+},
+{
+"id": "coq",
+"name": "Coq",
+"aliases": [
+"Rocq",
+"Rocq Prover",
+"Coq proof assistant",
+"Gallina"
+],
+"fam": 1
+},
+{
+"id": "postscript",
+"name": "PostScript",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "processing",
+"name": "Processing",
+"aliases": [
+"Processing language",
+"Processing.org"
+],
+"fam": 1
+},
+{
+"id": "gdscript",
+"name": "GDScript",
+"aliases": [
+"Godot script"
+],
+"fam": 1
+},
+{
+"id": "luau",
+"name": "Luau",
+"aliases": [
+"Roblox Lua"
+],
+"fam": 1
+},
+{
+"id": "emacs_lisp",
+"name": "Emacs Lisp",
+"aliases": [
+"Elisp",
+"ELisp language"
+],
+"fam": 1
+},
+{
+"id": "octave",
+"name": "Octave",
+"aliases": [
+"GNU Octave"
+],
+"fam": 1
+},
+{
+"id": "simula",
+"name": "Simula",
+"aliases": [
+"Simula 67"
+],
+"fam": 1
+},
+{
+"id": "algol",
+"name": "ALGOL",
+"aliases": [
+"ALGOL 60",
+"ALGOL 58",
+"Algorithmic Language"
+],
+"fam": 2
+},
+{
+"id": "apl",
+"name": "APL",
+"aliases": [
+"APL language"
+],
+"fam": 2
+},
+{
+"id": "forth",
+"name": "Forth",
+"aliases": [
+"Forth language"
+],
+"fam": 2
+},
+{
+"id": "pl_i",
+"name": "PL/I",
+"aliases": [
+"PL/1",
+"Programming Language One"
+],
+"fam": 1
+},
+{
+"id": "standard_ml",
+"name": "Standard ML",
+"aliases": [
+"SML",
+"SML/NJ"
+],
+"fam": 2
+},
+{
+"id": "q_sharp",
+"name": "Q sharp",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "clojurescript",
+"name": "ClojureScript",
+"aliases": [
+"CLJS"
+],
+"fam": 1
+},
+{
+"id": "purescript",
+"name": "PureScript",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "rescript",
+"name": "ReScript",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "reason",
+"name": "Reason",
+"aliases": [
+"ReasonML"
+],
+"fam": 1
+},
+{
+"id": "sass",
+"name": "Sass",
+"aliases": [
+"SCSS",
+"Syntactically Awesome Style Sheets"
+],
+"fam": 2
+},
+{
+"id": "brainfuck",
+"name": "Brainfuck",
+"aliases": [
+"Brainf*ck",
+"Brainf**k"
+],
+"fam": 2
+},
+{
+"id": "cython",
+"name": "Cython",
+"aliases": [
+"Cython language"
+],
+"fam": 1
+},
+{
+"id": "vala",
+"name": "Vala",
+"aliases": [
+"Vala language"
+],
+"fam": 1
+},
+{
+"id": "ballerina",
+"name": "Ballerina",
+"aliases": [
+"Ballerina lang"
+],
+"fam": 1
+},
+{
+"id": "gleam",
+"name": "Gleam",
+"aliases": [
+"Gleam lang"
+],
+"fam": 1
+},
+{
+"id": "idris",
+"name": "Idris",
+"aliases": [
+"Idris 2"
+],
+"fam": 1
+},
+{
+"id": "agda",
+"name": "Agda",
+"aliases": [
+"Agda language"
+],
+"fam": 1
+},
+{
+"id": "systemverilog",
+"name": "SystemVerilog",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "autohotkey",
+"name": "AutoHotkey",
+"aliases": [
+"AHK"
+],
+"fam": 1
+},
+{
+"id": "batch_file",
+"name": "Batch file",
+"aliases": [
+"Batch script",
+"Windows batch",
+"DOS batch",
+"cmd script",
+"Batch file language",
+"Batch programming"
+],
+"fam": 2
+},
+{
+"id": "zsh",
+"name": "Zsh",
+"aliases": [
+"Z shell"
+],
+"fam": 1
+},
+{
+"id": "small_basic",
+"name": "Small Basic",
+"aliases": [
+"Microsoft Small Basic"
+],
+"fam": 1
+},
+{
+"id": "qbasic",
+"name": "QBasic",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "max_msp",
+"name": "Max/MSP",
+"aliases": [
+"Max/MSP/Jitter"
+],
+"fam": 1
+},
+{
+"id": "labview",
+"name": "LabVIEW",
+"aliases": [
+"LabVIEW G",
+"G programming language"
+],
+"fam": 1
+},
+{
+"id": "snap",
+"name": "Snap!",
+"aliases": [
+"Snap Berkeley",
+"Build Your Own Blocks"
+],
+"fam": 1
+},
+{
+"id": "b",
+"name": "B",
+"aliases": [
+"B language",
+"B programming language"
+],
+"fam": 1
+},
+{
+"id": "bcpl",
+"name": "BCPL",
+"aliases": [
+"Basic Combined Programming Language"
+],
+"fam": 1
+},
+{
+"id": "cpl",
+"name": "CPL",
+"aliases": [
+"Combined Programming Language"
+],
+"fam": 1
+},
+{
+"id": "algol_68",
+"name": "ALGOL 68",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "algol_w",
+"name": "ALGOL W",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "j",
+"name": "J",
+"aliases": [
+"J language",
+"J programming language"
+],
+"fam": 1
+},
+{
+"id": "k",
+"name": "K",
+"aliases": [
+"K language",
+"K programming language"
+],
+"fam": 1
+},
+{
+"id": "q",
+"name": "Q",
+"aliases": [
+"kdb+ q",
+"q language",
+"Q kdb"
+],
+"fam": 1
+},
+{
+"id": "s",
+"name": "S",
+"aliases": [
+"S language",
+"S programming language"
+],
+"fam": 1
+},
+{
+"id": "v",
+"name": "V",
+"aliases": [
+"Vlang",
+"V language",
+"V programming language"
+],
+"fam": 1
+},
+{
+"id": "j_sharp",
+"name": "J sharp",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "c_minus_minus",
+"name": "C minus minus",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "modula_2",
+"name": "Modula-2",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "modula_3",
+"name": "Modula-3",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "oberon",
+"name": "Oberon",
+"aliases": [
+"Oberon-2",
+"Oberon language"
+],
+"fam": 1
+},
+{
+"id": "component_pascal",
+"name": "Component Pascal",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "euclid",
+"name": "Euclid",
+"aliases": [
+"Euclid language"
+],
+"fam": 1
+},
+{
+"id": "turing",
+"name": "Turing",
+"aliases": [
+"Turing language",
+"Turing programming language",
+"Turing Plus"
+],
+"fam": 1
+},
+{
+"id": "mesa",
+"name": "Mesa",
+"aliases": [
+"Mesa language"
+],
+"fam": 1
+},
+{
+"id": "clu",
+"name": "CLU",
+"aliases": [
+"CLU language"
+],
+"fam": 1
+},
+{
+"id": "eiffel",
+"name": "Eiffel",
+"aliases": [
+"Eiffel language"
+],
+"fam": 1
+},
+{
+"id": "sather",
+"name": "Sather",
+"aliases": [
+"Sather language"
+],
+"fam": 1
+},
+{
+"id": "self",
+"name": "Self",
+"aliases": [
+"Self language",
+"Self programming language"
+],
+"fam": 1
+},
+{
+"id": "io",
+"name": "Io",
+"aliases": [
+"Io language"
+],
+"fam": 1
+},
+{
+"id": "newspeak",
+"name": "Newspeak",
+"aliases": [
+"Newspeak language"
+],
+"fam": 1
+},
+{
+"id": "dylan",
+"name": "Dylan",
+"aliases": [
+"Dylan language"
+],
+"fam": 1
+},
+{
+"id": "arc",
+"name": "Arc",
+"aliases": [
+"Arc Lisp"
+],
+"fam": 1
+},
+{
+"id": "hy",
+"name": "Hy",
+"aliases": [
+"Hylang"
+],
+"fam": 1
+},
+{
+"id": "fennel",
+"name": "Fennel",
+"aliases": [
+"Fennel Lisp"
+],
+"fam": 1
+},
+{
+"id": "janet",
+"name": "Janet",
+"aliases": [
+"Janet language"
+],
+"fam": 1
+},
+{
+"id": "newlisp",
+"name": "newLISP",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "picolisp",
+"name": "PicoLisp",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "autolisp",
+"name": "AutoLISP",
+"aliases": [
+"AutoCAD Lisp"
+],
+"fam": 1
+},
+{
+"id": "interlisp",
+"name": "Interlisp",
+"aliases": [
+"BBN Lisp"
+],
+"fam": 1
+},
+{
+"id": "maclisp",
+"name": "Maclisp",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "islisp",
+"name": "ISLISP",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "lfe",
+"name": "LFE",
+"aliases": [
+"Lisp Flavored Erlang",
+"Lisp Flavoured Erlang"
+],
+"fam": 1
+},
+{
+"id": "shen",
+"name": "Shen",
+"aliases": [
+"Shen language",
+"Qi language"
+],
+"fam": 1
+},
+{
+"id": "ml",
+"name": "ML",
+"aliases": [
+"Meta Language",
+"ML language"
+],
+"fam": 1
+},
+{
+"id": "caml",
+"name": "Caml",
+"aliases": [
+"Caml Light"
+],
+"fam": 1
+},
+{
+"id": "miranda",
+"name": "Miranda",
+"aliases": [
+"Miranda language"
+],
+"fam": 1
+},
+{
+"id": "clean",
+"name": "Clean",
+"aliases": [
+"Concurrent Clean",
+"Clean language"
+],
+"fam": 1
+},
+{
+"id": "hope",
+"name": "Hope",
+"aliases": [
+"Hope language"
+],
+"fam": 1
+},
+{
+"id": "openqasm",
+"name": "OpenQASM",
+"aliases": [
+"QASM",
+"Open Quantum Assembly Language"
+],
+"fam": 1
+},
+{
+"id": "sasl",
+"name": "SASL",
+"aliases": [
+"St Andrews Static Language"
+],
+"fam": 1
+},
+{
+"id": "krc",
+"name": "KRC",
+"aliases": [
+"Kent Recursive Calculator"
+],
+"fam": 1
+},
+{
+"id": "mercury",
+"name": "Mercury",
+"aliases": [
+"Mercury language"
+],
+"fam": 1
+},
+{
+"id": "curry",
+"name": "Curry",
+"aliases": [
+"Curry language"
+],
+"fam": 1
+},
+{
+"id": "frege",
+"name": "Frege",
+"aliases": [
+"Frege language"
+],
+"fam": 1
+},
+{
+"id": "koka",
+"name": "Koka",
+"aliases": [
+"Koka language"
+],
+"fam": 1
+},
+{
+"id": "unison",
+"name": "Unison",
+"aliases": [
+"Unison language"
+],
+"fam": 1
+},
+{
+"id": "roc",
+"name": "Roc",
+"aliases": [
+"Roc lang",
+"Roc language"
+],
+"fam": 1
+},
+{
+"id": "futhark",
+"name": "Futhark",
+"aliases": [
+"Futhark language"
+],
+"fam": 1
+},
+{
+"id": "dafny",
+"name": "Dafny",
+"aliases": [
+"Dafny language"
+],
+"fam": 1
+},
+{
+"id": "oz",
+"name": "Oz",
+"aliases": [
+"Mozart/Oz",
+"Oz language"
+],
+"fam": 1
+},
+{
+"id": "datalog",
+"name": "Datalog",
+"aliases": [
+"Datalog language"
+],
+"fam": 1
+},
+{
+"id": "cyclone",
+"name": "Cyclone",
+"aliases": [
+"Cyclone language"
+],
+"fam": 1
+},
+{
+"id": "cilk",
+"name": "Cilk",
+"aliases": [
+"Cilk Plus"
+],
+"fam": 1
+},
+{
+"id": "unified_parallel_c",
+"name": "Unified Parallel C",
+"aliases": [
+"UPC"
+],
+"fam": 1
+},
+{
+"id": "pike",
+"name": "Pike",
+"aliases": [
+"Pike language"
+],
+"fam": 1
+},
+{
+"id": "squirrel",
+"name": "Squirrel",
+"aliases": [
+"Squirrel language"
+],
+"fam": 1
+},
+{
+"id": "angelscript",
+"name": "AngelScript",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "pawn",
+"name": "Pawn",
+"aliases": [
+"Small language",
+"Pawn language"
+],
+"fam": 1
+},
+{
+"id": "limbo",
+"name": "Limbo",
+"aliases": [
+"Limbo language"
+],
+"fam": 1
+},
+{
+"id": "alef",
+"name": "Alef",
+"aliases": [
+"Alef language"
+],
+"fam": 1
+},
+{
+"id": "newsqueak",
+"name": "Newsqueak",
+"aliases": [
+"Newsqueak language"
+],
+"fam": 1
+},
+{
+"id": "holyc",
+"name": "HolyC",
+"aliases": [
+"TempleOS HolyC"
+],
+"fam": 1
+},
+{
+"id": "cg",
+"name": "Cg",
+"aliases": [
+"C for Graphics"
+],
+"fam": 1
+},
+{
+"id": "hlsl",
+"name": "HLSL",
+"aliases": [
+"High-Level Shading Language",
+"High Level Shader Language"
+],
+"fam": 1
+},
+{
+"id": "glsl",
+"name": "GLSL",
+"aliases": [
+"OpenGL Shading Language",
+"GL Shading Language"
+],
+"fam": 1
+},
+{
+"id": "metal_shading_language",
+"name": "Metal Shading Language",
+"aliases": [
+"MSL",
+"Metal shader language"
+],
+"fam": 1
+},
+{
+"id": "wgsl",
+"name": "WGSL",
+"aliases": [
+"WebGPU Shading Language"
+],
+"fam": 1
+},
+{
+"id": "odin",
+"name": "Odin",
+"aliases": [
+"Odin language",
+"Odin lang"
+],
+"fam": 1
+},
+{
+"id": "carbon",
+"name": "Carbon",
+"aliases": [
+"Carbon language",
+"Carbon lang"
+],
+"fam": 1
+},
+{
+"id": "hare",
+"name": "Hare",
+"aliases": [
+"Hare language"
+],
+"fam": 1
+},
+{
+"id": "c3",
+"name": "C3",
+"aliases": [
+"C3 language"
+],
+"fam": 1
+},
+{
+"id": "jai",
+"name": "Jai",
+"aliases": [
+"Jai language"
+],
+"fam": 1
+},
+{
+"id": "vale",
+"name": "Vale",
+"aliases": [
+"Vale language"
+],
+"fam": 1
+},
+{
+"id": "pony",
+"name": "Pony",
+"aliases": [
+"Pony language",
+"Ponylang"
+],
+"fam": 1
+},
+{
+"id": "chapel",
+"name": "Chapel",
+"aliases": [
+"Chapel language",
+"Cray Chapel"
+],
+"fam": 1
+},
+{
+"id": "x10",
+"name": "X10",
+"aliases": [
+"X10 language"
+],
+"fam": 1
+},
+{
+"id": "fortress",
+"name": "Fortress",
+"aliases": [
+"Fortress language"
+],
+"fam": 1
+},
+{
+"id": "parasail",
+"name": "ParaSail",
+"aliases": [
+"ParaSail language"
+],
+"fam": 1
+},
+{
+"id": "spark",
+"name": "SPARK",
+"aliases": [
+"SPARK Ada",
+"SPARK 2014"
+],
+"fam": 1
+},
+{
+"id": "ceylon",
+"name": "Ceylon",
+"aliases": [
+"Ceylon language"
+],
+"fam": 1
+},
+{
+"id": "fantom",
+"name": "Fantom",
+"aliases": [
+"Fan language",
+"Fantom language"
+],
+"fam": 1
+},
+{
+"id": "gosu",
+"name": "Gosu",
+"aliases": [
+"Gosu language"
+],
+"fam": 1
+},
+{
+"id": "xtend",
+"name": "Xtend",
+"aliases": [
+"Xtend language"
+],
+"fam": 1
+},
+{
+"id": "boo",
+"name": "Boo",
+"aliases": [
+"Boo language"
+],
+"fam": 1
+},
+{
+"id": "genie",
+"name": "Genie",
+"aliases": [
+"Genie language"
+],
+"fam": 1
+},
+{
+"id": "red",
+"name": "Red",
+"aliases": [
+"Red language",
+"Red programming language"
+],
+"fam": 1
+},
+{
+"id": "rebol",
+"name": "Rebol",
+"aliases": [
+"REBOL language"
+],
+"fam": 1
+},
+{
+"id": "wren",
+"name": "Wren",
+"aliases": [
+"Wren language"
+],
+"fam": 1
+},
+{
+"id": "imba",
+"name": "Imba",
+"aliases": [
+"Imba language"
+],
+"fam": 1
+},
+{
+"id": "livescript",
+"name": "LiveScript",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "jscript",
+"name": "JScript",
+"aliases": [
+"Microsoft JScript"
+],
+"fam": 1
+},
+{
+"id": "lingo",
+"name": "Lingo",
+"aliases": [
+"Lingo language",
+"Director Lingo"
+],
+"fam": 1
+},
+{
+"id": "hypertalk",
+"name": "HyperTalk",
+"aliases": [
+"HyperCard language"
+],
+"fam": 1
+},
+{
+"id": "newtonscript",
+"name": "NewtonScript",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "rexx",
+"name": "Rexx",
+"aliases": [
+"REXX language",
+"Restructured Extended Executor"
+],
+"fam": 1
+},
+{
+"id": "icon",
+"name": "Icon",
+"aliases": [
+"Icon language",
+"Icon programming language"
+],
+"fam": 1
+},
+{
+"id": "unicon",
+"name": "Unicon",
+"aliases": [
+"Unicon language"
+],
+"fam": 1
+},
+{
+"id": "snobol",
+"name": "SNOBOL",
+"aliases": [
+"SNOBOL4",
+"SNOBOL language"
+],
+"fam": 1
+},
+{
+"id": "mumps",
+"name": "MUMPS",
+"aliases": [
+"Massachusetts General Hospital Utility Multi-Programming System",
+"M technology"
+],
+"fam": 1
+},
+{
+"id": "jcl",
+"name": "JCL",
+"aliases": [
+"Job Control Language"
+],
+"fam": 1
+},
+{
+"id": "rpg",
+"name": "RPG",
+"aliases": [
+"RPG IV",
+"RPGLE",
+"Report Program Generator",
+"IBM RPG"
+],
+"fam": 1
+},
+{
+"id": "jovial",
+"name": "JOVIAL",
+"aliases": [
+"Jules' Own Version of IAL"
+],
+"fam": 1
+},
+{
+"id": "plankalkul",
+"name": "Plankalkül",
+"aliases": [
+"Plan Calculus"
+],
+"fam": 1
+},
+{
+"id": "short_code",
+"name": "Short Code",
+"aliases": [
+"Shortcode language"
+],
+"fam": 1
+},
+{
+"id": "autocode",
+"name": "Autocode",
+"aliases": [
+"Glennie Autocode"
+],
+"fam": 1
+},
+{
+"id": "flow_matic",
+"name": "FLOW-MATIC",
+"aliases": [
+"B-0"
+],
+"fam": 1
+},
+{
+"id": "comtran",
+"name": "COMTRAN",
+"aliases": [
+"Commercial Translator"
+],
+"fam": 1
+},
+{
+"id": "joss",
+"name": "JOSS",
+"aliases": [
+"JOHNNIAC Open Shop System"
+],
+"fam": 1
+},
+{
+"id": "occam",
+"name": "Occam",
+"aliases": [
+"occam 2",
+"Occam language"
+],
+"fam": 1
+},
+{
+"id": "pl_m",
+"name": "PL/M",
+"aliases": [
+"Programming Language for Microcomputers"
+],
+"fam": 1
+},
+{
+"id": "clipper",
+"name": "Clipper",
+"aliases": [
+"Clipper language",
+"CA-Clipper"
+],
+"fam": 1
+},
+{
+"id": "dbase",
+"name": "dBase",
+"aliases": [
+"dBASE language",
+"dBASE III"
+],
+"fam": 1
+},
+{
+"id": "visual_foxpro",
+"name": "Visual FoxPro",
+"aliases": [
+"FoxPro",
+"VFP"
+],
+"fam": 1
+},
+{
+"id": "powerscript",
+"name": "PowerScript",
+"aliases": [
+"PowerBuilder",
+"PowerBuilder language"
+],
+"fam": 1
+},
+{
+"id": "openedge_abl",
+"name": "OpenEdge ABL",
+"aliases": [
+"Progress 4GL",
+"Progress ABL",
+"ABL language"
+],
+"fam": 1
+},
+{
+"id": "coldfusion_markup_language",
+"name": "ColdFusion Markup Language",
+"aliases": [
+"CFML",
+"ColdFusion"
+],
+"fam": 1
+},
+{
+"id": "xojo",
+"name": "Xojo",
+"aliases": [
+"REALbasic"
+],
+"fam": 1
+},
+{
+"id": "gw_basic",
+"name": "GW-BASIC",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "quickbasic",
+"name": "QuickBASIC",
+"aliases": [
+"QB45"
+],
+"fam": 1
+},
+{
+"id": "bbc_basic",
+"name": "BBC BASIC",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "applesoft_basic",
+"name": "Applesoft BASIC",
+"aliases": [
+"Applesoft"
+],
+"fam": 1
+},
+{
+"id": "commodore_basic",
+"name": "Commodore BASIC",
+"aliases": [
+"C64 BASIC",
+"PET BASIC"
+],
+"fam": 1
+},
+{
+"id": "atari_basic",
+"name": "Atari BASIC",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "sinclair_basic",
+"name": "Sinclair BASIC",
+"aliases": [
+"ZX BASIC",
+"ZX Spectrum BASIC"
+],
+"fam": 1
+},
+{
+"id": "ti_basic",
+"name": "TI-BASIC",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "true_basic",
+"name": "True BASIC",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "freebasic",
+"name": "FreeBASIC",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "purebasic",
+"name": "PureBasic",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "powerbasic",
+"name": "PowerBASIC",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "blitzbasic",
+"name": "BlitzBasic",
+"aliases": [
+"Blitz3D"
+],
+"fam": 1
+},
+{
+"id": "darkbasic",
+"name": "DarkBASIC",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "liberty_basic",
+"name": "Liberty BASIC",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "gambas",
+"name": "Gambas",
+"aliases": [
+"Gambas BASIC"
+],
+"fam": 1
+},
+{
+"id": "locomotive_basic",
+"name": "Locomotive BASIC",
+"aliases": [
+"Amstrad BASIC"
+],
+"fam": 1
+},
+{
+"id": "msx_basic",
+"name": "MSX BASIC",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "scilab",
+"name": "Scilab",
+"aliases": [
+"Scilab language"
+],
+"fam": 1
+},
+{
+"id": "stan",
+"name": "Stan",
+"aliases": [
+"Stan language",
+"Stan probabilistic language"
+],
+"fam": 1
+},
+{
+"id": "gams",
+"name": "GAMS",
+"aliases": [
+"General Algebraic Modeling System"
+],
+"fam": 1
+},
+{
+"id": "ampl",
+"name": "AMPL",
+"aliases": [
+"A Mathematical Programming Language"
+],
+"fam": 1
+},
+{
+"id": "modelica",
+"name": "Modelica",
+"aliases": [
+"Modelica language"
+],
+"fam": 1
+},
+{
+"id": "bqn",
+"name": "BQN",
+"aliases": [
+"BQN language"
+],
+"fam": 1
+},
+{
+"id": "factor",
+"name": "Factor",
+"aliases": [
+"Factor language"
+],
+"fam": 1
+},
+{
+"id": "joy",
+"name": "Joy",
+"aliases": [
+"Joy language"
+],
+"fam": 1
+},
+{
+"id": "rpl",
+"name": "RPL",
+"aliases": [
+"Reverse Polish Lisp",
+"HP RPL"
+],
+"fam": 1
+},
+{
+"id": "ladder_logic",
+"name": "Ladder logic",
+"aliases": [
+"Ladder diagram",
+"Ladder Logic programming",
+"LD language"
+],
+"fam": 1
+},
+{
+"id": "structured_text",
+"name": "Structured Text",
+"aliases": [
+"IEC 61131-3 Structured Text",
+"ST language"
+],
+"fam": 1
+},
+{
+"id": "vyper",
+"name": "Vyper",
+"aliases": [
+"Vyper language"
+],
+"fam": 1
+},
+{
+"id": "move",
+"name": "Move",
+"aliases": [
+"Move language",
+"Move lang"
+],
+"fam": 1
+},
+{
+"id": "cairo",
+"name": "Cairo",
+"aliases": [
+"Cairo language",
+"Cairo lang"
+],
+"fam": 1
+},
+{
+"id": "chisel",
+"name": "Chisel",
+"aliases": [
+"Chisel HDL"
+],
+"fam": 1
+},
+{
+"id": "bluespec",
+"name": "Bluespec",
+"aliases": [
+"Bluespec SystemVerilog",
+"BSV"
+],
+"fam": 1
+},
+{
+"id": "pl_pgsql",
+"name": "PL/pgSQL",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "sparql",
+"name": "SPARQL",
+"aliases": [
+"SPARQL Protocol and RDF Query Language"
+],
+"fam": 1
+},
+{
+"id": "cypher",
+"name": "Cypher",
+"aliases": [
+"Cypher Query Language",
+"openCypher"
+],
+"fam": 1
+},
+{
+"id": "gremlin",
+"name": "Gremlin",
+"aliases": [
+"Gremlin query language"
+],
+"fam": 1
+},
+{
+"id": "xquery",
+"name": "XQuery",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "xpath",
+"name": "XPath",
+"aliases": [
+"XML Path Language"
+],
+"fam": 1
+},
+{
+"id": "xslt",
+"name": "XSLT",
+"aliases": [
+"Extensible Stylesheet Language Transformations"
+],
+"fam": 1
+},
+{
+"id": "kql",
+"name": "KQL",
+"aliases": [
+"Kusto Query Language",
+"Kusto"
+],
+"fam": 1
+},
+{
+"id": "dax",
+"name": "DAX",
+"aliases": [
+"Data Analysis Expressions"
+],
+"fam": 1
+},
+{
+"id": "power_fx",
+"name": "Power Fx",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "sgml",
+"name": "SGML",
+"aliases": [
+"Standard Generalized Markup Language"
+],
+"fam": 1
+},
+{
+"id": "xhtml",
+"name": "XHTML",
+"aliases": [
+"Extensible HyperText Markup Language"
+],
+"fam": 1
+},
+{
+"id": "restructuredtext",
+"name": "reStructuredText",
+"aliases": [
+"RST"
+],
+"fam": 1
+},
+{
+"id": "asciidoc",
+"name": "AsciiDoc",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "bbcode",
+"name": "BBCode",
+"aliases": [
+"Bulletin Board Code"
+],
+"fam": 1
+},
+{
+"id": "wikitext",
+"name": "Wikitext",
+"aliases": [
+"Wiki markup",
+"Wikicode"
+],
+"fam": 1
+},
+{
+"id": "mathml",
+"name": "MathML",
+"aliases": [
+"Mathematical Markup Language"
+],
+"fam": 1
+},
+{
+"id": "troff",
+"name": "troff",
+"aliases": [
+"groff",
+"nroff",
+"roff"
+],
+"fam": 1
+},
+{
+"id": "haml",
+"name": "Haml",
+"aliases": [
+"HTML Abstraction Markup Language"
+],
+"fam": 1
+},
+{
+"id": "pug",
+"name": "Pug",
+"aliases": [
+"Jade template language",
+"Pug.js"
+],
+"fam": 1
+},
+{
+"id": "jinja",
+"name": "Jinja",
+"aliases": [
+"Jinja2"
+],
+"fam": 1
+},
+{
+"id": "nix",
+"name": "Nix",
+"aliases": [
+"Nix language",
+"Nix expression language"
+],
+"fam": 1
+},
+{
+"id": "jsonnet",
+"name": "Jsonnet",
+"aliases": [
+"Jsonnet language"
+],
+"fam": 1
+},
+{
+"id": "gamemaker_language",
+"name": "GameMaker Language",
+"aliases": [
+"GML",
+"GameMaker Language GML"
+],
+"fam": 1
+},
+{
+"id": "unrealscript",
+"name": "UnrealScript",
+"aliases": [
+"UScript"
+],
+"fam": 1
+},
+{
+"id": "quakec",
+"name": "QuakeC",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "papyrus",
+"name": "Papyrus",
+"aliases": [
+"Papyrus scripting language",
+"Bethesda Papyrus"
+],
+"fam": 1
+},
+{
+"id": "verse",
+"name": "Verse",
+"aliases": [
+"Verse language",
+"Epic Verse",
+"UEFN Verse"
+],
+"fam": 1
+},
+{
+"id": "scumm",
+"name": "SCUMM",
+"aliases": [
+"Script Creation Utility for Maniac Mansion"
+],
+"fam": 1
+},
+{
+"id": "inform_7",
+"name": "Inform 7",
+"aliases": [
+"Inform 6"
+],
+"fam": 1
+},
+{
+"id": "tads",
+"name": "TADS",
+"aliases": [
+"Text Adventure Development System"
+],
+"fam": 1
+},
+{
+"id": "chuck",
+"name": "ChucK",
+"aliases": [
+"Chuck language"
+],
+"fam": 1
+},
+{
+"id": "csound",
+"name": "Csound",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "supercollider",
+"name": "SuperCollider",
+"aliases": [
+"sclang"
+],
+"fam": 1
+},
+{
+"id": "pure_data",
+"name": "Pure Data",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "netlogo",
+"name": "NetLogo",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "starlogo",
+"name": "StarLogo",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "karel",
+"name": "Karel",
+"aliases": [
+"Karel the Robot",
+"Karel language"
+],
+"fam": 1
+},
+{
+"id": "befunge",
+"name": "Befunge",
+"aliases": [
+"Befunge-93"
+],
+"fam": 1
+},
+{
+"id": "malbolge",
+"name": "Malbolge",
+"aliases": [
+"Malbolge language"
+],
+"fam": 1
+},
+{
+"id": "intercal",
+"name": "INTERCAL",
+"aliases": [
+"Compiler Language With No Pronounceable Acronym"
+],
+"fam": 1
+},
+{
+"id": "whitespace",
+"name": "Whitespace",
+"aliases": [
+"Whitespace language",
+"Whitespace programming language"
+],
+"fam": 1
+},
+{
+"id": "lolcode",
+"name": "LOLCODE",
+"aliases": [
+"LOLCat code"
+],
+"fam": 1
+},
+{
+"id": "shakespeare_programming_language",
+"name": "Shakespeare Programming Language",
+"aliases": [
+"SPL esolang"
+],
+"fam": 1
+},
+{
+"id": "piet",
+"name": "Piet",
+"aliases": [
+"Piet language",
+"Piet programming language"
+],
+"fam": 1
+},
+{
+"id": "ook",
+"name": "Ook!",
+"aliases": [
+"Ook language"
+],
+"fam": 1
+},
+{
+"id": "unlambda",
+"name": "Unlambda",
+"aliases": [
+"Unlambda language"
+],
+"fam": 1
+},
+{
+"id": "arnoldc",
+"name": "ArnoldC",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "emojicode",
+"name": "Emojicode",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "jsfuck",
+"name": "JSFuck",
+"aliases": [
+"JSF*ck"
+],
+"fam": 1
+},
+{
+"id": "golfscript",
+"name": "GolfScript",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "rockstar",
+"name": "Rockstar",
+"aliases": [
+"Rockstar language",
+"Rockstar programming language"
+],
+"fam": 1
+},
+{
+"id": "x86_assembly",
+"name": "x86 assembly",
+"aliases": [
+"x86 assembly language",
+"x86 asm"
+],
+"fam": 1
+},
+{
+"id": "arm_assembly",
+"name": "ARM assembly",
+"aliases": [
+"ARM assembly language",
+"ARM asm"
+],
+"fam": 1
+},
+{
+"id": "mips_assembly",
+"name": "MIPS assembly",
+"aliases": [
+"MIPS assembly language",
+"MIPS asm"
+],
+"fam": 1
+},
+{
+"id": "6502_assembly",
+"name": "6502 assembly",
+"aliases": [
+"6502 assembly language",
+"6502 asm"
+],
+"fam": 1
+},
+{
+"id": "risc_v_assembly",
+"name": "RISC-V assembly",
+"aliases": [
+"RISC-V assembly language",
+"RISC-V asm"
+],
+"fam": 1
+},
+{
+"id": "korn_shell",
+"name": "Korn shell",
+"aliases": [
+"ksh",
+"Korn Shell language"
+],
+"fam": 1
+},
+{
+"id": "c_shell",
+"name": "C shell",
+"aliases": [
+"csh",
+"tcsh",
+"TENEX C shell"
+],
+"fam": 1
+},
+{
+"id": "autoit",
+"name": "AutoIt",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "alice",
+"name": "Alice",
+"aliases": [
+"Alice programming language",
+"Alice 3"
+],
+"fam": 1
+},
+{
+"id": "lustre",
+"name": "Lustre",
+"aliases": [
+"Lustre language"
+],
+"fam": 1
+},
+{
+"id": "esterel",
+"name": "Esterel",
+"aliases": [
+"Esterel language"
+],
+"fam": 1
+},
+{
+"id": "moonscript",
+"name": "MoonScript",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "sisal",
+"name": "SISAL",
+"aliases": [
+"Streams and Iteration in a Single Assignment Language"
+],
+"fam": 1
+},
+{
+"id": "euphoria",
+"name": "Euphoria",
+"aliases": [
+"Euphoria language"
+],
+"fam": 1
+},
+{
+"id": "netrexx",
+"name": "NetRexx",
+"aliases": [],
+"fam": 1
+},
+{
+"id": "e",
+"name": "E",
+"aliases": [
+"E language",
+"E programming language"
+],
+"fam": 1
+},
+{
+"id": "t",
+"name": "T",
+"aliases": [
+"T language",
+"T Scheme"
+],
+"fam": 1
+},
+{
+"id": "logtalk",
+"name": "Logtalk",
+"aliases": [],
+"fam": 1
+}
+],
+"rejects": [
+{
+"name": "Qiskit",
+"note": "quantum computing library"
+},
+{
+"name": "Cirq",
+"note": "quantum computing library"
+},
+{
+"name": "Visual C++",
+"note": "Microsoft compiler and IDE; C++ is the language"
+},
+{
+"name": "SwiftUI",
+"note": "framework; Swift is the language"
+},
+{
+"name": "JavaFX",
+"note": "framework"
+},
+{
+"name": "Pygame",
+"note": "library"
+},
+{
+"name": "Blockly",
+"note": "library for block editors"
+},
+{
+"name": "JSON",
+"note": "data file format, not a programming language"
+},
+{
+"name": "YAML",
+"note": "data file format, not a programming language"
+},
+{
+"name": "CSV",
+"note": "file format"
+},
+{
+"name": "TOML",
+"note": "configuration file format"
+},
+{
+"name": "INI",
+"note": "configuration file format"
+},
+{
+"name": "PDF",
+"note": "document file format"
+},
+{
+"name": "DOCX",
+"note": "document file format"
+},
+{
+"name": "XLSX",
+"note": "spreadsheet file format"
+},
+{
+"name": "RTF",
+"note": "document file format"
+},
+{
+"name": "SVG",
+"note": "image file format"
+},
+{
+"name": "PNG",
+"note": "image file format"
+},
+{
+"name": "JPEG",
+"note": "image file format"
+},
+{
+"name": "JPG",
+"note": "image file format"
+},
+{
+"name": "GIF",
+"note": "image file format"
+},
+{
+"name": "MP3",
+"note": "audio file format"
+},
+{
+"name": "MP4",
+"note": "video file format"
+},
+{
+"name": "ZIP",
+"note": "archive file format"
+},
+{
+"name": "EXE",
+"note": "executable file format"
+},
+{
+"name": "DLL",
+"note": "library file format"
+},
+{
+"name": "BSON",
+"note": "data file format"
+},
+{
+"name": "Parquet",
+"note": "data file format"
+},
+{
+"name": "Protocol Buffers",
+"note": "data serialization format"
+},
+{
+"name": "Protobuf",
+"note": "data serialization format"
+},
+{
+"name": "Unicode",
+"note": "character encoding standard"
+},
+{
+"name": "ASCII",
+"note": "character encoding"
+},
+{
+"name": "UTF-8",
+"note": "character encoding"
+},
+{
+"name": "Binary",
+"note": "number system"
+},
+{
+"name": "Binary code",
+"note": "encoding, not a language"
+},
+{
+"name": "Hexadecimal",
+"note": "number system"
+},
+{
+"name": "Morse code",
+"note": "signaling code"
+},
+{
+"name": "Braille",
+"note": "writing system"
+},
+{
+"name": "Pseudocode",
+"note": "informal notation, not executable"
+},
+{
+"name": "Flowchart",
+"note": "diagram"
+},
+{
+"name": "UML",
+"note": "modeling notation, not a programming language"
+},
+{
+"name": "BPMN",
+"note": "process modeling notation"
+},
+{
+"name": "English",
+"note": "natural language"
+},
+{
+"name": "Klingon",
+"note": "constructed natural language"
+},
+{
+"name": "Esperanto",
+"note": "constructed natural language"
+},
+{
+"name": "Sign language",
+"note": "natural language"
+},
+{
+"name": "Elvish",
+"note": "fictional language"
+},
+{
+"name": "Linux",
+"note": "operating system"
+},
+{
+"name": "Unix",
+"note": "operating system"
+},
+{
+"name": "Windows",
+"note": "operating system"
+},
+{
+"name": "macOS",
+"note": "operating system"
+},
+{
+"name": "MS-DOS",
+"note": "operating system"
+},
+{
+"name": "DOS",
+"note": "operating system"
+},
+{
+"name": "Android",
+"note": "operating system"
+},
+{
+"name": "iOS",
+"note": "operating system"
+},
+{
+"name": "Ubuntu",
+"note": "operating system"
+},
+{
+"name": "React",
+"note": "JavaScript library"
+},
+{
+"name": "React Native",
+"note": "framework"
+},
+{
+"name": "Angular",
+"note": "framework"
+},
+{
+"name": "AngularJS",
+"note": "framework"
+},
+{
+"name": "Vue",
+"note": "framework"
+},
+{
+"name": "Vue.js",
+"note": "framework"
+},
+{
+"name": "Svelte",
+"note": "framework"
+},
+{
+"name": "Next.js",
+"note": "framework"
+},
+{
+"name": "Node.js",
+"note": "JavaScript runtime"
+},
+{
+"name": "Node",
+"note": "JavaScript runtime"
+},
+{
+"name": "Deno",
+"note": "JavaScript runtime"
+},
+{
+"name": "jQuery",
+"note": "JavaScript library"
+},
+{
+"name": "Bootstrap",
+"note": "CSS framework"
+},
+{
+"name": "Tailwind",
+"note": "CSS framework"
+},
+{
+"name": "Tailwind CSS",
+"note": "CSS framework"
+},
+{
+"name": "Django",
+"note": "Python framework"
+},
+{
+"name": "Flask",
+"note": "Python framework"
+},
+{
+"name": "FastAPI",
+"note": "Python framework"
+},
+{
+"name": "Ruby on Rails",
+"note": "Ruby framework"
+},
+{
+"name": "Rails",
+"note": "Ruby framework"
+},
+{
+"name": "Laravel",
+"note": "PHP framework"
+},
+{
+"name": "Spring",
+"note": "Java framework"
+},
+{
+"name": "Spring Boot",
+"note": "Java framework"
+},
+{
+"name": ".NET",
+"note": "software framework"
+},
+{
+"name": "DotNet",
+"note": "software framework"
+},
+{
+"name": "ASP.NET",
+"note": "web framework"
+},
+{
+"name": "Flutter",
+"note": "framework; Dart is the language"
+},
+{
+"name": "Xamarin",
+"note": "framework"
+},
+{
+"name": "Electron",
+"note": "framework"
+},
+{
+"name": "Qt",
+"note": "framework"
+},
+{
+"name": "OpenGL",
+"note": "graphics API"
+},
+{
+"name": "DirectX",
+"note": "graphics API"
+},
+{
+"name": "Vulkan",
+"note": "graphics API"
+},
+{
+"name": "WebGL",
+"note": "graphics API"
+},
+{
+"name": "TensorFlow",
+"note": "library"
+},
+{
+"name": "PyTorch",
+"note": "library"
+},
+{
+"name": "NumPy",
+"note": "library"
+},
+{
+"name": "Pandas",
+"note": "library"
+},
+{
+"name": "Keras",
+"note": "library"
+},
+{
+"name": "scikit-learn",
+"note": "library"
+},
+{
+"name": "OpenCV",
+"note": "library"
+},
+{
+"name": "Unity",
+"note": "game engine"
+},
+{
+"name": "Unreal Engine",
+"note": "game engine"
+},
+{
+"name": "Godot",
+"note": "game engine; GDScript is the language"
+},
+{
+"name": "Roblox",
+"note": "game platform; Luau is the language"
+},
+{
+"name": "Minecraft",
+"note": "video game"
+},
+{
+"name": "MySQL",
+"note": "database system; SQL is the language"
+},
+{
+"name": "PostgreSQL",
+"note": "database system"
+},
+{
+"name": "Postgres",
+"note": "database system"
+},
+{
+"name": "SQLite",
+"note": "database system"
+},
+{
+"name": "MongoDB",
+"note": "database system"
+},
+{
+"name": "Oracle",
+"note": "company and database"
+},
+{
+"name": "SQL Server",
+"note": "database system"
+},
+{
+"name": "Redis",
+"note": "database system"
+},
+{
+"name": "Firebase",
+"note": "platform"
+},
+{
+"name": "Git",
+"note": "version control tool"
+},
+{
+"name": "GitHub",
+"note": "code hosting site"
+},
+{
+"name": "Docker",
+"note": "container tool"
+},
+{
+"name": "Kubernetes",
+"note": "container tool"
+},
+{
+"name": "AWS",
+"note": "cloud platform"
+},
+{
+"name": "Azure",
+"note": "cloud platform"
+},
+{
+"name": "Visual Studio",
+"note": "IDE"
+},
+{
+"name": "VS Code",
+"note": "code editor"
+},
+{
+"name": "Visual Studio Code",
+"note": "code editor"
+},
+{
+"name": "Eclipse",
+"note": "IDE"
+},
+{
+"name": "IntelliJ",
+"note": "IDE"
+},
+{
+"name": "Xcode",
+"note": "IDE"
+},
+{
+"name": "Vim",
+"note": "text editor"
+},
+{
+"name": "Emacs",
+"note": "text editor; Emacs Lisp is the language"
+},
+{
+"name": "Notepad++",
+"note": "text editor"
+},
+{
+"name": "Jupyter",
+"note": "notebook tool"
+},
+{
+"name": "Jupyter Notebook",
+"note": "notebook tool"
+},
+{
+"name": "Anaconda",
+"note": "Python distribution"
+},
+{
+"name": "npm",
+"note": "package manager"
+},
+{
+"name": "pip",
+"note": "package manager"
+},
+{
+"name": "Webpack",
+"note": "build tool"
+},
+{
+"name": "Gradle",
+"note": "build tool"
+},
+{
+"name": "Maven",
+"note": "build tool"
+},
+{
+"name": "Terraform",
+"note": "infrastructure tool"
+},
+{
+"name": "Ansible",
+"note": "automation tool"
+},
+{
+"name": "GCC",
+"note": "compiler"
+},
+{
+"name": "Clang",
+"note": "compiler front end"
+},
+{
+"name": "LLVM",
+"note": "compiler infrastructure"
+},
+{
+"name": "JVM",
+"note": "virtual machine"
+},
+{
+"name": "Java Virtual Machine",
+"note": "virtual machine"
+},
+{
+"name": "JDK",
+"note": "development kit"
+},
+{
+"name": "CLR",
+"note": "virtual machine"
+},
+{
+"name": "Bytecode",
+"note": "compiled form, not a language"
+},
+{
+"name": "Compiler",
+"note": "tool"
+},
+{
+"name": "Interpreter",
+"note": "tool"
+},
+{
+"name": "Algorithm",
+"note": "concept"
+},
+{
+"name": "Closure",
+"note": "programming concept; Clojure is the language"
+},
+{
+"name": "API",
+"note": "interface"
+},
+{
+"name": "SDK",
+"note": "toolkit"
+},
+{
+"name": "IDE",
+"note": "tool"
+},
+{
+"name": "HTTP",
+"note": "network protocol"
+},
+{
+"name": "HTTPS",
+"note": "network protocol"
+},
+{
+"name": "TCP/IP",
+"note": "network protocol"
+},
+{
+"name": "FTP",
+"note": "network protocol"
+},
+{
+"name": "SSH",
+"note": "network protocol"
+},
+{
+"name": "DNS",
+"note": "network system"
+},
+{
+"name": "REST",
+"note": "architectural style"
+},
+{
+"name": "SOAP",
+"note": "messaging protocol"
+},
+{
+"name": "Ajax",
+"note": "web technique"
+},
+{
+"name": "DOM",
+"note": "document model"
+},
+{
+"name": "Bitcoin",
+"note": "cryptocurrency"
+},
+{
+"name": "Blockchain",
+"note": "technology"
+},
+{
+"name": "Ethereum",
+"note": "platform; Solidity is the language"
+},
+{
+"name": "ChatGPT",
+"note": "AI chatbot"
+},
+{
+"name": "Copilot",
+"note": "AI tool"
+},
+{
+"name": "Siri",
+"note": "voice assistant"
+},
+{
+"name": "Photoshop",
+"note": "image editor"
+},
+{
+"name": "Figma",
+"note": "design tool"
+},
+{
+"name": "WordPress",
+"note": "content management system"
+},
+{
+"name": "Salesforce",
+"note": "platform; Apex is the language"
+},
+{
+"name": "SAP",
+"note": "company; ABAP is the language"
+},
+{
+"name": "Tableau",
+"note": "analytics tool"
+},
+{
+"name": "Power BI",
+"note": "analytics tool"
+},
+{
+"name": "Excel",
+"note": "spreadsheet app"
+},
+{
+"name": "SPSS",
+"note": "statistics software"
+},
+{
+"name": "Minitab",
+"note": "statistics software"
+},
+{
+"name": "Raspberry Pi",
+"note": "computer"
+},
+{
+"name": "Snake",
+"note": "animal"
+},
+{
+"name": "Monty Python",
+"note": "comedy group"
+},
+{
+"name": "Coffee",
+"note": "drink"
+},
+{
+"name": "Machine learning",
+"note": "field"
+},
+{
+"name": "Artificial intelligence",
+"note": "field"
+}
+],
+"unsure": [
+"Machine code",
+"Arduino",
+"CUDA",
+"OpenCL",
+"WebAssembly",
+"Regex",
+"G-code",
+"LINQ",
+"Pig Latin"
+],
+"sources": [
+"https://en.wikipedia.org/wiki/List_of_programming_languages",
+"https://en.wikipedia.org/wiki/Timeline_of_programming_languages",
+"https://en.wikipedia.org/wiki/List_of_markup_languages",
+"https://en.wikipedia.org/wiki/Esoteric_programming_language",
+"https://en.wikipedia.org/wiki/Hardware_description_language"
+]
+}

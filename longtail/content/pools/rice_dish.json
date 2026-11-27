@@ -1,0 +1,2334 @@
+{
+ "promptId": "rice_dish",
+ "entries": [
+  {
+   "id": "paella",
+   "name": "Paella",
+   "aliases": [
+    "paella valenciana",
+    "paelha"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "risotto",
+   "name": "Risotto",
+   "aliases": [
+    "risoto"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "sushi",
+   "name": "Sushi",
+   "aliases": [
+    "suchi"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "fried_rice",
+   "name": "Fried rice",
+   "aliases": [
+    "chao fan",
+    "chaofan",
+    "chow fan",
+    "egg fried rice",
+    "arroz frito",
+    "riz frit"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "biryani",
+   "name": "Biryani",
+   "aliases": [
+    "biriyani",
+    "biriani",
+    "briyani",
+    "beriani",
+    "biryanee"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "jambalaya",
+   "name": "Jambalaya",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "pilaf",
+   "name": "Pilaf",
+   "aliases": [
+    "pilau",
+    "pilav",
+    "pulao",
+    "pulav",
+    "plov",
+    "palov",
+    "pilaff",
+    "pilaw"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "rice_pudding",
+   "name": "Rice pudding",
+   "aliases": [
+    "arroz con leche",
+    "arroz doce",
+    "riz au lait",
+    "Milchreis",
+    "roz bel laban",
+    "rizogalo",
+    "sütlaç",
+    "sutlac"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "arancini",
+   "name": "Arancini",
+   "aliases": [
+    "arancine",
+    "arancino"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "congee",
+   "name": "Congee",
+   "aliases": [
+    "jook",
+    "zhou",
+    "rice porridge",
+    "rice gruel",
+    "conjee"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "bibimbap",
+   "name": "Bibimbap",
+   "aliases": [
+    "bibimbab",
+    "bi bim bap",
+    "dolsot bibimbap"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "jollof_rice",
+   "name": "Jollof rice",
+   "aliases": [
+    "jollof",
+    "benachin"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "nasi_goreng",
+   "name": "Nasi goreng",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "mochi",
+   "name": "Mochi",
+   "aliases": [
+    "omochi"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "onigiri",
+   "name": "Onigiri",
+   "aliases": [
+    "omusubi",
+    "rice ball"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "kedgeree",
+   "name": "Kedgeree",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "khichdi",
+   "name": "Khichdi",
+   "aliases": [
+    "khichri",
+    "khichuri",
+    "kitchari",
+    "kitcheree",
+    "kichdi"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "gallo_pinto",
+   "name": "Gallo pinto",
+   "aliases": [
+    "gallopinto"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "rice_and_beans",
+   "name": "Rice and beans",
+   "aliases": [
+    "arroz con frijoles",
+    "arroz con habichuelas",
+    "arroz e feijão"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "dirty_rice",
+   "name": "Dirty rice",
+   "aliases": [
+    "rice dressing"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "red_beans_and_rice",
+   "name": "Red beans and rice",
+   "aliases": [
+    "red beans & rice"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "arroz_con_pollo",
+   "name": "Arroz con pollo",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "kheer",
+   "name": "Kheer",
+   "aliases": [
+    "payasam",
+    "payas",
+    "payesh",
+    "khir"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "dolma",
+   "name": "Dolma",
+   "aliases": [
+    "dolmades",
+    "dolmathes",
+    "warak enab",
+    "warak dawali",
+    "yabra",
+    "stuffed grape leaves",
+    "stuffed vine leaves"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "gimbap",
+   "name": "Gimbap",
+   "aliases": [
+    "kimbap",
+    "kimbab"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tteokbokki",
+   "name": "Tteokbokki",
+   "aliases": [
+    "ddeokbokki",
+    "topokki",
+    "tteok-bokki"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "donburi",
+   "name": "Donburi",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "mango_sticky_rice",
+   "name": "Mango sticky rice",
+   "aliases": [
+    "khao niao mamuang",
+    "khao niew mamuang"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "hainanese_chicken_rice",
+   "name": "Hainanese chicken rice",
+   "aliases": [
+    "chicken rice",
+    "khao man gai",
+    "khao man kai"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "nasi_lemak",
+   "name": "Nasi lemak",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "california_roll",
+   "name": "California roll",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "spanish_rice",
+   "name": "Spanish rice",
+   "aliases": [
+    "Mexican rice",
+    "arroz rojo",
+    "arroz mexicano"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "rice_and_peas",
+   "name": "Rice and peas",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "hoppin_john",
+   "name": "Hoppin' John",
+   "aliases": [
+    "hopping john"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "phirni",
+   "name": "Phirni",
+   "aliases": [
+    "firni"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sarma",
+   "name": "Sarma",
+   "aliases": [
+    "sarmale"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tteok",
+   "name": "Tteok",
+   "aliases": [
+    "Korean rice cake",
+    "ddeok"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "songpyeon",
+   "name": "Songpyeon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "katsudon",
+   "name": "Katsudon",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "oyakodon",
+   "name": "Oyakodon",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "gyudon",
+   "name": "Gyudon",
+   "aliases": [
+    "beef bowl"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tendon",
+   "name": "Tendon",
+   "aliases": [
+    "tempura donburi",
+    "tempura bowl"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "unadon",
+   "name": "Unadon",
+   "aliases": [
+    "unagi don",
+    "unaju"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kaisendon",
+   "name": "Kaisendon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chirashi",
+   "name": "Chirashi",
+   "aliases": [
+    "chirashizushi",
+    "chirashi sushi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nigiri",
+   "name": "Nigiri",
+   "aliases": [
+    "nigirizushi",
+    "nigiri sushi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "maki",
+   "name": "Maki",
+   "aliases": [
+    "makizushi",
+    "maki roll",
+    "maki sushi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "temaki",
+   "name": "Temaki",
+   "aliases": [
+    "temakizushi",
+    "hand roll"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "inari_sushi",
+   "name": "Inari sushi",
+   "aliases": [
+    "inarizushi",
+    "inari"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "omurice",
+   "name": "Omurice",
+   "aliases": [
+    "omuraisu",
+    "omelette rice"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "curry_rice",
+   "name": "Curry rice",
+   "aliases": [
+    "Japanese curry rice",
+    "kare raisu",
+    "karē raisu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hayashi_rice",
+   "name": "Hayashi rice",
+   "aliases": [
+    "hashed beef rice"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ochazuke",
+   "name": "Ochazuke",
+   "aliases": [
+    "chazuke"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "takikomi_gohan",
+   "name": "Takikomi gohan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kamameshi",
+   "name": "Kamameshi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tamago_kake_gohan",
+   "name": "Tamago kake gohan",
+   "aliases": [
+    "TKG"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zosui",
+   "name": "Zosui",
+   "aliases": [
+    "ojiya"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "okayu",
+   "name": "Okayu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sekihan",
+   "name": "Sekihan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "okowa",
+   "name": "Okowa",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dango",
+   "name": "Dango",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "daifuku",
+   "name": "Daifuku",
+   "aliases": [
+    "daifuku mochi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mochi_ice_cream",
+   "name": "Mochi ice cream",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ohagi",
+   "name": "Ohagi",
+   "aliases": [
+    "botamochi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kiritanpo",
+   "name": "Kiritanpo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "senbei",
+   "name": "Senbei",
+   "aliases": [
+    "rice crackers",
+    "sembei"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "taco_rice",
+   "name": "Taco rice",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "doria",
+   "name": "Doria",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kimchi_fried_rice",
+   "name": "Kimchi fried rice",
+   "aliases": [
+    "kimchi bokkeumbap"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bokkeumbap",
+   "name": "Bokkeumbap",
+   "aliases": [
+    "Korean fried rice"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hoedeopbap",
+   "name": "Hoedeopbap",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gukbap",
+   "name": "Gukbap",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "juk",
+   "name": "Juk",
+   "aliases": [
+    "Korean rice porridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kongbap",
+   "name": "Kongbap",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nurungji",
+   "name": "Nurungji",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "yaksik",
+   "name": "Yaksik",
+   "aliases": [
+    "yakbap"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yangzhou_fried_rice",
+   "name": "Yangzhou fried rice",
+   "aliases": [
+    "Yeung Chow fried rice",
+    "Yangchow fried rice"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "claypot_rice",
+   "name": "Claypot rice",
+   "aliases": [
+    "clay pot rice",
+    "bo zai fan",
+    "bao zai fan"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lo_mai_gai",
+   "name": "Lo mai gai",
+   "aliases": [
+    "lo mai kai",
+    "nuomiji"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "zongzi",
+   "name": "Zongzi",
+   "aliases": [
+    "zong",
+    "joong",
+    "bakcang",
+    "bak chang"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tangyuan",
+   "name": "Tangyuan",
+   "aliases": [
+    "tong yuen",
+    "glutinous rice balls"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nian_gao",
+   "name": "Nian gao",
+   "aliases": [
+    "niangao"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "eight_treasure_rice",
+   "name": "Eight treasure rice",
+   "aliases": [
+    "babao fan",
+    "eight treasure rice pudding"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lu_rou_fan",
+   "name": "Lu rou fan",
+   "aliases": [
+    "braised pork rice",
+    "minced pork rice"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chiayi_turkey_rice",
+   "name": "Chiayi turkey rice",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ci_fan_tuan",
+   "name": "Ci fan tuan",
+   "aliases": [
+    "fan tuan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yin_yang_fried_rice",
+   "name": "Yin yang fried rice",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jiuniang",
+   "name": "Jiuniang",
+   "aliases": [
+    "jiu niang",
+    "tianjiu",
+    "sweet fermented rice"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nasi_campur",
+   "name": "Nasi campur",
+   "aliases": [
+    "nasi rames"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nasi_kuning",
+   "name": "Nasi kuning",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nasi_uduk",
+   "name": "Nasi uduk",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nasi_kerabu",
+   "name": "Nasi kerabu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nasi_dagang",
+   "name": "Nasi dagang",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nasi_kandar",
+   "name": "Nasi kandar",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nasi_padang",
+   "name": "Nasi padang",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nasi_liwet",
+   "name": "Nasi liwet",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nasi_kucing",
+   "name": "Nasi kucing",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nasi_bakar",
+   "name": "Nasi bakar",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nasi_ulam",
+   "name": "Nasi ulam",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nasi_kebuli",
+   "name": "Nasi kebuli",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tumpeng",
+   "name": "Tumpeng",
+   "aliases": [
+    "nasi tumpeng"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lontong",
+   "name": "Lontong",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ketupat",
+   "name": "Ketupat",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lemang",
+   "name": "Lemang",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lemper",
+   "name": "Lemper",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bubur_ayam",
+   "name": "Bubur ayam",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tapai",
+   "name": "Tapai",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "arroz_caldo",
+   "name": "Arroz caldo",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "lugaw",
+   "name": "Lugaw",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "goto",
+   "name": "Goto",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "champorado",
+   "name": "Champorado",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sinangag",
+   "name": "Sinangag",
+   "aliases": [
+    "garlic fried rice"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "silog",
+   "name": "Silog",
+   "aliases": [
+    "tapsilog"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "puto",
+   "name": "Puto",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bibingka",
+   "name": "Bibingka",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "suman",
+   "name": "Suman",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "biko",
+   "name": "Biko",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kutsinta",
+   "name": "Kutsinta",
+   "aliases": [
+    "kuchinta"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "palitaw",
+   "name": "Palitaw",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sapin_sapin",
+   "name": "Sapin-sapin",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "puto_bumbong",
+   "name": "Puto bumbong",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "khao_pad",
+   "name": "Khao pad",
+   "aliases": [
+    "khao phat",
+    "Thai fried rice"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sticky_rice",
+   "name": "Sticky rice",
+   "aliases": [
+    "glutinous rice",
+    "khao niao",
+    "khao niew"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "khao_tom",
+   "name": "Khao tom",
+   "aliases": [
+    "Thai rice soup",
+    "khao tom moo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "khao_mok_gai",
+   "name": "Khao mok gai",
+   "aliases": [
+    "khao mok",
+    "Thai biryani"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "khao_kluk_kapi",
+   "name": "Khao kluk kapi",
+   "aliases": [
+    "khao khluk kapi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "khao_kha_mu",
+   "name": "Khao kha mu",
+   "aliases": [
+    "khao kha moo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "khao_lam",
+   "name": "Khao lam",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "khao_yam",
+   "name": "Khao yam",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "com_tam",
+   "name": "Cơm tấm",
+   "aliases": [
+    "com tam",
+    "broken rice"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "xoi",
+   "name": "Xôi",
+   "aliases": [
+    "xoi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "banh_chung",
+   "name": "Bánh chưng",
+   "aliases": [
+    "banh chung"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chao",
+   "name": "Cháo",
+   "aliases": [
+    "chao"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bai_sach_chrouk",
+   "name": "Bai sach chrouk",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "htamin_jin",
+   "name": "Htamin jin",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "danbauk",
+   "name": "Danbauk",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hyderabadi_biryani",
+   "name": "Hyderabadi biryani",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sindhi_biryani",
+   "name": "Sindhi biryani",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "thalassery_biryani",
+   "name": "Thalassery biryani",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kabuli_pulao",
+   "name": "Kabuli pulao",
+   "aliases": [
+    "Kabuli palaw",
+    "Qabili palau"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bannu_pulao",
+   "name": "Bannu pulao",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lemon_rice",
+   "name": "Lemon rice",
+   "aliases": [
+    "chitranna"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "curd_rice",
+   "name": "Curd rice",
+   "aliases": [
+    "thayir sadam",
+    "dahi chawal",
+    "mosaranna"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tamarind_rice",
+   "name": "Tamarind rice",
+   "aliases": [
+    "puliyogare",
+    "pulihora",
+    "puli sadam"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jeera_rice",
+   "name": "Jeera rice",
+   "aliases": [
+    "zeera rice",
+    "cumin rice"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pongal",
+   "name": "Pongal",
+   "aliases": [
+    "ven pongal",
+    "khara pongal"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sakkarai_pongal",
+   "name": "Sakkarai pongal",
+   "aliases": [
+    "sweet pongal"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bisi_bele_bath",
+   "name": "Bisi bele bath",
+   "aliases": [
+    "bisibelebath"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "idli",
+   "name": "Idli",
+   "aliases": [
+    "idly"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dosa",
+   "name": "Dosa",
+   "aliases": [
+    "dosai"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "uttapam",
+   "name": "Uttapam",
+   "aliases": [
+    "uthappam",
+    "oothappam"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "appam",
+   "name": "Appam",
+   "aliases": [
+    "aappam",
+    "hoppers"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "idiyappam",
+   "name": "Idiyappam",
+   "aliases": [
+    "string hoppers",
+    "noolappam"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "puttu",
+   "name": "Puttu",
+   "aliases": [
+    "pittu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "akki_rotti",
+   "name": "Akki rotti",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pitha",
+   "name": "Pitha",
+   "aliases": [
+    "pithe"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "modak",
+   "name": "Modak",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "poha",
+   "name": "Poha",
+   "aliases": [
+    "flattened rice",
+    "beaten rice",
+    "aval",
+    "kande pohe"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bhel_puri",
+   "name": "Bhel puri",
+   "aliases": [
+    "bhelpuri",
+    "bhel"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jhal_muri",
+   "name": "Jhal muri",
+   "aliases": [
+    "jhalmuri"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "panta_bhat",
+   "name": "Panta bhat",
+   "aliases": [
+    "panta bhaat",
+    "pantha bhat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pakhala",
+   "name": "Pakhala",
+   "aliases": [
+    "pakhala bhata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dal_bhat",
+   "name": "Dal bhat",
+   "aliases": [
+    "dal bhaat",
+    "daal bhat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tehri",
+   "name": "Tehri",
+   "aliases": [
+    "tahari",
+    "tehari"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zarda",
+   "name": "Zarda",
+   "aliases": [
+    "zarda pulao",
+    "meethe chawal"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kiribath",
+   "name": "Kiribath",
+   "aliases": [
+    "milk rice"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rice_and_curry",
+   "name": "Rice and curry",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "akhni",
+   "name": "Akhni",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ghee_rice",
+   "name": "Ghee rice",
+   "aliases": [
+    "neychoru"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "coconut_rice",
+   "name": "Coconut rice",
+   "aliases": [
+    "arroz con coco",
+    "wali wa nazi",
+    "nasi gurih"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tomato_rice",
+   "name": "Tomato rice",
+   "aliases": [
+    "thakkali sadam"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chelow",
+   "name": "Chelow",
+   "aliases": [
+    "chelo",
+    "chelow kabab"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tahdig",
+   "name": "Tahdig",
+   "aliases": [
+    "tah dig"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "zereshk_polo",
+   "name": "Zereshk polo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "baghali_polo",
+   "name": "Baghali polo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sabzi_polo",
+   "name": "Sabzi polo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tahchin",
+   "name": "Tahchin",
+   "aliases": [
+    "tah chin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "adas_polo",
+   "name": "Adas polo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "loobia_polo",
+   "name": "Loobia polo",
+   "aliases": [
+    "lubia polo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "albaloo_polo",
+   "name": "Albaloo polo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "shirin_polo",
+   "name": "Shirin polo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kateh",
+   "name": "Kateh",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sholezard",
+   "name": "Sholezard",
+   "aliases": [
+    "shole zard"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "maqluba",
+   "name": "Maqluba",
+   "aliases": [
+    "maqlouba",
+    "makloubeh",
+    "maklouba"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mansaf",
+   "name": "Mansaf",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "kabsa",
+   "name": "Kabsa",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "machboos",
+   "name": "Machboos",
+   "aliases": [
+    "majboos",
+    "machbus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mandi",
+   "name": "Mandi",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "mujaddara",
+   "name": "Mujaddara",
+   "aliases": [
+    "mujadara",
+    "mujadarra",
+    "megadarra"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kushari",
+   "name": "Kushari",
+   "aliases": [
+    "koshari",
+    "koshary",
+    "kushary"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "qidreh",
+   "name": "Qidreh",
+   "aliases": [
+    "qidra"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "quzi",
+   "name": "Quzi",
+   "aliases": [
+    "qoozi",
+    "ghuzi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mahshi",
+   "name": "Mahshi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ic_pilav",
+   "name": "Iç pilav",
+   "aliases": [
+    "ic pilav"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "perde_pilav",
+   "name": "Perde pilavı",
+   "aliases": [
+    "perde pilav"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zerde",
+   "name": "Zerde",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "spanakorizo",
+   "name": "Spanakorizo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gemista",
+   "name": "Gemista",
+   "aliases": [
+    "yemista"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kharcho",
+   "name": "Kharcho",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "arroz_negro",
+   "name": "Arroz negro",
+   "aliases": [
+    "arròs negre",
+    "arros negre"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "arroz_a_banda",
+   "name": "Arroz a banda",
+   "aliases": [
+    "arròs a banda"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arroz_al_horno",
+   "name": "Arroz al horno",
+   "aliases": [
+    "arròs al forn"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arroz_caldoso",
+   "name": "Arroz caldoso",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "arroz_con_costra",
+   "name": "Arroz con costra",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "arroz_de_pato",
+   "name": "Arroz de pato",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "arroz_de_marisco",
+   "name": "Arroz de marisco",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "arroz_de_cabidela",
+   "name": "Arroz de cabidela",
+   "aliases": [
+    "cabidela"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "risotto_alla_milanese",
+   "name": "Risotto alla milanese",
+   "aliases": [
+    "risotto milanese"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "risi_e_bisi",
+   "name": "Risi e bisi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "suppli",
+   "name": "Supplì",
+   "aliases": [
+    "suppli"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sartu_di_riso",
+   "name": "Sartù di riso",
+   "aliases": [
+    "sartu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "torta_di_riso",
+   "name": "Torta di riso",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "risalamande",
+   "name": "Risalamande",
+   "aliases": [
+    "ris à l'amande",
+    "ris a la mande"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "riz_a_l_imperatrice",
+   "name": "Riz à l'impératrice",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "teurgoule",
+   "name": "Teurgoule",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "poule_au_riz",
+   "name": "Poule au riz",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "riz_casimir",
+   "name": "Riz Casimir",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "paprykarz_szczecinski",
+   "name": "Paprykarz szczeciński",
+   "aliases": [
+    "Szczecin paprikash",
+    "paprykarz"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arroz_con_gandules",
+   "name": "Arroz con gandules",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "moros_y_cristianos",
+   "name": "Moros y cristianos",
+   "aliases": [
+    "moros",
+    "arroz moro"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "congri",
+   "name": "Congrí",
+   "aliases": [
+    "congri"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arroz_chaufa",
+   "name": "Arroz chaufa",
+   "aliases": [
+    "chaufa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tacu_tacu",
+   "name": "Tacu tacu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "arroz_tapado",
+   "name": "Arroz tapado",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "arroz_con_mariscos",
+   "name": "Arroz con mariscos",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pabellon_criollo",
+   "name": "Pabellón criollo",
+   "aliases": [
+    "pabellon"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "baiao_de_dois",
+   "name": "Baião de dois",
+   "aliases": [
+    "baiao de dois"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arroz_carreteiro",
+   "name": "Arroz carreteiro",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "galinhada",
+   "name": "Galinhada",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "arroz_a_la_cubana",
+   "name": "Arroz a la cubana",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "locrio",
+   "name": "Locrio",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "asopao",
+   "name": "Asopao",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mamposteao",
+   "name": "Mamposteao",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "diri_djondjon",
+   "name": "Diri djondjon",
+   "aliases": [
+    "diri ak djon djon",
+    "djon djon rice"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pelau",
+   "name": "Pelau",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cook_up_rice",
+   "name": "Cook-up rice",
+   "aliases": [
+    "cook up rice"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chicken_bog",
+   "name": "Chicken bog",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "charleston_red_rice",
+   "name": "Charleston red rice",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "loco_moco",
+   "name": "Loco moco",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "spam_musubi",
+   "name": "Spam musubi",
+   "aliases": [
+    "musubi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rice_krispies_treats",
+   "name": "Rice Krispies treats",
+   "aliases": [
+    "Rice Krispie treats",
+    "rice crispy treats",
+    "Rice Krispies squares"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rice_cake",
+   "name": "Rice cake",
+   "aliases": [
+    "puffed rice cake"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "thieboudienne",
+   "name": "Thieboudienne",
+   "aliases": [
+    "thiéboudienne",
+    "ceebu jën",
+    "ceebu jen",
+    "thieb"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "waakye",
+   "name": "Waakye",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "riz_gras",
+   "name": "Riz gras",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ofada_rice",
+   "name": "Ofada rice",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "omo_tuo",
+   "name": "Omo tuo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "waina",
+   "name": "Waina",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tuwo_shinkafa",
+   "name": "Tuwo shinkafa",
+   "aliases": [],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Rice",
+   "note": "plain rice is an ingredient, not a named dish"
+  },
+  {
+   "name": "White rice",
+   "note": "plain rice, not a named dish"
+  },
+  {
+   "name": "Brown rice",
+   "note": "a type of rice"
+  },
+  {
+   "name": "Basmati",
+   "note": "a rice variety"
+  },
+  {
+   "name": "Jasmine rice",
+   "note": "a rice variety"
+  },
+  {
+   "name": "Arborio",
+   "note": "a rice variety"
+  },
+  {
+   "name": "Wild rice",
+   "note": "a grain, not a dish"
+  },
+  {
+   "name": "Cauliflower rice",
+   "note": "contains no rice"
+  },
+  {
+   "name": "Orzo",
+   "note": "pasta shaped like rice"
+  },
+  {
+   "name": "Risoni",
+   "note": "pasta shaped like rice"
+  },
+  {
+   "name": "Quinoa",
+   "note": "not rice"
+  },
+  {
+   "name": "Couscous",
+   "note": "semolina, not rice"
+  },
+  {
+   "name": "Bulgur",
+   "note": "wheat, not rice"
+  },
+  {
+   "name": "Tabbouleh",
+   "note": "bulgur, not rice"
+  },
+  {
+   "name": "Kibbeh",
+   "note": "bulgur and meat"
+  },
+  {
+   "name": "Freekeh",
+   "note": "wheat"
+  },
+  {
+   "name": "Barley",
+   "note": "a different grain"
+  },
+  {
+   "name": "Farro",
+   "note": "a different grain"
+  },
+  {
+   "name": "Polenta",
+   "note": "cornmeal"
+  },
+  {
+   "name": "Grits",
+   "note": "corn"
+  },
+  {
+   "name": "Oatmeal",
+   "note": "oats"
+  },
+  {
+   "name": "Porridge",
+   "note": "usually oats; rice porridge is congee"
+  },
+  {
+   "name": "Kasha",
+   "note": "buckwheat"
+  },
+  {
+   "name": "Haggis",
+   "note": "oatmeal"
+  },
+  {
+   "name": "Black pudding",
+   "note": "oatmeal or barley"
+  },
+  {
+   "name": "Haleem",
+   "note": "wheat, barley and lentils"
+  },
+  {
+   "name": "Upma",
+   "note": "semolina"
+  },
+  {
+   "name": "Ramen",
+   "note": "wheat noodles"
+  },
+  {
+   "name": "Udon",
+   "note": "wheat noodles"
+  },
+  {
+   "name": "Soba",
+   "note": "buckwheat noodles"
+  },
+  {
+   "name": "Lo mein",
+   "note": "wheat noodles"
+  },
+  {
+   "name": "Chow mein",
+   "note": "wheat noodles"
+  },
+  {
+   "name": "Mee goreng",
+   "note": "fried noodles, not rice"
+  },
+  {
+   "name": "Bami goreng",
+   "note": "fried noodles, not rice"
+  },
+  {
+   "name": "Yakisoba",
+   "note": "wheat noodles"
+  },
+  {
+   "name": "Japchae",
+   "note": "sweet potato noodles"
+  },
+  {
+   "name": "Spaghetti",
+   "note": "pasta"
+  },
+  {
+   "name": "Lasagna",
+   "note": "pasta"
+  },
+  {
+   "name": "Gnocchi",
+   "note": "potato dumplings"
+  },
+  {
+   "name": "Rigatoni",
+   "note": "pasta"
+  },
+  {
+   "name": "Ricotta",
+   "note": "a cheese"
+  },
+  {
+   "name": "Rissole",
+   "note": "a fried patty, not rice"
+  },
+  {
+   "name": "Dumplings",
+   "note": "not rice"
+  },
+  {
+   "name": "Gyoza",
+   "note": "wheat dumplings"
+  },
+  {
+   "name": "Wonton",
+   "note": "wheat dumplings"
+  },
+  {
+   "name": "Takoyaki",
+   "note": "wheat batter"
+  },
+  {
+   "name": "Okonomiyaki",
+   "note": "wheat batter"
+  },
+  {
+   "name": "Sashimi",
+   "note": "raw fish without rice"
+  },
+  {
+   "name": "Tempura",
+   "note": "battered fried food"
+  },
+  {
+   "name": "Teriyaki",
+   "note": "a sauce or glaze"
+  },
+  {
+   "name": "Miso soup",
+   "note": "no rice"
+  },
+  {
+   "name": "Tofu",
+   "note": "soybean"
+  },
+  {
+   "name": "Edamame",
+   "note": "soybeans"
+  },
+  {
+   "name": "Kimchi",
+   "note": "fermented vegetables"
+  },
+  {
+   "name": "Bulgogi",
+   "note": "grilled beef"
+  },
+  {
+   "name": "Satay",
+   "note": "grilled skewers"
+  },
+  {
+   "name": "Rendang",
+   "note": "meat curry served with rice"
+  },
+  {
+   "name": "Adobo",
+   "note": "stew served with rice"
+  },
+  {
+   "name": "Sinigang",
+   "note": "soup served with rice"
+  },
+  {
+   "name": "Lechon",
+   "note": "roast pork"
+  },
+  {
+   "name": "Lumpia",
+   "note": "wheat wrapper roll"
+  },
+  {
+   "name": "Banh mi",
+   "note": "baguette sandwich"
+  },
+  {
+   "name": "Curry",
+   "note": "served with rice, not a rice dish"
+  },
+  {
+   "name": "Butter chicken",
+   "note": "served with rice"
+  },
+  {
+   "name": "Tikka masala",
+   "note": "served with rice"
+  },
+  {
+   "name": "Korma",
+   "note": "served with rice"
+  },
+  {
+   "name": "Vindaloo",
+   "note": "served with rice"
+  },
+  {
+   "name": "Dal",
+   "note": "lentils"
+  },
+  {
+   "name": "Sambar",
+   "note": "lentil stew"
+  },
+  {
+   "name": "Rasam",
+   "note": "soup"
+  },
+  {
+   "name": "Vada",
+   "note": "lentil fritter"
+  },
+  {
+   "name": "Naan",
+   "note": "wheat bread"
+  },
+  {
+   "name": "Roti",
+   "note": "wheat bread"
+  },
+  {
+   "name": "Samosa",
+   "note": "wheat pastry"
+  },
+  {
+   "name": "Falafel",
+   "note": "chickpeas"
+  },
+  {
+   "name": "Hummus",
+   "note": "chickpeas"
+  },
+  {
+   "name": "Shawarma",
+   "note": "meat"
+  },
+  {
+   "name": "Kebab",
+   "note": "meat"
+  },
+  {
+   "name": "Burrito",
+   "note": "rice is optional"
+  },
+  {
+   "name": "Tacos",
+   "note": "corn or wheat tortillas"
+  },
+  {
+   "name": "Enchiladas",
+   "note": "corn tortillas"
+  },
+  {
+   "name": "Tamales",
+   "note": "corn dough"
+  },
+  {
+   "name": "Arepa",
+   "note": "corn"
+  },
+  {
+   "name": "Empanada",
+   "note": "wheat pastry"
+  },
+  {
+   "name": "Feijoada",
+   "note": "beans and pork, served with rice"
+  },
+  {
+   "name": "Chili",
+   "note": "beans and meat"
+  },
+  {
+   "name": "Stir fry",
+   "note": "served with rice; rice is not part of it"
+  },
+  {
+   "name": "Fufu",
+   "note": "cassava"
+  },
+  {
+   "name": "Ugali",
+   "note": "maize"
+  },
+  {
+   "name": "Injera",
+   "note": "teff"
+  },
+  {
+   "name": "Tagine",
+   "note": "stew"
+  },
+  {
+   "name": "Shakshuka",
+   "note": "eggs"
+  },
+  {
+   "name": "Moussaka",
+   "note": "eggplant and meat"
+  },
+  {
+   "name": "Pierogi",
+   "note": "wheat dumplings"
+  },
+  {
+   "name": "Quiche",
+   "note": "egg tart"
+  },
+  {
+   "name": "Fajitas",
+   "note": "tortillas"
+  },
+  {
+   "name": "Sake",
+   "note": "a drink"
+  },
+  {
+   "name": "Rice wine",
+   "note": "a drink"
+  },
+  {
+   "name": "Rice vinegar",
+   "note": "a condiment"
+  },
+  {
+   "name": "Mirin",
+   "note": "a condiment"
+  },
+  {
+   "name": "Soy sauce",
+   "note": "a condiment"
+  },
+  {
+   "name": "Rice flour",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Bento",
+   "note": "a boxed meal, not a dish"
+  },
+  {
+   "name": "Poutine",
+   "note": "fries"
+  }
+ ],
+ "unsure": [
+  "Pho",
+  "Pad Thai",
+  "Rice noodle roll",
+  "Gumbo",
+  "Étouffée",
+  "Stuffed peppers",
+  "Cabbage rolls",
+  "Gołąbki",
+  "Boudin",
+  "Horchata",
+  "Amazake",
+  "Steamed rice"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_rice_dishes",
+  "https://en.wikipedia.org/wiki/Pilaf",
+  "https://en.wikipedia.org/wiki/Rice_pudding"
+ ]
+}

@@ -1,0 +1,1475 @@
+{
+"promptId": "rhymes_with_cat",
+"entries": [
+{
+"id": "hat",
+"name": "Hat",
+"fam": 5
+},
+{
+"id": "bat",
+"name": "Bat",
+"fam": 5
+},
+{
+"id": "rat",
+"name": "Rat",
+"fam": 5
+},
+{
+"id": "mat",
+"name": "Mat",
+"fam": 5
+},
+{
+"id": "sat",
+"name": "Sat",
+"fam": 5
+},
+{
+"id": "fat",
+"name": "Fat",
+"fam": 4
+},
+{
+"id": "pat",
+"name": "Pat",
+"fam": 4
+},
+{
+"id": "that",
+"name": "That",
+"fam": 4
+},
+{
+"id": "flat",
+"name": "Flat",
+"fam": 4
+},
+{
+"id": "chat",
+"name": "Chat",
+"fam": 4
+},
+{
+"id": "gnat",
+"name": "Gnat",
+"fam": 4
+},
+{
+"id": "at",
+"name": "At",
+"fam": 3
+},
+{
+"id": "brat",
+"name": "Brat",
+"fam": 3
+},
+{
+"id": "vat",
+"name": "Vat",
+"fam": 3
+},
+{
+"id": "splat",
+"name": "Splat",
+"fam": 3
+},
+{
+"id": "spat",
+"name": "Spat",
+"fam": 3
+},
+{
+"id": "scat",
+"name": "Scat",
+"fam": 2
+},
+{
+"id": "slat",
+"name": "Slat",
+"fam": 2
+},
+{
+"id": "drat",
+"name": "Drat",
+"fam": 2
+},
+{
+"id": "tat",
+"name": "Tat",
+"fam": 2
+},
+{
+"id": "stat",
+"name": "Stat",
+"fam": 2
+},
+{
+"id": "sprat",
+"name": "Sprat",
+"fam": 2
+},
+{
+"id": "frat",
+"name": "Frat",
+"fam": 2
+},
+{
+"id": "prat",
+"name": "Prat",
+"fam": 2
+},
+{
+"id": "plat",
+"name": "Plat",
+"fam": 1
+},
+{
+"id": "blat",
+"name": "Blat",
+"fam": 1
+},
+{
+"id": "gat",
+"name": "Gat",
+"fam": 1
+},
+{
+"id": "lat",
+"name": "Lat",
+"fam": 1
+},
+{
+"id": "phat",
+"name": "Phat",
+"fam": 1
+},
+{
+"id": "batt",
+"name": "Batt",
+"fam": 1
+},
+{
+"id": "matte",
+"name": "Matte",
+"fam": 1,
+"aliases": [
+"matt"
+]
+},
+{
+"id": "plait",
+"name": "Plait",
+"fam": 1
+},
+{
+"id": "acrobat",
+"name": "Acrobat",
+"fam": 3
+},
+{
+"id": "wombat",
+"name": "Wombat",
+"fam": 3
+},
+{
+"id": "numbat",
+"name": "Numbat",
+"fam": 1
+},
+{
+"id": "dingbat",
+"name": "Dingbat",
+"fam": 2
+},
+{
+"id": "brickbat",
+"name": "Brickbat",
+"fam": 1
+},
+{
+"id": "combat",
+"name": "Combat",
+"fam": 2
+},
+{
+"id": "doormat",
+"name": "Doormat",
+"fam": 3
+},
+{
+"id": "placemat",
+"name": "Placemat",
+"fam": 2
+},
+{
+"id": "bathmat",
+"name": "Bathmat",
+"fam": 1
+},
+{
+"id": "format",
+"name": "Format",
+"fam": 2
+},
+{
+"id": "reformat",
+"name": "Reformat",
+"fam": 1
+},
+{
+"id": "diplomat",
+"name": "Diplomat",
+"fam": 2
+},
+{
+"id": "automat",
+"name": "Automat",
+"fam": 1
+},
+{
+"id": "laundromat",
+"name": "Laundromat",
+"fam": 2
+},
+{
+"id": "hazmat",
+"name": "Hazmat",
+"fam": 1
+},
+{
+"id": "copycat",
+"name": "Copycat",
+"fam": 3
+},
+{
+"id": "bobcat",
+"name": "Bobcat",
+"fam": 2
+},
+{
+"id": "tomcat",
+"name": "Tomcat",
+"fam": 2
+},
+{
+"id": "wildcat",
+"name": "Wildcat",
+"fam": 2
+},
+{
+"id": "polecat",
+"name": "Polecat",
+"fam": 1
+},
+{
+"id": "hellcat",
+"name": "Hellcat",
+"fam": 1
+},
+{
+"id": "pussycat",
+"name": "Pussycat",
+"fam": 2
+},
+{
+"id": "hepcat",
+"name": "Hepcat",
+"fam": 1
+},
+{
+"id": "mudcat",
+"name": "Mudcat",
+"fam": 1
+},
+{
+"id": "bearcat",
+"name": "Bearcat",
+"fam": 1
+},
+{
+"id": "housecat",
+"name": "Housecat",
+"fam": 1
+},
+{
+"id": "kitty_cat",
+"name": "Kitty-cat",
+"fam": 1
+},
+{
+"id": "scaredy_cat",
+"name": "Scaredy-cat",
+"fam": 2
+},
+{
+"id": "fraidy_cat",
+"name": "Fraidy-cat",
+"fam": 1
+},
+{
+"id": "meerkat",
+"name": "Meerkat",
+"fam": 2
+},
+{
+"id": "muskrat",
+"name": "Muskrat",
+"fam": 2
+},
+{
+"id": "hardhat",
+"name": "Hardhat",
+"fam": 1
+},
+{
+"id": "sunhat",
+"name": "Sunhat",
+"fam": 1
+},
+{
+"id": "mudflat",
+"name": "Mudflat",
+"fam": 1
+},
+{
+"id": "cowpat",
+"name": "Cowpat",
+"fam": 1
+},
+{
+"id": "pitapat",
+"name": "Pitapat",
+"fam": 1,
+"aliases": [
+"pitter-pat",
+"pitty-pat"
+]
+},
+{
+"id": "rat_a_tat",
+"name": "Rat-a-tat",
+"fam": 1,
+"aliases": [
+"rat-tat",
+"rat-a-tat-tat"
+]
+},
+{
+"id": "chitchat",
+"name": "Chitchat",
+"fam": 2
+},
+{
+"id": "backchat",
+"name": "Backchat",
+"fam": 1
+},
+{
+"id": "nonfat",
+"name": "Nonfat",
+"fam": 1
+},
+{
+"id": "low_fat",
+"name": "Low-fat",
+"fam": 1
+},
+{
+"id": "butterfat",
+"name": "Butterfat",
+"fam": 1
+},
+{
+"id": "defat",
+"name": "Defat",
+"fam": 1
+},
+{
+"id": "thereat",
+"name": "Thereat",
+"fam": 1
+},
+{
+"id": "whereat",
+"name": "Whereat",
+"fam": 1
+},
+{
+"id": "begat",
+"name": "Begat",
+"fam": 1
+},
+{
+"id": "cravat",
+"name": "Cravat",
+"fam": 1
+},
+{
+"id": "habitat",
+"name": "Habitat",
+"fam": 2
+},
+{
+"id": "ziggurat",
+"name": "Ziggurat",
+"fam": 1
+},
+{
+"id": "concordat",
+"name": "Concordat",
+"fam": 1
+},
+{
+"id": "muscat",
+"name": "Muscat",
+"fam": 1
+},
+{
+"id": "assignat",
+"name": "Assignat",
+"fam": 1
+},
+{
+"id": "expat",
+"name": "Expat",
+"fam": 2
+},
+{
+"id": "babysat",
+"name": "Babysat",
+"fam": 1
+},
+{
+"id": "rugrat",
+"name": "Rugrat",
+"fam": 1
+},
+{
+"id": "snowcat",
+"name": "Snowcat",
+"fam": 1
+},
+{
+"id": "firebrat",
+"name": "Firebrat",
+"fam": 1
+},
+{
+"id": "megabat",
+"name": "Megabat",
+"fam": 1
+},
+{
+"id": "microbat",
+"name": "Microbat",
+"fam": 1
+},
+{
+"id": "standpat",
+"name": "Standpat",
+"fam": 1
+},
+{
+"id": "marrowfat",
+"name": "Marrowfat",
+"fam": 1
+},
+{
+"id": "tablemat",
+"name": "Tablemat",
+"fam": 1
+},
+{
+"id": "beermat",
+"name": "Beermat",
+"fam": 1
+},
+{
+"id": "tipcat",
+"name": "Tipcat",
+"fam": 1
+},
+{
+"id": "noncombat",
+"name": "Noncombat",
+"fam": 1
+},
+{
+"id": "lolcat",
+"name": "Lolcat",
+"fam": 1
+},
+{
+"id": "hereat",
+"name": "Hereat",
+"fam": 1
+},
+{
+"id": "microhabitat",
+"name": "Microhabitat",
+"fam": 1
+},
+{
+"id": "achromat",
+"name": "Achromat",
+"fam": 1
+},
+{
+"id": "aristocrat",
+"name": "Aristocrat",
+"fam": 2
+},
+{
+"id": "autocrat",
+"name": "Autocrat",
+"fam": 1
+},
+{
+"id": "bureaucrat",
+"name": "Bureaucrat",
+"fam": 2
+},
+{
+"id": "democrat",
+"name": "Democrat",
+"fam": 2
+},
+{
+"id": "plutocrat",
+"name": "Plutocrat",
+"fam": 1
+},
+{
+"id": "technocrat",
+"name": "Technocrat",
+"fam": 1
+},
+{
+"id": "theocrat",
+"name": "Theocrat",
+"fam": 1
+},
+{
+"id": "kleptocrat",
+"name": "Kleptocrat",
+"fam": 1
+},
+{
+"id": "eurocrat",
+"name": "Eurocrat",
+"fam": 1
+},
+{
+"id": "gerontocrat",
+"name": "Gerontocrat",
+"fam": 1
+},
+{
+"id": "meritocrat",
+"name": "Meritocrat",
+"fam": 1
+},
+{
+"id": "physiocrat",
+"name": "Physiocrat",
+"fam": 1
+},
+{
+"id": "monocrat",
+"name": "Monocrat",
+"fam": 1
+},
+{
+"id": "mobocrat",
+"name": "Mobocrat",
+"fam": 1
+},
+{
+"id": "ochlocrat",
+"name": "Ochlocrat",
+"fam": 1
+},
+{
+"id": "thermostat",
+"name": "Thermostat",
+"fam": 2
+},
+{
+"id": "rheostat",
+"name": "Rheostat",
+"fam": 1
+},
+{
+"id": "photostat",
+"name": "Photostat",
+"fam": 1
+},
+{
+"id": "aerostat",
+"name": "Aerostat",
+"fam": 1
+},
+{
+"id": "cryostat",
+"name": "Cryostat",
+"fam": 1
+},
+{
+"id": "hemostat",
+"name": "Hemostat",
+"fam": 1,
+"aliases": [
+"haemostat"
+]
+},
+{
+"id": "heliostat",
+"name": "Heliostat",
+"fam": 1
+},
+{
+"id": "humidistat",
+"name": "Humidistat",
+"fam": 1
+},
+{
+"id": "hygrostat",
+"name": "Hygrostat",
+"fam": 1
+},
+{
+"id": "gyrostat",
+"name": "Gyrostat",
+"fam": 1
+},
+{
+"id": "chemostat",
+"name": "Chemostat",
+"fam": 1
+},
+{
+"id": "coelostat",
+"name": "Coelostat",
+"fam": 1
+},
+{
+"id": "siderostat",
+"name": "Siderostat",
+"fam": 1
+},
+{
+"id": "hydrostat",
+"name": "Hydrostat",
+"fam": 1
+}
+],
+"rejects": [
+{
+"name": "Cat",
+"note": "the prompt word itself"
+},
+{
+"name": "Cats",
+"note": "the prompt word itself"
+},
+{
+"name": "Kat",
+"note": "a name, or a spelling of khat pronounced \"kaht\""
+},
+{
+"name": "Nat",
+"note": "a name"
+},
+{
+"name": "Pratt",
+"note": "a surname"
+},
+{
+"name": "Platt",
+"note": "a surname"
+},
+{
+"name": "Batman",
+"note": "a name, and not a rhyme"
+},
+{
+"name": "Garfield",
+"note": "a cartoon cat"
+},
+{
+"name": "Felix",
+"note": "a name"
+},
+{
+"name": "Cheshire Cat",
+"note": "a character"
+},
+{
+"name": "Top Cat",
+"note": "a character"
+},
+{
+"name": "Dr. Seuss",
+"note": "an author"
+},
+{
+"name": "The Cat in the Hat",
+"note": "a book title"
+},
+{
+"name": "Kit Kat",
+"note": "a brand"
+},
+{
+"name": "Ararat",
+"note": "a proper name"
+},
+{
+"name": "Rabat",
+"note": "a proper name"
+},
+{
+"name": "Gujarat",
+"note": "a proper name"
+},
+{
+"name": "Surat",
+"note": "a proper name"
+},
+{
+"name": "Montserrat",
+"note": "a proper name"
+},
+{
+"name": "Marat",
+"note": "a proper name"
+},
+{
+"name": "Jehoshaphat",
+"note": "a proper name"
+},
+{
+"name": "Croat",
+"note": "a demonym, and pronounced \"CROH-at\""
+},
+{
+"name": "Watt",
+"note": "rhymes with \"hot\", not cat"
+},
+{
+"name": "What",
+"note": "rhymes with \"hut\", not cat"
+},
+{
+"name": "Squat",
+"note": "rhymes with \"hot\", not cat"
+},
+{
+"name": "Swat",
+"note": "rhymes with \"hot\", not cat"
+},
+{
+"name": "Yacht",
+"note": "rhymes with \"hot\", not cat"
+},
+{
+"name": "Kumquat",
+"note": "ends like \"squat\", not cat"
+},
+{
+"name": "Carat",
+"note": "ends in \"-ut\", not cat"
+},
+{
+"name": "Karat",
+"note": "ends in \"-ut\", not cat"
+},
+{
+"name": "Ducat",
+"note": "ends in \"-ut\", not cat"
+},
+{
+"name": "Lariat",
+"note": "ends in \"-ee-ut\", not cat"
+},
+{
+"name": "Proletariat",
+"note": "ends in \"-ee-ut\", not cat"
+},
+{
+"name": "Secretariat",
+"note": "ends in \"-ee-ut\", not cat"
+},
+{
+"name": "Commissariat",
+"note": "ends in \"-ee-ut\", not cat"
+},
+{
+"name": "Baccarat",
+"note": "ends in \"-rah\", not cat"
+},
+{
+"name": "Sabbat",
+"note": "ends in \"-ut\", not cat"
+},
+{
+"name": "Exeat",
+"note": "ends in \"-ee-ut\", not cat"
+},
+{
+"name": "Khat",
+"note": "pronounced \"kaht\""
+},
+{
+"name": "Qat",
+"note": "pronounced \"kaht\""
+},
+{
+"name": "Ghat",
+"note": "pronounced \"gawt\""
+},
+{
+"name": "Baht",
+"note": "pronounced \"baht\""
+},
+{
+"name": "Hart",
+"note": "does not rhyme with cat"
+},
+{
+"name": "Heart",
+"note": "does not rhyme with cat"
+},
+{
+"name": "Art",
+"note": "does not rhyme with cat"
+},
+{
+"name": "Cart",
+"note": "does not rhyme with cat"
+},
+{
+"name": "Part",
+"note": "does not rhyme with cat"
+},
+{
+"name": "Start",
+"note": "does not rhyme with cat"
+},
+{
+"name": "Dart",
+"note": "does not rhyme with cat"
+},
+{
+"name": "Tart",
+"note": "does not rhyme with cat"
+},
+{
+"name": "Mart",
+"note": "does not rhyme with cat"
+},
+{
+"name": "Smart",
+"note": "does not rhyme with cat"
+},
+{
+"name": "Hate",
+"note": "long a, not a rhyme"
+},
+{
+"name": "Gate",
+"note": "long a, not a rhyme"
+},
+{
+"name": "Late",
+"note": "long a, not a rhyme"
+},
+{
+"name": "Mate",
+"note": "long a, not a rhyme"
+},
+{
+"name": "Date",
+"note": "long a, not a rhyme"
+},
+{
+"name": "Fate",
+"note": "long a, not a rhyme"
+},
+{
+"name": "Rate",
+"note": "long a, not a rhyme"
+},
+{
+"name": "Plate",
+"note": "long a, not a rhyme"
+},
+{
+"name": "Skate",
+"note": "long a, not a rhyme"
+},
+{
+"name": "State",
+"note": "long a, not a rhyme"
+},
+{
+"name": "Slate",
+"note": "long a, not a rhyme"
+},
+{
+"name": "Great",
+"note": "long a, not a rhyme"
+},
+{
+"name": "Eight",
+"note": "long a, not a rhyme"
+},
+{
+"name": "Weight",
+"note": "long a, not a rhyme"
+},
+{
+"name": "Wait",
+"note": "long a, not a rhyme"
+},
+{
+"name": "Bait",
+"note": "long a, not a rhyme"
+},
+{
+"name": "Straight",
+"note": "long a, not a rhyme"
+},
+{
+"name": "Bet",
+"note": "different vowel"
+},
+{
+"name": "Pet",
+"note": "different vowel"
+},
+{
+"name": "Set",
+"note": "different vowel"
+},
+{
+"name": "Net",
+"note": "different vowel"
+},
+{
+"name": "Wet",
+"note": "different vowel"
+},
+{
+"name": "Jet",
+"note": "different vowel"
+},
+{
+"name": "Let",
+"note": "different vowel"
+},
+{
+"name": "Met",
+"note": "different vowel"
+},
+{
+"name": "Vet",
+"note": "different vowel"
+},
+{
+"name": "Get",
+"note": "different vowel"
+},
+{
+"name": "Yet",
+"note": "different vowel"
+},
+{
+"name": "Bit",
+"note": "different vowel"
+},
+{
+"name": "Fit",
+"note": "different vowel"
+},
+{
+"name": "Hit",
+"note": "different vowel"
+},
+{
+"name": "Kit",
+"note": "different vowel"
+},
+{
+"name": "Pit",
+"note": "different vowel"
+},
+{
+"name": "Sit",
+"note": "different vowel"
+},
+{
+"name": "Lit",
+"note": "different vowel"
+},
+{
+"name": "Wit",
+"note": "different vowel"
+},
+{
+"name": "Spit",
+"note": "different vowel"
+},
+{
+"name": "Bot",
+"note": "different vowel"
+},
+{
+"name": "Cot",
+"note": "different vowel"
+},
+{
+"name": "Dot",
+"note": "different vowel"
+},
+{
+"name": "Hot",
+"note": "different vowel"
+},
+{
+"name": "Lot",
+"note": "different vowel"
+},
+{
+"name": "Not",
+"note": "different vowel"
+},
+{
+"name": "Pot",
+"note": "different vowel"
+},
+{
+"name": "Rot",
+"note": "different vowel"
+},
+{
+"name": "Got",
+"note": "different vowel"
+},
+{
+"name": "Shot",
+"note": "different vowel"
+},
+{
+"name": "But",
+"note": "different vowel"
+},
+{
+"name": "Cut",
+"note": "different vowel"
+},
+{
+"name": "Gut",
+"note": "different vowel"
+},
+{
+"name": "Hut",
+"note": "different vowel"
+},
+{
+"name": "Nut",
+"note": "different vowel"
+},
+{
+"name": "Rut",
+"note": "different vowel"
+},
+{
+"name": "Shut",
+"note": "different vowel"
+},
+{
+"name": "Coat",
+"note": "different vowel"
+},
+{
+"name": "Kite",
+"note": "different vowel"
+},
+{
+"name": "Bad",
+"note": "ends in d, not a full rhyme"
+},
+{
+"name": "Dad",
+"note": "ends in d, not a full rhyme"
+},
+{
+"name": "Had",
+"note": "ends in d, not a full rhyme"
+},
+{
+"name": "Mad",
+"note": "ends in d, not a full rhyme"
+},
+{
+"name": "Pad",
+"note": "ends in d, not a full rhyme"
+},
+{
+"name": "Sad",
+"note": "ends in d, not a full rhyme"
+},
+{
+"name": "Glad",
+"note": "ends in d, not a full rhyme"
+},
+{
+"name": "Rad",
+"note": "ends in d, not a full rhyme"
+},
+{
+"name": "Tad",
+"note": "ends in d, not a full rhyme"
+},
+{
+"name": "Lad",
+"note": "ends in d, not a full rhyme"
+},
+{
+"name": "Fad",
+"note": "ends in d, not a full rhyme"
+},
+{
+"name": "Cad",
+"note": "ends in d, not a full rhyme"
+},
+{
+"name": "Back",
+"note": "ends in k, not a full rhyme"
+},
+{
+"name": "Black",
+"note": "ends in k, not a full rhyme"
+},
+{
+"name": "Hack",
+"note": "ends in k, not a full rhyme"
+},
+{
+"name": "Pack",
+"note": "ends in k, not a full rhyme"
+},
+{
+"name": "Sack",
+"note": "ends in k, not a full rhyme"
+},
+{
+"name": "Snack",
+"note": "ends in k, not a full rhyme"
+},
+{
+"name": "Track",
+"note": "ends in k, not a full rhyme"
+},
+{
+"name": "Bag",
+"note": "ends in g, not a full rhyme"
+},
+{
+"name": "Rag",
+"note": "ends in g, not a full rhyme"
+},
+{
+"name": "Tag",
+"note": "ends in g, not a full rhyme"
+},
+{
+"name": "Flag",
+"note": "ends in g, not a full rhyme"
+},
+{
+"name": "Cab",
+"note": "ends in b, not a full rhyme"
+},
+{
+"name": "Lab",
+"note": "ends in b, not a full rhyme"
+},
+{
+"name": "Crab",
+"note": "ends in b, not a full rhyme"
+},
+{
+"name": "Can",
+"note": "ends in n, not a full rhyme"
+},
+{
+"name": "Fan",
+"note": "ends in n, not a full rhyme"
+},
+{
+"name": "Man",
+"note": "ends in n, not a full rhyme"
+},
+{
+"name": "Pan",
+"note": "ends in n, not a full rhyme"
+},
+{
+"name": "Van",
+"note": "ends in n, not a full rhyme"
+},
+{
+"name": "Cap",
+"note": "ends in p, not a full rhyme"
+},
+{
+"name": "Map",
+"note": "ends in p, not a full rhyme"
+},
+{
+"name": "Nap",
+"note": "ends in p, not a full rhyme"
+},
+{
+"name": "Rap",
+"note": "ends in p, not a full rhyme"
+},
+{
+"name": "Tap",
+"note": "ends in p, not a full rhyme"
+},
+{
+"name": "Lap",
+"note": "ends in p, not a full rhyme"
+},
+{
+"name": "Trap",
+"note": "ends in p, not a full rhyme"
+},
+{
+"name": "Chap",
+"note": "ends in p, not a full rhyme"
+},
+{
+"name": "Fast",
+"note": "extra consonant, not a full rhyme"
+},
+{
+"name": "Last",
+"note": "extra consonant, not a full rhyme"
+},
+{
+"name": "Past",
+"note": "extra consonant, not a full rhyme"
+},
+{
+"name": "Cast",
+"note": "extra consonant, not a full rhyme"
+},
+{
+"name": "Fact",
+"note": "extra consonant, not a full rhyme"
+},
+{
+"name": "Act",
+"note": "extra consonant, not a full rhyme"
+},
+{
+"name": "Pact",
+"note": "extra consonant, not a full rhyme"
+},
+{
+"name": "Path",
+"note": "not a full rhyme"
+},
+{
+"name": "Bath",
+"note": "not a full rhyme"
+},
+{
+"name": "Math",
+"note": "not a full rhyme"
+},
+{
+"name": "Calf",
+"note": "not a full rhyme"
+},
+{
+"name": "Half",
+"note": "not a full rhyme"
+},
+{
+"name": "Laugh",
+"note": "not a full rhyme"
+},
+{
+"name": "Catch",
+"note": "not a full rhyme"
+},
+{
+"name": "Batch",
+"note": "not a full rhyme"
+},
+{
+"name": "Hatch",
+"note": "not a full rhyme"
+},
+{
+"name": "Match",
+"note": "not a full rhyme"
+},
+{
+"name": "Patch",
+"note": "not a full rhyme"
+},
+{
+"name": "Cattle",
+"note": "not a rhyme"
+},
+{
+"name": "Battle",
+"note": "not a rhyme"
+},
+{
+"name": "Rattle",
+"note": "not a rhyme"
+},
+{
+"name": "Chatter",
+"note": "not a rhyme"
+},
+{
+"name": "Matter",
+"note": "not a rhyme"
+},
+{
+"name": "Hatter",
+"note": "not a rhyme"
+},
+{
+"name": "Batter",
+"note": "not a rhyme"
+},
+{
+"name": "Flatter",
+"note": "not a rhyme"
+},
+{
+"name": "Platter",
+"note": "not a rhyme"
+},
+{
+"name": "Scatter",
+"note": "not a rhyme"
+},
+{
+"name": "Shatter",
+"note": "not a rhyme"
+},
+{
+"name": "Splatter",
+"note": "not a rhyme"
+},
+{
+"name": "Catty",
+"note": "not a rhyme"
+},
+{
+"name": "Fatty",
+"note": "not a rhyme"
+},
+{
+"name": "Batty",
+"note": "not a rhyme"
+},
+{
+"name": "Chatty",
+"note": "not a rhyme"
+},
+{
+"name": "Patty",
+"note": "not a rhyme"
+},
+{
+"name": "Natty",
+"note": "not a rhyme"
+},
+{
+"name": "Kitten",
+"note": "not a rhyme"
+},
+{
+"name": "Kitty",
+"note": "not a rhyme"
+},
+{
+"name": "Dog",
+"note": "not a rhyme"
+},
+{
+"name": "Mouse",
+"note": "not a rhyme"
+},
+{
+"name": "Meow",
+"note": "not a rhyme"
+},
+{
+"name": "Purr",
+"note": "not a rhyme"
+},
+{
+"name": "Feline",
+"note": "not a rhyme"
+},
+{
+"name": "Rabbit",
+"note": "not a rhyme"
+},
+{
+"name": "Habit",
+"note": "not a rhyme"
+},
+{
+"name": "Carrot",
+"note": "not a rhyme"
+},
+{
+"name": "Parrot",
+"note": "not a rhyme"
+},
+{
+"name": "Claret",
+"note": "not a rhyme"
+},
+{
+"name": "Ferret",
+"note": "not a rhyme"
+}
+],
+"unsure": [
+"Caveat",
+"Fiat",
+"Requiescat",
+"Magnificat",
+"Diktat",
+"Samizdat",
+"Skat",
+"Top hat",
+"Fat cat",
+"Pack rat",
+"Alley cat",
+"Dat",
+"Tit for tat",
+"Shat"
+],
+"sources": [
+"https://www.rhymezone.com/r/rhyme.cgi?Word=cat&typeofrhyme=perfect",
+"https://www.merriam-webster.com/"
+]
+}

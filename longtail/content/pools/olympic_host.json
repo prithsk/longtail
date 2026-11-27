@@ -1,0 +1,565 @@
+{
+ "promptId": "olympic_host",
+ "entries": [
+  {
+   "id": "greece",
+   "name": "Greece",
+   "aliases": [
+    "Hellas",
+    "Hellenic Republic",
+    "Grecia",
+    "Grèce",
+    "Griechenland",
+    "Elláda"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "france",
+   "name": "France",
+   "aliases": [
+    "French Republic",
+    "Francia",
+    "Frankreich",
+    "França"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "united_states",
+   "name": "United States",
+   "aliases": [
+    "USA",
+    "US",
+    "America",
+    "United States of America",
+    "Estados Unidos",
+    "EEUU",
+    "États-Unis",
+    "Vereinigte Staaten",
+    "Stati Uniti",
+    "The States"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "united_kingdom",
+   "name": "United Kingdom",
+   "aliases": [
+    "UK",
+    "Great Britain",
+    "Britain",
+    "GB",
+    "England",
+    "United Kingdom of Great Britain and Northern Ireland",
+    "United Kingdom of Great Britain and Ireland",
+    "Reino Unido",
+    "Royaume-Uni",
+    "Vereinigtes Königreich",
+    "Regno Unito",
+    "Gran Bretaña"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "sweden",
+   "name": "Sweden",
+   "aliases": [
+    "Sverige",
+    "Suecia",
+    "Suède",
+    "Schweden",
+    "Svezia",
+    "Kingdom of Sweden"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "belgium",
+   "name": "Belgium",
+   "aliases": [
+    "Belgique",
+    "België",
+    "Belgien",
+    "Bélgica",
+    "Belgio",
+    "Kingdom of Belgium"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "netherlands",
+   "name": "Netherlands",
+   "aliases": [
+    "The Netherlands",
+    "Holland",
+    "Nederland",
+    "Países Bajos",
+    "Pays-Bas",
+    "Niederlande",
+    "Paesi Bassi",
+    "Holanda",
+    "Kingdom of the Netherlands"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "germany",
+   "name": "Germany",
+   "aliases": [
+    "West Germany",
+    "Federal Republic of Germany",
+    "FRG",
+    "BRD",
+    "Deutschland",
+    "Alemania",
+    "Allemagne",
+    "Germania",
+    "Alemanha",
+    "German Reich",
+    "Nazi Germany",
+    "Deutsches Reich"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "finland",
+   "name": "Finland",
+   "aliases": [
+    "Suomi",
+    "Finlandia",
+    "Finlande",
+    "Finnland",
+    "Republic of Finland"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "australia",
+   "name": "Australia",
+   "aliases": [
+    "Commonwealth of Australia",
+    "Australien",
+    "Australie",
+    "Oz"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "italy",
+   "name": "Italy",
+   "aliases": [
+    "Italia",
+    "Italie",
+    "Italien",
+    "Italian Republic"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "japan",
+   "name": "Japan",
+   "aliases": [
+    "Nippon",
+    "Nihon",
+    "Japón",
+    "Giappone",
+    "Japão",
+    "Riben"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "mexico",
+   "name": "Mexico",
+   "aliases": [
+    "Mexique",
+    "Mexiko",
+    "Messico",
+    "United Mexican States",
+    "Estados Unidos Mexicanos"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "canada",
+   "name": "Canada",
+   "aliases": [
+    "Kanada"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "soviet_union",
+   "name": "Soviet Union",
+   "aliases": [
+    "USSR",
+    "Union of Soviet Socialist Republics",
+    "CCCP",
+    "SSSR",
+    "Russia",
+    "Russian Federation",
+    "Rusia",
+    "Russie",
+    "Russland",
+    "Unión Soviética",
+    "Union soviétique",
+    "Sowjetunion",
+    "Soviet Russia"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "south_korea",
+   "name": "South Korea",
+   "aliases": [
+    "Korea",
+    "Republic of Korea",
+    "ROK",
+    "Corea del Sur",
+    "Corée du Sud",
+    "Südkorea",
+    "Coreia do Sul",
+    "Hanguk",
+    "Daehan Minguk"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "spain",
+   "name": "Spain",
+   "aliases": [
+    "España",
+    "Espagne",
+    "Spanien",
+    "Spagna",
+    "Espanha",
+    "Kingdom of Spain"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "china",
+   "name": "China",
+   "aliases": [
+    "People's Republic of China",
+    "PRC",
+    "Zhongguo",
+    "Chine",
+    "Cina",
+    "Volksrepublik China"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "brazil",
+   "name": "Brazil",
+   "aliases": [
+    "Brasil",
+    "Brésil",
+    "Brasilien",
+    "Brasile",
+    "Federative Republic of Brazil"
+   ],
+   "fam": 4
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Norway",
+   "note": "hosted only the Winter Olympics (Oslo 1952, Lillehammer 1994)"
+  },
+  {
+   "name": "Switzerland",
+   "note": "hosted only the Winter Olympics (St. Moritz 1928, 1948)"
+  },
+  {
+   "name": "Austria",
+   "note": "hosted only the Winter Olympics (Innsbruck 1964, 1976)"
+  },
+  {
+   "name": "Yugoslavia",
+   "note": "hosted only the Winter Olympics (Sarajevo 1984)"
+  },
+  {
+   "name": "Bosnia and Herzegovina",
+   "note": "Sarajevo 1984 was a Winter Olympics"
+  },
+  {
+   "name": "Bosnia",
+   "note": "Sarajevo 1984 was a Winter Olympics"
+  },
+  {
+   "name": "Singapore",
+   "note": "hosted the 2010 Youth Olympics, not the Summer Games"
+  },
+  {
+   "name": "Argentina",
+   "note": "hosted the 2018 Youth Olympics, not the Summer Games"
+  },
+  {
+   "name": "Senegal",
+   "note": "hosted the 2026 Youth Olympics, not the Summer Games"
+  },
+  {
+   "name": "India",
+   "note": "has never hosted the Olympics (hosted Commonwealth and Asian Games)"
+  },
+  {
+   "name": "Qatar",
+   "note": "has never hosted the Olympics (hosted the 2022 FIFA World Cup)"
+  },
+  {
+   "name": "South Africa",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Egypt",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Turkey",
+   "note": "has bid but never hosted the Olympics"
+  },
+  {
+   "name": "Türkiye",
+   "note": "has bid but never hosted the Olympics"
+  },
+  {
+   "name": "Morocco",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Nigeria",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Kenya",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Ethiopia",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Portugal",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Ireland",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Scotland",
+   "note": "has never hosted the Olympics; London Games count as United Kingdom"
+  },
+  {
+   "name": "Wales",
+   "note": "has never hosted the Olympics; London Games count as United Kingdom"
+  },
+  {
+   "name": "Northern Ireland",
+   "note": "has never hosted the Olympics; London Games count as United Kingdom"
+  },
+  {
+   "name": "Poland",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Hungary",
+   "note": "has bid but never hosted the Olympics"
+  },
+  {
+   "name": "Czech Republic",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Czechoslovakia",
+   "note": "never hosted the Olympics"
+  },
+  {
+   "name": "Denmark",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Iceland",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Romania",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Bulgaria",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Croatia",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Serbia",
+   "note": "has never hosted the Summer Olympics"
+  },
+  {
+   "name": "Slovenia",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Luxembourg",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Monaco",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "East Germany",
+   "note": "never hosted; Berlin 1936 and Munich 1972 count as Germany"
+  },
+  {
+   "name": "GDR",
+   "note": "East Germany never hosted; Germany counts"
+  },
+  {
+   "name": "Uruguay",
+   "note": "has never hosted the Olympics (hosted the first FIFA World Cup)"
+  },
+  {
+   "name": "Chile",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Colombia",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Peru",
+   "note": "has never hosted the Olympics (hosted the 2019 Pan American Games)"
+  },
+  {
+   "name": "Cuba",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Venezuela",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Puerto Rico",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Dominican Republic",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Jamaica",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Thailand",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Indonesia",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Philippines",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Malaysia",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Vietnam",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "North Korea",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Taiwan",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Hong Kong",
+   "note": "held 2008 equestrian events as part of China; China counts"
+  },
+  {
+   "name": "Iran",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Saudi Arabia",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "United Arab Emirates",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Israel",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Pakistan",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "New Zealand",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Kazakhstan",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Azerbaijan",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Algeria",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Tunisia",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Ghana",
+   "note": "has never hosted the Olympics"
+  },
+  {
+   "name": "Catalonia",
+   "note": "region of Spain; Barcelona 1992 counts as Spain"
+  },
+  {
+   "name": "Tahiti",
+   "note": "held 2024 surfing as part of France; France counts"
+  },
+  {
+   "name": "French Polynesia",
+   "note": "held 2024 surfing as part of France; France counts"
+  },
+  {
+   "name": "Austria-Hungary",
+   "note": "never hosted the Olympics"
+  },
+  {
+   "name": "Prussia",
+   "note": "never hosted the Olympics; Germany counts"
+  }
+ ],
+ "unsure": [
+  "Estonia",
+  "Ukraine",
+  "Belarus"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_Olympic_Games_host_cities"
+ ]
+}

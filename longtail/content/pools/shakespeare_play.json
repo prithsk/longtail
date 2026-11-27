@@ -1,0 +1,971 @@
+{
+ "promptId": "shakespeare_play",
+ "entries": [
+  {
+   "id": "romeo_and_juliet",
+   "name": "Romeo and Juliet",
+   "aliases": [
+    "Romeo & Juliet",
+    "Romeo y Julieta",
+    "Roméo et Juliette",
+    "Romeo und Julia",
+    "Romeu e Julieta",
+    "Romeo e Giulietta",
+    "The Tragedy of Romeo and Juliet",
+    "Romeo n Juliet"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "hamlet",
+   "name": "Hamlet",
+   "aliases": [
+    "Hamlet, Prince of Denmark",
+    "The Tragedy of Hamlet, Prince of Denmark",
+    "Amleto",
+    "Hamlete",
+    "Hamlett"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "macbeth",
+   "name": "Macbeth",
+   "aliases": [
+    "The Tragedy of Macbeth",
+    "The Scottish Play",
+    "McBeth",
+    "Macbet"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "othello",
+   "name": "Othello",
+   "aliases": [
+    "Othello, the Moor of Venice",
+    "The Tragedy of Othello",
+    "Otelo",
+    "Othelo",
+    "Otello",
+    "The Moor of Venice"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "king_lear",
+   "name": "King Lear",
+   "aliases": [
+    "Lear",
+    "The Tragedy of King Lear",
+    "The History of King Lear",
+    "El rey Lear",
+    "Le Roi Lear",
+    "König Lear",
+    "Re Lear",
+    "Rei Lear",
+    "King Leer"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "a_midsummer_nights_dream",
+   "name": "A Midsummer Night's Dream",
+   "aliases": [
+    "Midsummer Night's Dream",
+    "A Midsummer Night Dream",
+    "Sueño de una noche de verano",
+    "Ein Sommernachtstraum",
+    "Le Songe d'une nuit d'été",
+    "Sogno di una notte di mezza estate",
+    "Sonho de uma Noite de Verão",
+    "Midsummer"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "julius_caesar",
+   "name": "Julius Caesar",
+   "aliases": [
+    "The Tragedy of Julius Caesar",
+    "Julio César",
+    "Jules César",
+    "Giulio Cesare",
+    "Julius Cesar",
+    "Julius Ceasar"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "the_tempest",
+   "name": "The Tempest",
+   "aliases": [
+    "Tempest",
+    "La tempestad",
+    "La Tempête",
+    "Der Sturm",
+    "La tempesta",
+    "A Tempestade"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "the_merchant_of_venice",
+   "name": "The Merchant of Venice",
+   "aliases": [
+    "Merchant of Venice",
+    "El mercader de Venecia",
+    "Le Marchand de Venise",
+    "Der Kaufmann von Venedig",
+    "Il mercante di Venezia",
+    "O Mercador de Veneza"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "much_ado_about_nothing",
+   "name": "Much Ado About Nothing",
+   "aliases": [
+    "Much Ado",
+    "Mucho ruido y pocas nueces",
+    "Beaucoup de bruit pour rien",
+    "Viel Lärm um nichts",
+    "Molto rumore per nulla",
+    "Muito Barulho por Nada"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "twelfth_night",
+   "name": "Twelfth Night",
+   "aliases": [
+    "Twelfth Night, or What You Will",
+    "12th Night",
+    "What You Will",
+    "Noche de reyes",
+    "La Nuit des rois",
+    "Was ihr wollt",
+    "La dodicesima notte"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "the_taming_of_the_shrew",
+   "name": "The Taming of the Shrew",
+   "aliases": [
+    "Taming of the Shrew",
+    "La fierecilla domada",
+    "La Mégère apprivoisée",
+    "Der Widerspenstigen Zähmung",
+    "La bisbetica domata",
+    "A Megera Domada"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "as_you_like_it",
+   "name": "As You Like It",
+   "aliases": [
+    "Como gustéis",
+    "Comme il vous plaira",
+    "Wie es euch gefällt",
+    "Come vi piace"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "antony_and_cleopatra",
+   "name": "Antony and Cleopatra",
+   "aliases": [
+    "Anthony and Cleopatra",
+    "Antony & Cleopatra",
+    "The Tragedy of Antony and Cleopatra",
+    "Antonio y Cleopatra",
+    "Antoine et Cléopâtre",
+    "Antonius und Cleopatra"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "richard_iii",
+   "name": "Richard III",
+   "aliases": [
+    "Richard 3",
+    "Richard the Third",
+    "King Richard III",
+    "The Tragedy of King Richard the Third",
+    "Ricardo III",
+    "Riccardo III",
+    "Richard Third"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "henry_v",
+   "name": "Henry V",
+   "aliases": [
+    "Henry 5",
+    "Henry the Fifth",
+    "King Henry V",
+    "The Life of King Henry the Fifth",
+    "Enrique V",
+    "Henri V",
+    "Heinrich V",
+    "Enrico V"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "the_winters_tale",
+   "name": "The Winter's Tale",
+   "aliases": [
+    "Winter's Tale",
+    "Cuento de invierno",
+    "Le Conte d'hiver",
+    "Das Wintermärchen",
+    "Il racconto d'inverno"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "the_comedy_of_errors",
+   "name": "The Comedy of Errors",
+   "aliases": [
+    "Comedy of Errors",
+    "La comedia de las equivocaciones",
+    "La Comédie des erreurs",
+    "Die Komödie der Irrungen",
+    "La commedia degli errori"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_merry_wives_of_windsor",
+   "name": "The Merry Wives of Windsor",
+   "aliases": [
+    "Merry Wives of Windsor",
+    "Merry Wives",
+    "Las alegres comadres de Windsor",
+    "Les Joyeuses Commères de Windsor",
+    "Die lustigen Weiber von Windsor"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "titus_andronicus",
+   "name": "Titus Andronicus",
+   "aliases": [
+    "Titus",
+    "The Lamentable Tragedy of Titus Andronicus",
+    "Tito Andrónico"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "richard_ii",
+   "name": "Richard II",
+   "aliases": [
+    "Richard 2",
+    "Richard the Second",
+    "King Richard II",
+    "The Tragedy of King Richard the Second",
+    "Ricardo II",
+    "Riccardo II"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "henry_iv_part_1",
+   "name": "Henry IV, Part 1",
+   "aliases": [
+    "Henry IV Part One",
+    "1 Henry IV",
+    "Henry IV",
+    "Henry 4",
+    "Henry the Fourth",
+    "Henry the Fourth Part 1",
+    "Henry IV Part I",
+    "The First Part of King Henry the Fourth",
+    "1 Henry 4",
+    "Henry 4 Part 1"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "henry_viii",
+   "name": "Henry VIII",
+   "aliases": [
+    "Henry 8",
+    "Henry the Eighth",
+    "King Henry VIII",
+    "All Is True",
+    "The Famous History of the Life of King Henry the Eighth",
+    "Enrique VIII"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "measure_for_measure",
+   "name": "Measure for Measure",
+   "aliases": [
+    "Measure 4 Measure",
+    "Medida por medida",
+    "Mesure pour mesure",
+    "Maß für Maß",
+    "Misura per misura"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "coriolanus",
+   "name": "Coriolanus",
+   "aliases": [
+    "The Tragedy of Coriolanus",
+    "Coriolano",
+    "Coriolan",
+    "Coriolanis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_two_gentlemen_of_verona",
+   "name": "The Two Gentlemen of Verona",
+   "aliases": [
+    "Two Gentlemen of Verona",
+    "2 Gentlemen of Verona",
+    "Los dos hidalgos de Verona",
+    "Les Deux Gentilshommes de Vérone",
+    "I due gentiluomini di Verona"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "loves_labours_lost",
+   "name": "Love's Labour's Lost",
+   "aliases": [
+    "Love's Labor's Lost",
+    "Love's Labour Lost",
+    "Trabajos de amor perdidos",
+    "Peines d'amour perdues",
+    "Verlorene Liebesmüh"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "alls_well_that_ends_well",
+   "name": "All's Well That Ends Well",
+   "aliases": [
+    "All's Well",
+    "All Well That Ends Well",
+    "Bien está lo que bien acaba",
+    "Tout est bien qui finit bien",
+    "Ende gut, alles gut",
+    "Tutto è bene quel che finisce bene"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "troilus_and_cressida",
+   "name": "Troilus and Cressida",
+   "aliases": [
+    "Troilus & Cressida",
+    "Troilo y Crésida",
+    "Troïlus et Cressida",
+    "Troilo e Cressida"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cymbeline",
+   "name": "Cymbeline",
+   "aliases": [
+    "Cymbeline, King of Britain",
+    "Cimbelino"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "king_john",
+   "name": "King John",
+   "aliases": [
+    "The Life and Death of King John",
+    "Rey Juan",
+    "Le Roi Jean",
+    "König Johann",
+    "Re Giovanni"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "timon_of_athens",
+   "name": "Timon of Athens",
+   "aliases": [
+    "Timon",
+    "The Life of Timon of Athens",
+    "Timón de Atenas",
+    "Timon d'Athènes",
+    "Timone d'Atene"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pericles_prince_of_tyre",
+   "name": "Pericles, Prince of Tyre",
+   "aliases": [
+    "Pericles",
+    "Pericles, príncipe de Tiro",
+    "Périclès, prince de Tyr"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "henry_iv_part_2",
+   "name": "Henry IV, Part 2",
+   "aliases": [
+    "Henry IV Part Two",
+    "2 Henry IV",
+    "Henry IV Part II",
+    "The Second Part of King Henry the Fourth",
+    "Henry the Fourth Part 2",
+    "2 Henry 4",
+    "Henry 4 Part 2"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "henry_vi_part_1",
+   "name": "Henry VI, Part 1",
+   "aliases": [
+    "Henry VI Part One",
+    "1 Henry VI",
+    "Henry VI",
+    "Henry 6",
+    "Henry the Sixth",
+    "Henry VI Part I",
+    "The First Part of King Henry the Sixth",
+    "Henry the Sixth Part 1",
+    "1 Henry 6",
+    "Henry 6 Part 1"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "henry_vi_part_2",
+   "name": "Henry VI, Part 2",
+   "aliases": [
+    "Henry VI Part Two",
+    "2 Henry VI",
+    "Henry VI Part II",
+    "The Second Part of King Henry the Sixth",
+    "The First Part of the Contention",
+    "Henry the Sixth Part 2",
+    "2 Henry 6",
+    "Henry 6 Part 2"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "henry_vi_part_3",
+   "name": "Henry VI, Part 3",
+   "aliases": [
+    "Henry VI Part Three",
+    "3 Henry VI",
+    "Henry VI Part III",
+    "The Third Part of King Henry the Sixth",
+    "The True Tragedy of Richard Duke of York",
+    "Henry the Sixth Part 3",
+    "3 Henry 6",
+    "Henry 6 Part 3"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_two_noble_kinsmen",
+   "name": "The Two Noble Kinsmen",
+   "aliases": [
+    "Two Noble Kinsmen",
+    "2 Noble Kinsmen",
+    "Los dos nobles parientes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "edward_iii",
+   "name": "Edward III",
+   "aliases": [
+    "Edward 3",
+    "Edward the Third",
+    "King Edward III",
+    "The Reign of King Edward the Third",
+    "The Raigne of King Edward the Third"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sir_thomas_more",
+   "name": "Sir Thomas More",
+   "aliases": [
+    "Thomas More",
+    "The Book of Sir Thomas More",
+    "Book of Sir Thomas More"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cardenio",
+   "name": "Cardenio",
+   "aliases": [
+    "The History of Cardenio",
+    "History of Cardenio",
+    "Cardenno"
+   ],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Venus and Adonis",
+   "note": "narrative poem, not a play"
+  },
+  {
+   "name": "The Rape of Lucrece",
+   "note": "narrative poem, not a play"
+  },
+  {
+   "name": "Lucrece",
+   "note": "narrative poem (The Rape of Lucrece), not a play"
+  },
+  {
+   "name": "The Sonnets",
+   "note": "poems, not a play"
+  },
+  {
+   "name": "Sonnets",
+   "note": "poems, not a play"
+  },
+  {
+   "name": "Sonnet 18",
+   "note": "a sonnet, not a play"
+  },
+  {
+   "name": "Shall I Compare Thee to a Summer's Day",
+   "note": "a sonnet, not a play"
+  },
+  {
+   "name": "A Lover's Complaint",
+   "note": "poem, not a play"
+  },
+  {
+   "name": "The Phoenix and the Turtle",
+   "note": "poem, not a play"
+  },
+  {
+   "name": "The Passionate Pilgrim",
+   "note": "poetry anthology, not a play"
+  },
+  {
+   "name": "A Funeral Elegy",
+   "note": "poem, doubtfully attributed, not a play"
+  },
+  {
+   "name": "Doctor Faustus",
+   "note": "by Christopher Marlowe"
+  },
+  {
+   "name": "Dr Faustus",
+   "note": "by Christopher Marlowe"
+  },
+  {
+   "name": "Faustus",
+   "note": "by Christopher Marlowe"
+  },
+  {
+   "name": "The Jew of Malta",
+   "note": "by Christopher Marlowe"
+  },
+  {
+   "name": "Tamburlaine",
+   "note": "by Christopher Marlowe"
+  },
+  {
+   "name": "Tamburlaine the Great",
+   "note": "by Christopher Marlowe"
+  },
+  {
+   "name": "Edward II",
+   "note": "by Christopher Marlowe (Shakespeare wrote Edward III)"
+  },
+  {
+   "name": "Edward the Second",
+   "note": "by Christopher Marlowe"
+  },
+  {
+   "name": "Dido, Queen of Carthage",
+   "note": "by Christopher Marlowe"
+  },
+  {
+   "name": "The Massacre at Paris",
+   "note": "by Christopher Marlowe"
+  },
+  {
+   "name": "Hero and Leander",
+   "note": "poem by Christopher Marlowe"
+  },
+  {
+   "name": "Volpone",
+   "note": "by Ben Jonson"
+  },
+  {
+   "name": "The Alchemist",
+   "note": "by Ben Jonson"
+  },
+  {
+   "name": "Every Man in His Humour",
+   "note": "by Ben Jonson"
+  },
+  {
+   "name": "Bartholomew Fair",
+   "note": "by Ben Jonson"
+  },
+  {
+   "name": "Epicoene",
+   "note": "by Ben Jonson"
+  },
+  {
+   "name": "Sejanus",
+   "note": "by Ben Jonson"
+  },
+  {
+   "name": "The Duchess of Malfi",
+   "note": "by John Webster"
+  },
+  {
+   "name": "The White Devil",
+   "note": "by John Webster"
+  },
+  {
+   "name": "The Changeling",
+   "note": "by Middleton and Rowley"
+  },
+  {
+   "name": "Women Beware Women",
+   "note": "by Thomas Middleton"
+  },
+  {
+   "name": "A Chaste Maid in Cheapside",
+   "note": "by Thomas Middleton"
+  },
+  {
+   "name": "The Revenger's Tragedy",
+   "note": "by Thomas Middleton"
+  },
+  {
+   "name": "'Tis Pity She's a Whore",
+   "note": "by John Ford"
+  },
+  {
+   "name": "The Shoemaker's Holiday",
+   "note": "by Thomas Dekker"
+  },
+  {
+   "name": "The Knight of the Burning Pestle",
+   "note": "by Francis Beaumont"
+  },
+  {
+   "name": "The Maid's Tragedy",
+   "note": "by Beaumont and Fletcher"
+  },
+  {
+   "name": "Philaster",
+   "note": "by Beaumont and Fletcher"
+  },
+  {
+   "name": "The Woman's Prize",
+   "note": "by John Fletcher (sequel to The Taming of the Shrew)"
+  },
+  {
+   "name": "Thomas Lord Cromwell",
+   "note": "Shakespeare Apocrypha, added in the 1664 Third Folio, no longer attributed"
+  },
+  {
+   "name": "The London Prodigal",
+   "note": "Shakespeare Apocrypha, added in the 1664 Third Folio, no longer attributed"
+  },
+  {
+   "name": "The Puritan",
+   "note": "Shakespeare Apocrypha, added in the 1664 Third Folio, no longer attributed"
+  },
+  {
+   "name": "A Yorkshire Tragedy",
+   "note": "Shakespeare Apocrypha, added in the 1664 Third Folio, now given to Middleton"
+  },
+  {
+   "name": "Sir John Oldcastle",
+   "note": "Shakespeare Apocrypha, by Munday, Drayton and others"
+  },
+  {
+   "name": "Locrine",
+   "note": "Shakespeare Apocrypha, added in the 1664 Third Folio, no longer attributed"
+  },
+  {
+   "name": "Mucedorus",
+   "note": "Shakespeare Apocrypha, not by Shakespeare"
+  },
+  {
+   "name": "The Birth of Merlin",
+   "note": "Shakespeare Apocrypha, not by Shakespeare"
+  },
+  {
+   "name": "Fair Em",
+   "note": "Shakespeare Apocrypha, not by Shakespeare"
+  },
+  {
+   "name": "The Merry Devil of Edmonton",
+   "note": "Shakespeare Apocrypha, not by Shakespeare"
+  },
+  {
+   "name": "Thomas of Woodstock",
+   "note": "anonymous play, attribution to Shakespeare not accepted"
+  },
+  {
+   "name": "The Taming of a Shrew",
+   "note": "anonymous related play, not Shakespeare's The Taming of the Shrew"
+  },
+  {
+   "name": "The Troublesome Reign of King John",
+   "note": "anonymous source play, not by Shakespeare"
+  },
+  {
+   "name": "Rosencrantz and Guildenstern Are Dead",
+   "note": "by Tom Stoppard"
+  },
+  {
+   "name": "Shakespeare in Love",
+   "note": "film, not a Shakespeare play"
+  },
+  {
+   "name": "West Side Story",
+   "note": "musical based on Romeo and Juliet"
+  },
+  {
+   "name": "Kiss Me, Kate",
+   "note": "musical based on The Taming of the Shrew"
+  },
+  {
+   "name": "10 Things I Hate About You",
+   "note": "film based on The Taming of the Shrew"
+  },
+  {
+   "name": "The Lion King",
+   "note": "film loosely based on Hamlet"
+  },
+  {
+   "name": "Ophelia",
+   "note": "a character in Hamlet, not a play"
+  },
+  {
+   "name": "Falstaff",
+   "note": "a character, and a Verdi opera, not a Shakespeare play title"
+  },
+  {
+   "name": "Prospero",
+   "note": "a character in The Tempest"
+  },
+  {
+   "name": "Shylock",
+   "note": "a character in The Merchant of Venice"
+  },
+  {
+   "name": "Iago",
+   "note": "a character in Othello"
+  },
+  {
+   "name": "Puck",
+   "note": "a character in A Midsummer Night's Dream"
+  },
+  {
+   "name": "Cyrano de Bergerac",
+   "note": "by Edmond Rostand"
+  },
+  {
+   "name": "Faust",
+   "note": "by Goethe"
+  },
+  {
+   "name": "Oedipus Rex",
+   "note": "by Sophocles"
+  },
+  {
+   "name": "Antigone",
+   "note": "by Sophocles"
+  },
+  {
+   "name": "Medea",
+   "note": "by Euripides"
+  },
+  {
+   "name": "Waiting for Godot",
+   "note": "by Samuel Beckett"
+  },
+  {
+   "name": "Death of a Salesman",
+   "note": "by Arthur Miller"
+  },
+  {
+   "name": "The Crucible",
+   "note": "by Arthur Miller"
+  },
+  {
+   "name": "A Streetcar Named Desire",
+   "note": "by Tennessee Williams"
+  },
+  {
+   "name": "The Importance of Being Earnest",
+   "note": "by Oscar Wilde"
+  },
+  {
+   "name": "Pygmalion",
+   "note": "by George Bernard Shaw"
+  },
+  {
+   "name": "Saint Joan",
+   "note": "by George Bernard Shaw"
+  },
+  {
+   "name": "Caesar and Cleopatra",
+   "note": "by George Bernard Shaw"
+  },
+  {
+   "name": "Everyman",
+   "note": "anonymous morality play"
+  },
+  {
+   "name": "Gammer Gurton's Needle",
+   "note": "anonymous early comedy"
+  },
+  {
+   "name": "The Canterbury Tales",
+   "note": "by Geoffrey Chaucer"
+  },
+  {
+   "name": "Paradise Lost",
+   "note": "by John Milton"
+  },
+  {
+   "name": "The Faerie Queene",
+   "note": "by Edmund Spenser"
+  },
+  {
+   "name": "Henry VII",
+   "note": "no Shakespeare play about Henry VII"
+  },
+  {
+   "name": "Henry VII Part 1",
+   "note": "no Shakespeare play about Henry VII"
+  },
+  {
+   "name": "Henry III",
+   "note": "no Shakespeare play about Henry III"
+  },
+  {
+   "name": "Henry II",
+   "note": "no Shakespeare play about Henry II"
+  },
+  {
+   "name": "Henry I",
+   "note": "no Shakespeare play about Henry I"
+  },
+  {
+   "name": "Edward IV",
+   "note": "by Thomas Heywood, not Shakespeare"
+  },
+  {
+   "name": "Edward I",
+   "note": "by George Peele, not Shakespeare"
+  },
+  {
+   "name": "Richard I",
+   "note": "no Shakespeare play about Richard I"
+  },
+  {
+   "name": "Richard the Lionheart",
+   "note": "no Shakespeare play about Richard I"
+  },
+  {
+   "name": "Elizabeth I",
+   "note": "no Shakespeare play about Elizabeth I"
+  },
+  {
+   "name": "King Arthur",
+   "note": "no Shakespeare play about King Arthur"
+  },
+  {
+   "name": "Henry IV Part 3",
+   "note": "there is no third part of Henry IV"
+  },
+  {
+   "name": "Henry V Part 2",
+   "note": "there is no second part of Henry V"
+  },
+  {
+   "name": "Henry VI Part 4",
+   "note": "there are only three parts of Henry VI"
+  },
+  {
+   "name": "Hamlet 2",
+   "note": "film, not a Shakespeare play"
+  },
+  {
+   "name": "The Merchant of Venus",
+   "note": "misremembered title (The Merchant of Venice)"
+  },
+  {
+   "name": "A Winter's Night",
+   "note": "misremembered title (The Winter's Tale)"
+  },
+  {
+   "name": "The Scottish King",
+   "note": "not a play title"
+  },
+  {
+   "name": "Measure by Measure",
+   "note": "misremembered title (Measure for Measure)"
+  },
+  {
+   "name": "Prince of Denmark",
+   "note": "not a separate play"
+  },
+  {
+   "name": "Coriolis",
+   "note": "not a play"
+  },
+  {
+   "name": "Hamilton",
+   "note": "musical by Lin-Manuel Miranda"
+  },
+  {
+   "name": "Les Misérables",
+   "note": "novel by Victor Hugo"
+  },
+  {
+   "name": "Don Quixote",
+   "note": "novel by Cervantes"
+  },
+  {
+   "name": "The Tragedy of Mariam",
+   "note": "by Elizabeth Cary"
+  }
+ ],
+ "unsure": [
+  "Arden of Faversham",
+  "Double Falsehood",
+  "Love's Labour's Won",
+  "The Spanish Tragedy",
+  "Edmund Ironside"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Shakespeare%27s_plays",
+  "https://en.wikipedia.org/wiki/Shakespeare_Apocrypha",
+  "https://en.wikipedia.org/wiki/Shakespeare_bibliography"
+ ]
+}

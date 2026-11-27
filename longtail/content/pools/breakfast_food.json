@@ -1,0 +1,6012 @@
+{
+ "promptId": "breakfast_food",
+ "entries": [
+  {
+   "id": "pancakes",
+   "name": "Pancakes",
+   "aliases": [
+    "pancake",
+    "hotcakes",
+    "hotcake",
+    "flapjacks",
+    "griddle cakes",
+    "panqueques",
+    "panqueca",
+    "tortitas",
+    "pankcakes",
+    "pancaks",
+    "short stack",
+    "tall stack",
+    "blueberry pancakes",
+    "buttermilk pancakes",
+    "silver dollar pancakes"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "eggs",
+   "name": "Eggs",
+   "aliases": [
+    "egg",
+    "huevos",
+    "œufs",
+    "oeufs",
+    "Eier",
+    "uova",
+    "ovos",
+    "anda",
+    "tamago"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "bacon",
+   "name": "Bacon",
+   "aliases": [
+    "bacon rashers",
+    "rashers",
+    "streaky bacon",
+    "beicon",
+    "panceta",
+    "bacon strips",
+    "bakon"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "cereal",
+   "name": "Cereal",
+   "aliases": [
+    "breakfast cereal",
+    "cereals",
+    "cereal and milk",
+    "cereales",
+    "cold cereal"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "toast",
+   "name": "Toast",
+   "aliases": [
+    "buttered toast",
+    "toast and butter",
+    "tostadas de pan",
+    "pan tostado",
+    "toasted bread",
+    "pain grillé",
+    "Toastbrot"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "waffles",
+   "name": "Waffles",
+   "aliases": [
+    "waffle",
+    "gofres",
+    "gaufres",
+    "gaufre",
+    "Waffeln",
+    "waffel",
+    "wafles",
+    "belgian waffle",
+    "belgian waffles"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "oatmeal",
+   "name": "Oatmeal",
+   "aliases": [
+    "porridge oats",
+    "hot oatmeal",
+    "avena",
+    "oats",
+    "rolled oats",
+    "oatmeal porridge"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "porridge",
+   "name": "Porridge",
+   "aliases": [
+    "porage",
+    "porrige",
+    "gruel",
+    "hot cereal",
+    "havregrøt",
+    "havregryn",
+    "Haferbrei"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "french_toast",
+   "name": "French toast",
+   "aliases": [
+    "eggy bread",
+    "pain perdu",
+    "torrijas",
+    "gypsy toast",
+    "french toasts",
+    "arme Ritter",
+    "poor knights of Windsor",
+    "rabanadas",
+    "tostadas francesas",
+    "tostada francesa"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "scrambled_eggs",
+   "name": "Scrambled eggs",
+   "aliases": [
+    "scrambled egg",
+    "huevos revueltos",
+    "œufs brouillés",
+    "Rührei",
+    "uova strapazzate",
+    "ovos mexidos",
+    "scrambled"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "sausage",
+   "name": "Sausage",
+   "aliases": [
+    "sausages",
+    "breakfast sausage",
+    "sausage links",
+    "sausage patty",
+    "sausage patties",
+    "bangers",
+    "salchichas"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "omelette",
+   "name": "Omelette",
+   "aliases": [
+    "omelet",
+    "omlette",
+    "omelete",
+    "tortilla francesa",
+    "Omelett",
+    "omelets",
+    "omelettes"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "croissant",
+   "name": "Croissant",
+   "aliases": [
+    "croissants",
+    "cruasán",
+    "Hörnchen",
+    "croisant",
+    "crossaint"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "bagel",
+   "name": "Bagel",
+   "aliases": [
+    "bagels",
+    "beigel",
+    "bagel with cream cheese",
+    "bagel and cream cheese"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "yogurt",
+   "name": "Yogurt",
+   "aliases": [
+    "yoghurt",
+    "yogurt cup",
+    "yogur",
+    "yaourt",
+    "Joghurt",
+    "iogurte",
+    "yoghourt",
+    "dahi"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "fried_eggs",
+   "name": "Fried eggs",
+   "aliases": [
+    "fried egg",
+    "sunny side up",
+    "over easy",
+    "over medium",
+    "over hard",
+    "huevos fritos",
+    "œufs au plat",
+    "Spiegelei",
+    "uova fritte",
+    "ovo estrelado"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "hash_browns",
+   "name": "Hash browns",
+   "aliases": [
+    "hash brown",
+    "hash brown potatoes",
+    "potato hash browns",
+    "hashies"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "granola",
+   "name": "Granola",
+   "aliases": [
+    "granola cereal",
+    "granola clusters",
+    "crunchy granola"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "muffin",
+   "name": "Muffin",
+   "aliases": [
+    "muffins",
+    "blueberry muffin",
+    "bran muffin",
+    "breakfast muffin"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "full_english_breakfast",
+   "name": "Full English breakfast",
+   "aliases": [
+    "full English",
+    "fry-up",
+    "English breakfast",
+    "full breakfast",
+    "cooked breakfast",
+    "full monty breakfast"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "eggs_benedict",
+   "name": "Eggs Benedict",
+   "aliases": [
+    "eggs benny",
+    "egg benedict",
+    "eggs benedicts",
+    "huevos benedictinos",
+    "œufs Bénédicte"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "boiled_eggs",
+   "name": "Boiled eggs",
+   "aliases": [
+    "boiled egg",
+    "hard-boiled egg",
+    "hard boiled eggs",
+    "soft-boiled egg",
+    "soft boiled eggs",
+    "dippy eggs",
+    "huevos duros",
+    "huevo pasado por agua",
+    "œuf à la coque",
+    "gekochtes Ei"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "poached_eggs",
+   "name": "Poached eggs",
+   "aliases": [
+    "poached egg",
+    "huevos pochados",
+    "huevos escalfados",
+    "œufs pochés",
+    "pochierte Eier"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "muesli",
+   "name": "Muesli",
+   "aliases": [
+    "muesli cereal",
+    "Müsli",
+    "birchermüesli muesli"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cornflakes",
+   "name": "Cornflakes",
+   "aliases": [
+    "Kellogg's Corn Flakes",
+    "cornflakes and milk"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "english_muffin",
+   "name": "English muffin",
+   "aliases": [
+    "english muffins"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "biscuits_and_gravy",
+   "name": "Biscuits and gravy",
+   "aliases": [
+    "biscuits & gravy",
+    "biscuits n gravy",
+    "sausage gravy and biscuits",
+    "biscuits with gravy"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "grits",
+   "name": "Grits",
+   "aliases": [
+    "hominy grits",
+    "cheese grits",
+    "corn grits"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "breakfast_burrito",
+   "name": "Breakfast burrito",
+   "aliases": [
+    "breakfast burritos",
+    "burrito de desayuno"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "breakfast_sandwich",
+   "name": "Breakfast sandwich",
+   "aliases": [
+    "breakfast sandwiches",
+    "egg sandwich",
+    "bacon egg and cheese",
+    "BEC",
+    "egg and cheese sandwich",
+    "bacon egg & cheese"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "avocado_toast",
+   "name": "Avocado toast",
+   "aliases": [
+    "avo toast",
+    "smashed avo",
+    "smashed avocado",
+    "avocado on toast",
+    "tostada de aguacate"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cinnamon_roll",
+   "name": "Cinnamon roll",
+   "aliases": [
+    "cinnamon rolls",
+    "cinnamon bun",
+    "cinnamon buns",
+    "cinnabon",
+    "kanelbulle",
+    "Zimtschnecke"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "donut",
+   "name": "Donut",
+   "aliases": [
+    "doughnut",
+    "doughnuts",
+    "donuts",
+    "dona",
+    "Krapfen"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "scone",
+   "name": "Scone",
+   "aliases": [
+    "scones",
+    "scone with jam"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "crepes",
+   "name": "Crêpes",
+   "aliases": [
+    "crepe",
+    "crepas",
+    "crespelle"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pain_au_chocolat",
+   "name": "Pain au chocolat",
+   "aliases": [
+    "chocolatine",
+    "chocolate croissant",
+    "napolitana de chocolate",
+    "pain au choc"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "danish_pastry",
+   "name": "Danish pastry",
+   "aliases": [
+    "danish",
+    "danishes",
+    "wienerbrød",
+    "Viennese bread",
+    "plunder",
+    "danish pastries"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "fruit_salad",
+   "name": "Fruit salad",
+   "aliases": [
+    "fruit cup",
+    "ensalada de frutas",
+    "macedonia",
+    "salade de fruits",
+    "Obstsalat",
+    "fruit bowl"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bacon_and_eggs",
+   "name": "Bacon and eggs",
+   "aliases": [
+    "eggs and bacon",
+    "bacon & eggs",
+    "bacon n eggs"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sausage_and_eggs",
+   "name": "Sausage and eggs",
+   "aliases": [
+    "eggs and sausage"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "steak_and_eggs",
+   "name": "Steak and eggs",
+   "aliases": [
+    "steak & eggs"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "chicken_and_waffles",
+   "name": "Chicken and waffles",
+   "aliases": [
+    "chicken & waffles",
+    "chicken n waffles"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "huevos_rancheros",
+   "name": "Huevos rancheros",
+   "aliases": [
+    "ranchero eggs",
+    "rancheros"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "chilaquiles",
+   "name": "Chilaquiles",
+   "aliases": [
+    "chilaquiles verdes",
+    "chilaquiles rojos",
+    "chilaquile"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "shakshuka",
+   "name": "Shakshuka",
+   "aliases": [
+    "shakshouka",
+    "chakchouka",
+    "shakshuka eggs",
+    "eggs in purgatory"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "congee",
+   "name": "Congee",
+   "aliases": [
+    "jook",
+    "zhou",
+    "rice porridge",
+    "rice congee",
+    "okayu congee",
+    "bubur",
+    "lugaw"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "dim_sum",
+   "name": "Dim sum",
+   "aliases": [
+    "yum cha"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "idli",
+   "name": "Idli",
+   "aliases": [
+    "idly",
+    "idlis",
+    "idli sambar",
+    "iddli"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "dosa",
+   "name": "Dosa",
+   "aliases": [
+    "dosai",
+    "thosai",
+    "dosas",
+    "dhosa"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "masala_dosa",
+   "name": "Masala dosa",
+   "aliases": [
+    "masala dosai",
+    "masala dosas"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "paratha",
+   "name": "Paratha",
+   "aliases": [
+    "parantha",
+    "parathas"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "aloo_paratha",
+   "name": "Aloo paratha",
+   "aliases": [
+    "aloo parantha",
+    "alu paratha",
+    "potato paratha"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "poha",
+   "name": "Poha",
+   "aliases": [
+    "pohe",
+    "aval upma",
+    "flattened rice poha",
+    "kanda poha"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "upma",
+   "name": "Upma",
+   "aliases": [
+    "uppittu",
+    "uppuma",
+    "rava upma"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "miso_soup",
+   "name": "Miso soup",
+   "aliases": [
+    "misoshiru",
+    "miso"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "natto",
+   "name": "Natto",
+   "aliases": [
+    "fermented soybeans"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "nasi_lemak",
+   "name": "Nasi lemak",
+   "aliases": [
+    "nasi lemak bungkus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "roti_canai",
+   "name": "Roti canai",
+   "aliases": [
+    "roti prata",
+    "roti chanai",
+    "prata canai",
+    "prata"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pho",
+   "name": "Pho",
+   "aliases": [
+    "pho bo",
+    "pho ga",
+    "beef pho"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "banh_mi",
+   "name": "Banh mi",
+   "aliases": [
+    "banh mi sandwich",
+    "Vietnamese baguette"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "kaya_toast",
+   "name": "Kaya toast",
+   "aliases": [
+    "kaya butter toast",
+    "roti kaya"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "arepa",
+   "name": "Arepa",
+   "aliases": [
+    "arepas",
+    "arepa con queso"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "gallo_pinto",
+   "name": "Gallo pinto",
+   "aliases": [
+    "gallo pinto con huevo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ackee_and_saltfish",
+   "name": "Ackee and saltfish",
+   "aliases": [
+    "ackee & saltfish",
+    "akee and saltfish",
+    "ackee and codfish"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ful_medames",
+   "name": "Ful medames",
+   "aliases": [
+    "ful",
+    "foul medammes",
+    "ful mudammas",
+    "foul moudammas"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "black_pudding",
+   "name": "Black pudding",
+   "aliases": [
+    "blood sausage",
+    "blood pudding",
+    "morcilla",
+    "boudin noir",
+    "Blutwurst"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "baked_beans",
+   "name": "Baked beans",
+   "aliases": [
+    "beans on toast",
+    "baked beans on toast",
+    "heinz beans",
+    "frijoles horneados"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "kippers",
+   "name": "Kippers",
+   "aliases": [
+    "kipper",
+    "kippered herring",
+    "smoked kippers"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "crumpets",
+   "name": "Crumpets",
+   "aliases": [
+    "crumpet"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "vegemite_on_toast",
+   "name": "Vegemite on toast",
+   "aliases": [
+    "Vegemite",
+    "vegemite toast"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "marmite_on_toast",
+   "name": "Marmite on toast",
+   "aliases": [
+    "Marmite",
+    "marmite toast"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pop_tarts",
+   "name": "Pop-Tarts",
+   "aliases": [
+    "pop tart",
+    "toaster pastry"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cheerios",
+   "name": "Cheerios",
+   "aliases": [
+    "honey nut cheerios",
+    "cheerio"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "froot_loops",
+   "name": "Froot Loops",
+   "aliases": [
+    "fruit loops"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "frosted_flakes",
+   "name": "Frosted Flakes",
+   "aliases": [
+    "Frosties",
+    "sugar frosted flakes",
+    "Zucaritas"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "rice_krispies",
+   "name": "Rice Krispies",
+   "aliases": [
+    "Rice Bubbles",
+    "rice crispies",
+    "Rice Krispies cereal",
+    "Rice Krispie"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lucky_charms",
+   "name": "Lucky Charms",
+   "aliases": [
+    "lucky charm"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "capn_crunch",
+   "name": "Cap'n Crunch",
+   "aliases": [
+    "captain crunch"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "weetabix",
+   "name": "Weetabix",
+   "fam": 3
+  },
+  {
+   "id": "weet_bix",
+   "name": "Weet-Bix",
+   "fam": 2
+  },
+  {
+   "id": "shredded_wheat",
+   "name": "Shredded Wheat",
+   "aliases": [
+    "shredded wheat biscuits"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cream_of_wheat",
+   "name": "Cream of Wheat",
+   "aliases": [
+    "farina",
+    "semolina porridge",
+    "sooji porridge",
+    "mannaya kasha",
+    "semolina pudding"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "overnight_oats",
+   "name": "Overnight oats",
+   "aliases": [
+    "overnight oatmeal",
+    "soaked oats"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "smoothie_bowl",
+   "name": "Smoothie bowl",
+   "fam": 3
+  },
+  {
+   "id": "parfait",
+   "name": "Parfait",
+   "aliases": [
+    "yogurt parfait",
+    "fruit parfait",
+    "granola parfait"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "quiche",
+   "name": "Quiche",
+   "aliases": [
+    "quiche lorraine"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "frittata",
+   "name": "Frittata",
+   "aliases": [
+    "fritata",
+    "frittatas"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "corned_beef_hash",
+   "name": "Corned beef hash",
+   "aliases": [
+    "beef hash"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "home_fries",
+   "name": "Home fries",
+   "aliases": [
+    "home-fried potatoes",
+    "breakfast potatoes",
+    "country potatoes",
+    "house potatoes"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "breakfast_tacos",
+   "name": "Breakfast tacos",
+   "aliases": [
+    "breakfast taco",
+    "tacos de desayuno",
+    "migas tacos"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "spam_musubi",
+   "name": "Spam musubi",
+   "aliases": [
+    "musubi spam"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "loco_moco",
+   "name": "Loco moco",
+   "fam": 2
+  },
+  {
+   "id": "egg_mcmuffin",
+   "name": "Egg McMuffin",
+   "aliases": [
+    "McMuffin",
+    "sausage McMuffin",
+    "egg mcmuffin sandwich"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bread_and_jam",
+   "name": "Bread and jam",
+   "aliases": [
+    "toast and jam",
+    "jam on toast",
+    "bread with jam",
+    "toast with jam",
+    "tartine",
+    "tartines",
+    "pan con mermelada",
+    "Marmeladenbrot"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "toast_and_marmalade",
+   "name": "Toast and marmalade",
+   "aliases": [
+    "marmalade on toast",
+    "marmalade toast"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "peanut_butter_toast",
+   "name": "Peanut butter toast",
+   "aliases": [
+    "peanut butter on toast",
+    "PB toast",
+    "toast with peanut butter"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cinnamon_toast",
+   "name": "Cinnamon toast",
+   "aliases": [
+    "cinnamon sugar toast"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "churros",
+   "name": "Churros",
+   "aliases": [
+    "churro",
+    "churros con chocolate",
+    "chocolate con churros",
+    "porras",
+    "churros y chocolate"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pan_con_tomate",
+   "name": "Pan con tomate",
+   "aliases": [
+    "pa amb tomàquet",
+    "pan tumaca",
+    "pan tomate",
+    "tostada con tomate"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tortilla_espanola",
+   "name": "Tortilla española",
+   "aliases": [
+    "Spanish omelette",
+    "tortilla de patatas",
+    "Spanish tortilla",
+    "tortilla de papas",
+    "potato omelette"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tamales",
+   "name": "Tamales",
+   "aliases": [
+    "tamal",
+    "tamale",
+    "tamal de desayuno"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pastel_de_nata",
+   "name": "Pastel de nata",
+   "aliases": [
+    "pastéis de nata",
+    "Portuguese custard tart",
+    "Portuguese egg tart",
+    "pastel de Belém"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pao_de_queijo",
+   "name": "Pão de queijo",
+   "aliases": [
+    "Brazilian cheese bread"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "medialunas",
+   "name": "Medialunas",
+   "aliases": [
+    "medialuna",
+    "medias lunas"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "syrniki",
+   "name": "Syrniki",
+   "aliases": [
+    "sirniki",
+    "cottage cheese pancakes",
+    "tvorog pancakes",
+    "syrnyky"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "blini",
+   "name": "Blini",
+   "aliases": [
+    "bliny",
+    "blin"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kasha",
+   "name": "Kasha",
+   "aliases": [
+    "buckwheat porridge",
+    "grechka",
+    "grechnevaya kasha"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "simit",
+   "name": "Simit",
+   "aliases": [
+    "gevrek",
+    "koulouri",
+    "Turkish bagel",
+    "koulouri Thessalonikis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "menemen",
+   "name": "Menemen",
+   "aliases": [
+    "Turkish scrambled eggs"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "turkish_breakfast",
+   "name": "Turkish breakfast",
+   "aliases": [
+    "kahvaltı",
+    "serpme kahvaltı",
+    "Türk kahvaltısı"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chapati",
+   "name": "Chapati",
+   "aliases": [
+    "chapatti",
+    "chapo",
+    "phulka",
+    "roti"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mandazi",
+   "name": "Mandazi",
+   "aliases": [
+    "maandazi",
+    "mahamri",
+    "Swahili doughnut"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "puri_bhaji",
+   "name": "Puri bhaji",
+   "aliases": [
+    "poori bhaji",
+    "puri sabzi",
+    "poori masala",
+    "aloo puri",
+    "puri aloo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chole_bhature",
+   "name": "Chole bhature",
+   "aliases": [
+    "chhole bhature",
+    "chana bhatura",
+    "chole bhatura"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "halwa_puri",
+   "name": "Halwa puri",
+   "aliases": [
+    "halwa poori",
+    "puri halwa",
+    "halva puri"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nihari",
+   "name": "Nihari",
+   "aliases": [
+    "nahari",
+    "nihari gosht"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "vada",
+   "name": "Vada",
+   "aliases": [
+    "medu vada",
+    "medu wada",
+    "ulundu vadai",
+    "uzhunnu vada",
+    "vadai"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sambar",
+   "name": "Sambar",
+   "aliases": [
+    "sambhar",
+    "sambaar"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "uttapam",
+   "name": "Uttapam",
+   "aliases": [
+    "uthappam",
+    "uttappa",
+    "oothappam",
+    "uttapa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "appam",
+   "name": "Appam",
+   "aliases": [
+    "aappam",
+    "palappam",
+    "appa",
+    "hoppers",
+    "egg hoppers",
+    "egg hopper",
+    "Sri Lankan hoppers"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "puttu",
+   "name": "Puttu",
+   "aliases": [
+    "pittu",
+    "puttu kadala"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pongal",
+   "name": "Pongal",
+   "aliases": [
+    "ven pongal",
+    "khara pongal",
+    "huggi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "string_hoppers",
+   "name": "String hoppers",
+   "aliases": [
+    "idiyappam",
+    "idiappam",
+    "noolappam",
+    "putu mayam",
+    "iddiyappam"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "youtiao",
+   "name": "Youtiao",
+   "aliases": [
+    "Chinese doughnut",
+    "Chinese cruller",
+    "youzhagui",
+    "yau char kwai",
+    "cakwe"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "baozi",
+   "name": "Baozi",
+   "aliases": [
+    "bao",
+    "steamed buns",
+    "bau",
+    "pau",
+    "nikuman",
+    "steamed bun"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jianbing",
+   "name": "Jianbing",
+   "aliases": [
+    "jianbing guozi",
+    "Chinese crepe"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tamagoyaki",
+   "name": "Tamagoyaki",
+   "aliases": [
+    "Japanese omelette",
+    "rolled omelette",
+    "dashimaki tamago"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "onigiri",
+   "name": "Onigiri",
+   "aliases": [
+    "rice ball",
+    "omusubi",
+    "nigirimeshi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "japanese_breakfast",
+   "name": "Japanese breakfast",
+   "aliases": [
+    "washoku breakfast",
+    "Japanese style breakfast",
+    "asagohan"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tamago_kake_gohan",
+   "name": "Tamago kake gohan",
+   "aliases": [
+    "TKG",
+    "egg on rice",
+    "tamago gohan",
+    "raw egg over rice"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "silog",
+   "name": "Silog",
+   "aliases": [
+    "tapsilog",
+    "longsilog",
+    "tocilog",
+    "Filipino breakfast",
+    "silogs"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "champorado",
+   "name": "Champorado",
+   "aliases": [
+    "tsampurado",
+    "chocolate rice porridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pandesal",
+   "name": "Pandesal",
+   "aliases": [
+    "pandesal bread"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bubur_ayam",
+   "name": "Bubur ayam",
+   "aliases": [
+    "chicken porridge",
+    "Indonesian chicken porridge",
+    "bubur ayam Jakarta"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nasi_goreng",
+   "name": "Nasi goreng",
+   "aliases": [
+    "Indonesian fried rice",
+    "nasi goreng kampung"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mohinga",
+   "name": "Mohinga",
+   "aliases": [
+    "mohingar",
+    "mont hinga",
+    "Burmese fish noodle soup"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "full_irish_breakfast",
+   "name": "Full Irish breakfast",
+   "aliases": [
+    "full Irish",
+    "Irish breakfast",
+    "Irish fry"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "full_scottish_breakfast",
+   "name": "Full Scottish breakfast",
+   "aliases": [
+    "full Scottish",
+    "Scottish breakfast"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ulster_fry",
+   "name": "Ulster fry",
+   "aliases": [
+    "Ulster fry-up",
+    "Northern Irish breakfast"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kedgeree",
+   "name": "Kedgeree",
+   "aliases": [
+    "kitcherie",
+    "kedgree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sticky_bun",
+   "name": "Sticky bun",
+   "aliases": [
+    "sticky buns",
+    "pecan sticky bun",
+    "honey bun"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "coffee_cake",
+   "name": "Coffee cake",
+   "aliases": [
+    "crumb cake",
+    "streusel cake"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bear_claw",
+   "name": "Bear claw",
+   "aliases": [
+    "bear claws"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "toaster_strudel",
+   "name": "Toaster strudel",
+   "aliases": [
+    "toaster strudels"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "eggo_waffles",
+   "name": "Eggo waffles",
+   "aliases": [
+    "Eggo",
+    "Eggos",
+    "frozen waffles",
+    "toaster waffles"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "breakfast_cereal_bar",
+   "name": "Breakfast cereal bar",
+   "aliases": [
+    "cereal bar",
+    "granola bar",
+    "breakfast bar",
+    "nutri-grain bar"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bran_flakes",
+   "name": "Bran flakes",
+   "aliases": [
+    "bran cereal",
+    "raisin bran",
+    "All-Bran"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "special_k",
+   "name": "Special K",
+   "aliases": [
+    "special k cereal"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "coco_pops",
+   "name": "Coco Pops",
+   "aliases": [
+    "Cocoa Krispies",
+    "Choco Krispis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dutch_baby",
+   "name": "Dutch baby",
+   "aliases": [
+    "dutch baby pancake",
+    "German pancake",
+    "Bismarck pancake",
+    "puff pancake"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "blintzes",
+   "name": "Blintzes",
+   "aliases": [
+    "blintz",
+    "cheese blintzes"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bagel_and_lox",
+   "name": "Bagel and lox",
+   "aliases": [
+    "lox and bagel",
+    "lox",
+    "bagel with lox",
+    "bagels and lox",
+    "nova lox"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "smoked_salmon_and_scrambled_eggs",
+   "name": "Smoked salmon and scrambled eggs",
+   "aliases": [
+    "scrambled eggs and smoked salmon",
+    "salmon and eggs"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eggs_florentine",
+   "name": "Eggs Florentine",
+   "aliases": [
+    "egg florentine"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "eggs_royale",
+   "name": "Eggs Royale",
+   "aliases": [
+    "eggs royal",
+    "eggs Hemingway",
+    "egg royale"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "shrimp_and_grits",
+   "name": "Shrimp and grits",
+   "aliases": [
+    "shrimp & grits"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "scrapple",
+   "name": "Scrapple",
+   "aliases": [
+    "pon haus",
+    "panhaas",
+    "scrapple loaf"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pork_roll",
+   "name": "Pork roll",
+   "aliases": [
+    "Taylor ham",
+    "Taylor pork roll",
+    "pork roll egg and cheese"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chipped_beef_on_toast",
+   "name": "Chipped beef on toast",
+   "aliases": [
+    "creamed chipped beef",
+    "creamed beef on toast"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "canadian_bacon",
+   "name": "Canadian bacon",
+   "aliases": [
+    "back bacon",
+    "peameal bacon",
+    "Irish bacon",
+    "cottage bacon"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "breakfast_casserole",
+   "name": "Breakfast casserole",
+   "aliases": [
+    "egg casserole",
+    "breakfast bake",
+    "strata",
+    "egg strata"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "biscuit",
+   "name": "Biscuit",
+   "aliases": [
+    "buttermilk biscuit",
+    "Southern biscuit",
+    "breakfast biscuit"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "johnnycake",
+   "name": "Johnnycake",
+   "aliases": [
+    "journey cake",
+    "hoecake",
+    "corn pancake"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "beignets",
+   "name": "Beignets",
+   "aliases": [
+    "beignet",
+    "New Orleans beignet",
+    "French doughnut"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cruller",
+   "name": "Cruller",
+   "aliases": [
+    "French cruller",
+    "crullers"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kolache",
+   "name": "Kolache",
+   "aliases": [
+    "kolaches",
+    "kolach",
+    "koláč",
+    "koláče"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "klobasnek",
+   "name": "Klobasnek",
+   "aliases": [
+    "klobasniky",
+    "sausage kolache"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "migas",
+   "name": "Migas",
+   "aliases": [
+    "migas con huevo",
+    "Tex-Mex migas",
+    "migas extremeñas"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "molletes",
+   "name": "Molletes",
+   "aliases": [
+    "mollete"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "huevos_divorciados",
+   "name": "Huevos divorciados",
+   "aliases": [
+    "divorced eggs"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "huevos_a_la_mexicana",
+   "name": "Huevos a la mexicana",
+   "aliases": [
+    "Mexican scrambled eggs"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "machacado_con_huevo",
+   "name": "Machacado con huevo",
+   "aliases": [
+    "machaca con huevo",
+    "machaca",
+    "machacado"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "conchas",
+   "name": "Conchas",
+   "aliases": [
+    "concha",
+    "concha bread",
+    "pan dulce concha"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pan_dulce",
+   "name": "Pan dulce",
+   "aliases": [
+    "Mexican sweet bread",
+    "pan dulce mexicano",
+    "bizcocho dulce"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "enfrijoladas",
+   "name": "Enfrijoladas",
+   "aliases": [
+    "enfrijolada"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "guajolota",
+   "name": "Guajolota",
+   "aliases": [
+    "torta de tamal",
+    "tamal sandwich"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "baleada",
+   "name": "Baleada",
+   "aliases": [
+    "baleadas"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pupusas",
+   "name": "Pupusas",
+   "aliases": [
+    "pupusa",
+    "pupusa revuelta"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "desayuno_chapin",
+   "name": "Desayuno chapín",
+   "aliases": [
+    "Guatemalan breakfast",
+    "desayuno típico chapín"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hojaldras",
+   "name": "Hojaldras",
+   "aliases": [
+    "Panamanian fry bread"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mangu",
+   "name": "Mangú",
+   "aliases": [
+    "los tres golpes",
+    "mangú con los tres golpes"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tostada_cubana",
+   "name": "Tostada cubana",
+   "aliases": [
+    "Cuban toast",
+    "tostada with café con leche"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mallorca",
+   "name": "Mallorca",
+   "aliases": [
+    "mallorca bread",
+    "pan de mallorca",
+    "Puerto Rican mallorca"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "callaloo",
+   "name": "Callaloo",
+   "aliases": [
+    "callaloo and saltfish",
+    "callaloo greens"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fried_dumplings",
+   "name": "Fried dumplings",
+   "aliases": [
+    "Jamaican fried dumplings",
+    "Jamaican dumplings"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bammy",
+   "name": "Bammy",
+   "aliases": [
+    "bammie",
+    "cassava bammy"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cornmeal_porridge",
+   "name": "Cornmeal porridge",
+   "aliases": [
+    "Jamaican cornmeal porridge",
+    "polenta porridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hominy_porridge",
+   "name": "Hominy porridge",
+   "aliases": [
+    "hominy corn porridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "peanut_porridge",
+   "name": "Peanut porridge",
+   "aliases": [
+    "peanut punch porridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "doubles",
+   "name": "Doubles",
+   "aliases": [
+    "Trinidad doubles",
+    "bara and channa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bake_and_saltfish",
+   "name": "Bake and saltfish",
+   "aliases": [
+    "saltfish buljol",
+    "buljol",
+    "fried bake and saltfish",
+    "coconut bake"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sada_roti",
+   "name": "Sada roti",
+   "aliases": [
+    "sada roti and choka",
+    "tomato choka"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "calentado",
+   "name": "Calentado",
+   "aliases": [
+    "calentao",
+    "calentado paisa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "changua",
+   "name": "Changua",
+   "aliases": [
+    "changua bogotana"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "huevos_pericos",
+   "name": "Huevos pericos",
+   "aliases": [
+    "pericos",
+    "perico",
+    "Venezuelan scrambled eggs"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cachapas",
+   "name": "Cachapas",
+   "aliases": [
+    "cachapa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "empanadas",
+   "name": "Empanadas",
+   "aliases": [
+    "empanada",
+    "empanadas de desayuno"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "almojabanas",
+   "name": "Almojábanas",
+   "aliases": [
+    "almojábana"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pandebono",
+   "name": "Pandebono",
+   "fam": 1
+  },
+  {
+   "id": "bolon_de_verde",
+   "name": "Bolón de verde",
+   "aliases": [
+    "bolón"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tigrillo",
+   "name": "Tigrillo",
+   "aliases": [
+    "tigrillo ecuatoriano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "encebollado",
+   "name": "Encebollado",
+   "aliases": [
+    "encebollado de pescado"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "humitas",
+   "name": "Humitas",
+   "aliases": [
+    "humita",
+    "huminta"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pan_con_chicharron",
+   "name": "Pan con chicharrón",
+   "aliases": [
+    "chicharrón sandwich"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "caldo_de_gallina",
+   "name": "Caldo de gallina",
+   "aliases": [
+    "caldo de gallina peruano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "saltenas",
+   "name": "Salteñas",
+   "aliases": [
+    "salteña"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cunape",
+   "name": "Cuñapé",
+   "aliases": [
+    "cuñapés"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "marraqueta_con_palta",
+   "name": "Marraqueta con palta",
+   "aliases": [
+    "marraqueta",
+    "pan con palta",
+    "marraqueta palta"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hallulla",
+   "name": "Hallulla",
+   "aliases": [
+    "hallullas"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "facturas",
+   "name": "Facturas",
+   "aliases": [
+    "factura",
+    "facturas argentinas"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tostadas_con_dulce_de_leche",
+   "name": "Tostadas con dulce de leche",
+   "aliases": [
+    "dulce de leche toast",
+    "tostadas con manteca y dulce de leche"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pao_na_chapa",
+   "name": "Pão na chapa",
+   "aliases": [
+    "pão na chapa com manteiga",
+    "grilled bread with butter"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tapioca_crepe",
+   "name": "Tapioca crepe",
+   "aliases": [
+    "tapioca",
+    "beiju",
+    "tapioca brasileira"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cuscuz",
+   "name": "Cuscuz",
+   "aliases": [
+    "cuscuz nordestino",
+    "cuscuz paulista",
+    "Brazilian couscous"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "misto_quente",
+   "name": "Misto quente",
+   "aliases": [
+    "Brazilian ham and cheese toastie"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bolo_de_fuba",
+   "name": "Bolo de fubá",
+   "aliases": [
+    "fubá cake"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mingau",
+   "name": "Mingau",
+   "aliases": [
+    "mingau de aveia",
+    "Brazilian porridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chipa",
+   "name": "Chipa",
+   "aliases": [
+    "chipas",
+    "Paraguayan cheese bread"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bubble_and_squeak",
+   "name": "Bubble and squeak",
+   "aliases": [
+    "bubble & squeak"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fried_bread",
+   "name": "Fried bread",
+   "aliases": [
+    "fried slice",
+    "fried toast",
+    "eggy fried bread"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "grilled_tomatoes",
+   "name": "Grilled tomatoes",
+   "aliases": [
+    "grilled tomato",
+    "fried tomatoes",
+    "broiled tomato"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fried_mushrooms",
+   "name": "Fried mushrooms",
+   "aliases": [
+    "sautéed mushrooms",
+    "mushrooms on toast"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "white_pudding",
+   "name": "White pudding",
+   "aliases": [
+    "white puddings",
+    "oatmeal pudding"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "potato_farl",
+   "name": "Potato farl",
+   "aliases": [
+    "potato bread",
+    "tattie scone",
+    "fadge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "soda_bread",
+   "name": "Soda bread",
+   "aliases": [
+    "soda farl",
+    "Irish soda bread",
+    "wheaten bread"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lorne_sausage",
+   "name": "Lorne sausage",
+   "aliases": [
+    "square sausage",
+    "sliced sausage",
+    "Lorne"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "haggis",
+   "name": "Haggis",
+   "fam": 2
+  },
+  {
+   "id": "oatcakes",
+   "name": "Oatcakes",
+   "aliases": [
+    "oatcake",
+    "Scottish oatcakes",
+    "Staffordshire oatcakes"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "laverbread",
+   "name": "Laverbread",
+   "aliases": [
+    "bara lawr",
+    "laverbread and cockles"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "full_welsh_breakfast",
+   "name": "Full Welsh breakfast",
+   "aliases": [
+    "full Welsh",
+    "Welsh breakfast"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bacon_butty",
+   "name": "Bacon butty",
+   "aliases": [
+    "bacon sandwich",
+    "bacon sarnie",
+    "bacon roll",
+    "bacon bap",
+    "bacon buttie"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sausage_sandwich",
+   "name": "Sausage sandwich",
+   "aliases": [
+    "sausage butty",
+    "sausage sarnie"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "egg_and_soldiers",
+   "name": "Egg and soldiers",
+   "aliases": [
+    "dippy egg and soldiers",
+    "boiled egg and soldiers",
+    "eggs and soldiers",
+    "toast soldiers"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "devilled_kidneys",
+   "name": "Devilled kidneys",
+   "aliases": [
+    "deviled kidneys",
+    "kidneys on toast"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arbroath_smokie",
+   "name": "Arbroath smokie",
+   "fam": 1
+  },
+  {
+   "id": "finnan_haddie",
+   "name": "Finnan haddie",
+   "aliases": [
+    "smoked haddock",
+    "finnan haddock"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "scotch_pancakes",
+   "name": "Scotch pancakes",
+   "aliases": [
+    "drop scones",
+    "dropped scones",
+    "Scotch pancake"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "welsh_cakes",
+   "name": "Welsh cakes",
+   "aliases": [
+    "picau ar y maen",
+    "bakestones"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "brioche",
+   "name": "Brioche",
+   "aliases": [
+    "brioche bread",
+    "brioches"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "baguette_with_butter",
+   "name": "Baguette with butter",
+   "aliases": [
+    "baguette beurre",
+    "tartine beurrée"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pain_aux_raisins",
+   "name": "Pain aux raisins",
+   "aliases": [
+    "escargot pastry",
+    "schnecken"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chausson_aux_pommes",
+   "name": "Chausson aux pommes",
+   "aliases": [
+    "apple turnover",
+    "chausson"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "viennoiserie",
+   "name": "Viennoiserie",
+   "aliases": [
+    "viennoiseries",
+    "French pastries"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "brotchen",
+   "name": "Brötchen",
+   "aliases": [
+    "bread rolls",
+    "Semmel",
+    "Semmeln",
+    "Schrippe",
+    "Weck",
+    "Wecken",
+    "breakfast rolls"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bircher_muesli",
+   "name": "Bircher muesli",
+   "aliases": [
+    "bircher",
+    "Bircher-Benner muesli"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "weisswurst",
+   "name": "Weisswurst",
+   "aliases": [
+    "weißwurst",
+    "Weißwurstfrühstück"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "brezel",
+   "name": "Brezel",
+   "aliases": [
+    "Laugenbrezel",
+    "breze",
+    "brez'n",
+    "soft pretzel breakfast"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mettbrotchen",
+   "name": "Mettbrötchen",
+   "aliases": [
+    "mett",
+    "hackepeter",
+    "Mett roll"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "quark",
+   "name": "Quark",
+   "aliases": [
+    "quark with fruit",
+    "Quark mit Früchten",
+    "topfen"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "strammer_max",
+   "name": "Strammer Max",
+   "aliases": [
+    "strammer max sandwich"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bauernfruhstuck",
+   "name": "Bauernfrühstück",
+   "aliases": [
+    "farmer's breakfast"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "leberkase",
+   "name": "Leberkäse",
+   "aliases": [
+    "leberkas",
+    "Leberkässemmel",
+    "leberkaese"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rosti",
+   "name": "Rösti",
+   "aliases": [
+    "roesti",
+    "Swiss hash browns"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "zopf",
+   "name": "Zopf",
+   "aliases": [
+    "Butterzopf",
+    "Swiss braided bread",
+    "Züpfe"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hagelslag",
+   "name": "Hagelslag",
+   "aliases": [
+    "chocolate sprinkles on bread",
+    "chocolate hagelslag",
+    "vlokken"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ontbijtkoek",
+   "name": "Ontbijtkoek",
+   "aliases": [
+    "peperkoek",
+    "Dutch spiced cake"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "beschuit_met_muisjes",
+   "name": "Beschuit met muisjes",
+   "aliases": [
+    "beschuit",
+    "muisjes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "uitsmijter",
+   "name": "Uitsmijter",
+   "aliases": [
+    "uitsmijter ham kaas"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rugbr_d",
+   "name": "Rugbrød",
+   "aliases": [
+    "Danish rye bread",
+    "rye bread",
+    "rugbrod",
+    "ruisleipä",
+    "Finnish rye bread"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "knackebrod",
+   "name": "Knäckebröd",
+   "aliases": [
+    "crispbread",
+    "knekkebrød",
+    "näkkileipä",
+    "Ryvita"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kalles_kaviar",
+   "name": "Kalles kaviar",
+   "aliases": [
+    "Kalle's caviar",
+    "cod roe spread",
+    "smoked cod roe"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "filmjolk",
+   "name": "Filmjölk",
+   "aliases": [
+    "surmelk"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "skyr",
+   "name": "Skyr",
+   "aliases": [
+    "Icelandic skyr",
+    "skyr yogurt"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "brunost",
+   "name": "Brunost",
+   "aliases": [
+    "brown cheese",
+    "geitost",
+    "mysost",
+    "gjetost"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pickled_herring",
+   "name": "Pickled herring",
+   "aliases": [
+    "sill",
+    "inlagd sill",
+    "marinated herring",
+    "rollmops"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "karelian_pasty",
+   "name": "Karelian pasty",
+   "aliases": [
+    "karjalanpiirakka",
+    "karjalanpiirakat",
+    "Karelian pie"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "swedish_pancakes",
+   "name": "Swedish pancakes",
+   "aliases": [
+    "plättar",
+    "pannkakor",
+    "Swedish crepes"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "leverpostej",
+   "name": "Leverpostej",
+   "aliases": [
+    "liver pâté",
+    "leverpastej",
+    "liver paste"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rundstykker",
+   "name": "Rundstykker",
+   "aliases": [
+    "rundstykke",
+    "Danish breakfast rolls"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "viili",
+   "name": "Viili",
+   "aliases": [
+    "Finnish viili"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ensaimada",
+   "name": "Ensaimada",
+   "aliases": [
+    "ensaymada",
+    "ensaimada mallorquina"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "magdalenas",
+   "name": "Magdalenas",
+   "aliases": [
+    "magdalena",
+    "Spanish muffins"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tostada",
+   "name": "Tostada",
+   "aliases": [
+    "tostada con aceite",
+    "tostada con tomate y aceite"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cornetto",
+   "name": "Cornetto",
+   "aliases": [
+    "cornetti",
+    "Italian croissant"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "granita_con_brioche",
+   "name": "Granita con brioche",
+   "aliases": [
+    "granita and brioche",
+    "brioche col tuppo",
+    "granita siciliana"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fette_biscottate",
+   "name": "Fette biscottate",
+   "aliases": [
+    "fetta biscottata"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "maritozzo",
+   "name": "Maritozzo",
+   "aliases": [
+    "maritozzi",
+    "maritozzo con la panna"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sfogliatella",
+   "name": "Sfogliatella",
+   "aliases": [
+    "sfogliatelle",
+    "sfogliatella riccia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "biscotti",
+   "name": "Biscotti",
+   "aliases": [
+    "biscotto",
+    "cantucci",
+    "dunked biscotti"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "torrada",
+   "name": "Torrada",
+   "aliases": [
+    "torradas",
+    "Portuguese toast"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tosta_mista",
+   "name": "Tosta mista",
+   "aliases": [
+    "tostas mistas",
+    "Portuguese toastie"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "oladyi",
+   "name": "Oladyi",
+   "aliases": [
+    "oladi",
+    "oladushki",
+    "Russian pancakes",
+    "oladky"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tvorog",
+   "name": "Tvorog",
+   "aliases": [
+    "tvorog with sour cream",
+    "farmer's cheese",
+    "twaróg",
+    "tvaroh"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "buterbrod",
+   "name": "Buterbrod",
+   "aliases": [
+    "butterbrot",
+    "buterbrody",
+    "Russian open sandwich"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kanapki",
+   "name": "Kanapki",
+   "aliases": [
+    "Polish sandwiches",
+    "kanapka"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jajecznica",
+   "name": "Jajecznica",
+   "aliases": [
+    "Polish scrambled eggs",
+    "jajecznica na boczku"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "parowki",
+   "name": "Parówki",
+   "aliases": [
+    "Polish breakfast sausages"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kielbasa",
+   "name": "Kielbasa",
+   "aliases": [
+    "kiełbasa",
+    "Polish sausage",
+    "kolbasa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "potato_pancakes",
+   "name": "Potato pancakes",
+   "aliases": [
+    "placki ziemniaczane",
+    "deruny",
+    "draniki",
+    "latkes",
+    "latke",
+    "reibekuchen",
+    "boxty"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "twarozek",
+   "name": "Twarożek",
+   "aliases": [
+    "Polish cottage cheese spread"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "burek",
+   "name": "Burek",
+   "aliases": [
+    "burek sa sirom",
+    "byrek"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "banitsa",
+   "name": "Banitsa",
+   "aliases": [
+    "banitza",
+    "banica"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mekitsi",
+   "name": "Mekitsi",
+   "aliases": [
+    "mekici",
+    "mekica",
+    "mekitsa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pogaca",
+   "name": "Pogača",
+   "aliases": [
+    "pogacha",
+    "pogace",
+    "Turkish poğaça"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kifli",
+   "name": "Kifli",
+   "aliases": [
+    "kifle",
+    "kipferl"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mamaliga",
+   "name": "Mămăligă",
+   "aliases": [
+    "mămăligă cu brânză"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bougatsa",
+   "name": "Bougatsa",
+   "aliases": [
+    "bougatsa Thessalonikis",
+    "mpougatsa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tiropita",
+   "name": "Tiropita",
+   "aliases": [
+    "tyropita",
+    "tiropitakia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "spanakopita",
+   "name": "Spanakopita",
+   "aliases": [
+    "spinach pie",
+    "spanakopitakia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "greek_yogurt_with_honey",
+   "name": "Greek yogurt with honey",
+   "aliases": [
+    "yogurt and honey",
+    "giaourti me meli",
+    "Greek yoghurt with honey"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sucuklu_yumurta",
+   "name": "Sucuklu yumurta",
+   "aliases": [
+    "sucuk and eggs",
+    "sucuk with eggs",
+    "sujuk eggs"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sucuk",
+   "name": "Sucuk",
+   "aliases": [
+    "sujuk",
+    "sudzhuk",
+    "soudjouk"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "c_lb_r",
+   "name": "Çılbır",
+   "aliases": [
+    "cilbir",
+    "Turkish poached eggs",
+    "Turkish eggs"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "borek",
+   "name": "Börek",
+   "aliases": [
+    "boerek",
+    "su böreği"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gozleme",
+   "name": "Gözleme",
+   "fam": 2
+  },
+  {
+   "id": "bal_kaymak",
+   "name": "Bal kaymak",
+   "aliases": [
+    "kaymak with honey",
+    "honey and clotted cream",
+    "kaymak"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pisi",
+   "name": "Pişi",
+   "aliases": [
+    "Turkish fried dough"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "acma",
+   "name": "Açma",
+   "aliases": [
+    "Turkish soft bun"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "beyaz_peynir",
+   "name": "Beyaz peynir",
+   "fam": 1
+  },
+  {
+   "id": "olives",
+   "name": "Olives",
+   "aliases": [
+    "breakfast olives",
+    "black olives",
+    "zeytin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "falafel",
+   "name": "Falafel",
+   "aliases": [
+    "ta'ameya",
+    "tamiya",
+    "felafel"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hummus",
+   "name": "Hummus",
+   "aliases": [
+    "hummus bi tahini",
+    "houmous",
+    "humus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "labneh",
+   "name": "Labneh",
+   "aliases": [
+    "labne",
+    "labaneh",
+    "lebnah",
+    "strained yogurt"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "manakish",
+   "name": "Manakish",
+   "aliases": [
+    "man'oushe",
+    "manakeesh",
+    "za'atar manakish",
+    "mana'eesh"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kaak",
+   "name": "Ka'ak",
+   "aliases": [
+    "ka'ak al-quds",
+    "Jerusalem bagel"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fatteh",
+   "name": "Fatteh",
+   "aliases": [
+    "fattet hummus",
+    "fatteh hummus",
+    "fetteh"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "balaleet",
+   "name": "Balaleet",
+   "aliases": [
+    "balaleet with omelette",
+    "sweet vermicelli omelette"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chebab",
+   "name": "Chebab",
+   "aliases": [
+    "chabab",
+    "Emirati pancakes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "regag",
+   "name": "Regag",
+   "aliases": [
+    "regag bread",
+    "khubz regag"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "khameer",
+   "name": "Khameer",
+   "aliases": [
+    "khamir",
+    "khameer bread"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "israeli_breakfast",
+   "name": "Israeli breakfast",
+   "aliases": [
+    "aruchat boker yisraelit"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sabich",
+   "name": "Sabich",
+   "aliases": [
+    "sabih",
+    "sabich sandwich"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jachnun",
+   "name": "Jachnun",
+   "aliases": [
+    "jahnun",
+    "jachnoon"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "malawach",
+   "name": "Malawach",
+   "aliases": [
+    "melawach",
+    "malawah"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kubaneh",
+   "name": "Kubaneh",
+   "aliases": [
+    "kubane"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "halloumi",
+   "name": "Halloumi",
+   "aliases": [
+    "grilled halloumi",
+    "hellim"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "barbari_bread_with_cheese",
+   "name": "Barbari bread with cheese",
+   "aliases": [
+    "nan-e barbari",
+    "barbari",
+    "nan barbari ba panir"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "haleem",
+   "name": "Haleem",
+   "aliases": [
+    "halim",
+    "haleem gandum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kaleh_pacheh",
+   "name": "Kaleh pacheh",
+   "aliases": [
+    "kalle pache",
+    "kaleh pache",
+    "kalle pacheh",
+    "pacha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "adasi",
+   "name": "Adasi",
+   "aliases": [
+    "adasi soup",
+    "Persian lentil soup"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lavash_with_cheese",
+   "name": "Lavash with cheese",
+   "aliases": [
+    "lavash",
+    "lavash bread"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "asal_o_kareh",
+   "name": "Asal-o-kareh",
+   "fam": 1
+  },
+  {
+   "id": "kahi_with_geymar",
+   "name": "Kahi with geymar",
+   "aliases": [
+    "kahi",
+    "geymar",
+    "gaimar",
+    "qaimar",
+    "kahi and gaymar"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mutabbaq",
+   "name": "Mutabbaq",
+   "aliases": [
+    "murtabak",
+    "mutabbaq bread"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fatoot",
+   "name": "Fatoot",
+   "aliases": [
+    "fatut",
+    "fatout"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "aseeda",
+   "name": "Aseeda",
+   "aliases": [
+    "asida",
+    "aseedah"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "msemen",
+   "name": "Msemen",
+   "aliases": [
+    "msemmen",
+    "rghaif",
+    "meloui"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "baghrir",
+   "name": "Baghrir",
+   "aliases": [
+    "beghrir",
+    "thousand-hole pancakes"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "harcha",
+   "name": "Harcha",
+   "aliases": [
+    "harsha",
+    "semolina flatbread"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bissara",
+   "name": "Bissara",
+   "aliases": [
+    "bessara",
+    "besara"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sfenj",
+   "name": "Sfenj",
+   "aliases": [
+    "sfinj",
+    "Moroccan doughnut",
+    "ftayer sfenj"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "amlou",
+   "name": "Amlou",
+   "aliases": [
+    "amlou spread",
+    "almond argan spread"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lablabi",
+   "name": "Lablabi",
+   "aliases": [
+    "leblebi",
+    "lablebi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bsissa",
+   "name": "Bsissa",
+   "aliases": [
+    "bsisa",
+    "bsissa porridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "feteer_meshaltet",
+   "name": "Feteer meshaltet",
+   "aliases": [
+    "fiteer",
+    "feteer",
+    "Egyptian pie pastry"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eggs_with_basterma",
+   "name": "Eggs with basterma",
+   "aliases": [
+    "beid bel basterma",
+    "basterma eggs"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "genfo",
+   "name": "Genfo",
+   "aliases": [
+    "genfo porridge",
+    "ga'at",
+    "kinche genfo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kinche",
+   "name": "Kinche",
+   "aliases": [
+    "qinch'e",
+    "kinche porridge",
+    "cracked wheat porridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "firfir",
+   "name": "Firfir",
+   "aliases": [
+    "fit-fit",
+    "injera firfir"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chechebsa",
+   "name": "Chechebsa",
+   "aliases": [
+    "kita firfir chechebsa",
+    "chechebsa breakfast",
+    "kita firfir"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "enkulal_firfir",
+   "name": "Enkulal firfir",
+   "aliases": [
+    "Ethiopian scrambled eggs",
+    "enqulal firfir"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "uji",
+   "name": "Uji",
+   "aliases": [
+    "uji porridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "vitumbua",
+   "name": "Vitumbua",
+   "aliases": [
+    "kitumbua",
+    "Tanzanian rice cakes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rolex",
+   "name": "Rolex",
+   "aliases": [
+    "Ugandan rolex",
+    "rolled eggs chapati",
+    "egg chapati roll"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "katogo",
+   "name": "Katogo",
+   "aliases": [
+    "katogo breakfast"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "akara",
+   "name": "Akara",
+   "aliases": [
+    "akara balls",
+    "bean fritters",
+    "kosai",
+    "koose"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pap",
+   "name": "Pap",
+   "aliases": [
+    "ogi",
+    "akamu",
+    "koko",
+    "hausa koko",
+    "fermented corn porridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "agege_bread",
+   "name": "Agege bread",
+   "aliases": [
+    "Agege bread and tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "moi_moi",
+   "name": "Moi moi",
+   "aliases": [
+    "moin moin",
+    "bean pudding"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "yam_and_egg_sauce",
+   "name": "Yam and egg sauce",
+   "aliases": [
+    "boiled yam and egg sauce",
+    "yam and eggs"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fried_plantains",
+   "name": "Fried plantains",
+   "aliases": [
+    "dodo",
+    "fried plantain",
+    "plátanos fritos",
+    "maduros"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tom_brown",
+   "name": "Tom brown",
+   "aliases": [
+    "tombrown porridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "waakye",
+   "name": "Waakye",
+   "aliases": [
+    "waakye rice and beans"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "puff_puff",
+   "name": "Puff-puff",
+   "aliases": [
+    "bofrot",
+    "buffloaf",
+    "mikate"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mieliepap",
+   "name": "Mieliepap",
+   "aliases": [
+    "pap en vleis",
+    "mealie pap",
+    "maize porridge",
+    "stiff pap",
+    "putu pap"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mabele",
+   "name": "Mabele",
+   "aliases": [
+    "sorghum porridge",
+    "ting",
+    "mabele porridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "maltabella",
+   "name": "Maltabella",
+   "aliases": [
+    "maltabella porridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pronutro",
+   "name": "ProNutro",
+   "fam": 1
+  },
+  {
+   "id": "rusks",
+   "name": "Rusks",
+   "aliases": [
+    "beskuit",
+    "ouma rusks",
+    "South African rusks"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "vetkoek",
+   "name": "Vetkoek",
+   "aliases": [
+    "fat cakes",
+    "magwinya",
+    "amagwinya",
+    "vetkoek and mince"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "vary_aminanana",
+   "name": "Vary amin'anana",
+   "aliases": [
+    "Malagasy rice and greens"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mofo_gasy",
+   "name": "Mofo gasy",
+   "aliases": [
+    "Malagasy rice cakes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dholl_puri",
+   "name": "Dholl puri",
+   "aliases": [
+    "dhal puri",
+    "dal puri",
+    "dholl puri Mauritius"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "farata",
+   "name": "Farata",
+   "aliases": [
+    "Mauritian farata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rava_dosa",
+   "name": "Rava dosa",
+   "aliases": [
+    "ravva dosa",
+    "sooji dosa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "set_dosa",
+   "name": "Set dosa",
+   "aliases": [
+    "sponge dosa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "neer_dosa",
+   "name": "Neer dosa",
+   "aliases": [
+    "neeru dosa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pesarattu",
+   "name": "Pesarattu",
+   "aliases": [
+    "pesarattu dosa",
+    "moong dal dosa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "adai",
+   "name": "Adai",
+   "aliases": [
+    "adai dosa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "akki_roti",
+   "name": "Akki roti",
+   "aliases": [
+    "rice roti"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "thalipeeth",
+   "name": "Thalipeeth",
+   "aliases": [
+    "thalipith"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "misal_pav",
+   "name": "Misal pav",
+   "aliases": [
+    "misal",
+    "misal paav"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sabudana_khichdi",
+   "name": "Sabudana khichdi",
+   "aliases": [
+    "sago khichdi",
+    "sabudana khichadi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dhokla",
+   "name": "Dhokla",
+   "aliases": [
+    "khaman dhokla",
+    "khaman"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "thepla",
+   "name": "Thepla",
+   "aliases": [
+    "methi thepla",
+    "theplas"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fafda_jalebi",
+   "name": "Fafda jalebi",
+   "aliases": [
+    "fafda"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jalebi",
+   "name": "Jalebi",
+   "aliases": [
+    "jilebi",
+    "zalabia",
+    "jalebi poha"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kachori",
+   "name": "Kachori",
+   "aliases": [
+    "kachauri",
+    "khasta kachori"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "anda_bhurji",
+   "name": "Anda bhurji",
+   "aliases": [
+    "egg bhurji",
+    "Indian scrambled eggs",
+    "anda bhurjee"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "masala_omelette",
+   "name": "Masala omelette",
+   "aliases": [
+    "Indian omelette",
+    "masala omlet",
+    "desi omelette"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bread_omelette",
+   "name": "Bread omelette",
+   "aliases": [
+    "bread omelet"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "luchi",
+   "name": "Luchi",
+   "aliases": [
+    "luchi alur dom",
+    "luchi and aloo dum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kochuri",
+   "name": "Kochuri",
+   "aliases": [
+    "koraishutir kochuri"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "parotta",
+   "name": "Parotta",
+   "aliases": [
+    "Kerala parotta",
+    "porotta",
+    "barotta"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "amritsari_kulcha",
+   "name": "Amritsari kulcha",
+   "aliases": [
+    "kulcha",
+    "aloo kulcha",
+    "Amritsari naan"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "daliya",
+   "name": "Daliya",
+   "aliases": [
+    "dalia",
+    "broken wheat porridge",
+    "lapsi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sooji_halwa",
+   "name": "Sooji halwa",
+   "aliases": [
+    "sheera",
+    "suji halwa",
+    "kesari",
+    "rava kesari"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kiribath",
+   "name": "Kiribath",
+   "aliases": [
+    "milk rice"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pol_roti",
+   "name": "Pol roti",
+   "aliases": [
+    "coconut roti",
+    "pol roti and lunu miris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "panta_bhat",
+   "name": "Panta bhat",
+   "aliases": [
+    "pakhala",
+    "poita bhat",
+    "fermented rice"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sel_roti",
+   "name": "Sel roti",
+   "fam": 1
+  },
+  {
+   "id": "chiura",
+   "name": "Chiura",
+   "aliases": [
+    "chiwda"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tsampa",
+   "name": "Tsampa",
+   "aliases": [
+    "tsampa porridge",
+    "roasted barley flour"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "anda_paratha",
+   "name": "Anda paratha",
+   "aliases": [
+    "egg paratha",
+    "anda parontha"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "paya",
+   "name": "Paya",
+   "aliases": [
+    "paye",
+    "trotters soup",
+    "siri paya"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cheung_fun",
+   "name": "Cheung fun",
+   "aliases": [
+    "rice noodle roll",
+    "chee cheong fun",
+    "chang fen",
+    "cheong fun"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "siu_mai",
+   "name": "Siu mai",
+   "aliases": [
+    "shumai",
+    "shaomai",
+    "siomai",
+    "siew mai"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "har_gow",
+   "name": "Har gow",
+   "aliases": [
+    "har gau",
+    "shrimp dumplings",
+    "xiajiao"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "char_siu_bao",
+   "name": "Char siu bao",
+   "aliases": [
+    "cha siu bao",
+    "barbecue pork bun",
+    "BBQ pork bun",
+    "pork bun"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "xiaolongbao",
+   "name": "Xiaolongbao",
+   "aliases": [
+    "soup dumplings",
+    "XLB",
+    "soup dumpling"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "shengjian_bao",
+   "name": "Shengjian bao",
+   "aliases": [
+    "pan-fried pork buns"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cifantuan",
+   "name": "Cifantuan",
+   "aliases": [
+    "Shanghai rice ball",
+    "sticky rice roll"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "reganmian",
+   "name": "Reganmian",
+   "aliases": [
+    "hot dry noodles",
+    "Wuhan hot dry noodles"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "guilin_rice_noodles",
+   "name": "Guilin rice noodles",
+   "aliases": [
+    "Guilin mifen",
+    "mifen"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lanzhou_beef_noodles",
+   "name": "Lanzhou beef noodles",
+   "aliases": [
+    "Lanzhou lamian",
+    "beef lamian",
+    "lamian"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "douzhi",
+   "name": "Douzhi",
+   "aliases": [
+    "douzhir",
+    "douzhi and jiaoquan",
+    "fermented mung bean milk"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tea_eggs",
+   "name": "Tea eggs",
+   "aliases": [
+    "tea egg",
+    "cha ye dan",
+    "marbled eggs"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "scallion_pancake",
+   "name": "Scallion pancake",
+   "aliases": [
+    "cong you bing",
+    "green onion pancake",
+    "spring onion pancake"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "egg_tart",
+   "name": "Egg tart",
+   "aliases": [
+    "dan tat",
+    "Hong Kong egg tart",
+    "daan taat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pineapple_bun",
+   "name": "Pineapple bun",
+   "aliases": [
+    "bolo bao",
+    "polo bun",
+    "pineapple bun with butter"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hong_kong_french_toast",
+   "name": "Hong Kong French toast",
+   "aliases": [
+    "HK French toast",
+    "sai do si"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "macaroni_soup",
+   "name": "Macaroni soup",
+   "aliases": [
+    "Hong Kong macaroni soup",
+    "macaroni soup with ham"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "turnip_cake",
+   "name": "Turnip cake",
+   "aliases": [
+    "lo bak go",
+    "luobo gao",
+    "radish cake"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "douhua",
+   "name": "Douhua",
+   "aliases": [
+    "tofu pudding",
+    "doufu hua",
+    "tofu fa",
+    "tau foo fah"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dan_bing",
+   "name": "Dan bing",
+   "aliases": [
+    "Taiwanese egg crepe",
+    "egg pancake roll"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fan_tuan",
+   "name": "Fan tuan",
+   "aliases": [
+    "Taiwanese rice ball"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shaobing",
+   "name": "Shaobing",
+   "aliases": [
+    "sesame flatbread"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mantou",
+   "name": "Mantou",
+   "aliases": [
+    "steamed bread bun",
+    "Chinese steamed bread"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "grilled_salmon",
+   "name": "Grilled salmon",
+   "aliases": [
+    "shiozake",
+    "salted salmon",
+    "yakizakana",
+    "grilled fish breakfast"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tsukemono",
+   "name": "Tsukemono",
+   "aliases": [
+    "Japanese pickles",
+    "oshinko"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "umeboshi",
+   "name": "Umeboshi",
+   "aliases": [
+    "pickled plum",
+    "ume"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ochazuke",
+   "name": "Ochazuke",
+   "aliases": [
+    "chazuke",
+    "tea rice"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "okayu",
+   "name": "Okayu",
+   "aliases": [
+    "kayu",
+    "Japanese rice porridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nori",
+   "name": "Nori",
+   "aliases": [
+    "nori seaweed",
+    "ajitsuke nori",
+    "seasoned seaweed"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ogura_toast",
+   "name": "Ogura toast",
+   "aliases": [
+    "ogura toast Nagoya",
+    "red bean toast"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shokupan_toast",
+   "name": "Shokupan toast",
+   "aliases": [
+    "shokupan",
+    "Japanese milk bread toast",
+    "thick-cut toast"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gyeran_mari",
+   "name": "Gyeran-mari",
+   "aliases": [
+    "Korean rolled omelette"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "juk",
+   "name": "Juk",
+   "aliases": [
+    "Korean porridge",
+    "jeonbok-juk",
+    "abalone porridge",
+    "hobakjuk"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "haejang_guk",
+   "name": "Haejang-guk",
+   "aliases": [
+    "hangover soup"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "korean_street_toast",
+   "name": "Korean street toast",
+   "aliases": [
+    "Isaac toast",
+    "gilgeori toast",
+    "Korean egg toast"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gimbap",
+   "name": "Gimbap",
+   "aliases": [
+    "kimbap"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kimchi",
+   "name": "Kimchi",
+   "aliases": [
+    "kimchee"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bak_kut_teh",
+   "name": "Bak kut teh",
+   "aliases": [
+    "bak kut teh Klang",
+    "pork rib tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chwee_kueh",
+   "name": "Chwee kueh",
+   "aliases": [
+    "chwee kway",
+    "water rice cake"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lontong",
+   "name": "Lontong",
+   "aliases": [
+    "lontong sayur"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nasi_dagang",
+   "name": "Nasi dagang",
+   "aliases": [
+    "nasi dagang Terengganu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nasi_kerabu",
+   "name": "Nasi kerabu",
+   "aliases": [
+    "nasi kerabu Kelantan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mee_rebus",
+   "name": "Mee rebus",
+   "aliases": [
+    "mi rebus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lor_mee",
+   "name": "Lor mee",
+   "aliases": [
+    "lor mee Singapore"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "soft_boiled_eggs_with_soy_sauce",
+   "name": "Soft-boiled eggs with soy sauce",
+   "aliases": [
+    "half-boiled eggs",
+    "kopitiam eggs",
+    "telur setengah masak"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nasi_uduk",
+   "name": "Nasi uduk",
+   "aliases": [
+    "nasi uduk Betawi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nasi_kuning",
+   "name": "Nasi kuning",
+   "aliases": [
+    "yellow rice",
+    "nasi kunyit"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nasi_pecel",
+   "name": "Nasi pecel",
+   "aliases": [
+    "pecel"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "soto_ayam",
+   "name": "Soto ayam",
+   "aliases": [
+    "soto",
+    "Indonesian chicken soup"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "longganisa",
+   "name": "Longganisa",
+   "aliases": [
+    "longaniza",
+    "Filipino sausage",
+    "longanisa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tocino",
+   "name": "Tocino",
+   "aliases": [
+    "Filipino tocino",
+    "cured pork tocino"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tapa",
+   "name": "Tapa",
+   "aliases": [
+    "beef tapa",
+    "tapa Filipino"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "daing",
+   "name": "Daing",
+   "aliases": [
+    "daing na bangus",
+    "dried fish",
+    "tuyo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arroz_caldo",
+   "name": "Arroz caldo",
+   "aliases": [
+    "arroz caldo con pollo",
+    "pospas"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "taho",
+   "name": "Taho",
+   "aliases": [
+    "taho Filipino",
+    "silken tofu with syrup"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spamsilog",
+   "name": "Spamsilog",
+   "aliases": [
+    "spam and eggs"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "xoi",
+   "name": "Xôi",
+   "aliases": [
+    "Vietnamese sticky rice",
+    "xôi gà"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "banh_cuon",
+   "name": "Bánh cuốn",
+   "aliases": [
+    "steamed rice rolls"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chao",
+   "name": "Cháo",
+   "aliases": [
+    "Vietnamese porridge",
+    "cháo gà"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bun_bo_hue",
+   "name": "Bún bò Huế",
+   "aliases": [
+    "Hue beef noodle soup"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bun_rieu",
+   "name": "Bún riêu",
+   "aliases": [
+    "crab noodle soup"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "com_tam",
+   "name": "Cơm tấm",
+   "aliases": [
+    "broken rice"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hu_tieu",
+   "name": "Hủ tiếu",
+   "aliases": [
+    "hu tieu nam vang"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bo_kho",
+   "name": "Bò kho",
+   "aliases": [
+    "Vietnamese beef stew with bread"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "banh_bao",
+   "name": "Bánh bao",
+   "aliases": [
+    "Vietnamese steamed bun"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mi_quang",
+   "name": "Mì Quảng",
+   "fam": 1
+  },
+  {
+   "id": "jok",
+   "name": "Jok",
+   "aliases": [
+    "Thai rice porridge",
+    "chok"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "khao_tom",
+   "name": "Khao tom",
+   "aliases": [
+    "khao tom moo",
+    "Thai rice soup"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "patongko",
+   "name": "Patongko",
+   "aliases": [
+    "pa thong ko",
+    "Thai doughnut",
+    "Thai fried dough"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "khai_krata",
+   "name": "Khai krata",
+   "aliases": [
+    "Thai pan eggs",
+    "kai kata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "khao_kai_jeow",
+   "name": "Khao kai jeow",
+   "aliases": [
+    "kai jeow",
+    "Thai omelette over rice",
+    "khai jiao"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "moo_ping",
+   "name": "Moo ping",
+   "aliases": [
+    "grilled pork skewers",
+    "mu ping",
+    "moo ping and sticky rice"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sticky_rice",
+   "name": "Sticky rice",
+   "aliases": [
+    "khao niao",
+    "glutinous rice",
+    "khao niew"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ohn_no_khao_swe",
+   "name": "Ohn no khao swè",
+   "aliases": [
+    "coconut chicken noodle soup"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "htamin_jaw",
+   "name": "Htamin jaw",
+   "aliases": [
+    "Burmese fried rice",
+    "htamin kyaw"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nan_gyi_thoke",
+   "name": "Nan gyi thoke",
+   "fam": 1
+  },
+  {
+   "id": "palata",
+   "name": "Palata",
+   "aliases": [
+    "Burmese paratha",
+    "palata with egg"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "khao_piak_sen",
+   "name": "Khao piak sen",
+   "aliases": [
+    "Lao chicken noodle soup"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "khao_jee_pate",
+   "name": "Khao jee pâté",
+   "aliases": [
+    "khao jee",
+    "Lao baguette",
+    "Lao sandwich"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bai_sach_chrouk",
+   "name": "Bai sach chrouk",
+   "aliases": [
+    "bai sach chrouk Cambodian"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "num_banh_chok",
+   "name": "Num banh chok",
+   "aliases": [
+    "Khmer noodles",
+    "nom banh chok"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kuy_teav",
+   "name": "Kuy teav",
+   "aliases": [
+    "Cambodian noodle soup"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "borbor",
+   "name": "Borbor",
+   "aliases": [
+    "bobor",
+    "Cambodian rice porridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "big_breakfast",
+   "name": "Big breakfast",
+   "aliases": [
+    "Australian big breakfast",
+    "big brekkie"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bacon_and_egg_roll",
+   "name": "Bacon and egg roll",
+   "aliases": [
+    "bacon egg roll"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pikelets",
+   "name": "Pikelets",
+   "aliases": [
+    "pikelet"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "portuguese_sausage_with_rice",
+   "name": "Portuguese sausage with rice",
+   "aliases": [
+    "Portuguese sausage",
+    "portagee sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "malasadas",
+   "name": "Malasadas",
+   "aliases": [
+    "malasada",
+    "Portuguese doughnut"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "banana",
+   "name": "Banana",
+   "aliases": [
+    "bananas",
+    "banane"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "grapefruit",
+   "name": "Grapefruit",
+   "aliases": [
+    "half grapefruit",
+    "grapefruit half",
+    "pamplemousse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "papaya",
+   "name": "Papaya",
+   "aliases": [
+    "papaya breakfast",
+    "mamão"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fruit",
+   "name": "Fruit",
+   "aliases": [
+    "fresh fruit",
+    "breakfast fruit"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "berries",
+   "name": "Berries",
+   "aliases": [
+    "mixed berries",
+    "berry bowl"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cottage_cheese",
+   "name": "Cottage cheese",
+   "aliases": [
+    "cottage cheese with fruit",
+    "requesón"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cold_cuts",
+   "name": "Cold cuts",
+   "aliases": [
+    "deli meats",
+    "charcuterie breakfast",
+    "Aufschnitt",
+    "fiambres"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cheese",
+   "name": "Cheese",
+   "aliases": [
+    "breakfast cheese",
+    "queso",
+    "fromage",
+    "Käse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ham",
+   "name": "Ham",
+   "aliases": [
+    "breakfast ham",
+    "ham steak",
+    "jamón"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "continental_breakfast",
+   "name": "Continental breakfast",
+   "aliases": [
+    "continental",
+    "desayuno continental",
+    "petit-déjeuner continental"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bread",
+   "name": "Bread",
+   "aliases": [
+    "bread roll",
+    "fresh bread",
+    "Brot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bread_and_butter",
+   "name": "Bread and butter",
+   "aliases": [
+    "buttered bread",
+    "butter bread",
+    "pan con mantequilla",
+    "pão com manteiga"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "honey_on_toast",
+   "name": "Honey on toast",
+   "aliases": [
+    "honey toast"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nutella_on_toast",
+   "name": "Nutella on toast",
+   "aliases": [
+    "nutella toast",
+    "Nutella",
+    "chocolate spread toast"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chia_pudding",
+   "name": "Chia pudding",
+   "aliases": [
+    "chia seed pudding",
+    "chia pudding bowl"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rice",
+   "name": "Rice",
+   "aliases": [
+    "steamed rice",
+    "plain rice",
+    "gohan",
+    "chawal",
+    "arroz blanco"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "garlic_rice",
+   "name": "Garlic rice",
+   "aliases": [
+    "sinangag",
+    "garlic fried rice"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "breakfast_pizza",
+   "name": "Breakfast pizza",
+   "aliases": [
+    "morning pizza"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "breakfast_quesadilla",
+   "name": "Breakfast quesadilla",
+   "aliases": [
+    "egg quesadilla"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "breakfast_bowl",
+   "name": "Breakfast bowl",
+   "aliases": [
+    "breakfast bowls",
+    "egg bowl"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "egg_muffins",
+   "name": "Egg muffins",
+   "aliases": [
+    "egg bites",
+    "sous vide egg bites",
+    "egg cups"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "egg_in_a_basket",
+   "name": "Egg in a basket",
+   "aliases": [
+    "egg in a hole",
+    "one-eyed jack",
+    "egg in the hole",
+    "bird's nest egg",
+    "eggs in a basket"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "banana_bread",
+   "name": "Banana bread",
+   "aliases": [
+    "banana loaf",
+    "banana cake"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hash",
+   "name": "Hash",
+   "aliases": [
+    "potato hash",
+    "red flannel hash",
+    "hashed potatoes"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "breakfast_skillet",
+   "name": "Breakfast skillet",
+   "aliases": [
+    "skillet breakfast",
+    "country skillet"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "huevos_motulenos",
+   "name": "Huevos motuleños",
+   "aliases": [
+    "motuleños"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "huevos_con_chorizo",
+   "name": "Huevos con chorizo",
+   "aliases": [
+    "chorizo and eggs",
+    "chorizo con huevo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bizcochos_de_grasa",
+   "name": "Bizcochos de grasa",
+   "aliases": [
+    "bizcochos",
+    "bizcocho",
+    "bizcochitos de grasa",
+    "bizcochos argentinos"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "millet_porridge",
+   "name": "Millet porridge",
+   "aliases": [
+    "millet kasha",
+    "pshenka"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cream_of_rice",
+   "name": "Cream of rice",
+   "aliases": [
+    "rice cereal",
+    "cream of rice cereal"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "malt_o_meal",
+   "name": "Malt-O-Meal",
+   "fam": 2
+  },
+  {
+   "id": "frosted_mini_wheats",
+   "name": "Frosted Mini-Wheats",
+   "aliases": [
+    "mini wheats",
+    "frosted shreddies"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "grape_nuts",
+   "name": "Grape-Nuts",
+   "fam": 2
+  },
+  {
+   "id": "trix",
+   "name": "Trix",
+   "aliases": [
+    "trix cereal"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "apple_jacks",
+   "name": "Apple Jacks",
+   "fam": 2
+  },
+  {
+   "id": "cinnamon_toast_crunch",
+   "name": "Cinnamon Toast Crunch",
+   "aliases": [
+    "curiously cinnamon",
+    "CTC cereal"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fruity_pebbles",
+   "name": "Fruity Pebbles",
+   "aliases": [
+    "cocoa pebbles",
+    "pebbles cereal"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "golden_grahams",
+   "name": "Golden Grahams",
+   "aliases": [
+    "golden grahams cereal"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "honey_smacks",
+   "name": "Honey Smacks",
+   "aliases": [
+    "sugar smacks",
+    "honey pops cereal"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "crunchy_nut",
+   "name": "Crunchy Nut",
+   "aliases": [
+    "crunchy nut cornflakes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ready_brek",
+   "name": "Ready Brek",
+   "fam": 1
+  },
+  {
+   "id": "cocoa_puffs",
+   "name": "Cocoa Puffs",
+   "aliases": [
+    "cocoa puffs cereal",
+    "coco puffs cereal"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kix",
+   "name": "Kix",
+   "aliases": [
+    "kix cereal"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chex",
+   "name": "Chex",
+   "aliases": [
+    "rice chex",
+    "corn chex"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "crispix",
+   "name": "Crispix",
+   "aliases": [
+    "crispix cereal"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wheaties",
+   "name": "Wheaties",
+   "aliases": [
+    "breakfast of champions"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "alpen",
+   "name": "Alpen",
+   "aliases": [
+    "alpen muesli"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "quaker_oats",
+   "name": "Quaker Oats",
+   "aliases": [
+    "quaker oatmeal"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nutri_grain",
+   "name": "Nutri-Grain",
+   "fam": 1
+  },
+  {
+   "id": "puffed_rice",
+   "name": "Puffed rice",
+   "aliases": [
+    "murmura",
+    "kurmura",
+    "puffed rice cereal"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "upma_kozhukattai",
+   "name": "Upma kozhukattai",
+   "aliases": [
+    "pidi kozhukattai"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "paneer_bhurji",
+   "name": "Paneer bhurji",
+   "aliases": [
+    "paneer bhurjee"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sattu_paratha",
+   "name": "Sattu paratha",
+   "aliases": [
+    "sattu ka paratha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gobi_paratha",
+   "name": "Gobi paratha",
+   "aliases": [
+    "gobhi paratha",
+    "cauliflower paratha"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "paneer_paratha",
+   "name": "Paneer paratha",
+   "aliases": [
+    "paneer parantha"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "methi_paratha",
+   "name": "Methi paratha",
+   "aliases": [
+    "methi parantha"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bedmi_puri",
+   "name": "Bedmi puri",
+   "aliases": [
+    "bedmi poori"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bread_pakora",
+   "name": "Bread pakora",
+   "aliases": [
+    "bread pakoda"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "vada_pav",
+   "name": "Vada pav",
+   "aliases": [
+    "wada pav"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "khakhra",
+   "name": "Khakhra",
+   "aliases": [
+    "khakra"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "appam_and_stew",
+   "name": "Appam and stew",
+   "aliases": [
+    "appam with stew",
+    "appam stew"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kanchipuram_idli",
+   "name": "Kanchipuram idli",
+   "aliases": [
+    "kanchipuram idly"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rava_idli",
+   "name": "Rava idli",
+   "aliases": [
+    "rava idly"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ragi_dosa",
+   "name": "Ragi dosa",
+   "aliases": [
+    "finger millet dosa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ragi_porridge",
+   "name": "Ragi porridge",
+   "aliases": [
+    "ragi malt",
+    "ragi java",
+    "ragi kanji"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kanji",
+   "name": "Kanji",
+   "aliases": [
+    "rice kanji",
+    "ganji",
+    "pazhamkanji"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "acai_bowl",
+   "name": "Açaí bowl",
+   "aliases": [
+    "açaí na tigela",
+    "acai"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cornmeal_mush",
+   "name": "Cornmeal mush",
+   "aliases": [
+    "mush",
+    "fried mush",
+    "fried cornmeal mush"
+   ],
+   "fam": 2
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Spaghetti",
+   "note": "a lunch or dinner dish"
+  },
+  {
+   "name": "Lasagna",
+   "note": "a lunch or dinner dish"
+  },
+  {
+   "name": "Pizza",
+   "note": "not a typical breakfast food"
+  },
+  {
+   "name": "Hamburger",
+   "note": "a lunch or dinner food"
+  },
+  {
+   "name": "Cheeseburger",
+   "note": "a lunch or dinner food"
+  },
+  {
+   "name": "French fries",
+   "note": "a side for lunch or dinner"
+  },
+  {
+   "name": "Chips",
+   "note": "a snack"
+  },
+  {
+   "name": "Popcorn",
+   "note": "a snack"
+  },
+  {
+   "name": "Nachos",
+   "note": "a snack"
+  },
+  {
+   "name": "Chicken nuggets",
+   "note": "a lunch or dinner food"
+  },
+  {
+   "name": "Fried chicken",
+   "note": "a lunch or dinner dish"
+  },
+  {
+   "name": "Roast beef",
+   "note": "a dinner dish"
+  },
+  {
+   "name": "Roast chicken",
+   "note": "a dinner dish"
+  },
+  {
+   "name": "Turkey dinner",
+   "note": "a dinner dish"
+  },
+  {
+   "name": "Thanksgiving dinner",
+   "note": "a dinner"
+  },
+  {
+   "name": "Mashed potatoes",
+   "note": "a dinner side"
+  },
+  {
+   "name": "Meatloaf",
+   "note": "a dinner dish"
+  },
+  {
+   "name": "Lobster",
+   "note": "a dinner dish"
+  },
+  {
+   "name": "Caviar",
+   "note": "a delicacy, not breakfast food"
+  },
+  {
+   "name": "Foie gras",
+   "note": "a delicacy, not breakfast food"
+  },
+  {
+   "name": "Escargot",
+   "note": "a dinner dish"
+  },
+  {
+   "name": "Steak",
+   "note": "a dinner dish on its own (steak and eggs counts)"
+  },
+  {
+   "name": "Ribs",
+   "note": "a dinner dish"
+  },
+  {
+   "name": "Barbecue",
+   "note": "a dinner meal"
+  },
+  {
+   "name": "Sushi",
+   "note": "a lunch or dinner food"
+  },
+  {
+   "name": "Sashimi",
+   "note": "a lunch or dinner food"
+  },
+  {
+   "name": "Pad Thai",
+   "note": "a lunch or dinner dish"
+  },
+  {
+   "name": "Biryani",
+   "note": "a lunch or dinner dish"
+  },
+  {
+   "name": "Butter chicken",
+   "note": "a lunch or dinner dish"
+  },
+  {
+   "name": "Tikka masala",
+   "note": "a lunch or dinner dish"
+  },
+  {
+   "name": "Paella",
+   "note": "a lunch dish"
+  },
+  {
+   "name": "Risotto",
+   "note": "a dinner dish"
+  },
+  {
+   "name": "Fish and chips",
+   "note": "a lunch or dinner dish"
+  },
+  {
+   "name": "Sunday roast",
+   "note": "a lunch or dinner meal"
+  },
+  {
+   "name": "Shepherd's pie",
+   "note": "a dinner dish"
+  },
+  {
+   "name": "Cottage pie",
+   "note": "a dinner dish"
+  },
+  {
+   "name": "Goulash",
+   "note": "a lunch or dinner dish"
+  },
+  {
+   "name": "Chili con carne",
+   "note": "a lunch or dinner dish"
+  },
+  {
+   "name": "Enchiladas",
+   "note": "a lunch or dinner dish"
+  },
+  {
+   "name": "Fajitas",
+   "note": "a lunch or dinner dish"
+  },
+  {
+   "name": "Burrito",
+   "note": "a lunch or dinner dish (breakfast burrito counts)"
+  },
+  {
+   "name": "Taco",
+   "note": "lunch or dinner food (breakfast tacos count)"
+  },
+  {
+   "name": "Kebab",
+   "note": "a lunch or dinner food"
+  },
+  {
+   "name": "Shawarma",
+   "note": "a lunch or dinner food"
+  },
+  {
+   "name": "Gyro",
+   "note": "a lunch or dinner food"
+  },
+  {
+   "name": "Fondue",
+   "note": "a dinner dish"
+  },
+  {
+   "name": "Raclette",
+   "note": "a dinner dish"
+  },
+  {
+   "name": "Moussaka",
+   "note": "a dinner dish"
+  },
+  {
+   "name": "Lamb chops",
+   "note": "a dinner dish"
+  },
+  {
+   "name": "Pork chops",
+   "note": "a dinner dish"
+  },
+  {
+   "name": "Salad",
+   "note": "a lunch or dinner dish"
+  },
+  {
+   "name": "Caesar salad",
+   "note": "a lunch dish"
+  },
+  {
+   "name": "Soup",
+   "note": "too generic (specific breakfast soups count)"
+  },
+  {
+   "name": "Ice cream",
+   "note": "a dessert"
+  },
+  {
+   "name": "Cake",
+   "note": "a dessert (coffee cake counts)"
+  },
+  {
+   "name": "Birthday cake",
+   "note": "a dessert"
+  },
+  {
+   "name": "Cheesecake",
+   "note": "a dessert"
+  },
+  {
+   "name": "Cupcake",
+   "note": "a dessert"
+  },
+  {
+   "name": "Brownie",
+   "note": "a dessert"
+  },
+  {
+   "name": "Brownies",
+   "note": "a dessert"
+  },
+  {
+   "name": "Cookie",
+   "note": "a snack or dessert"
+  },
+  {
+   "name": "Cookies",
+   "note": "a snack or dessert"
+  },
+  {
+   "name": "Pie",
+   "note": "a dessert"
+  },
+  {
+   "name": "Apple pie",
+   "note": "a dessert"
+  },
+  {
+   "name": "Pumpkin pie",
+   "note": "a dessert"
+  },
+  {
+   "name": "Tiramisu",
+   "note": "a dessert"
+  },
+  {
+   "name": "Crème brûlée",
+   "note": "a dessert"
+  },
+  {
+   "name": "Gelato",
+   "note": "a dessert"
+  },
+  {
+   "name": "Sorbet",
+   "note": "a dessert"
+  },
+  {
+   "name": "Macaron",
+   "note": "a dessert"
+  },
+  {
+   "name": "Éclair",
+   "note": "a dessert pastry"
+  },
+  {
+   "name": "Profiteroles",
+   "note": "a dessert"
+  },
+  {
+   "name": "Pudding",
+   "note": "a dessert (generic)"
+  },
+  {
+   "name": "Jello",
+   "note": "a dessert"
+  },
+  {
+   "name": "Candy",
+   "note": "a sweet"
+  },
+  {
+   "name": "Chocolate bar",
+   "note": "a sweet"
+  },
+  {
+   "name": "Candy bar",
+   "note": "a sweet"
+  },
+  {
+   "name": "Gummy bears",
+   "note": "a sweet"
+  },
+  {
+   "name": "Lollipop",
+   "note": "a sweet"
+  },
+  {
+   "name": "Marshmallow",
+   "note": "a sweet"
+  },
+  {
+   "name": "Soda",
+   "note": "a drink, not food"
+  },
+  {
+   "name": "Coke",
+   "note": "a drink, not food"
+  },
+  {
+   "name": "Beer",
+   "note": "a drink, not food"
+  },
+  {
+   "name": "Wine",
+   "note": "a drink, not food"
+  },
+  {
+   "name": "Champagne",
+   "note": "a drink, not food"
+  },
+  {
+   "name": "Mimosa",
+   "note": "a cocktail, not food"
+  },
+  {
+   "name": "Bloody Mary",
+   "note": "a cocktail, not food"
+  },
+  {
+   "name": "Water",
+   "note": "a drink, not food"
+  },
+  {
+   "name": "Energy drink",
+   "note": "a drink, not food"
+  },
+  {
+   "name": "Lunch",
+   "note": "a meal, not a food"
+  },
+  {
+   "name": "Dinner",
+   "note": "a meal, not a food"
+  },
+  {
+   "name": "Supper",
+   "note": "a meal, not a food"
+  },
+  {
+   "name": "Brunch",
+   "note": "a meal, not a food"
+  },
+  {
+   "name": "Breakfast",
+   "note": "a meal, not a food"
+  },
+  {
+   "name": "Elevenses",
+   "note": "a meal, not a food"
+  },
+  {
+   "name": "Second breakfast",
+   "note": "a meal, not a food"
+  },
+  {
+   "name": "IHOP",
+   "note": "a restaurant chain"
+  },
+  {
+   "name": "Waffle House",
+   "note": "a restaurant chain"
+  },
+  {
+   "name": "Denny's",
+   "note": "a restaurant chain"
+  },
+  {
+   "name": "McDonald's",
+   "note": "a restaurant chain"
+  },
+  {
+   "name": "Starbucks",
+   "note": "a coffee chain"
+  },
+  {
+   "name": "Dunkin'",
+   "note": "a restaurant chain"
+  },
+  {
+   "name": "Tim Hortons",
+   "note": "a restaurant chain"
+  },
+  {
+   "name": "Kellogg's",
+   "note": "a company, not a food"
+  },
+  {
+   "name": "General Mills",
+   "note": "a company, not a food"
+  },
+  {
+   "name": "Tony the Tiger",
+   "note": "a mascot"
+  },
+  {
+   "name": "Pancake Tuesday",
+   "note": "a holiday"
+  },
+  {
+   "name": "Shrove Tuesday",
+   "note": "a holiday"
+  },
+  {
+   "name": "Breakfast at Tiffany's",
+   "note": "a film"
+  },
+  {
+   "name": "Breakfast club",
+   "note": "a film"
+  },
+  {
+   "name": "Butter",
+   "note": "a spread or ingredient, not a dish"
+  },
+  {
+   "name": "Salt",
+   "note": "a seasoning"
+  },
+  {
+   "name": "Pepper",
+   "note": "a seasoning"
+  },
+  {
+   "name": "Ketchup",
+   "note": "a condiment"
+  },
+  {
+   "name": "Mustard",
+   "note": "a condiment"
+  },
+  {
+   "name": "Mayonnaise",
+   "note": "a condiment"
+  },
+  {
+   "name": "Flour",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Sugar",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Baking soda",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Yeast",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Oil",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Vinegar",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Broccoli",
+   "note": "a vegetable, not a breakfast food"
+  },
+  {
+   "name": "Carrot",
+   "note": "a vegetable, not a breakfast food"
+  },
+  {
+   "name": "Cabbage",
+   "note": "a vegetable, not a breakfast food"
+  },
+  {
+   "name": "Onion",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Garlic",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Pasta",
+   "note": "a lunch or dinner food"
+  },
+  {
+   "name": "Macaroni and cheese",
+   "note": "a lunch or dinner dish"
+  },
+  {
+   "name": "Mac and cheese",
+   "note": "a lunch or dinner dish"
+  },
+  {
+   "name": "Hot pot",
+   "note": "a dinner meal"
+  },
+  {
+   "name": "Peking duck",
+   "note": "a dinner dish"
+  },
+  {
+   "name": "Kung pao chicken",
+   "note": "a dinner dish"
+  },
+  {
+   "name": "Sweet and sour pork",
+   "note": "a dinner dish"
+  },
+  {
+   "name": "Spring rolls",
+   "note": "a snack or starter"
+  },
+  {
+   "name": "Tempura",
+   "note": "a lunch or dinner dish"
+  },
+  {
+   "name": "Teriyaki",
+   "note": "a lunch or dinner dish"
+  },
+  {
+   "name": "Tonkatsu",
+   "note": "a lunch or dinner dish"
+  },
+  {
+   "name": "Bulgogi",
+   "note": "a lunch or dinner dish"
+  },
+  {
+   "name": "Bibimbap",
+   "note": "a lunch or dinner dish"
+  },
+  {
+   "name": "Korean barbecue",
+   "note": "a dinner meal"
+  },
+  {
+   "name": "Tom yum",
+   "note": "a lunch or dinner soup"
+  },
+  {
+   "name": "Green curry",
+   "note": "a lunch or dinner dish"
+  },
+  {
+   "name": "Satay",
+   "note": "a snack or dinner food"
+  },
+  {
+   "name": "Jollof rice",
+   "note": "a lunch or dinner dish"
+  },
+  {
+   "name": "Fufu",
+   "note": "a lunch or dinner food"
+  },
+  {
+   "name": "Egusi soup",
+   "note": "a lunch or dinner dish"
+  },
+  {
+   "name": "Bobotie",
+   "note": "a dinner dish"
+  },
+  {
+   "name": "Couscous",
+   "note": "a lunch or dinner dish (Brazilian cuscuz counts)"
+  },
+  {
+   "name": "Tagine",
+   "note": "a dinner dish"
+  },
+  {
+   "name": "Feijoada",
+   "note": "a lunch dish"
+  },
+  {
+   "name": "Ceviche",
+   "note": "a lunch dish"
+  },
+  {
+   "name": "Lomo saltado",
+   "note": "a lunch or dinner dish"
+  },
+  {
+   "name": "Asado",
+   "note": "a lunch or dinner meal"
+  },
+  {
+   "name": "Pancetta",
+   "note": "an ingredient (bacon counts)"
+  },
+  {
+   "name": "Prosciutto",
+   "note": "a cured meat appetizer"
+  },
+  {
+   "name": "Salami",
+   "note": "a cured meat (cold cuts count)"
+  },
+  {
+   "name": "Pâté",
+   "note": "a starter (liver pâté breakfast spread counts as leverpostej)"
+  },
+  {
+   "name": "Truffle",
+   "note": "a delicacy"
+  },
+  {
+   "name": "Oysters",
+   "note": "a dinner delicacy"
+  },
+  {
+   "name": "Crab",
+   "note": "a dinner dish"
+  },
+  {
+   "name": "Shrimp cocktail",
+   "note": "a starter"
+  },
+  {
+   "name": "Breakfast in bed",
+   "note": "an activity"
+  },
+  {
+   "name": "Eggnog",
+   "note": "a holiday drink"
+  },
+  {
+   "name": "Gingerbread",
+   "note": "a holiday sweet"
+  },
+  {
+   "name": "Fruitcake",
+   "note": "a holiday cake"
+  },
+  {
+   "name": "Pancake mix",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Cereal box",
+   "note": "packaging"
+  },
+  {
+   "name": "Lunchables",
+   "note": "a lunch snack"
+  },
+  {
+   "name": "Twinkie",
+   "note": "a snack cake"
+  },
+  {
+   "name": "Doritos",
+   "note": "a snack"
+  },
+  {
+   "name": "Pringles",
+   "note": "a snack"
+  },
+  {
+   "name": "Cheetos",
+   "note": "a snack"
+  },
+  {
+   "name": "Oreo",
+   "note": "a cookie"
+  },
+  {
+   "name": "Kit Kat",
+   "note": "a candy bar"
+  },
+  {
+   "name": "Snickers",
+   "note": "a candy bar"
+  }
+ ],
+ "unsure": [
+  "Coffee",
+  "Tea",
+  "Orange juice",
+  "Milk",
+  "Smoothie",
+  "Hot chocolate",
+  "Masala chai"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_breakfast_foods",
+  "https://en.wikipedia.org/wiki/Breakfast_by_country",
+  "https://en.wikipedia.org/wiki/List_of_breakfast_cereals",
+  "https://en.wikipedia.org/wiki/Full_breakfast",
+  "https://en.wikipedia.org/wiki/List_of_Indian_breads"
+ ]
+}

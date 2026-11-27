@@ -1,0 +1,1543 @@
+{
+ "promptId": "glass_thing",
+ "entries": [
+  {
+   "id": "window",
+   "name": "Window",
+   "fam": 5,
+   "aliases": [
+    "windowpane",
+    "pane",
+    "car window",
+    "window glass",
+    "pane of glass",
+    "glass window",
+    "ventana",
+    "fenêtre",
+    "Fenster",
+    "finestra",
+    "janela"
+   ]
+  },
+  {
+   "id": "mirror",
+   "name": "Mirror",
+   "fam": 5,
+   "aliases": [
+    "looking glass",
+    "rear-view mirror",
+    "two-way mirror",
+    "one-way mirror",
+    "side mirror",
+    "espejo",
+    "miroir",
+    "Spiegel",
+    "specchio",
+    "espelho"
+   ]
+  },
+  {
+   "id": "drinking_glass",
+   "name": "Drinking glass",
+   "fam": 5,
+   "aliases": [
+    "glass",
+    "water glass",
+    "glass of water",
+    "verre",
+    "copo"
+   ]
+  },
+  {
+   "id": "wine_glass",
+   "name": "Wine glass",
+   "fam": 5,
+   "aliases": [
+    "copa de vino",
+    "verre à vin",
+    "Weinglas",
+    "red wine glass",
+    "white wine glass"
+   ]
+  },
+  {
+   "id": "light_bulb",
+   "name": "Light bulb",
+   "fam": 5,
+   "aliases": [
+    "bulb",
+    "incandescent bulb",
+    "incandescent light bulb",
+    "bombilla",
+    "Glühbirne",
+    "lampadina",
+    "light globe"
+   ]
+  },
+  {
+   "id": "windshield",
+   "name": "Windshield",
+   "fam": 4,
+   "aliases": [
+    "windscreen",
+    "car windshield",
+    "front windscreen",
+    "rear windscreen",
+    "rear windshield",
+    "parabrisas",
+    "pare-brise",
+    "windshield glass"
+   ]
+  },
+  {
+   "id": "wine_bottle",
+   "name": "Wine bottle",
+   "fam": 4,
+   "aliases": [
+    "bottle of wine"
+   ]
+  },
+  {
+   "id": "jar",
+   "name": "Jar",
+   "fam": 4,
+   "aliases": [
+    "glass jar",
+    "jam jar",
+    "pickle jar",
+    "jelly jar",
+    "frasco"
+   ]
+  },
+  {
+   "id": "champagne_flute",
+   "name": "Champagne flute",
+   "fam": 3,
+   "aliases": [
+    "flute glass",
+    "champagne glass",
+    "Sektglas"
+   ]
+  },
+  {
+   "id": "shot_glass",
+   "name": "Shot glass",
+   "fam": 3,
+   "aliases": [
+    "shooter glass"
+   ]
+  },
+  {
+   "id": "beer_glass",
+   "name": "Beer glass",
+   "fam": 3,
+   "aliases": [
+    "beer mug",
+    "glass beer mug",
+    "dimpled mug"
+   ]
+  },
+  {
+   "id": "tumbler",
+   "name": "Tumbler",
+   "fam": 2,
+   "aliases": [
+    "glass tumbler"
+   ]
+  },
+  {
+   "id": "goblet",
+   "name": "Goblet",
+   "fam": 2,
+   "aliases": [
+    "glass goblet"
+   ]
+  },
+  {
+   "id": "pint_glass",
+   "name": "Pint glass",
+   "fam": 2,
+   "aliases": [
+    "nonic glass",
+    "nonic pint",
+    "shaker pint",
+    "conical pint glass"
+   ]
+  },
+  {
+   "id": "martini_glass",
+   "name": "Martini glass",
+   "fam": 2,
+   "aliases": [
+    "cocktail glass",
+    "V-shaped cocktail glass"
+   ]
+  },
+  {
+   "id": "champagne_coupe",
+   "name": "Champagne coupe",
+   "fam": 2,
+   "aliases": [
+    "coupe glass",
+    "saucer glass",
+    "champagne saucer"
+   ]
+  },
+  {
+   "id": "margarita_glass",
+   "name": "Margarita glass",
+   "fam": 1
+  },
+  {
+   "id": "brandy_snifter",
+   "name": "Brandy snifter",
+   "fam": 1,
+   "aliases": [
+    "snifter",
+    "balloon glass",
+    "cognac glass",
+    "brandy glass"
+   ]
+  },
+  {
+   "id": "highball_glass",
+   "name": "Highball glass",
+   "fam": 1,
+   "aliases": [
+    "highball tumbler"
+   ]
+  },
+  {
+   "id": "collins_glass",
+   "name": "Collins glass",
+   "fam": 1
+  },
+  {
+   "id": "old_fashioned_glass",
+   "name": "Old fashioned glass",
+   "fam": 1,
+   "aliases": [
+    "rocks glass",
+    "lowball glass",
+    "whisky tumbler",
+    "whiskey glass",
+    "whisky glass"
+   ]
+  },
+  {
+   "id": "pilsner_glass",
+   "name": "Pilsner glass",
+   "fam": 1,
+   "aliases": [
+    "pilsener glass"
+   ]
+  },
+  {
+   "id": "weizen_glass",
+   "name": "Weizen glass",
+   "fam": 1,
+   "aliases": [
+    "wheat beer glass",
+    "weissbier glass",
+    "weizenbier glass"
+   ]
+  },
+  {
+   "id": "tulip_glass",
+   "name": "Tulip glass",
+   "fam": 1
+  },
+  {
+   "id": "beer_boot",
+   "name": "Beer boot",
+   "fam": 1,
+   "aliases": [
+    "Das Boot",
+    "boot glass"
+   ]
+  },
+  {
+   "id": "yard_glass",
+   "name": "Yard glass",
+   "fam": 1,
+   "aliases": [
+    "yard of ale"
+   ]
+  },
+  {
+   "id": "glencairn_glass",
+   "name": "Glencairn glass",
+   "fam": 1,
+   "aliases": [
+    "Glencairn whisky glass"
+   ]
+  },
+  {
+   "id": "sherry_glass",
+   "name": "Sherry glass",
+   "fam": 1,
+   "aliases": [
+    "copita"
+   ]
+  },
+  {
+   "id": "hurricane_glass",
+   "name": "Hurricane glass",
+   "fam": 1
+  },
+  {
+   "id": "irish_coffee_glass",
+   "name": "Irish coffee glass",
+   "fam": 1
+  },
+  {
+   "id": "tea_glass",
+   "name": "Tea glass",
+   "fam": 1,
+   "aliases": [
+    "Turkish tea glass",
+    "ince belli",
+    "armudu glass",
+    "Moroccan tea glass"
+   ]
+  },
+  {
+   "id": "beer_bottle",
+   "name": "Beer bottle",
+   "fam": 3,
+   "aliases": [
+    "bottle of beer"
+   ]
+  },
+  {
+   "id": "champagne_bottle",
+   "name": "Champagne bottle",
+   "fam": 2,
+   "aliases": [
+    "bottle of champagne"
+   ]
+  },
+  {
+   "id": "perfume_bottle",
+   "name": "Perfume bottle",
+   "fam": 2,
+   "aliases": [
+    "scent bottle",
+    "perfume flask"
+   ]
+  },
+  {
+   "id": "mason_jar",
+   "name": "Mason jar",
+   "fam": 3,
+   "aliases": [
+    "canning jar",
+    "Kilner jar",
+    "preserving jar",
+    "Ball jar"
+   ]
+  },
+  {
+   "id": "apothecary_jar",
+   "name": "Apothecary jar",
+   "fam": 1,
+   "aliases": [
+    "apothecary bottle"
+   ]
+  },
+  {
+   "id": "specimen_jar",
+   "name": "Specimen jar",
+   "fam": 1,
+   "aliases": [
+    "specimen bottle"
+   ]
+  },
+  {
+   "id": "decanter",
+   "name": "Decanter",
+   "fam": 2,
+   "aliases": [
+    "wine decanter",
+    "whisky decanter",
+    "whiskey decanter"
+   ]
+  },
+  {
+   "id": "carafe",
+   "name": "Carafe",
+   "fam": 2,
+   "aliases": [
+    "water carafe",
+    "glass carafe",
+    "wine carafe"
+   ]
+  },
+  {
+   "id": "demijohn",
+   "name": "Demijohn",
+   "fam": 1,
+   "aliases": [
+    "carboy",
+    "dame-jeanne",
+    "glass carboy"
+   ]
+  },
+  {
+   "id": "vial",
+   "name": "Vial",
+   "fam": 2,
+   "aliases": [
+    "phial",
+    "glass vial"
+   ]
+  },
+  {
+   "id": "ampoule",
+   "name": "Ampoule",
+   "fam": 1,
+   "aliases": [
+    "ampule",
+    "ampul",
+    "glass ampoule"
+   ]
+  },
+  {
+   "id": "ink_bottle",
+   "name": "Ink bottle",
+   "fam": 1
+  },
+  {
+   "id": "cruet",
+   "name": "Cruet",
+   "fam": 1,
+   "aliases": [
+    "cruet bottle",
+    "oil and vinegar cruet"
+   ]
+  },
+  {
+   "id": "ship_in_a_bottle",
+   "name": "Ship in a bottle",
+   "fam": 1,
+   "aliases": [
+    "bottled ship"
+   ]
+  },
+  {
+   "id": "fishbowl",
+   "name": "Fishbowl",
+   "fam": 3,
+   "aliases": [
+    "goldfish bowl"
+   ]
+  },
+  {
+   "id": "aquarium",
+   "name": "Aquarium",
+   "fam": 3,
+   "aliases": [
+    "fish tank",
+    "aquarium tank"
+   ]
+  },
+  {
+   "id": "terrarium",
+   "name": "Terrarium",
+   "fam": 2,
+   "aliases": [
+    "glass terrarium",
+    "Wardian case"
+   ]
+  },
+  {
+   "id": "punch_bowl",
+   "name": "Punch bowl",
+   "fam": 1,
+   "aliases": [
+    "glass punch bowl"
+   ]
+  },
+  {
+   "id": "trifle_bowl",
+   "name": "Trifle bowl",
+   "fam": 1,
+   "aliases": [
+    "trifle dish"
+   ]
+  },
+  {
+   "id": "pyrex_dish",
+   "name": "Pyrex dish",
+   "fam": 2,
+   "aliases": [
+    "Pyrex",
+    "glass baking dish",
+    "ovenproof glass dish"
+   ]
+  },
+  {
+   "id": "microwave_turntable",
+   "name": "Microwave turntable",
+   "fam": 1,
+   "aliases": [
+    "microwave plate",
+    "microwave glass tray"
+   ]
+  },
+  {
+   "id": "lens",
+   "name": "Lens",
+   "fam": 3,
+   "aliases": [
+    "glass lens",
+    "optical lens",
+    "camera lens"
+   ]
+  },
+  {
+   "id": "magnifying_glass",
+   "name": "Magnifying glass",
+   "fam": 3,
+   "aliases": [
+    "magnifier",
+    "hand lens",
+    "loupe",
+    "lupa"
+   ]
+  },
+  {
+   "id": "monocle",
+   "name": "Monocle",
+   "fam": 2
+  },
+  {
+   "id": "prism",
+   "name": "Prism",
+   "fam": 2,
+   "aliases": [
+    "glass prism",
+    "optical prism"
+   ]
+  },
+  {
+   "id": "crystal_ball",
+   "name": "Crystal ball",
+   "fam": 2,
+   "aliases": [
+    "scrying ball",
+    "fortune teller's ball"
+   ]
+  },
+  {
+   "id": "hourglass",
+   "name": "Hourglass",
+   "fam": 3,
+   "aliases": [
+    "sand timer",
+    "sandglass",
+    "sand clock",
+    "reloj de arena"
+   ]
+  },
+  {
+   "id": "snow_globe",
+   "name": "Snow globe",
+   "fam": 3,
+   "aliases": [
+    "snow dome",
+    "water globe"
+   ]
+  },
+  {
+   "id": "marble",
+   "name": "Marble (toy)",
+   "fam": 3,
+   "aliases": [
+    "marble",
+    "glass marble",
+    "toy marble"
+   ]
+  },
+  {
+   "id": "paperweight",
+   "name": "Paperweight",
+   "fam": 2,
+   "aliases": [
+    "glass paperweight",
+    "millefiori paperweight"
+   ]
+  },
+  {
+   "id": "witch_ball",
+   "name": "Witch ball",
+   "fam": 1
+  },
+  {
+   "id": "glass_float",
+   "name": "Glass float",
+   "fam": 1,
+   "aliases": [
+    "glass fishing float",
+    "Japanese glass float"
+   ]
+  },
+  {
+   "id": "rhinestone",
+   "name": "Rhinestone",
+   "fam": 1,
+   "aliases": [
+    "diamanté",
+    "strass"
+   ]
+  },
+  {
+   "id": "glass_harmonica",
+   "name": "Glass harmonica",
+   "fam": 1,
+   "aliases": [
+    "armonica",
+    "glass armonica"
+   ]
+  },
+  {
+   "id": "glass_harp",
+   "name": "Glass harp",
+   "fam": 1,
+   "aliases": [
+    "singing glasses",
+    "musical glasses"
+   ]
+  },
+  {
+   "id": "fluorescent_tube",
+   "name": "Fluorescent tube",
+   "fam": 2,
+   "aliases": [
+    "fluorescent lamp",
+    "fluorescent light",
+    "tube light",
+    "strip light"
+   ]
+  },
+  {
+   "id": "neon_sign",
+   "name": "Neon sign",
+   "fam": 2,
+   "aliases": [
+    "neon light",
+    "neon tube"
+   ]
+  },
+  {
+   "id": "lava_lamp",
+   "name": "Lava lamp",
+   "fam": 2,
+   "aliases": [
+    "lava light"
+   ]
+  },
+  {
+   "id": "chandelier",
+   "name": "Chandelier",
+   "fam": 2,
+   "aliases": [
+    "crystal chandelier"
+   ]
+  },
+  {
+   "id": "tiffany_lamp",
+   "name": "Tiffany lamp",
+   "fam": 1,
+   "aliases": [
+    "stained glass lamp"
+   ]
+  },
+  {
+   "id": "hurricane_lamp",
+   "name": "Hurricane lamp",
+   "fam": 1,
+   "aliases": [
+    "hurricane shade"
+   ]
+  },
+  {
+   "id": "lamp_chimney",
+   "name": "Lamp chimney",
+   "fam": 1,
+   "aliases": [
+    "oil lamp chimney",
+    "glass chimney"
+   ]
+  },
+  {
+   "id": "vacuum_tube",
+   "name": "Vacuum tube",
+   "fam": 1,
+   "aliases": [
+    "thermionic valve",
+    "electron tube"
+   ]
+  },
+  {
+   "id": "cathode_ray_tube",
+   "name": "Cathode-ray tube",
+   "fam": 1,
+   "aliases": [
+    "CRT",
+    "picture tube"
+   ]
+  },
+  {
+   "id": "phone_screen",
+   "name": "Phone screen",
+   "fam": 2,
+   "aliases": [
+    "smartphone screen",
+    "touchscreen glass",
+    "Gorilla Glass",
+    "phone display glass"
+   ]
+  },
+  {
+   "id": "optical_fiber",
+   "name": "Optical fiber",
+   "fam": 2,
+   "aliases": [
+    "optical fibre",
+    "fiber optic cable",
+    "fibre optic cable",
+    "glass fiber"
+   ]
+  },
+  {
+   "id": "test_tube",
+   "name": "Test tube",
+   "fam": 3,
+   "aliases": [
+    "culture tube",
+    "tubo de ensayo"
+   ]
+  },
+  {
+   "id": "beaker",
+   "name": "Beaker",
+   "fam": 3,
+   "aliases": [
+    "lab beaker",
+    "Becherglas"
+   ]
+  },
+  {
+   "id": "flask",
+   "name": "Flask",
+   "fam": 2,
+   "aliases": [
+    "laboratory flask",
+    "lab flask"
+   ]
+  },
+  {
+   "id": "erlenmeyer_flask",
+   "name": "Erlenmeyer flask",
+   "fam": 2,
+   "aliases": [
+    "conical flask",
+    "Erlenmeyer"
+   ]
+  },
+  {
+   "id": "round_bottom_flask",
+   "name": "Round-bottom flask",
+   "fam": 1,
+   "aliases": [
+    "round-bottomed flask",
+    "boiling flask",
+    "Florence flask"
+   ]
+  },
+  {
+   "id": "volumetric_flask",
+   "name": "Volumetric flask",
+   "fam": 1,
+   "aliases": [
+    "measuring flask",
+    "graduated flask"
+   ]
+  },
+  {
+   "id": "buchner_flask",
+   "name": "Büchner flask",
+   "fam": 1,
+   "aliases": [
+    "filter flask",
+    "side-arm flask"
+   ]
+  },
+  {
+   "id": "retort",
+   "name": "Retort",
+   "fam": 1,
+   "aliases": [
+    "glass retort"
+   ]
+  },
+  {
+   "id": "burette",
+   "name": "Burette",
+   "fam": 1,
+   "aliases": [
+    "buret"
+   ]
+  },
+  {
+   "id": "pipette",
+   "name": "Pipette",
+   "fam": 1,
+   "aliases": [
+    "pipet",
+    "glass pipette",
+    "Pasteur pipette"
+   ]
+  },
+  {
+   "id": "graduated_cylinder",
+   "name": "Graduated cylinder",
+   "fam": 1,
+   "aliases": [
+    "measuring cylinder"
+   ]
+  },
+  {
+   "id": "liebig_condenser",
+   "name": "Liebig condenser",
+   "fam": 1,
+   "aliases": [
+    "condenser",
+    "reflux condenser",
+    "lab condenser"
+   ]
+  },
+  {
+   "id": "separatory_funnel",
+   "name": "Separatory funnel",
+   "fam": 1,
+   "aliases": [
+    "separating funnel",
+    "sep funnel"
+   ]
+  },
+  {
+   "id": "desiccator",
+   "name": "Desiccator",
+   "fam": 1,
+   "aliases": [
+    "dessicator"
+   ]
+  },
+  {
+   "id": "capillary_tube",
+   "name": "Capillary tube",
+   "fam": 1,
+   "aliases": [
+    "glass capillary"
+   ]
+  },
+  {
+   "id": "stirring_rod",
+   "name": "Stirring rod",
+   "fam": 1,
+   "aliases": [
+    "glass rod",
+    "glass stirring rod"
+   ]
+  },
+  {
+   "id": "microscope_slide",
+   "name": "Microscope slide",
+   "fam": 2,
+   "aliases": [
+    "glass slide"
+   ]
+  },
+  {
+   "id": "cover_slip",
+   "name": "Cover slip",
+   "fam": 1,
+   "aliases": [
+    "cover glass"
+   ]
+  },
+  {
+   "id": "watch_glass",
+   "name": "Watch glass",
+   "fam": 1,
+   "aliases": [
+    "clock glass"
+   ]
+  },
+  {
+   "id": "bell_jar",
+   "name": "Bell jar",
+   "fam": 2,
+   "aliases": [
+    "bell glass"
+   ]
+  },
+  {
+   "id": "mercury_thermometer",
+   "name": "Mercury thermometer",
+   "fam": 1,
+   "aliases": [
+    "glass thermometer",
+    "mercury-in-glass thermometer"
+   ]
+  },
+  {
+   "id": "hydrometer",
+   "name": "Hydrometer",
+   "fam": 1,
+   "aliases": [
+    "glass hydrometer"
+   ]
+  },
+  {
+   "id": "stained_glass_window",
+   "name": "Stained glass window",
+   "fam": 3,
+   "aliases": [
+    "stained glass",
+    "leadlight",
+    "leaded glass window"
+   ]
+  },
+  {
+   "id": "rose_window",
+   "name": "Rose window",
+   "fam": 1,
+   "aliases": [
+    "rosace",
+    "Catherine window"
+   ]
+  },
+  {
+   "id": "skylight",
+   "name": "Skylight",
+   "fam": 2,
+   "aliases": [
+    "roof window",
+    "rooflight"
+   ]
+  },
+  {
+   "id": "sunroof",
+   "name": "Sunroof",
+   "fam": 1,
+   "aliases": [
+    "moonroof",
+    "car sunroof"
+   ]
+  },
+  {
+   "id": "greenhouse",
+   "name": "Greenhouse",
+   "fam": 2,
+   "aliases": [
+    "glasshouse",
+    "hothouse"
+   ]
+  },
+  {
+   "id": "conservatory",
+   "name": "Conservatory",
+   "fam": 1,
+   "aliases": [
+    "glass conservatory"
+   ]
+  },
+  {
+   "id": "cloche",
+   "name": "Cloche",
+   "fam": 1,
+   "aliases": [
+    "garden cloche"
+   ]
+  },
+  {
+   "id": "glass_door",
+   "name": "Glass door",
+   "fam": 2,
+   "aliases": [
+    "sliding glass door",
+    "patio door",
+    "French door",
+    "glass sliding door"
+   ]
+  },
+  {
+   "id": "shower_screen",
+   "name": "Shower screen",
+   "fam": 1,
+   "aliases": [
+    "shower door",
+    "glass shower door",
+    "shower glass"
+   ]
+  },
+  {
+   "id": "display_case",
+   "name": "Display case",
+   "fam": 1,
+   "aliases": [
+    "vitrine",
+    "showcase",
+    "glass cabinet",
+    "display cabinet"
+   ]
+  },
+  {
+   "id": "shop_window",
+   "name": "Shop window",
+   "fam": 1,
+   "aliases": [
+    "store window",
+    "display window",
+    "storefront window"
+   ]
+  },
+  {
+   "id": "curtain_wall",
+   "name": "Curtain wall",
+   "fam": 1,
+   "aliases": [
+    "glass curtain wall",
+    "glass facade"
+   ]
+  },
+  {
+   "id": "glass_block",
+   "name": "Glass block",
+   "fam": 1,
+   "aliases": [
+    "glass brick"
+   ]
+  },
+  {
+   "id": "liquor_bottle",
+   "name": "Liquor bottle",
+   "fam": 2,
+   "aliases": [
+    "spirits bottle",
+    "whiskey bottle",
+    "whisky bottle",
+    "vodka bottle"
+   ]
+  },
+  {
+   "id": "message_in_a_bottle",
+   "name": "Message in a bottle",
+   "fam": 1
+  },
+  {
+   "id": "nick_and_nora_glass",
+   "name": "Nick and Nora glass",
+   "fam": 1
+  },
+  {
+   "id": "cordial_glass",
+   "name": "Cordial glass",
+   "fam": 1,
+   "aliases": [
+    "liqueur glass"
+   ]
+  },
+  {
+   "id": "port_glass",
+   "name": "Port glass",
+   "fam": 1
+  },
+  {
+   "id": "absinthe_glass",
+   "name": "Absinthe glass",
+   "fam": 1
+  },
+  {
+   "id": "absinthe_fountain",
+   "name": "Absinthe fountain",
+   "fam": 1
+  },
+  {
+   "id": "zombie_glass",
+   "name": "Zombie glass",
+   "fam": 1
+  },
+  {
+   "id": "stange",
+   "name": "Stange",
+   "fam": 1,
+   "aliases": [
+    "Kölsch glass"
+   ]
+  },
+  {
+   "id": "halogen_lamp",
+   "name": "Halogen lamp",
+   "fam": 1,
+   "aliases": [
+    "halogen bulb",
+    "quartz halogen bulb"
+   ]
+  },
+  {
+   "id": "fresnel_lens",
+   "name": "Fresnel lens",
+   "fam": 1,
+   "aliases": [
+    "lighthouse lens"
+   ]
+  },
+  {
+   "id": "photographic_plate",
+   "name": "Photographic plate",
+   "fam": 1,
+   "aliases": [
+    "glass plate negative",
+    "glass negative",
+    "dry plate"
+   ]
+  },
+  {
+   "id": "ambrotype",
+   "name": "Ambrotype",
+   "fam": 1
+  },
+  {
+   "id": "lantern_slide",
+   "name": "Lantern slide",
+   "fam": 1,
+   "aliases": [
+    "magic lantern slide"
+   ]
+  },
+  {
+   "id": "dropper_bottle",
+   "name": "Dropper bottle",
+   "fam": 1,
+   "aliases": [
+    "eye dropper bottle",
+    "glass dropper bottle"
+   ]
+  },
+  {
+   "id": "reagent_bottle",
+   "name": "Reagent bottle",
+   "fam": 1,
+   "aliases": [
+    "media bottle"
+   ]
+  },
+  {
+   "id": "thiele_tube",
+   "name": "Thiele tube",
+   "fam": 1
+  },
+  {
+   "id": "soxhlet_extractor",
+   "name": "Soxhlet extractor",
+   "fam": 1
+  },
+  {
+   "id": "schlenk_flask",
+   "name": "Schlenk flask",
+   "fam": 1
+  },
+  {
+   "id": "thistle_funnel",
+   "name": "Thistle funnel",
+   "fam": 1,
+   "aliases": [
+    "thistle tube"
+   ]
+  },
+  {
+   "id": "gas_syringe",
+   "name": "Gas syringe",
+   "fam": 1
+  },
+  {
+   "id": "glass_electrode",
+   "name": "Glass electrode",
+   "fam": 1,
+   "aliases": [
+    "pH electrode"
+   ]
+  },
+  {
+   "id": "bay_window",
+   "name": "Bay window",
+   "fam": 1,
+   "aliases": [
+    "bow window"
+   ]
+  },
+  {
+   "id": "glass_partition",
+   "name": "Glass partition",
+   "fam": 1,
+   "aliases": [
+    "glass wall partition"
+   ]
+  },
+  {
+   "id": "glass_balustrade",
+   "name": "Glass balustrade",
+   "fam": 1,
+   "aliases": [
+    "glass railing"
+   ]
+  },
+  {
+   "id": "nail_polish_bottle",
+   "name": "Nail polish bottle",
+   "fam": 1,
+   "aliases": [
+    "nail varnish bottle"
+   ]
+  },
+  {
+   "id": "votive_holder",
+   "name": "Votive holder",
+   "fam": 1,
+   "aliases": [
+    "votive candle holder"
+   ]
+  },
+  {
+   "id": "suncatcher",
+   "name": "Suncatcher",
+   "fam": 1
+  },
+  {
+   "id": "nixie_tube",
+   "name": "Nixie tube",
+   "fam": 1
+  },
+  {
+   "id": "x_ray_tube",
+   "name": "X-ray tube",
+   "fam": 1
+  },
+  {
+   "id": "crookes_tube",
+   "name": "Crookes tube",
+   "fam": 1
+  },
+  {
+   "id": "plasma_globe",
+   "name": "Plasma globe",
+   "fam": 1,
+   "aliases": [
+    "plasma ball",
+    "plasma lamp"
+   ]
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Plastic bottle",
+   "note": "plastic"
+  },
+  {
+   "name": "Water bottle",
+   "note": "usually plastic or steel"
+  },
+  {
+   "name": "Hot water bottle",
+   "note": "rubber"
+  },
+  {
+   "name": "Contact lens",
+   "note": "plastic, not glass"
+  },
+  {
+   "name": "Plexiglass",
+   "note": "acrylic plastic, not glass"
+  },
+  {
+   "name": "Plexiglas",
+   "note": "acrylic plastic, not glass"
+  },
+  {
+   "name": "Perspex",
+   "note": "acrylic plastic, not glass"
+  },
+  {
+   "name": "Lucite",
+   "note": "acrylic plastic, not glass"
+  },
+  {
+   "name": "Plastic cup",
+   "note": "plastic"
+  },
+  {
+   "name": "Sippy cup",
+   "note": "plastic"
+  },
+  {
+   "name": "Tupperware",
+   "note": "plastic"
+  },
+  {
+   "name": "Cup",
+   "note": "usually ceramic, paper or plastic"
+  },
+  {
+   "name": "Mug",
+   "note": "usually ceramic"
+  },
+  {
+   "name": "Teapot",
+   "note": "usually ceramic or metal"
+  },
+  {
+   "name": "Beer stein",
+   "note": "usually stoneware or ceramic"
+  },
+  {
+   "name": "Stein",
+   "note": "usually stoneware or ceramic"
+  },
+  {
+   "name": "Tankard",
+   "note": "usually metal or ceramic"
+  },
+  {
+   "name": "Chalice",
+   "note": "usually metal"
+  },
+  {
+   "name": "Cookie jar",
+   "note": "usually ceramic"
+  },
+  {
+   "name": "Plate",
+   "note": "usually ceramic"
+  },
+  {
+   "name": "Bowl",
+   "note": "usually ceramic, wood or plastic"
+  },
+  {
+   "name": "Pottery",
+   "note": "ceramic"
+  },
+  {
+   "name": "Porcelain",
+   "note": "ceramic"
+  },
+  {
+   "name": "Toilet",
+   "note": "ceramic"
+  },
+  {
+   "name": "Sink",
+   "note": "ceramic or metal"
+  },
+  {
+   "name": "Bathtub",
+   "note": "ceramic, acrylic or metal"
+  },
+  {
+   "name": "Tile",
+   "note": "usually ceramic"
+  },
+  {
+   "name": "Brick",
+   "note": "clay"
+  },
+  {
+   "name": "Thermos",
+   "note": "usually stainless steel"
+  },
+  {
+   "name": "Hip flask",
+   "note": "usually metal"
+  },
+  {
+   "name": "Kettle",
+   "note": "metal or plastic"
+  },
+  {
+   "name": "Can",
+   "note": "metal"
+  },
+  {
+   "name": "Bottle cap",
+   "note": "metal"
+  },
+  {
+   "name": "Cork",
+   "note": "cork bark"
+  },
+  {
+   "name": "Straw",
+   "note": "usually plastic or paper"
+  },
+  {
+   "name": "Spoon",
+   "note": "metal"
+  },
+  {
+   "name": "Fork",
+   "note": "metal"
+  },
+  {
+   "name": "Knife",
+   "note": "metal"
+  },
+  {
+   "name": "Binoculars",
+   "note": "mostly metal and plastic body"
+  },
+  {
+   "name": "Telescope",
+   "note": "mostly metal tube"
+  },
+  {
+   "name": "Microscope",
+   "note": "mostly metal"
+  },
+  {
+   "name": "Camera",
+   "note": "mostly metal and plastic"
+  },
+  {
+   "name": "Television",
+   "note": "modern TVs are mostly plastic and metal"
+  },
+  {
+   "name": "TV",
+   "note": "modern TVs are mostly plastic and metal"
+  },
+  {
+   "name": "Phone",
+   "note": "mostly metal and electronics"
+  },
+  {
+   "name": "Laptop",
+   "note": "mostly metal and plastic"
+  },
+  {
+   "name": "Computer",
+   "note": "mostly metal and plastic"
+  },
+  {
+   "name": "Picture frame",
+   "note": "frame is usually wood or metal"
+  },
+  {
+   "name": "Clock",
+   "note": "mostly other materials"
+  },
+  {
+   "name": "Watch",
+   "note": "mostly metal"
+  },
+  {
+   "name": "Lamp",
+   "note": "mostly other materials"
+  },
+  {
+   "name": "Lampshade",
+   "note": "usually fabric or paper"
+  },
+  {
+   "name": "Candle",
+   "note": "wax"
+  },
+  {
+   "name": "Diamond",
+   "note": "gemstone, not glass"
+  },
+  {
+   "name": "Quartz",
+   "note": "crystalline mineral, not glass"
+  },
+  {
+   "name": "Sapphire",
+   "note": "gemstone, not glass"
+  },
+  {
+   "name": "Ice",
+   "note": "frozen water"
+  },
+  {
+   "name": "Sand",
+   "note": "raw material for glass"
+  },
+  {
+   "name": "Silica",
+   "note": "raw material for glass"
+  },
+  {
+   "name": "Glass ceiling",
+   "note": "metaphor, not an object"
+  },
+  {
+   "name": "Syringe",
+   "note": "usually plastic today"
+  },
+  {
+   "name": "Crucible",
+   "note": "usually porcelain or metal"
+  },
+  {
+   "name": "Evaporating dish",
+   "note": "usually porcelain"
+  },
+  {
+   "name": "Mortar and pestle",
+   "note": "ceramic, stone or wood"
+  },
+  {
+   "name": "Bunsen burner",
+   "note": "metal"
+  },
+  {
+   "name": "Test tube rack",
+   "note": "plastic, wood or metal"
+  },
+  {
+   "name": "Wash bottle",
+   "note": "plastic"
+  },
+  {
+   "name": "Daguerreotype",
+   "note": "silvered copper plate, not glass"
+  },
+  {
+   "name": "Julep cup",
+   "note": "metal"
+  },
+  {
+   "name": "Copper mug",
+   "note": "copper"
+  }
+ ],
+ "unsure": [
+  "Bottle",
+  "Vase",
+  "Eyeglasses",
+  "Petri dish",
+  "Thermometer",
+  "Obsidian",
+  "Glass eye",
+  "Glass slipper"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Glass",
+  "https://en.wikipedia.org/wiki/Laboratory_glassware",
+  "https://en.wikipedia.org/wiki/List_of_glassware",
+  "https://en.wikipedia.org/wiki/Glass_art"
+ ]
+}

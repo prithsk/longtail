@@ -1,0 +1,99 @@
+{
+ "promptId": "bird_of_prey",
+ "entries": [
+  {
+   "id": "eagle",
+   "name": "Eagle",
+   "aliases": [
+    "águila",
+    "aigle",
+    "Adler",
+    "águia"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "hawk",
+   "name": "Hawk",
+   "aliases": [
+    "gavilán"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "falcon",
+   "name": "Falcon",
+   "aliases": [
+    "halcón",
+    "faucon",
+    "Falke",
+    "falcão",
+    "baaz"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "owl",
+   "name": "Owl",
+   "aliases": [
+    "búho",
+    "lechuza",
+    "hibou",
+    "chouette",
+    "Eule",
+    "coruja",
+    "gufo",
+    "civetta",
+    "ullu",
+    "fukurō",
+    "fukurou"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "vulture",
+   "name": "Vulture",
+   "aliases": [
+    "buitre",
+    "vautour",
+    "Geier",
+    "abutre",
+    "avvoltoio",
+    "gidh"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "condor",
+   "name": "Condor",
+   "aliases": [],
+   "fam": 4
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Raven",
+   "note": "a corvid, not a raptor"
+  },
+  {
+   "name": "Crow",
+   "note": "a corvid, not a raptor"
+  },
+  {
+   "name": "Magpie",
+   "note": "a corvid, not a raptor"
+  },
+  {
+   "name": "Jackdaw",
+   "note": "a corvid, not a raptor"
+  }
+ ],
+ "unsure": [
+  "Sea hawk (osprey or skua, depending on usage)",
+  "Chicken hawk"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_Accipitriformes_species",
+  "https://en.wikipedia.org/wiki/List_of_owl_species"
+ ]
+}

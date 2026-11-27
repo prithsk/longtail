@@ -1,0 +1,1323 @@
+{
+"promptId": "cat_breed",
+"entries": [
+{
+"id": "siamese",
+"name": "Siamese",
+"fam": 5,
+"aliases": [
+"Siamese cat",
+"Meezer",
+"modern Siamese",
+"siamés",
+"siamois",
+"Siamkatze"
+]
+},
+{
+"id": "persian",
+"name": "Persian",
+"fam": 5,
+"aliases": [
+"Persian cat",
+"Persian longhair",
+"traditional Persian",
+"doll-face Persian",
+"persa",
+"gato persa",
+"Perser",
+"Perserkatze",
+"persan"
+]
+},
+{
+"id": "maine_coon",
+"name": "Maine Coon",
+"fam": 5,
+"aliases": [
+"Maine Coon cat",
+"coon cat",
+"Maine Shag",
+"Maine coone",
+"Main Coon"
+]
+},
+{
+"id": "sphynx",
+"name": "Sphynx",
+"fam": 5,
+"aliases": [
+"Sphinx",
+"Sphynx cat",
+"Sphinx cat",
+"Canadian Sphynx",
+"Canadian hairless",
+"esfinge"
+]
+},
+{
+"id": "ragdoll",
+"name": "Ragdoll",
+"fam": 5,
+"aliases": [
+"ragdoll cat"
+]
+},
+{
+"id": "bengal",
+"name": "Bengal",
+"fam": 4,
+"aliases": [
+"Bengal cat",
+"gato bengalí"
+]
+},
+{
+"id": "british_shorthair",
+"name": "British Shorthair",
+"fam": 4,
+"aliases": [
+"BSH",
+"British Blue",
+"British shorthair cat",
+"British Kurzhaar"
+]
+},
+{
+"id": "scottish_fold",
+"name": "Scottish Fold",
+"fam": 4,
+"aliases": [
+"Scottish Fold cat",
+"Scottish fold shorthair"
+]
+},
+{
+"id": "russian_blue",
+"name": "Russian Blue",
+"fam": 4,
+"aliases": [
+"Archangel Blue",
+"Archangel cat",
+"Russian Blue cat",
+"azul ruso"
+]
+},
+{
+"id": "norwegian_forest_cat",
+"name": "Norwegian Forest Cat",
+"fam": 4,
+"aliases": [
+"Norwegian Forest",
+"Wegie",
+"skogkatt",
+"Norsk skogkatt",
+"Norwegische Waldkatze"
+]
+},
+{
+"id": "abyssinian",
+"name": "Abyssinian",
+"fam": 3,
+"aliases": [
+"Aby",
+"Abyssinian cat",
+"abisinio",
+"Abessinier"
+]
+},
+{
+"id": "siberian",
+"name": "Siberian",
+"fam": 3,
+"aliases": [
+"Siberian cat",
+"Siberian Forest Cat",
+"Siberian forest",
+"Sibirische Katze"
+]
+},
+{
+"id": "himalayan",
+"name": "Himalayan",
+"fam": 3,
+"aliases": [
+"Himmie",
+"Colorpoint Persian",
+"Colourpoint Persian",
+"Himalayan Persian",
+"Himalayan cat"
+]
+},
+{
+"id": "exotic_shorthair",
+"name": "Exotic Shorthair",
+"fam": 3,
+"aliases": [
+"Exotic",
+"Exotic cat",
+"Exotic shorthair cat"
+]
+},
+{
+"id": "savannah",
+"name": "Savannah",
+"fam": 3,
+"aliases": [
+"Savannah cat",
+"Savanna cat"
+]
+},
+{
+"id": "devon_rex",
+"name": "Devon Rex",
+"fam": 3,
+"aliases": [
+"Devon Rex cat"
+]
+},
+{
+"id": "cornish_rex",
+"name": "Cornish Rex",
+"fam": 3,
+"aliases": [
+"Cornish Rex cat"
+]
+},
+{
+"id": "burmese",
+"name": "Burmese",
+"fam": 3,
+"aliases": [
+"Burmese cat",
+"American Burmese",
+"burmés"
+]
+},
+{
+"id": "birman",
+"name": "Birman",
+"fam": 3,
+"aliases": [
+"Sacred Cat of Burma",
+"Sacré de Birmanie",
+"Birman cat",
+"Heilige Birma"
+]
+},
+{
+"id": "manx",
+"name": "Manx",
+"fam": 3,
+"aliases": [
+"Manx cat",
+"Manx tailless"
+]
+},
+{
+"id": "turkish_angora",
+"name": "Turkish Angora",
+"fam": 3,
+"aliases": [
+"Angora cat",
+"Ankara cat",
+"Turkish Angora cat",
+"angora turco"
+]
+},
+{
+"id": "turkish_van",
+"name": "Turkish Van",
+"fam": 3,
+"aliases": [
+"Turkish Van cat",
+"swimming cat"
+]
+},
+{
+"id": "munchkin",
+"name": "Munchkin",
+"fam": 3,
+"aliases": [
+"Munchkin cat",
+"sausage cat"
+]
+},
+{
+"id": "american_shorthair",
+"name": "American Shorthair",
+"fam": 3,
+"aliases": [
+"ASH",
+"American Shorthair cat"
+]
+},
+{
+"id": "oriental_shorthair",
+"name": "Oriental Shorthair",
+"fam": 2,
+"aliases": [
+"Oriental",
+"Oriental cat",
+"Oriental Shorthair cat"
+]
+},
+{
+"id": "balinese",
+"name": "Balinese",
+"fam": 2,
+"aliases": [
+"Balinese cat",
+"long-haired Siamese"
+]
+},
+{
+"id": "tonkinese",
+"name": "Tonkinese",
+"fam": 2,
+"aliases": [
+"Tonk",
+"Tonkinese cat"
+]
+},
+{
+"id": "egyptian_mau",
+"name": "Egyptian Mau",
+"fam": 2,
+"aliases": [
+"Egyptian Mau cat"
+]
+},
+{
+"id": "ocicat",
+"name": "Ocicat",
+"fam": 2,
+"aliases": [
+"Ocicat cat"
+]
+},
+{
+"id": "somali",
+"name": "Somali",
+"fam": 2,
+"aliases": [
+"Somali cat"
+]
+},
+{
+"id": "chartreux",
+"name": "Chartreux",
+"fam": 2,
+"aliases": [
+"Chartreux cat",
+"Chartreuse cat"
+]
+},
+{
+"id": "american_curl",
+"name": "American Curl",
+"fam": 2,
+"aliases": [
+"American Curl cat"
+]
+},
+{
+"id": "american_bobtail",
+"name": "American Bobtail",
+"fam": 2,
+"aliases": [
+"American Bobtail cat"
+]
+},
+{
+"id": "japanese_bobtail",
+"name": "Japanese Bobtail",
+"fam": 2,
+"aliases": [
+"Japanese Bobtail cat",
+"Japanese bobtailed cat"
+]
+},
+{
+"id": "selkirk_rex",
+"name": "Selkirk Rex",
+"fam": 2,
+"aliases": [
+"Selkirk Rex cat"
+]
+},
+{
+"id": "lykoi",
+"name": "Lykoi",
+"fam": 2,
+"aliases": [
+"werewolf cat",
+"Lykoi cat"
+]
+},
+{
+"id": "toyger",
+"name": "Toyger",
+"fam": 2,
+"aliases": [
+"Toyger cat"
+]
+},
+{
+"id": "snowshoe",
+"name": "Snowshoe",
+"fam": 2,
+"aliases": [
+"Snowshoe cat",
+"Silver Laces"
+]
+},
+{
+"id": "ragamuffin",
+"name": "Ragamuffin",
+"fam": 2,
+"aliases": [
+"RagaMuffin cat"
+]
+},
+{
+"id": "bombay",
+"name": "Bombay",
+"fam": 2,
+"aliases": [
+"Bombay cat"
+]
+},
+{
+"id": "korat",
+"name": "Korat",
+"fam": 2,
+"aliases": [
+"Si-Sawat",
+"Korat cat"
+]
+},
+{
+"id": "oriental_longhair",
+"name": "Oriental Longhair",
+"fam": 1,
+"aliases": [
+"Oriental Semi-longhair",
+"British Angora",
+"Oriental Longhair cat"
+]
+},
+{
+"id": "oriental_bicolour",
+"name": "Oriental Bicolour",
+"fam": 1,
+"aliases": [
+"Oriental Bicolor"
+]
+},
+{
+"id": "javanese",
+"name": "Javanese",
+"fam": 1,
+"aliases": [
+"Colorpoint Longhair",
+"Colourpoint Longhair",
+"Javanese cat"
+]
+},
+{
+"id": "colorpoint_shorthair",
+"name": "Colorpoint Shorthair",
+"fam": 1,
+"aliases": [
+"Colourpoint Shorthair"
+]
+},
+{
+"id": "kurilian_bobtail",
+"name": "Kurilian Bobtail",
+"fam": 1,
+"aliases": [
+"Kuril Islands Bobtail",
+"Kurilean Bobtail",
+"Kurilsky Bobtail"
+]
+},
+{
+"id": "karelian_bobtail",
+"name": "Karelian Bobtail",
+"fam": 1,
+"aliases": [
+"Karelian Bobtail cat"
+]
+},
+{
+"id": "mekong_bobtail",
+"name": "Mekong Bobtail",
+"fam": 1,
+"aliases": [
+"Thai Bobtail"
+]
+},
+{
+"id": "laperm",
+"name": "LaPerm",
+"fam": 1,
+"aliases": [
+"LaPerm cat"
+]
+},
+{
+"id": "german_rex",
+"name": "German Rex",
+"fam": 1,
+"aliases": [
+"Deutsch Rex"
+]
+},
+{
+"id": "peterbald",
+"name": "Peterbald",
+"fam": 1,
+"aliases": [
+"Petersburg Sphynx",
+"St. Petersburg Sphynx"
+]
+},
+{
+"id": "donskoy",
+"name": "Donskoy",
+"fam": 1,
+"aliases": [
+"Don Sphynx",
+"Don hairless",
+"Donskoy Sphynx"
+]
+},
+{
+"id": "ukrainian_levkoy",
+"name": "Ukrainian Levkoy",
+"fam": 1,
+"aliases": [
+"Levkoy"
+]
+},
+{
+"id": "bambino",
+"name": "Bambino",
+"fam": 1,
+"aliases": [
+"Bambino cat"
+]
+},
+{
+"id": "dwelf",
+"name": "Dwelf",
+"fam": 1,
+"aliases": [
+"Dwelf cat"
+]
+},
+{
+"id": "minskin",
+"name": "Minskin",
+"fam": 1,
+"aliases": [
+"Minskin cat"
+]
+},
+{
+"id": "minuet",
+"name": "Minuet",
+"fam": 1,
+"aliases": [
+"Napoleon",
+"Napoleon cat"
+]
+},
+{
+"id": "lambkin",
+"name": "Lambkin",
+"fam": 1,
+"aliases": [
+"Nanus Rex",
+"Lambkin dwarf"
+]
+},
+{
+"id": "kinkalow",
+"name": "Kinkalow",
+"fam": 1,
+"aliases": [
+"Kinkalow cat"
+]
+},
+{
+"id": "chausie",
+"name": "Chausie",
+"fam": 1,
+"aliases": [
+"Chausie cat"
+]
+},
+{
+"id": "serengeti",
+"name": "Serengeti",
+"fam": 1,
+"aliases": [
+"Serengeti cat"
+]
+},
+{
+"id": "pixie_bob",
+"name": "Pixie-bob",
+"fam": 1,
+"aliases": [
+"Pixie bob cat"
+]
+},
+{
+"id": "highlander",
+"name": "Highlander",
+"fam": 1,
+"aliases": [
+"Highland Lynx",
+"Highlander cat"
+]
+},
+{
+"id": "toybob",
+"name": "Toybob",
+"fam": 1,
+"aliases": [
+"Toy Bobtail",
+"Skif-Tai-Don"
+]
+},
+{
+"id": "nebelung",
+"name": "Nebelung",
+"fam": 1,
+"aliases": [
+"Nebelung cat"
+]
+},
+{
+"id": "burmilla",
+"name": "Burmilla",
+"fam": 1,
+"aliases": [
+"Burmilla cat"
+]
+},
+{
+"id": "asian",
+"name": "Asian",
+"fam": 1,
+"aliases": [
+"Asian cat",
+"Asian Smoke",
+"Asian Tabby",
+"Asian Self",
+"Asian Shorthair"
+]
+},
+{
+"id": "tiffanie",
+"name": "Tiffanie",
+"fam": 1,
+"aliases": [
+"Asian Semi-longhair",
+"Asian Longhair"
+]
+},
+{
+"id": "european_burmese",
+"name": "European Burmese",
+"fam": 1
+},
+{
+"id": "singapura",
+"name": "Singapura",
+"fam": 1,
+"aliases": [
+"Kucinta",
+"Singapura cat"
+]
+},
+{
+"id": "sokoke",
+"name": "Sokoke",
+"fam": 1,
+"aliases": [
+"Sokoke Forest Cat",
+"Khadzonzo"
+]
+},
+{
+"id": "havana_brown",
+"name": "Havana Brown",
+"fam": 1,
+"aliases": [
+"Havana",
+"Havana cat"
+]
+},
+{
+"id": "york_chocolate",
+"name": "York Chocolate",
+"fam": 1,
+"aliases": [
+"York Chocolate cat"
+]
+},
+{
+"id": "chantilly_tiffany",
+"name": "Chantilly-Tiffany",
+"fam": 1,
+"aliases": [
+"Chantilly",
+"Foreign Longhair",
+"Tiffany cat"
+]
+},
+{
+"id": "australian_mist",
+"name": "Australian Mist",
+"fam": 1,
+"aliases": [
+"Spotted Mist"
+]
+},
+{
+"id": "arabian_mau",
+"name": "Arabian Mau",
+"fam": 1,
+"aliases": [
+"Arabian Mau cat"
+]
+},
+{
+"id": "aphrodite_giant",
+"name": "Aphrodite Giant",
+"fam": 1,
+"aliases": [
+"Aphrodite's Giant",
+"Cyprus cat",
+"Cypriot cat"
+]
+},
+{
+"id": "brazilian_shorthair",
+"name": "Brazilian Shorthair",
+"fam": 1,
+"aliases": [
+"Pelo Curto Brasileiro"
+]
+},
+{
+"id": "british_longhair",
+"name": "British Longhair",
+"fam": 1,
+"aliases": [
+"Britannica",
+"Lowlander"
+]
+},
+{
+"id": "california_spangled",
+"name": "California Spangled",
+"fam": 1,
+"aliases": [
+"California Spangled cat"
+]
+},
+{
+"id": "cymric",
+"name": "Cymric",
+"fam": 1,
+"aliases": [
+"Longhaired Manx",
+"Manx Longhair"
+]
+},
+{
+"id": "dragon_li",
+"name": "Dragon Li",
+"fam": 1,
+"aliases": [
+"Li Hua",
+"Chinese Li Hua",
+"Li Hua Mao",
+"China Li Hua"
+]
+},
+{
+"id": "european_shorthair",
+"name": "European Shorthair",
+"fam": 1,
+"aliases": [
+"Celtic Shorthair",
+"European cat"
+]
+},
+{
+"id": "foldex",
+"name": "Foldex",
+"fam": 1,
+"aliases": [
+"Exotic Fold"
+]
+},
+{
+"id": "jianzhou_cat",
+"name": "Jianzhou cat",
+"fam": 1,
+"aliases": [
+"Jianzhou"
+]
+},
+{
+"id": "kanaani",
+"name": "Kanaani",
+"fam": 1,
+"aliases": [
+"Kanaani cat"
+]
+},
+{
+"id": "khao_manee",
+"name": "Khao Manee",
+"fam": 1,
+"aliases": [
+"Khao Plort",
+"Diamond Eye cat",
+"Khao Manee cat"
+]
+},
+{
+"id": "korn_ja",
+"name": "Korn Ja",
+"fam": 1,
+"aliases": [
+"Konja",
+"Korn Ja cat"
+]
+},
+{
+"id": "sam_sawet",
+"name": "Sam Sawet",
+"fam": 1,
+"aliases": [
+"Sam Sawet cat"
+]
+},
+{
+"id": "suphalak",
+"name": "Suphalak",
+"fam": 1,
+"aliases": [
+"Suphalak cat"
+]
+},
+{
+"id": "thai",
+"name": "Thai",
+"fam": 1,
+"aliases": [
+"Wichienmaat",
+"Old-style Siamese",
+"Traditional Siamese",
+"Applehead Siamese",
+"Classic Siamese",
+"Thai cat"
+]
+},
+{
+"id": "raas",
+"name": "Raas",
+"fam": 1,
+"aliases": [
+"Raas cat"
+]
+},
+{
+"id": "neva_masquerade",
+"name": "Neva Masquerade",
+"fam": 1,
+"aliases": [
+"Neva",
+"Siberian Neva Masquerade"
+]
+},
+{
+"id": "ojos_azules",
+"name": "Ojos Azules",
+"fam": 1,
+"aliases": [
+"Ojos Azules cat"
+]
+},
+{
+"id": "van_cat",
+"name": "Van cat",
+"fam": 1,
+"aliases": [
+"Van kedisi",
+"Van kedi"
+]
+},
+{
+"id": "highland_fold",
+"name": "Highland Fold",
+"fam": 1,
+"aliases": [
+"Scottish Fold Longhair",
+"Longhair Fold"
+]
+},
+{
+"id": "scottish_straight",
+"name": "Scottish Straight",
+"fam": 1,
+"aliases": [
+"Scottish Straight cat"
+]
+},
+{
+"id": "russian_white",
+"name": "Russian White",
+"fam": 1,
+"aliases": [
+"Russian Black",
+"Russian Tabby"
+]
+}
+],
+"rejects": [
+{
+"name": "Tabby",
+"note": "coat pattern, not a breed"
+},
+{
+"name": "Tabby cat",
+"note": "coat pattern, not a breed"
+},
+{
+"name": "Calico",
+"note": "coat color pattern, not a breed"
+},
+{
+"name": "Tortoiseshell",
+"note": "coat color pattern, not a breed"
+},
+{
+"name": "Tortie",
+"note": "coat color pattern, not a breed"
+},
+{
+"name": "Torbie",
+"note": "coat color pattern, not a breed"
+},
+{
+"name": "Tuxedo",
+"note": "coat pattern, not a breed"
+},
+{
+"name": "Tuxedo cat",
+"note": "coat pattern, not a breed"
+},
+{
+"name": "Ginger",
+"note": "coat color, not a breed"
+},
+{
+"name": "Ginger cat",
+"note": "coat color, not a breed"
+},
+{
+"name": "Orange tabby",
+"note": "coat color, not a breed"
+},
+{
+"name": "Mackerel tabby",
+"note": "coat pattern, not a breed"
+},
+{
+"name": "Black cat",
+"note": "coat color, not a breed"
+},
+{
+"name": "White cat",
+"note": "coat color, not a breed"
+},
+{
+"name": "Bicolor",
+"note": "coat pattern, not a breed"
+},
+{
+"name": "Domestic shorthair",
+"note": "non-pedigree classification, not a breed"
+},
+{
+"name": "Domestic longhair",
+"note": "non-pedigree classification, not a breed"
+},
+{
+"name": "Domestic medium hair",
+"note": "non-pedigree classification, not a breed"
+},
+{
+"name": "Moggy",
+"note": "non-pedigree cat"
+},
+{
+"name": "Mixed breed",
+"note": "not a breed"
+},
+{
+"name": "Alley cat",
+"note": "not a breed"
+},
+{
+"name": "Feral cat",
+"note": "not a breed"
+},
+{
+"name": "Street cat",
+"note": "not a breed"
+},
+{
+"name": "House cat",
+"note": "not a breed"
+},
+{
+"name": "Barn cat",
+"note": "not a breed"
+},
+{
+"name": "Tomcat",
+"note": "a male cat"
+},
+{
+"name": "Kitten",
+"note": "a young cat"
+},
+{
+"name": "Lion",
+"note": "wild cat species"
+},
+{
+"name": "Tiger",
+"note": "wild cat species"
+},
+{
+"name": "Leopard",
+"note": "wild cat species"
+},
+{
+"name": "Jaguar",
+"note": "wild cat species"
+},
+{
+"name": "Cheetah",
+"note": "wild cat species"
+},
+{
+"name": "Cougar",
+"note": "wild cat species"
+},
+{
+"name": "Puma",
+"note": "wild cat species"
+},
+{
+"name": "Mountain lion",
+"note": "wild cat species"
+},
+{
+"name": "Panther",
+"note": "wild cat"
+},
+{
+"name": "Black panther",
+"note": "wild cat"
+},
+{
+"name": "Snow leopard",
+"note": "wild cat species"
+},
+{
+"name": "Clouded leopard",
+"note": "wild cat species"
+},
+{
+"name": "Lynx",
+"note": "wild cat species"
+},
+{
+"name": "Eurasian lynx",
+"note": "wild cat species"
+},
+{
+"name": "Bobcat",
+"note": "wild cat species"
+},
+{
+"name": "Ocelot",
+"note": "wild cat species (Ocicat is the breed)"
+},
+{
+"name": "Serval",
+"note": "wild cat species (Savannah is the breed)"
+},
+{
+"name": "Caracal",
+"note": "wild cat species"
+},
+{
+"name": "Margay",
+"note": "wild cat species"
+},
+{
+"name": "Fishing cat",
+"note": "wild cat species"
+},
+{
+"name": "Sand cat",
+"note": "wild cat species"
+},
+{
+"name": "Pallas's cat",
+"note": "wild cat species"
+},
+{
+"name": "Manul",
+"note": "wild cat species"
+},
+{
+"name": "Jungle cat",
+"note": "wild cat species (Chausie is the breed)"
+},
+{
+"name": "Leopard cat",
+"note": "wild cat species (Bengal is the breed)"
+},
+{
+"name": "Wildcat",
+"note": "wild cat species"
+},
+{
+"name": "Scottish wildcat",
+"note": "wild cat population"
+},
+{
+"name": "African wildcat",
+"note": "wild cat species"
+},
+{
+"name": "European wildcat",
+"note": "wild cat species"
+},
+{
+"name": "Black-footed cat",
+"note": "wild cat species"
+},
+{
+"name": "Rusty-spotted cat",
+"note": "wild cat species"
+},
+{
+"name": "Jaguarundi",
+"note": "wild cat species"
+},
+{
+"name": "Geoffroy's cat",
+"note": "wild cat species"
+},
+{
+"name": "Liger",
+"note": "big cat hybrid"
+},
+{
+"name": "Tigon",
+"note": "big cat hybrid"
+},
+{
+"name": "Bengal tiger",
+"note": "tiger subspecies"
+},
+{
+"name": "Siberian tiger",
+"note": "tiger subspecies"
+},
+{
+"name": "Siberian Husky",
+"note": "dog breed"
+},
+{
+"name": "Husky",
+"note": "dog breed"
+},
+{
+"name": "Maltese",
+"note": "dog breed"
+},
+{
+"name": "Shih Tzu",
+"note": "dog breed"
+},
+{
+"name": "Pomeranian",
+"note": "dog breed"
+},
+{
+"name": "Pug",
+"note": "dog breed"
+},
+{
+"name": "Poodle",
+"note": "dog breed"
+},
+{
+"name": "Chihuahua",
+"note": "dog breed"
+},
+{
+"name": "Burmese python",
+"note": "snake"
+},
+{
+"name": "Abyssinian guinea pig",
+"note": "guinea pig breed"
+},
+{
+"name": "Angora rabbit",
+"note": "rabbit breed"
+},
+{
+"name": "Angora goat",
+"note": "goat breed"
+},
+{
+"name": "Rex rabbit",
+"note": "rabbit breed"
+},
+{
+"name": "Lionhead",
+"note": "rabbit breed"
+},
+{
+"name": "Holland Lop",
+"note": "rabbit breed"
+},
+{
+"name": "Civet",
+"note": "viverrid, not a cat"
+},
+{
+"name": "Genet",
+"note": "viverrid, not a cat"
+},
+{
+"name": "Fossa",
+"note": "not a cat"
+},
+{
+"name": "Binturong",
+"note": "bearcat, a viverrid"
+},
+{
+"name": "Red panda",
+"note": "not a cat"
+},
+{
+"name": "Ringtail",
+"note": "not a cat"
+},
+{
+"name": "Polecat",
+"note": "mustelid, not a cat"
+},
+{
+"name": "Garfield",
+"note": "cartoon cat"
+},
+{
+"name": "Tom",
+"note": "cartoon cat"
+},
+{
+"name": "Sylvester",
+"note": "cartoon cat"
+},
+{
+"name": "Felix",
+"note": "cartoon cat"
+},
+{
+"name": "Hello Kitty",
+"note": "cartoon character"
+},
+{
+"name": "Cheshire Cat",
+"note": "fictional cat"
+},
+{
+"name": "Puss in Boots",
+"note": "fictional cat"
+},
+{
+"name": "Grumpy Cat",
+"note": "internet celebrity cat"
+},
+{
+"name": "Nyan Cat",
+"note": "internet meme"
+},
+{
+"name": "Pusheen",
+"note": "cartoon cat"
+},
+{
+"name": "Salem",
+"note": "fictional cat"
+},
+{
+"name": "Doraemon",
+"note": "fictional robot cat"
+},
+{
+"name": "Heathcliff",
+"note": "cartoon cat"
+},
+{
+"name": "Top Cat",
+"note": "cartoon cat"
+},
+{
+"name": "Pink Panther",
+"note": "cartoon character"
+},
+{
+"name": "Simba",
+"note": "fictional lion"
+}
+],
+"unsure": [
+"Caracat",
+"Elf cat",
+"Ural Rex",
+"Seychellois",
+"Mandalay",
+"Korean Bobtail",
+"Aegean",
+"Thai Lilac"
+],
+"sources": [
+"https://en.wikipedia.org/wiki/List_of_cat_breeds",
+"https://cfa.org/breeds/",
+"https://tica.org/breeds/browse-all-breeds/",
+"https://fifeweb.org/breeds/"
+]
+}

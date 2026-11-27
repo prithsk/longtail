@@ -1,0 +1,3703 @@
+{
+"promptId": "primate",
+"entries": [
+{
+"id": "monkey",
+"name": "Monkey",
+"aliases": [
+"monkeys",
+"mono",
+"singe",
+"Affe",
+"scimmia",
+"macaco",
+"bandar",
+"saru",
+"houzi",
+"qird",
+"monke",
+"munkey"
+],
+"fam": 5
+},
+{
+"id": "ape",
+"name": "Ape",
+"aliases": [
+"apes",
+"grand singe",
+"Menschenaffe",
+"simio"
+],
+"fam": 4
+},
+{
+"id": "great_ape",
+"name": "Great ape",
+"aliases": [
+"great apes",
+"hominid ape",
+"Pongidae"
+],
+"fam": 2
+},
+{
+"id": "lesser_ape",
+"name": "Lesser ape",
+"aliases": [
+"lesser apes",
+"small ape"
+],
+"fam": 1
+},
+{
+"id": "old_world_monkey",
+"name": "Old World monkey",
+"aliases": [
+"Old World monkeys",
+"Cercopithecidae",
+"cercopithecid"
+],
+"fam": 2
+},
+{
+"id": "new_world_monkey",
+"name": "New World monkey",
+"aliases": [
+"New World monkeys",
+"platyrrhine monkey",
+"Platyrrhini",
+"platyrrhine"
+],
+"fam": 2
+},
+{
+"id": "prosimian",
+"name": "Prosimian",
+"aliases": [
+"prosimians",
+"Prosimii"
+],
+"fam": 1
+},
+{
+"id": "strepsirrhine",
+"name": "Strepsirrhine",
+"aliases": [
+"strepsirrhini",
+"strepsirhine",
+"wet-nosed primate"
+],
+"fam": 1
+},
+{
+"id": "haplorhine",
+"name": "Haplorhine",
+"aliases": [
+"haplorhini",
+"haplorrhine",
+"dry-nosed primate"
+],
+"fam": 1
+},
+{
+"id": "simian",
+"name": "Simian",
+"aliases": [
+"simians",
+"anthropoid",
+"Simiiformes",
+"anthropoids"
+],
+"fam": 1
+},
+{
+"id": "catarrhine",
+"name": "Catarrhine",
+"aliases": [
+"catarrhini",
+"catarrhines"
+],
+"fam": 1
+},
+{
+"id": "hominid",
+"name": "Hominid",
+"aliases": [
+"hominids",
+"Hominidae"
+],
+"fam": 2
+},
+{
+"id": "hominin",
+"name": "Hominin",
+"aliases": [
+"hominins",
+"hominini",
+"hominine"
+],
+"fam": 1
+},
+{
+"id": "gorilla",
+"name": "Gorilla",
+"aliases": [
+"gorillas",
+"gorila",
+"silverback",
+"Gorille",
+"daxingxing"
+],
+"fam": 5
+},
+{
+"id": "western_gorilla",
+"name": "Western gorilla",
+"aliases": [
+"Gorilla gorilla",
+"western gorillas"
+],
+"fam": 2
+},
+{
+"id": "western_lowland_gorilla",
+"name": "Western lowland gorilla",
+"aliases": [
+"lowland gorilla",
+"Gorilla gorilla gorilla",
+"western lowland gorillas"
+],
+"fam": 2
+},
+{
+"id": "cross_river_gorilla",
+"name": "Cross River gorilla",
+"aliases": [
+"Gorilla gorilla diehli"
+],
+"fam": 1
+},
+{
+"id": "eastern_gorilla",
+"name": "Eastern gorilla",
+"aliases": [
+"Gorilla beringei"
+],
+"fam": 2
+},
+{
+"id": "mountain_gorilla",
+"name": "Mountain gorilla",
+"aliases": [
+"Gorilla beringei beringei",
+"mountain gorillas"
+],
+"fam": 3
+},
+{
+"id": "eastern_lowland_gorilla",
+"name": "Eastern lowland gorilla",
+"aliases": [
+"Grauer's gorilla",
+"Gorilla beringei graueri"
+],
+"fam": 1
+},
+{
+"id": "chimpanzee",
+"name": "Chimpanzee",
+"aliases": [
+"chimp",
+"chimps",
+"common chimpanzee",
+"Pan troglodytes",
+"chimpancé",
+"chimpanzé",
+"Schimpanse",
+"scimpanzé",
+"chimpanzi",
+"chimpanzie",
+"robust chimpanzee",
+"heixingxing"
+],
+"fam": 5
+},
+{
+"id": "bonobo",
+"name": "Bonobo",
+"aliases": [
+"pygmy chimpanzee",
+"Pan paniscus",
+"bonobos",
+"dwarf chimpanzee",
+"gracile chimpanzee"
+],
+"fam": 4
+},
+{
+"id": "orangutan",
+"name": "Orangutan",
+"aliases": [
+"orangutang",
+"orang-outang",
+"orang-outan",
+"orang",
+"orangatan",
+"oranguton",
+"Pongo"
+],
+"fam": 5
+},
+{
+"id": "bornean_orangutan",
+"name": "Bornean orangutan",
+"aliases": [
+"Pongo pygmaeus"
+],
+"fam": 2
+},
+{
+"id": "sumatran_orangutan",
+"name": "Sumatran orangutan",
+"aliases": [
+"Pongo abelii"
+],
+"fam": 2
+},
+{
+"id": "tapanuli_orangutan",
+"name": "Tapanuli orangutan",
+"aliases": [
+"Pongo tapanuliensis"
+],
+"fam": 1
+},
+{
+"id": "human",
+"name": "Human",
+"aliases": [
+"human being",
+"Homo sapiens",
+"modern human",
+"humano",
+"Mensch",
+"être humain",
+"humans",
+"homo sapien",
+"anatomically modern human",
+"ningen",
+"insan"
+],
+"fam": 3
+},
+{
+"id": "neanderthal",
+"name": "Neanderthal",
+"aliases": [
+"Neandertal",
+"Homo neanderthalensis",
+"Neanderthals",
+"Neanderthal man",
+"neandertals",
+"Neanderthaler"
+],
+"fam": 3
+},
+{
+"id": "cro_magnon",
+"name": "Cro-Magnon",
+"aliases": [
+"Cro-Magnon man",
+"European early modern human"
+],
+"fam": 2
+},
+{
+"id": "homo_erectus",
+"name": "Homo erectus",
+"aliases": [
+"erectus",
+"Java Man",
+"Peking Man",
+"upright man",
+"Pithecanthropus",
+"Sinanthropus",
+"Homo erectus pekinensis"
+],
+"fam": 2
+},
+{
+"id": "homo_habilis",
+"name": "Homo habilis",
+"aliases": [
+"habilis",
+"handy man"
+],
+"fam": 2
+},
+{
+"id": "homo_floresiensis",
+"name": "Homo floresiensis",
+"aliases": [
+"Flores man",
+"hobbit",
+"floresiensis",
+"hobbit hominin"
+],
+"fam": 1
+},
+{
+"id": "denisovan",
+"name": "Denisovan",
+"aliases": [
+"Denisovans",
+"Denisova hominin",
+"Homo denisova",
+"Denisova"
+],
+"fam": 2
+},
+{
+"id": "homo_naledi",
+"name": "Homo naledi",
+"aliases": [
+"naledi"
+],
+"fam": 1
+},
+{
+"id": "homo_heidelbergensis",
+"name": "Homo heidelbergensis",
+"aliases": [
+"heidelbergensis",
+"Heidelberg man",
+"Rhodesian man",
+"Homo rhodesiensis"
+],
+"fam": 1
+},
+{
+"id": "homo_ergaster",
+"name": "Homo ergaster",
+"aliases": [
+"ergaster",
+"Turkana Boy"
+],
+"fam": 1
+},
+{
+"id": "homo_antecessor",
+"name": "Homo antecessor",
+"aliases": [
+"antecessor"
+],
+"fam": 1
+},
+{
+"id": "homo_rudolfensis",
+"name": "Homo rudolfensis",
+"aliases": [
+"rudolfensis"
+],
+"fam": 1
+},
+{
+"id": "homo_luzonensis",
+"name": "Homo luzonensis",
+"aliases": [
+"luzonensis",
+"Callao man"
+],
+"fam": 1
+},
+{
+"id": "homo_longi",
+"name": "Homo longi",
+"aliases": [
+"Dragon Man",
+"Harbin man",
+"longi"
+],
+"fam": 1
+},
+{
+"id": "homo_georgicus",
+"name": "Homo georgicus",
+"aliases": [
+"Dmanisi hominin",
+"Dmanisi man"
+],
+"fam": 1
+},
+{
+"id": "australopithecus",
+"name": "Australopithecus",
+"aliases": [
+"australopithecine",
+"australopith",
+"australopithecines",
+"southern ape"
+],
+"fam": 2
+},
+{
+"id": "australopithecus_afarensis",
+"name": "Australopithecus afarensis",
+"aliases": [
+"afarensis"
+],
+"fam": 2
+},
+{
+"id": "australopithecus_africanus",
+"name": "Australopithecus africanus",
+"aliases": [
+"africanus",
+"Taung Child"
+],
+"fam": 1
+},
+{
+"id": "australopithecus_sediba",
+"name": "Australopithecus sediba",
+"aliases": [
+"sediba"
+],
+"fam": 1
+},
+{
+"id": "australopithecus_anamensis",
+"name": "Australopithecus anamensis",
+"aliases": [
+"anamensis"
+],
+"fam": 1
+},
+{
+"id": "paranthropus",
+"name": "Paranthropus",
+"aliases": [
+"robust australopithecine",
+"Paranthropus boisei",
+"Nutcracker Man",
+"Zinjanthropus",
+"Paranthropus robustus",
+"Paranthropus aethiopicus"
+],
+"fam": 1
+},
+{
+"id": "ardipithecus",
+"name": "Ardipithecus",
+"aliases": [
+"Ardi",
+"Ardipithecus ramidus",
+"Ardipithecus kadabba"
+],
+"fam": 1
+},
+{
+"id": "sahelanthropus",
+"name": "Sahelanthropus",
+"aliases": [
+"Sahelanthropus tchadensis",
+"Toumaï"
+],
+"fam": 1
+},
+{
+"id": "orrorin",
+"name": "Orrorin",
+"aliases": [
+"Orrorin tugenensis",
+"Millennium Man"
+],
+"fam": 1
+},
+{
+"id": "kenyanthropus",
+"name": "Kenyanthropus",
+"aliases": [
+"Kenyanthropus platyops",
+"flat-faced man of Kenya"
+],
+"fam": 1
+},
+{
+"id": "gigantopithecus",
+"name": "Gigantopithecus",
+"aliases": [
+"Gigantopithecus blacki",
+"giganto",
+"giant ape"
+],
+"fam": 2
+},
+{
+"id": "dryopithecus",
+"name": "Dryopithecus",
+"aliases": [
+"Dryopithecus fontani"
+],
+"fam": 1
+},
+{
+"id": "proconsul",
+"name": "Proconsul",
+"aliases": [
+"Proconsul africanus"
+],
+"fam": 1
+},
+{
+"id": "sivapithecus",
+"name": "Sivapithecus",
+"aliases": [
+"Ramapithecus",
+"Sivapithecus indicus"
+],
+"fam": 1
+},
+{
+"id": "ouranopithecus",
+"name": "Ouranopithecus",
+"aliases": [
+"Ouranopithecus macedoniensis"
+],
+"fam": 1
+},
+{
+"id": "oreopithecus",
+"name": "Oreopithecus",
+"aliases": [
+"Oreopithecus bambolii",
+"swamp ape"
+],
+"fam": 1
+},
+{
+"id": "pierolapithecus",
+"name": "Pierolapithecus",
+"aliases": [
+"Pierolapithecus catalaunicus"
+],
+"fam": 1
+},
+{
+"id": "danuvius",
+"name": "Danuvius",
+"aliases": [
+"Danuvius guggenmosi"
+],
+"fam": 1
+},
+{
+"id": "kenyapithecus",
+"name": "Kenyapithecus",
+"aliases": [
+"Kenyapithecus wickeri"
+],
+"fam": 1
+},
+{
+"id": "lufengpithecus",
+"name": "Lufengpithecus",
+"aliases": [
+"Lufengpithecus lufengensis"
+],
+"fam": 1
+},
+{
+"id": "khoratpithecus",
+"name": "Khoratpithecus",
+"aliases": [
+"Khoratpithecus piriyai"
+],
+"fam": 1
+},
+{
+"id": "hispanopithecus",
+"name": "Hispanopithecus",
+"aliases": [
+"Hispanopithecus laietanus"
+],
+"fam": 1
+},
+{
+"id": "rudapithecus",
+"name": "Rudapithecus",
+"aliases": [
+"Rudapithecus hungaricus"
+],
+"fam": 1
+},
+{
+"id": "anoiapithecus",
+"name": "Anoiapithecus",
+"aliases": [
+"Anoiapithecus brevirostris"
+],
+"fam": 1
+},
+{
+"id": "afropithecus",
+"name": "Afropithecus",
+"aliases": [
+"Afropithecus turkanensis"
+],
+"fam": 1
+},
+{
+"id": "morotopithecus",
+"name": "Morotopithecus",
+"aliases": [
+"Morotopithecus bishopi"
+],
+"fam": 1
+},
+{
+"id": "nacholapithecus",
+"name": "Nacholapithecus",
+"aliases": [
+"Nacholapithecus kerioi"
+],
+"fam": 1
+},
+{
+"id": "pliopithecus",
+"name": "Pliopithecus",
+"aliases": [
+"pliopithecid"
+],
+"fam": 1
+},
+{
+"id": "aegyptopithecus",
+"name": "Aegyptopithecus",
+"aliases": [
+"Aegyptopithecus zeuxis",
+"dawn ape"
+],
+"fam": 1
+},
+{
+"id": "propliopithecus",
+"name": "Propliopithecus",
+"aliases": [
+"Propliopithecus haeckeli"
+],
+"fam": 1
+},
+{
+"id": "saadanius",
+"name": "Saadanius",
+"aliases": [
+"Saadanius hijazensis"
+],
+"fam": 1
+},
+{
+"id": "apidium",
+"name": "Apidium",
+"aliases": [
+"Apidium phiomense"
+],
+"fam": 1
+},
+{
+"id": "parapithecus",
+"name": "Parapithecus",
+"aliases": [
+"Parapithecus grangeri"
+],
+"fam": 1
+},
+{
+"id": "victoriapithecus",
+"name": "Victoriapithecus",
+"aliases": [
+"Victoriapithecus macinnesi"
+],
+"fam": 1
+},
+{
+"id": "mesopithecus",
+"name": "Mesopithecus",
+"aliases": [
+"Mesopithecus pentelicus"
+],
+"fam": 1
+},
+{
+"id": "dinopithecus",
+"name": "Dinopithecus",
+"aliases": [
+"Dinopithecus ingens"
+],
+"fam": 1
+},
+{
+"id": "paradolichopithecus",
+"name": "Paradolichopithecus",
+"aliases": [
+"Paradolichopithecus arvernensis"
+],
+"fam": 1
+},
+{
+"id": "junzi_imperialis",
+"name": "Junzi imperialis",
+"aliases": [
+"Junzi",
+"imperial gibbon"
+],
+"fam": 1
+},
+{
+"id": "darwinius",
+"name": "Darwinius",
+"aliases": [
+"Ida",
+"Darwinius masillae"
+],
+"fam": 1
+},
+{
+"id": "notharctus",
+"name": "Notharctus",
+"aliases": [
+"Notharctus tenebrosus"
+],
+"fam": 1
+},
+{
+"id": "smilodectes",
+"name": "Smilodectes",
+"aliases": [
+"Smilodectes gracilis"
+],
+"fam": 1
+},
+{
+"id": "adapis",
+"name": "Adapis",
+"aliases": [
+"Adapis parisiensis",
+"adapiform"
+],
+"fam": 1
+},
+{
+"id": "necrolemur",
+"name": "Necrolemur",
+"aliases": [
+"Necrolemur antiquus"
+],
+"fam": 1
+},
+{
+"id": "archicebus",
+"name": "Archicebus",
+"aliases": [
+"Archicebus achilles"
+],
+"fam": 1
+},
+{
+"id": "teilhardina",
+"name": "Teilhardina",
+"aliases": [
+"Teilhardina asiatica",
+"Teilhardina belgica"
+],
+"fam": 1
+},
+{
+"id": "eosimias",
+"name": "Eosimias",
+"aliases": [
+"Eosimias sinensis",
+"dawn monkey"
+],
+"fam": 1
+},
+{
+"id": "xenothrix",
+"name": "Xenothrix",
+"aliases": [
+"Jamaican monkey",
+"Xenothrix mcgregori"
+],
+"fam": 1
+},
+{
+"id": "protopithecus",
+"name": "Protopithecus",
+"aliases": [
+"Protopithecus brasiliensis"
+],
+"fam": 1
+},
+{
+"id": "cartelles",
+"name": "Cartelles",
+"aliases": [
+"Cartelles coimbrafilhoi"
+],
+"fam": 1
+},
+{
+"id": "caipora",
+"name": "Caipora",
+"aliases": [
+"Caipora bambuiorum"
+],
+"fam": 1
+},
+{
+"id": "paralouatta",
+"name": "Paralouatta",
+"aliases": [
+"Cuban monkey",
+"Paralouatta varonai"
+],
+"fam": 1
+},
+{
+"id": "antillothrix",
+"name": "Antillothrix",
+"aliases": [
+"Hispaniolan monkey",
+"Antillothrix bernensis"
+],
+"fam": 1
+},
+{
+"id": "branisella",
+"name": "Branisella",
+"aliases": [
+"Branisella boliviana"
+],
+"fam": 1
+},
+{
+"id": "dolichocebus",
+"name": "Dolichocebus",
+"aliases": [
+"Dolichocebus gaimanensis"
+],
+"fam": 1
+},
+{
+"id": "megaladapis",
+"name": "Megaladapis",
+"aliases": [
+"koala lemur",
+"giant koala lemur",
+"Megaladapis edwardsi"
+],
+"fam": 1
+},
+{
+"id": "archaeoindris",
+"name": "Archaeoindris",
+"aliases": [
+"Archaeoindris fontoynontii",
+"gorilla-sized lemur"
+],
+"fam": 1
+},
+{
+"id": "palaeopropithecus",
+"name": "Palaeopropithecus",
+"aliases": [
+"sloth lemur",
+"sloth lemurs",
+"Palaeopropithecidae"
+],
+"fam": 1
+},
+{
+"id": "archaeolemur",
+"name": "Archaeolemur",
+"aliases": [
+"monkey lemur",
+"baboon lemur",
+"Archaeolemuridae"
+],
+"fam": 1
+},
+{
+"id": "hadropithecus",
+"name": "Hadropithecus",
+"aliases": [
+"Hadropithecus stenognathus"
+],
+"fam": 1
+},
+{
+"id": "mesopropithecus",
+"name": "Mesopropithecus",
+"aliases": [
+"Mesopropithecus pithecoides"
+],
+"fam": 1
+},
+{
+"id": "babakotia",
+"name": "Babakotia",
+"aliases": [
+"Babakotia radofilai"
+],
+"fam": 1
+},
+{
+"id": "pachylemur",
+"name": "Pachylemur",
+"aliases": [
+"Pachylemur insignis"
+],
+"fam": 1
+},
+{
+"id": "giant_aye_aye",
+"name": "Giant aye-aye",
+"aliases": [
+"Daubentonia robusta"
+],
+"fam": 1
+},
+{
+"id": "gibbon",
+"name": "Gibbon",
+"aliases": [
+"gibbons",
+"Hylobatidae",
+"hylobatid",
+"gibón",
+"Gibbon ape",
+"changbiyuan"
+],
+"fam": 4
+},
+{
+"id": "siamang",
+"name": "Siamang",
+"aliases": [
+"Symphalangus syndactylus",
+"siamangs"
+],
+"fam": 2
+},
+{
+"id": "lar_gibbon",
+"name": "Lar gibbon",
+"aliases": [
+"white-handed gibbon",
+"Hylobates lar",
+"common gibbon"
+],
+"fam": 1
+},
+{
+"id": "agile_gibbon",
+"name": "Agile gibbon",
+"aliases": [
+"black-handed gibbon",
+"Hylobates agilis"
+],
+"fam": 1
+},
+{
+"id": "muller_s_gibbon",
+"name": "Müller's gibbon",
+"aliases": [
+"Mueller's gibbon",
+"Bornean gibbon",
+"Hylobates muelleri",
+"grey gibbon"
+],
+"fam": 1
+},
+{
+"id": "bornean_white_bearded_gibbon",
+"name": "Bornean white-bearded gibbon",
+"aliases": [
+"Hylobates albibarbis",
+"white-bearded gibbon"
+],
+"fam": 1
+},
+{
+"id": "pileated_gibbon",
+"name": "Pileated gibbon",
+"aliases": [
+"capped gibbon",
+"crowned gibbon",
+"Hylobates pileatus"
+],
+"fam": 1
+},
+{
+"id": "kloss_s_gibbon",
+"name": "Kloss's gibbon",
+"aliases": [
+"Mentawai gibbon",
+"bilou",
+"Hylobates klossii"
+],
+"fam": 1
+},
+{
+"id": "silvery_gibbon",
+"name": "Silvery gibbon",
+"aliases": [
+"Javan gibbon",
+"Hylobates moloch"
+],
+"fam": 1
+},
+{
+"id": "hoolock_gibbon",
+"name": "Hoolock gibbon",
+"aliases": [
+"hoolock",
+"Hoolock hoolock",
+"western hoolock gibbon",
+"eastern hoolock gibbon",
+"white-browed gibbon"
+],
+"fam": 1
+},
+{
+"id": "skywalker_hoolock_gibbon",
+"name": "Skywalker hoolock gibbon",
+"aliases": [
+"Gaoligong hoolock gibbon",
+"Hoolock tianxing",
+"Skywalker gibbon"
+],
+"fam": 1
+},
+{
+"id": "crested_gibbon",
+"name": "Crested gibbon",
+"aliases": [
+"Nomascus",
+"crested gibbons"
+],
+"fam": 1
+},
+{
+"id": "black_crested_gibbon",
+"name": "Black crested gibbon",
+"aliases": [
+"Nomascus concolor",
+"western black crested gibbon"
+],
+"fam": 1
+},
+{
+"id": "cao_vit_gibbon",
+"name": "Cao-vit gibbon",
+"aliases": [
+"eastern black crested gibbon",
+"Nomascus nasutus"
+],
+"fam": 1
+},
+{
+"id": "hainan_gibbon",
+"name": "Hainan gibbon",
+"aliases": [
+"Hainan black crested gibbon",
+"Nomascus hainanus"
+],
+"fam": 1
+},
+{
+"id": "northern_white_cheeked_gibbon",
+"name": "Northern white-cheeked gibbon",
+"aliases": [
+"white-cheeked gibbon",
+"Nomascus leucogenys"
+],
+"fam": 1
+},
+{
+"id": "southern_white_cheeked_gibbon",
+"name": "Southern white-cheeked gibbon",
+"aliases": [
+"Nomascus siki"
+],
+"fam": 1
+},
+{
+"id": "yellow_cheeked_gibbon",
+"name": "Yellow-cheeked gibbon",
+"aliases": [
+"buff-cheeked gibbon",
+"golden-cheeked gibbon",
+"Nomascus gabriellae",
+"Nomascus annamensis"
+],
+"fam": 1
+},
+{
+"id": "baboon",
+"name": "Baboon",
+"aliases": [
+"baboons",
+"Papio",
+"babouin",
+"babuino",
+"Pavian",
+"babbuino",
+"dog-faced monkey"
+],
+"fam": 4
+},
+{
+"id": "olive_baboon",
+"name": "Olive baboon",
+"aliases": [
+"Anubis baboon",
+"Papio anubis"
+],
+"fam": 1
+},
+{
+"id": "yellow_baboon",
+"name": "Yellow baboon",
+"aliases": [
+"Papio cynocephalus"
+],
+"fam": 1
+},
+{
+"id": "chacma_baboon",
+"name": "Chacma baboon",
+"aliases": [
+"Cape baboon",
+"Papio ursinus"
+],
+"fam": 2
+},
+{
+"id": "guinea_baboon",
+"name": "Guinea baboon",
+"aliases": [
+"Papio papio",
+"western baboon"
+],
+"fam": 1
+},
+{
+"id": "hamadryas_baboon",
+"name": "Hamadryas baboon",
+"aliases": [
+"sacred baboon",
+"hamadryas",
+"Papio hamadryas"
+],
+"fam": 2
+},
+{
+"id": "kinda_baboon",
+"name": "Kinda baboon",
+"aliases": [
+"Papio kindae"
+],
+"fam": 1
+},
+{
+"id": "gelada",
+"name": "Gelada",
+"aliases": [
+"gelada baboon",
+"bleeding-heart monkey",
+"Theropithecus gelada",
+"geladas"
+],
+"fam": 2
+},
+{
+"id": "mandrill",
+"name": "Mandrill",
+"aliases": [
+"mandrills",
+"Mandrillus sphinx",
+"mandril"
+],
+"fam": 4
+},
+{
+"id": "drill",
+"name": "Drill",
+"aliases": [
+"Mandrillus leucophaeus"
+],
+"fam": 2
+},
+{
+"id": "mangabey",
+"name": "Mangabey",
+"aliases": [
+"mangabeys"
+],
+"fam": 1
+},
+{
+"id": "sooty_mangabey",
+"name": "Sooty mangabey",
+"aliases": [
+"Cercocebus atys"
+],
+"fam": 1
+},
+{
+"id": "collared_mangabey",
+"name": "Collared mangabey",
+"aliases": [
+"red-capped mangabey",
+"white-collared mangabey",
+"Cercocebus torquatus"
+],
+"fam": 1
+},
+{
+"id": "agile_mangabey",
+"name": "Agile mangabey",
+"aliases": [
+"Cercocebus agilis"
+],
+"fam": 1
+},
+{
+"id": "golden_bellied_mangabey",
+"name": "Golden-bellied mangabey",
+"aliases": [
+"Cercocebus chrysogaster"
+],
+"fam": 1
+},
+{
+"id": "tana_river_mangabey",
+"name": "Tana River mangabey",
+"aliases": [
+"Cercocebus galeritus"
+],
+"fam": 1
+},
+{
+"id": "grey_cheeked_mangabey",
+"name": "Grey-cheeked mangabey",
+"aliases": [
+"gray-cheeked mangabey",
+"Lophocebus albigena"
+],
+"fam": 1
+},
+{
+"id": "black_crested_mangabey",
+"name": "Black crested mangabey",
+"aliases": [
+"Lophocebus aterrimus"
+],
+"fam": 1
+},
+{
+"id": "kipunji",
+"name": "Kipunji",
+"aliases": [
+"highland mangabey",
+"Rungwecebus kipunji"
+],
+"fam": 1
+},
+{
+"id": "macaque",
+"name": "Macaque",
+"aliases": [
+"macaques",
+"Macaca",
+"macaco-rhesus",
+"makak"
+],
+"fam": 3
+},
+{
+"id": "rhesus_macaque",
+"name": "Rhesus macaque",
+"aliases": [
+"rhesus monkey",
+"rhesus",
+"Macaca mulatta",
+"rhesus macaques"
+],
+"fam": 3
+},
+{
+"id": "japanese_macaque",
+"name": "Japanese macaque",
+"aliases": [
+"snow monkey",
+"Macaca fuscata",
+"nihonzaru",
+"Japanese snow monkey"
+],
+"fam": 3
+},
+{
+"id": "barbary_macaque",
+"name": "Barbary macaque",
+"aliases": [
+"Barbary ape",
+"magot",
+"Macaca sylvanus",
+"rock ape",
+"Gibraltar ape"
+],
+"fam": 2
+},
+{
+"id": "crab_eating_macaque",
+"name": "Crab-eating macaque",
+"aliases": [
+"long-tailed macaque",
+"cynomolgus monkey",
+"cynomolgus",
+"Macaca fascicularis",
+"kera"
+],
+"fam": 2
+},
+{
+"id": "southern_pig_tailed_macaque",
+"name": "Southern pig-tailed macaque",
+"aliases": [
+"pig-tailed macaque",
+"pigtail macaque",
+"Sundaland pig-tailed macaque",
+"Macaca nemestrina",
+"beruk"
+],
+"fam": 1
+},
+{
+"id": "northern_pig_tailed_macaque",
+"name": "Northern pig-tailed macaque",
+"aliases": [
+"Macaca leonina"
+],
+"fam": 1
+},
+{
+"id": "lion_tailed_macaque",
+"name": "Lion-tailed macaque",
+"aliases": [
+"wanderoo",
+"Macaca silenus"
+],
+"fam": 2
+},
+{
+"id": "bonnet_macaque",
+"name": "Bonnet macaque",
+"aliases": [
+"Macaca radiata"
+],
+"fam": 1
+},
+{
+"id": "toque_macaque",
+"name": "Toque macaque",
+"aliases": [
+"Macaca sinica"
+],
+"fam": 1
+},
+{
+"id": "celebes_crested_macaque",
+"name": "Celebes crested macaque",
+"aliases": [
+"crested black macaque",
+"Sulawesi crested macaque",
+"black ape",
+"Macaca nigra",
+"yaki"
+],
+"fam": 2
+},
+{
+"id": "stump_tailed_macaque",
+"name": "Stump-tailed macaque",
+"aliases": [
+"bear macaque",
+"Macaca arctoides",
+"stumptail macaque"
+],
+"fam": 1
+},
+{
+"id": "formosan_rock_macaque",
+"name": "Formosan rock macaque",
+"aliases": [
+"Taiwanese macaque",
+"Formosan macaque",
+"Macaca cyclopis"
+],
+"fam": 1
+},
+{
+"id": "tibetan_macaque",
+"name": "Tibetan macaque",
+"aliases": [
+"Milne-Edwards' macaque",
+"Macaca thibetana"
+],
+"fam": 1
+},
+{
+"id": "assam_macaque",
+"name": "Assam macaque",
+"aliases": [
+"Macaca assamensis"
+],
+"fam": 1
+},
+{
+"id": "moor_macaque",
+"name": "Moor macaque",
+"aliases": [
+"Macaca maura"
+],
+"fam": 1
+},
+{
+"id": "booted_macaque",
+"name": "Booted macaque",
+"aliases": [
+"Macaca ochreata"
+],
+"fam": 1
+},
+{
+"id": "tonkean_macaque",
+"name": "Tonkean macaque",
+"aliases": [
+"Macaca tonkeana"
+],
+"fam": 1
+},
+{
+"id": "heck_s_macaque",
+"name": "Heck's macaque",
+"aliases": [
+"Macaca hecki"
+],
+"fam": 1
+},
+{
+"id": "gorontalo_macaque",
+"name": "Gorontalo macaque",
+"aliases": [
+"Macaca nigrescens"
+],
+"fam": 1
+},
+{
+"id": "arunachal_macaque",
+"name": "Arunachal macaque",
+"aliases": [
+"Macaca munzala"
+],
+"fam": 1
+},
+{
+"id": "siberut_macaque",
+"name": "Siberut macaque",
+"aliases": [
+"Macaca siberu"
+],
+"fam": 1
+},
+{
+"id": "pagai_island_macaque",
+"name": "Pagai Island macaque",
+"aliases": [
+"Mentawai macaque",
+"Macaca pagensis"
+],
+"fam": 1
+},
+{
+"id": "white_cheeked_macaque",
+"name": "White-cheeked macaque",
+"aliases": [
+"Macaca leucogenys"
+],
+"fam": 1
+},
+{
+"id": "guenon",
+"name": "Guenon",
+"aliases": [
+"guenons",
+"Cercopithecus"
+],
+"fam": 1
+},
+{
+"id": "vervet_monkey",
+"name": "Vervet monkey",
+"aliases": [
+"vervet",
+"Chlorocebus pygerythrus",
+"vervets"
+],
+"fam": 2
+},
+{
+"id": "green_monkey",
+"name": "Green monkey",
+"aliases": [
+"sabaeus monkey",
+"Chlorocebus sabaeus",
+"callithrix monkey"
+],
+"fam": 1
+},
+{
+"id": "grivet",
+"name": "Grivet",
+"aliases": [
+"Chlorocebus aethiops"
+],
+"fam": 1
+},
+{
+"id": "malbrouck",
+"name": "Malbrouck",
+"aliases": [
+"Chlorocebus cynosuros"
+],
+"fam": 1
+},
+{
+"id": "bale_mountains_vervet",
+"name": "Bale Mountains vervet",
+"aliases": [
+"Bale monkey",
+"Chlorocebus djamdjamensis"
+],
+"fam": 1
+},
+{
+"id": "diana_monkey",
+"name": "Diana monkey",
+"aliases": [
+"Cercopithecus diana"
+],
+"fam": 1
+},
+{
+"id": "roloway_monkey",
+"name": "Roloway monkey",
+"aliases": [
+"Cercopithecus roloway"
+],
+"fam": 1
+},
+{
+"id": "de_brazza_s_monkey",
+"name": "De Brazza's monkey",
+"aliases": [
+"De Brazza monkey",
+"Cercopithecus neglectus",
+"swamp monkey"
+],
+"fam": 2
+},
+{
+"id": "mona_monkey",
+"name": "Mona monkey",
+"aliases": [
+"Cercopithecus mona"
+],
+"fam": 1
+},
+{
+"id": "campbell_s_mona_monkey",
+"name": "Campbell's mona monkey",
+"aliases": [
+"Campbell's monkey",
+"Cercopithecus campbelli"
+],
+"fam": 1
+},
+{
+"id": "dent_s_mona_monkey",
+"name": "Dent's mona monkey",
+"aliases": [
+"Cercopithecus denti"
+],
+"fam": 1
+},
+{
+"id": "blue_monkey",
+"name": "Blue monkey",
+"aliases": [
+"diademed monkey",
+"Cercopithecus mitis"
+],
+"fam": 1
+},
+{
+"id": "sykes_monkey",
+"name": "Sykes' monkey",
+"aliases": [
+"Sykes's monkey",
+"white-throated monkey",
+"samango monkey",
+"Cercopithecus albogularis"
+],
+"fam": 1
+},
+{
+"id": "red_tailed_monkey",
+"name": "Red-tailed monkey",
+"aliases": [
+"redtail monkey",
+"black-cheeked white-nosed monkey",
+"Cercopithecus ascanius"
+],
+"fam": 1
+},
+{
+"id": "lesser_spot_nosed_monkey",
+"name": "Lesser spot-nosed monkey",
+"aliases": [
+"Cercopithecus petaurista"
+],
+"fam": 1
+},
+{
+"id": "greater_spot_nosed_monkey",
+"name": "Greater spot-nosed monkey",
+"aliases": [
+"putty-nosed monkey",
+"Cercopithecus nictitans"
+],
+"fam": 1
+},
+{
+"id": "l_hoest_s_monkey",
+"name": "L'Hoest's monkey",
+"aliases": [
+"mountain monkey",
+"Allochrocebus lhoesti"
+],
+"fam": 1
+},
+{
+"id": "preuss_s_monkey",
+"name": "Preuss's monkey",
+"aliases": [
+"Allochrocebus preussi"
+],
+"fam": 1
+},
+{
+"id": "sun_tailed_monkey",
+"name": "Sun-tailed monkey",
+"aliases": [
+"Allochrocebus solatus"
+],
+"fam": 1
+},
+{
+"id": "owl_faced_monkey",
+"name": "Owl-faced monkey",
+"aliases": [
+"Hamlyn's monkey",
+"Cercopithecus hamlyni"
+],
+"fam": 1
+},
+{
+"id": "lesula",
+"name": "Lesula",
+"aliases": [
+"Cercopithecus lomamiensis"
+],
+"fam": 1
+},
+{
+"id": "moustached_guenon",
+"name": "Moustached guenon",
+"aliases": [
+"moustached monkey",
+"Cercopithecus cephus"
+],
+"fam": 1
+},
+{
+"id": "crowned_monkey",
+"name": "Crowned monkey",
+"aliases": [
+"crowned guenon",
+"Cercopithecus pogonias"
+],
+"fam": 1
+},
+{
+"id": "golden_monkey",
+"name": "Golden monkey",
+"aliases": [
+"Cercopithecus kandti"
+],
+"fam": 1
+},
+{
+"id": "patas_monkey",
+"name": "Patas monkey",
+"aliases": [
+"hussar monkey",
+"wadi monkey",
+"Erythrocebus patas",
+"patas"
+],
+"fam": 1
+},
+{
+"id": "talapoin",
+"name": "Talapoin",
+"aliases": [
+"talapoin monkey",
+"Miopithecus",
+"Angolan talapoin"
+],
+"fam": 1
+},
+{
+"id": "allen_s_swamp_monkey",
+"name": "Allen's swamp monkey",
+"aliases": [
+"Allenopithecus nigroviridis"
+],
+"fam": 1
+},
+{
+"id": "colobus",
+"name": "Colobus",
+"aliases": [
+"colobus monkey",
+"colobus monkeys",
+"black-and-white colobus"
+],
+"fam": 2
+},
+{
+"id": "mantled_guereza",
+"name": "Mantled guereza",
+"aliases": [
+"guereza",
+"Abyssinian black-and-white colobus",
+"eastern black-and-white colobus",
+"Colobus guereza"
+],
+"fam": 1
+},
+{
+"id": "king_colobus",
+"name": "King colobus",
+"aliases": [
+"western black-and-white colobus",
+"Colobus polykomos"
+],
+"fam": 1
+},
+{
+"id": "angola_colobus",
+"name": "Angola colobus",
+"aliases": [
+"Angolan colobus",
+"Colobus angolensis"
+],
+"fam": 1
+},
+{
+"id": "black_colobus",
+"name": "Black colobus",
+"aliases": [
+"Colobus satanas"
+],
+"fam": 1
+},
+{
+"id": "ursine_colobus",
+"name": "Ursine colobus",
+"aliases": [
+"white-thighed colobus",
+"Colobus vellerosus"
+],
+"fam": 1
+},
+{
+"id": "red_colobus",
+"name": "Red colobus",
+"aliases": [
+"Piliocolobus",
+"red colobus monkey"
+],
+"fam": 1
+},
+{
+"id": "zanzibar_red_colobus",
+"name": "Zanzibar red colobus",
+"aliases": [
+"Kirk's red colobus",
+"Piliocolobus kirkii"
+],
+"fam": 1
+},
+{
+"id": "miss_waldron_s_red_colobus",
+"name": "Miss Waldron's red colobus",
+"aliases": [
+"Piliocolobus waldronae"
+],
+"fam": 1
+},
+{
+"id": "olive_colobus",
+"name": "Olive colobus",
+"aliases": [
+"green colobus",
+"Procolobus verus"
+],
+"fam": 1
+},
+{
+"id": "langur",
+"name": "Langur",
+"aliases": [
+"langurs",
+"leaf monkey",
+"leaf monkeys"
+],
+"fam": 2
+},
+{
+"id": "gray_langur",
+"name": "Gray langur",
+"aliases": [
+"Hanuman langur",
+"grey langur",
+"Semnopithecus",
+"Indian langur",
+"common langur"
+],
+"fam": 2
+},
+{
+"id": "nilgiri_langur",
+"name": "Nilgiri langur",
+"aliases": [
+"Nilgiri black langur",
+"Semnopithecus johnii"
+],
+"fam": 1
+},
+{
+"id": "purple_faced_langur",
+"name": "Purple-faced langur",
+"aliases": [
+"purple-faced leaf monkey",
+"Semnopithecus vetulus"
+],
+"fam": 1
+},
+{
+"id": "golden_langur",
+"name": "Golden langur",
+"aliases": [
+"Gee's golden langur",
+"Trachypithecus geei"
+],
+"fam": 1
+},
+{
+"id": "capped_langur",
+"name": "Capped langur",
+"aliases": [
+"Trachypithecus pileatus"
+],
+"fam": 1
+},
+{
+"id": "francois_langur",
+"name": "François' langur",
+"aliases": [
+"François's leaf monkey",
+"Tonkin leaf monkey",
+"Trachypithecus francoisi"
+],
+"fam": 1
+},
+{
+"id": "dusky_leaf_monkey",
+"name": "Dusky leaf monkey",
+"aliases": [
+"spectacled langur",
+"spectacled leaf monkey",
+"dusky langur",
+"Trachypithecus obscurus"
+],
+"fam": 1
+},
+{
+"id": "silvery_lutung",
+"name": "Silvery lutung",
+"aliases": [
+"silvered leaf monkey",
+"silvery langur",
+"Trachypithecus cristatus"
+],
+"fam": 1
+},
+{
+"id": "javan_lutung",
+"name": "Javan lutung",
+"aliases": [
+"ebony lutung",
+"Javan langur",
+"Trachypithecus auratus"
+],
+"fam": 1
+},
+{
+"id": "phayre_s_leaf_monkey",
+"name": "Phayre's leaf monkey",
+"aliases": [
+"Phayre's langur",
+"Trachypithecus phayrei"
+],
+"fam": 1
+},
+{
+"id": "popa_langur",
+"name": "Popa langur",
+"aliases": [
+"Trachypithecus popa"
+],
+"fam": 1
+},
+{
+"id": "white_headed_langur",
+"name": "White-headed langur",
+"aliases": [
+"Cat Ba langur",
+"golden-headed langur",
+"Trachypithecus poliocephalus"
+],
+"fam": 1
+},
+{
+"id": "delacour_s_langur",
+"name": "Delacour's langur",
+"aliases": [
+"Trachypithecus delacouri"
+],
+"fam": 1
+},
+{
+"id": "hatinh_langur",
+"name": "Hatinh langur",
+"aliases": [
+"Trachypithecus hatinhensis"
+],
+"fam": 1
+},
+{
+"id": "lutung",
+"name": "Lutung",
+"aliases": [
+"Trachypithecus",
+"lutungs"
+],
+"fam": 1
+},
+{
+"id": "surili",
+"name": "Surili",
+"aliases": [
+"Presbytis",
+"surilis"
+],
+"fam": 1
+},
+{
+"id": "pig_tailed_langur",
+"name": "Pig-tailed langur",
+"aliases": [
+"simakobu",
+"pig-tailed snub-nosed monkey",
+"Simias concolor"
+],
+"fam": 1
+},
+{
+"id": "douc",
+"name": "Douc",
+"aliases": [
+"douc langur",
+"doucs",
+"Pygathrix"
+],
+"fam": 1
+},
+{
+"id": "red_shanked_douc",
+"name": "Red-shanked douc",
+"aliases": [
+"red-shanked douc langur",
+"Pygathrix nemaeus"
+],
+"fam": 2
+},
+{
+"id": "black_shanked_douc",
+"name": "Black-shanked douc",
+"aliases": [
+"Pygathrix nigripes"
+],
+"fam": 1
+},
+{
+"id": "gray_shanked_douc",
+"name": "Gray-shanked douc",
+"aliases": [
+"grey-shanked douc",
+"Pygathrix cinerea"
+],
+"fam": 1
+},
+{
+"id": "proboscis_monkey",
+"name": "Proboscis monkey",
+"aliases": [
+"long-nosed monkey",
+"Nasalis larvatus",
+"bekantan",
+"monyet belanda",
+"proboscis"
+],
+"fam": 3
+},
+{
+"id": "snub_nosed_monkey",
+"name": "Snub-nosed monkey",
+"aliases": [
+"snub-nosed monkeys",
+"Rhinopithecus"
+],
+"fam": 1
+},
+{
+"id": "golden_snub_nosed_monkey",
+"name": "Golden snub-nosed monkey",
+"aliases": [
+"Sichuan snub-nosed monkey",
+"Rhinopithecus roxellana",
+"jinsihou"
+],
+"fam": 2
+},
+{
+"id": "black_snub_nosed_monkey",
+"name": "Black snub-nosed monkey",
+"aliases": [
+"Yunnan snub-nosed monkey",
+"Rhinopithecus bieti"
+],
+"fam": 1
+},
+{
+"id": "gray_snub_nosed_monkey",
+"name": "Gray snub-nosed monkey",
+"aliases": [
+"Guizhou snub-nosed monkey",
+"grey snub-nosed monkey",
+"Rhinopithecus brelichi"
+],
+"fam": 1
+},
+{
+"id": "tonkin_snub_nosed_monkey",
+"name": "Tonkin snub-nosed monkey",
+"aliases": [
+"Dollman's snub-nosed monkey",
+"Rhinopithecus avunculus"
+],
+"fam": 1
+},
+{
+"id": "myanmar_snub_nosed_monkey",
+"name": "Myanmar snub-nosed monkey",
+"aliases": [
+"Burmese snub-nosed monkey",
+"sneezing monkey",
+"Rhinopithecus strykeri"
+],
+"fam": 1
+},
+{
+"id": "capuchin_monkey",
+"name": "Capuchin monkey",
+"aliases": [
+"capuchin",
+"capuchins",
+"Cebus",
+"Sapajus",
+"mono capuchino",
+"macaco-prego",
+"organ grinder monkey"
+],
+"fam": 4
+},
+{
+"id": "white_faced_capuchin",
+"name": "White-faced capuchin",
+"aliases": [
+"white-headed capuchin",
+"Panamanian white-faced capuchin",
+"Colombian white-faced capuchin",
+"Cebus capucinus",
+"Cebus imitator"
+],
+"fam": 2
+},
+{
+"id": "tufted_capuchin",
+"name": "Tufted capuchin",
+"aliases": [
+"brown capuchin",
+"black-capped capuchin",
+"Sapajus apella"
+],
+"fam": 1
+},
+{
+"id": "weeper_capuchin",
+"name": "Weeper capuchin",
+"aliases": [
+"wedge-capped capuchin",
+"Cebus olivaceus"
+],
+"fam": 1
+},
+{
+"id": "golden_bellied_capuchin",
+"name": "Golden-bellied capuchin",
+"aliases": [
+"yellow-breasted capuchin",
+"Sapajus xanthosternos"
+],
+"fam": 1
+},
+{
+"id": "blonde_capuchin",
+"name": "Blonde capuchin",
+"aliases": [
+"Sapajus flavius"
+],
+"fam": 1
+},
+{
+"id": "ka_apor_capuchin",
+"name": "Ka'apor capuchin",
+"aliases": [
+"Cebus kaapori"
+],
+"fam": 1
+},
+{
+"id": "squirrel_monkey",
+"name": "Squirrel monkey",
+"aliases": [
+"squirrel monkeys",
+"Saimiri",
+"mono ardilla",
+"macaco-de-cheiro"
+],
+"fam": 3
+},
+{
+"id": "common_squirrel_monkey",
+"name": "Common squirrel monkey",
+"aliases": [
+"Saimiri sciureus"
+],
+"fam": 1
+},
+{
+"id": "black_capped_squirrel_monkey",
+"name": "Black-capped squirrel monkey",
+"aliases": [
+"Bolivian squirrel monkey",
+"Saimiri boliviensis"
+],
+"fam": 1
+},
+{
+"id": "central_american_squirrel_monkey",
+"name": "Central American squirrel monkey",
+"aliases": [
+"red-backed squirrel monkey",
+"Saimiri oerstedii"
+],
+"fam": 1
+},
+{
+"id": "howler_monkey",
+"name": "Howler monkey",
+"aliases": [
+"howler",
+"howlers",
+"Alouatta",
+"mono aullador",
+"bugio",
+"guariba",
+"saraguato"
+],
+"fam": 3
+},
+{
+"id": "mantled_howler",
+"name": "Mantled howler",
+"aliases": [
+"mantled howler monkey",
+"golden-mantled howling monkey",
+"Alouatta palliata"
+],
+"fam": 1
+},
+{
+"id": "black_howler",
+"name": "Black howler",
+"aliases": [
+"black-and-gold howler",
+"black howler monkey",
+"Alouatta caraya"
+],
+"fam": 1
+},
+{
+"id": "red_howler",
+"name": "Red howler",
+"aliases": [
+"Venezuelan red howler",
+"red howler monkey",
+"Alouatta seniculus"
+],
+"fam": 1
+},
+{
+"id": "guatemalan_black_howler",
+"name": "Guatemalan black howler",
+"aliases": [
+"Yucatán black howler",
+"Alouatta pigra"
+],
+"fam": 1
+},
+{
+"id": "brown_howler",
+"name": "Brown howler",
+"aliases": [
+"brown howler monkey",
+"Alouatta guariba"
+],
+"fam": 1
+},
+{
+"id": "spider_monkey",
+"name": "Spider monkey",
+"aliases": [
+"spider monkeys",
+"Ateles",
+"mono araña",
+"macaco-aranha",
+"coatá"
+],
+"fam": 4
+},
+{
+"id": "geoffroy_s_spider_monkey",
+"name": "Geoffroy's spider monkey",
+"aliases": [
+"black-handed spider monkey",
+"Ateles geoffroyi"
+],
+"fam": 1
+},
+{
+"id": "black_headed_spider_monkey",
+"name": "Black-headed spider monkey",
+"aliases": [
+"Ateles fusciceps"
+],
+"fam": 1
+},
+{
+"id": "brown_spider_monkey",
+"name": "Brown spider monkey",
+"aliases": [
+"variegated spider monkey",
+"Ateles hybridus"
+],
+"fam": 1
+},
+{
+"id": "red_faced_spider_monkey",
+"name": "Red-faced spider monkey",
+"aliases": [
+"black spider monkey",
+"Ateles paniscus",
+"Ateles chamek"
+],
+"fam": 1
+},
+{
+"id": "white_bellied_spider_monkey",
+"name": "White-bellied spider monkey",
+"aliases": [
+"long-haired spider monkey",
+"Ateles belzebuth"
+],
+"fam": 1
+},
+{
+"id": "woolly_monkey",
+"name": "Woolly monkey",
+"aliases": [
+"woolly monkeys",
+"Lagothrix",
+"barrigudo",
+"wooly monkey"
+],
+"fam": 2
+},
+{
+"id": "brown_woolly_monkey",
+"name": "Brown woolly monkey",
+"aliases": [
+"common woolly monkey",
+"Humboldt's woolly monkey",
+"Lagothrix lagothricha"
+],
+"fam": 1
+},
+{
+"id": "yellow_tailed_woolly_monkey",
+"name": "Yellow-tailed woolly monkey",
+"aliases": [
+"Peruvian yellow-tailed woolly monkey",
+"Lagothrix flavicauda",
+"Oreonax flavicauda"
+],
+"fam": 1
+},
+{
+"id": "muriqui",
+"name": "Muriqui",
+"aliases": [
+"woolly spider monkey",
+"muriquis",
+"Brachyteles"
+],
+"fam": 1
+},
+{
+"id": "northern_muriqui",
+"name": "Northern muriqui",
+"aliases": [
+"Brachyteles hypoxanthus"
+],
+"fam": 1
+},
+{
+"id": "southern_muriqui",
+"name": "Southern muriqui",
+"aliases": [
+"Brachyteles arachnoides"
+],
+"fam": 1
+},
+{
+"id": "saki",
+"name": "Saki",
+"aliases": [
+"saki monkey",
+"sakis",
+"Pithecia"
+],
+"fam": 2
+},
+{
+"id": "white_faced_saki",
+"name": "White-faced saki",
+"aliases": [
+"Guianan saki",
+"golden-faced saki",
+"Pithecia pithecia"
+],
+"fam": 1
+},
+{
+"id": "bearded_saki",
+"name": "Bearded saki",
+"aliases": [
+"cuxiú",
+"Chiropotes"
+],
+"fam": 1
+},
+{
+"id": "uakari",
+"name": "Uakari",
+"aliases": [
+"uakaris",
+"Cacajao",
+"ouakari"
+],
+"fam": 2
+},
+{
+"id": "bald_uakari",
+"name": "Bald uakari",
+"aliases": [
+"red uakari",
+"white uakari",
+"Cacajao calvus",
+"red-faced uakari"
+],
+"fam": 1
+},
+{
+"id": "black_headed_uakari",
+"name": "Black-headed uakari",
+"aliases": [
+"Cacajao melanocephalus"
+],
+"fam": 1
+},
+{
+"id": "titi_monkey",
+"name": "Titi monkey",
+"aliases": [
+"titi",
+"titis",
+"Callicebus",
+"Plecturocebus",
+"Cheracebus"
+],
+"fam": 2
+},
+{
+"id": "madidi_titi",
+"name": "Madidi titi",
+"aliases": [
+"GoldenPalace.com monkey",
+"Plecturocebus aureipalatii",
+"golden palace monkey"
+],
+"fam": 1
+},
+{
+"id": "night_monkey",
+"name": "Night monkey",
+"aliases": [
+"owl monkey",
+"douroucouli",
+"Aotus",
+"night monkeys",
+"owl monkeys",
+"mono nocturno"
+],
+"fam": 2
+},
+{
+"id": "marmoset",
+"name": "Marmoset",
+"aliases": [
+"marmosets",
+"Callithrix",
+"sagui",
+"ouistiti"
+],
+"fam": 3
+},
+{
+"id": "common_marmoset",
+"name": "Common marmoset",
+"aliases": [
+"white-tufted marmoset",
+"Callithrix jacchus"
+],
+"fam": 1
+},
+{
+"id": "black_tufted_marmoset",
+"name": "Black-tufted marmoset",
+"aliases": [
+"Callithrix penicillata"
+],
+"fam": 1
+},
+{
+"id": "pygmy_marmoset",
+"name": "Pygmy marmoset",
+"aliases": [
+"finger monkey",
+"Cebuella pygmaea",
+"pocket monkey",
+"leoncito"
+],
+"fam": 2
+},
+{
+"id": "silvery_marmoset",
+"name": "Silvery marmoset",
+"aliases": [
+"Mico argentatus"
+],
+"fam": 1
+},
+{
+"id": "goeldi_s_marmoset",
+"name": "Goeldi's marmoset",
+"aliases": [
+"Goeldi's monkey",
+"Callimico goeldii",
+"callimico"
+],
+"fam": 1
+},
+{
+"id": "tamarin",
+"name": "Tamarin",
+"aliases": [
+"tamarins",
+"Saguinus",
+"tamarino"
+],
+"fam": 3
+},
+{
+"id": "golden_lion_tamarin",
+"name": "Golden lion tamarin",
+"aliases": [
+"golden marmoset",
+"Leontopithecus rosalia",
+"mico-leão-dourado"
+],
+"fam": 3
+},
+{
+"id": "lion_tamarin",
+"name": "Lion tamarin",
+"aliases": [
+"lion tamarins",
+"Leontopithecus"
+],
+"fam": 1
+},
+{
+"id": "black_lion_tamarin",
+"name": "Black lion tamarin",
+"aliases": [
+"golden-rumped lion tamarin",
+"Leontopithecus chrysopygus"
+],
+"fam": 1
+},
+{
+"id": "golden_headed_lion_tamarin",
+"name": "Golden-headed lion tamarin",
+"aliases": [
+"Leontopithecus chrysomelas"
+],
+"fam": 1
+},
+{
+"id": "black_faced_lion_tamarin",
+"name": "Black-faced lion tamarin",
+"aliases": [
+"superagui lion tamarin",
+"Leontopithecus caissara"
+],
+"fam": 1
+},
+{
+"id": "cotton_top_tamarin",
+"name": "Cotton-top tamarin",
+"aliases": [
+"cotton-headed tamarin",
+"Saguinus oedipus",
+"tití cabeciblanco"
+],
+"fam": 2
+},
+{
+"id": "emperor_tamarin",
+"name": "Emperor tamarin",
+"aliases": [
+"Saguinus imperator",
+"moustached emperor"
+],
+"fam": 2
+},
+{
+"id": "pied_tamarin",
+"name": "Pied tamarin",
+"aliases": [
+"Brazilian bare-faced tamarin",
+"Saguinus bicolor"
+],
+"fam": 1
+},
+{
+"id": "saddleback_tamarin",
+"name": "Saddleback tamarin",
+"aliases": [
+"brown-mantled tamarin",
+"Leontocebus fuscicollis"
+],
+"fam": 1
+},
+{
+"id": "red_handed_tamarin",
+"name": "Red-handed tamarin",
+"aliases": [
+"golden-handed tamarin",
+"Midas tamarin",
+"Saguinus midas"
+],
+"fam": 1
+},
+{
+"id": "mustached_tamarin",
+"name": "Mustached tamarin",
+"aliases": [
+"moustached tamarin",
+"Saguinus mystax"
+],
+"fam": 1
+},
+{
+"id": "geoffroy_s_tamarin",
+"name": "Geoffroy's tamarin",
+"aliases": [
+"rufous-naped tamarin",
+"red-crested bare-faced tamarin",
+"Saguinus geoffroyi"
+],
+"fam": 1
+},
+{
+"id": "lemur",
+"name": "Lemur",
+"aliases": [
+"lemurs",
+"lemure",
+"Lemuriformes",
+"lemuroid"
+],
+"fam": 5
+},
+{
+"id": "ring_tailed_lemur",
+"name": "Ring-tailed lemur",
+"aliases": [
+"ringtail lemur",
+"Lemur catta",
+"katta"
+],
+"fam": 4
+},
+{
+"id": "aye_aye",
+"name": "Aye-aye",
+"aliases": [
+"Daubentonia madagascariensis",
+"aye-ayes"
+],
+"fam": 3
+},
+{
+"id": "sifaka",
+"name": "Sifaka",
+"aliases": [
+"sifakas",
+"Propithecus",
+"simpona"
+],
+"fam": 3
+},
+{
+"id": "verreaux_s_sifaka",
+"name": "Verreaux's sifaka",
+"aliases": [
+"white sifaka",
+"dancing lemur",
+"Propithecus verreauxi"
+],
+"fam": 1
+},
+{
+"id": "coquerel_s_sifaka",
+"name": "Coquerel's sifaka",
+"aliases": [
+"Propithecus coquereli"
+],
+"fam": 1
+},
+{
+"id": "golden_crowned_sifaka",
+"name": "Golden-crowned sifaka",
+"aliases": [
+"Tattersall's sifaka",
+"Propithecus tattersalli"
+],
+"fam": 1
+},
+{
+"id": "diademed_sifaka",
+"name": "Diademed sifaka",
+"aliases": [
+"Propithecus diadema"
+],
+"fam": 1
+},
+{
+"id": "silky_sifaka",
+"name": "Silky sifaka",
+"aliases": [
+"Propithecus candidus"
+],
+"fam": 1
+},
+{
+"id": "perrier_s_sifaka",
+"name": "Perrier's sifaka",
+"aliases": [
+"Propithecus perrieri"
+],
+"fam": 1
+},
+{
+"id": "decken_s_sifaka",
+"name": "Decken's sifaka",
+"aliases": [
+"Von der Decken's sifaka",
+"Propithecus deckenii"
+],
+"fam": 1
+},
+{
+"id": "crowned_sifaka",
+"name": "Crowned sifaka",
+"aliases": [
+"Propithecus coronatus"
+],
+"fam": 1
+},
+{
+"id": "milne_edwards_s_sifaka",
+"name": "Milne-Edwards's sifaka",
+"aliases": [
+"Milne-Edwards' sifaka",
+"Propithecus edwardsi"
+],
+"fam": 1
+},
+{
+"id": "indri",
+"name": "Indri",
+"aliases": [
+"babakoto",
+"Indri indri",
+"indris"
+],
+"fam": 2
+},
+{
+"id": "woolly_lemur",
+"name": "Woolly lemur",
+"aliases": [
+"avahi",
+"woolly lemurs"
+],
+"fam": 1
+},
+{
+"id": "mouse_lemur",
+"name": "Mouse lemur",
+"aliases": [
+"mouse lemurs",
+"Microcebus"
+],
+"fam": 2
+},
+{
+"id": "madame_berthe_s_mouse_lemur",
+"name": "Madame Berthe's mouse lemur",
+"aliases": [
+"Berthe's mouse lemur",
+"Microcebus berthae"
+],
+"fam": 1
+},
+{
+"id": "gray_mouse_lemur",
+"name": "Gray mouse lemur",
+"aliases": [
+"grey mouse lemur",
+"lesser mouse lemur",
+"Microcebus murinus"
+],
+"fam": 1
+},
+{
+"id": "brown_mouse_lemur",
+"name": "Brown mouse lemur",
+"aliases": [
+"red mouse lemur",
+"rufous mouse lemur",
+"Microcebus rufus"
+],
+"fam": 1
+},
+{
+"id": "goodman_s_mouse_lemur",
+"name": "Goodman's mouse lemur",
+"aliases": [
+"Microcebus lehilahytsara"
+],
+"fam": 1
+},
+{
+"id": "giant_mouse_lemur",
+"name": "Giant mouse lemur",
+"aliases": [
+"Mirza",
+"Coquerel's giant mouse lemur",
+"Mirza coquereli"
+],
+"fam": 1
+},
+{
+"id": "dwarf_lemur",
+"name": "Dwarf lemur",
+"aliases": [
+"dwarf lemurs",
+"Cheirogaleus"
+],
+"fam": 1
+},
+{
+"id": "fat_tailed_dwarf_lemur",
+"name": "Fat-tailed dwarf lemur",
+"aliases": [
+"Cheirogaleus medius"
+],
+"fam": 1
+},
+{
+"id": "hairy_eared_dwarf_lemur",
+"name": "Hairy-eared dwarf lemur",
+"aliases": [
+"Allocebus trichotis"
+],
+"fam": 1
+},
+{
+"id": "fork_marked_lemur",
+"name": "Fork-marked lemur",
+"aliases": [
+"Phaner",
+"fork-crowned lemur"
+],
+"fam": 1
+},
+{
+"id": "sportive_lemur",
+"name": "Sportive lemur",
+"aliases": [
+"weasel lemur",
+"Lepilemur",
+"sportive lemurs"
+],
+"fam": 1
+},
+{
+"id": "bamboo_lemur",
+"name": "Bamboo lemur",
+"aliases": [
+"gentle lemur",
+"Hapalemur",
+"bamboo lemurs"
+],
+"fam": 1
+},
+{
+"id": "golden_bamboo_lemur",
+"name": "Golden bamboo lemur",
+"aliases": [
+"Hapalemur aureus"
+],
+"fam": 1
+},
+{
+"id": "greater_bamboo_lemur",
+"name": "Greater bamboo lemur",
+"aliases": [
+"broad-nosed gentle lemur",
+"Prolemur simus"
+],
+"fam": 1
+},
+{
+"id": "gray_bamboo_lemur",
+"name": "Gray bamboo lemur",
+"aliases": [
+"eastern lesser bamboo lemur",
+"grey gentle lemur",
+"Hapalemur griseus"
+],
+"fam": 1
+},
+{
+"id": "lac_alaotra_bamboo_lemur",
+"name": "Lac Alaotra bamboo lemur",
+"aliases": [
+"Alaotran gentle lemur",
+"bandro",
+"Hapalemur alaotrensis"
+],
+"fam": 1
+},
+{
+"id": "ruffed_lemur",
+"name": "Ruffed lemur",
+"aliases": [
+"ruffed lemurs",
+"Varecia"
+],
+"fam": 2
+},
+{
+"id": "black_and_white_ruffed_lemur",
+"name": "Black-and-white ruffed lemur",
+"aliases": [
+"Varecia variegata"
+],
+"fam": 2
+},
+{
+"id": "red_ruffed_lemur",
+"name": "Red ruffed lemur",
+"aliases": [
+"Varecia rubra"
+],
+"fam": 2
+},
+{
+"id": "brown_lemur",
+"name": "Brown lemur",
+"aliases": [
+"common brown lemur",
+"Eulemur fulvus",
+"true lemur",
+"Eulemur"
+],
+"fam": 1
+},
+{
+"id": "red_fronted_lemur",
+"name": "Red-fronted lemur",
+"aliases": [
+"red-fronted brown lemur",
+"Eulemur rufifrons",
+"rufous brown lemur"
+],
+"fam": 1
+},
+{
+"id": "black_lemur",
+"name": "Black lemur",
+"aliases": [
+"Eulemur macaco"
+],
+"fam": 1
+},
+{
+"id": "blue_eyed_black_lemur",
+"name": "Blue-eyed black lemur",
+"aliases": [
+"Sclater's lemur",
+"Eulemur flavifrons"
+],
+"fam": 1
+},
+{
+"id": "mongoose_lemur",
+"name": "Mongoose lemur",
+"aliases": [
+"Eulemur mongoz"
+],
+"fam": 1
+},
+{
+"id": "crowned_lemur",
+"name": "Crowned lemur",
+"aliases": [
+"Eulemur coronatus"
+],
+"fam": 1
+},
+{
+"id": "red_bellied_lemur",
+"name": "Red-bellied lemur",
+"aliases": [
+"Eulemur rubriventer"
+],
+"fam": 1
+},
+{
+"id": "collared_brown_lemur",
+"name": "Collared brown lemur",
+"aliases": [
+"red-collared brown lemur",
+"Eulemur collaris"
+],
+"fam": 1
+},
+{
+"id": "white_headed_lemur",
+"name": "White-headed lemur",
+"aliases": [
+"white-headed brown lemur",
+"Eulemur albifrons"
+],
+"fam": 1
+},
+{
+"id": "sanford_s_brown_lemur",
+"name": "Sanford's brown lemur",
+"aliases": [
+"Sanford's lemur",
+"Eulemur sanfordi"
+],
+"fam": 1
+},
+{
+"id": "loris",
+"name": "Loris",
+"aliases": [
+"lorises",
+"Lorisidae",
+"lori"
+],
+"fam": 3
+},
+{
+"id": "slow_loris",
+"name": "Slow loris",
+"aliases": [
+"slow lorises",
+"Nycticebus",
+"kukang"
+],
+"fam": 3
+},
+{
+"id": "sunda_slow_loris",
+"name": "Sunda slow loris",
+"aliases": [
+"greater slow loris",
+"Nycticebus coucang"
+],
+"fam": 1
+},
+{
+"id": "bengal_slow_loris",
+"name": "Bengal slow loris",
+"aliases": [
+"Nycticebus bengalensis"
+],
+"fam": 1
+},
+{
+"id": "pygmy_slow_loris",
+"name": "Pygmy slow loris",
+"aliases": [
+"lesser slow loris",
+"Xanthonycticebus pygmaeus",
+"Nycticebus pygmaeus"
+],
+"fam": 1
+},
+{
+"id": "javan_slow_loris",
+"name": "Javan slow loris",
+"aliases": [
+"Nycticebus javanicus"
+],
+"fam": 1
+},
+{
+"id": "philippine_slow_loris",
+"name": "Philippine slow loris",
+"aliases": [
+"Nycticebus menagensis",
+"Bornean slow loris"
+],
+"fam": 1
+},
+{
+"id": "slender_loris",
+"name": "Slender loris",
+"aliases": [
+"slender lorises"
+],
+"fam": 2
+},
+{
+"id": "red_slender_loris",
+"name": "Red slender loris",
+"aliases": [
+"Loris tardigradus"
+],
+"fam": 1
+},
+{
+"id": "gray_slender_loris",
+"name": "Gray slender loris",
+"aliases": [
+"grey slender loris",
+"Loris lydekkerianus"
+],
+"fam": 1
+},
+{
+"id": "potto",
+"name": "Potto",
+"aliases": [
+"pottos",
+"Perodicticus potto",
+"softly-softly",
+"bush bear"
+],
+"fam": 1
+},
+{
+"id": "angwantibo",
+"name": "Angwantibo",
+"aliases": [
+"golden potto",
+"Arctocebus"
+],
+"fam": 1
+},
+{
+"id": "false_potto",
+"name": "False potto",
+"aliases": [
+"Pseudopotto martini"
+],
+"fam": 1
+},
+{
+"id": "galago",
+"name": "Galago",
+"aliases": [
+"bushbaby",
+"galagos",
+"bushbabies",
+"nagapie",
+"night ape",
+"Galagidae"
+],
+"fam": 2
+},
+{
+"id": "senegal_bushbaby",
+"name": "Senegal bushbaby",
+"aliases": [
+"lesser galago",
+"Senegal galago",
+"northern lesser galago",
+"Galago senegalensis"
+],
+"fam": 1
+},
+{
+"id": "greater_galago",
+"name": "Greater galago",
+"aliases": [
+"thick-tailed greater galago",
+"thick-tailed bushbaby",
+"Otolemur crassicaudatus",
+"brown greater galago"
+],
+"fam": 1
+},
+{
+"id": "demidoff_s_dwarf_galago",
+"name": "Demidoff's dwarf galago",
+"aliases": [
+"Prince Demidoff's bushbaby",
+"dwarf galago",
+"Galagoides demidovii"
+],
+"fam": 1
+},
+{
+"id": "needle_clawed_bushbaby",
+"name": "Needle-clawed bushbaby",
+"aliases": [
+"needle-clawed galago",
+"Euoticus"
+],
+"fam": 1
+},
+{
+"id": "tarsier",
+"name": "Tarsier",
+"aliases": [
+"tarsiers",
+"Tarsiidae",
+"tarsero",
+"tarsius"
+],
+"fam": 3
+},
+{
+"id": "philippine_tarsier",
+"name": "Philippine tarsier",
+"aliases": [
+"Carlito syrichta",
+"mawumag",
+"maumag"
+],
+"fam": 2
+},
+{
+"id": "spectral_tarsier",
+"name": "Spectral tarsier",
+"aliases": [
+"Tarsius tarsier",
+"Tarsius spectrum"
+],
+"fam": 1
+},
+{
+"id": "horsfield_s_tarsier",
+"name": "Horsfield's tarsier",
+"aliases": [
+"western tarsier",
+"Bornean tarsier",
+"Cephalopachus bancanus"
+],
+"fam": 1
+},
+{
+"id": "siau_island_tarsier",
+"name": "Siau Island tarsier",
+"aliases": [
+"Tarsius tumpara"
+],
+"fam": 1
+},
+{
+"id": "dian_s_tarsier",
+"name": "Dian's tarsier",
+"aliases": [
+"Tarsius dentatus"
+],
+"fam": 1
+}
+],
+"rejects": [
+{
+"name": "Flying lemur",
+"note": "colugo, a gliding mammal in its own order, not a primate"
+},
+{
+"name": "Colugo",
+"note": "order Dermoptera, a close relative but not a primate"
+},
+{
+"name": "Tree shrew",
+"note": "order Scandentia, a close relative but not a primate"
+},
+{
+"name": "Kinkajou",
+"note": "a raccoon relative often mistaken for a monkey"
+},
+{
+"name": "Sloth",
+"note": "a xenarthran, not a primate"
+},
+{
+"name": "Koala",
+"note": "a marsupial"
+},
+{
+"name": "Sugar glider",
+"note": "a marsupial"
+},
+{
+"name": "Possum",
+"note": "a marsupial"
+},
+{
+"name": "Opossum",
+"note": "a marsupial"
+},
+{
+"name": "Raccoon",
+"note": "a carnivoran"
+},
+{
+"name": "Red panda",
+"note": "a carnivoran"
+},
+{
+"name": "Panda",
+"note": "a bear"
+},
+{
+"name": "Meerkat",
+"note": "a mongoose relative"
+},
+{
+"name": "Mongoose",
+"note": "a carnivoran; mongoose lemur counts"
+},
+{
+"name": "Fossa",
+"note": "a Madagascar carnivoran that hunts lemurs"
+},
+{
+"name": "Binturong",
+"note": "bearcat, a viverrid"
+},
+{
+"name": "Coati",
+"note": "a raccoon relative"
+},
+{
+"name": "Squirrel",
+"note": "a rodent; squirrel monkey counts"
+},
+{
+"name": "Marmot",
+"note": "a rodent, near marmoset"
+},
+{
+"name": "Lemming",
+"note": "a rodent, near lemur"
+},
+{
+"name": "Macaw",
+"note": "a parrot, near macaque"
+},
+{
+"name": "Lorikeet",
+"note": "a parrot, near loris"
+},
+{
+"name": "Galah",
+"note": "a cockatoo, near galago"
+},
+{
+"name": "Elephant shrew",
+"note": "sengi, an afrotherian"
+},
+{
+"name": "Tenrec",
+"note": "an afrotherian"
+},
+{
+"name": "Aardvark",
+"note": "an afrotherian"
+},
+{
+"name": "Bat",
+"note": "order Chiroptera"
+},
+{
+"name": "Flying fox",
+"note": "a fruit bat"
+},
+{
+"name": "Hedgehog",
+"note": "a eulipotyphlan"
+},
+{
+"name": "Okapi",
+"note": "a giraffe relative"
+},
+{
+"name": "Capybara",
+"note": "a rodent"
+},
+{
+"name": "Tapir",
+"note": "an odd-toed ungulate"
+},
+{
+"name": "Dolphin",
+"note": "a cetacean"
+},
+{
+"name": "Elephant",
+"note": "a proboscidean"
+},
+{
+"name": "Pig",
+"note": "an ungulate"
+},
+{
+"name": "Dog",
+"note": "a carnivoran"
+},
+{
+"name": "Bear",
+"note": "a carnivoran"
+},
+{
+"name": "Octopus",
+"note": "a mollusc"
+},
+{
+"name": "Parrot",
+"note": "a bird"
+},
+{
+"name": "Sea monkey",
+"note": "brine shrimp, a crustacean"
+},
+{
+"name": "Monkfish",
+"note": "a fish"
+},
+{
+"name": "Monkey puzzle",
+"note": "a tree"
+},
+{
+"name": "Spider",
+"note": "an arachnid; spider monkey counts"
+},
+{
+"name": "Squirrel glider",
+"note": "a marsupial"
+},
+{
+"name": "Bigfoot",
+"note": "cryptid, not a real animal"
+},
+{
+"name": "Sasquatch",
+"note": "cryptid"
+},
+{
+"name": "Yeti",
+"note": "cryptid"
+},
+{
+"name": "Abominable Snowman",
+"note": "cryptid"
+},
+{
+"name": "Yowie",
+"note": "cryptid"
+},
+{
+"name": "Orang Pendek",
+"note": "cryptid"
+},
+{
+"name": "Skunk ape",
+"note": "cryptid"
+},
+{
+"name": "Chupacabra",
+"note": "cryptid"
+},
+{
+"name": "King Kong",
+"note": "fictional giant ape"
+},
+{
+"name": "Donkey Kong",
+"note": "video game character"
+},
+{
+"name": "Diddy Kong",
+"note": "video game character"
+},
+{
+"name": "Curious George",
+"note": "fictional monkey"
+},
+{
+"name": "Rafiki",
+"note": "fictional mandrill from The Lion King"
+},
+{
+"name": "Abu",
+"note": "fictional monkey from Aladdin"
+},
+{
+"name": "Caesar",
+"note": "fictional chimpanzee from Planet of the Apes"
+},
+{
+"name": "Cornelius",
+"note": "fictional chimpanzee"
+},
+{
+"name": "Grape Ape",
+"note": "cartoon character"
+},
+{
+"name": "Magilla Gorilla",
+"note": "cartoon character"
+},
+{
+"name": "Mighty Joe Young",
+"note": "fictional gorilla"
+},
+{
+"name": "Sun Wukong",
+"note": "mythical Monkey King"
+},
+{
+"name": "Monkey King",
+"note": "mythical figure"
+},
+{
+"name": "Hanuman",
+"note": "Hindu deity; Hanuman langur counts"
+},
+{
+"name": "Harambe",
+"note": "an individual gorilla, not a kind of primate"
+},
+{
+"name": "Koko",
+"note": "an individual gorilla"
+},
+{
+"name": "Ham",
+"note": "an individual chimpanzee in space"
+},
+{
+"name": "Cheeta",
+"note": "an individual chimpanzee actor"
+},
+{
+"name": "Bubbles",
+"note": "Michael Jackson's chimpanzee"
+},
+{
+"name": "Nim Chimpsky",
+"note": "an individual chimpanzee"
+},
+{
+"name": "Washoe",
+"note": "an individual chimpanzee"
+},
+{
+"name": "Kanzi",
+"note": "an individual bonobo"
+},
+{
+"name": "Lucy",
+"note": "an individual fossil; Australopithecus afarensis counts"
+},
+{
+"name": "Missing link",
+"note": "a figure of speech, not a species"
+},
+{
+"name": "Caveman",
+"note": "a stereotype; Neanderthal counts"
+},
+{
+"name": "Primate",
+"note": "the category itself"
+},
+{
+"name": "Ape-man",
+"note": "a vague term"
+},
+{
+"name": "Pikachu",
+"note": "fictional"
+},
+{
+"name": "Gremlin",
+"note": "fictional"
+},
+{
+"name": "Mogwai",
+"note": "fictional"
+},
+{
+"name": "Wookiee",
+"note": "fictional"
+},
+{
+"name": "Chewbacca",
+"note": "fictional"
+},
+{
+"name": "Lemon",
+"note": "near lemur, a fruit"
+},
+{
+"name": "Tarsal",
+"note": "a foot bone, near tarsier"
+},
+{
+"name": "Saké",
+"note": "a drink, near saki"
+},
+{
+"name": "Duck",
+"note": "a bird, near douc"
+}
+],
+"unsure": [
+"Plesiadapiform",
+"Plesiadapis",
+"Purgatorius"
+],
+"sources": [
+"https://en.wikipedia.org/wiki/List_of_primates",
+"https://en.wikipedia.org/wiki/List_of_haplorhines",
+"https://en.wikipedia.org/wiki/List_of_strepsirrhines",
+"https://en.wikipedia.org/wiki/List_of_fossil_primates",
+"https://en.wikipedia.org/wiki/Subfossil_lemur",
+"https://en.wikipedia.org/wiki/Human_evolution"
+]
+}

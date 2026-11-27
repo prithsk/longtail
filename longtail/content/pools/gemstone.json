@@ -1,0 +1,2502 @@
+{
+ "promptId": "gemstone",
+ "entries": [
+  {
+   "id": "diamond",
+   "name": "Diamond",
+   "aliases": [
+    "diamante",
+    "diamant",
+    "diamonds",
+    "heera",
+    "hira",
+    "daiyamondo",
+    "zuanshi",
+    "almas",
+    "diamon",
+    "daimond"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "ruby",
+   "name": "Ruby",
+   "aliases": [
+    "rubí",
+    "rubis",
+    "rubin",
+    "rubino",
+    "manik",
+    "manikya",
+    "maanik",
+    "rubie"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "emerald",
+   "name": "Emerald",
+   "aliases": [
+    "esmeralda",
+    "émeraude",
+    "smaragd",
+    "smeraldo",
+    "panna",
+    "zumurrud",
+    "emarald",
+    "emerauld",
+    "emrald"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "sapphire",
+   "name": "Sapphire",
+   "aliases": [
+    "zafiro",
+    "saphir",
+    "zaffiro",
+    "safira",
+    "neelam",
+    "blue sapphire",
+    "saphire",
+    "sapphyre",
+    "saffire",
+    "safire"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "pearl",
+   "name": "Pearl",
+   "aliases": [
+    "perla",
+    "perle",
+    "pérola",
+    "moti",
+    "mukta",
+    "shinju",
+    "pearls",
+    "cultured pearl",
+    "natural pearl"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "amethyst",
+   "name": "Amethyst",
+   "aliases": [
+    "amatista",
+    "améthyste",
+    "ametista",
+    "amethist",
+    "amythest",
+    "amethyst quartz",
+    "ametist"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "opal",
+   "name": "Opal",
+   "aliases": [
+    "ópalo",
+    "opale",
+    "opala",
+    "opall",
+    "precious opal"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "topaz",
+   "name": "Topaz",
+   "aliases": [
+    "topacio",
+    "topaze",
+    "topas",
+    "topazio",
+    "pukhraj"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "jade",
+   "name": "Jade",
+   "aliases": [
+    "jadeite jade",
+    "jade stone",
+    "giada"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "garnet",
+   "name": "Garnet",
+   "aliases": [
+    "granate",
+    "grenat",
+    "granat",
+    "granato",
+    "garnett",
+    "garnit"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "amber",
+   "name": "Amber",
+   "aliases": [
+    "ámbar",
+    "ambre",
+    "bernstein",
+    "ambra",
+    "kahraman",
+    "succinite"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "aquamarine",
+   "name": "Aquamarine",
+   "aliases": [
+    "aguamarina",
+    "aigue-marine",
+    "aquamarin",
+    "acquamarina",
+    "água-marinha",
+    "aquamarine beryl"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "turquoise",
+   "name": "Turquoise",
+   "aliases": [
+    "turquesa",
+    "türkis",
+    "turchese",
+    "firoza",
+    "feroza",
+    "firuze",
+    "turquois",
+    "turqoise"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "onyx",
+   "name": "Onyx",
+   "aliases": [
+    "ónix",
+    "onice",
+    "black onyx",
+    "onyx stone"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "peridot",
+   "name": "Peridot",
+   "aliases": [
+    "peridoto",
+    "peridote",
+    "olivine",
+    "chrysolite",
+    "gem olivine",
+    "peridott"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lapis_lazuli",
+   "name": "Lapis lazuli",
+   "aliases": [
+    "lapis",
+    "lapis lazulli",
+    "lapis lazuly",
+    "lazurite stone"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "quartz",
+   "name": "Quartz",
+   "aliases": [
+    "rock crystal",
+    "clear quartz",
+    "cuarzo",
+    "quarzo",
+    "quarz",
+    "crystal quartz"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "citrine",
+   "name": "Citrine",
+   "aliases": [
+    "citrino",
+    "citrin",
+    "citrine quartz",
+    "citrina",
+    "citrene"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tanzanite",
+   "name": "Tanzanite",
+   "aliases": [
+    "tanzanita",
+    "tansanit",
+    "tanzinite",
+    "tanzanite zoisite"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "moonstone",
+   "name": "Moonstone",
+   "aliases": [
+    "piedra de luna",
+    "pierre de lune",
+    "mondstein",
+    "pietra di luna",
+    "pedra da lua",
+    "chandrakant"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tourmaline",
+   "name": "Tourmaline",
+   "aliases": [
+    "turmalina",
+    "turmalin",
+    "tormalina",
+    "tourmalina",
+    "turmaline"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "alexandrite",
+   "name": "Alexandrite",
+   "aliases": [
+    "alejandrita",
+    "alexandrita",
+    "alexandrit",
+    "alessandrite",
+    "alexandrite chrysoberyl"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "rose_quartz",
+   "name": "Rose quartz",
+   "aliases": [
+    "cuarzo rosa",
+    "quartz rose",
+    "rosenquarz",
+    "quarzo rosa",
+    "pink quartz"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "malachite",
+   "name": "Malachite",
+   "aliases": [
+    "malaquita",
+    "malachit",
+    "malaquite"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "obsidian",
+   "name": "Obsidian",
+   "aliases": [
+    "obsidiana",
+    "obsidienne",
+    "obsidian glass",
+    "volcanic glass",
+    "snowflake obsidian",
+    "apache tears"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "jasper",
+   "name": "Jasper",
+   "aliases": [
+    "jaspe",
+    "jaspis",
+    "diaspro",
+    "jasper stone"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "agate",
+   "name": "Agate",
+   "aliases": [
+    "ágata",
+    "agathe",
+    "achat",
+    "agat"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tigers_eye",
+   "name": "Tiger's eye",
+   "aliases": [
+    "tiger eye",
+    "ojo de tigre",
+    "oeil de tigre",
+    "tigerauge",
+    "occhio di tigre"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "coral",
+   "name": "Coral",
+   "aliases": [
+    "red coral",
+    "precious coral",
+    "corail",
+    "koralle",
+    "corallo",
+    "moonga",
+    "munga",
+    "pravalam"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "spinel",
+   "name": "Spinel",
+   "aliases": [
+    "espinela",
+    "spinelle",
+    "spinell",
+    "spinello",
+    "red spinel",
+    "balas ruby"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "zircon",
+   "name": "Zircon",
+   "aliases": [
+    "circón",
+    "zircone",
+    "zirkon",
+    "jacinth",
+    "hyacinth",
+    "jargoon"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "morganite",
+   "name": "Morganite",
+   "aliases": [
+    "morganita",
+    "morganit",
+    "pink beryl",
+    "rose beryl"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "beryl",
+   "name": "Beryl",
+   "aliases": [
+    "berilo",
+    "beryll",
+    "berillo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "corundum",
+   "name": "Corundum",
+   "aliases": [
+    "corindón",
+    "korund",
+    "corindone"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chrysoberyl",
+   "name": "Chrysoberyl",
+   "aliases": [
+    "crisoberilo",
+    "chrysoberyll"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cats_eye",
+   "name": "Cat's eye",
+   "aliases": [
+    "cat's-eye chrysoberyl",
+    "cymophane",
+    "lehsunia",
+    "chrysoberyl cat's eye"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "carnelian",
+   "name": "Carnelian",
+   "aliases": [
+    "cornelian",
+    "cornalina",
+    "cornaline",
+    "karneol",
+    "corniola",
+    "carneol",
+    "carnelian agate"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chalcedony",
+   "name": "Chalcedony",
+   "aliases": [
+    "calcedonia",
+    "calcédoine",
+    "chalzedon",
+    "calcedonio",
+    "chalcedony quartz"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bloodstone",
+   "name": "Bloodstone",
+   "aliases": [
+    "heliotrope",
+    "piedra de sangre",
+    "blutjaspis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "smoky_quartz",
+   "name": "Smoky quartz",
+   "aliases": [
+    "cuarzo ahumado",
+    "quartz fumé",
+    "rauchquarz",
+    "smokey quartz",
+    "cairngorm",
+    "morion"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jet",
+   "name": "Jet",
+   "aliases": [
+    "azabache",
+    "jais",
+    "gagat",
+    "giaietto",
+    "jet stone",
+    "whitby jet"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "labradorite",
+   "name": "Labradorite",
+   "aliases": [
+    "labradorita",
+    "labradorit",
+    "spectrolite"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "aventurine",
+   "name": "Aventurine",
+   "aliases": [
+    "aventurina",
+    "aventurin",
+    "green aventurine",
+    "aventurine quartz"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fluorite",
+   "name": "Fluorite",
+   "aliases": [
+    "fluorita",
+    "fluorine stone",
+    "fluorit",
+    "fluorspar",
+    "blue john"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hematite",
+   "name": "Hematite",
+   "aliases": [
+    "haematite",
+    "hematita",
+    "hämatit",
+    "ematite"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pyrite",
+   "name": "Pyrite",
+   "aliases": [
+    "fool's gold",
+    "pirita",
+    "pyrit",
+    "iron pyrite"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sodalite",
+   "name": "Sodalite",
+   "aliases": [
+    "sodalita",
+    "sodalith"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "amazonite",
+   "name": "Amazonite",
+   "aliases": [
+    "amazonita",
+    "amazonit",
+    "amazonstone"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sunstone",
+   "name": "Sunstone",
+   "aliases": [
+    "piedra del sol",
+    "pierre de soleil",
+    "sonnenstein",
+    "oregon sunstone",
+    "heliolite"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kunzite",
+   "name": "Kunzite",
+   "aliases": [
+    "kunzita",
+    "kunzit",
+    "pink spodumene"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rhodochrosite",
+   "name": "Rhodochrosite",
+   "aliases": [
+    "rhodocrosite",
+    "rodocrosita",
+    "rhodochrosit",
+    "inca rose"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "iolite",
+   "name": "Iolite",
+   "aliases": [
+    "cordierite",
+    "iolita",
+    "dichroite",
+    "water sapphire",
+    "iolith"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tsavorite",
+   "name": "Tsavorite",
+   "aliases": [
+    "tsavolite",
+    "tsavorita",
+    "green grossular"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "demantoid",
+   "name": "Demantoid",
+   "aliases": [
+    "demantoid garnet",
+    "demantoide"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "imperial_topaz",
+   "name": "Imperial topaz",
+   "aliases": [
+    "precious topaz"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "black_opal",
+   "name": "Black opal",
+   "aliases": [
+    "lightning ridge opal",
+    "opal negro"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fire_opal",
+   "name": "Fire opal",
+   "aliases": [
+    "mexican fire opal",
+    "ópalo de fuego",
+    "feueropal",
+    "girasol opal"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "paraiba_tourmaline",
+   "name": "Paraiba tourmaline",
+   "aliases": [
+    "paraiba",
+    "cuprian tourmaline"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "watermelon_tourmaline",
+   "name": "Watermelon tourmaline",
+   "aliases": [
+    "watermelon stone",
+    "bicolor tourmaline"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rubellite",
+   "name": "Rubellite",
+   "aliases": [
+    "red tourmaline",
+    "pink tourmaline",
+    "rubelita",
+    "rubellit"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chrysoprase",
+   "name": "Chrysoprase",
+   "aliases": [
+    "chrysoprasus",
+    "crisoprasa",
+    "chrysoprase chalcedony",
+    "chrysopras"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sardonyx",
+   "name": "Sardonyx",
+   "aliases": [
+    "sardónice",
+    "sardonyx agate"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mother_of_pearl",
+   "name": "Mother of pearl",
+   "aliases": [
+    "nacre",
+    "nácar",
+    "madreperla",
+    "perlmutt",
+    "madrepérola"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rhodolite",
+   "name": "Rhodolite",
+   "aliases": [
+    "rhodolite garnet",
+    "rodolita"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "almandine",
+   "name": "Almandine",
+   "aliases": [
+    "almandite",
+    "almandine garnet",
+    "almandino",
+    "almandin"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pyrope",
+   "name": "Pyrope",
+   "aliases": [
+    "pyrope garnet",
+    "piropo",
+    "bohemian garnet",
+    "cape ruby"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hessonite",
+   "name": "Hessonite",
+   "aliases": [
+    "cinnamon stone",
+    "gomed",
+    "gomedh",
+    "hessonite garnet",
+    "essonite"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "spessartine",
+   "name": "Spessartine",
+   "aliases": [
+    "spessartite",
+    "mandarin garnet",
+    "spessartine garnet",
+    "spessartina"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "moldavite",
+   "name": "Moldavite",
+   "aliases": [
+    "vltavín",
+    "moldavita",
+    "moldavit"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ametrine",
+   "name": "Ametrine",
+   "aliases": [
+    "bolivianite",
+    "trystine",
+    "amethyst-citrine"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "larimar",
+   "name": "Larimar",
+   "aliases": [
+    "blue pectolite",
+    "stefilia's stone",
+    "atlantis stone"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ammolite",
+   "name": "Ammolite",
+   "aliases": [
+    "aapoak",
+    "calcentine",
+    "korite"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "petrified_wood",
+   "name": "Petrified wood",
+   "aliases": [
+    "fossil wood",
+    "fossilized wood",
+    "silicified wood",
+    "madera petrificada"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rutilated_quartz",
+   "name": "Rutilated quartz",
+   "aliases": [
+    "rutile quartz",
+    "venus hair stone",
+    "rutilated",
+    "cupid's darts"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "prehnite",
+   "name": "Prehnite",
+   "aliases": [
+    "prehnita",
+    "prehnit"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chrysocolla",
+   "name": "Chrysocolla",
+   "aliases": [
+    "crisocola",
+    "chrysokoll"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "azurite",
+   "name": "Azurite",
+   "aliases": [
+    "azurita",
+    "azurit",
+    "chessylite"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rhodonite",
+   "name": "Rhodonite",
+   "aliases": [
+    "rodonita",
+    "rhodonit"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "unakite",
+   "name": "Unakite",
+   "aliases": [
+    "unakite jasper",
+    "epidosite"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "howlite",
+   "name": "Howlite",
+   "aliases": [
+    "howlita",
+    "white howlite"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "charoite",
+   "name": "Charoite",
+   "aliases": [
+    "charoita",
+    "charoit"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sugilite",
+   "name": "Sugilite",
+   "aliases": [
+    "luvulite",
+    "royal lavulite",
+    "sugilita"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lepidolite",
+   "name": "Lepidolite",
+   "aliases": [
+    "lepidolita",
+    "lithia mica"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "seraphinite",
+   "name": "Seraphinite",
+   "aliases": [
+    "clinochlore",
+    "seraphinite stone",
+    "serafinita"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "moss_agate",
+   "name": "Moss agate",
+   "aliases": [
+    "mocha stone",
+    "tree agate",
+    "dendritic agate"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fire_agate",
+   "name": "Fire agate",
+   "aliases": [
+    "ágata de fuego",
+    "mexican fire agate"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "blue_lace_agate",
+   "name": "Blue lace agate",
+   "aliases": [
+    "lace agate",
+    "blue chalcedony agate"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jadeite",
+   "name": "Jadeite",
+   "aliases": [
+    "jadeíta",
+    "jadeit",
+    "imperial jade",
+    "burmese jade"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nephrite",
+   "name": "Nephrite",
+   "aliases": [
+    "nephrite jade",
+    "nefrita",
+    "greenstone",
+    "pounamu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "heliodor",
+   "name": "Heliodor",
+   "aliases": [
+    "golden beryl",
+    "yellow beryl",
+    "heliodoro"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "goshenite",
+   "name": "Goshenite",
+   "aliases": [
+    "colorless beryl",
+    "white beryl"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "red_beryl",
+   "name": "Red beryl",
+   "aliases": [
+    "bixbite",
+    "red emerald",
+    "scarlet emerald"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hiddenite",
+   "name": "Hiddenite",
+   "aliases": [
+    "hiddenita",
+    "green spodumene"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spodumene",
+   "name": "Spodumene",
+   "aliases": [
+    "spodumena",
+    "spodumen"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "andalusite",
+   "name": "Andalusite",
+   "aliases": [
+    "andalucita",
+    "andalusit",
+    "chiastolite"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kyanite",
+   "name": "Kyanite",
+   "aliases": [
+    "cyanite",
+    "disthene",
+    "cianita",
+    "kyanit"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "apatite",
+   "name": "Apatite",
+   "aliases": [
+    "apatita",
+    "apatit",
+    "asparagus stone"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "diopside",
+   "name": "Diopside",
+   "aliases": [
+    "chrome diopside",
+    "diopsida",
+    "diopsid"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sphene",
+   "name": "Sphene",
+   "aliases": [
+    "titanite",
+    "esfena",
+    "titanita",
+    "titanit"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "danburite",
+   "name": "Danburite",
+   "aliases": [
+    "danburita",
+    "danburit"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "benitoite",
+   "name": "Benitoite",
+   "aliases": [
+    "benitoita"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "painite",
+   "name": "Painite",
+   "aliases": [
+    "painita",
+    "painit"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "taaffeite",
+   "name": "Taaffeite",
+   "aliases": [
+    "taafeite",
+    "taaffeita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "grandidierite",
+   "name": "Grandidierite",
+   "aliases": [
+    "grandidierita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "musgravite",
+   "name": "Musgravite",
+   "aliases": [
+    "musgravita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "thulite",
+   "name": "Thulite",
+   "aliases": [
+    "rosaline",
+    "thulita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zoisite",
+   "name": "Zoisite",
+   "aliases": [
+    "zoisita",
+    "zoisit"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ruby_in_zoisite",
+   "name": "Ruby in zoisite",
+   "aliases": [
+    "anyolite",
+    "anyolite ruby",
+    "ruby zoisite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "epidote",
+   "name": "Epidote",
+   "aliases": [
+    "pistacite",
+    "epidota",
+    "epidot"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vesuvianite",
+   "name": "Vesuvianite",
+   "aliases": [
+    "idocrase",
+    "vesuvianita",
+    "californite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "variscite",
+   "name": "Variscite",
+   "aliases": [
+    "variscita",
+    "utahlite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "smithsonite",
+   "name": "Smithsonite",
+   "aliases": [
+    "bonamite",
+    "smithsonita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hemimorphite",
+   "name": "Hemimorphite",
+   "aliases": [
+    "calamine stone",
+    "hemimorfita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "serpentine",
+   "name": "Serpentine",
+   "aliases": [
+    "serpentina",
+    "bowenite",
+    "new jade",
+    "serpentin"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ivory",
+   "name": "Ivory",
+   "aliases": [
+    "marfil",
+    "ivoire",
+    "elfenbein",
+    "avorio",
+    "marfim"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tortoiseshell",
+   "name": "Tortoiseshell",
+   "aliases": [
+    "carey",
+    "écaille",
+    "schildpatt"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "copal",
+   "name": "Copal",
+   "aliases": [
+    "copal resin",
+    "young amber"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "shell",
+   "name": "Shell",
+   "aliases": [
+    "seashell gem",
+    "conch shell",
+    "cameo shell"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "conch_pearl",
+   "name": "Conch pearl",
+   "aliases": [
+    "pink pearl",
+    "queen conch pearl"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "abalone_shell",
+   "name": "Abalone shell",
+   "aliases": [
+    "abalone",
+    "paua",
+    "paua shell",
+    "ormer shell",
+    "awabi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sard",
+   "name": "Sard",
+   "aliases": [
+    "sarda",
+    "brown chalcedony"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "black_pearl",
+   "name": "Black pearl",
+   "aliases": [
+    "tahitian pearl",
+    "tahiti pearl",
+    "perla negra"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "akoya_pearl",
+   "name": "Akoya pearl",
+   "aliases": [
+    "akoya",
+    "japanese pearl"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "south_sea_pearl",
+   "name": "South Sea pearl",
+   "aliases": [
+    "golden pearl",
+    "south seas pearl"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "freshwater_pearl",
+   "name": "Freshwater pearl",
+   "aliases": [
+    "biwa pearl",
+    "freshwater cultured pearl"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "melo_pearl",
+   "name": "Melo pearl",
+   "aliases": [
+    "melo melo pearl"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "boulder_opal",
+   "name": "Boulder opal",
+   "aliases": [
+    "queensland boulder opal"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "blue_topaz",
+   "name": "Blue topaz",
+   "aliases": [
+    "london blue topaz",
+    "swiss blue topaz",
+    "sky blue topaz"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "star_sapphire",
+   "name": "Star sapphire",
+   "aliases": [
+    "asteriated sapphire",
+    "star corundum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "star_ruby",
+   "name": "Star ruby",
+   "aliases": [
+    "asteriated ruby"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "padparadscha",
+   "name": "Padparadscha",
+   "aliases": [
+    "padparadscha sapphire",
+    "padparadschah",
+    "padmaraga"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "prasiolite",
+   "name": "Prasiolite",
+   "aliases": [
+    "green amethyst",
+    "vermarine",
+    "amegreen",
+    "green quartz"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "herkimer_diamond",
+   "name": "Herkimer diamond",
+   "aliases": [
+    "herkimer quartz",
+    "middleville diamond"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rainbow_moonstone",
+   "name": "Rainbow moonstone",
+   "aliases": [
+    "white labradorite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "orthoclase",
+   "name": "Orthoclase",
+   "aliases": [
+    "orthoclase feldspar",
+    "yellow orthoclase"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "oligoclase",
+   "name": "Oligoclase",
+   "aliases": [
+    "oligoclase sunstone"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "andesine",
+   "name": "Andesine",
+   "aliases": [
+    "red andesine"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bytownite",
+   "name": "Bytownite",
+   "aliases": [
+    "bytownite feldspar"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "scapolite",
+   "name": "Scapolite",
+   "aliases": [
+    "wernerite",
+    "scapolita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "enstatite",
+   "name": "Enstatite",
+   "aliases": [
+    "enstatita",
+    "star enstatite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hypersthene",
+   "name": "Hypersthene",
+   "aliases": [
+    "hiperstena"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kornerupine",
+   "name": "Kornerupine",
+   "aliases": [
+    "prismatine"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sinhalite",
+   "name": "Sinhalite",
+   "aliases": [
+    "sinhalita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "axinite",
+   "name": "Axinite",
+   "aliases": [
+    "axinita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "euclase",
+   "name": "Euclase",
+   "aliases": [
+    "euclasa",
+    "euklas"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "phenakite",
+   "name": "Phenakite",
+   "aliases": [
+    "phenacite",
+    "fenaquita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "brazilianite",
+   "name": "Brazilianite",
+   "aliases": [
+    "brasilianita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "amblygonite",
+   "name": "Amblygonite",
+   "aliases": [
+    "ambligonita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pollucite",
+   "name": "Pollucite",
+   "aliases": [
+    "polucita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "datolite",
+   "name": "Datolite",
+   "aliases": [
+    "datolita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "petalite",
+   "name": "Petalite",
+   "aliases": [
+    "castorite",
+    "petalita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jeremejevite",
+   "name": "Jeremejevite",
+   "aliases": [
+    "jeremejevita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "poudretteite",
+   "name": "Poudretteite",
+   "aliases": [
+    "poudretteita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "serendibite",
+   "name": "Serendibite",
+   "aliases": [
+    "serendibita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sapphirine",
+   "name": "Sapphirine",
+   "aliases": [
+    "safirina",
+    "saphirine"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hambergite",
+   "name": "Hambergite",
+   "aliases": [
+    "hambergita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "beryllonite",
+   "name": "Beryllonite",
+   "aliases": [
+    "berilonita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "clinohumite",
+   "name": "Clinohumite",
+   "aliases": [
+    "clinohumita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ekanite",
+   "name": "Ekanite",
+   "aliases": [
+    "ekanita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sillimanite",
+   "name": "Sillimanite",
+   "aliases": [
+    "fibrolite",
+    "silimanita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cassiterite",
+   "name": "Cassiterite",
+   "aliases": [
+    "casiterita",
+    "tinstone"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sphalerite",
+   "name": "Sphalerite",
+   "aliases": [
+    "blende",
+    "zinc blende",
+    "esfalerita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cuprite",
+   "name": "Cuprite",
+   "aliases": [
+    "cuprita",
+    "ruby copper"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rhodizite",
+   "name": "Rhodizite",
+   "aliases": [
+    "rodizita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tugtupite",
+   "name": "Tugtupite",
+   "aliases": [
+    "reindeer stone",
+    "tugtupita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hackmanite",
+   "name": "Hackmanite",
+   "aliases": [
+    "hackmanita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hauyne",
+   "name": "Hauyne",
+   "aliases": [
+    "hauynite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "afghanite",
+   "name": "Afghanite",
+   "aliases": [
+    "afganita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gaspeite",
+   "name": "Gaspeite",
+   "aliases": [
+    "gaspeita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dioptase",
+   "name": "Dioptase",
+   "aliases": [
+    "dioptasa",
+    "emerald copper"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eudialyte",
+   "name": "Eudialyte",
+   "aliases": [
+    "eudialita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shattuckite",
+   "name": "Shattuckite",
+   "aliases": [
+    "shattuckita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "turritella_agate",
+   "name": "Turritella agate",
+   "aliases": [
+    "turritella"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ocean_jasper",
+   "name": "Ocean jasper",
+   "aliases": [
+    "orbicular jasper",
+    "kabamby"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "picture_jasper",
+   "name": "Picture jasper",
+   "aliases": [
+    "landscape jasper"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "red_jasper",
+   "name": "Red jasper",
+   "aliases": [
+    "jaspe rojo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mookaite",
+   "name": "Mookaite",
+   "aliases": [
+    "mookaite jasper",
+    "mook jasper"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "crazy_lace_agate",
+   "name": "Crazy lace agate",
+   "aliases": [
+    "mexican lace agate"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "botswana_agate",
+   "name": "Botswana agate",
+   "aliases": [
+    "botswana stone"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dendritic_opal",
+   "name": "Dendritic opal",
+   "aliases": [
+    "moss opal"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pietersite",
+   "name": "Pietersite",
+   "aliases": [
+    "tempest stone",
+    "pietersita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hawks_eye",
+   "name": "Hawk's eye",
+   "aliases": [
+    "falcon's eye",
+    "blue tiger's eye",
+    "hawk eye"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cats_eye_quartz",
+   "name": "Cat's eye quartz",
+   "aliases": [
+    "quartz cat's eye"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "strawberry_quartz",
+   "name": "Strawberry quartz",
+   "aliases": [
+    "strawberry crystal"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "blue_quartz",
+   "name": "Blue quartz",
+   "aliases": [
+    "dumortierite quartz",
+    "siderite quartz"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dumortierite",
+   "name": "Dumortierite",
+   "aliases": [
+    "dumortierita"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "andradite",
+   "name": "Andradite",
+   "aliases": [
+    "andradite garnet",
+    "melanite",
+    "topazolite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "grossular",
+   "name": "Grossular",
+   "aliases": [
+    "grossularite",
+    "grossular garnet",
+    "green garnet"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "uvarovite",
+   "name": "Uvarovite",
+   "aliases": [
+    "uvarovite garnet",
+    "ouvarovite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mali_garnet",
+   "name": "Mali garnet",
+   "aliases": [
+    "grandite",
+    "mali grandite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "indicolite",
+   "name": "Indicolite",
+   "aliases": [
+    "indigolite",
+    "blue tourmaline"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "verdelite",
+   "name": "Verdelite",
+   "aliases": [
+    "green tourmaline"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dravite",
+   "name": "Dravite",
+   "aliases": [
+    "brown tourmaline"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "schorl",
+   "name": "Schorl",
+   "aliases": [
+    "black tourmaline"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "achroite",
+   "name": "Achroite",
+   "aliases": [
+    "colorless tourmaline"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "elbaite",
+   "name": "Elbaite",
+   "aliases": [
+    "elbaita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fossil_coral",
+   "name": "Fossil coral",
+   "aliases": [
+    "agatized coral",
+    "petoskey stone"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gem_silica",
+   "name": "Gem silica",
+   "aliases": [
+    "chrysocolla chalcedony"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "libyan_desert_glass",
+   "name": "Libyan desert glass",
+   "aliases": [
+    "libyan glass"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tektite",
+   "name": "Tektite",
+   "aliases": [
+    "tektites",
+    "indochinite"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chrome_chalcedony",
+   "name": "Chrome chalcedony",
+   "aliases": [
+    "mtorolite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tiger_iron",
+   "name": "Tiger iron",
+   "aliases": [
+    "mugglestone"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "staurolite",
+   "name": "Staurolite",
+   "aliases": [
+    "fairy cross",
+    "fairy stone",
+    "estaurolita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rutile",
+   "name": "Rutile",
+   "aliases": [
+    "rutilo",
+    "rutil"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "scheelite",
+   "name": "Scheelite",
+   "aliases": [
+    "scheelita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "willemite",
+   "name": "Willemite",
+   "aliases": [
+    "willemita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zincite",
+   "name": "Zincite",
+   "aliases": [
+    "zincita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lazulite",
+   "name": "Lazulite",
+   "aliases": [
+    "lazulita",
+    "blue spar"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "maw_sit_sit",
+   "name": "Maw sit sit",
+   "aliases": [
+    "chloromelanite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nuummite",
+   "name": "Nuummite",
+   "aliases": [
+    "nuumite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eilat_stone",
+   "name": "Eilat stone",
+   "aliases": [
+    "king solomon stone"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "diaspore",
+   "name": "Diaspore",
+   "aliases": [
+    "zultanite",
+    "csarite",
+    "diasporo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pezzottaite",
+   "name": "Pezzottaite",
+   "aliases": [
+    "raspberry beryl"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cerussite",
+   "name": "Cerussite",
+   "aliases": [
+    "cerusita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hexagonite",
+   "name": "Hexagonite",
+   "aliases": [
+    "hexagonita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gahnite",
+   "name": "Gahnite",
+   "aliases": [
+    "gahnita",
+    "zinc spinel"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chlorastrolite",
+   "name": "Chlorastrolite",
+   "aliases": [
+    "isle royale greenstone"
+   ],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Opalite",
+   "note": "man-made glass, not a gemstone"
+  },
+  {
+   "name": "Sea glass",
+   "note": "weathered man-made glass, not a gemstone"
+  },
+  {
+   "name": "Glass",
+   "note": "not a gemstone"
+  },
+  {
+   "name": "Rhinestone",
+   "note": "glass imitation, not a gemstone"
+  },
+  {
+   "name": "Paste",
+   "note": "glass imitation, not a gemstone"
+  },
+  {
+   "name": "Swarovski crystal",
+   "note": "cut lead glass, not a gemstone"
+  },
+  {
+   "name": "Swarovski",
+   "note": "brand of cut glass, not a gemstone"
+  },
+  {
+   "name": "Lead crystal",
+   "note": "glass, not a gemstone"
+  },
+  {
+   "name": "Crystal",
+   "note": "too generic; not a specific gemstone"
+  },
+  {
+   "name": "Slag glass",
+   "note": "man-made glass, not a gemstone"
+  },
+  {
+   "name": "Granite",
+   "note": "a rock, not a gemstone"
+  },
+  {
+   "name": "Marble",
+   "note": "a rock, not a gemstone"
+  },
+  {
+   "name": "Basalt",
+   "note": "a rock, not a gemstone"
+  },
+  {
+   "name": "Limestone",
+   "note": "a rock, not a gemstone"
+  },
+  {
+   "name": "Sandstone",
+   "note": "a rock, not a gemstone"
+  },
+  {
+   "name": "Slate",
+   "note": "a rock, not a gemstone"
+  },
+  {
+   "name": "Shale",
+   "note": "a rock, not a gemstone"
+  },
+  {
+   "name": "Pumice",
+   "note": "a volcanic rock, not a gemstone"
+  },
+  {
+   "name": "Gneiss",
+   "note": "a rock, not a gemstone"
+  },
+  {
+   "name": "Graphite",
+   "note": "a mineral, not a gemstone"
+  },
+  {
+   "name": "Gold",
+   "note": "a precious metal, not a gemstone"
+  },
+  {
+   "name": "Silver",
+   "note": "a precious metal, not a gemstone"
+  },
+  {
+   "name": "Platinum",
+   "note": "a precious metal, not a gemstone"
+  },
+  {
+   "name": "Palladium",
+   "note": "a precious metal, not a gemstone"
+  },
+  {
+   "name": "Copper",
+   "note": "a metal, not a gemstone"
+  },
+  {
+   "name": "Bronze",
+   "note": "an alloy, not a gemstone"
+  },
+  {
+   "name": "Brass",
+   "note": "an alloy, not a gemstone"
+  },
+  {
+   "name": "Titanium",
+   "note": "a metal, not a gemstone"
+  },
+  {
+   "name": "Tungsten",
+   "note": "a metal, not a gemstone"
+  },
+  {
+   "name": "Iron",
+   "note": "a metal, not a gemstone"
+  },
+  {
+   "name": "Steel",
+   "note": "an alloy, not a gemstone"
+  },
+  {
+   "name": "Rhodium",
+   "note": "a precious metal, not a gemstone"
+  },
+  {
+   "name": "Galena",
+   "note": "an ore, not a gemstone"
+  },
+  {
+   "name": "Magnetite",
+   "note": "an ore, not a gemstone"
+  },
+  {
+   "name": "Lodestone",
+   "note": "magnetic rock, not a gemstone"
+  },
+  {
+   "name": "Sand",
+   "note": "not a gemstone"
+  },
+  {
+   "name": "Emery",
+   "note": "an abrasive rock, not a gemstone"
+  },
+  {
+   "name": "Bort",
+   "note": "industrial diamond grit, not gem quality"
+  },
+  {
+   "name": "Kryptonite",
+   "note": "fictional mineral"
+  },
+  {
+   "name": "Infinity Stone",
+   "note": "fictional gem"
+  },
+  {
+   "name": "Infinity stones",
+   "note": "fictional gems"
+  },
+  {
+   "name": "Philosopher's stone",
+   "note": "legendary substance"
+  },
+  {
+   "name": "Arkenstone",
+   "note": "fictional gem (Tolkien)"
+  },
+  {
+   "name": "Silmaril",
+   "note": "fictional jewel (Tolkien)"
+  },
+  {
+   "name": "Mithril",
+   "note": "fictional metal"
+  },
+  {
+   "name": "Vibranium",
+   "note": "fictional metal"
+  },
+  {
+   "name": "Adamantium",
+   "note": "fictional metal"
+  },
+  {
+   "name": "Unobtainium",
+   "note": "fictional mineral"
+  },
+  {
+   "name": "Dilithium",
+   "note": "fictional crystal"
+  },
+  {
+   "name": "Heart of the Ocean",
+   "note": "fictional necklace (Titanic)"
+  },
+  {
+   "name": "Sankara stone",
+   "note": "fictional stone"
+  },
+  {
+   "name": "Chaos Emerald",
+   "note": "fictional (Sonic)"
+  },
+  {
+   "name": "Birthstone",
+   "note": "a category, not a specific gemstone"
+  },
+  {
+   "name": "Gemstone",
+   "note": "a category, not a specific gemstone"
+  },
+  {
+   "name": "Gem",
+   "note": "a category, not a specific gemstone"
+  },
+  {
+   "name": "Jewel",
+   "note": "a category, not a specific gemstone"
+  },
+  {
+   "name": "Geode",
+   "note": "a rock formation, not a gemstone"
+  },
+  {
+   "name": "Crystal ball",
+   "note": "an object, not a gemstone"
+  },
+  {
+   "name": "Pebble",
+   "note": "not a gemstone"
+  },
+  {
+   "name": "Rock",
+   "note": "not a gemstone"
+  },
+  {
+   "name": "Stone",
+   "note": "not a gemstone"
+  },
+  {
+   "name": "Boulder",
+   "note": "not a gemstone"
+  },
+  {
+   "name": "Jasmine",
+   "note": "a flower, not a gemstone"
+  },
+  {
+   "name": "Magenta",
+   "note": "a colour"
+  },
+  {
+   "name": "Teal",
+   "note": "a colour"
+  },
+  {
+   "name": "Indigo",
+   "note": "a colour, not a gemstone"
+  },
+  {
+   "name": "Cobalt",
+   "note": "a metal"
+  },
+  {
+   "name": "Chartreuse",
+   "note": "a colour"
+  },
+  {
+   "name": "Vermilion",
+   "note": "a pigment"
+  },
+  {
+   "name": "Emerald City",
+   "note": "fictional place"
+  },
+  {
+   "name": "Ruby Tuesday",
+   "note": "a song and restaurant"
+  },
+  {
+   "name": "Ruby on Rails",
+   "note": "software"
+  },
+  {
+   "name": "Amber alert",
+   "note": "alert system"
+  },
+  {
+   "name": "Pearl Jam",
+   "note": "a band"
+  },
+  {
+   "name": "Opel",
+   "note": "a car brand"
+  },
+  {
+   "name": "Sapphic",
+   "note": "unrelated word"
+  },
+  {
+   "name": "Rubble",
+   "note": "unrelated word"
+  },
+  {
+   "name": "Garnish",
+   "note": "unrelated word"
+  },
+  {
+   "name": "Jaded",
+   "note": "unrelated word"
+  },
+  {
+   "name": "Zirconium",
+   "note": "a metal element (zircon is the gem)"
+  },
+  {
+   "name": "Bakelite",
+   "note": "plastic, not a gemstone"
+  },
+  {
+   "name": "Plastic",
+   "note": "not a gemstone"
+  },
+  {
+   "name": "Resin",
+   "note": "not a gemstone (amber and copal are)"
+  },
+  {
+   "name": "Mineral",
+   "note": "a category, not a gemstone"
+  },
+  {
+   "name": "Fossil",
+   "note": "too generic"
+  },
+  {
+   "name": "Pearl barley",
+   "note": "a grain"
+  },
+  {
+   "name": "Precious metal",
+   "note": "a category"
+  },
+  {
+   "name": "Koh-i-Noor",
+   "note": "a specific named diamond, not a gem type"
+  },
+  {
+   "name": "Cullinan",
+   "note": "a specific named diamond, not a gem type"
+  },
+  {
+   "name": "Star of India",
+   "note": "a specific named sapphire"
+  }
+ ],
+ "unsure": [
+  "Moissanite",
+  "Cubic zirconia",
+  "Synthetic diamond"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_gemstones_by_species",
+  "https://en.wikipedia.org/wiki/Gemstone",
+  "https://www.gia.edu/gem-encyclopedia"
+ ]
+}

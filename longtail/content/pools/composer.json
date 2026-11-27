@@ -1,0 +1,5101 @@
+{
+ "promptId": "composer",
+ "entries": [
+  {
+   "id": "wolfgang_amadeus_mozart",
+   "name": "Wolfgang Amadeus Mozart",
+   "aliases": [
+    "Mozart",
+    "W. A. Mozart",
+    "Wolfgang Mozart",
+    "Amadeus Mozart",
+    "Amadeus",
+    "Mozzart"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "ludwig_van_beethoven",
+   "name": "Ludwig van Beethoven",
+   "aliases": [
+    "Beethoven",
+    "Bethoven",
+    "Beethovan",
+    "Beetoven",
+    "L. v. Beethoven"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "johann_sebastian_bach",
+   "name": "Johann Sebastian Bach",
+   "aliases": [
+    "Bach",
+    "J. S. Bach",
+    "Sebastian Bach",
+    "Johan Sebastian Bach"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "frederic_chopin",
+   "name": "Frédéric Chopin",
+   "aliases": [
+    "Chopin",
+    "Fryderyk Chopin",
+    "Szopen",
+    "Frederick Chopin"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "pyotr_ilyich_tchaikovsky",
+   "name": "Pyotr Ilyich Tchaikovsky",
+   "aliases": [
+    "Tchaikovsky",
+    "Tchaikovski",
+    "Tschaikowsky",
+    "Tchaikowsky",
+    "Chaikovsky",
+    "Chaykovsky",
+    "Tschaikovsky",
+    "Tchaikovksy",
+    "Peter Tchaikovsky",
+    "Piotr Tchaikovsky",
+    "Tchaikowski",
+    "Chaikovski"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "antonio_vivaldi",
+   "name": "Antonio Vivaldi",
+   "aliases": [
+    "Vivaldi",
+    "the Red Priest",
+    "Vivaldy"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "george_frideric_handel",
+   "name": "George Frideric Handel",
+   "aliases": [
+    "Handel",
+    "Handle",
+    "Haendel",
+    "George Frederick Handel",
+    "Georg Friedrich Händel",
+    "G. F. Handel"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "joseph_haydn",
+   "name": "Joseph Haydn",
+   "aliases": [
+    "Haydn",
+    "Franz Joseph Haydn",
+    "Papa Haydn",
+    "Hayden",
+    "Josef Haydn"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "franz_schubert",
+   "name": "Franz Schubert",
+   "aliases": [
+    "Schubert",
+    "Franz Peter Schubert",
+    "Shubert"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "johannes_brahms",
+   "name": "Johannes Brahms",
+   "aliases": [
+    "Brahms"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "richard_wagner",
+   "name": "Richard Wagner",
+   "aliases": [
+    "Wagner"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "giuseppe_verdi",
+   "name": "Giuseppe Verdi",
+   "aliases": [
+    "Verdi"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "claude_debussy",
+   "name": "Claude Debussy",
+   "aliases": [
+    "Debussy",
+    "Debusy",
+    "Debussey",
+    "Claude-Achille Debussy"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "franz_liszt",
+   "name": "Franz Liszt",
+   "aliases": [
+    "Liszt",
+    "Listz",
+    "Ferenc Liszt",
+    "List Ferenc"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "sergei_rachmaninoff",
+   "name": "Sergei Rachmaninoff",
+   "aliases": [
+    "Rachmaninoff",
+    "Rachmaninov",
+    "Rakhmaninov",
+    "Rachmaninow",
+    "Sergei Rachmaninov",
+    "Sergey Rachmaninoff",
+    "Rachmaninof"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "johann_strauss_ii",
+   "name": "Johann Strauss II",
+   "aliases": [
+    "Strauss",
+    "Johann Strauss",
+    "Johann Strauss Jr.",
+    "Johann Strauss the Younger",
+    "the Waltz King",
+    "Johann Strauss Junior"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "johann_pachelbel",
+   "name": "Johann Pachelbel",
+   "aliases": [
+    "Pachelbel",
+    "Pachabel",
+    "Pachelbell"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "henry_purcell",
+   "name": "Henry Purcell",
+   "aliases": [
+    "Purcell"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "claudio_monteverdi",
+   "name": "Claudio Monteverdi",
+   "aliases": [
+    "Monteverdi"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "giovanni_pierluigi_da_palestrina",
+   "name": "Giovanni Pierluigi da Palestrina",
+   "aliases": [
+    "Palestrina",
+    "Pierluigi da Palestrina"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hildegard_of_bingen",
+   "name": "Hildegard of Bingen",
+   "aliases": [
+    "Hildegard von Bingen",
+    "Hildegard",
+    "Saint Hildegard",
+    "Hildegarde of Bingen"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "josquin_des_prez",
+   "name": "Josquin des Prez",
+   "aliases": [
+    "Josquin",
+    "Josquin des Pres"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "orlande_de_lassus",
+   "name": "Orlande de Lassus",
+   "aliases": [
+    "Lassus",
+    "Orlando di Lasso",
+    "Roland de Lassus",
+    "Orlando Lasso"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tomas_luis_de_victoria",
+   "name": "Tomás Luis de Victoria",
+   "aliases": [
+    "Tomás de Victoria"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "guillaume_de_machaut",
+   "name": "Guillaume de Machaut",
+   "aliases": [
+    "Machaut",
+    "Guillaume Machaut"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "leonin",
+   "name": "Léonin",
+   "aliases": [
+    "Leoninus",
+    "Magister Leoninus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "perotin",
+   "name": "Pérotin",
+   "aliases": [
+    "Perotinus",
+    "Perotin the Great"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "guillaume_du_fay",
+   "name": "Guillaume Du Fay",
+   "aliases": [
+    "Dufay"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "johannes_ockeghem",
+   "name": "Johannes Ockeghem",
+   "aliases": [
+    "Ockeghem",
+    "Okeghem"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gilles_binchois",
+   "name": "Gilles Binchois",
+   "aliases": [
+    "Binchois"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "john_dunstable",
+   "name": "John Dunstable",
+   "aliases": [
+    "Dunstable",
+    "John Dunstaple"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "francesco_landini",
+   "name": "Francesco Landini",
+   "aliases": [
+    "Landini"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "adam_de_la_halle",
+   "name": "Adam de la Halle",
+   "aliases": [
+    "Adam de la Hale"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "clement_janequin",
+   "name": "Clément Janequin",
+   "aliases": [
+    "Janequin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jacob_obrecht",
+   "name": "Jacob Obrecht",
+   "aliases": [
+    "Obrecht"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "heinrich_isaac",
+   "name": "Heinrich Isaac",
+   "aliases": [
+    "Henricus Isaac"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "thomas_tallis",
+   "name": "Thomas Tallis",
+   "aliases": [
+    "Tallis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "william_byrd",
+   "name": "William Byrd",
+   "aliases": [
+    "Byrd"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "john_dowland",
+   "name": "John Dowland",
+   "aliases": [
+    "Dowland"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "orlando_gibbons",
+   "name": "Orlando Gibbons",
+   "aliases": [
+    "Gibbons"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "thomas_morley",
+   "name": "Thomas Morley",
+   "aliases": [
+    "Morley"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "thomas_weelkes",
+   "name": "Thomas Weelkes",
+   "aliases": [
+    "Weelkes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "carlo_gesualdo",
+   "name": "Carlo Gesualdo",
+   "aliases": [
+    "Gesualdo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "giovanni_gabrieli",
+   "name": "Giovanni Gabrieli",
+   "aliases": [
+    "Gabrieli"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "andrea_gabrieli",
+   "name": "Andrea Gabrieli",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gregorio_allegri",
+   "name": "Gregorio Allegri",
+   "aliases": [
+    "Allegri"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "girolamo_frescobaldi",
+   "name": "Girolamo Frescobaldi",
+   "aliases": [
+    "Frescobaldi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "giulio_caccini",
+   "name": "Giulio Caccini",
+   "aliases": [
+    "Caccini"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jacopo_peri",
+   "name": "Jacopo Peri",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "francesco_cavalli",
+   "name": "Francesco Cavalli",
+   "aliases": [
+    "Cavalli"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "barbara_strozzi",
+   "name": "Barbara Strozzi",
+   "aliases": [
+    "Strozzi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "francesca_caccini",
+   "name": "Francesca Caccini",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "heinrich_schutz",
+   "name": "Heinrich Schütz",
+   "aliases": [
+    "Schütz"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "michael_praetorius",
+   "name": "Michael Praetorius",
+   "aliases": [
+    "Praetorius"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "samuel_scheidt",
+   "name": "Samuel Scheidt",
+   "aliases": [
+    "Scheidt"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "johann_hermann_schein",
+   "name": "Johann Hermann Schein",
+   "aliases": [
+    "Schein"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "johann_jakob_froberger",
+   "name": "Johann Jakob Froberger",
+   "aliases": [
+    "Froberger"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dieterich_buxtehude",
+   "name": "Dieterich Buxtehude",
+   "aliases": [
+    "Buxtehude",
+    "Dietrich Buxtehude"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "heinrich_ignaz_franz_biber",
+   "name": "Heinrich Ignaz Franz Biber",
+   "aliases": [
+    "Biber",
+    "Heinrich Biber"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jean_baptiste_lully",
+   "name": "Jean-Baptiste Lully",
+   "aliases": [
+    "Lully",
+    "Giovanni Battista Lulli",
+    "Lulli"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "marc_antoine_charpentier",
+   "name": "Marc-Antoine Charpentier",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "francois_couperin",
+   "name": "François Couperin",
+   "aliases": [
+    "Couperin",
+    "Couperin le Grand"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "louis_couperin",
+   "name": "Louis Couperin",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jean_philippe_rameau",
+   "name": "Jean-Philippe Rameau",
+   "aliases": [
+    "Rameau"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "marin_marais",
+   "name": "Marin Marais",
+   "aliases": [
+    "Marais"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jean_marie_leclair",
+   "name": "Jean-Marie Leclair",
+   "aliases": [
+    "Leclair"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "elisabeth_jacquet_de_la_guerre",
+   "name": "Élisabeth Jacquet de La Guerre",
+   "aliases": [
+    "Jacquet de La Guerre"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "michel_richard_delalande",
+   "name": "Michel Richard Delalande",
+   "aliases": [
+    "Delalande"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arcangelo_corelli",
+   "name": "Arcangelo Corelli",
+   "aliases": [
+    "Corelli"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tomaso_albinoni",
+   "name": "Tomaso Albinoni",
+   "aliases": [
+    "Albinoni",
+    "Tommaso Albinoni"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "alessandro_scarlatti",
+   "name": "Alessandro Scarlatti",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "domenico_scarlatti",
+   "name": "Domenico Scarlatti",
+   "aliases": [
+    "Scarlatti",
+    "Giuseppe Domenico Scarlatti"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "giuseppe_torelli",
+   "name": "Giuseppe Torelli",
+   "aliases": [
+    "Torelli"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "alessandro_stradella",
+   "name": "Alessandro Stradella",
+   "aliases": [
+    "Stradella"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "benedetto_marcello",
+   "name": "Benedetto Marcello",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "alessandro_marcello",
+   "name": "Alessandro Marcello",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "giovanni_battista_pergolesi",
+   "name": "Giovanni Battista Pergolesi",
+   "aliases": [
+    "Pergolesi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "giuseppe_tartini",
+   "name": "Giuseppe Tartini",
+   "aliases": [
+    "Tartini"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pietro_locatelli",
+   "name": "Pietro Locatelli",
+   "aliases": [
+    "Locatelli"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "francesco_geminiani",
+   "name": "Francesco Geminiani",
+   "aliases": [
+    "Geminiani"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "baldassare_galuppi",
+   "name": "Baldassare Galuppi",
+   "aliases": [
+    "Galuppi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "giovanni_battista_sammartini",
+   "name": "Giovanni Battista Sammartini",
+   "aliases": [
+    "Sammartini"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "georg_philipp_telemann",
+   "name": "Georg Philipp Telemann",
+   "aliases": [
+    "Telemann",
+    "George Philip Telemann"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "johann_joseph_fux",
+   "name": "Johann Joseph Fux",
+   "aliases": [
+    "Fux"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jan_dismas_zelenka",
+   "name": "Jan Dismas Zelenka",
+   "aliases": [
+    "Zelenka"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "johann_adolph_hasse",
+   "name": "Johann Adolph Hasse",
+   "aliases": [
+    "Hasse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "johann_joachim_quantz",
+   "name": "Johann Joachim Quantz",
+   "aliases": [
+    "Quantz"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "christoph_graupner",
+   "name": "Christoph Graupner",
+   "aliases": [
+    "Graupner"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "johann_friedrich_fasch",
+   "name": "Johann Friedrich Fasch",
+   "aliases": [
+    "Fasch"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "johann_kuhnau",
+   "name": "Johann Kuhnau",
+   "aliases": [
+    "Kuhnau"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "carl_philipp_emanuel_bach",
+   "name": "Carl Philipp Emanuel Bach",
+   "aliases": [
+    "C. P. E. Bach",
+    "Emanuel Bach"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "johann_christian_bach",
+   "name": "Johann Christian Bach",
+   "aliases": [
+    "J. C. Bach",
+    "the London Bach"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wilhelm_friedemann_bach",
+   "name": "Wilhelm Friedemann Bach",
+   "aliases": [
+    "W. F. Bach"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "antonio_soler",
+   "name": "Antonio Soler",
+   "aliases": [
+    "Padre Antonio Soler"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "carlos_seixas",
+   "name": "Carlos Seixas",
+   "aliases": [
+    "Seixas"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "thomas_arne",
+   "name": "Thomas Arne",
+   "aliases": [
+    "Arne"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "william_boyce",
+   "name": "William Boyce",
+   "aliases": [
+    "Boyce"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "christoph_willibald_gluck",
+   "name": "Christoph Willibald Gluck",
+   "aliases": [
+    "Gluck"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "antonio_salieri",
+   "name": "Antonio Salieri",
+   "aliases": [
+    "Salieri"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "luigi_boccherini",
+   "name": "Luigi Boccherini",
+   "aliases": [
+    "Boccherini"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "muzio_clementi",
+   "name": "Muzio Clementi",
+   "aliases": [
+    "Clementi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "johann_stamitz",
+   "name": "Johann Stamitz",
+   "aliases": [
+    "Jan Václav Stamic"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "carl_ditters_von_dittersdorf",
+   "name": "Carl Ditters von Dittersdorf",
+   "aliases": [
+    "Dittersdorf"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ignaz_pleyel",
+   "name": "Ignaz Pleyel",
+   "aliases": [
+    "Pleyel"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "michael_haydn",
+   "name": "Michael Haydn",
+   "aliases": [
+    "Johann Michael Haydn"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "leopold_mozart",
+   "name": "Leopold Mozart",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "giovanni_paisiello",
+   "name": "Giovanni Paisiello",
+   "aliases": [
+    "Paisiello"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "domenico_cimarosa",
+   "name": "Domenico Cimarosa",
+   "aliases": [
+    "Cimarosa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "josef_myslivecek",
+   "name": "Josef Mysliveček",
+   "aliases": [
+    "Mysliveček"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "johann_nepomuk_hummel",
+   "name": "Johann Nepomuk Hummel",
+   "aliases": [
+    "Hummel"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "luigi_cherubini",
+   "name": "Luigi Cherubini",
+   "aliases": [
+    "Cherubini"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "francois_joseph_gossec",
+   "name": "François-Joseph Gossec",
+   "aliases": [
+    "Gossec"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "joseph_bologne_chevalier_de_saint_georges",
+   "name": "Joseph Bologne, Chevalier de Saint-Georges",
+   "aliases": [
+    "Chevalier de Saint-Georges",
+    "Joseph Bologne",
+    "Saint-Georges"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "maria_theresia_von_paradis",
+   "name": "Maria Theresia von Paradis",
+   "aliases": [
+    "Maria Theresia Paradis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "marianna_martines",
+   "name": "Marianna Martines",
+   "aliases": [
+    "Martines"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "giovanni_battista_viotti",
+   "name": "Giovanni Battista Viotti",
+   "aliases": [
+    "Viotti"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "antonin_reicha",
+   "name": "Antonín Reicha",
+   "aliases": [
+    "Reicha",
+    "Anton Reicha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "juan_crisostomo_arriaga",
+   "name": "Juan Crisóstomo Arriaga",
+   "aliases": [
+    "Arriaga"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fernando_sor",
+   "name": "Fernando Sor",
+   "aliases": [
+    "Sor"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mauro_giuliani",
+   "name": "Mauro Giuliani",
+   "aliases": [
+    "Giuliani"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "anton_diabelli",
+   "name": "Anton Diabelli",
+   "aliases": [
+    "Diabelli"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "carl_czerny",
+   "name": "Carl Czerny",
+   "aliases": [
+    "Czerny"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "etienne_mehul",
+   "name": "Étienne Méhul",
+   "aliases": [
+    "Méhul"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "john_field",
+   "name": "John Field",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "niccolo_paganini",
+   "name": "Niccolò Paganini",
+   "aliases": [
+    "Paganini",
+    "Nicolo Paganini"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "gioachino_rossini",
+   "name": "Gioachino Rossini",
+   "aliases": [
+    "Rossini",
+    "Gioacchino Rossini"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "felix_mendelssohn",
+   "name": "Felix Mendelssohn",
+   "aliases": [
+    "Mendelssohn",
+    "Felix Mendelssohn Bartholdy",
+    "Mendelsohn",
+    "Mendelssohn-Bartholdy"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "fanny_mendelssohn",
+   "name": "Fanny Mendelssohn",
+   "aliases": [
+    "Fanny Hensel",
+    "Fanny Mendelssohn Hensel"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "robert_schumann",
+   "name": "Robert Schumann",
+   "aliases": [
+    "Schumann",
+    "Shumann"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "clara_schumann",
+   "name": "Clara Schumann",
+   "aliases": [
+    "Clara Wieck",
+    "Clara Wieck-Schumann"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "carl_maria_von_weber",
+   "name": "Carl Maria von Weber",
+   "aliases": [
+    "Weber",
+    "Carl Maria Weber"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "louis_spohr",
+   "name": "Louis Spohr",
+   "aliases": [
+    "Spohr",
+    "Ludwig Spohr"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gaetano_donizetti",
+   "name": "Gaetano Donizetti",
+   "aliases": [
+    "Donizetti"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "vincenzo_bellini",
+   "name": "Vincenzo Bellini",
+   "aliases": [
+    "Bellini"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "giacomo_meyerbeer",
+   "name": "Giacomo Meyerbeer",
+   "aliases": [
+    "Meyerbeer"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hector_berlioz",
+   "name": "Hector Berlioz",
+   "aliases": [
+    "Berlioz"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "mikhail_glinka",
+   "name": "Mikhail Glinka",
+   "aliases": [
+    "Glinka"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "alexander_dargomyzhsky",
+   "name": "Alexander Dargomyzhsky",
+   "aliases": [
+    "Dargomyzhsky"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "anton_bruckner",
+   "name": "Anton Bruckner",
+   "aliases": [
+    "Bruckner"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "johann_strauss_i",
+   "name": "Johann Strauss I",
+   "aliases": [
+    "Johann Strauss Sr.",
+    "Johann Strauss the Elder",
+    "Johann Strauss Senior"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "josef_strauss",
+   "name": "Josef Strauss",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "joseph_lanner",
+   "name": "Joseph Lanner",
+   "aliases": [
+    "Lanner"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "franz_von_suppe",
+   "name": "Franz von Suppé",
+   "aliases": [
+    "Suppé"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jacques_offenbach",
+   "name": "Jacques Offenbach",
+   "aliases": [
+    "Offenbach"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "charles_gounod",
+   "name": "Charles Gounod",
+   "aliases": [
+    "Gounod"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "georges_bizet",
+   "name": "Georges Bizet",
+   "aliases": [
+    "Bizet"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "camille_saint_saens",
+   "name": "Camille Saint-Saëns",
+   "aliases": [
+    "Saint-Saëns"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cesar_franck",
+   "name": "César Franck",
+   "aliases": [
+    "Franck"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "leo_delibes",
+   "name": "Léo Delibes",
+   "aliases": [
+    "Delibes"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "edouard_lalo",
+   "name": "Édouard Lalo",
+   "aliases": [
+    "Lalo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jules_massenet",
+   "name": "Jules Massenet",
+   "aliases": [
+    "Massenet"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "emmanuel_chabrier",
+   "name": "Emmanuel Chabrier",
+   "aliases": [
+    "Chabrier"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ambroise_thomas",
+   "name": "Ambroise Thomas",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "daniel_auber",
+   "name": "Daniel Auber",
+   "aliases": [
+    "Auber"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fromental_halevy",
+   "name": "Fromental Halévy",
+   "aliases": [
+    "Halévy"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "adolphe_adam",
+   "name": "Adolphe Adam",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "louise_farrenc",
+   "name": "Louise Farrenc",
+   "aliases": [
+    "Farrenc"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pauline_viardot",
+   "name": "Pauline Viardot",
+   "aliases": [
+    "Viardot"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cecile_chaminade",
+   "name": "Cécile Chaminade",
+   "aliases": [
+    "Chaminade"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "augusta_holmes",
+   "name": "Augusta Holmès",
+   "aliases": [
+    "Holmès"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gabriel_faure",
+   "name": "Gabriel Fauré",
+   "aliases": [
+    "Fauré"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "vincent_d_indy",
+   "name": "Vincent d'Indy",
+   "aliases": [
+    "d'Indy"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ernest_chausson",
+   "name": "Ernest Chausson",
+   "aliases": [
+    "Chausson"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "henri_duparc",
+   "name": "Henri Duparc",
+   "aliases": [
+    "Duparc"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "charles_marie_widor",
+   "name": "Charles-Marie Widor",
+   "aliases": [
+    "Widor"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "louis_vierne",
+   "name": "Louis Vierne",
+   "aliases": [
+    "Vierne"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gabriel_pierne",
+   "name": "Gabriel Pierné",
+   "aliases": [
+    "Pierné"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "reynaldo_hahn",
+   "name": "Reynaldo Hahn",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bedrich_smetana",
+   "name": "Bedřich Smetana",
+   "aliases": [
+    "Smetana"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "antonin_dvorak",
+   "name": "Antonín Dvořák",
+   "aliases": [
+    "Dvořák",
+    "Dvorjak"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "zdenek_fibich",
+   "name": "Zdeněk Fibich",
+   "aliases": [
+    "Fibich"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "leos_janacek",
+   "name": "Leoš Janáček",
+   "aliases": [
+    "Janáček"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "josef_suk",
+   "name": "Josef Suk",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bohuslav_martinu",
+   "name": "Bohuslav Martinů",
+   "aliases": [
+    "Martinů"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ferenc_erkel",
+   "name": "Ferenc Erkel",
+   "aliases": [
+    "Erkel"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "karl_goldmark",
+   "name": "Karl Goldmark",
+   "aliases": [
+    "Goldmark"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "max_bruch",
+   "name": "Max Bruch",
+   "aliases": [
+    "Bruch"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "engelbert_humperdinck",
+   "name": "Engelbert Humperdinck",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hugo_wolf",
+   "name": "Hugo Wolf",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "max_reger",
+   "name": "Max Reger",
+   "aliases": [
+    "Reger"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hans_pfitzner",
+   "name": "Hans Pfitzner",
+   "aliases": [
+    "Pfitzner"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gustav_mahler",
+   "name": "Gustav Mahler",
+   "aliases": [
+    "Mahler"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "alma_mahler",
+   "name": "Alma Mahler",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "richard_strauss",
+   "name": "Richard Strauss",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "alexander_zemlinsky",
+   "name": "Alexander Zemlinsky",
+   "aliases": [
+    "Zemlinsky",
+    "Alexander von Zemlinsky"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "erich_wolfgang_korngold",
+   "name": "Erich Wolfgang Korngold",
+   "aliases": [
+    "Korngold"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "franz_lehar",
+   "name": "Franz Lehár",
+   "aliases": [
+    "Lehár"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "emmerich_kalman",
+   "name": "Emmerich Kálmán",
+   "aliases": [
+    "Kálmán"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "modest_mussorgsky",
+   "name": "Modest Mussorgsky",
+   "aliases": [
+    "Mussorgsky",
+    "Musorgsky",
+    "Moussorgsky",
+    "Mussorgski",
+    "Moussorgski",
+    "Modest Musorgsky"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "alexander_borodin",
+   "name": "Alexander Borodin",
+   "aliases": [
+    "Borodin"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mily_balakirev",
+   "name": "Mily Balakirev",
+   "aliases": [
+    "Balakirev"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cesar_cui",
+   "name": "César Cui",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nikolai_rimsky_korsakov",
+   "name": "Nikolai Rimsky-Korsakov",
+   "aliases": [
+    "Rimsky-Korsakov",
+    "Rimsky-Korsakoff",
+    "Rimski-Korsakov",
+    "Rimsky"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "anton_rubinstein",
+   "name": "Anton Rubinstein",
+   "aliases": [
+    "Rubinstein"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "anton_arensky",
+   "name": "Anton Arensky",
+   "aliases": [
+    "Arensky"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "anatoly_lyadov",
+   "name": "Anatoly Lyadov",
+   "aliases": [
+    "Lyadov",
+    "Liadov"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "alexander_glazunov",
+   "name": "Alexander Glazunov",
+   "aliases": [
+    "Glazunov",
+    "Glazunow"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sergei_taneyev",
+   "name": "Sergei Taneyev",
+   "aliases": [
+    "Taneyev"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "alexander_scriabin",
+   "name": "Alexander Scriabin",
+   "aliases": [
+    "Scriabin",
+    "Skryabin",
+    "Skrjabin",
+    "Alexander Skryabin"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nikolai_medtner",
+   "name": "Nikolai Medtner",
+   "aliases": [
+    "Medtner"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "reinhold_gliere",
+   "name": "Reinhold Glière",
+   "aliases": [
+    "Glière"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mikhail_ippolitov_ivanov",
+   "name": "Mikhail Ippolitov-Ivanov",
+   "aliases": [
+    "Ippolitov-Ivanov"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "edvard_grieg",
+   "name": "Edvard Grieg",
+   "aliases": [
+    "Grieg",
+    "Greig",
+    "Edward Grieg"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "johan_svendsen",
+   "name": "Johan Svendsen",
+   "aliases": [
+    "Svendsen"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "johan_halvorsen",
+   "name": "Johan Halvorsen",
+   "aliases": [
+    "Halvorsen"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "christian_sinding",
+   "name": "Christian Sinding",
+   "aliases": [
+    "Sinding"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "agathe_backer_gr_ndahl",
+   "name": "Agathe Backer Grøndahl",
+   "aliases": [
+    "Agathe Backer Grondahl"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "franz_berwald",
+   "name": "Franz Berwald",
+   "aliases": [
+    "Berwald"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "niels_gade",
+   "name": "Niels Gade",
+   "aliases": [
+    "Gade"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "friedrich_kuhlau",
+   "name": "Friedrich Kuhlau",
+   "aliases": [
+    "Kuhlau"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jean_sibelius",
+   "name": "Jean Sibelius",
+   "aliases": [
+    "Sibelius"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "carl_nielsen",
+   "name": "Carl Nielsen",
+   "aliases": [
+    "Nielsen"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "wilhelm_stenhammar",
+   "name": "Wilhelm Stenhammar",
+   "aliases": [
+    "Stenhammar"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hugo_alfven",
+   "name": "Hugo Alfvén",
+   "aliases": [
+    "Alfvén"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "elfrida_andree",
+   "name": "Elfrida Andrée",
+   "aliases": [
+    "Andrée"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rued_langgaard",
+   "name": "Rued Langgaard",
+   "aliases": [
+    "Langgaard"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "edward_elgar",
+   "name": "Edward Elgar",
+   "aliases": [
+    "Elgar",
+    "Sir Edward Elgar"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "arthur_sullivan",
+   "name": "Arthur Sullivan",
+   "aliases": [
+    "Sir Arthur Sullivan"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hubert_parry",
+   "name": "Hubert Parry",
+   "aliases": [
+    "Parry",
+    "Sir Hubert Parry"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "charles_villiers_stanford",
+   "name": "Charles Villiers Stanford",
+   "aliases": [
+    "Stanford"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "frederick_delius",
+   "name": "Frederick Delius",
+   "aliases": [
+    "Delius"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "samuel_coleridge_taylor",
+   "name": "Samuel Coleridge-Taylor",
+   "aliases": [
+    "Coleridge-Taylor"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ethel_smyth",
+   "name": "Ethel Smyth",
+   "aliases": [
+    "Smyth",
+    "Dame Ethel Smyth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "michael_william_balfe",
+   "name": "Michael William Balfe",
+   "aliases": [
+    "Balfe"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "moritz_moszkowski",
+   "name": "Moritz Moszkowski",
+   "aliases": [
+    "Moszkowski"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "stanis_aw_moniuszko",
+   "name": "Stanisław Moniuszko",
+   "aliases": [
+    "Moniuszko"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "henryk_wieniawski",
+   "name": "Henryk Wieniawski",
+   "aliases": [
+    "Wieniawski"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ignacy_jan_paderewski",
+   "name": "Ignacy Jan Paderewski",
+   "aliases": [
+    "Paderewski"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mieczys_aw_kar_owicz",
+   "name": "Mieczysław Karłowicz",
+   "aliases": [
+    "Karłowicz",
+    "Karlowicz"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "micha_kleofas_oginski",
+   "name": "Michał Kleofas Ogiński",
+   "aliases": [
+    "Ogiński"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "george_enescu",
+   "name": "George Enescu",
+   "aliases": [
+    "Enescu",
+    "Georges Enesco",
+    "Enesco"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ciprian_porumbescu",
+   "name": "Ciprian Porumbescu",
+   "aliases": [
+    "Porumbescu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "isaac_albeniz",
+   "name": "Isaac Albéniz",
+   "aliases": [
+    "Albéniz"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "enrique_granados",
+   "name": "Enrique Granados",
+   "aliases": [
+    "Granados"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pablo_de_sarasate",
+   "name": "Pablo de Sarasate",
+   "aliases": [
+    "Sarasate"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "francisco_tarrega",
+   "name": "Francisco Tárrega",
+   "aliases": [
+    "Tárrega"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "louis_moreau_gottschalk",
+   "name": "Louis Moreau Gottschalk",
+   "aliases": [
+    "Gottschalk"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "edward_macdowell",
+   "name": "Edward MacDowell",
+   "aliases": [
+    "MacDowell"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "amy_beach",
+   "name": "Amy Beach",
+   "aliases": [
+    "Mrs. H. H. A. Beach"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "antonio_carlos_gomes",
+   "name": "Antônio Carlos Gomes",
+   "aliases": [
+    "Carlos Gomes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "teresa_carreno",
+   "name": "Teresa Carreño",
+   "aliases": [
+    "Carreño"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "juventino_rosas",
+   "name": "Juventino Rosas",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mikalojus_konstantinas_ciurlionis",
+   "name": "Mikalojus Konstantinas Čiurlionis",
+   "aliases": [
+    "Čiurlionis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "komitas",
+   "name": "Komitas",
+   "aliases": [
+    "Soghomon Soghomonian",
+    "Komitas Vardapet"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "maurice_ravel",
+   "name": "Maurice Ravel",
+   "aliases": [
+    "Ravel"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "erik_satie",
+   "name": "Erik Satie",
+   "aliases": [
+    "Satie"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "paul_dukas",
+   "name": "Paul Dukas",
+   "aliases": [
+    "Dukas"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "albert_roussel",
+   "name": "Albert Roussel",
+   "aliases": [
+    "Roussel"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "charles_koechlin",
+   "name": "Charles Koechlin",
+   "aliases": [
+    "Koechlin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jacques_ibert",
+   "name": "Jacques Ibert",
+   "aliases": [
+    "Ibert"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "darius_milhaud",
+   "name": "Darius Milhaud",
+   "aliases": [
+    "Milhaud"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arthur_honegger",
+   "name": "Arthur Honegger",
+   "aliases": [
+    "Honegger"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "francis_poulenc",
+   "name": "Francis Poulenc",
+   "aliases": [
+    "Poulenc"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "georges_auric",
+   "name": "Georges Auric",
+   "aliases": [
+    "Auric"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "germaine_tailleferre",
+   "name": "Germaine Tailleferre",
+   "aliases": [
+    "Tailleferre"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "louis_durey",
+   "name": "Louis Durey",
+   "aliases": [
+    "Durey"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lili_boulanger",
+   "name": "Lili Boulanger",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nadia_boulanger",
+   "name": "Nadia Boulanger",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "olivier_messiaen",
+   "name": "Olivier Messiaen",
+   "aliases": [
+    "Messiaen"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "henri_dutilleux",
+   "name": "Henri Dutilleux",
+   "aliases": [
+    "Dutilleux"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pierre_boulez",
+   "name": "Pierre Boulez",
+   "aliases": [
+    "Boulez"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "iannis_xenakis",
+   "name": "Iannis Xenakis",
+   "aliases": [
+    "Xenakis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jean_francaix",
+   "name": "Jean Françaix",
+   "aliases": [
+    "Françaix"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pierre_schaeffer",
+   "name": "Pierre Schaeffer",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "edgard_varese",
+   "name": "Edgard Varèse",
+   "aliases": [
+    "Varèse",
+    "Edgar Varese"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "igor_stravinsky",
+   "name": "Igor Stravinsky",
+   "aliases": [
+    "Stravinsky",
+    "Stravinksy",
+    "Strawinsky",
+    "Stravinski",
+    "Igor Strawinsky"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sergei_prokofiev",
+   "name": "Sergei Prokofiev",
+   "aliases": [
+    "Prokofiev",
+    "Prokofieff",
+    "Prokofjew",
+    "Sergey Prokofiev",
+    "Serge Prokofiev"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "dmitri_shostakovich",
+   "name": "Dmitri Shostakovich",
+   "aliases": [
+    "Shostakovich",
+    "Schostakowitsch",
+    "Chostakovitch",
+    "Shostakovitch",
+    "Dmitry Shostakovich"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "aram_khachaturian",
+   "name": "Aram Khachaturian",
+   "aliases": [
+    "Khachaturian",
+    "Khatchaturian",
+    "Chatschaturjan",
+    "Khachaturyan"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dmitry_kabalevsky",
+   "name": "Dmitry Kabalevsky",
+   "aliases": [
+    "Kabalevsky"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nikolai_myaskovsky",
+   "name": "Nikolai Myaskovsky",
+   "aliases": [
+    "Myaskovsky",
+    "Miaskovsky"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "georgy_sviridov",
+   "name": "Georgy Sviridov",
+   "aliases": [
+    "Sviridov"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "alfred_schnittke",
+   "name": "Alfred Schnittke",
+   "aliases": [
+    "Schnittke"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sofia_gubaidulina",
+   "name": "Sofia Gubaidulina",
+   "aliases": [
+    "Gubaidulina"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rodion_shchedrin",
+   "name": "Rodion Shchedrin",
+   "aliases": [
+    "Shchedrin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "edison_denisov",
+   "name": "Edison Denisov",
+   "aliases": [
+    "Denisov"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "galina_ustvolskaya",
+   "name": "Galina Ustvolskaya",
+   "aliases": [
+    "Ustvolskaya"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gia_kancheli",
+   "name": "Gia Kancheli",
+   "aliases": [
+    "Kancheli"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "uzeyir_hajibeyov",
+   "name": "Uzeyir Hajibeyov",
+   "aliases": [
+    "Hajibeyov",
+    "Uzeyir Hajibeyli",
+    "Hajibeyli"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fikret_amirov",
+   "name": "Fikret Amirov",
+   "aliases": [
+    "Amirov"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bela_bartok",
+   "name": "Béla Bartók",
+   "aliases": [
+    "Bartók"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "zoltan_kodaly",
+   "name": "Zoltán Kodály",
+   "aliases": [
+    "Kodály"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "erno_dohnanyi",
+   "name": "Ernő Dohnányi",
+   "aliases": [
+    "Dohnányi",
+    "Ernst von Dohnányi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gyorgy_ligeti",
+   "name": "György Ligeti",
+   "aliases": [
+    "Ligeti"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gyorgy_kurtag",
+   "name": "György Kurtág",
+   "aliases": [
+    "Kurtág"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "karol_szymanowski",
+   "name": "Karol Szymanowski",
+   "aliases": [
+    "Szymanowski"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "witold_lutos_awski",
+   "name": "Witold Lutosławski",
+   "aliases": [
+    "Lutosławski",
+    "Lutoslawski"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "krzysztof_penderecki",
+   "name": "Krzysztof Penderecki",
+   "aliases": [
+    "Penderecki"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "henryk_gorecki",
+   "name": "Henryk Górecki",
+   "aliases": [
+    "Górecki",
+    "Henryk Mikołaj Górecki"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "wojciech_kilar",
+   "name": "Wojciech Kilar",
+   "aliases": [
+    "Kilar"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "grazyna_bacewicz",
+   "name": "Grażyna Bacewicz",
+   "aliases": [
+    "Bacewicz"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "andrzej_panufnik",
+   "name": "Andrzej Panufnik",
+   "aliases": [
+    "Panufnik"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arnold_schoenberg",
+   "name": "Arnold Schoenberg",
+   "aliases": [
+    "Schoenberg",
+    "Schönberg",
+    "Arnold Schönberg",
+    "Shoenberg"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "alban_berg",
+   "name": "Alban Berg",
+   "aliases": [
+    "Berg"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "anton_webern",
+   "name": "Anton Webern",
+   "aliases": [
+    "Webern",
+    "Anton von Webern"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "paul_hindemith",
+   "name": "Paul Hindemith",
+   "aliases": [
+    "Hindemith"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "carl_orff",
+   "name": "Carl Orff",
+   "aliases": [
+    "Orff"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kurt_weill",
+   "name": "Kurt Weill",
+   "aliases": [
+    "Weill"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hanns_eisler",
+   "name": "Hanns Eisler",
+   "aliases": [
+    "Eisler"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "karlheinz_stockhausen",
+   "name": "Karlheinz Stockhausen",
+   "aliases": [
+    "Stockhausen"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hans_werner_henze",
+   "name": "Hans Werner Henze",
+   "aliases": [
+    "Henze"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wolfgang_rihm",
+   "name": "Wolfgang Rihm",
+   "aliases": [
+    "Rihm"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "helmut_lachenmann",
+   "name": "Helmut Lachenmann",
+   "aliases": [
+    "Lachenmann"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bernd_alois_zimmermann",
+   "name": "Bernd Alois Zimmermann",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ottorino_respighi",
+   "name": "Ottorino Respighi",
+   "aliases": [
+    "Respighi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ferruccio_busoni",
+   "name": "Ferruccio Busoni",
+   "aliases": [
+    "Busoni"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "alfredo_casella",
+   "name": "Alfredo Casella",
+   "aliases": [
+    "Casella"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gian_francesco_malipiero",
+   "name": "Gian Francesco Malipiero",
+   "aliases": [
+    "Malipiero"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "luigi_dallapiccola",
+   "name": "Luigi Dallapiccola",
+   "aliases": [
+    "Dallapiccola"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "luigi_nono",
+   "name": "Luigi Nono",
+   "aliases": [
+    "Nono"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "luciano_berio",
+   "name": "Luciano Berio",
+   "aliases": [
+    "Berio"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bruno_maderna",
+   "name": "Bruno Maderna",
+   "aliases": [
+    "Maderna"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "giacinto_scelsi",
+   "name": "Giacinto Scelsi",
+   "aliases": [
+    "Scelsi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "salvatore_sciarrino",
+   "name": "Salvatore Sciarrino",
+   "aliases": [
+    "Sciarrino"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nino_rota",
+   "name": "Nino Rota",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "amilcare_ponchielli",
+   "name": "Amilcare Ponchielli",
+   "aliases": [
+    "Ponchielli"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arrigo_boito",
+   "name": "Arrigo Boito",
+   "aliases": [
+    "Boito"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "giacomo_puccini",
+   "name": "Giacomo Puccini",
+   "aliases": [
+    "Puccini"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ruggero_leoncavallo",
+   "name": "Ruggero Leoncavallo",
+   "aliases": [
+    "Leoncavallo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pietro_mascagni",
+   "name": "Pietro Mascagni",
+   "aliases": [
+    "Mascagni"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "umberto_giordano",
+   "name": "Umberto Giordano",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "francesco_cilea",
+   "name": "Francesco Cilea",
+   "aliases": [
+    "Cilea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ludovico_einaudi",
+   "name": "Ludovico Einaudi",
+   "aliases": [
+    "Einaudi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "manuel_de_falla",
+   "name": "Manuel de Falla",
+   "aliases": [
+    "Falla",
+    "de Falla"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "joaquin_rodrigo",
+   "name": "Joaquín Rodrigo",
+   "aliases": [
+    "Rodrigo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "joaquin_turina",
+   "name": "Joaquín Turina",
+   "aliases": [
+    "Turina"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "federico_mompou",
+   "name": "Federico Mompou",
+   "aliases": [
+    "Mompou"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ralph_vaughan_williams",
+   "name": "Ralph Vaughan Williams",
+   "aliases": [
+    "Vaughan Williams",
+    "Vaughn Williams",
+    "RVW"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gustav_holst",
+   "name": "Gustav Holst",
+   "aliases": [
+    "Holst"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "benjamin_britten",
+   "name": "Benjamin Britten",
+   "aliases": [
+    "Britten"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "william_walton",
+   "name": "William Walton",
+   "aliases": [
+    "Walton",
+    "Sir William Walton"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "michael_tippett",
+   "name": "Michael Tippett",
+   "aliases": [
+    "Tippett"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arnold_bax",
+   "name": "Arnold Bax",
+   "aliases": [
+    "Bax"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "frank_bridge",
+   "name": "Frank Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "john_ireland",
+   "name": "John Ireland",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "peter_warlock",
+   "name": "Peter Warlock",
+   "aliases": [
+    "Warlock"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gerald_finzi",
+   "name": "Gerald Finzi",
+   "aliases": [
+    "Finzi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "herbert_howells",
+   "name": "Herbert Howells",
+   "aliases": [
+    "Howells"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "george_butterworth",
+   "name": "George Butterworth",
+   "aliases": [
+    "Butterworth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arthur_bliss",
+   "name": "Arthur Bliss",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "eric_coates",
+   "name": "Eric Coates",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "malcolm_arnold",
+   "name": "Malcolm Arnold",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rebecca_clarke",
+   "name": "Rebecca Clarke",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "peter_maxwell_davies",
+   "name": "Peter Maxwell Davies",
+   "aliases": [
+    "Maxwell Davies"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "harrison_birtwistle",
+   "name": "Harrison Birtwistle",
+   "aliases": [
+    "Birtwistle"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "john_tavener",
+   "name": "John Tavener",
+   "aliases": [
+    "Tavener"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "john_rutter",
+   "name": "John Rutter",
+   "aliases": [
+    "Rutter"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "karl_jenkins",
+   "name": "Karl Jenkins",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "thomas_ades",
+   "name": "Thomas Adès",
+   "aliases": [
+    "Adès"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "michael_nyman",
+   "name": "Michael Nyman",
+   "aliases": [
+    "Nyman"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gavin_bryars",
+   "name": "Gavin Bryars",
+   "aliases": [
+    "Bryars"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "judith_weir",
+   "name": "Judith Weir",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "james_macmillan",
+   "name": "James MacMillan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bob_chilcott",
+   "name": "Bob Chilcott",
+   "aliases": [
+    "Chilcott"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "anna_clyne",
+   "name": "Anna Clyne",
+   "aliases": [
+    "Clyne"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arvo_part",
+   "name": "Arvo Pärt",
+   "aliases": [
+    "Pärt"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "veljo_tormis",
+   "name": "Veljo Tormis",
+   "aliases": [
+    "Tormis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "peteris_vasks",
+   "name": "Pēteris Vasks",
+   "aliases": [
+    "Vasks"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eriks_esenvalds",
+   "name": "Ēriks Ešenvalds",
+   "aliases": [
+    "Ešenvalds"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "einojuhani_rautavaara",
+   "name": "Einojuhani Rautavaara",
+   "aliases": [
+    "Rautavaara"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kaija_saariaho",
+   "name": "Kaija Saariaho",
+   "aliases": [
+    "Saariaho"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "magnus_lindberg",
+   "name": "Magnus Lindberg",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "esa_pekka_salonen",
+   "name": "Esa-Pekka Salonen",
+   "aliases": [
+    "Salonen"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "per_n_rgard",
+   "name": "Per Nørgård",
+   "aliases": [
+    "Nørgård",
+    "Norgard"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "anna_thorvaldsdottir",
+   "name": "Anna Thorvaldsdottir",
+   "aliases": [
+    "Thorvaldsdottir",
+    "Anna Þorvaldsdóttir"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "johann_johannsson",
+   "name": "Jóhann Jóhannsson",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "olafur_arnalds",
+   "name": "Ólafur Arnalds",
+   "aliases": [
+    "Arnalds"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "max_richter",
+   "name": "Max Richter",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "nils_frahm",
+   "name": "Nils Frahm",
+   "aliases": [
+    "Frahm"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mikis_theodorakis",
+   "name": "Mikis Theodorakis",
+   "aliases": [
+    "Theodorakis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nikos_skalkottas",
+   "name": "Nikos Skalkottas",
+   "aliases": [
+    "Skalkottas"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ahmed_adnan_saygun",
+   "name": "Ahmed Adnan Saygun",
+   "aliases": [
+    "Saygun"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "faz_l_say",
+   "name": "Fazıl Say",
+   "aliases": [
+    "Fazil Say"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pancho_vladigerov",
+   "name": "Pancho Vladigerov",
+   "aliases": [
+    "Vladigerov"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "stevan_mokranjac",
+   "name": "Stevan Mokranjac",
+   "aliases": [
+    "Mokranjac"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dora_pejacevic",
+   "name": "Dora Pejačević",
+   "aliases": [
+    "Pejačević"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "paul_ben_haim",
+   "name": "Paul Ben-Haim",
+   "aliases": [
+    "Ben-Haim"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "george_gershwin",
+   "name": "George Gershwin",
+   "aliases": [
+    "Gershwin"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "aaron_copland",
+   "name": "Aaron Copland",
+   "aliases": [
+    "Copland",
+    "Aaron Copeland",
+    "Copeland"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "leonard_bernstein",
+   "name": "Leonard Bernstein",
+   "aliases": [
+    "Bernstein",
+    "Lenny Bernstein"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "samuel_barber",
+   "name": "Samuel Barber",
+   "aliases": [
+    "Barber"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "charles_ives",
+   "name": "Charles Ives",
+   "aliases": [
+    "Ives"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "john_cage",
+   "name": "John Cage",
+   "aliases": [
+    "Cage"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "philip_glass",
+   "name": "Philip Glass",
+   "aliases": [
+    "Glass",
+    "Phillip Glass"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "steve_reich",
+   "name": "Steve Reich",
+   "aliases": [
+    "Reich"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "terry_riley",
+   "name": "Terry Riley",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "la_monte_young",
+   "name": "La Monte Young",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "john_adams",
+   "name": "John Adams",
+   "aliases": [
+    "Adams",
+    "John Coolidge Adams"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "john_luther_adams",
+   "name": "John Luther Adams",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "morton_feldman",
+   "name": "Morton Feldman",
+   "aliases": [
+    "Feldman"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lou_harrison",
+   "name": "Lou Harrison",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "henry_cowell",
+   "name": "Henry Cowell",
+   "aliases": [
+    "Cowell"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "harry_partch",
+   "name": "Harry Partch",
+   "aliases": [
+    "Partch"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "elliott_carter",
+   "name": "Elliott Carter",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "milton_babbitt",
+   "name": "Milton Babbitt",
+   "aliases": [
+    "Babbitt"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ned_rorem",
+   "name": "Ned Rorem",
+   "aliases": [
+    "Rorem"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gian_carlo_menotti",
+   "name": "Gian Carlo Menotti",
+   "aliases": [
+    "Menotti"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "virgil_thomson",
+   "name": "Virgil Thomson",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "roy_harris",
+   "name": "Roy Harris",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "william_schuman",
+   "name": "William Schuman",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "howard_hanson",
+   "name": "Howard Hanson",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "walter_piston",
+   "name": "Walter Piston",
+   "aliases": [
+    "Piston"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "leroy_anderson",
+   "name": "Leroy Anderson",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ferde_grofe",
+   "name": "Ferde Grofé",
+   "aliases": [
+    "Grofé"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "charles_tomlinson_griffes",
+   "name": "Charles Tomlinson Griffes",
+   "aliases": [
+    "Griffes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "conlon_nancarrow",
+   "name": "Conlon Nancarrow",
+   "aliases": [
+    "Nancarrow"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "george_crumb",
+   "name": "George Crumb",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pauline_oliveros",
+   "name": "Pauline Oliveros",
+   "aliases": [
+    "Oliveros"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "meredith_monk",
+   "name": "Meredith Monk",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "john_corigliano",
+   "name": "John Corigliano",
+   "aliases": [
+    "Corigliano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "joan_tower",
+   "name": "Joan Tower",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jennifer_higdon",
+   "name": "Jennifer Higdon",
+   "aliases": [
+    "Higdon"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "caroline_shaw",
+   "name": "Caroline Shaw",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "missy_mazzoli",
+   "name": "Missy Mazzoli",
+   "aliases": [
+    "Mazzoli"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nico_muhly",
+   "name": "Nico Muhly",
+   "aliases": [
+    "Muhly"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eric_whitacre",
+   "name": "Eric Whitacre",
+   "aliases": [
+    "Whitacre"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "morten_lauridsen",
+   "name": "Morten Lauridsen",
+   "aliases": [
+    "Lauridsen"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "david_lang",
+   "name": "David Lang",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "julia_wolfe",
+   "name": "Julia Wolfe",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "william_bolcom",
+   "name": "William Bolcom",
+   "aliases": [
+    "Bolcom"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "aaron_jay_kernis",
+   "name": "Aaron Jay Kernis",
+   "aliases": [
+    "Kernis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "christopher_rouse",
+   "name": "Christopher Rouse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "augusta_read_thomas",
+   "name": "Augusta Read Thomas",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "florence_price",
+   "name": "Florence Price",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "william_grant_still",
+   "name": "William Grant Still",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "samuel_adler",
+   "name": "Samuel Adler",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "osvaldo_golijov",
+   "name": "Osvaldo Golijov",
+   "aliases": [
+    "Golijov"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "heitor_villa_lobos",
+   "name": "Heitor Villa-Lobos",
+   "aliases": [
+    "Villa-Lobos"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "astor_piazzolla",
+   "name": "Astor Piazzolla",
+   "aliases": [
+    "Piazzolla",
+    "Piazzola"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "alberto_ginastera",
+   "name": "Alberto Ginastera",
+   "aliases": [
+    "Ginastera"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "carlos_chavez",
+   "name": "Carlos Chávez",
+   "aliases": [
+    "Chávez"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "silvestre_revueltas",
+   "name": "Silvestre Revueltas",
+   "aliases": [
+    "Revueltas"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "manuel_ponce",
+   "name": "Manuel Ponce",
+   "aliases": [
+    "Manuel María Ponce"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arturo_marquez",
+   "name": "Arturo Márquez",
+   "aliases": [
+    "Márquez"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "camargo_guarnieri",
+   "name": "Camargo Guarnieri",
+   "aliases": [
+    "Guarnieri"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ernesto_lecuona",
+   "name": "Ernesto Lecuona",
+   "aliases": [
+    "Lecuona"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "leo_brouwer",
+   "name": "Leo Brouwer",
+   "aliases": [
+    "Brouwer"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "agustin_barrios",
+   "name": "Agustín Barrios",
+   "aliases": [
+    "Barrios Mangoré",
+    "Agustín Barrios Mangoré"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gabriela_ortiz",
+   "name": "Gabriela Ortiz",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "r_murray_schafer",
+   "name": "R. Murray Schafer",
+   "aliases": [
+    "Murray Schafer"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "claude_vivier",
+   "name": "Claude Vivier",
+   "aliases": [
+    "Vivier"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "healey_willan",
+   "name": "Healey Willan",
+   "aliases": [
+    "Willan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "calixa_lavallee",
+   "name": "Calixa Lavallée",
+   "aliases": [
+    "Lavallée"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "percy_grainger",
+   "name": "Percy Grainger",
+   "aliases": [
+    "Grainger"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "peter_sculthorpe",
+   "name": "Peter Sculthorpe",
+   "aliases": [
+    "Sculthorpe"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "douglas_lilburn",
+   "name": "Douglas Lilburn",
+   "aliases": [
+    "Lilburn"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "brett_dean",
+   "name": "Brett Dean",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "toru_takemitsu",
+   "name": "Toru Takemitsu",
+   "aliases": [
+    "Takemitsu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "akira_ifukube",
+   "name": "Akira Ifukube",
+   "aliases": [
+    "Ifukube"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "toshio_hosokawa",
+   "name": "Toshio Hosokawa",
+   "aliases": [
+    "Hosokawa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kosaku_yamada",
+   "name": "Kosaku Yamada",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "yasushi_akutagawa",
+   "name": "Yasushi Akutagawa",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tan_dun",
+   "name": "Tan Dun",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "chen_yi",
+   "name": "Chen Yi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "zhou_long",
+   "name": "Zhou Long",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bright_sheng",
+   "name": "Bright Sheng",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "xian_xinghai",
+   "name": "Xian Xinghai",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "he_zhanhao",
+   "name": "He Zhanhao",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chen_gang",
+   "name": "Chen Gang",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "huang_ruo",
+   "name": "Huang Ruo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "isang_yun",
+   "name": "Isang Yun",
+   "aliases": [
+    "Yun Isang"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "unsuk_chin",
+   "name": "Unsuk Chin",
+   "aliases": [
+    "Chin Unsuk"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tyagaraja",
+   "name": "Tyagaraja",
+   "aliases": [
+    "Thyagaraja",
+    "Tyagayya",
+    "Saint Tyagaraja"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "muthuswami_dikshitar",
+   "name": "Muthuswami Dikshitar",
+   "aliases": [
+    "Dikshitar",
+    "Muthuswamy Dikshitar"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "syama_sastri",
+   "name": "Syama Sastri",
+   "aliases": [
+    "Shyama Shastri",
+    "Syama Shastri"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "purandara_dasa",
+   "name": "Purandara Dasa",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tansen",
+   "name": "Tansen",
+   "aliases": [
+    "Mian Tansen",
+    "Miyan Tansen"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "swathi_thirunal",
+   "name": "Swathi Thirunal",
+   "aliases": [
+    "Thirunal",
+    "Swathi Thirunal Rama Varma",
+    "Swati Tirunal"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ravi_shankar",
+   "name": "Ravi Shankar",
+   "aliases": [
+    "Pandit Ravi Shankar"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fela_sowande",
+   "name": "Fela Sowande",
+   "aliases": [
+    "Sowande"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "akin_euba",
+   "name": "Akin Euba",
+   "aliases": [
+    "Euba"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "joshua_uzoigwe",
+   "name": "Joshua Uzoigwe",
+   "aliases": [
+    "Uzoigwe"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ephraim_amu",
+   "name": "Ephraim Amu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "halim_el_dabh",
+   "name": "Halim El-Dabh",
+   "aliases": [
+    "El-Dabh"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kevin_volans",
+   "name": "Kevin Volans",
+   "aliases": [
+    "Volans"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gamal_abdel_rahim",
+   "name": "Gamal Abdel-Rahim",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ernest_bloch",
+   "name": "Ernest Bloch",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "carl_ruggles",
+   "name": "Carl Ruggles",
+   "aliases": [
+    "Ruggles"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ruth_crawford_seeger",
+   "name": "Ruth Crawford Seeger",
+   "aliases": [
+    "Ruth Crawford"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "george_antheil",
+   "name": "George Antheil",
+   "aliases": [
+    "Antheil"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "alan_hovhaness",
+   "name": "Alan Hovhaness",
+   "aliases": [
+    "Hovhaness"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vincent_persichetti",
+   "name": "Vincent Persichetti",
+   "aliases": [
+    "Persichetti"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "morton_gould",
+   "name": "Morton Gould",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kalevi_aho",
+   "name": "Kalevi Aho",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "allan_pettersson",
+   "name": "Allan Pettersson",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ole_bull",
+   "name": "Ole Bull",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "fritz_kreisler",
+   "name": "Fritz Kreisler",
+   "aliases": [
+    "Kreisler"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eugene_ysaye",
+   "name": "Eugène Ysaÿe",
+   "aliases": [
+    "Ysaÿe"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "henri_vieuxtemps",
+   "name": "Henri Vieuxtemps",
+   "aliases": [
+    "Vieuxtemps"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "joseph_joachim",
+   "name": "Joseph Joachim",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "vasily_kalinnikov",
+   "name": "Vasily Kalinnikov",
+   "aliases": [
+    "Kalinnikov"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dmitry_bortniansky",
+   "name": "Dmitry Bortniansky",
+   "aliases": [
+    "Bortniansky",
+    "Dmytro Bortniansky"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "valentin_silvestrov",
+   "name": "Valentin Silvestrov",
+   "aliases": [
+    "Silvestrov"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mykola_lysenko",
+   "name": "Mykola Lysenko",
+   "aliases": [
+    "Lysenko"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mykola_leontovych",
+   "name": "Mykola Leontovych",
+   "aliases": [
+    "Leontovych",
+    "Leontovich"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "myroslav_skoryk",
+   "name": "Myroslav Skoryk",
+   "aliases": [
+    "Skoryk"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "borys_lyatoshynsky",
+   "name": "Borys Lyatoshynsky",
+   "aliases": [
+    "Lyatoshynsky",
+    "Boris Lyatoshinsky"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mieczys_aw_weinberg",
+   "name": "Mieczysław Weinberg",
+   "aliases": [
+    "Moisei Vainberg",
+    "Mieczyslaw Weinberg"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arno_babajanian",
+   "name": "Arno Babajanian",
+   "aliases": [
+    "Babajanian",
+    "Arno Babadjanian"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "alexander_arutiunian",
+   "name": "Alexander Arutiunian",
+   "aliases": [
+    "Arutiunian",
+    "Alexander Harutyunyan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tigran_mansurian",
+   "name": "Tigran Mansurian",
+   "aliases": [
+    "Mansurian"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zakaria_paliashvili",
+   "name": "Zakaria Paliashvili",
+   "aliases": [
+    "Paliashvili"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kara_karayev",
+   "name": "Kara Karayev",
+   "aliases": [
+    "Karayev",
+    "Gara Garayev"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "georg_bohm",
+   "name": "Georg Böhm",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "andre_campra",
+   "name": "André Campra",
+   "aliases": [
+    "Campra"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "john_blow",
+   "name": "John Blow",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jan_pieterszoon_sweelinck",
+   "name": "Jan Pieterszoon Sweelinck",
+   "aliases": [
+    "Sweelinck"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "salamone_rossi",
+   "name": "Salamone Rossi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "luca_marenzio",
+   "name": "Luca Marenzio",
+   "aliases": [
+    "Marenzio"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "adrian_willaert",
+   "name": "Adrian Willaert",
+   "aliases": [
+    "Willaert"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "thomas_tomkins",
+   "name": "Thomas Tomkins",
+   "aliases": [
+    "Tomkins"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "john_taverner",
+   "name": "John Taverner",
+   "aliases": [
+    "Taverner"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "francisco_guerrero",
+   "name": "Francisco Guerrero",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cristobal_de_morales",
+   "name": "Cristóbal de Morales",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "antonio_de_cabezon",
+   "name": "Antonio de Cabezón",
+   "aliases": [
+    "Cabezón"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gaspar_sanz",
+   "name": "Gaspar Sanz",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jan_ladislav_dussek",
+   "name": "Jan Ladislav Dussek",
+   "aliases": [
+    "Dussek"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "johann_baptist_wanhal",
+   "name": "Johann Baptist Wanhal",
+   "aliases": [
+    "Wanhal",
+    "Vanhal",
+    "Jan Křtitel Vaňhal"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "joseph_martin_kraus",
+   "name": "Joseph Martin Kraus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "franz_xaver_sussmayr",
+   "name": "Franz Xaver Süssmayr",
+   "aliases": [
+    "Süssmayr"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ignaz_moscheles",
+   "name": "Ignaz Moscheles",
+   "aliases": [
+    "Moscheles"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ferdinand_ries",
+   "name": "Ferdinand Ries",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sigismond_thalberg",
+   "name": "Sigismond Thalberg",
+   "aliases": [
+    "Thalberg"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "charles_valentin_alkan",
+   "name": "Charles-Valentin Alkan",
+   "aliases": [
+    "Alkan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "carl_reinecke",
+   "name": "Carl Reinecke",
+   "aliases": [
+    "Reinecke"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "joachim_raff",
+   "name": "Joachim Raff",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "carl_loewe",
+   "name": "Carl Loewe",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "otto_nicolai",
+   "name": "Otto Nicolai",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "friedrich_von_flotow",
+   "name": "Friedrich von Flotow",
+   "aliases": [
+    "Flotow"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ernst_krenek",
+   "name": "Ernst Krenek",
+   "aliases": [
+    "Krenek"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "franz_schreker",
+   "name": "Franz Schreker",
+   "aliases": [
+    "Schreker"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "viktor_ullmann",
+   "name": "Viktor Ullmann",
+   "aliases": [
+    "Ullmann"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "erwin_schulhoff",
+   "name": "Erwin Schulhoff",
+   "aliases": [
+    "Schulhoff"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "josef_rheinberger",
+   "name": "Josef Rheinberger",
+   "aliases": [
+    "Rheinberger"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "benjamin_godard",
+   "name": "Benjamin Godard",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "andre_messager",
+   "name": "André Messager",
+   "aliases": [
+    "Messager"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gustave_charpentier",
+   "name": "Gustave Charpentier",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "florent_schmitt",
+   "name": "Florent Schmitt",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "maurice_durufle",
+   "name": "Maurice Duruflé",
+   "aliases": [
+    "Duruflé"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jehan_alain",
+   "name": "Jehan Alain",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "marcel_dupre",
+   "name": "Marcel Dupré",
+   "aliases": [
+    "Dupré"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "andre_jolivet",
+   "name": "André Jolivet",
+   "aliases": [
+    "Jolivet"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gerard_grisey",
+   "name": "Gérard Grisey",
+   "aliases": [
+    "Grisey"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tristan_murail",
+   "name": "Tristan Murail",
+   "aliases": [
+    "Murail"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "joseph_canteloube",
+   "name": "Joseph Canteloube",
+   "aliases": [
+    "Canteloube"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mel_bonis",
+   "name": "Mel Bonis",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "giuseppe_martucci",
+   "name": "Giuseppe Martucci",
+   "aliases": [
+    "Martucci"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ermanno_wolf_ferrari",
+   "name": "Ermanno Wolf-Ferrari",
+   "aliases": [
+    "Wolf-Ferrari"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "franco_alfano",
+   "name": "Franco Alfano",
+   "aliases": [
+    "Alfano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mario_castelnuovo_tedesco",
+   "name": "Mario Castelnuovo-Tedesco",
+   "aliases": [
+    "Castelnuovo-Tedesco"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "goffredo_petrassi",
+   "name": "Goffredo Petrassi",
+   "aliases": [
+    "Petrassi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "giovanni_sollima",
+   "name": "Giovanni Sollima",
+   "aliases": [
+    "Sollima"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "alfredo_catalani",
+   "name": "Alfredo Catalani",
+   "aliases": [
+    "Catalani"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "saverio_mercadante",
+   "name": "Saverio Mercadante",
+   "aliases": [
+    "Mercadante"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gaspare_spontini",
+   "name": "Gaspare Spontini",
+   "aliases": [
+    "Spontini"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "federico_moreno_torroba",
+   "name": "Federico Moreno Torroba",
+   "aliases": [
+    "Moreno Torroba"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "xavier_montsalvatge",
+   "name": "Xavier Montsalvatge",
+   "aliases": [
+    "Montsalvatge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "roberto_gerhard",
+   "name": "Roberto Gerhard",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cristobal_halffter",
+   "name": "Cristóbal Halffter",
+   "aliases": [
+    "Halffter"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "antonio_lauro",
+   "name": "Antonio Lauro",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "carlos_guastavino",
+   "name": "Carlos Guastavino",
+   "aliases": [
+    "Guastavino"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "alberto_nepomuceno",
+   "name": "Alberto Nepomuceno",
+   "aliases": [
+    "Nepomuceno"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "francisco_mignone",
+   "name": "Francisco Mignone",
+   "aliases": [
+    "Mignone"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jose_pablo_moncayo",
+   "name": "José Pablo Moncayo",
+   "aliases": [
+    "Moncayo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "julian_carrillo",
+   "name": "Julián Carrillo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tania_leon",
+   "name": "Tania León",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "toshiro_mayuzumi",
+   "name": "Toshiro Mayuzumi",
+   "aliases": [
+    "Mayuzumi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "takashi_yoshimatsu",
+   "name": "Takashi Yoshimatsu",
+   "aliases": [
+    "Yoshimatsu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chen_qigang",
+   "name": "Chen Qigang",
+   "aliases": [
+    "Qigang Chen"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ma_sicong",
+   "name": "Ma Sicong",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "liu_tianhua",
+   "name": "Liu Tianhua",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ahn_eak_tai",
+   "name": "Ahn Eak-tai",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lucrecia_kasilag",
+   "name": "Lucrecia Kasilag",
+   "aliases": [
+    "Kasilag"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ayo_bankole",
+   "name": "Ayo Bankole",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "justinian_tamusuza",
+   "name": "Justinian Tamusuza",
+   "aliases": [
+    "Tamusuza"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cemal_resit_rey",
+   "name": "Cemal Reşit Rey",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ulvi_cemal_erkin",
+   "name": "Ulvi Cemal Erkin",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "naji_hakim",
+   "name": "Naji Hakim",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ludwig_minkus",
+   "name": "Ludwig Minkus",
+   "aliases": [
+    "Minkus",
+    "Léon Minkus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cesare_pugni",
+   "name": "Cesare Pugni",
+   "aliases": [
+    "Pugni"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "peter_schickele",
+   "name": "Peter Schickele",
+   "aliases": [],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Elton John",
+   "note": "pop musician"
+  },
+  {
+   "name": "The Beatles",
+   "note": "pop band"
+  },
+  {
+   "name": "Freddie Mercury",
+   "note": "rock musician"
+  },
+  {
+   "name": "Elvis Presley",
+   "note": "singer"
+  },
+  {
+   "name": "Michael Jackson",
+   "note": "pop singer"
+  },
+  {
+   "name": "Taylor Swift",
+   "note": "pop singer"
+  },
+  {
+   "name": "Beyoncé",
+   "note": "pop singer"
+  },
+  {
+   "name": "Madonna",
+   "note": "pop singer"
+  },
+  {
+   "name": "Bob Dylan",
+   "note": "songwriter"
+  },
+  {
+   "name": "Prince",
+   "note": "pop musician"
+  },
+  {
+   "name": "David Bowie",
+   "note": "rock musician"
+  },
+  {
+   "name": "Louis Armstrong",
+   "note": "jazz musician"
+  },
+  {
+   "name": "Miles Davis",
+   "note": "jazz musician"
+  },
+  {
+   "name": "John Coltrane",
+   "note": "jazz musician"
+  },
+  {
+   "name": "Thelonious Monk",
+   "note": "jazz musician"
+  },
+  {
+   "name": "Charlie Parker",
+   "note": "jazz musician"
+  },
+  {
+   "name": "Dave Brubeck",
+   "note": "jazz musician"
+  },
+  {
+   "name": "Herbie Hancock",
+   "note": "jazz musician"
+  },
+  {
+   "name": "Yanni",
+   "note": "new-age musician"
+  },
+  {
+   "name": "Vangelis",
+   "note": "electronic and film composer"
+  },
+  {
+   "name": "Enya",
+   "note": "new-age singer"
+  },
+  {
+   "name": "Kenny G",
+   "note": "saxophonist"
+  },
+  {
+   "name": "Richard Clayderman",
+   "note": "pianist and performer"
+  },
+  {
+   "name": "André Rieu",
+   "note": "violinist and bandleader"
+  },
+  {
+   "name": "Andrea Bocelli",
+   "note": "singer"
+  },
+  {
+   "name": "Luciano Pavarotti",
+   "note": "singer"
+  },
+  {
+   "name": "Plácido Domingo",
+   "note": "singer"
+  },
+  {
+   "name": "José Carreras",
+   "note": "singer"
+  },
+  {
+   "name": "Maria Callas",
+   "note": "singer"
+  },
+  {
+   "name": "Enrico Caruso",
+   "note": "singer"
+  },
+  {
+   "name": "Renée Fleming",
+   "note": "singer"
+  },
+  {
+   "name": "Cecilia Bartoli",
+   "note": "singer"
+  },
+  {
+   "name": "Yo-Yo Ma",
+   "note": "cellist"
+  },
+  {
+   "name": "Lang Lang",
+   "note": "pianist"
+  },
+  {
+   "name": "Yuja Wang",
+   "note": "pianist"
+  },
+  {
+   "name": "Martha Argerich",
+   "note": "pianist"
+  },
+  {
+   "name": "Glenn Gould",
+   "note": "pianist"
+  },
+  {
+   "name": "Vladimir Horowitz",
+   "note": "pianist"
+  },
+  {
+   "name": "Arthur Rubinstein",
+   "note": "pianist"
+  },
+  {
+   "name": "Daniel Barenboim",
+   "note": "pianist and conductor"
+  },
+  {
+   "name": "Itzhak Perlman",
+   "note": "violinist"
+  },
+  {
+   "name": "Joshua Bell",
+   "note": "violinist"
+  },
+  {
+   "name": "Hilary Hahn",
+   "note": "violinist"
+  },
+  {
+   "name": "Anne-Sophie Mutter",
+   "note": "violinist"
+  },
+  {
+   "name": "Jascha Heifetz",
+   "note": "violinist"
+  },
+  {
+   "name": "Yehudi Menuhin",
+   "note": "violinist"
+  },
+  {
+   "name": "Jacqueline du Pré",
+   "note": "cellist"
+  },
+  {
+   "name": "Mstislav Rostropovich",
+   "note": "cellist"
+  },
+  {
+   "name": "Andrés Segovia",
+   "note": "guitarist"
+  },
+  {
+   "name": "Herbert von Karajan",
+   "note": "conductor"
+  },
+  {
+   "name": "Arturo Toscanini",
+   "note": "conductor"
+  },
+  {
+   "name": "Gustavo Dudamel",
+   "note": "conductor"
+  },
+  {
+   "name": "Simon Rattle",
+   "note": "conductor"
+  },
+  {
+   "name": "Leopold Stokowski",
+   "note": "conductor"
+  },
+  {
+   "name": "Georg Solti",
+   "note": "conductor"
+  },
+  {
+   "name": "Seiji Ozawa",
+   "note": "conductor"
+  },
+  {
+   "name": "Riccardo Muti",
+   "note": "conductor"
+  },
+  {
+   "name": "Carlos Kleiber",
+   "note": "conductor"
+  },
+  {
+   "name": "Antonio Stradivari",
+   "note": "violin maker"
+  },
+  {
+   "name": "Stradivarius",
+   "note": "a violin"
+  },
+  {
+   "name": "Steinway",
+   "note": "a piano maker"
+  },
+  {
+   "name": "Amadeus Quartet",
+   "note": "an ensemble"
+  },
+  {
+   "name": "PDQ Bach",
+   "note": "fictional parody composer"
+  },
+  {
+   "name": "Lorenzo Da Ponte",
+   "note": "librettist"
+  },
+  {
+   "name": "Emanuel Schikaneder",
+   "note": "librettist"
+  },
+  {
+   "name": "Constanze Mozart",
+   "note": "Mozart's wife"
+  },
+  {
+   "name": "Nannerl Mozart",
+   "note": "performer, Mozart's sister"
+  },
+  {
+   "name": "Beethoven's Fifth",
+   "note": "a symphony"
+  },
+  {
+   "name": "Für Elise",
+   "note": "a piece by Beethoven"
+  },
+  {
+   "name": "Moonlight Sonata",
+   "note": "a piece by Beethoven"
+  },
+  {
+   "name": "The Four Seasons",
+   "note": "a piece by Vivaldi"
+  },
+  {
+   "name": "Canon in D",
+   "note": "a piece by Pachelbel"
+  },
+  {
+   "name": "Swan Lake",
+   "note": "a ballet by Tchaikovsky"
+  },
+  {
+   "name": "The Nutcracker",
+   "note": "a ballet by Tchaikovsky"
+  },
+  {
+   "name": "Bolero",
+   "note": "a piece by Ravel"
+  },
+  {
+   "name": "Clair de Lune",
+   "note": "a piece by Debussy"
+  },
+  {
+   "name": "Messiah",
+   "note": "an oratorio by Handel"
+  },
+  {
+   "name": "The Magic Flute",
+   "note": "an opera by Mozart"
+  },
+  {
+   "name": "Carmen",
+   "note": "an opera by Bizet"
+  },
+  {
+   "name": "Ode to Joy",
+   "note": "a theme by Beethoven"
+  },
+  {
+   "name": "Symphony",
+   "note": "a form"
+  },
+  {
+   "name": "Sonata",
+   "note": "a form"
+  },
+  {
+   "name": "Concerto",
+   "note": "a form"
+  },
+  {
+   "name": "Opera",
+   "note": "a genre"
+  },
+  {
+   "name": "Orchestra",
+   "note": "an ensemble"
+  },
+  {
+   "name": "Conductor",
+   "note": "a role"
+  },
+  {
+   "name": "Maestro",
+   "note": "a title"
+  },
+  {
+   "name": "Baroque",
+   "note": "an era"
+  },
+  {
+   "name": "Romanticism",
+   "note": "an era"
+  },
+  {
+   "name": "Classical period",
+   "note": "an era"
+  },
+  {
+   "name": "Gregorian chant",
+   "note": "a genre"
+  },
+  {
+   "name": "Mozart Effect",
+   "note": "a claim, not a person"
+  },
+  {
+   "name": "Schroeder",
+   "note": "a fictional pianist (Peanuts)"
+  },
+  {
+   "name": "Lady Gaga",
+   "note": "pop singer"
+  },
+  {
+   "name": "Adele",
+   "note": "pop singer"
+  },
+  {
+   "name": "Ed Sheeran",
+   "note": "pop singer"
+  },
+  {
+   "name": "Billie Eilish",
+   "note": "pop singer"
+  },
+  {
+   "name": "Kanye West",
+   "note": "rapper"
+  },
+  {
+   "name": "Eminem",
+   "note": "rapper"
+  },
+  {
+   "name": "Liberace",
+   "note": "pianist and entertainer"
+  },
+  {
+   "name": "James Horner",
+   "note": "film composer"
+  },
+  {
+   "name": "Alan Silvestri",
+   "note": "film composer"
+  },
+  {
+   "name": "Thomas Newman",
+   "note": "film composer"
+  },
+  {
+   "name": "Ramin Djawadi",
+   "note": "film and TV composer"
+  },
+  {
+   "name": "Ludwig Göransson",
+   "note": "film composer"
+  },
+  {
+   "name": "Koji Kondo",
+   "note": "video game composer"
+  },
+  {
+   "name": "A. R. Rahman",
+   "note": "film composer"
+  },
+  {
+   "name": "Jean-Michel Jarre",
+   "note": "electronic musician"
+  },
+  {
+   "name": "Mike Oldfield",
+   "note": "rock musician"
+  },
+  {
+   "name": "Brian Eno",
+   "note": "ambient and pop musician"
+  },
+  {
+   "name": "Burt Bacharach",
+   "note": "pop songwriter"
+  },
+  {
+   "name": "Irving Berlin",
+   "note": "popular songwriter"
+  },
+  {
+   "name": "Cole Porter",
+   "note": "popular songwriter"
+  },
+  {
+   "name": "Richard Rodgers",
+   "note": "musical theatre composer"
+  },
+  {
+   "name": "Stephen Sondheim",
+   "note": "musical theatre composer"
+  },
+  {
+   "name": "Lin-Manuel Miranda",
+   "note": "musical theatre writer"
+  },
+  {
+   "name": "Alan Menken",
+   "note": "musical and film composer"
+  },
+  {
+   "name": "Ira Gershwin",
+   "note": "lyricist; George Gershwin counts"
+  },
+  {
+   "name": "Zubin Mehta",
+   "note": "conductor"
+  }
+ ],
+ "unsure": [
+  "John Williams",
+  "Hans Zimmer",
+  "Ennio Morricone",
+  "Joe Hisaishi",
+  "Howard Shore",
+  "Bernard Herrmann",
+  "Scott Joplin",
+  "John Philip Sousa",
+  "Andrew Lloyd Webber"
+ ],
+ "sources": []
+}

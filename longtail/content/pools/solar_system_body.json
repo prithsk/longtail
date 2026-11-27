@@ -1,0 +1,1609 @@
+{
+"promptId": "solar_system_body",
+"entries": [
+{
+"id": "mercury",
+"name": "Mercury",
+"aliases": [
+"Mercurio",
+"Mercure",
+"Merkur",
+"planet Mercury"
+],
+"fam": 4
+},
+{
+"id": "venus",
+"name": "Venus",
+"aliases": [
+"Venere",
+"planet Venus"
+],
+"fam": 5
+},
+{
+"id": "earth",
+"name": "Earth",
+"aliases": [
+"the Earth",
+"planet Earth",
+"Terra",
+"Tierra",
+"Terre",
+"Erde",
+"Tellus"
+],
+"fam": 5
+},
+{
+"id": "mars",
+"name": "Mars",
+"aliases": [
+"Marte",
+"the Red Planet",
+"red planet",
+"planet Mars"
+],
+"fam": 5
+},
+{
+"id": "jupiter",
+"name": "Jupiter",
+"aliases": [
+"Giove",
+"Jove",
+"planet Jupiter"
+],
+"fam": 5
+},
+{
+"id": "saturn",
+"name": "Saturn",
+"aliases": [
+"Saturno",
+"Saturne",
+"planet Saturn"
+],
+"fam": 5
+},
+{
+"id": "uranus",
+"name": "Uranus",
+"aliases": [
+"Urano",
+"planet Uranus"
+],
+"fam": 4
+},
+{
+"id": "neptune",
+"name": "Neptune",
+"aliases": [
+"Neptuno",
+"Netuno",
+"Nettuno",
+"Neptun",
+"planet Neptune"
+],
+"fam": 4
+},
+{
+"id": "pluto",
+"name": "Pluto",
+"aliases": [
+"Plutón",
+"Plutone",
+"Plutão",
+"134340 Pluto"
+],
+"fam": 4
+},
+{
+"id": "ceres",
+"name": "Ceres",
+"aliases": [
+"1 Ceres"
+],
+"fam": 3
+},
+{
+"id": "eris",
+"name": "Eris",
+"aliases": [
+"136199 Eris",
+"Xena"
+],
+"fam": 3
+},
+{
+"id": "haumea",
+"name": "Haumea",
+"aliases": [
+"136108 Haumea"
+],
+"fam": 2
+},
+{
+"id": "makemake",
+"name": "Makemake",
+"aliases": [
+"136472 Makemake"
+],
+"fam": 2
+},
+{
+"id": "moon",
+"name": "Moon",
+"aliases": [
+"the Moon",
+"Luna",
+"Earth's moon",
+"Selene",
+"Lune",
+"Mond",
+"Lua",
+"our moon"
+],
+"fam": 4
+},
+{
+"id": "phobos",
+"name": "Phobos",
+"fam": 3
+},
+{
+"id": "deimos",
+"name": "Deimos",
+"aliases": [
+"Diemos"
+],
+"fam": 3
+},
+{
+"id": "io",
+"name": "Io",
+"aliases": [
+"Jupiter I"
+],
+"fam": 3
+},
+{
+"id": "europa",
+"name": "Europa",
+"aliases": [
+"Jupiter II"
+],
+"fam": 3
+},
+{
+"id": "ganymede",
+"name": "Ganymede",
+"aliases": [
+"Ganymed",
+"Ganímedes",
+"Ganimede",
+"Ganymeade",
+"Jupiter III"
+],
+"fam": 3
+},
+{
+"id": "callisto",
+"name": "Callisto",
+"aliases": [
+"Kallisto",
+"Calisto",
+"Jupiter IV"
+],
+"fam": 3
+},
+{
+"id": "amalthea",
+"name": "Amalthea",
+"aliases": [
+"Amalthée"
+],
+"fam": 2
+},
+{
+"id": "himalia",
+"name": "Himalia",
+"fam": 1
+},
+{
+"id": "elara",
+"name": "Elara",
+"fam": 1
+},
+{
+"id": "pasiphae",
+"name": "Pasiphae",
+"fam": 1
+},
+{
+"id": "sinope",
+"name": "Sinope",
+"fam": 1
+},
+{
+"id": "lysithea",
+"name": "Lysithea",
+"fam": 1
+},
+{
+"id": "carme",
+"name": "Carme",
+"fam": 1
+},
+{
+"id": "ananke",
+"name": "Ananke",
+"fam": 1
+},
+{
+"id": "leda",
+"name": "Leda",
+"fam": 1
+},
+{
+"id": "thebe",
+"name": "Thebe",
+"fam": 1
+},
+{
+"id": "adrastea",
+"name": "Adrastea",
+"fam": 1
+},
+{
+"id": "metis",
+"name": "Metis",
+"fam": 1
+},
+{
+"id": "callirrhoe",
+"name": "Callirrhoe",
+"fam": 1
+},
+{
+"id": "themisto",
+"name": "Themisto",
+"fam": 1
+},
+{
+"id": "megaclite",
+"name": "Megaclite",
+"fam": 1
+},
+{
+"id": "taygete",
+"name": "Taygete",
+"fam": 1
+},
+{
+"id": "chaldene",
+"name": "Chaldene",
+"fam": 1
+},
+{
+"id": "harpalyke",
+"name": "Harpalyke",
+"fam": 1
+},
+{
+"id": "kalyke",
+"name": "Kalyke",
+"fam": 1
+},
+{
+"id": "iocaste",
+"name": "Iocaste",
+"fam": 1
+},
+{
+"id": "erinome",
+"name": "Erinome",
+"fam": 1
+},
+{
+"id": "isonoe",
+"name": "Isonoe",
+"fam": 1
+},
+{
+"id": "praxidike",
+"name": "Praxidike",
+"fam": 1
+},
+{
+"id": "autonoe",
+"name": "Autonoe",
+"fam": 1
+},
+{
+"id": "thyone",
+"name": "Thyone",
+"fam": 1
+},
+{
+"id": "hermippe",
+"name": "Hermippe",
+"fam": 1
+},
+{
+"id": "aitne",
+"name": "Aitne",
+"fam": 1
+},
+{
+"id": "eurydome",
+"name": "Eurydome",
+"fam": 1
+},
+{
+"id": "euanthe",
+"name": "Euanthe",
+"fam": 1
+},
+{
+"id": "euporie",
+"name": "Euporie",
+"fam": 1
+},
+{
+"id": "orthosie",
+"name": "Orthosie",
+"fam": 1
+},
+{
+"id": "sponde",
+"name": "Sponde",
+"fam": 1
+},
+{
+"id": "kale",
+"name": "Kale",
+"fam": 1
+},
+{
+"id": "pasithee",
+"name": "Pasithee",
+"fam": 1
+},
+{
+"id": "hegemone",
+"name": "Hegemone",
+"fam": 1
+},
+{
+"id": "mneme",
+"name": "Mneme",
+"fam": 1
+},
+{
+"id": "aoede",
+"name": "Aoede",
+"fam": 1
+},
+{
+"id": "thelxinoe",
+"name": "Thelxinoe",
+"fam": 1
+},
+{
+"id": "arche",
+"name": "Arche",
+"fam": 1
+},
+{
+"id": "kallichore",
+"name": "Kallichore",
+"fam": 1
+},
+{
+"id": "helike",
+"name": "Helike",
+"fam": 1
+},
+{
+"id": "carpo",
+"name": "Carpo",
+"fam": 1
+},
+{
+"id": "eukelade",
+"name": "Eukelade",
+"fam": 1
+},
+{
+"id": "cyllene",
+"name": "Cyllene",
+"fam": 1
+},
+{
+"id": "kore",
+"name": "Kore",
+"fam": 1
+},
+{
+"id": "herse",
+"name": "Herse",
+"fam": 1
+},
+{
+"id": "dia",
+"name": "Dia",
+"fam": 1
+},
+{
+"id": "eupheme",
+"name": "Eupheme",
+"fam": 1
+},
+{
+"id": "valetudo",
+"name": "Valetudo",
+"fam": 1
+},
+{
+"id": "pandia",
+"name": "Pandia",
+"fam": 1
+},
+{
+"id": "ersa",
+"name": "Ersa",
+"fam": 1
+},
+{
+"id": "philophrosyne",
+"name": "Philophrosyne",
+"fam": 1
+},
+{
+"id": "eirene",
+"name": "Eirene",
+"fam": 1
+},
+{
+"id": "titan",
+"name": "Titan",
+"aliases": [
+"Saturn VI"
+],
+"fam": 3
+},
+{
+"id": "enceladus",
+"name": "Enceladus",
+"aliases": [
+"Enceledus",
+"Encelade"
+],
+"fam": 3
+},
+{
+"id": "mimas",
+"name": "Mimas",
+"fam": 2
+},
+{
+"id": "tethys",
+"name": "Tethys",
+"fam": 2
+},
+{
+"id": "dione",
+"name": "Dione",
+"fam": 2
+},
+{
+"id": "rhea",
+"name": "Rhea",
+"fam": 2
+},
+{
+"id": "hyperion",
+"name": "Hyperion",
+"fam": 2
+},
+{
+"id": "iapetus",
+"name": "Iapetus",
+"aliases": [
+"Japetus",
+"Iapetos",
+"Japet"
+],
+"fam": 2
+},
+{
+"id": "phoebe",
+"name": "Phoebe",
+"aliases": [
+"Phœbe"
+],
+"fam": 2
+},
+{
+"id": "janus",
+"name": "Janus",
+"fam": 1
+},
+{
+"id": "epimetheus",
+"name": "Epimetheus",
+"fam": 1
+},
+{
+"id": "helene",
+"name": "Helene",
+"fam": 1
+},
+{
+"id": "telesto",
+"name": "Telesto",
+"fam": 1
+},
+{
+"id": "calypso",
+"name": "Calypso",
+"fam": 1
+},
+{
+"id": "atlas",
+"name": "Atlas",
+"fam": 1
+},
+{
+"id": "prometheus",
+"name": "Prometheus",
+"fam": 1
+},
+{
+"id": "pandora",
+"name": "Pandora",
+"fam": 1
+},
+{
+"id": "pan",
+"name": "Pan",
+"fam": 1
+},
+{
+"id": "daphnis",
+"name": "Daphnis",
+"fam": 1
+},
+{
+"id": "methone",
+"name": "Methone",
+"fam": 1
+},
+{
+"id": "pallene",
+"name": "Pallene",
+"fam": 1
+},
+{
+"id": "polydeuces",
+"name": "Polydeuces",
+"fam": 1
+},
+{
+"id": "anthe",
+"name": "Anthe",
+"fam": 1
+},
+{
+"id": "aegaeon",
+"name": "Aegaeon",
+"fam": 1
+},
+{
+"id": "ymir",
+"name": "Ymir",
+"fam": 1
+},
+{
+"id": "paaliaq",
+"name": "Paaliaq",
+"fam": 1
+},
+{
+"id": "tarvos",
+"name": "Tarvos",
+"fam": 1
+},
+{
+"id": "ijiraq",
+"name": "Ijiraq",
+"fam": 1
+},
+{
+"id": "suttungr",
+"name": "Suttungr",
+"aliases": [
+"Suttung"
+],
+"fam": 1
+},
+{
+"id": "kiviuq",
+"name": "Kiviuq",
+"fam": 1
+},
+{
+"id": "mundilfari",
+"name": "Mundilfari",
+"fam": 1
+},
+{
+"id": "albiorix",
+"name": "Albiorix",
+"fam": 1
+},
+{
+"id": "skathi",
+"name": "Skathi",
+"aliases": [
+"Skadi",
+"Skaði"
+],
+"fam": 1
+},
+{
+"id": "erriapus",
+"name": "Erriapus",
+"aliases": [
+"Erriapo"
+],
+"fam": 1
+},
+{
+"id": "siarnaq",
+"name": "Siarnaq",
+"fam": 1
+},
+{
+"id": "thrymr",
+"name": "Thrymr",
+"aliases": [
+"Thrym",
+"Þrymr"
+],
+"fam": 1
+},
+{
+"id": "narvi",
+"name": "Narvi",
+"fam": 1
+},
+{
+"id": "aegir",
+"name": "Aegir",
+"aliases": [
+"Ægir"
+],
+"fam": 1
+},
+{
+"id": "bebhionn",
+"name": "Bebhionn",
+"fam": 1
+},
+{
+"id": "bergelmir",
+"name": "Bergelmir",
+"fam": 1
+},
+{
+"id": "bestla",
+"name": "Bestla",
+"fam": 1
+},
+{
+"id": "farbauti",
+"name": "Farbauti",
+"fam": 1
+},
+{
+"id": "fenrir",
+"name": "Fenrir",
+"fam": 1
+},
+{
+"id": "fornjot",
+"name": "Fornjot",
+"fam": 1
+},
+{
+"id": "hati",
+"name": "Hati",
+"fam": 1
+},
+{
+"id": "hyrrokkin",
+"name": "Hyrrokkin",
+"aliases": [
+"Hyrrokin"
+],
+"fam": 1
+},
+{
+"id": "kari",
+"name": "Kari",
+"fam": 1
+},
+{
+"id": "loge",
+"name": "Loge",
+"fam": 1
+},
+{
+"id": "skoll",
+"name": "Skoll",
+"fam": 1
+},
+{
+"id": "surtur",
+"name": "Surtur",
+"aliases": [
+"Surtr"
+],
+"fam": 1
+},
+{
+"id": "jarnsaxa",
+"name": "Jarnsaxa",
+"fam": 1
+},
+{
+"id": "greip",
+"name": "Greip",
+"fam": 1
+},
+{
+"id": "tarqeq",
+"name": "Tarqeq",
+"fam": 1
+},
+{
+"id": "gridr",
+"name": "Gridr",
+"aliases": [
+"Gríðr"
+],
+"fam": 1
+},
+{
+"id": "angrboda",
+"name": "Angrboda",
+"aliases": [
+"Angrboða"
+],
+"fam": 1
+},
+{
+"id": "skrymir",
+"name": "Skrymir",
+"fam": 1
+},
+{
+"id": "gerd",
+"name": "Gerd",
+"aliases": [
+"Gerðr"
+],
+"fam": 1
+},
+{
+"id": "eggther",
+"name": "Eggther",
+"aliases": [
+"Eggþér"
+],
+"fam": 1
+},
+{
+"id": "beli",
+"name": "Beli",
+"fam": 1
+},
+{
+"id": "gunnlod",
+"name": "Gunnlod",
+"aliases": [
+"Gunnlöð"
+],
+"fam": 1
+},
+{
+"id": "thiazzi",
+"name": "Thiazzi",
+"aliases": [
+"Þjazi",
+"Thjazi"
+],
+"fam": 1
+},
+{
+"id": "alvaldi",
+"name": "Alvaldi",
+"fam": 1
+},
+{
+"id": "geirrod",
+"name": "Geirrod",
+"aliases": [
+"Geirrøð"
+],
+"fam": 1
+},
+{
+"id": "miranda",
+"name": "Miranda",
+"fam": 2
+},
+{
+"id": "ariel",
+"name": "Ariel",
+"fam": 2
+},
+{
+"id": "umbriel",
+"name": "Umbriel",
+"fam": 2
+},
+{
+"id": "titania",
+"name": "Titania",
+"fam": 2
+},
+{
+"id": "oberon",
+"name": "Oberon",
+"fam": 2
+},
+{
+"id": "puck",
+"name": "Puck",
+"fam": 1
+},
+{
+"id": "cordelia",
+"name": "Cordelia",
+"fam": 1
+},
+{
+"id": "ophelia",
+"name": "Ophelia",
+"fam": 1
+},
+{
+"id": "bianca",
+"name": "Bianca",
+"fam": 1
+},
+{
+"id": "cressida",
+"name": "Cressida",
+"fam": 1
+},
+{
+"id": "desdemona",
+"name": "Desdemona",
+"fam": 1
+},
+{
+"id": "juliet",
+"name": "Juliet",
+"fam": 1
+},
+{
+"id": "portia",
+"name": "Portia",
+"fam": 1
+},
+{
+"id": "rosalind",
+"name": "Rosalind",
+"fam": 1
+},
+{
+"id": "cupid",
+"name": "Cupid",
+"fam": 1
+},
+{
+"id": "belinda",
+"name": "Belinda",
+"fam": 1
+},
+{
+"id": "perdita",
+"name": "Perdita",
+"fam": 1
+},
+{
+"id": "mab",
+"name": "Mab",
+"fam": 1
+},
+{
+"id": "francisco",
+"name": "Francisco",
+"fam": 1
+},
+{
+"id": "caliban",
+"name": "Caliban",
+"fam": 1
+},
+{
+"id": "stephano",
+"name": "Stephano",
+"fam": 1
+},
+{
+"id": "trinculo",
+"name": "Trinculo",
+"fam": 1
+},
+{
+"id": "sycorax",
+"name": "Sycorax",
+"fam": 1
+},
+{
+"id": "margaret",
+"name": "Margaret",
+"fam": 1
+},
+{
+"id": "prospero",
+"name": "Prospero",
+"fam": 1
+},
+{
+"id": "setebos",
+"name": "Setebos",
+"fam": 1
+},
+{
+"id": "ferdinand",
+"name": "Ferdinand",
+"fam": 1
+},
+{
+"id": "triton",
+"name": "Triton",
+"fam": 3
+},
+{
+"id": "nereid",
+"name": "Nereid",
+"aliases": [
+"Néréide"
+],
+"fam": 2
+},
+{
+"id": "proteus",
+"name": "Proteus",
+"fam": 2
+},
+{
+"id": "naiad",
+"name": "Naiad",
+"fam": 1
+},
+{
+"id": "thalassa",
+"name": "Thalassa",
+"fam": 1
+},
+{
+"id": "despina",
+"name": "Despina",
+"fam": 1
+},
+{
+"id": "galatea",
+"name": "Galatea",
+"fam": 1
+},
+{
+"id": "larissa",
+"name": "Larissa",
+"fam": 1
+},
+{
+"id": "hippocamp",
+"name": "Hippocamp",
+"fam": 1
+},
+{
+"id": "halimede",
+"name": "Halimede",
+"fam": 1
+},
+{
+"id": "sao",
+"name": "Sao",
+"fam": 1
+},
+{
+"id": "laomedeia",
+"name": "Laomedeia",
+"fam": 1
+},
+{
+"id": "psamathe",
+"name": "Psamathe",
+"fam": 1
+},
+{
+"id": "neso",
+"name": "Neso",
+"fam": 1
+},
+{
+"id": "charon",
+"name": "Charon",
+"fam": 3
+},
+{
+"id": "nix",
+"name": "Nix",
+"fam": 1
+},
+{
+"id": "hydra",
+"name": "Hydra",
+"fam": 1
+},
+{
+"id": "kerberos",
+"name": "Kerberos",
+"fam": 1
+},
+{
+"id": "styx",
+"name": "Styx",
+"fam": 1
+},
+{
+"id": "dysnomia",
+"name": "Dysnomia",
+"fam": 1
+},
+{
+"id": "hiiaka",
+"name": "Hiʻiaka",
+"fam": 1
+},
+{
+"id": "namaka",
+"name": "Namaka",
+"fam": 1
+},
+{
+"id": "weywot",
+"name": "Weywot",
+"fam": 1
+},
+{
+"id": "vanth",
+"name": "Vanth",
+"fam": 1
+},
+{
+"id": "xiangliu",
+"name": "Xiangliu",
+"fam": 1
+},
+{
+"id": "actaea",
+"name": "Actaea",
+"fam": 1
+},
+{
+"id": "ilmare",
+"name": "Ilmarë",
+"fam": 1
+},
+{
+"id": "dactyl",
+"name": "Dactyl",
+"aliases": [
+"Ida I"
+],
+"fam": 1
+},
+{
+"id": "dimorphos",
+"name": "Dimorphos",
+"aliases": [
+"Didymoon"
+],
+"fam": 1
+},
+{
+"id": "selam",
+"name": "Selam",
+"fam": 1
+},
+{
+"id": "linus",
+"name": "Linus",
+"aliases": [
+"Kalliope I Linus"
+],
+"fam": 1
+},
+{
+"id": "romulus",
+"name": "Romulus",
+"aliases": [
+"Sylvia I Romulus"
+],
+"fam": 1
+},
+{
+"id": "remus",
+"name": "Remus",
+"aliases": [
+"Sylvia II Remus"
+],
+"fam": 1
+},
+{
+"id": "petit_prince",
+"name": "Petit-Prince",
+"fam": 1
+}
+],
+"rejects": [
+{
+"name": "Sun",
+"note": "a star; the rules exclude the Sun"
+},
+{
+"name": "The Sun",
+"note": "a star; the rules exclude the Sun"
+},
+{
+"name": "Sol",
+"note": "the Sun, excluded by the rules"
+},
+{
+"name": "Vesta",
+"note": "an asteroid (protoplanet), not a dwarf planet"
+},
+{
+"name": "Pallas",
+"note": "an asteroid"
+},
+{
+"name": "Juno",
+"note": "an asteroid (also a NASA probe)"
+},
+{
+"name": "Psyche",
+"note": "an asteroid"
+},
+{
+"name": "Bennu",
+"note": "a near-Earth asteroid"
+},
+{
+"name": "Ryugu",
+"note": "a near-Earth asteroid"
+},
+{
+"name": "Itokawa",
+"note": "a near-Earth asteroid"
+},
+{
+"name": "Eros",
+"note": "a near-Earth asteroid"
+},
+{
+"name": "Ida",
+"note": "an asteroid; its moon Dactyl counts"
+},
+{
+"name": "Gaspra",
+"note": "an asteroid"
+},
+{
+"name": "Apophis",
+"note": "a near-Earth asteroid"
+},
+{
+"name": "Didymos",
+"note": "an asteroid; its moon Dimorphos counts"
+},
+{
+"name": "Dinkinesh",
+"note": "an asteroid; its moon Selam counts"
+},
+{
+"name": "Kalliope",
+"note": "an asteroid; its moon Linus counts"
+},
+{
+"name": "Sylvia",
+"note": "an asteroid; its moons Romulus and Remus count"
+},
+{
+"name": "Eugenia",
+"note": "an asteroid; its moon Petit-Prince counts"
+},
+{
+"name": "Lutetia",
+"note": "an asteroid"
+},
+{
+"name": "Mathilde",
+"note": "an asteroid"
+},
+{
+"name": "Steins",
+"note": "an asteroid"
+},
+{
+"name": "Phaethon",
+"note": "an asteroid (3200 Phaethon)"
+},
+{
+"name": "Hektor",
+"note": "a Jupiter trojan asteroid"
+},
+{
+"name": "Patroclus",
+"note": "a Jupiter trojan asteroid"
+},
+{
+"name": "Arrokoth",
+"note": "a Kuiper belt object, not a dwarf planet or moon"
+},
+{
+"name": "Ultima Thule",
+"note": "old nickname for Arrokoth, a Kuiper belt object"
+},
+{
+"name": "Chiron",
+"note": "a centaur (minor planet)"
+},
+{
+"name": "Chariklo",
+"note": "a centaur (minor planet)"
+},
+{
+"name": "Pholus",
+"note": "a centaur (minor planet)"
+},
+{
+"name": "Themis",
+"note": "an asteroid; a claimed Saturn moon of that name never existed"
+},
+{
+"name": "Halley's Comet",
+"note": "a comet"
+},
+{
+"name": "Halley",
+"note": "a comet"
+},
+{
+"name": "Hale-Bopp",
+"note": "a comet"
+},
+{
+"name": "Shoemaker-Levy 9",
+"note": "a comet"
+},
+{
+"name": "Oumuamua",
+"note": "an interstellar object"
+},
+{
+"name": "Borisov",
+"note": "an interstellar comet"
+},
+{
+"name": "Comet",
+"note": "not a planet or moon"
+},
+{
+"name": "Asteroid belt",
+"note": "a region, not a body"
+},
+{
+"name": "Kuiper belt",
+"note": "a region, not a body"
+},
+{
+"name": "Oort cloud",
+"note": "a region, not a body"
+},
+{
+"name": "Planet Nine",
+"note": "hypothetical, not discovered"
+},
+{
+"name": "Planet X",
+"note": "hypothetical"
+},
+{
+"name": "Nibiru",
+"note": "fictional"
+},
+{
+"name": "Vulcan",
+"note": "hypothetical planet, never found"
+},
+{
+"name": "Theia",
+"note": "hypothetical ancient protoplanet"
+},
+{
+"name": "Phaeton",
+"note": "hypothetical former planet"
+},
+{
+"name": "Counter-Earth",
+"note": "hypothetical"
+},
+{
+"name": "Tyche",
+"note": "hypothetical"
+},
+{
+"name": "Nemesis",
+"note": "hypothetical companion star"
+},
+{
+"name": "Sirius",
+"note": "a star"
+},
+{
+"name": "Polaris",
+"note": "a star"
+},
+{
+"name": "Betelgeuse",
+"note": "a star"
+},
+{
+"name": "Alpha Centauri",
+"note": "a star system"
+},
+{
+"name": "Proxima Centauri",
+"note": "a star"
+},
+{
+"name": "Proxima b",
+"note": "an exoplanet"
+},
+{
+"name": "Kepler-22b",
+"note": "an exoplanet"
+},
+{
+"name": "TRAPPIST-1e",
+"note": "an exoplanet"
+},
+{
+"name": "51 Pegasi b",
+"note": "an exoplanet"
+},
+{
+"name": "Milky Way",
+"note": "a galaxy"
+},
+{
+"name": "Andromeda",
+"note": "a galaxy and constellation"
+},
+{
+"name": "Orion",
+"note": "a constellation"
+},
+{
+"name": "Big Dipper",
+"note": "an asterism"
+},
+{
+"name": "Pleiades",
+"note": "a star cluster"
+},
+{
+"name": "Tatooine",
+"note": "fictional (Star Wars)"
+},
+{
+"name": "Endor",
+"note": "fictional (Star Wars)"
+},
+{
+"name": "Hoth",
+"note": "fictional (Star Wars)"
+},
+{
+"name": "Naboo",
+"note": "fictional (Star Wars)"
+},
+{
+"name": "Coruscant",
+"note": "fictional (Star Wars)"
+},
+{
+"name": "Death Star",
+"note": "fictional (Star Wars)"
+},
+{
+"name": "Krypton",
+"note": "fictional (Superman)"
+},
+{
+"name": "Gallifrey",
+"note": "fictional (Doctor Who)"
+},
+{
+"name": "Arrakis",
+"note": "fictional (Dune)"
+},
+{
+"name": "Cybertron",
+"note": "fictional (Transformers)"
+},
+{
+"name": "Namek",
+"note": "fictional (Dragon Ball)"
+},
+{
+"name": "Zeus",
+"note": "no solar system moon is named Zeus"
+},
+{
+"name": "Hera",
+"note": "no moon named Hera"
+},
+{
+"name": "Apollo",
+"note": "NASA program, not a body"
+},
+{
+"name": "Artemis",
+"note": "NASA program"
+},
+{
+"name": "Hermes",
+"note": "not a planet or moon"
+},
+{
+"name": "Ares",
+"note": "not a planet or moon"
+},
+{
+"name": "Athena",
+"note": "not a planet or moon"
+},
+{
+"name": "Poseidon",
+"note": "not a planet or moon"
+},
+{
+"name": "Hades",
+"note": "not a planet or moon"
+},
+{
+"name": "Aphrodite",
+"note": "not a planet or moon"
+},
+{
+"name": "Cronus",
+"note": "not a planet or moon"
+},
+{
+"name": "Kronos",
+"note": "not a planet or moon"
+},
+{
+"name": "Odin",
+"note": "not a planet or moon"
+},
+{
+"name": "Thor",
+"note": "not a planet or moon"
+},
+{
+"name": "Loki",
+"note": "a volcano on Io, not a moon"
+},
+{
+"name": "Ra",
+"note": "not a planet or moon"
+},
+{
+"name": "Voyager",
+"note": "a spacecraft"
+},
+{
+"name": "Cassini",
+"note": "a spacecraft"
+},
+{
+"name": "Hubble",
+"note": "a space telescope"
+},
+{
+"name": "International Space Station",
+"note": "an artificial satellite"
+},
+{
+"name": "ISS",
+"note": "an artificial satellite"
+},
+{
+"name": "Sputnik",
+"note": "an artificial satellite"
+},
+{
+"name": "Tiangong",
+"note": "a space station"
+},
+{
+"name": "Mir",
+"note": "a former space station"
+},
+{
+"name": "Skylab",
+"note": "a former space station"
+},
+{
+"name": "Blue moon",
+"note": "not a body"
+},
+{
+"name": "Harvest moon",
+"note": "not a body"
+},
+{
+"name": "Supermoon",
+"note": "not a body"
+},
+{
+"name": "Dark side of the moon",
+"note": "not a body"
+},
+{
+"name": "Planetoid",
+"note": "a category, not a named body"
+},
+{
+"name": "Exoplanet",
+"note": "a category, not a named body"
+}
+],
+"unsure": [
+"Sedna",
+"Gonggong",
+"Orcus",
+"Salacia",
+"Hygiea",
+"Quaoar"
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Moons_of_Jupiter",
+"https://en.wikipedia.org/wiki/Moons_of_Saturn",
+"https://en.wikipedia.org/wiki/Moons_of_Uranus",
+"https://en.wikipedia.org/wiki/Moons_of_Neptune",
+"https://en.wikipedia.org/wiki/Dwarf_planet",
+"https://en.wikipedia.org/wiki/Minor-planet_moon"
+]
+}

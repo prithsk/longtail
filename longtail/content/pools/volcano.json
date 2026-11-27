@@ -1,0 +1,4451 @@
+{
+ "promptId": "volcano",
+ "entries": [
+  {
+   "id": "vesuvius",
+   "name": "Mount Vesuvius",
+   "aliases": [
+    "Vesuvius",
+    "Vesuvio",
+    "Monte Vesuvio",
+    "Mount Vesuvio",
+    "Vesuv",
+    "Vésuve",
+    "Vezuvius",
+    "Mt Vesuvius"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "etna",
+   "name": "Mount Etna",
+   "aliases": [
+    "Etna",
+    "Monte Etna",
+    "Mongibello",
+    "Aetna",
+    "Mount Aetna",
+    "Mt Etna"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "stromboli",
+   "name": "Stromboli",
+   "aliases": [
+    "Stromboli volcano"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "vulcano",
+   "name": "Vulcano",
+   "aliases": [
+    "Vulcano island"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "campi_flegrei",
+   "name": "Campi Flegrei",
+   "aliases": [
+    "Phlegraean Fields",
+    "Campi Flegrei caldera",
+    "Phlegrean Fields"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ischia",
+   "name": "Mount Epomeo",
+   "aliases": [
+    "Ischia",
+    "Epomeo",
+    "Monte Epomeo",
+    "Mt Epomeo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "amiata",
+   "name": "Mount Amiata",
+   "aliases": [
+    "Monte Amiata",
+    "Amiata",
+    "Mt Amiata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lipari",
+   "name": "Lipari",
+   "aliases": [
+    "Lipari volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "panarea",
+   "name": "Panarea",
+   "aliases": [
+    "Panarea volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pantelleria",
+   "name": "Pantelleria",
+   "aliases": [
+    "Pantelleria volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "colli_albani",
+   "name": "Colli Albani",
+   "aliases": [
+    "Alban Hills",
+    "Alban Hills volcano",
+    "Vulcano Laziale"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "roccamonfina",
+   "name": "Roccamonfina",
+   "aliases": [
+    "Roccamonfina volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "monte_vulture",
+   "name": "Monte Vulture",
+   "aliases": [
+    "Mount Vulture",
+    "Vulture"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "monte_nuovo",
+   "name": "Monte Nuovo",
+   "aliases": [
+    "Monte Nuovo volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "marsili",
+   "name": "Marsili",
+   "aliases": [
+    "Marsili Seamount"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ferdinandea",
+   "name": "Ferdinandea",
+   "aliases": [
+    "Graham Island",
+    "Empedocles",
+    "Isola Ferdinandea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "solfatara",
+   "name": "Solfatara",
+   "aliases": [
+    "Solfatara crater"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "santorini",
+   "name": "Santorini",
+   "aliases": [
+    "Thera",
+    "Thira",
+    "Santorini caldera",
+    "Santorini volcano"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "nisyros",
+   "name": "Nisyros",
+   "aliases": [
+    "Nisyros volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "methana",
+   "name": "Methana",
+   "aliases": [
+    "Methana volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "milos",
+   "name": "Milos",
+   "aliases": [
+    "Milos volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kolumbo",
+   "name": "Kolumbo",
+   "aliases": [
+    "Kolumbo volcano",
+    "Columbo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "teide",
+   "name": "Teide",
+   "aliases": [
+    "Mount Teide",
+    "Mt Teide",
+    "Pico del Teide",
+    "El Teide",
+    "Teide volcano"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cumbre_vieja",
+   "name": "Cumbre Vieja",
+   "aliases": [
+    "Tajogaite",
+    "La Palma volcano",
+    "Cumbre Vieja volcano"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "timanfaya",
+   "name": "Timanfaya",
+   "aliases": [
+    "Montañas del Fuego",
+    "Timanfaya volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tagoro",
+   "name": "Tagoro",
+   "aliases": [
+    "Tagoro volcano",
+    "El Hierro volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pico_viejo",
+   "name": "Pico Viejo",
+   "aliases": [
+    "Pico Viejo volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "croscat",
+   "name": "Croscat",
+   "aliases": [
+    "Croscat volcano",
+    "Volcà del Croscat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mount_pico",
+   "name": "Mount Pico",
+   "aliases": [
+    "Pico",
+    "Ponta do Pico",
+    "Pico volcano",
+    "Montanha do Pico",
+    "Mt Pico"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "capelinhos",
+   "name": "Capelinhos",
+   "aliases": [
+    "Capelinhos volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sete_cidades",
+   "name": "Sete Cidades",
+   "aliases": [
+    "Sete Cidades volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "furnas",
+   "name": "Furnas",
+   "aliases": [
+    "Furnas volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fogo",
+   "name": "Pico do Fogo",
+   "aliases": [
+    "Fogo",
+    "Mount Fogo",
+    "Fogo volcano"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pelee",
+   "name": "Mount Pelée",
+   "aliases": [
+    "Pelée",
+    "Montagne Pelée",
+    "Mont Pelée",
+    "Mt Pelée"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "piton_de_la_fournaise",
+   "name": "Piton de la Fournaise",
+   "aliases": [
+    "La Fournaise",
+    "Fournaise"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "puy_de_dome",
+   "name": "Puy de Dôme",
+   "fam": 2
+  },
+  {
+   "id": "chaine_des_puys",
+   "name": "Chaîne des Puys",
+   "aliases": [
+    "Monts Dôme"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "puy_de_sancy",
+   "name": "Puy de Sancy",
+   "aliases": [
+    "Monts Dore",
+    "Sancy"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "plomb_du_cantal",
+   "name": "Plomb du Cantal",
+   "aliases": [
+    "Cantal volcano",
+    "Cantal stratovolcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "piton_des_neiges",
+   "name": "Piton des Neiges",
+   "aliases": [
+    "Piton des Neiges volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "grande_soufriere",
+   "name": "La Grande Soufrière",
+   "aliases": [
+    "Grande Soufrière",
+    "Soufrière Guadeloupe"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fani_maore",
+   "name": "Fani Maoré",
+   "aliases": [
+    "Mayotte volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "laacher_see",
+   "name": "Laacher See",
+   "aliases": [
+    "Laach volcano",
+    "Lake Laach"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vogelsberg",
+   "name": "Vogelsberg",
+   "aliases": [
+    "Vogelsberg volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kaiserstuhl",
+   "name": "Kaiserstuhl",
+   "aliases": [
+    "Kaiserstuhl volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ciomadul",
+   "name": "Ciomadul",
+   "aliases": [
+    "Ciomad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arthurs_seat",
+   "name": "Arthur's Seat",
+   "fam": 2
+  },
+  {
+   "id": "eyjafjallajokull",
+   "name": "Eyjafjallajökull",
+   "aliases": [
+    "Eyjafjalla",
+    "Eyjafjallajoekull",
+    "Eyjafjöll"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "hekla",
+   "name": "Hekla",
+   "aliases": [
+    "Mount Hekla",
+    "Mt Hekla"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "katla",
+   "name": "Katla",
+   "aliases": [
+    "Katla volcano"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "grimsvotn",
+   "name": "Grímsvötn",
+   "aliases": [
+    "Grimsvoetn"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "laki",
+   "name": "Laki",
+   "aliases": [
+    "Lakagígar",
+    "Laki craters",
+    "Laki fissure"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fagradalsfjall",
+   "name": "Fagradalsfjall",
+   "aliases": [
+    "Geldingadalir",
+    "Fagradalsfjall volcano"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "askja",
+   "name": "Askja",
+   "aliases": [
+    "Askja volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "krafla",
+   "name": "Krafla",
+   "aliases": [
+    "Krafla volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bardarbunga",
+   "name": "Bárðarbunga",
+   "aliases": [
+    "Bardarbunga",
+    "Bardharbunga"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "snaefellsjokull",
+   "name": "Snæfellsjökull",
+   "aliases": [
+    "Snaefellsjokull",
+    "Snaefellsjoekull"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "herdubreid",
+   "name": "Herðubreið",
+   "aliases": [
+    "Herdubreid"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eldfell",
+   "name": "Eldfell",
+   "aliases": [
+    "Eldfell volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "helgafell",
+   "name": "Helgafell",
+   "aliases": [
+    "Helgafell volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "surtsey",
+   "name": "Surtsey",
+   "aliases": [
+    "Surtsey volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "oraefajokull",
+   "name": "Öræfajökull",
+   "aliases": [
+    "Oraefajokull"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hengill",
+   "name": "Hengill",
+   "aliases": [
+    "Hengill volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hverfjall",
+   "name": "Hverfjall",
+   "aliases": [
+    "Hverfell"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kverkfjoll",
+   "name": "Kverkfjöll",
+   "fam": 1
+  },
+  {
+   "id": "torfajokull",
+   "name": "Torfajökull",
+   "fam": 1
+  },
+  {
+   "id": "sundhnukur",
+   "name": "Sundhnúkur",
+   "aliases": [
+    "Sundhnúksgígar",
+    "Sundhnukur crater row",
+    "Svartsengi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "beerenberg",
+   "name": "Beerenberg",
+   "aliases": [
+    "Beerenberg volcano",
+    "Jan Mayen volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ararat",
+   "name": "Mount Ararat",
+   "aliases": [
+    "Ararat",
+    "Ağrı Dağı",
+    "Agri Dagi",
+    "Masis",
+    "Mount Agri",
+    "Mt Ararat"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "elbrus",
+   "name": "Mount Elbrus",
+   "aliases": [
+    "Elbrus",
+    "Elbruz",
+    "Mt Elbruz",
+    "Mt Elbrus"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "kazbek",
+   "name": "Mount Kazbek",
+   "aliases": [
+    "Kazbek",
+    "Mkinvartsveri",
+    "Kazbegi",
+    "Mt Kazbek"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "damavand",
+   "name": "Mount Damavand",
+   "aliases": [
+    "Damavand",
+    "Demavend",
+    "Mount Demavend",
+    "Mt Damavand"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "erciyes",
+   "name": "Mount Erciyes",
+   "aliases": [
+    "Erciyes",
+    "Erciyes Dağı",
+    "Mount Argaeus",
+    "Mt Erciyes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hasan_dag",
+   "name": "Mount Hasan",
+   "aliases": [
+    "Hasan Dağı",
+    "Mt Hasan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nemrut",
+   "name": "Nemrut Caldera",
+   "aliases": [
+    "Nemrut volcano",
+    "Nemrut Lake volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "suphan",
+   "name": "Mount Süphan",
+   "aliases": [
+    "Süphan",
+    "Mt Süphan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tendurek",
+   "name": "Tendürek",
+   "aliases": [
+    "Tendürek Dağı"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "aragats",
+   "name": "Mount Aragats",
+   "aliases": [
+    "Aragats",
+    "Mt Aragats"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sabalan",
+   "name": "Mount Sabalan",
+   "aliases": [
+    "Sabalan",
+    "Savalan",
+    "Mt Sabalan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "taftan",
+   "name": "Mount Taftan",
+   "aliases": [
+    "Taftan",
+    "Mt Taftan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bazman",
+   "name": "Mount Bazman",
+   "aliases": [
+    "Bazman",
+    "Mt Bazman"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jabal_al_tair",
+   "name": "Jabal al-Tair",
+   "aliases": [
+    "Jebel at Tair"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "harrat_rahat",
+   "name": "Harrat Rahat",
+   "aliases": [
+    "Harrat Rahat volcanic field"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kilimanjaro",
+   "name": "Mount Kilimanjaro",
+   "aliases": [
+    "Kilimanjaro",
+    "Kili",
+    "Kibo",
+    "Mt Kili",
+    "Mt Kilimanjaro"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "mount_kenya",
+   "name": "Mount Kenya",
+   "aliases": [
+    "Kirinyaga",
+    "Mt Kenya"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "mount_cameroon",
+   "name": "Mount Cameroon",
+   "aliases": [
+    "Fako",
+    "Mongo ma Ndemi",
+    "Mt Cameroon"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nyiragongo",
+   "name": "Mount Nyiragongo",
+   "aliases": [
+    "Nyiragongo",
+    "Mt Nyiragongo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ol_doinyo_lengai",
+   "name": "Ol Doinyo Lengai",
+   "aliases": [
+    "Mountain of God"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "erta_ale",
+   "name": "Erta Ale",
+   "aliases": [
+    "Erta Ale volcano"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ngorongoro",
+   "name": "Ngorongoro",
+   "aliases": [
+    "Ngorongoro Crater",
+    "Ngorongoro caldera"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nyamuragira",
+   "name": "Mount Nyamuragira",
+   "aliases": [
+    "Nyamuragira",
+    "Nyamulagira",
+    "Mt Nyamuragira"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mount_meru",
+   "name": "Mount Meru",
+   "aliases": [
+    "Mount Meru Tanzania",
+    "Mt Meru"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mount_elgon",
+   "name": "Mount Elgon",
+   "aliases": [
+    "Elgon",
+    "Mt Elgon"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "menengai",
+   "name": "Menengai",
+   "aliases": [
+    "Menengai Crater"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "longonot",
+   "name": "Mount Longonot",
+   "aliases": [
+    "Longonot",
+    "Mt Longonot"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "suswa",
+   "name": "Mount Suswa",
+   "aliases": [
+    "Suswa",
+    "Mt Suswa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dallol",
+   "name": "Dallol",
+   "aliases": [
+    "Dallol volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fentale",
+   "name": "Fentale",
+   "aliases": [
+    "Mount Fentale",
+    "Fantale"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dabbahu",
+   "name": "Dabbahu",
+   "aliases": [
+    "Dabbahu volcano",
+    "Boina"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nabro",
+   "name": "Nabro",
+   "aliases": [
+    "Nabro volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ardoukoba",
+   "name": "Ardoukoba",
+   "aliases": [
+    "Ardoukoba volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "karthala",
+   "name": "Mount Karthala",
+   "aliases": [
+    "Karthala",
+    "Kartala",
+    "Mt Karthala"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "emi_koussi",
+   "name": "Emi Koussi",
+   "aliases": [
+    "Emi Koussi volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tarso_touside",
+   "name": "Tarso Toussidé",
+   "aliases": [
+    "Toussidé",
+    "Tarso Touside"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jebel_marra",
+   "name": "Jebel Marra",
+   "aliases": [
+    "Jabal Marra"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "karisimbi",
+   "name": "Mount Karisimbi",
+   "aliases": [
+    "Karisimbi",
+    "Mt Karisimbi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bisoke",
+   "name": "Mount Bisoke",
+   "aliases": [
+    "Bisoke",
+    "Visoke",
+    "Mt Bisoke"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mikeno",
+   "name": "Mount Mikeno",
+   "aliases": [
+    "Mikeno",
+    "Mt Mikeno"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sabyinyo",
+   "name": "Mount Sabyinyo",
+   "aliases": [
+    "Sabyinyo",
+    "Mt Sabyinyo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "muhabura",
+   "name": "Mount Muhabura",
+   "aliases": [
+    "Muhabura",
+    "Muhavura",
+    "Mt Muhabura"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hanang",
+   "name": "Mount Hanang",
+   "aliases": [
+    "Hanang",
+    "Mt Hanang"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pico_basile",
+   "name": "Pico Basilé",
+   "fam": 1
+  },
+  {
+   "id": "queen_marys_peak",
+   "name": "Queen Mary's Peak",
+   "aliases": [
+    "Tristan da Cunha volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "klyuchevskaya_sopka",
+   "name": "Klyuchevskaya Sopka",
+   "aliases": [
+    "Klyuchevskoy",
+    "Kliuchevskoi",
+    "Klyuchevskoi",
+    "Klyuchevskaya"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "shiveluch",
+   "name": "Shiveluch",
+   "aliases": [
+    "Sheveluch",
+    "Shiveluch volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bezymianny",
+   "name": "Bezymianny",
+   "aliases": [
+    "Bezymyanny"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kronotsky",
+   "name": "Kronotsky",
+   "aliases": [
+    "Kronotskaya Sopka"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "koryaksky",
+   "name": "Koryaksky",
+   "aliases": [
+    "Koryakskaya Sopka"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "avachinsky",
+   "name": "Avachinsky",
+   "aliases": [
+    "Avacha",
+    "Avachinskaya Sopka"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tolbachik",
+   "name": "Tolbachik",
+   "aliases": [
+    "Tolbachik volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "karymsky",
+   "name": "Karymsky",
+   "aliases": [
+    "Karymskaya Sopka"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mutnovsky",
+   "name": "Mutnovsky",
+   "aliases": [
+    "Mutnovskaya Sopka"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kizimen",
+   "name": "Kizimen",
+   "aliases": [
+    "Kizimen volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ebeko",
+   "name": "Ebeko",
+   "aliases": [
+    "Ebeko volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sarychev_peak",
+   "name": "Sarychev Peak",
+   "aliases": [
+    "Sarychev"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "alaid",
+   "name": "Alaid",
+   "aliases": [
+    "Alaid volcano",
+    "Atlasov Island"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tyatya",
+   "name": "Tyatya",
+   "aliases": [
+    "Tiatia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fuji",
+   "name": "Mount Fuji",
+   "aliases": [
+    "Fuji",
+    "Fujisan",
+    "Fujiyama",
+    "Mt Fujiyama",
+    "Mt Fuji"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "sakurajima",
+   "name": "Sakurajima",
+   "aliases": [
+    "Sakurajima volcano"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "aso",
+   "name": "Mount Aso",
+   "aliases": [
+    "Aso",
+    "Asosan",
+    "Mt Aso"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "unzen",
+   "name": "Mount Unzen",
+   "aliases": [
+    "Unzen",
+    "Unzendake",
+    "Fugendake",
+    "Mt Unzen"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ontake",
+   "name": "Mount Ontake",
+   "aliases": [
+    "Ontake",
+    "Ontakesan",
+    "Mt Ontake"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "asama",
+   "name": "Mount Asama",
+   "aliases": [
+    "Asama",
+    "Asamayama",
+    "Mt Asama"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "usu",
+   "name": "Mount Usu",
+   "aliases": [
+    "Usu",
+    "Usuzan",
+    "Mt Usu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "showa_shinzan",
+   "name": "Shōwa-shinzan",
+   "fam": 1
+  },
+  {
+   "id": "kirishima",
+   "name": "Kirishima",
+   "aliases": [
+    "Mount Kirishima",
+    "Shinmoedake",
+    "Kirishima volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bandai",
+   "name": "Mount Bandai",
+   "aliases": [
+    "Bandai",
+    "Bandai-san",
+    "Mt Bandai"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tarumae",
+   "name": "Mount Tarumae",
+   "aliases": [
+    "Tarumae",
+    "Tarumaesan",
+    "Mt Tarumae"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hakone",
+   "name": "Mount Hakone",
+   "aliases": [
+    "Hakone volcano",
+    "Mt Hakone"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zao",
+   "name": "Mount Zaō",
+   "aliases": [
+    "Zao",
+    "Zaozan",
+    "Mt Zaō"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kusatsu_shirane",
+   "name": "Kusatsu-Shirane",
+   "aliases": [
+    "Mount Kusatsu-Shirane"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "iwaki",
+   "name": "Mount Iwaki",
+   "aliases": [
+    "Iwakisan",
+    "Mt Iwaki"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yotei",
+   "name": "Mount Yōtei",
+   "aliases": [
+    "Yotei",
+    "Yoteizan",
+    "Mt Yōtei"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chokai",
+   "name": "Mount Chōkai",
+   "aliases": [
+    "Chokai",
+    "Chokaisan",
+    "Mt Chōkai"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "akagi",
+   "name": "Mount Akagi",
+   "aliases": [
+    "Akagi",
+    "Akagiyama",
+    "Mt Akagi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "haruna",
+   "name": "Mount Haruna",
+   "aliases": [
+    "Harunasan",
+    "Mt Haruna"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nantai",
+   "name": "Mount Nantai",
+   "aliases": [
+    "Nantaisan",
+    "Mt Nantai"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "iwate",
+   "name": "Mount Iwate",
+   "aliases": [
+    "Iwatesan",
+    "Mt Iwate"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tokachi",
+   "name": "Mount Tokachi",
+   "aliases": [
+    "Tokachidake",
+    "Mt Tokachi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nishinoshima",
+   "name": "Nishinoshima",
+   "fam": 1
+  },
+  {
+   "id": "mihara",
+   "name": "Mount Mihara",
+   "aliases": [
+    "Mihara",
+    "Miharayama",
+    "Izu Oshima volcano",
+    "Mt Mihara"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "miyakejima",
+   "name": "Miyakejima",
+   "fam": 1
+  },
+  {
+   "id": "suwanosejima",
+   "name": "Suwanosejima",
+   "fam": 1
+  },
+  {
+   "id": "kuchinoerabujima",
+   "name": "Kuchinoerabujima",
+   "fam": 1
+  },
+  {
+   "id": "hakusan",
+   "name": "Mount Haku",
+   "aliases": [
+    "Hakusan",
+    "Mount Hakusan",
+    "Mt Haku"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "norikura",
+   "name": "Mount Norikura",
+   "aliases": [
+    "Norikuradake",
+    "Mt Norikura"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yakedake",
+   "name": "Mount Yake",
+   "aliases": [
+    "Yakedake",
+    "Mt Yake"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "asahidake",
+   "name": "Asahidake",
+   "aliases": [
+    "Daisetsuzan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kaimon",
+   "name": "Mount Kaimon",
+   "aliases": [
+    "Kaimondake",
+    "Mt Kaimon"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "suribachi",
+   "name": "Mount Suribachi",
+   "aliases": [
+    "Suribachi",
+    "Suribachiyama",
+    "Mt Suribachi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "iwo_jima",
+   "name": "Iwo Jima",
+   "aliases": [
+    "Iōtō",
+    "Iwo-jima volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fukutoku_okanoba",
+   "name": "Fukutoku-Okanoba",
+   "fam": 1
+  },
+  {
+   "id": "meakan",
+   "name": "Mount Meakan",
+   "aliases": [
+    "Meakandake",
+    "Mt Meakan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "paektu",
+   "name": "Paektu Mountain",
+   "aliases": [
+    "Mount Paektu",
+    "Baekdu Mountain",
+    "Baekdusan",
+    "Paektusan",
+    "Changbai Mountain",
+    "Changbaishan",
+    "Mount Baekdu",
+    "Changbai",
+    "Paektu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hallasan",
+   "name": "Hallasan",
+   "aliases": [
+    "Mount Halla",
+    "Halla"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "seongsan_ilchulbong",
+   "name": "Seongsan Ilchulbong",
+   "aliases": [
+    "Sunrise Peak"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wudalianchi",
+   "name": "Wudalianchi",
+   "aliases": [
+    "Wudalianchi volcanoes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "khorgo",
+   "name": "Khorgo",
+   "aliases": [
+    "Khorgo volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "barren_island",
+   "name": "Barren Island",
+   "aliases": [
+    "Barren Island volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "narcondam",
+   "name": "Narcondam",
+   "aliases": [
+    "Narcondam Island"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "popa",
+   "name": "Mount Popa",
+   "aliases": [
+    "Popa",
+    "Taung Kalat",
+    "Mt Popa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pinatubo",
+   "name": "Mount Pinatubo",
+   "aliases": [
+    "Pinatubo",
+    "Mt Pinatubo"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "mayon",
+   "name": "Mayon",
+   "aliases": [
+    "Mayon Volcano",
+    "Mount Mayon",
+    "Bulkang Mayon"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "taal",
+   "name": "Taal",
+   "aliases": [
+    "Taal Volcano",
+    "Taal Lake volcano"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "kanlaon",
+   "name": "Kanlaon",
+   "aliases": [
+    "Mount Kanlaon",
+    "Canlaon",
+    "Mount Canlaon"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "apo",
+   "name": "Mount Apo",
+   "aliases": [
+    "Apo",
+    "Mt Apo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bulusan",
+   "name": "Mount Bulusan",
+   "aliases": [
+    "Bulusan",
+    "Mt Bulusan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hibok_hibok",
+   "name": "Mount Hibok-Hibok",
+   "aliases": [
+    "Hibok-Hibok",
+    "Mt Hibok-Hibok"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "banahaw",
+   "name": "Mount Banahaw",
+   "aliases": [
+    "Banahaw",
+    "Mt Banahaw"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "makiling",
+   "name": "Mount Makiling",
+   "aliases": [
+    "Makiling",
+    "Mt Makiling"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arayat",
+   "name": "Mount Arayat",
+   "aliases": [
+    "Arayat",
+    "Mt Arayat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "isarog",
+   "name": "Mount Isarog",
+   "aliases": [
+    "Isarog",
+    "Mt Isarog"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "matutum",
+   "name": "Mount Matutum",
+   "aliases": [
+    "Matutum",
+    "Mt Matutum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "krakatoa",
+   "name": "Krakatoa",
+   "aliases": [
+    "Krakatau",
+    "Anak Krakatau",
+    "Anak Krakatoa",
+    "Krakatoa volcano",
+    "Rakata"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "tambora",
+   "name": "Mount Tambora",
+   "aliases": [
+    "Tambora",
+    "Mt Tambora"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "merapi",
+   "name": "Mount Merapi",
+   "aliases": [
+    "Merapi",
+    "Gunung Merapi",
+    "Mt Merapi"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bromo",
+   "name": "Mount Bromo",
+   "aliases": [
+    "Bromo",
+    "Gunung Bromo",
+    "Mt Bromo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "agung",
+   "name": "Mount Agung",
+   "aliases": [
+    "Agung",
+    "Gunung Agung",
+    "Mt Agung"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rinjani",
+   "name": "Mount Rinjani",
+   "aliases": [
+    "Rinjani",
+    "Gunung Rinjani",
+    "Mt Rinjani"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "semeru",
+   "name": "Semeru",
+   "aliases": [
+    "Mount Semeru",
+    "Mahameru",
+    "Gunung Semeru"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "toba",
+   "name": "Lake Toba",
+   "aliases": [
+    "Toba",
+    "Toba caldera",
+    "Mount Toba",
+    "Toba supervolcano"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ijen",
+   "name": "Ijen",
+   "aliases": [
+    "Kawah Ijen",
+    "Mount Ijen",
+    "Ijen crater"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kelud",
+   "name": "Mount Kelud",
+   "aliases": [
+    "Kelud",
+    "Kelut",
+    "Mount Kelut",
+    "Mt Kelud"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sinabung",
+   "name": "Mount Sinabung",
+   "aliases": [
+    "Sinabung",
+    "Mt Sinabung"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "batur",
+   "name": "Mount Batur",
+   "aliases": [
+    "Batur",
+    "Gunung Batur",
+    "Mt Batur"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "galunggung",
+   "name": "Galunggung",
+   "aliases": [
+    "Mount Galunggung"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tangkuban_perahu",
+   "name": "Tangkuban Perahu",
+   "aliases": [
+    "Tangkuban Parahu",
+    "Mount Tangkuban Perahu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "papandayan",
+   "name": "Mount Papandayan",
+   "aliases": [
+    "Papandayan",
+    "Mt Papandayan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lewotobi",
+   "name": "Lewotobi",
+   "aliases": [
+    "Lewotobi Laki-laki",
+    "Mount Lewotobi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ruang",
+   "name": "Mount Ruang",
+   "aliases": [
+    "Ruang",
+    "Mt Ruang"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lokon",
+   "name": "Mount Lokon",
+   "aliases": [
+    "Lokon",
+    "Lokon-Empung",
+    "Mt Lokon"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "soputan",
+   "name": "Mount Soputan",
+   "aliases": [
+    "Soputan",
+    "Mt Soputan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "karangetang",
+   "name": "Karangetang",
+   "aliases": [
+    "Mount Karangetang",
+    "Api Siau"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kerinci",
+   "name": "Mount Kerinci",
+   "aliases": [
+    "Kerinci",
+    "Kerintji",
+    "Mt Kerinci"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "marapi",
+   "name": "Mount Marapi",
+   "aliases": [
+    "Marapi",
+    "Mt Marapi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dempo",
+   "name": "Mount Dempo",
+   "aliases": [
+    "Dempo",
+    "Mt Dempo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gede",
+   "name": "Mount Gede",
+   "aliases": [
+    "Gede",
+    "Gede-Pangrango",
+    "Mt Gede"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "salak",
+   "name": "Mount Salak",
+   "aliases": [
+    "Salak",
+    "Mt Salak"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "slamet",
+   "name": "Mount Slamet",
+   "aliases": [
+    "Slamet",
+    "Mt Slamet"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sumbing",
+   "name": "Mount Sumbing",
+   "aliases": [
+    "Sumbing",
+    "Mt Sumbing"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sindoro",
+   "name": "Mount Sindoro",
+   "aliases": [
+    "Sindoro",
+    "Sundoro",
+    "Mt Sindoro"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lawu",
+   "name": "Mount Lawu",
+   "aliases": [
+    "Lawu",
+    "Mt Lawu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arjuno",
+   "name": "Mount Arjuno",
+   "aliases": [
+    "Arjuno-Welirang",
+    "Arjuno",
+    "Mt Arjuno"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "raung",
+   "name": "Mount Raung",
+   "aliases": [
+    "Raung",
+    "Mt Raung"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gamalama",
+   "name": "Gamalama",
+   "aliases": [
+    "Mount Gamalama"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ibu",
+   "name": "Mount Ibu",
+   "aliases": [
+    "Ibu volcano",
+    "Mt Ibu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dukono",
+   "name": "Dukono",
+   "aliases": [
+    "Mount Dukono"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kelimutu",
+   "name": "Kelimutu",
+   "aliases": [
+    "Mount Kelimutu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "banda_api",
+   "name": "Banda Api",
+   "fam": 1
+  },
+  {
+   "id": "awu",
+   "name": "Mount Awu",
+   "aliases": [
+    "Awu",
+    "Mt Awu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rabaul",
+   "name": "Tavurvur",
+   "aliases": [
+    "Rabaul",
+    "Rabaul caldera"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lamington",
+   "name": "Mount Lamington",
+   "aliases": [
+    "Lamington volcano",
+    "Mt Lamington"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "manam",
+   "name": "Manam",
+   "aliases": [
+    "Manam volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ulawun",
+   "name": "Ulawun",
+   "aliases": [
+    "Mount Ulawun"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kadovar",
+   "name": "Kadovar",
+   "aliases": [
+    "Kadovar volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bagana",
+   "name": "Mount Bagana",
+   "aliases": [
+    "Bagana",
+    "Mt Bagana"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yasur",
+   "name": "Mount Yasur",
+   "aliases": [
+    "Yasur",
+    "Mt Yasur"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ambrym",
+   "name": "Ambrym",
+   "aliases": [
+    "Ambrym volcano",
+    "Marum",
+    "Benbow"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ambae",
+   "name": "Manaro Voui",
+   "aliases": [
+    "Ambae",
+    "Aoba volcano",
+    "Manaro"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lopevi",
+   "name": "Lopevi",
+   "aliases": [
+    "Lopevi volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hunga_tonga",
+   "name": "Hunga Tonga–Hunga Haʻapai",
+   "aliases": [
+    "Hunga Tonga",
+    "Hunga Ha'apai"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tofua",
+   "name": "Tofua",
+   "aliases": [
+    "Tofua volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "niuafoou",
+   "name": "Niuafoʻou",
+   "aliases": [
+    "Tin Can Island"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kilauea",
+   "name": "Kīlauea",
+   "aliases": [
+    "Kilauea volcano",
+    "Halemaʻumaʻu"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "mauna_loa",
+   "name": "Mauna Loa",
+   "fam": 4
+  },
+  {
+   "id": "mauna_kea",
+   "name": "Mauna Kea",
+   "fam": 2
+  },
+  {
+   "id": "haleakala",
+   "name": "Haleakalā",
+   "fam": 2
+  },
+  {
+   "id": "diamond_head",
+   "name": "Diamond Head",
+   "aliases": [
+    "Lēʻahi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hualalai",
+   "name": "Hualālai",
+   "fam": 1
+  },
+  {
+   "id": "loihi",
+   "name": "Kamaʻehuakanaloa",
+   "aliases": [
+    "Lōʻihi",
+    "Loihi Seamount"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kohala",
+   "name": "Kohala",
+   "aliases": [
+    "Kohala volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "koko_head",
+   "name": "Koko Head",
+   "aliases": [
+    "Koko Crater",
+    "Koko Head Crater"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "punchbowl",
+   "name": "Punchbowl Crater",
+   "aliases": [
+    "Puowaina"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ruapehu",
+   "name": "Mount Ruapehu",
+   "aliases": [
+    "Ruapehu",
+    "Mt Ruapehu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "taranaki",
+   "name": "Mount Taranaki",
+   "aliases": [
+    "Mount Egmont",
+    "Mt Egmont",
+    "Taranaki Maunga",
+    "Mt Taranaki"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ngauruhoe",
+   "name": "Mount Ngauruhoe",
+   "aliases": [
+    "Ngauruhoe",
+    "Mt Ngauruhoe"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tongariro",
+   "name": "Mount Tongariro",
+   "aliases": [
+    "Tongariro",
+    "Mt Tongariro"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "whakaari",
+   "name": "Whakaari / White Island",
+   "aliases": [
+    "Whakaari",
+    "White Island"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "taupo",
+   "name": "Lake Taupō",
+   "aliases": [
+    "Taupo",
+    "Taupō Volcano",
+    "Taupo caldera"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rangitoto",
+   "name": "Rangitoto",
+   "aliases": [
+    "Rangitoto Island"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tarawera",
+   "name": "Mount Tarawera",
+   "aliases": [
+    "Tarawera",
+    "Mt Tarawera"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mount_eden",
+   "name": "Maungawhau",
+   "aliases": [
+    "Mount Eden",
+    "Mt Eden"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "one_tree_hill",
+   "name": "Maungakiekie",
+   "aliases": [
+    "One Tree Hill"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mauao",
+   "name": "Mauao",
+   "aliases": [
+    "Mount Maunganui",
+    "Mt Maunganui"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "putauaki",
+   "name": "Putauaki",
+   "fam": 1
+  },
+  {
+   "id": "erebus",
+   "name": "Mount Erebus",
+   "aliases": [
+    "Erebus",
+    "Mt Erebus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "deception_island",
+   "name": "Deception Island",
+   "aliases": [
+    "Deception Island volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sidley",
+   "name": "Mount Sidley",
+   "aliases": [
+    "Sidley",
+    "Mt Sidley"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mount_terror",
+   "name": "Mount Terror",
+   "aliases": [
+    "Terror volcano",
+    "Mt Terror"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mount_melbourne",
+   "name": "Mount Melbourne",
+   "aliases": [
+    "Melbourne volcano",
+    "Mt Melbourne"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mount_takahe",
+   "name": "Mount Takahe",
+   "aliases": [
+    "Takahe volcano",
+    "Mt Takahe"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mount_berlin",
+   "name": "Mount Berlin",
+   "aliases": [
+    "Berlin volcano",
+    "Mt Berlin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "big_ben_heard",
+   "name": "Big Ben (Heard Island)",
+   "aliases": [
+    "Mawson Peak",
+    "Heard Island volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mount_michael",
+   "name": "Mount Michael",
+   "aliases": [
+    "Saunders Island volcano",
+    "Mt Michael"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "redoubt",
+   "name": "Mount Redoubt",
+   "aliases": [
+    "Redoubt",
+    "Redoubt Volcano",
+    "Mt Redoubt"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spurr",
+   "name": "Mount Spurr",
+   "aliases": [
+    "Spurr",
+    "Mt Spurr"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "augustine",
+   "name": "Augustine Volcano",
+   "aliases": [
+    "Augustine",
+    "Mount Augustine",
+    "Mount St. Augustine"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "novarupta",
+   "name": "Novarupta",
+   "aliases": [
+    "Novarupta volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "katmai",
+   "name": "Mount Katmai",
+   "aliases": [
+    "Katmai",
+    "Mt Katmai"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "veniaminof",
+   "name": "Mount Veniaminof",
+   "aliases": [
+    "Veniaminof",
+    "Mt Veniaminof"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pavlof",
+   "name": "Pavlof Volcano",
+   "aliases": [
+    "Pavlof",
+    "Mount Pavlof"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shishaldin",
+   "name": "Shishaldin",
+   "aliases": [
+    "Shishaldin Volcano",
+    "Mount Shishaldin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "okmok",
+   "name": "Okmok",
+   "aliases": [
+    "Okmok Caldera",
+    "Okmok volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mount_cleveland",
+   "name": "Mount Cleveland",
+   "aliases": [
+    "Cleveland volcano",
+    "Chuginadak",
+    "Mt Cleveland"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mount_edgecumbe",
+   "name": "Mount Edgecumbe",
+   "aliases": [
+    "Edgecumbe",
+    "L'ux Shaa",
+    "Mt Edgecumbe"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wrangell",
+   "name": "Mount Wrangell",
+   "aliases": [
+    "Wrangell",
+    "Mt Wrangell"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mount_churchill",
+   "name": "Mount Churchill",
+   "aliases": [
+    "Churchill volcano",
+    "Mt Churchill"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mount_sanford",
+   "name": "Mount Sanford",
+   "aliases": [
+    "Sanford volcano",
+    "Mt Sanford"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "iliamna",
+   "name": "Mount Iliamna",
+   "aliases": [
+    "Iliamna",
+    "Mt Iliamna"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "aniakchak",
+   "name": "Aniakchak",
+   "aliases": [
+    "Aniakchak Caldera",
+    "Mount Aniakchak"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "makushin",
+   "name": "Makushin",
+   "aliases": [
+    "Makushin Volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "great_sitkin",
+   "name": "Great Sitkin",
+   "aliases": [
+    "Great Sitkin volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kanaga",
+   "name": "Kanaga",
+   "aliases": [
+    "Kanaga volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bogoslof",
+   "name": "Bogoslof",
+   "aliases": [
+    "Bogoslof Island"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "akutan",
+   "name": "Akutan",
+   "aliases": [
+    "Akutan volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kasatochi",
+   "name": "Kasatochi",
+   "aliases": [
+    "Kasatochi volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "semisopochnoi",
+   "name": "Semisopochnoi",
+   "aliases": [
+    "Semisopochnoi Island"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "st_helens",
+   "name": "Mount St. Helens",
+   "aliases": [
+    "St Helens",
+    "Mount Saint Helens",
+    "Mt Saint Helens",
+    "Mt St Helens",
+    "Saint Helens",
+    "Mount Saint Helen",
+    "Mount St Helen"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "rainier",
+   "name": "Mount Rainier",
+   "aliases": [
+    "Rainier",
+    "Mount Rainer",
+    "Mt Rainer",
+    "Tahoma",
+    "Mt Rainier"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "mount_hood",
+   "name": "Mount Hood",
+   "aliases": [
+    "Wy'east",
+    "Mt Hood"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "shasta",
+   "name": "Mount Shasta",
+   "aliases": [
+    "Shasta",
+    "Mt Shasta"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "mount_baker",
+   "name": "Mount Baker",
+   "aliases": [
+    "Koma Kulshan",
+    "Mt Baker"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mount_adams",
+   "name": "Mount Adams",
+   "aliases": [
+    "Pahto",
+    "Mt Adams"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lassen",
+   "name": "Lassen Peak",
+   "aliases": [
+    "Mount Lassen",
+    "Lassen",
+    "Mt Lassen",
+    "Lassen Volcano"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mazama",
+   "name": "Mount Mazama",
+   "aliases": [
+    "Crater Lake",
+    "Mazama",
+    "Mt Mazama"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mount_jefferson",
+   "name": "Mount Jefferson",
+   "aliases": [
+    "Jefferson volcano",
+    "Mt Jefferson"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "three_sisters",
+   "name": "Three Sisters",
+   "aliases": [
+    "Three Sisters volcanoes",
+    "South Sister",
+    "North Sister",
+    "Middle Sister"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "glacier_peak",
+   "name": "Glacier Peak",
+   "aliases": [
+    "Dakobed"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "newberry",
+   "name": "Newberry Volcano",
+   "aliases": [
+    "Newberry Caldera",
+    "Newberry"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "medicine_lake",
+   "name": "Medicine Lake Volcano",
+   "aliases": [
+    "Medicine Lake"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "thielsen",
+   "name": "Mount Thielsen",
+   "aliases": [
+    "Thielsen",
+    "Mt Thielsen"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mcloughlin",
+   "name": "Mount McLoughlin",
+   "aliases": [
+    "McLoughlin",
+    "Mt McLoughlin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "broken_top",
+   "name": "Broken Top",
+   "aliases": [
+    "Broken Top volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mount_bachelor",
+   "name": "Mount Bachelor",
+   "aliases": [
+    "Bachelor Butte",
+    "Mt Bachelor"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "three_fingered_jack",
+   "name": "Three Fingered Jack",
+   "aliases": [
+    "Three Finger Jack"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mount_tabor_or",
+   "name": "Mount Tabor (Portland)",
+   "aliases": [
+    "Mount Tabor volcano",
+    "Mt Tabor (Portland)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "garibaldi",
+   "name": "Mount Garibaldi",
+   "aliases": [
+    "Garibaldi",
+    "Mt Garibaldi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "meager",
+   "name": "Mount Meager",
+   "aliases": [
+    "Meager massif",
+    "Mt Meager"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cayley",
+   "name": "Mount Cayley",
+   "aliases": [
+    "Cayley",
+    "Mt Cayley"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "edziza",
+   "name": "Mount Edziza",
+   "aliases": [
+    "Edziza",
+    "Mt Edziza"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tseax",
+   "name": "Tseax Cone",
+   "aliases": [
+    "Tseax"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yellowstone",
+   "name": "Yellowstone Caldera",
+   "aliases": [
+    "Yellowstone",
+    "Yellowstone supervolcano",
+    "Yellowstone volcano",
+    "Yellowstone hotspot"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "long_valley",
+   "name": "Long Valley Caldera",
+   "aliases": [
+    "Long Valley"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "valles",
+   "name": "Valles Caldera",
+   "aliases": [
+    "Valles"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "la_garita",
+   "name": "La Garita Caldera",
+   "aliases": [
+    "La Garita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sunset_crater",
+   "name": "Sunset Crater",
+   "aliases": [
+    "Sunset Crater volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "san_francisco_peaks",
+   "name": "San Francisco Peaks",
+   "aliases": [
+    "San Francisco Mountain",
+    "Humphreys Peak"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "capulin",
+   "name": "Capulin Volcano",
+   "aliases": [
+    "Capulin",
+    "Capulin Mountain"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mount_taylor",
+   "name": "Mount Taylor",
+   "aliases": [
+    "Tsoodził",
+    "Mt Taylor"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "amboy",
+   "name": "Amboy Crater",
+   "aliases": [
+    "Amboy"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "craters_of_the_moon",
+   "name": "Craters of the Moon",
+   "aliases": [
+    "Craters of the Moon volcanic field"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "popocatepetl",
+   "name": "Popocatépetl",
+   "aliases": [
+    "Popo",
+    "El Popo",
+    "Don Goyo",
+    "Volcán Popocatépetl"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "iztaccihuatl",
+   "name": "Iztaccíhuatl",
+   "aliases": [
+    "Izta",
+    "Iztaccíhuatl volcano",
+    "Ixtaccihuatl",
+    "Sleeping Woman"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "orizaba",
+   "name": "Pico de Orizaba",
+   "aliases": [
+    "Citlaltépetl",
+    "Orizaba",
+    "Volcán de Orizaba"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "paricutin",
+   "name": "Parícutin",
+   "fam": 2
+  },
+  {
+   "id": "colima",
+   "name": "Volcán de Colima",
+   "aliases": [
+    "Colima",
+    "Colima volcano",
+    "Volcan de Fuego de Colima"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nevado_de_toluca",
+   "name": "Nevado de Toluca",
+   "aliases": [
+    "Xinantécatl"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "el_chichon",
+   "name": "El Chichón",
+   "aliases": [
+    "Chichonal",
+    "Chichón"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ceboruco",
+   "name": "Ceboruco",
+   "aliases": [
+    "Ceboruco volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tacana",
+   "name": "Tacaná",
+   "aliases": [
+    "Volcán Tacaná"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "la_malinche",
+   "name": "La Malinche",
+   "aliases": [
+    "Malinche",
+    "Matlalcueitl"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cofre_de_perote",
+   "name": "Cofre de Perote",
+   "aliases": [
+    "Nauhcampatépetl",
+    "Naupa-Tecutépetl"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "xitle",
+   "name": "Xitle",
+   "aliases": [
+    "Xitle volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tres_virgenes",
+   "name": "Tres Vírgenes",
+   "aliases": [
+    "Las Tres Vírgenes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pinacate",
+   "name": "Pinacate",
+   "aliases": [
+    "Sierra Pinacate",
+    "El Pinacate",
+    "Pinacate Peaks"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jorullo",
+   "name": "Jorullo",
+   "aliases": [
+    "Volcán Jorullo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "barcena",
+   "name": "Bárcena",
+   "aliases": [
+    "Volcán Bárcena"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fuego",
+   "name": "Volcán de Fuego",
+   "aliases": [
+    "Fuego",
+    "Fuego volcano",
+    "Volcano of Fire"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pacaya",
+   "name": "Pacaya",
+   "aliases": [
+    "Pacaya volcano",
+    "Volcán Pacaya"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "santa_maria",
+   "name": "Santa María",
+   "aliases": [
+    "Santa Maria volcano",
+    "Santiaguito",
+    "Volcán Santa María"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "agua",
+   "name": "Volcán de Agua",
+   "aliases": [
+    "Agua volcano",
+    "Hunapú"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "acatenango",
+   "name": "Acatenango",
+   "aliases": [
+    "Volcán Acatenango"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tajumulco",
+   "name": "Tajumulco",
+   "aliases": [
+    "Volcán Tajumulco"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "atitlan",
+   "name": "Atitlán",
+   "aliases": [
+    "Atitlan volcano",
+    "Volcán Atitlán"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "san_pedro_volcano",
+   "name": "San Pedro",
+   "aliases": [
+    "San Pedro volcano",
+    "Volcán San Pedro"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "toliman",
+   "name": "Tolimán",
+   "aliases": [
+    "Volcán Tolimán"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "santa_ana_volcano",
+   "name": "Santa Ana",
+   "aliases": [
+    "Ilamatepec",
+    "Santa Ana Volcano",
+    "Volcán de Santa Ana"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "izalco",
+   "name": "Izalco",
+   "aliases": [
+    "Izalco volcano",
+    "Lighthouse of the Pacific"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "san_salvador_volcano",
+   "name": "Quetzaltepec",
+   "aliases": [
+    "San Salvador volcano",
+    "El Boquerón"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chaparrastique",
+   "name": "Chaparrastique",
+   "aliases": [
+    "San Miguel volcano",
+    "Volcán de San Miguel"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ilopango",
+   "name": "Ilopango",
+   "aliases": [
+    "Lake Ilopango",
+    "Ilopango caldera"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "masaya",
+   "name": "Masaya",
+   "aliases": [
+    "Masaya Volcano",
+    "Volcán Masaya"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "momotombo",
+   "name": "Momotombo",
+   "aliases": [
+    "Momotombo volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cerro_negro",
+   "name": "Cerro Negro",
+   "aliases": [
+    "Cerro Negro volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "concepcion",
+   "name": "Concepción",
+   "aliases": [
+    "Concepcion volcano",
+    "Volcán Concepción"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "maderas",
+   "name": "Maderas",
+   "aliases": [
+    "Volcán Maderas",
+    "Maderas volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "san_cristobal_volcano",
+   "name": "San Cristóbal",
+   "aliases": [
+    "San Cristobal volcano",
+    "Volcán San Cristóbal"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "telica",
+   "name": "Telica",
+   "aliases": [
+    "Telica volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mombacho",
+   "name": "Mombacho",
+   "aliases": [
+    "Mombacho volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cosiguina",
+   "name": "Cosigüina",
+   "fam": 1
+  },
+  {
+   "id": "arenal",
+   "name": "Arenal",
+   "aliases": [
+    "Arenal Volcano",
+    "Volcán Arenal"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "irazu",
+   "name": "Irazú",
+   "aliases": [
+    "Volcán Irazú"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "poas",
+   "name": "Poás",
+   "aliases": [
+    "Poás Volcano",
+    "Volcán Poás"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "turrialba",
+   "name": "Turrialba",
+   "aliases": [
+    "Turrialba Volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rincon_de_la_vieja",
+   "name": "Rincón de la Vieja",
+   "fam": 1
+  },
+  {
+   "id": "miravalles",
+   "name": "Miravalles",
+   "aliases": [
+    "Miravalles volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "barva",
+   "name": "Barva",
+   "aliases": [
+    "Barva volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "baru",
+   "name": "Volcán Barú",
+   "aliases": [
+    "Baru",
+    "Baru volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "soufriere_hills",
+   "name": "Soufrière Hills",
+   "aliases": [
+    "Montserrat volcano"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "la_soufriere",
+   "name": "La Soufrière",
+   "aliases": [
+    "Soufriere St Vincent"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kick_em_jenny",
+   "name": "Kick 'em Jenny",
+   "aliases": [
+    "Kick 'em Jenny volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "liamuiga",
+   "name": "Mount Liamuiga",
+   "aliases": [
+    "Liamuiga",
+    "Mount Misery",
+    "Mt Liamuiga"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nevis_peak",
+   "name": "Nevis Peak",
+   "aliases": [
+    "Nevis volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_quill",
+   "name": "The Quill",
+   "aliases": [
+    "Quill volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "morne_diablotins",
+   "name": "Morne Diablotins",
+   "aliases": [
+    "Diablotins"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "qualibou",
+   "name": "Qualibou",
+   "aliases": [
+    "Sulphur Springs"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mount_scenery",
+   "name": "Mount Scenery",
+   "aliases": [
+    "Scenery",
+    "Mt Scenery"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cotopaxi",
+   "name": "Cotopaxi",
+   "aliases": [
+    "Volcán Cotopaxi",
+    "Cotopaxi volcano"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "chimborazo",
+   "name": "Chimborazo",
+   "aliases": [
+    "Volcán Chimborazo",
+    "Mount Chimborazo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tungurahua",
+   "name": "Tungurahua",
+   "aliases": [
+    "Volcán Tungurahua"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sangay",
+   "name": "Sangay",
+   "aliases": [
+    "Volcán Sangay"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pichincha",
+   "name": "Pichincha",
+   "aliases": [
+    "Guagua Pichincha",
+    "Rucu Pichincha",
+    "Mount Pichincha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "reventador",
+   "name": "Reventador",
+   "aliases": [
+    "El Reventador"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cayambe",
+   "name": "Cayambe",
+   "aliases": [
+    "Volcán Cayambe"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "antisana",
+   "name": "Antisana",
+   "aliases": [
+    "Volcán Antisana"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cotacachi",
+   "name": "Cotacachi",
+   "aliases": [
+    "Volcán Cotacachi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "quilotoa",
+   "name": "Quilotoa",
+   "aliases": [
+    "Quilotoa crater",
+    "Laguna Quilotoa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "imbabura",
+   "name": "Imbabura",
+   "aliases": [
+    "Volcán Imbabura"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "illiniza",
+   "name": "Illiniza",
+   "aliases": [
+    "Iliniza",
+    "Illinizas"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "el_altar",
+   "name": "El Altar",
+   "aliases": [
+    "Altar",
+    "Capac Urcu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pululahua",
+   "name": "Pululahua",
+   "aliases": [
+    "Pululahua crater"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nevado_del_ruiz",
+   "name": "Nevado del Ruiz",
+   "aliases": [
+    "Ruiz",
+    "Mesa de Herveo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "galeras",
+   "name": "Galeras",
+   "aliases": [
+    "Volcán Galeras"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nevado_del_huila",
+   "name": "Nevado del Huila",
+   "aliases": [
+    "Huila volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "purace",
+   "name": "Puracé",
+   "fam": 1
+  },
+  {
+   "id": "nevado_del_tolima",
+   "name": "Nevado del Tolima",
+   "aliases": [
+    "Tolima volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cerro_machin",
+   "name": "Cerro Machín",
+   "aliases": [
+    "Machín"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "azufral",
+   "name": "Azufral",
+   "aliases": [
+    "Volcán Azufral"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nevado_de_santa_isabel",
+   "name": "Nevado de Santa Isabel",
+   "fam": 1
+  },
+  {
+   "id": "misti",
+   "name": "El Misti",
+   "aliases": [
+    "Misti",
+    "Volcán Misti"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ubinas",
+   "name": "Ubinas",
+   "aliases": [
+    "Volcán Ubinas"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sabancaya",
+   "name": "Sabancaya",
+   "aliases": [
+    "Volcán Sabancaya"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "huaynaputina",
+   "name": "Huaynaputina",
+   "aliases": [
+    "Huaynaputina volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "coropuna",
+   "name": "Coropuna",
+   "aliases": [
+    "Nevado Coropuna"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ampato",
+   "name": "Ampato",
+   "aliases": [
+    "Nevado Ampato"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chachani",
+   "name": "Chachani",
+   "aliases": [
+    "Chachani volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yucamane",
+   "name": "Yucamane",
+   "aliases": [
+    "Yucamani"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tutupaca",
+   "name": "Tutupaca",
+   "aliases": [
+    "Tutupaca volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sajama",
+   "name": "Nevado Sajama",
+   "aliases": [
+    "Sajama"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "licancabur",
+   "name": "Licancabur",
+   "aliases": [
+    "Licancabur volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "parinacota",
+   "name": "Parinacota",
+   "aliases": [
+    "Parinacota volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pomerape",
+   "name": "Pomerape",
+   "aliases": [
+    "Pomerape volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "uturuncu",
+   "name": "Uturuncu",
+   "aliases": [
+    "Uturunku"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ollague",
+   "name": "Ollagüe",
+   "fam": 1
+  },
+  {
+   "id": "guallatiri",
+   "name": "Guallatiri",
+   "aliases": [
+    "Guallatiri volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tacora",
+   "name": "Tacora",
+   "aliases": [
+    "Tacora volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "aucanquilcha",
+   "name": "Aucanquilcha",
+   "aliases": [
+    "Aucanquilcha volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "socompa",
+   "name": "Socompa",
+   "aliases": [
+    "Socompa volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "llullaillaco",
+   "name": "Llullaillaco",
+   "aliases": [
+    "Llullaillaco volcano"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "putana",
+   "name": "Putana",
+   "aliases": [
+    "Jorqencal",
+    "Putana volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lascar",
+   "name": "Lascar",
+   "fam": 1
+  },
+  {
+   "id": "ojos_del_salado",
+   "name": "Ojos del Salado",
+   "aliases": [
+    "Nevado Ojos del Salado"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "monte_pissis",
+   "name": "Monte Pissis",
+   "aliases": [
+    "Pissis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "incahuasi",
+   "name": "Incahuasi",
+   "aliases": [
+    "Nevado Incahuasi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cerro_galan",
+   "name": "Cerro Galán",
+   "aliases": [
+    "Galan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "villarrica",
+   "name": "Villarrica",
+   "aliases": [
+    "Volcán Villarrica",
+    "Rucapillán",
+    "Villarica"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "osorno",
+   "name": "Osorno",
+   "aliases": [
+    "Volcán Osorno",
+    "Osorno volcano"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "llaima",
+   "name": "Llaima",
+   "aliases": [
+    "Volcán Llaima"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "calbuco",
+   "name": "Calbuco",
+   "aliases": [
+    "Volcán Calbuco"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chaiten",
+   "name": "Chaitén",
+   "aliases": [
+    "Volcán Chaitén"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "puyehue",
+   "name": "Puyehue-Cordón Caulle",
+   "aliases": [
+    "Puyehue",
+    "Cordón Caulle"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lonquimay",
+   "name": "Lonquimay",
+   "aliases": [
+    "Volcán Lonquimay"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lanin",
+   "name": "Lanín",
+   "aliases": [
+    "Volcán Lanín"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mocho_choshuenco",
+   "name": "Mocho-Choshuenco",
+   "aliases": [
+    "Choshuenco"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "michinmahuida",
+   "name": "Michinmahuida",
+   "aliases": [
+    "Michimahuida"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "corcovado_volcano",
+   "name": "Corcovado (Chile)",
+   "aliases": [
+    "Corcovado volcano",
+    "Volcán Corcovado"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cerro_hudson",
+   "name": "Cerro Hudson",
+   "aliases": [
+    "Hudson volcano",
+    "Mount Hudson"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "quizapu",
+   "name": "Quizapu",
+   "aliases": [
+    "Quizapu volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cerro_azul",
+   "name": "Cerro Azul",
+   "aliases": [
+    "Cerro Azul volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "descabezado_grande",
+   "name": "Descabezado Grande",
+   "aliases": [
+    "Descabezado"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nevados_de_chillan",
+   "name": "Nevados de Chillán",
+   "aliases": [
+    "Chillán volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "antuco",
+   "name": "Antuco",
+   "aliases": [
+    "Volcán Antuco"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "copahue",
+   "name": "Copahue",
+   "aliases": [
+    "Volcán Copahue"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "planchon_peteroa",
+   "name": "Planchón-Peteroa",
+   "aliases": [
+    "Peteroa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tupungatito",
+   "name": "Tupungatito",
+   "aliases": [
+    "Tupungatito volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tupungato",
+   "name": "Tupungato",
+   "aliases": [
+    "Tupungato volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "san_jose_volcano",
+   "name": "San José",
+   "aliases": [
+    "San José volcano",
+    "Volcán San José"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "maipo",
+   "name": "Maipo",
+   "aliases": [
+    "Maipo volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tromen",
+   "name": "Tromen",
+   "aliases": [
+    "Volcán Tromen"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "domuyo",
+   "name": "Domuyo",
+   "aliases": [
+    "Volcán Domuyo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "payun_matru",
+   "name": "Payún Matrú",
+   "fam": 1
+  },
+  {
+   "id": "rano_kau",
+   "name": "Rano Kau",
+   "aliases": [
+    "Rano Kao"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "terevaka",
+   "name": "Terevaka",
+   "aliases": [
+    "Maunga Terevaka"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rano_raraku",
+   "name": "Rano Raraku",
+   "aliases": [
+    "Rano Raraku crater"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sierra_negra",
+   "name": "Sierra Negra",
+   "aliases": [
+    "Sierra Negra volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wolf_volcano",
+   "name": "Wolf Volcano",
+   "aliases": [
+    "Volcán Wolf"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "la_cumbre",
+   "name": "La Cumbre",
+   "aliases": [
+    "Fernandina volcano",
+    "Fernandina Island volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "alcedo",
+   "name": "Alcedo",
+   "aliases": [
+    "Volcán Alcedo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mount_gambier",
+   "name": "Mount Gambier",
+   "aliases": [
+    "Mount Gambier volcano",
+    "Mt Gambier"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mount_schank",
+   "name": "Mount Schank",
+   "aliases": [
+    "Schank",
+    "Mt Schank"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tower_hill",
+   "name": "Tower Hill",
+   "aliases": [
+    "Tower Hill volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wollumbin",
+   "name": "Wollumbin",
+   "aliases": [
+    "Mount Warning",
+    "Mt Warning",
+    "Tweed Volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mount_napier",
+   "name": "Mount Napier",
+   "aliases": [
+    "Napier volcano",
+    "Mt Napier"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "undara",
+   "name": "Undara",
+   "aliases": [
+    "Undara volcano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mount_elephant",
+   "name": "Mount Elephant",
+   "aliases": [
+    "Elephant volcano",
+    "Mt Elephant"
+   ],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Mount Everest",
+   "note": "not a volcano; sedimentary/metamorphic Himalayan peak"
+  },
+  {
+   "name": "Everest",
+   "note": "not a volcano"
+  },
+  {
+   "name": "K2",
+   "note": "not a volcano"
+  },
+  {
+   "name": "Kangchenjunga",
+   "note": "not a volcano"
+  },
+  {
+   "name": "Annapurna",
+   "note": "not a volcano"
+  },
+  {
+   "name": "Lhotse",
+   "note": "not a volcano"
+  },
+  {
+   "name": "Nanga Parbat",
+   "note": "not a volcano"
+  },
+  {
+   "name": "Matterhorn",
+   "note": "not a volcano; Alpine peak"
+  },
+  {
+   "name": "Mont Blanc",
+   "note": "not a volcano; granite Alpine peak"
+  },
+  {
+   "name": "Eiger",
+   "note": "not a volcano"
+  },
+  {
+   "name": "Denali",
+   "note": "not a volcano; granite pluton"
+  },
+  {
+   "name": "Mount McKinley",
+   "note": "old name of Denali, not a volcano"
+  },
+  {
+   "name": "Aconcagua",
+   "note": "not a volcano (volcanic rocks, but formed by folding and thrusting)"
+  },
+  {
+   "name": "Mount Whitney",
+   "note": "not a volcano; granite"
+  },
+  {
+   "name": "Pikes Peak",
+   "note": "not a volcano; granite"
+  },
+  {
+   "name": "Mount Rushmore",
+   "note": "not a volcano; granite carving"
+  },
+  {
+   "name": "Mount Elbert",
+   "note": "not a volcano"
+  },
+  {
+   "name": "Mount Logan",
+   "note": "not a volcano"
+  },
+  {
+   "name": "Mount Saint Elias",
+   "note": "not a volcano"
+  },
+  {
+   "name": "Mount Kosciuszko",
+   "note": "not a volcano"
+  },
+  {
+   "name": "Mount Cook",
+   "note": "not a volcano (Aoraki)"
+  },
+  {
+   "name": "Aoraki",
+   "note": "not a volcano"
+  },
+  {
+   "name": "Mount Kinabalu",
+   "note": "not a volcano; granite pluton"
+  },
+  {
+   "name": "Mount Olympus",
+   "note": "Greek mountain, not a volcano"
+  },
+  {
+   "name": "Mount Sinai",
+   "note": "not a volcano"
+  },
+  {
+   "name": "Mount Kailash",
+   "note": "not a volcano"
+  },
+  {
+   "name": "Mount Athos",
+   "note": "not a volcano"
+  },
+  {
+   "name": "Table Mountain",
+   "note": "sandstone mesa, not a volcano"
+  },
+  {
+   "name": "Uluru",
+   "note": "sandstone monolith, not a volcano"
+  },
+  {
+   "name": "Ayers Rock",
+   "note": "sandstone monolith (Uluru), not a volcano"
+  },
+  {
+   "name": "Half Dome",
+   "note": "granite dome, not a volcano"
+  },
+  {
+   "name": "El Capitan",
+   "note": "granite cliff, not a volcano"
+  },
+  {
+   "name": "Stone Mountain",
+   "note": "granite dome, not a volcano"
+  },
+  {
+   "name": "Sugarloaf Mountain",
+   "note": "granite peak, not a volcano"
+  },
+  {
+   "name": "Mont Royal",
+   "note": "igneous intrusion, not a volcano"
+  },
+  {
+   "name": "Mount Diablo",
+   "note": "not a volcano"
+  },
+  {
+   "name": "Rwenzori",
+   "note": "block mountains, not volcanic"
+  },
+  {
+   "name": "Mount Stanley",
+   "note": "Rwenzori peak, not a volcano"
+  },
+  {
+   "name": "Mount Mulanje",
+   "note": "granite massif, not a volcano"
+  },
+  {
+   "name": "Atlas Mountains",
+   "note": "mountain range, not a volcano"
+  },
+  {
+   "name": "Andes",
+   "note": "mountain range; name a specific volcano"
+  },
+  {
+   "name": "Cascades",
+   "note": "mountain range; name a specific volcano"
+  },
+  {
+   "name": "Himalayas",
+   "note": "mountain range, not a volcano"
+  },
+  {
+   "name": "Alps",
+   "note": "mountain range, not a volcano"
+  },
+  {
+   "name": "Rocky Mountains",
+   "note": "mountain range, not a volcano"
+  },
+  {
+   "name": "Ring of Fire",
+   "note": "zone of volcanoes, not a single volcano"
+  },
+  {
+   "name": "Pacific Ring of Fire",
+   "note": "zone of volcanoes, not a single volcano"
+  },
+  {
+   "name": "Olympus Mons",
+   "note": "on Mars, not Earth"
+  },
+  {
+   "name": "Arsia Mons",
+   "note": "on Mars, not Earth"
+  },
+  {
+   "name": "Pavonis Mons",
+   "note": "on Mars, not Earth"
+  },
+  {
+   "name": "Ascraeus Mons",
+   "note": "on Mars, not Earth"
+  },
+  {
+   "name": "Elysium Mons",
+   "note": "on Mars, not Earth"
+  },
+  {
+   "name": "Tharsis",
+   "note": "Martian volcanic region, not Earth"
+  },
+  {
+   "name": "Maat Mons",
+   "note": "on Venus, not Earth"
+  },
+  {
+   "name": "Loki Patera",
+   "note": "on Io, not Earth"
+  },
+  {
+   "name": "Mount Doom",
+   "note": "fictional (Tolkien)"
+  },
+  {
+   "name": "Orodruin",
+   "note": "fictional (Tolkien)"
+  },
+  {
+   "name": "Lonely Mountain",
+   "note": "fictional (Tolkien)"
+  },
+  {
+   "name": "Erebor",
+   "note": "fictional (Tolkien)"
+  },
+  {
+   "name": "Mount Crumpit",
+   "note": "fictional"
+  },
+  {
+   "name": "Pompeii",
+   "note": "Roman city destroyed by Vesuvius, not a volcano"
+  },
+  {
+   "name": "Herculaneum",
+   "note": "Roman town destroyed by Vesuvius, not a volcano"
+  },
+  {
+   "name": "Naples",
+   "note": "city near Vesuvius, not a volcano"
+  },
+  {
+   "name": "Atlantis",
+   "note": "legendary island"
+  },
+  {
+   "name": "Hawaii",
+   "note": "island/state; name a specific volcano"
+  },
+  {
+   "name": "Iceland",
+   "note": "country; name a specific volcano"
+  },
+  {
+   "name": "Volcano",
+   "note": "generic word; name a specific volcano"
+  },
+  {
+   "name": "Stratovolcano",
+   "note": "volcano type, not a named volcano"
+  },
+  {
+   "name": "Shield volcano",
+   "note": "volcano type, not a named volcano"
+  },
+  {
+   "name": "Cinder cone",
+   "note": "volcano type, not a named volcano"
+  },
+  {
+   "name": "Caldera",
+   "note": "landform type, not a named volcano"
+  },
+  {
+   "name": "Supervolcano",
+   "note": "volcano type, not a named volcano"
+  },
+  {
+   "name": "Lava",
+   "note": "molten rock, not a volcano"
+  },
+  {
+   "name": "Magma",
+   "note": "molten rock, not a volcano"
+  },
+  {
+   "name": "Old Faithful",
+   "note": "geyser, not a volcano"
+  },
+  {
+   "name": "Geyser",
+   "note": "not a volcano"
+  },
+  {
+   "name": "Strokkur",
+   "note": "geyser, not a volcano"
+  },
+  {
+   "name": "Geysir",
+   "note": "geyser, not a volcano"
+  },
+  {
+   "name": "Vulcan",
+   "note": "Roman god of fire, not a volcano"
+  },
+  {
+   "name": "Pele",
+   "note": "Hawaiian volcano goddess (also a volcano on Io), not an Earth volcano name"
+  },
+  {
+   "name": "Grand Canyon",
+   "note": "canyon, not a volcano"
+  },
+  {
+   "name": "Mount Mitchell",
+   "note": "not a volcano"
+  },
+  {
+   "name": "Mount Marcy",
+   "note": "not a volcano"
+  },
+  {
+   "name": "Mount Hermon",
+   "note": "not a volcano"
+  },
+  {
+   "name": "Mount Toubkal",
+   "note": "not a volcano"
+  },
+  {
+   "name": "Jebel Toubkal",
+   "note": "not a volcano"
+  },
+  {
+   "name": "Mount Tai",
+   "note": "not a volcano"
+  },
+  {
+   "name": "Huangshan",
+   "note": "granite peaks, not a volcano"
+  },
+  {
+   "name": "Mount Emei",
+   "note": "not a volcano"
+  },
+  {
+   "name": "Mont-Saint-Michel",
+   "note": "tidal island, not a volcano"
+  },
+  {
+   "name": "Yosemite",
+   "note": "granite valley, not a volcano"
+  },
+  {
+   "name": "Mount Fitz Roy",
+   "note": "granite peak, not a volcano"
+  },
+  {
+   "name": "Torres del Paine",
+   "note": "granite peaks, not a volcano"
+  },
+  {
+   "name": "Mount Roraima",
+   "note": "sandstone tepui, not a volcano"
+  },
+  {
+   "name": "Mid-Atlantic Ridge",
+   "note": "spreading ridge, not a single volcano"
+  },
+  {
+   "name": "Hotspot",
+   "note": "generic term, not a named volcano"
+  },
+  {
+   "name": "Volcanic eruption",
+   "note": "event, not a named volcano"
+  }
+ ],
+ "unsure": [
+  "Mount Washington",
+  "Devils Tower",
+  "Ship Rock",
+  "Edinburgh Castle Rock",
+  "Ben Nevis"
+ ],
+ "sources": [
+  "https://volcano.si.edu/",
+  "https://en.wikipedia.org/wiki/List_of_volcanoes_by_elevation",
+  "https://en.wikipedia.org/wiki/List_of_volcanoes_in_Indonesia",
+  "https://en.wikipedia.org/wiki/List_of_volcanoes_in_Japan",
+  "https://en.wikipedia.org/wiki/List_of_volcanoes_in_Chile",
+  "https://en.wikipedia.org/wiki/Cascade_Volcanoes"
+ ]
+}

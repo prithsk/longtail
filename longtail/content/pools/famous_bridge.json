@@ -1,0 +1,5176 @@
+{
+ "promptId": "famous_bridge",
+ "entries": [
+  {
+   "id": "brooklyn_bridge",
+   "name": "Brooklyn Bridge",
+   "aliases": [
+    "Puente de Brooklyn",
+    "Pont de Brooklyn",
+    "Ponte di Brooklyn",
+    "New York and Brooklyn Bridge"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "george_washington_bridge",
+   "name": "George Washington Bridge",
+   "aliases": [
+    "GWB",
+    "GW Bridge"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "verrazzano_narrows_bridge",
+   "name": "Verrazzano-Narrows Bridge",
+   "aliases": [
+    "Verrazano Bridge",
+    "Verrazano-Narrows Bridge",
+    "Verrazzano Bridge"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "manhattan_bridge",
+   "name": "Manhattan Bridge",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "williamsburg_bridge",
+   "name": "Williamsburg Bridge",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "queensboro_bridge",
+   "name": "Queensboro Bridge",
+   "aliases": [
+    "59th Street Bridge",
+    "Ed Koch Queensboro Bridge",
+    "Queensborough Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "robert_f_kennedy_bridge",
+   "name": "Robert F. Kennedy Bridge",
+   "aliases": [
+    "Triborough Bridge",
+    "RFK Bridge",
+    "RFK Triborough Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "throgs_neck_bridge",
+   "name": "Throgs Neck Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bronx_whitestone_bridge",
+   "name": "Bronx-Whitestone Bridge",
+   "aliases": [
+    "Whitestone Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hell_gate_bridge",
+   "name": "Hell Gate Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bayonne_bridge",
+   "name": "Bayonne Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "goethals_bridge",
+   "name": "Goethals Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "outerbridge_crossing",
+   "name": "Outerbridge Crossing",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tappan_zee_bridge",
+   "name": "Tappan Zee Bridge",
+   "aliases": [
+    "Governor Mario M. Cuomo Bridge",
+    "Mario Cuomo Bridge",
+    "Cuomo Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "high_bridge_new_york_city",
+   "name": "High Bridge (New York City)",
+   "aliases": [
+    "High Bridge NYC",
+    "Aqueduct Bridge NYC"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "washington_bridge_new_york_city",
+   "name": "Washington Bridge (New York City)",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pulaski_skyway",
+   "name": "Pulaski Skyway",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bear_mountain_bridge",
+   "name": "Bear Mountain Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "newburgh_beacon_bridge",
+   "name": "Newburgh-Beacon Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "walkway_over_the_hudson",
+   "name": "Walkway over the Hudson",
+   "aliases": [
+    "Poughkeepsie Bridge",
+    "Poughkeepsie Railroad Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kingston_rhinecliff_bridge",
+   "name": "Kingston-Rhinecliff Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rip_van_winkle_bridge",
+   "name": "Rip Van Winkle Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bow_bridge",
+   "name": "Bow Bridge",
+   "aliases": [
+    "Bow Bridge Central Park"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gapstow_bridge",
+   "name": "Gapstow Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "golden_gate_bridge",
+   "name": "Golden Gate Bridge",
+   "aliases": [
+    "Puente Golden Gate",
+    "Pont du Golden Gate",
+    "Ponte Golden Gate"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "san_francisco_oakland_bay_bridge",
+   "name": "San Francisco-Oakland Bay Bridge",
+   "aliases": [
+    "Bay Bridge",
+    "Oakland Bay Bridge",
+    "SF Bay Bridge"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "richmond_san_rafael_bridge",
+   "name": "Richmond-San Rafael Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "san_mateo_hayward_bridge",
+   "name": "San Mateo-Hayward Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dumbarton_bridge",
+   "name": "Dumbarton Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "carquinez_bridge",
+   "name": "Carquinez Bridge",
+   "aliases": [
+    "Alfred Zampa Memorial Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bixby_creek_bridge",
+   "name": "Bixby Creek Bridge",
+   "aliases": [
+    "Bixby Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "coronado_bridge",
+   "name": "Coronado Bridge",
+   "aliases": [
+    "San Diego-Coronado Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "vincent_thomas_bridge",
+   "name": "Vincent Thomas Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sixth_street_viaduct",
+   "name": "Sixth Street Viaduct",
+   "aliases": [
+    "6th Street Bridge LA",
+    "Sixth Street Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "colorado_street_bridge",
+   "name": "Colorado Street Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "foresthill_bridge",
+   "name": "Foresthill Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tower_bridge_sacramento",
+   "name": "Tower Bridge (Sacramento)",
+   "aliases": [
+    "Sacramento Tower Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tacoma_narrows_bridge",
+   "name": "Tacoma Narrows Bridge",
+   "aliases": [
+    "Galloping Gertie"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "evergreen_point_floating_bridge",
+   "name": "Evergreen Point Floating Bridge",
+   "aliases": [
+    "SR 520 Bridge",
+    "520 Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lacey_v_murrow_memorial_bridge",
+   "name": "Lacey V. Murrow Memorial Bridge",
+   "aliases": [
+    "I-90 floating bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hood_canal_bridge",
+   "name": "Hood Canal Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "deception_pass_bridge",
+   "name": "Deception Pass Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "aurora_bridge",
+   "name": "Aurora Bridge",
+   "aliases": [
+    "George Washington Memorial Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fremont_bridge_seattle",
+   "name": "Fremont Bridge (Seattle)",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "fremont_bridge_portland",
+   "name": "Fremont Bridge (Portland)",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "st_johns_bridge",
+   "name": "St. Johns Bridge",
+   "aliases": [
+    "Saint Johns Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "steel_bridge",
+   "name": "Steel Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hawthorne_bridge",
+   "name": "Hawthorne Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tilikum_crossing",
+   "name": "Tilikum Crossing",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "burnside_bridge",
+   "name": "Burnside Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bridge_of_the_gods",
+   "name": "Bridge of the Gods",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "astoria_megler_bridge",
+   "name": "Astoria-Megler Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "perrine_bridge",
+   "name": "Perrine Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mike_o_callaghan_pat_tillman_memorial_bridge",
+   "name": "Mike O'Callaghan-Pat Tillman Memorial Bridge",
+   "aliases": [
+    "Hoover Dam Bypass Bridge",
+    "Hoover Dam Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "glen_canyon_bridge",
+   "name": "Glen Canyon Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "navajo_bridge",
+   "name": "Navajo Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "royal_gorge_bridge",
+   "name": "Royal Gorge Bridge",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "rio_grande_gorge_bridge",
+   "name": "Rio Grande Gorge Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pecos_river_high_bridge",
+   "name": "Pecos River High Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mackinac_bridge",
+   "name": "Mackinac Bridge",
+   "aliases": [
+    "Mighty Mac",
+    "Big Mac bridge"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ambassador_bridge",
+   "name": "Ambassador Bridge",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "gordie_howe_international_bridge",
+   "name": "Gordie Howe International Bridge",
+   "aliases": [
+    "Gordie Howe Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "blue_water_bridge",
+   "name": "Blue Water Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "peace_bridge",
+   "name": "Peace Bridge",
+   "aliases": [
+    "Peace Bridge Buffalo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rainbow_bridge_niagara_falls",
+   "name": "Rainbow Bridge (Niagara Falls)",
+   "aliases": [
+    "Niagara Rainbow Bridge",
+    "Rainbow International Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lewiston_queenston_bridge",
+   "name": "Lewiston-Queenston Bridge",
+   "aliases": [
+    "Queenston-Lewiston Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "whirlpool_rapids_bridge",
+   "name": "Whirlpool Rapids Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "thousand_islands_bridge",
+   "name": "Thousand Islands Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "michigan_avenue_bridge",
+   "name": "Michigan Avenue Bridge",
+   "aliases": [
+    "DuSable Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eads_bridge",
+   "name": "Eads Bridge",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "chain_of_rocks_bridge",
+   "name": "Chain of Rocks Bridge",
+   "aliases": [
+    "Old Chain of Rocks Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "stan_musial_veterans_memorial_bridge",
+   "name": "Stan Musial Veterans Memorial Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "john_a_roebling_suspension_bridge",
+   "name": "John A. Roebling Suspension Bridge",
+   "aliases": [
+    "Roebling Bridge",
+    "Cincinnati-Covington Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "big_four_bridge",
+   "name": "Big Four Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "roberto_clemente_bridge",
+   "name": "Roberto Clemente Bridge",
+   "aliases": [
+    "Sixth Street Bridge Pittsburgh"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "smithfield_street_bridge",
+   "name": "Smithfield Street Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "fort_pitt_bridge",
+   "name": "Fort Pitt Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "stone_arch_bridge",
+   "name": "Stone Arch Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "i_35w_mississippi_river_bridge",
+   "name": "I-35W Mississippi River bridge",
+   "aliases": [
+    "I-35W bridge",
+    "I-35W Saint Anthony Falls Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hernando_de_soto_bridge",
+   "name": "Hernando de Soto Bridge",
+   "aliases": [
+    "M Bridge",
+    "Memphis M Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "harahan_bridge",
+   "name": "Harahan Bridge",
+   "aliases": [
+    "Big River Crossing"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "frisco_bridge",
+   "name": "Frisco Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "crescent_city_connection",
+   "name": "Crescent City Connection",
+   "aliases": [
+    "Greater New Orleans Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "huey_p_long_bridge",
+   "name": "Huey P. Long Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hale_boggs_memorial_bridge",
+   "name": "Hale Boggs Memorial Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lake_pontchartrain_causeway",
+   "name": "Lake Pontchartrain Causeway",
+   "aliases": [
+    "Pontchartrain Causeway",
+    "Causeway Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sunshine_skyway_bridge",
+   "name": "Sunshine Skyway Bridge",
+   "aliases": [
+    "Sunshine Skyway",
+    "Bob Graham Sunshine Skyway Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "seven_mile_bridge",
+   "name": "Seven Mile Bridge",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "chesapeake_bay_bridge",
+   "name": "Chesapeake Bay Bridge",
+   "aliases": [
+    "Bay Bridge (Maryland)",
+    "William Preston Lane Jr. Memorial Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chesapeake_bay_bridge_tunnel",
+   "name": "Chesapeake Bay Bridge-Tunnel",
+   "aliases": [
+    "Lucius J. Kellam Jr. Bridge-Tunnel"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "francis_scott_key_bridge_baltimore",
+   "name": "Francis Scott Key Bridge (Baltimore)",
+   "aliases": [
+    "Francis Scott Key Bridge",
+    "Key Bridge Baltimore",
+    "Baltimore Key Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "key_bridge_washington_d_c",
+   "name": "Key Bridge (Washington, D.C.)",
+   "aliases": [
+    "Francis Scott Key Bridge DC",
+    "Key Bridge DC"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arlington_memorial_bridge",
+   "name": "Arlington Memorial Bridge",
+   "aliases": [
+    "Memorial Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "woodrow_wilson_bridge",
+   "name": "Woodrow Wilson Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chain_bridge_washington_d_c",
+   "name": "Chain Bridge (Washington, D.C.)",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "benjamin_franklin_bridge",
+   "name": "Benjamin Franklin Bridge",
+   "aliases": [
+    "Ben Franklin Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "walt_whitman_bridge",
+   "name": "Walt Whitman Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "delaware_memorial_bridge",
+   "name": "Delaware Memorial Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "commodore_barry_bridge",
+   "name": "Commodore Barry Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "delaware_water_gap_toll_bridge",
+   "name": "Delaware Water Gap Toll Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "zakim_bunker_hill_bridge",
+   "name": "Zakim Bunker Hill Bridge",
+   "aliases": [
+    "Zakim Bridge",
+    "Leonard P. Zakim Bunker Hill Memorial Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "longfellow_bridge",
+   "name": "Longfellow Bridge",
+   "aliases": [
+    "Salt and Pepper Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tobin_bridge",
+   "name": "Tobin Bridge",
+   "aliases": [
+    "Mystic River Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "harvard_bridge",
+   "name": "Harvard Bridge",
+   "aliases": [
+    "Mass Ave Bridge",
+    "Massachusetts Avenue Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "claiborne_pell_newport_bridge",
+   "name": "Claiborne Pell Newport Bridge",
+   "aliases": [
+    "Newport Bridge",
+    "Pell Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arthur_ravenel_jr_bridge",
+   "name": "Arthur Ravenel Jr. Bridge",
+   "aliases": [
+    "Ravenel Bridge",
+    "Cooper River Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "talmadge_memorial_bridge",
+   "name": "Talmadge Memorial Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sidney_lanier_bridge",
+   "name": "Sidney Lanier Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "edmund_pettus_bridge",
+   "name": "Edmund Pettus Bridge",
+   "aliases": [
+    "Pettus Bridge"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "walnut_street_bridge_chattanooga",
+   "name": "Walnut Street Bridge (Chattanooga)",
+   "aliases": [
+    "Walnut Street Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "natchez_trace_parkway_bridge",
+   "name": "Natchez Trace Parkway Bridge",
+   "aliases": [
+    "Double Arch Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "linn_cove_viaduct",
+   "name": "Linn Cove Viaduct",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "new_river_gorge_bridge",
+   "name": "New River Gorge Bridge",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "silver_bridge",
+   "name": "Silver Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "roseman_covered_bridge",
+   "name": "Roseman Covered Bridge",
+   "aliases": [
+    "Roseman Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "holliwell_bridge",
+   "name": "Holliwell Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cornish_windsor_covered_bridge",
+   "name": "Cornish-Windsor Covered Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "humpback_covered_bridge",
+   "name": "Humpback Covered Bridge",
+   "aliases": [
+    "Humpback Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pennybacker_bridge",
+   "name": "Pennybacker Bridge",
+   "aliases": [
+    "360 Bridge",
+    "Loop 360 Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "congress_avenue_bridge",
+   "name": "Congress Avenue Bridge",
+   "aliases": [
+    "Ann W. Richards Congress Avenue Bridge",
+    "bat bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "margaret_hunt_hill_bridge",
+   "name": "Margaret Hunt Hill Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "fred_hartman_bridge",
+   "name": "Fred Hartman Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "waco_suspension_bridge",
+   "name": "Waco Suspension Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bridge_to_nowhere_san_gabriel_mountains",
+   "name": "Bridge to Nowhere (San Gabriel Mountains)",
+   "aliases": [
+    "East Fork Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "london_bridge_lake_havasu_city",
+   "name": "London Bridge (Lake Havasu City)",
+   "aliases": [
+    "Lake Havasu London Bridge",
+    "London Bridge Arizona"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "old_north_bridge",
+   "name": "Old North Bridge",
+   "aliases": [
+    "North Bridge Concord"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "manchac_swamp_bridge",
+   "name": "Manchac Swamp Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "confederation_bridge",
+   "name": "Confederation Bridge",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "lions_gate_bridge",
+   "name": "Lions Gate Bridge",
+   "aliases": [
+    "First Narrows Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "capilano_suspension_bridge",
+   "name": "Capilano Suspension Bridge",
+   "aliases": [
+    "Capilano Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "quebec_bridge",
+   "name": "Quebec Bridge",
+   "aliases": [
+    "Pont de Quebec"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jacques_cartier_bridge",
+   "name": "Jacques Cartier Bridge",
+   "aliases": [
+    "Pont Jacques-Cartier"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "samuel_de_champlain_bridge",
+   "name": "Samuel De Champlain Bridge",
+   "aliases": [
+    "Champlain Bridge",
+    "Pont Samuel-De Champlain",
+    "Pont Champlain"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "victoria_bridge_montreal",
+   "name": "Victoria Bridge (Montreal)",
+   "aliases": [
+    "Pont Victoria"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pierre_laporte_bridge",
+   "name": "Pierre Laporte Bridge",
+   "aliases": [
+    "Pont Pierre-Laporte"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "laviolette_bridge",
+   "name": "Laviolette Bridge",
+   "aliases": [
+    "Pont Laviolette"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "angus_l_macdonald_bridge",
+   "name": "Angus L. Macdonald Bridge",
+   "aliases": [
+    "Macdonald Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "a_murray_mackay_bridge",
+   "name": "A. Murray MacKay Bridge",
+   "aliases": [
+    "MacKay Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "burrard_street_bridge",
+   "name": "Burrard Street Bridge",
+   "aliases": [
+    "Burrard Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "granville_street_bridge",
+   "name": "Granville Street Bridge",
+   "aliases": [
+    "Granville Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "port_mann_bridge",
+   "name": "Port Mann Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "alex_fraser_bridge",
+   "name": "Alex Fraser Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ironworkers_memorial_second_narrows_crossing",
+   "name": "Ironworkers Memorial Second Narrows Crossing",
+   "aliases": [
+    "Second Narrows Bridge",
+    "Ironworkers Memorial Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "golden_ears_bridge",
+   "name": "Golden Ears Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "high_level_bridge_edmonton",
+   "name": "High Level Bridge (Edmonton)",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lethbridge_viaduct",
+   "name": "Lethbridge Viaduct",
+   "aliases": [
+    "High Level Bridge (Lethbridge)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "prince_edward_viaduct",
+   "name": "Prince Edward Viaduct",
+   "aliases": [
+    "Bloor Street Viaduct",
+    "Bloor Viaduct"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hartland_bridge",
+   "name": "Hartland Bridge",
+   "aliases": [
+    "Hartland Covered Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "alexandra_bridge",
+   "name": "Alexandra Bridge",
+   "aliases": [
+    "Interprovincial Bridge",
+    "Pont Alexandra"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "macdonald_cartier_bridge",
+   "name": "Macdonald-Cartier Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "peace_bridge_calgary",
+   "name": "Peace Bridge (Calgary)",
+   "aliases": [
+    "Calgary Peace Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "burlington_bay_james_n_allan_skyway",
+   "name": "Burlington Bay James N. Allan Skyway",
+   "aliases": [
+    "Burlington Skyway"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "garden_city_skyway",
+   "name": "Garden City Skyway",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "puente_de_la_mujer",
+   "name": "Puente de la Mujer",
+   "aliases": [
+    "Woman's Bridge",
+    "Bridge of the Woman"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rio_niteroi_bridge",
+   "name": "Rio-Niteroi Bridge",
+   "aliases": [
+    "Ponte Rio-Niteroi",
+    "Ponte Presidente Costa e Silva"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "octavio_frias_de_oliveira_bridge",
+   "name": "Octavio Frias de Oliveira Bridge",
+   "aliases": [
+    "Ponte Estaiada",
+    "Ponte Octavio Frias de Oliveira"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hercilio_luz_bridge",
+   "name": "Hercilio Luz Bridge",
+   "aliases": [
+    "Ponte Hercilio Luz"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "juscelino_kubitschek_bridge",
+   "name": "Juscelino Kubitschek Bridge",
+   "aliases": [
+    "JK Bridge",
+    "Ponte JK"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rio_negro_bridge",
+   "name": "Rio Negro Bridge",
+   "aliases": [
+    "Ponte Rio Negro"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "friendship_bridge_brazil_paraguay",
+   "name": "Friendship Bridge (Brazil-Paraguay)",
+   "aliases": [
+    "Ponte da Amizade",
+    "Puente de la Amistad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tancredo_neves_bridge",
+   "name": "Tancredo Neves Bridge",
+   "aliases": [
+    "Ponte da Fraternidade"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bridge_of_the_americas",
+   "name": "Bridge of the Americas",
+   "aliases": [
+    "Puente de las Americas"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "centennial_bridge_panama",
+   "name": "Centennial Bridge (Panama)",
+   "aliases": [
+    "Puente Centenario"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "atlantic_bridge_panama",
+   "name": "Atlantic Bridge (Panama)",
+   "aliases": [
+    "Puente Atlantico"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "baluarte_bridge",
+   "name": "Baluarte Bridge",
+   "aliases": [
+    "Puente Baluarte",
+    "Puente Baluarte Bicentenario"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ojuela_bridge",
+   "name": "Ojuela Bridge",
+   "aliases": [
+    "Puente de Ojuela"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "q_eswachaka",
+   "name": "Q'eswachaka",
+   "aliases": [
+    "Q'eswachaka rope bridge",
+    "Queshuachaca",
+    "Keshwa Chaca",
+    "Inca rope bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "inca_bridge_machu_picchu",
+   "name": "Inca Bridge (Machu Picchu)",
+   "aliases": [
+    "Inca Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "puente_de_los_suspiros_lima",
+   "name": "Puente de los Suspiros (Lima)",
+   "aliases": [
+    "Bridge of Sighs Lima",
+    "Puente de los Suspiros"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "puente_de_piedra_lima",
+   "name": "Puente de Piedra (Lima)",
+   "aliases": [
+    "Lima Stone Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "puente_de_occidente",
+   "name": "Puente de Occidente",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "puente_de_boyaca",
+   "name": "Puente de Boyaca",
+   "aliases": [
+    "Boyaca Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "simon_bolivar_international_bridge",
+   "name": "Simon Bolivar International Bridge",
+   "aliases": [
+    "Puente Internacional Simon Bolivar"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "general_rafael_urdaneta_bridge",
+   "name": "General Rafael Urdaneta Bridge",
+   "aliases": [
+    "Puente sobre el Lago de Maracaibo",
+    "Rafael Urdaneta Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "orinoquia_bridge",
+   "name": "Orinoquia Bridge",
+   "aliases": [
+    "Puente Orinoquia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "angostura_bridge",
+   "name": "Angostura Bridge",
+   "aliases": [
+    "Puente de Angostura"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "calicanto_bridge",
+   "name": "Calicanto Bridge",
+   "aliases": [
+    "Puente Cal y Canto"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cau_cau_bridge",
+   "name": "Cau-Cau Bridge",
+   "aliases": [
+    "Puente Cau-Cau"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zarate_brazo_largo_bridge",
+   "name": "Zarate-Brazo Largo Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rosario_victoria_bridge",
+   "name": "Rosario-Victoria Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "general_belgrano_bridge",
+   "name": "General Belgrano Bridge",
+   "aliases": [
+    "Chaco-Corrientes Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "laguna_garzon_bridge",
+   "name": "Laguna Garzon Bridge",
+   "aliases": [
+    "Puente Laguna Garzon"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bacunayagua_bridge",
+   "name": "Bacunayagua Bridge",
+   "aliases": [
+    "Puente de Bacunayagua"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "london_bridge",
+   "name": "London Bridge",
+   "aliases": [
+    "Puente de Londres",
+    "Pont de Londres",
+    "Ponte di Londra"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "tower_bridge",
+   "name": "Tower Bridge",
+   "aliases": [
+    "Tower Bridge London"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "westminster_bridge",
+   "name": "Westminster Bridge",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "millennium_bridge",
+   "name": "Millennium Bridge",
+   "aliases": [
+    "London Millennium Footbridge",
+    "Millennium Footbridge",
+    "Wobbly Bridge"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "waterloo_bridge",
+   "name": "Waterloo Bridge",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "blackfriars_bridge",
+   "name": "Blackfriars Bridge",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "southwark_bridge",
+   "name": "Southwark Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "vauxhall_bridge",
+   "name": "Vauxhall Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lambeth_bridge",
+   "name": "Lambeth Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chelsea_bridge",
+   "name": "Chelsea Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "albert_bridge",
+   "name": "Albert Bridge",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "battersea_bridge",
+   "name": "Battersea Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hammersmith_bridge",
+   "name": "Hammersmith Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "putney_bridge",
+   "name": "Putney Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kew_bridge",
+   "name": "Kew Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "richmond_bridge_london",
+   "name": "Richmond Bridge (London)",
+   "aliases": [
+    "Richmond Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hungerford_bridge",
+   "name": "Hungerford Bridge",
+   "aliases": [
+    "Golden Jubilee Bridges",
+    "Charing Cross Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chiswick_bridge",
+   "name": "Chiswick Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "wandsworth_bridge",
+   "name": "Wandsworth Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kingston_bridge_london",
+   "name": "Kingston Bridge (London)",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hampton_court_bridge",
+   "name": "Hampton Court Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "queen_elizabeth_ii_bridge",
+   "name": "Queen Elizabeth II Bridge",
+   "aliases": [
+    "Dartford Bridge",
+    "QE2 Bridge",
+    "Dartford Crossing bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "severn_bridge",
+   "name": "Severn Bridge",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "prince_of_wales_bridge",
+   "name": "Prince of Wales Bridge",
+   "aliases": [
+    "Second Severn Crossing"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "humber_bridge",
+   "name": "Humber Bridge",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "forth_bridge",
+   "name": "Forth Bridge",
+   "aliases": [
+    "Forth Rail Bridge"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "forth_road_bridge",
+   "name": "Forth Road Bridge",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "queensferry_crossing",
+   "name": "Queensferry Crossing",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "clifton_suspension_bridge",
+   "name": "Clifton Suspension Bridge",
+   "aliases": [
+    "Clifton Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "menai_suspension_bridge",
+   "name": "Menai Suspension Bridge",
+   "aliases": [
+    "Menai Bridge",
+    "Pont Grog y Borth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "britannia_bridge",
+   "name": "Britannia Bridge",
+   "aliases": [
+    "Pont Britannia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "conwy_suspension_bridge",
+   "name": "Conwy Suspension Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "iron_bridge",
+   "name": "Iron Bridge",
+   "aliases": [
+    "The Iron Bridge",
+    "Coalbrookdale Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tyne_bridge",
+   "name": "Tyne Bridge",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "gateshead_millennium_bridge",
+   "name": "Gateshead Millennium Bridge",
+   "aliases": [
+    "Blinking Eye Bridge",
+    "Winking Eye Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "swing_bridge_newcastle",
+   "name": "Swing Bridge (Newcastle)",
+   "aliases": [
+    "Newcastle Swing Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "high_level_bridge_newcastle",
+   "name": "High Level Bridge (Newcastle)",
+   "aliases": [
+    "Newcastle High Level Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tees_transporter_bridge",
+   "name": "Tees Transporter Bridge",
+   "aliases": [
+    "Middlesbrough Transporter Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "newport_transporter_bridge",
+   "name": "Newport Transporter Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tay_bridge",
+   "name": "Tay Bridge",
+   "aliases": [
+    "Tay Rail Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tay_road_bridge",
+   "name": "Tay Road Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "skye_bridge",
+   "name": "Skye Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kessock_bridge",
+   "name": "Kessock Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "erskine_bridge",
+   "name": "Erskine Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kingston_bridge_glasgow",
+   "name": "Kingston Bridge (Glasgow)",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "clyde_arc",
+   "name": "Clyde Arc",
+   "aliases": [
+    "Squinty Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bridge_of_sighs_cambridge",
+   "name": "Bridge of Sighs (Cambridge)",
+   "aliases": [
+    "Cambridge Bridge of Sighs"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hertford_bridge",
+   "name": "Hertford Bridge",
+   "aliases": [
+    "Bridge of Sighs (Oxford)",
+    "Oxford Bridge of Sighs"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mathematical_bridge",
+   "name": "Mathematical Bridge",
+   "aliases": [
+    "Mathematical Bridge Cambridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "magdalen_bridge",
+   "name": "Magdalen Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pulteney_bridge",
+   "name": "Pulteney Bridge",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "royal_border_bridge",
+   "name": "Royal Border Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "union_bridge",
+   "name": "Union Bridge",
+   "aliases": [
+    "Union Chain Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tarr_steps",
+   "name": "Tarr Steps",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "devil_s_bridge_ceredigion",
+   "name": "Devil's Bridge (Ceredigion)",
+   "aliases": [
+    "Pontarfynach",
+    "Devil's Bridge Wales"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "devil_s_bridge_kirkby_lonsdale",
+   "name": "Devil's Bridge (Kirkby Lonsdale)",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "royal_albert_bridge",
+   "name": "Royal Albert Bridge",
+   "aliases": [
+    "Saltash Bridge",
+    "Brunel's Saltash bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tamar_bridge",
+   "name": "Tamar Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "maidenhead_railway_bridge",
+   "name": "Maidenhead Railway Bridge",
+   "aliases": [
+    "Sounding Arch"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pontcysyllte_aqueduct",
+   "name": "Pontcysyllte Aqueduct",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "infinity_bridge_stockton",
+   "name": "Infinity Bridge (Stockton)",
+   "aliases": [
+    "Stockton Infinity Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "carrick_a_rede_rope_bridge",
+   "name": "Carrick-a-Rede Rope Bridge",
+   "aliases": [
+    "Carrick-a-Rede Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "peace_bridge_derry",
+   "name": "Peace Bridge (Derry)",
+   "aliases": [
+    "Derry Peace Bridge",
+    "Londonderry Peace Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "craigavon_bridge",
+   "name": "Craigavon Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ha_penny_bridge",
+   "name": "Ha'penny Bridge",
+   "aliases": [
+    "Halfpenny Bridge",
+    "Liffey Bridge",
+    "Wellington Bridge (Dublin)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "samuel_beckett_bridge",
+   "name": "Samuel Beckett Bridge",
+   "aliases": [
+    "Harp Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "o_connell_bridge",
+   "name": "O'Connell Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "james_joyce_bridge",
+   "name": "James Joyce Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sean_o_casey_bridge",
+   "name": "Sean O'Casey Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "old_london_bridge",
+   "name": "Old London Bridge",
+   "aliases": [
+    "medieval London Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pegasus_bridge",
+   "name": "Pegasus Bridge",
+   "aliases": [
+    "Benouville Bridge",
+    "Pont de Benouville"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pont_neuf",
+   "name": "Pont Neuf",
+   "aliases": [
+    "New Bridge (Paris)",
+    "Pont Neuf Paris"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pont_des_arts",
+   "name": "Pont des Arts",
+   "aliases": [
+    "Passerelle des Arts",
+    "love lock bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pont_alexandre_iii",
+   "name": "Pont Alexandre III",
+   "aliases": [
+    "Alexandre III Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pont_du_gard",
+   "name": "Pont du Gard",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "millau_viaduct",
+   "name": "Millau Viaduct",
+   "aliases": [
+    "Viaduc de Millau",
+    "Millau Bridge"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pont_de_normandie",
+   "name": "Pont de Normandie",
+   "aliases": [
+    "Normandy Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pont_de_tancarville",
+   "name": "Pont de Tancarville",
+   "aliases": [
+    "Tancarville Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pont_saint_benezet",
+   "name": "Pont Saint-Benezet",
+   "aliases": [
+    "Pont d'Avignon",
+    "Avignon Bridge",
+    "Bridge of Avignon"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pont_valentre",
+   "name": "Pont Valentre",
+   "aliases": [
+    "Valentre Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pont_de_bir_hakeim",
+   "name": "Pont de Bir-Hakeim",
+   "aliases": [
+    "Bir-Hakeim Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pont_de_l_alma",
+   "name": "Pont de l'Alma",
+   "aliases": [
+    "Alma Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pont_marie",
+   "name": "Pont Marie",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pont_mirabeau",
+   "name": "Pont Mirabeau",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pont_au_change",
+   "name": "Pont au Change",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pont_saint_michel",
+   "name": "Pont Saint-Michel",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pont_de_la_concorde",
+   "name": "Pont de la Concorde",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pont_royal",
+   "name": "Pont Royal",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pont_d_iena",
+   "name": "Pont d'Iena",
+   "aliases": [
+    "Iena Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pont_notre_dame",
+   "name": "Pont Notre-Dame",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pont_de_sully",
+   "name": "Pont de Sully",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pont_de_l_archeveche",
+   "name": "Pont de l'Archeveche",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "passerelle_simone_de_beauvoir",
+   "name": "Passerelle Simone-de-Beauvoir",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "passerelle_leopold_sedar_senghor",
+   "name": "Passerelle Leopold-Sedar-Senghor",
+   "aliases": [
+    "Passerelle Solferino"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "garabit_viaduct",
+   "name": "Garabit Viaduct",
+   "aliases": [
+    "Viaduc de Garabit"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pont_de_saint_nazaire",
+   "name": "Pont de Saint-Nazaire",
+   "aliases": [
+    "Saint-Nazaire Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pont_jacques_chaban_delmas",
+   "name": "Pont Jacques Chaban-Delmas",
+   "aliases": [
+    "Chaban-Delmas Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pont_de_pierre_bordeaux",
+   "name": "Pont de Pierre (Bordeaux)",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pont_de_l_ile_de_re",
+   "name": "Pont de l'Ile de Re",
+   "aliases": [
+    "Ile de Re Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pont_de_terenez",
+   "name": "Pont de Terenez",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pont_gustave_flaubert",
+   "name": "Pont Gustave-Flaubert",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pont_flavien",
+   "name": "Pont Flavien",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pont_julien",
+   "name": "Pont Julien",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pont_vieux_albi",
+   "name": "Pont Vieux (Albi)",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pont_langlois",
+   "name": "Pont Langlois",
+   "aliases": [
+    "Van Gogh Bridge",
+    "Langlois Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pont_des_amours_annecy",
+   "name": "Pont des Amours (Annecy)",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pont_de_recouvrance",
+   "name": "Pont de Recouvrance",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pont_transbordeur_du_martrou",
+   "name": "Pont Transbordeur du Martrou",
+   "aliases": [
+    "Rochefort Transporter Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "morlaix_viaduct",
+   "name": "Morlaix Viaduct",
+   "aliases": [
+    "Viaduc de Morlaix"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rialto_bridge",
+   "name": "Rialto Bridge",
+   "aliases": [
+    "Ponte di Rialto",
+    "Puente de Rialto",
+    "Pont du Rialto"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "bridge_of_sighs",
+   "name": "Bridge of Sighs",
+   "aliases": [
+    "Ponte dei Sospiri",
+    "Puente de los Suspiros (Venecia)",
+    "Pont des Soupirs",
+    "Seufzerbrucke"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "ponte_vecchio",
+   "name": "Ponte Vecchio",
+   "aliases": [
+    "Old Bridge (Florence)"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "ponte_sant_angelo",
+   "name": "Ponte Sant'Angelo",
+   "aliases": [
+    "Pons Aelius",
+    "Aelian Bridge",
+    "Sant'Angelo Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ponte_dell_accademia",
+   "name": "Ponte dell'Accademia",
+   "aliases": [
+    "Accademia Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ponte_degli_scalzi",
+   "name": "Ponte degli Scalzi",
+   "aliases": [
+    "Scalzi Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ponte_della_costituzione",
+   "name": "Ponte della Costituzione",
+   "aliases": [
+    "Constitution Bridge",
+    "Calatrava Bridge Venice"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ponte_della_liberta",
+   "name": "Ponte della Liberta",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ponte_dei_pugni",
+   "name": "Ponte dei Pugni",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ponte_milvio",
+   "name": "Ponte Milvio",
+   "aliases": [
+    "Milvian Bridge",
+    "Pons Milvius"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ponte_sisto",
+   "name": "Ponte Sisto",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ponte_fabricio",
+   "name": "Ponte Fabricio",
+   "aliases": [
+    "Pons Fabricius"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ponte_cestio",
+   "name": "Ponte Cestio",
+   "aliases": [
+    "Pons Cestius"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ponte_rotto",
+   "name": "Ponte Rotto",
+   "aliases": [
+    "Pons Aemilius"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ponte_vittorio_emanuele_ii",
+   "name": "Ponte Vittorio Emanuele II",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ponte_santa_trinita",
+   "name": "Ponte Santa Trinita",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ponte_alle_grazie",
+   "name": "Ponte alle Grazie",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ponte_alla_carraia",
+   "name": "Ponte alla Carraia",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ponte_delle_torri",
+   "name": "Ponte delle Torri",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ponte_della_maddalena",
+   "name": "Ponte della Maddalena",
+   "aliases": [
+    "Ponte del Diavolo (Borgo a Mozzano)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ponte_morandi",
+   "name": "Ponte Morandi",
+   "aliases": [
+    "Polcevera Viaduct"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "genoa_saint_george_bridge",
+   "name": "Genoa-Saint George Bridge",
+   "aliases": [
+    "Ponte San Giorgio",
+    "Genova San Giorgio Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ponte_coperto",
+   "name": "Ponte Coperto",
+   "aliases": [
+    "Covered Bridge Pavia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "castelvecchio_bridge",
+   "name": "Castelvecchio Bridge",
+   "aliases": [
+    "Ponte Scaligero"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ponte_pietra",
+   "name": "Ponte Pietra",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ponte_di_tiberio",
+   "name": "Ponte di Tiberio",
+   "aliases": [
+    "Bridge of Tiberius"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ponte_degli_alpini",
+   "name": "Ponte degli Alpini",
+   "aliases": [
+    "Ponte Vecchio di Bassano",
+    "Bassano Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ponte_gobbo",
+   "name": "Ponte Gobbo",
+   "aliases": [
+    "Ponte del Diavolo (Bobbio)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "puente_nuevo",
+   "name": "Puente Nuevo",
+   "aliases": [
+    "Ronda Bridge",
+    "New Bridge (Ronda)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "roman_bridge_of_cordoba",
+   "name": "Roman Bridge of Cordoba",
+   "aliases": [
+    "Puente Romano de Cordoba"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "alcantara_bridge",
+   "name": "Alcantara Bridge",
+   "aliases": [
+    "Puente de Alcantara",
+    "Trajan's Bridge at Alcantara"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "puente_de_alcantara_toledo",
+   "name": "Puente de Alcantara (Toledo)",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "puente_de_san_martin",
+   "name": "Puente de San Martin",
+   "aliases": [
+    "San Martin Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "triana_bridge",
+   "name": "Triana Bridge",
+   "aliases": [
+    "Puente de Triana",
+    "Isabel II Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "alamillo_bridge",
+   "name": "Alamillo Bridge",
+   "aliases": [
+    "Puente del Alamillo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vizcaya_bridge",
+   "name": "Vizcaya Bridge",
+   "aliases": [
+    "Puente de Vizcaya",
+    "Bizkaia Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zubizuri",
+   "name": "Zubizuri",
+   "aliases": [
+    "Campo Volantin Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pont_del_diable_martorell",
+   "name": "Pont del Diable (Martorell)",
+   "aliases": [
+    "Puente del Diablo (Martorell)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "puente_de_segovia",
+   "name": "Puente de Segovia",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "puente_de_toledo",
+   "name": "Puente de Toledo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "puente_de_piedra_zaragoza",
+   "name": "Puente de Piedra (Zaragoza)",
+   "aliases": [
+    "Zaragoza Stone Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rande_bridge",
+   "name": "Rande Bridge",
+   "aliases": [
+    "Puente de Rande"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "puente_de_la_constitucion_de_1812",
+   "name": "Puente de la Constitucion de 1812",
+   "aliases": [
+    "La Pepa Bridge",
+    "Puente La Pepa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "roman_bridge_of_merida",
+   "name": "Roman Bridge of Merida",
+   "aliases": [
+    "Puente Romano de Merida"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "besalu_bridge",
+   "name": "Besalu Bridge",
+   "aliases": [
+    "Pont de Besalu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "25_de_abril_bridge",
+   "name": "25 de Abril Bridge",
+   "aliases": [
+    "Ponte 25 de Abril",
+    "Salazar Bridge",
+    "April 25th Bridge",
+    "25th of April Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "vasco_da_gama_bridge",
+   "name": "Vasco da Gama Bridge",
+   "aliases": [
+    "Ponte Vasco da Gama"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dom_luis_i_bridge",
+   "name": "Dom Luis I Bridge",
+   "aliases": [
+    "Ponte Dom Luis I",
+    "Luis I Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "maria_pia_bridge",
+   "name": "Maria Pia Bridge",
+   "aliases": [
+    "Ponte Maria Pia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arrabida_bridge",
+   "name": "Arrabida Bridge",
+   "aliases": [
+    "Ponte da Arrabida"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "516_arouca",
+   "name": "516 Arouca",
+   "aliases": [
+    "Arouca suspension bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ponte_de_lima_bridge",
+   "name": "Ponte de Lima Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "charles_bridge",
+   "name": "Charles Bridge",
+   "aliases": [
+    "Karluv most",
+    "Karlsbrucke",
+    "Puente de Carlos",
+    "Pont Charles",
+    "Ponte Carlo"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "nusle_bridge",
+   "name": "Nusle Bridge",
+   "aliases": [
+    "Nuselsky most"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "legion_bridge",
+   "name": "Legion Bridge",
+   "aliases": [
+    "Most Legii"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kapellbrucke",
+   "name": "Kapellbrucke",
+   "aliases": [
+    "Chapel Bridge",
+    "Kapellbruecke"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "spreuerbrucke",
+   "name": "Spreuerbrucke",
+   "aliases": [
+    "Spreuer Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "landwasser_viaduct",
+   "name": "Landwasser Viaduct",
+   "aliases": [
+    "Landwasserviadukt"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "charles_kuonen_suspension_bridge",
+   "name": "Charles Kuonen Suspension Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "trift_bridge",
+   "name": "Trift Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ganter_bridge",
+   "name": "Ganter Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "teufelsbrucke_schollenen",
+   "name": "Teufelsbrucke (Schollenen)",
+   "aliases": [
+    "Schollenen Devil's Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mittlere_brucke",
+   "name": "Mittlere Brucke",
+   "aliases": [
+    "Middle Bridge Basel"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "holzbrucke_bad_sackingen",
+   "name": "Holzbrucke Bad Sackingen",
+   "aliases": [
+    "Bad Sackingen wooden bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "glienicke_bridge",
+   "name": "Glienicke Bridge",
+   "aliases": [
+    "Bridge of Spies",
+    "Glienicker Brucke"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "oberbaum_bridge",
+   "name": "Oberbaum Bridge",
+   "aliases": [
+    "Oberbaumbrucke"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kohlbrand_bridge",
+   "name": "Kohlbrand Bridge",
+   "aliases": [
+    "Kohlbrandbrucke"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hohenzollern_bridge",
+   "name": "Hohenzollern Bridge",
+   "aliases": [
+    "Hohenzollernbrucke"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "old_bridge_heidelberg",
+   "name": "Old Bridge (Heidelberg)",
+   "aliases": [
+    "Alte Brucke Heidelberg",
+    "Karl Theodor Bridge",
+    "Heidelberg Old Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kramerbrucke",
+   "name": "Kramerbrucke",
+   "aliases": [
+    "Merchants' Bridge Erfurt"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "stone_bridge_regensburg",
+   "name": "Stone Bridge (Regensburg)",
+   "aliases": [
+    "Steinerne Brucke",
+    "Regensburg Stone Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "old_main_bridge",
+   "name": "Old Main Bridge",
+   "aliases": [
+    "Alte Mainbrucke"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rakotzbrucke",
+   "name": "Rakotzbrucke",
+   "aliases": [
+    "Rakotz Bridge",
+    "Devil's Bridge",
+    "Teufelsbrucke Kromlau"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bastei_bridge",
+   "name": "Bastei Bridge",
+   "aliases": [
+    "Basteibrucke"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gotzsch_viaduct",
+   "name": "Gotzsch Viaduct",
+   "aliases": [
+    "Goltzsch Viaduct",
+    "Goltzschtalbrucke"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mungsten_bridge",
+   "name": "Mungsten Bridge",
+   "aliases": [
+    "Mungstener Brucke"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ludendorff_bridge",
+   "name": "Ludendorff Bridge",
+   "aliases": [
+    "Bridge at Remagen",
+    "Remagen Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eiserner_steg",
+   "name": "Eiserner Steg",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "blue_wonder",
+   "name": "Blue Wonder",
+   "aliases": [
+    "Blaues Wunder",
+    "Loschwitz Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "waldschlosschen_bridge",
+   "name": "Waldschlosschen Bridge",
+   "aliases": [
+    "Waldschlosschenbrucke"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fehmarn_sound_bridge",
+   "name": "Fehmarn Sound Bridge",
+   "aliases": [
+    "Fehmarnsundbrucke"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rendsburg_high_bridge",
+   "name": "Rendsburg High Bridge",
+   "aliases": [
+    "Rendsburger Hochbrucke"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "europabrucke",
+   "name": "Europabrucke",
+   "aliases": [
+    "Europa Bridge",
+    "Europe Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "reichsbrucke",
+   "name": "Reichsbrucke",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "erasmus_bridge",
+   "name": "Erasmus Bridge",
+   "aliases": [
+    "Erasmusbrug"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "magere_brug",
+   "name": "Magere Brug",
+   "aliases": [
+    "Skinny Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "willemsbrug",
+   "name": "Willemsbrug",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "zeeland_bridge",
+   "name": "Zeeland Bridge",
+   "aliases": [
+    "Zeelandbrug"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "john_frost_bridge",
+   "name": "John Frost Bridge",
+   "aliases": [
+    "Arnhem bridge",
+    "Rijnbrug Arnhem"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "waalbrug",
+   "name": "Waalbrug",
+   "aliases": [
+    "Waal Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hovenring",
+   "name": "Hovenring",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "moses_bridge",
+   "name": "Moses Bridge",
+   "aliases": [
+    "Mozesbrug"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "python_bridge",
+   "name": "Python Bridge",
+   "aliases": [
+    "Pythonbrug"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pont_adolphe",
+   "name": "Pont Adolphe",
+   "aliases": [
+    "Adolphe Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "grand_duchess_charlotte_bridge",
+   "name": "Grand Duchess Charlotte Bridge",
+   "aliases": [
+    "Red Bridge Luxembourg"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "saint_michael_s_bridge_ghent",
+   "name": "Saint Michael's Bridge (Ghent)",
+   "aliases": [
+    "Sint-Michielsbrug"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "szechenyi_chain_bridge",
+   "name": "Szechenyi Chain Bridge",
+   "aliases": [
+    "Chain Bridge",
+    "Lanchid",
+    "Budapest Chain Bridge"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "elisabeth_bridge",
+   "name": "Elisabeth Bridge",
+   "aliases": [
+    "Erzsebet hid"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "liberty_bridge_budapest",
+   "name": "Liberty Bridge (Budapest)",
+   "aliases": [
+    "Szabadsag hid",
+    "Liberty Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "margaret_bridge",
+   "name": "Margaret Bridge",
+   "aliases": [
+    "Margit hid"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "stari_most",
+   "name": "Stari Most",
+   "aliases": [
+    "Old Bridge (Mostar)",
+    "Mostar Bridge"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "mehmed_pasa_sokolovic_bridge",
+   "name": "Mehmed Pasa Sokolovic Bridge",
+   "aliases": [
+    "Visegrad Bridge",
+    "Bridge on the Drina"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "latin_bridge",
+   "name": "Latin Bridge",
+   "aliases": [
+    "Latinska cuprija"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arslanagic_bridge",
+   "name": "Arslanagic Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "most_snp",
+   "name": "Most SNP",
+   "aliases": [
+    "UFO Bridge",
+    "Novy Most",
+    "Bridge of the Slovak National Uprising"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gazela_bridge",
+   "name": "Gazela Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ada_bridge",
+   "name": "Ada Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "branko_s_bridge",
+   "name": "Branko's Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "peljesac_bridge",
+   "name": "Peljesac Bridge",
+   "aliases": [
+    "Peljeski most"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "krk_bridge",
+   "name": "Krk Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dragon_bridge_ljubljana",
+   "name": "Dragon Bridge (Ljubljana)",
+   "aliases": [
+    "Zmajski most"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "triple_bridge",
+   "name": "Triple Bridge",
+   "aliases": [
+    "Tromostovje"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "butchers_bridge",
+   "name": "Butchers' Bridge",
+   "aliases": [
+    "Mesarski most"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "solkan_bridge",
+   "name": "Solkan Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bridge_of_love_vrnjacka_banja",
+   "name": "Bridge of Love (Vrnjacka Banja)",
+   "aliases": [
+    "Most ljubavi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "durdevica_tara_bridge",
+   "name": "Durdevica Tara Bridge",
+   "aliases": [
+    "Tara Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "swietokrzyski_bridge",
+   "name": "Swietokrzyski Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tumski_bridge",
+   "name": "Tumski Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "father_bernatek_footbridge",
+   "name": "Father Bernatek Footbridge",
+   "aliases": [
+    "Bernatka"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "anghel_saligny_bridge",
+   "name": "Anghel Saligny Bridge",
+   "aliases": [
+    "King Carol I Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bridge_of_lies",
+   "name": "Bridge of Lies",
+   "aliases": [
+    "Podul Minciunilor"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "giurgiu_ruse_friendship_bridge",
+   "name": "Giurgiu-Ruse Friendship Bridge",
+   "aliases": [
+    "Danube Bridge",
+    "Friendship Bridge (Giurgiu-Ruse)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "new_europe_bridge",
+   "name": "New Europe Bridge",
+   "aliases": [
+    "Vidin-Calafat Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "crimean_bridge",
+   "name": "Crimean Bridge",
+   "aliases": [
+    "Kerch Bridge",
+    "Kerch Strait Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "russky_bridge",
+   "name": "Russky Bridge",
+   "aliases": [
+    "Russky Island Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zolotoy_bridge",
+   "name": "Zolotoy Bridge",
+   "aliases": [
+    "Golden Horn Bay Bridge",
+    "Golden Bridge (Vladivostok)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "palace_bridge",
+   "name": "Palace Bridge",
+   "aliases": [
+    "Dvortsovy Bridge",
+    "Dvortsovy most"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "trinity_bridge_saint_petersburg",
+   "name": "Trinity Bridge (Saint Petersburg)",
+   "aliases": [
+    "Troitsky Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bolsheokhtinsky_bridge",
+   "name": "Bolsheokhtinsky Bridge",
+   "aliases": [
+    "Peter the Great Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "anichkov_bridge",
+   "name": "Anichkov Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bank_bridge",
+   "name": "Bank Bridge",
+   "aliases": [
+    "Bankovsky most"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "blagoveshchensky_bridge",
+   "name": "Blagoveshchensky Bridge",
+   "aliases": [
+    "Annunciation Bridge",
+    "Lieutenant Schmidt Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kissing_bridge_saint_petersburg",
+   "name": "Kissing Bridge (Saint Petersburg)",
+   "aliases": [
+    "Potseluev Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bolshoy_kamenny_bridge",
+   "name": "Bolshoy Kamenny Bridge",
+   "aliases": [
+    "Big Stone Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "krymsky_bridge_moscow",
+   "name": "Krymsky Bridge (Moscow)",
+   "aliases": [
+    "Krymsky most",
+    "Crimean Bridge Moscow"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "patriarshy_bridge",
+   "name": "Patriarshy Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "zhivopisny_bridge",
+   "name": "Zhivopisny Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "paton_bridge",
+   "name": "Paton Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "antonivskyi_bridge",
+   "name": "Antonivskyi Bridge",
+   "aliases": [
+    "Antonovsky Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "oresund_bridge",
+   "name": "Oresund Bridge",
+   "aliases": [
+    "Oresundsbron",
+    "Oresundsbroen",
+    "Øresundsbroen",
+    "Øresund Bridge"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "great_belt_bridge",
+   "name": "Great Belt Bridge",
+   "aliases": [
+    "Storebaelt Bridge",
+    "Great Belt Fixed Link",
+    "Storebaeltsbroen"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "little_belt_bridge",
+   "name": "Little Belt Bridge",
+   "aliases": [
+    "Lillebaeltsbroen"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "inner_harbour_bridge",
+   "name": "Inner Harbour Bridge",
+   "aliases": [
+    "Inderhavnsbroen",
+    "Kissing Bridge Copenhagen"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cirkelbroen",
+   "name": "Cirkelbroen",
+   "aliases": [
+    "Circle Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "knippelsbro",
+   "name": "Knippelsbro",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "high_coast_bridge",
+   "name": "High Coast Bridge",
+   "aliases": [
+    "Hoga Kusten Bridge",
+    "Hogakustenbron"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tjorn_bridge",
+   "name": "Tjorn Bridge",
+   "aliases": [
+    "Tjornbron"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vasterbron",
+   "name": "Vasterbron",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hardanger_bridge",
+   "name": "Hardanger Bridge",
+   "aliases": [
+    "Hardangerbrua"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "storseisundet_bridge",
+   "name": "Storseisundet Bridge",
+   "aliases": [
+    "Atlantic Road bridge",
+    "drunk bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tromso_bridge",
+   "name": "Tromso Bridge",
+   "aliases": [
+    "Tromsobrua"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "svinesund_bridge",
+   "name": "Svinesund Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "helgeland_bridge",
+   "name": "Helgeland Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "vansu_bridge",
+   "name": "Vansu Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bridge_of_peace_tbilisi",
+   "name": "Bridge of Peace (Tbilisi)",
+   "aliases": [
+    "Tbilisi Peace Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "trajan_s_bridge",
+   "name": "Trajan's Bridge",
+   "aliases": [
+    "Bridge of Apollodorus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rio_antirrio_bridge",
+   "name": "Rio-Antirrio Bridge",
+   "aliases": [
+    "Charilaos Trikoupis Bridge",
+    "Rion-Antirion Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "arta_bridge",
+   "name": "Arta Bridge",
+   "aliases": [
+    "Bridge of Arta"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bosphorus_bridge",
+   "name": "Bosphorus Bridge",
+   "aliases": [
+    "15 July Martyrs Bridge",
+    "First Bosphorus Bridge",
+    "Bogazici Koprusu"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "fatih_sultan_mehmet_bridge",
+   "name": "Fatih Sultan Mehmet Bridge",
+   "aliases": [
+    "Second Bosphorus Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yavuz_sultan_selim_bridge",
+   "name": "Yavuz Sultan Selim Bridge",
+   "aliases": [
+    "Third Bosphorus Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "galata_bridge",
+   "name": "Galata Bridge",
+   "aliases": [
+    "Galata Koprusu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "1915_canakkale_bridge",
+   "name": "1915 Canakkale Bridge",
+   "aliases": [
+    "Canakkale Bridge",
+    "Dardanelles Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "osman_gazi_bridge",
+   "name": "Osman Gazi Bridge",
+   "aliases": [
+    "Izmit Bay Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "malabadi_bridge",
+   "name": "Malabadi Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "si_o_se_pol",
+   "name": "Si-o-se-pol",
+   "aliases": [
+    "Allahverdi Khan Bridge",
+    "Bridge of 33 Arches"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "khaju_bridge",
+   "name": "Khaju Bridge",
+   "aliases": [
+    "Pol-e Khaju"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tabiat_bridge",
+   "name": "Tabiat Bridge",
+   "aliases": [
+    "Nature Bridge (Tehran)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sheikh_zayed_bridge",
+   "name": "Sheikh Zayed Bridge",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "infinity_bridge_dubai",
+   "name": "Infinity Bridge (Dubai)",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "king_fahd_causeway",
+   "name": "King Fahd Causeway",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jaber_al_ahmad_causeway",
+   "name": "Jaber Al-Ahmad Causeway",
+   "aliases": [
+    "Sheikh Jaber Al-Ahmad Al-Sabah Causeway"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chords_bridge",
+   "name": "Chords Bridge",
+   "aliases": [
+    "Jerusalem Chords Bridge",
+    "Bridge of Strings"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "allenby_bridge",
+   "name": "Allenby Bridge",
+   "aliases": [
+    "King Hussein Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "al_sarafiya_bridge",
+   "name": "Al-Sarafiya Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mubarak_peace_bridge",
+   "name": "Mubarak Peace Bridge",
+   "aliases": [
+    "Suez Canal Bridge",
+    "Egyptian-Japanese Friendship Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "6th_october_bridge",
+   "name": "6th October Bridge",
+   "aliases": [
+    "October 6 Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "qasr_al_nil_bridge",
+   "name": "Qasr al-Nil Bridge",
+   "aliases": [
+    "Kasr El Nil Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tahya_misr_bridge",
+   "name": "Tahya Misr Bridge",
+   "aliases": [
+    "Rod El Farag Axis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "howrah_bridge",
+   "name": "Howrah Bridge",
+   "aliases": [
+    "Rabindra Setu"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "vidyasagar_setu",
+   "name": "Vidyasagar Setu",
+   "aliases": [
+    "Second Hooghly Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bandra_worli_sea_link",
+   "name": "Bandra-Worli Sea Link",
+   "aliases": [
+    "Rajiv Gandhi Sea Link",
+    "Worli Sea Link"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "atal_setu",
+   "name": "Atal Setu",
+   "aliases": [
+    "Mumbai Trans Harbour Link",
+    "MTHL",
+    "Sewri-Nhava Sheva bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pamban_bridge",
+   "name": "Pamban Bridge",
+   "aliases": [
+    "Pamban rail bridge",
+    "New Pamban Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chenab_bridge",
+   "name": "Chenab Bridge",
+   "aliases": [
+    "Chenab Rail Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "anji_khad_bridge",
+   "name": "Anji Khad Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mahatma_gandhi_setu",
+   "name": "Mahatma Gandhi Setu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bogibeel_bridge",
+   "name": "Bogibeel Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bhupen_hazarika_setu",
+   "name": "Bhupen Hazarika Setu",
+   "aliases": [
+    "Dhola-Sadiya Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lakshman_jhula",
+   "name": "Lakshman Jhula",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ram_jhula",
+   "name": "Ram Jhula",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "double_decker_living_root_bridge",
+   "name": "Double Decker Living Root Bridge",
+   "aliases": [
+    "Living root bridge",
+    "Umshiang living root bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "signature_bridge",
+   "name": "Signature Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "coronation_bridge",
+   "name": "Coronation Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "attock_bridge",
+   "name": "Attock Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lansdowne_bridge",
+   "name": "Lansdowne Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hussaini_hanging_bridge",
+   "name": "Hussaini Hanging Bridge",
+   "aliases": [
+    "Hussaini Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "padma_bridge",
+   "name": "Padma Bridge",
+   "aliases": [
+    "Padma Multipurpose Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bangabandhu_bridge",
+   "name": "Bangabandhu Bridge",
+   "aliases": [
+    "Jamuna Bridge",
+    "Jamuna Multipurpose Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hardinge_bridge",
+   "name": "Hardinge Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nine_arches_bridge",
+   "name": "Nine Arches Bridge",
+   "aliases": [
+    "Demodara Nine Arch Bridge",
+    "Bridge in the Sky"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "afghanistan_uzbekistan_friendship_bridge",
+   "name": "Afghanistan-Uzbekistan Friendship Bridge",
+   "aliases": [
+    "Termez-Hairatan Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "akashi_kaikyo_bridge",
+   "name": "Akashi Kaikyo Bridge",
+   "aliases": [
+    "Pearl Bridge",
+    "Akashi Strait Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rainbow_bridge_tokyo",
+   "name": "Rainbow Bridge (Tokyo)",
+   "aliases": [
+    "Rainbow Bridge",
+    "Tokyo Rainbow Bridge",
+    "Reinbo Burijji"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "seto_ohashi_bridge",
+   "name": "Seto Ohashi Bridge",
+   "aliases": [
+    "Great Seto Bridge",
+    "Seto-Ohashi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kintai_bridge",
+   "name": "Kintai Bridge",
+   "aliases": [
+    "Kintaikyo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nihonbashi",
+   "name": "Nihonbashi",
+   "aliases": [
+    "Nihonbashi Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shinkyo_bridge",
+   "name": "Shinkyo Bridge",
+   "aliases": [
+    "Shinkyo",
+    "Sacred Bridge Nikko"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "togetsukyo_bridge",
+   "name": "Togetsukyo Bridge",
+   "aliases": [
+    "Togetsukyo",
+    "Moon Crossing Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tsujun_bridge",
+   "name": "Tsujun Bridge",
+   "aliases": [
+    "Tsujunkyo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "meganebashi",
+   "name": "Meganebashi",
+   "aliases": [
+    "Spectacles Bridge",
+    "Megane Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kachidoki_bridge",
+   "name": "Kachidoki Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tokyo_gate_bridge",
+   "name": "Tokyo Gate Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "yokohama_bay_bridge",
+   "name": "Yokohama Bay Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "eshima_ohashi_bridge",
+   "name": "Eshima Ohashi Bridge",
+   "aliases": [
+    "Eshima Ohashi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kurushima_kaikyo_bridge",
+   "name": "Kurushima-Kaikyo Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tatara_bridge",
+   "name": "Tatara Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "onaruto_bridge",
+   "name": "Onaruto Bridge",
+   "aliases": [
+    "Ohnaruto Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tsunoshima_bridge",
+   "name": "Tsunoshima Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kappa_bridge",
+   "name": "Kappa Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nijubashi",
+   "name": "Nijubashi",
+   "aliases": [
+    "Nijubashi Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "saruhashi",
+   "name": "Saruhashi",
+   "aliases": [
+    "Saruhashi Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kazurabashi",
+   "name": "Kazurabashi",
+   "aliases": [
+    "Iya Kazurabashi",
+    "Iya vine bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hong_kong_zhuhai_macau_bridge",
+   "name": "Hong Kong-Zhuhai-Macau Bridge",
+   "aliases": [
+    "HZMB",
+    "Hong Kong-Zhuhai-Macao Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "danyang_kunshan_grand_bridge",
+   "name": "Danyang-Kunshan Grand Bridge",
+   "aliases": [
+    "Danyang-Kunshan Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jiaozhou_bay_bridge",
+   "name": "Jiaozhou Bay Bridge",
+   "aliases": [
+    "Qingdao Haiwan Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hangzhou_bay_bridge",
+   "name": "Hangzhou Bay Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sutong_bridge",
+   "name": "Sutong Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lupu_bridge",
+   "name": "Lupu Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nanpu_bridge",
+   "name": "Nanpu Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "yangpu_bridge",
+   "name": "Yangpu Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "waibaidu_bridge",
+   "name": "Waibaidu Bridge",
+   "aliases": [
+    "Garden Bridge (Shanghai)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tsing_ma_bridge",
+   "name": "Tsing Ma Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "stonecutters_bridge",
+   "name": "Stonecutters Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ting_kau_bridge",
+   "name": "Ting Kau Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "zhangjiajie_glass_bridge",
+   "name": "Zhangjiajie Glass Bridge",
+   "aliases": [
+    "Zhangjiajie Grand Canyon Glass Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "marco_polo_bridge",
+   "name": "Marco Polo Bridge",
+   "aliases": [
+    "Lugou Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "zhaozhou_bridge",
+   "name": "Zhaozhou Bridge",
+   "aliases": [
+    "Anji Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wuhan_yangtze_river_bridge",
+   "name": "Wuhan Yangtze River Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nanjing_yangtze_river_bridge",
+   "name": "Nanjing Yangtze River Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chaotianmen_bridge",
+   "name": "Chaotianmen Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "duge_bridge",
+   "name": "Duge Bridge",
+   "aliases": [
+    "Beipanjiang Bridge Duge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "huajiang_grand_canyon_bridge",
+   "name": "Huajiang Grand Canyon Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "siduhe_bridge",
+   "name": "Siduhe Bridge",
+   "aliases": [
+    "Sidu River Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "luding_bridge",
+   "name": "Luding Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chengyang_bridge",
+   "name": "Chengyang Bridge",
+   "aliases": [
+    "Chengyang Wind and Rain Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "seventeen_arch_bridge",
+   "name": "Seventeen-Arch Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jade_belt_bridge",
+   "name": "Jade Belt Bridge",
+   "aliases": [
+    "Camel Back Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "baodai_bridge",
+   "name": "Baodai Bridge",
+   "aliases": [
+    "Precious Belt Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "broken_bridge_hangzhou",
+   "name": "Broken Bridge (Hangzhou)",
+   "aliases": [
+    "Duanqiao"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "five_pavilion_bridge",
+   "name": "Five Pavilion Bridge",
+   "aliases": [
+    "Wuting Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "guangji_bridge",
+   "name": "Guangji Bridge",
+   "aliases": [
+    "Xiangzi Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "anping_bridge",
+   "name": "Anping Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "luoyang_bridge",
+   "name": "Luoyang Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "zhongshan_bridge_lanzhou",
+   "name": "Zhongshan Bridge (Lanzhou)",
+   "aliases": [
+    "Lanzhou Yellow River Iron Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "governor_nobre_de_carvalho_bridge",
+   "name": "Governor Nobre de Carvalho Bridge",
+   "aliases": [
+    "Macau-Taipa Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sai_van_bridge",
+   "name": "Sai Van Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rainbow_bridge_taipei",
+   "name": "Rainbow Bridge (Taipei)",
+   "aliases": [
+    "Taipei Rainbow Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gwangan_bridge",
+   "name": "Gwangan Bridge",
+   "aliases": [
+    "Diamond Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "banpo_bridge",
+   "name": "Banpo Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "seongsu_bridge",
+   "name": "Seongsu Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mapo_bridge",
+   "name": "Mapo Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "incheon_bridge",
+   "name": "Incheon Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bridge_of_no_return",
+   "name": "Bridge of No Return",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "seohae_bridge",
+   "name": "Seohae Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "changhua_kaohsiung_viaduct",
+   "name": "Changhua-Kaohsiung Viaduct",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tianjin_grand_bridge",
+   "name": "Tianjin Grand Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bang_na_expressway",
+   "name": "Bang Na Expressway",
+   "aliases": [
+    "Bang Na-Bang Pli-Bang Pakong Expressway"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "golden_bridge_ba_na_hills",
+   "name": "Golden Bridge (Ba Na Hills)",
+   "aliases": [
+    "Golden Bridge",
+    "Cau Vang",
+    "Golden Hands Bridge",
+    "Hand Bridge Vietnam"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dragon_bridge_da_nang",
+   "name": "Dragon Bridge (Da Nang)",
+   "aliases": [
+    "Cau Rong"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "long_bien_bridge",
+   "name": "Long Bien Bridge",
+   "aliases": [
+    "Paul Doumer Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "japanese_covered_bridge",
+   "name": "Japanese Covered Bridge",
+   "aliases": [
+    "Chua Cau",
+    "Hoi An Japanese Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_huc_bridge",
+   "name": "The Huc Bridge",
+   "aliases": [
+    "Huc Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "truong_tien_bridge",
+   "name": "Truong Tien Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hien_luong_bridge",
+   "name": "Hien Luong Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "can_tho_bridge",
+   "name": "Can Tho Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nhat_tan_bridge",
+   "name": "Nhat Tan Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "han_river_bridge_da_nang",
+   "name": "Han River Bridge (Da Nang)",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bridge_on_the_river_kwai",
+   "name": "Bridge on the River Kwai",
+   "aliases": [
+    "River Kwai Bridge",
+    "Death Railway Bridge",
+    "Bridge over the River Kwai"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "rama_viii_bridge",
+   "name": "Rama VIII Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bhumibol_bridge",
+   "name": "Bhumibol Bridge",
+   "aliases": [
+    "Mega Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "memorial_bridge_bangkok",
+   "name": "Memorial Bridge (Bangkok)",
+   "aliases": [
+    "Phra Phuttha Yodfa Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mon_bridge",
+   "name": "Mon Bridge",
+   "aliases": [
+    "Uttamanusorn Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "thai_lao_friendship_bridge",
+   "name": "Thai-Lao Friendship Bridge",
+   "aliases": [
+    "First Thai-Lao Friendship Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "penang_bridge",
+   "name": "Penang Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sultan_abdul_halim_muadzam_shah_bridge",
+   "name": "Sultan Abdul Halim Muadzam Shah Bridge",
+   "aliases": [
+    "Second Penang Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "langkawi_sky_bridge",
+   "name": "Langkawi Sky Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "petronas_towers_skybridge",
+   "name": "Petronas Towers Skybridge",
+   "aliases": [
+    "Petronas Skybridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "seri_wawasan_bridge",
+   "name": "Seri Wawasan Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "putra_bridge",
+   "name": "Putra Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "temburong_bridge",
+   "name": "Temburong Bridge",
+   "aliases": [
+    "Sultan Haji Omar Ali Saifuddien Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "helix_bridge",
+   "name": "Helix Bridge",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "cavenagh_bridge",
+   "name": "Cavenagh Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "anderson_bridge",
+   "name": "Anderson Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "henderson_waves",
+   "name": "Henderson Waves",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "benjamin_sheares_bridge",
+   "name": "Benjamin Sheares Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "suramadu_bridge",
+   "name": "Suramadu Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ampera_bridge",
+   "name": "Ampera Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "barelang_bridge",
+   "name": "Barelang Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kutai_kartanegara_bridge",
+   "name": "Kutai Kartanegara Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "merah_putih_bridge",
+   "name": "Merah Putih Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "youtefa_bridge",
+   "name": "Youtefa Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "san_juanico_bridge",
+   "name": "San Juanico Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cebu_cordova_link_expressway",
+   "name": "Cebu-Cordova Link Expressway",
+   "aliases": [
+    "CCLEX"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "marcelo_fernan_bridge",
+   "name": "Marcelo Fernan Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jones_bridge",
+   "name": "Jones Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chroy_changvar_bridge",
+   "name": "Chroy Changvar Bridge",
+   "aliases": [
+    "Japanese Friendship Bridge (Phnom Penh)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kizuna_bridge",
+   "name": "Kizuna Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "spean_praptos",
+   "name": "Spean Praptos",
+   "aliases": [
+    "Kampong Kdei Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "u_bein_bridge",
+   "name": "U Bein Bridge",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "gokteik_viaduct",
+   "name": "Gokteik Viaduct",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "victoria_falls_bridge",
+   "name": "Victoria Falls Bridge",
+   "aliases": [
+    "Vic Falls Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "third_mainland_bridge",
+   "name": "Third Mainland Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "eko_bridge",
+   "name": "Eko Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "carter_bridge",
+   "name": "Carter Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lekki_ikoyi_link_bridge",
+   "name": "Lekki-Ikoyi Link Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "second_niger_bridge",
+   "name": "Second Niger Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "niger_bridge",
+   "name": "Niger Bridge",
+   "aliases": [
+    "Onitsha Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nelson_mandela_bridge",
+   "name": "Nelson Mandela Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bloukrans_bridge",
+   "name": "Bloukrans Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "storms_river_suspension_bridge",
+   "name": "Storms River Suspension Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "matadi_bridge",
+   "name": "Matadi Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nyerere_bridge",
+   "name": "Nyerere Bridge",
+   "aliases": [
+    "Kigamboni Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tanzanite_bridge",
+   "name": "Tanzanite Bridge",
+   "aliases": [
+    "Selander Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "source_of_the_nile_bridge",
+   "name": "Source of the Nile Bridge",
+   "aliases": [
+    "New Jinja Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kazungula_bridge",
+   "name": "Kazungula Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dona_ana_bridge",
+   "name": "Dona Ana Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "maputo_katembe_bridge",
+   "name": "Maputo-Katembe Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "armando_emilio_guebuza_bridge",
+   "name": "Armando Emilio Guebuza Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "faidherbe_bridge",
+   "name": "Faidherbe Bridge",
+   "aliases": [
+    "Pont Faidherbe"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mohammed_vi_bridge",
+   "name": "Mohammed VI Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sidi_m_cid_bridge",
+   "name": "Sidi M'Cid Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "salah_bey_viaduct",
+   "name": "Salah Bey Viaduct",
+   "aliases": [
+    "Constantine viaduct"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "adomi_bridge",
+   "name": "Adomi Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "henri_konan_bedie_bridge",
+   "name": "Henri Konan Bedie Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "felix_houphouet_boigny_bridge",
+   "name": "Felix Houphouet-Boigny Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rades_la_goulette_bridge",
+   "name": "Rades-La Goulette Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nyali_bridge",
+   "name": "Nyali Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "imbaba_bridge",
+   "name": "Imbaba Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sydney_harbour_bridge",
+   "name": "Sydney Harbour Bridge",
+   "aliases": [
+    "Harbour Bridge",
+    "Sydney Harbor Bridge",
+    "the Coathanger"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "story_bridge",
+   "name": "Story Bridge",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "sir_leo_hielscher_bridges",
+   "name": "Sir Leo Hielscher Bridges",
+   "aliases": [
+    "Gateway Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "goodwill_bridge",
+   "name": "Goodwill Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kurilpa_bridge",
+   "name": "Kurilpa Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "west_gate_bridge",
+   "name": "West Gate Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bolte_bridge",
+   "name": "Bolte Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "princes_bridge",
+   "name": "Princes Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "webb_bridge",
+   "name": "Webb Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "anzac_bridge",
+   "name": "Anzac Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gladesville_bridge",
+   "name": "Gladesville Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pyrmont_bridge",
+   "name": "Pyrmont Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "spit_bridge",
+   "name": "Spit Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tasman_bridge",
+   "name": "Tasman Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "batman_bridge",
+   "name": "Batman Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "richmond_bridge_tasmania",
+   "name": "Richmond Bridge (Tasmania)",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ross_bridge",
+   "name": "Ross Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hampden_bridge",
+   "name": "Hampden Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sea_cliff_bridge",
+   "name": "Sea Cliff Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "matagarup_bridge",
+   "name": "Matagarup Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hindmarsh_island_bridge",
+   "name": "Hindmarsh Island Bridge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "auckland_harbour_bridge",
+   "name": "Auckland Harbour Bridge",
+   "aliases": [
+    "Auckland Harbor Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kawarau_gorge_suspension_bridge",
+   "name": "Kawarau Gorge Suspension Bridge",
+   "aliases": [
+    "Kawarau Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bridge_to_nowhere_whanganui",
+   "name": "Bridge to Nowhere (Whanganui)",
+   "aliases": [
+    "Mangapurua Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "grafton_bridge",
+   "name": "Grafton Bridge",
+   "aliases": [],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Bifrost",
+   "note": "a mythological rainbow bridge, not real"
+  },
+  {
+   "name": "Bridge of Khazad-dum",
+   "note": "fictional, from Tolkien"
+  },
+  {
+   "name": "Bridge to Terabithia",
+   "note": "a fictional place from a novel"
+  },
+  {
+   "name": "Bridge over Troubled Water",
+   "note": "a song"
+  },
+  {
+   "name": "Bridges of Madison County",
+   "note": "a novel and film; a specific covered bridge such as Roseman counts"
+  },
+  {
+   "name": "Strait of Messina Bridge",
+   "note": "planned, not built"
+  },
+  {
+   "name": "Bering Strait Bridge",
+   "note": "proposed, never built"
+  },
+  {
+   "name": "Gibraltar Bridge",
+   "note": "proposed, never built"
+  },
+  {
+   "name": "Golden Gate Park",
+   "note": "a park, not a bridge"
+  },
+  {
+   "name": "London Eye",
+   "note": "a Ferris wheel"
+  },
+  {
+   "name": "Big Ben",
+   "note": "a clock tower"
+  },
+  {
+   "name": "Tower of London",
+   "note": "a castle"
+  },
+  {
+   "name": "Eiffel Tower",
+   "note": "a tower"
+  },
+  {
+   "name": "Arc de Triomphe",
+   "note": "a monument"
+  },
+  {
+   "name": "Hoover Dam",
+   "note": "a dam; the bypass bridge counts"
+  },
+  {
+   "name": "Three Gorges Dam",
+   "note": "a dam"
+  },
+  {
+   "name": "Panama Canal",
+   "note": "a canal"
+  },
+  {
+   "name": "Suez Canal",
+   "note": "a canal"
+  },
+  {
+   "name": "Channel Tunnel",
+   "note": "a tunnel"
+  },
+  {
+   "name": "Chunnel",
+   "note": "a tunnel"
+  },
+  {
+   "name": "Lincoln Tunnel",
+   "note": "a tunnel"
+  },
+  {
+   "name": "Holland Tunnel",
+   "note": "a tunnel"
+  },
+  {
+   "name": "Seikan Tunnel",
+   "note": "a tunnel"
+  },
+  {
+   "name": "Gotthard Base Tunnel",
+   "note": "a tunnel"
+  },
+  {
+   "name": "Fehmarn Belt Tunnel",
+   "note": "a tunnel"
+  },
+  {
+   "name": "Brooklyn-Battery Tunnel",
+   "note": "a tunnel"
+  },
+  {
+   "name": "Great Wall of China",
+   "note": "a wall"
+  },
+  {
+   "name": "Hadrian's Wall",
+   "note": "a wall"
+  },
+  {
+   "name": "Brooklyn",
+   "note": "a borough; the bridge is Brooklyn Bridge"
+  },
+  {
+   "name": "Bridgeport",
+   "note": "a city"
+  },
+  {
+   "name": "Bridgetown",
+   "note": "a city"
+  },
+  {
+   "name": "Bridgewater",
+   "note": "a town"
+  },
+  {
+   "name": "Cambridge",
+   "note": "a city"
+  },
+  {
+   "name": "Bruges",
+   "note": "a city"
+  },
+  {
+   "name": "Contract bridge",
+   "note": "a card game"
+  },
+  {
+   "name": "Bridge (card game)",
+   "note": "a card game"
+  },
+  {
+   "name": "Jeff Bridges",
+   "note": "an actor"
+  },
+  {
+   "name": "Beau Bridges",
+   "note": "an actor"
+  },
+  {
+   "name": "Ruby Bridges",
+   "note": "a civil rights figure"
+  },
+  {
+   "name": "Bridgerton",
+   "note": "a TV series"
+  },
+  {
+   "name": "Bridget Jones",
+   "note": "a fictional character"
+  },
+  {
+   "name": "Brooklyn Nine-Nine",
+   "note": "a TV series"
+  },
+  {
+   "name": "London Bridge Station",
+   "note": "a railway station"
+  },
+  {
+   "name": "Tower Hill",
+   "note": "a place"
+  },
+  {
+   "name": "Hollywood Sign",
+   "note": "a landmark"
+  },
+  {
+   "name": "Statue of Liberty",
+   "note": "a statue"
+  },
+  {
+   "name": "Space Needle",
+   "note": "a tower"
+  },
+  {
+   "name": "Gateway Arch",
+   "note": "a monument, not a bridge"
+  },
+  {
+   "name": "Arc of Triumph",
+   "note": "a monument"
+  },
+  {
+   "name": "Trevi Fountain",
+   "note": "a fountain"
+  },
+  {
+   "name": "Grand Canal",
+   "note": "a canal"
+  },
+  {
+   "name": "Rialto Market",
+   "note": "a market"
+  },
+  {
+   "name": "Pont",
+   "note": "a generic word"
+  },
+  {
+   "name": "Ponte",
+   "note": "a generic word"
+  },
+  {
+   "name": "Puente",
+   "note": "a generic word"
+  },
+  {
+   "name": "Overpass",
+   "note": "a generic word"
+  },
+  {
+   "name": "Viaduct",
+   "note": "a generic word"
+  },
+  {
+   "name": "Footbridge",
+   "note": "a generic word"
+  },
+  {
+   "name": "Drawbridge",
+   "note": "a generic word"
+  },
+  {
+   "name": "Suspension bridge",
+   "note": "a type of bridge"
+  },
+  {
+   "name": "Covered bridge",
+   "note": "a type of bridge"
+  },
+  {
+   "name": "Nose bridge",
+   "note": "anatomy"
+  },
+  {
+   "name": "Dental bridge",
+   "note": "dentistry"
+  },
+  {
+   "name": "Land bridge",
+   "note": "a geological feature"
+  },
+  {
+   "name": "Beringia",
+   "note": "a former land bridge"
+  },
+  {
+   "name": "Adam's Bridge",
+   "note": "a natural chain of shoals"
+  },
+  {
+   "name": "Ram Setu",
+   "note": "a natural chain of shoals"
+  },
+  {
+   "name": "Giant's Causeway",
+   "note": "a natural rock formation"
+  },
+  {
+   "name": "Natural Bridges National Monument",
+   "note": "a park of natural arches"
+  },
+  {
+   "name": "Arches National Park",
+   "note": "a park of natural arches"
+  },
+  {
+   "name": "Delicate Arch",
+   "note": "a natural arch"
+  },
+  {
+   "name": "Durdle Door",
+   "note": "a natural arch"
+  },
+  {
+   "name": "Rainbow Bridge National Monument",
+   "note": "a natural arch"
+  },
+  {
+   "name": "Rainbow Road",
+   "note": "a Mario Kart track"
+  },
+  {
+   "name": "Bridge of Death",
+   "note": "from Monty Python and the Holy Grail"
+  },
+  {
+   "name": "Brooklyn Bridge Park",
+   "note": "a park, not a bridge"
+  },
+  {
+   "name": "Tower Bridge Road",
+   "note": "a street"
+  }
+ ],
+ "unsure": [
+  "Natural Bridge (Virginia)",
+  "Pont d'Arc",
+  "Fairy Bridge (Guilin)",
+  "Bridge to Nowhere",
+  "Old Bridge",
+  "Chacao Channel Bridge"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_bridges",
+  "https://en.wikipedia.org/wiki/List_of_longest_bridges",
+  "https://en.wikipedia.org/wiki/List_of_highest_bridges",
+  "https://en.wikipedia.org/wiki/List_of_longest_suspension_bridge_spans",
+  "https://en.wikipedia.org/wiki/List_of_bridges_in_London",
+  "https://en.wikipedia.org/wiki/List_of_bridges_in_Paris",
+  "https://en.wikipedia.org/wiki/List_of_bridges_in_New_York_City",
+  "https://en.wikipedia.org/wiki/List_of_bridges_in_Japan",
+  "https://en.wikipedia.org/wiki/List_of_bridges_in_China",
+  "https://en.wikipedia.org/wiki/Huajiang_Grand_Canyon_Bridge",
+  "https://en.wikipedia.org/wiki/Francis_Scott_Key_Bridge_(Baltimore)"
+ ]
+}

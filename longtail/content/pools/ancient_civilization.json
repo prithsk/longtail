@@ -1,0 +1,3169 @@
+{
+ "promptId": "ancient_civilization",
+ "entries": [
+  {
+   "id": "ancient_egypt",
+   "name": "Ancient Egypt",
+   "fam": 5,
+   "aliases": [
+    "Egypt",
+    "Egyptians",
+    "Ancient Egyptians",
+    "Egyptian civilization",
+    "Egyptian Empire",
+    "Kemet",
+    "Pharaonic Egypt",
+    "Egipto",
+    "Ägypten",
+    "Égypte antique",
+    "antico Egitto"
+   ]
+  },
+  {
+   "id": "ancient_rome",
+   "name": "Ancient Rome",
+   "fam": 5,
+   "aliases": [
+    "Rome",
+    "Romans",
+    "Roman Empire",
+    "Roman civilization",
+    "Ancient Romans",
+    "Imperium Romanum",
+    "Römisches Reich",
+    "Imperio romano",
+    "Empire romain",
+    "Impero romano"
+   ]
+  },
+  {
+   "id": "ancient_greece",
+   "name": "Ancient Greece",
+   "fam": 5,
+   "aliases": [
+    "Greece",
+    "Greeks",
+    "Ancient Greeks",
+    "Greek civilization",
+    "Hellas",
+    "Hellenes",
+    "Hellenic civilization",
+    "Grecia antigua",
+    "Grèce antique",
+    "antica Grecia",
+    "Classical Greece"
+   ]
+  },
+  {
+   "id": "roman_republic",
+   "name": "Roman Republic",
+   "fam": 3,
+   "aliases": [
+    "Res publica Romana"
+   ]
+  },
+  {
+   "id": "roman_kingdom",
+   "name": "Roman Kingdom",
+   "fam": 1,
+   "aliases": [
+    "Kingdom of Rome",
+    "Regal Rome"
+   ]
+  },
+  {
+   "id": "western_roman_empire",
+   "name": "Western Roman Empire",
+   "fam": 2,
+   "aliases": [
+    "Western Empire"
+   ]
+  },
+  {
+   "id": "minoan_civilization",
+   "name": "Minoan civilization",
+   "fam": 3,
+   "aliases": [
+    "Minoans",
+    "Minoan",
+    "Minoan Crete"
+   ]
+  },
+  {
+   "id": "mycenaean_greece",
+   "name": "Mycenaean Greece",
+   "fam": 2,
+   "aliases": [
+    "Mycenaeans",
+    "Mycenaean civilization",
+    "Mycenae",
+    "Mycenaean"
+   ]
+  },
+  {
+   "id": "cycladic_civilization",
+   "name": "Cycladic civilization",
+   "fam": 1,
+   "aliases": [
+    "Cycladic culture",
+    "Cycladic"
+   ]
+  },
+  {
+   "id": "sparta",
+   "name": "Sparta",
+   "fam": 3,
+   "aliases": [
+    "Spartans",
+    "Lacedaemon",
+    "Ancient Sparta"
+   ]
+  },
+  {
+   "id": "athens",
+   "name": "Athens",
+   "fam": 2,
+   "aliases": [
+    "Ancient Athens",
+    "Athenians",
+    "Athenian Empire",
+    "Delian League",
+    "Classical Athens"
+   ]
+  },
+  {
+   "id": "corinth",
+   "name": "Corinth",
+   "fam": 1,
+   "aliases": [
+    "Ancient Corinth"
+   ]
+  },
+  {
+   "id": "macedonia",
+   "name": "Macedonia",
+   "fam": 3,
+   "aliases": [
+    "Ancient Macedonia",
+    "Macedon",
+    "Kingdom of Macedon",
+    "Macedonian Empire",
+    "Macedonians",
+    "Empire of Alexander the Great",
+    "Argead dynasty"
+   ]
+  },
+  {
+   "id": "epirus",
+   "name": "Epirus",
+   "fam": 1,
+   "aliases": [
+    "Kingdom of Epirus",
+    "Ancient Epirus"
+   ]
+  },
+  {
+   "id": "magna_graecia",
+   "name": "Magna Graecia",
+   "fam": 1,
+   "aliases": [
+    "Greater Greece"
+   ]
+  },
+  {
+   "id": "ptolemaic_kingdom",
+   "name": "Ptolemaic Kingdom",
+   "fam": 2,
+   "aliases": [
+    "Ptolemaic Egypt",
+    "Ptolemaic dynasty",
+    "Ptolemies"
+   ]
+  },
+  {
+   "id": "seleucid_empire",
+   "name": "Seleucid Empire",
+   "fam": 2,
+   "aliases": [
+    "Seleucids",
+    "Seleucid Kingdom",
+    "Seleucid dynasty"
+   ]
+  },
+  {
+   "id": "antigonid_kingdom",
+   "name": "Antigonid Kingdom",
+   "fam": 1,
+   "aliases": [
+    "Antigonid Macedonia",
+    "Antigonids"
+   ]
+  },
+  {
+   "id": "kingdom_of_pergamon",
+   "name": "Kingdom of Pergamon",
+   "fam": 1,
+   "aliases": [
+    "Pergamon",
+    "Pergamum",
+    "Attalid kingdom",
+    "Attalids"
+   ]
+  },
+  {
+   "id": "bosporan_kingdom",
+   "name": "Bosporan Kingdom",
+   "fam": 1,
+   "aliases": [
+    "Cimmerian Bosporus kingdom"
+   ]
+  },
+  {
+   "id": "etruscans",
+   "name": "Etruscans",
+   "fam": 3,
+   "aliases": [
+    "Etruscan civilization",
+    "Etruria",
+    "Etruscan",
+    "Tyrrhenians"
+   ]
+  },
+  {
+   "id": "villanovan_culture",
+   "name": "Villanovan culture",
+   "fam": 1,
+   "aliases": [
+    "Villanovans"
+   ]
+  },
+  {
+   "id": "nuragic_civilization",
+   "name": "Nuragic civilization",
+   "fam": 1,
+   "aliases": [
+    "Nuragic",
+    "Nuraghi civilization"
+   ]
+  },
+  {
+   "id": "samnites",
+   "name": "Samnites",
+   "fam": 1,
+   "aliases": [
+    "Samnium"
+   ]
+  },
+  {
+   "id": "latins",
+   "name": "Latins",
+   "fam": 1,
+   "aliases": [
+    "Latin League"
+   ]
+  },
+  {
+   "id": "carthage",
+   "name": "Carthage",
+   "fam": 3,
+   "aliases": [
+    "Carthaginians",
+    "Carthaginian Empire",
+    "Punic",
+    "Punic civilization",
+    "Ancient Carthage",
+    "Qart-Hadasht",
+    "Cartago"
+   ]
+  },
+  {
+   "id": "phoenicia",
+   "name": "Phoenicia",
+   "fam": 3,
+   "aliases": [
+    "Phoenicians",
+    "Phoenician civilization",
+    "Phoenician"
+   ]
+  },
+  {
+   "id": "celts",
+   "name": "Celts",
+   "fam": 2,
+   "aliases": [
+    "Ancient Celts",
+    "Celtic civilization",
+    "Celtic tribes",
+    "Celtic"
+   ]
+  },
+  {
+   "id": "gauls",
+   "name": "Gauls",
+   "fam": 2,
+   "aliases": [
+    "Gaul",
+    "Ancient Gaul",
+    "Gallic tribes"
+   ]
+  },
+  {
+   "id": "hallstatt_culture",
+   "name": "Hallstatt culture",
+   "fam": 1,
+   "aliases": [
+    "Hallstatt"
+   ]
+  },
+  {
+   "id": "la_tene_culture",
+   "name": "La Tène culture",
+   "fam": 1,
+   "aliases": [
+    "La Tene"
+   ]
+  },
+  {
+   "id": "iberians",
+   "name": "Iberians",
+   "fam": 1,
+   "aliases": [
+    "Ancient Iberians"
+   ]
+  },
+  {
+   "id": "celtiberians",
+   "name": "Celtiberians",
+   "fam": 1,
+   "aliases": [
+    "Celtiberia"
+   ]
+  },
+  {
+   "id": "tartessos",
+   "name": "Tartessos",
+   "fam": 1,
+   "aliases": [
+    "Tartessus",
+    "Tartessians"
+   ]
+  },
+  {
+   "id": "thracians",
+   "name": "Thracians",
+   "fam": 2,
+   "aliases": [
+    "Thrace",
+    "Odrysian Kingdom",
+    "Thracian civilization"
+   ]
+  },
+  {
+   "id": "dacia",
+   "name": "Dacia",
+   "fam": 2,
+   "aliases": [
+    "Dacians",
+    "Kingdom of Dacia",
+    "Getae"
+   ]
+  },
+  {
+   "id": "illyria",
+   "name": "Illyria",
+   "fam": 1,
+   "aliases": [
+    "Illyrians",
+    "Illyrian kingdom"
+   ]
+  },
+  {
+   "id": "scythians",
+   "name": "Scythians",
+   "fam": 2,
+   "aliases": [
+    "Scythia",
+    "Scythian"
+   ]
+  },
+  {
+   "id": "sarmatians",
+   "name": "Sarmatians",
+   "fam": 1,
+   "aliases": [
+    "Sarmatia"
+   ]
+  },
+  {
+   "id": "cimmerians",
+   "name": "Cimmerians",
+   "fam": 1
+  },
+  {
+   "id": "huns",
+   "name": "Huns",
+   "fam": 2,
+   "aliases": [
+    "Hunnic Empire",
+    "Hun Empire",
+    "Attila's Huns"
+   ]
+  },
+  {
+   "id": "vandal_kingdom",
+   "name": "Vandal Kingdom",
+   "fam": 1,
+   "aliases": [
+    "Vandals",
+    "Kingdom of the Vandals"
+   ]
+  },
+  {
+   "id": "kingdom_of_the_suebi",
+   "name": "Kingdom of the Suebi",
+   "fam": 1,
+   "aliases": [
+    "Suebi",
+    "Suevi",
+    "Suebian Kingdom"
+   ]
+  },
+  {
+   "id": "kingdom_of_the_burgundians",
+   "name": "Kingdom of the Burgundians",
+   "fam": 1,
+   "aliases": [
+    "Burgundians"
+   ]
+  },
+  {
+   "id": "picts",
+   "name": "Picts",
+   "fam": 1,
+   "aliases": [
+    "Pictland"
+   ]
+  },
+  {
+   "id": "ancient_britons",
+   "name": "Ancient Britons",
+   "fam": 1,
+   "aliases": [
+    "Britons",
+    "Celtic Britons"
+   ]
+  },
+  {
+   "id": "cucuteni_trypillia_culture",
+   "name": "Cucuteni–Trypillia culture",
+   "fam": 1,
+   "aliases": [
+    "Cucuteni-Trypillia",
+    "Trypillian culture",
+    "Cucuteni culture",
+    "Tripolye culture",
+    "Trypillia"
+   ]
+  },
+  {
+   "id": "vinca_culture",
+   "name": "Vinča culture",
+   "fam": 1,
+   "aliases": [
+    "Vinča"
+   ]
+  },
+  {
+   "id": "varna_culture",
+   "name": "Varna culture",
+   "fam": 1,
+   "aliases": [
+    "Varna civilization"
+   ]
+  },
+  {
+   "id": "unetice_culture",
+   "name": "Unetice culture",
+   "fam": 1
+  },
+  {
+   "id": "mesopotamia",
+   "name": "Mesopotamia",
+   "fam": 4,
+   "aliases": [
+    "Mesopotamian civilization",
+    "Ancient Mesopotamia",
+    "Mesopotamians"
+   ]
+  },
+  {
+   "id": "sumer",
+   "name": "Sumer",
+   "fam": 4,
+   "aliases": [
+    "Sumerians",
+    "Sumerian civilization",
+    "Sumeria",
+    "Sumerian"
+   ]
+  },
+  {
+   "id": "akkadian_empire",
+   "name": "Akkadian Empire",
+   "fam": 3,
+   "aliases": [
+    "Akkad",
+    "Akkadians",
+    "Agade",
+    "Akkadian"
+   ]
+  },
+  {
+   "id": "babylonia",
+   "name": "Babylonia",
+   "fam": 4,
+   "aliases": [
+    "Babylon",
+    "Babylonians",
+    "Babylonian Empire",
+    "Neo-Babylonian Empire",
+    "Old Babylonian Empire",
+    "Babylonian civilization",
+    "Ancient Babylon"
+   ]
+  },
+  {
+   "id": "chaldea",
+   "name": "Chaldea",
+   "fam": 1,
+   "aliases": [
+    "Chaldeans",
+    "Chaldean Empire",
+    "Chaldees"
+   ]
+  },
+  {
+   "id": "assyria",
+   "name": "Assyria",
+   "fam": 3,
+   "aliases": [
+    "Assyrians",
+    "Assyrian Empire",
+    "Neo-Assyrian Empire",
+    "Ancient Assyria",
+    "Assyrian civilization"
+   ]
+  },
+  {
+   "id": "third_dynasty_of_ur",
+   "name": "Third Dynasty of Ur",
+   "fam": 1,
+   "aliases": [
+    "Ur III",
+    "Ur",
+    "Neo-Sumerian Empire",
+    "Ur III Empire"
+   ]
+  },
+  {
+   "id": "uruk",
+   "name": "Uruk",
+   "fam": 1,
+   "aliases": [
+    "Uruk period",
+    "Erech"
+   ]
+  },
+  {
+   "id": "lagash",
+   "name": "Lagash",
+   "fam": 1
+  },
+  {
+   "id": "kish",
+   "name": "Kish",
+   "fam": 1,
+   "aliases": [
+    "Kish civilization"
+   ]
+  },
+  {
+   "id": "eridu",
+   "name": "Eridu",
+   "fam": 1
+  },
+  {
+   "id": "ubaid_culture",
+   "name": "Ubaid culture",
+   "fam": 1,
+   "aliases": [
+    "Ubaid",
+    "Ubaid period"
+   ]
+  },
+  {
+   "id": "mari",
+   "name": "Mari",
+   "fam": 1,
+   "aliases": [
+    "Kingdom of Mari"
+   ]
+  },
+  {
+   "id": "ebla",
+   "name": "Ebla",
+   "fam": 1,
+   "aliases": [
+    "Kingdom of Ebla",
+    "Eblaites"
+   ]
+  },
+  {
+   "id": "isin",
+   "name": "Isin",
+   "fam": 1,
+   "aliases": [
+    "Isin dynasty"
+   ]
+  },
+  {
+   "id": "larsa",
+   "name": "Larsa",
+   "fam": 1
+  },
+  {
+   "id": "eshnunna",
+   "name": "Eshnunna",
+   "fam": 1
+  },
+  {
+   "id": "amorites",
+   "name": "Amorites",
+   "fam": 1,
+   "aliases": [
+    "Amurru"
+   ]
+  },
+  {
+   "id": "gutians",
+   "name": "Gutians",
+   "fam": 1,
+   "aliases": [
+    "Guti",
+    "Gutium"
+   ]
+  },
+  {
+   "id": "kassites",
+   "name": "Kassites",
+   "fam": 1,
+   "aliases": [
+    "Kassite Babylonia",
+    "Kassite dynasty"
+   ]
+  },
+  {
+   "id": "hurrians",
+   "name": "Hurrians",
+   "fam": 1,
+   "aliases": [
+    "Hurri"
+   ]
+  },
+  {
+   "id": "mitanni",
+   "name": "Mitanni",
+   "fam": 1,
+   "aliases": [
+    "Mitanni kingdom",
+    "Hanigalbat"
+   ]
+  },
+  {
+   "id": "elam",
+   "name": "Elam",
+   "fam": 2,
+   "aliases": [
+    "Elamites",
+    "Elamite Empire",
+    "Elamite civilization"
+   ]
+  },
+  {
+   "id": "medes",
+   "name": "Medes",
+   "fam": 2,
+   "aliases": [
+    "Median Empire",
+    "Median kingdom"
+   ]
+  },
+  {
+   "id": "achaemenid_empire",
+   "name": "Achaemenid Empire",
+   "fam": 4,
+   "aliases": [
+    "Persian Empire",
+    "Persia",
+    "Ancient Persia",
+    "Persians",
+    "Achaemenids",
+    "First Persian Empire",
+    "Achaemenid Persia",
+    "Imperio persa"
+   ]
+  },
+  {
+   "id": "parthian_empire",
+   "name": "Parthian Empire",
+   "fam": 2,
+   "aliases": [
+    "Parthia",
+    "Parthians",
+    "Arsacid Empire",
+    "Arsacids"
+   ]
+  },
+  {
+   "id": "sasanian_empire",
+   "name": "Sasanian Empire",
+   "fam": 2,
+   "aliases": [
+    "Sassanid Empire",
+    "Sasanids",
+    "Sassanids",
+    "Sassanian Empire",
+    "Neo-Persian Empire",
+    "Sasanian Persia"
+   ]
+  },
+  {
+   "id": "urartu",
+   "name": "Urartu",
+   "fam": 1,
+   "aliases": [
+    "Kingdom of Van",
+    "Urartians",
+    "Biainili"
+   ]
+  },
+  {
+   "id": "mannaea",
+   "name": "Mannaea",
+   "fam": 1,
+   "aliases": [
+    "Mannaeans"
+   ]
+  },
+  {
+   "id": "jiroft_culture",
+   "name": "Jiroft culture",
+   "fam": 1,
+   "aliases": [
+    "Jiroft civilization",
+    "Jiroft"
+   ]
+  },
+  {
+   "id": "shahr_e_sukhteh",
+   "name": "Shahr-e Sukhteh",
+   "fam": 1,
+   "aliases": [
+    "Burnt City",
+    "Helmand culture"
+   ]
+  },
+  {
+   "id": "hittites",
+   "name": "Hittites",
+   "fam": 3,
+   "aliases": [
+    "Hittite Empire",
+    "Hatti",
+    "Hittite",
+    "Hittite civilization",
+    "Kingdom of Hattusa"
+   ]
+  },
+  {
+   "id": "luwians",
+   "name": "Luwians",
+   "fam": 1,
+   "aliases": [
+    "Luwian"
+   ]
+  },
+  {
+   "id": "lydia",
+   "name": "Lydia",
+   "fam": 1,
+   "aliases": [
+    "Lydians",
+    "Lydian kingdom",
+    "Lydian Empire"
+   ]
+  },
+  {
+   "id": "phrygia",
+   "name": "Phrygia",
+   "fam": 1,
+   "aliases": [
+    "Phrygians",
+    "Phrygian kingdom"
+   ]
+  },
+  {
+   "id": "lycia",
+   "name": "Lycia",
+   "fam": 1,
+   "aliases": [
+    "Lycians",
+    "Lycian League"
+   ]
+  },
+  {
+   "id": "caria",
+   "name": "Caria",
+   "fam": 1,
+   "aliases": [
+    "Carians"
+   ]
+  },
+  {
+   "id": "pontus",
+   "name": "Pontus",
+   "fam": 1,
+   "aliases": [
+    "Kingdom of Pontus"
+   ]
+  },
+  {
+   "id": "bithynia",
+   "name": "Bithynia",
+   "fam": 1,
+   "aliases": [
+    "Kingdom of Bithynia"
+   ]
+  },
+  {
+   "id": "cappadocia",
+   "name": "Cappadocia",
+   "fam": 1,
+   "aliases": [
+    "Kingdom of Cappadocia"
+   ]
+  },
+  {
+   "id": "commagene",
+   "name": "Commagene",
+   "fam": 1,
+   "aliases": [
+    "Kingdom of Commagene"
+   ]
+  },
+  {
+   "id": "galatia",
+   "name": "Galatia",
+   "fam": 1,
+   "aliases": [
+    "Galatians"
+   ]
+  },
+  {
+   "id": "kingdom_of_armenia",
+   "name": "Kingdom of Armenia",
+   "fam": 1,
+   "aliases": [
+    "Ancient Armenia",
+    "Armenian Kingdom",
+    "Artaxiad dynasty",
+    "Greater Armenia"
+   ]
+  },
+  {
+   "id": "colchis",
+   "name": "Colchis",
+   "fam": 1,
+   "aliases": [
+    "Colchians",
+    "Kingdom of Colchis"
+   ]
+  },
+  {
+   "id": "kingdom_of_iberia",
+   "name": "Kingdom of Iberia",
+   "fam": 1,
+   "aliases": [
+    "Caucasian Iberia",
+    "Kartli",
+    "Iberia (Caucasus)"
+   ]
+  },
+  {
+   "id": "caucasian_albania",
+   "name": "Caucasian Albania",
+   "fam": 1,
+   "aliases": [
+    "Albania (Caucasus)"
+   ]
+  },
+  {
+   "id": "arzawa",
+   "name": "Arzawa",
+   "fam": 1
+  },
+  {
+   "id": "kingdom_of_israel",
+   "name": "Kingdom of Israel",
+   "fam": 2,
+   "aliases": [
+    "Israel",
+    "Ancient Israel",
+    "Israelites",
+    "Hebrews",
+    "Kingdom of Judah",
+    "Judah",
+    "Judea",
+    "Judaea",
+    "United Monarchy",
+    "Ancient Israelites"
+   ]
+  },
+  {
+   "id": "hasmonean_kingdom",
+   "name": "Hasmonean Kingdom",
+   "fam": 1,
+   "aliases": [
+    "Hasmoneans",
+    "Hasmonean dynasty"
+   ]
+  },
+  {
+   "id": "herodian_kingdom",
+   "name": "Herodian Kingdom",
+   "fam": 1,
+   "aliases": [
+    "Herodian Judea"
+   ]
+  },
+  {
+   "id": "canaan",
+   "name": "Canaan",
+   "fam": 2,
+   "aliases": [
+    "Canaanites",
+    "Canaanite civilization"
+   ]
+  },
+  {
+   "id": "philistines",
+   "name": "Philistines",
+   "fam": 1,
+   "aliases": [
+    "Philistia"
+   ]
+  },
+  {
+   "id": "ugarit",
+   "name": "Ugarit",
+   "fam": 1,
+   "aliases": [
+    "Kingdom of Ugarit"
+   ]
+  },
+  {
+   "id": "arameans",
+   "name": "Arameans",
+   "fam": 1,
+   "aliases": [
+    "Aram",
+    "Aram-Damascus",
+    "Aramaeans"
+   ]
+  },
+  {
+   "id": "ammon",
+   "name": "Ammon",
+   "fam": 1,
+   "aliases": [
+    "Ammonites"
+   ]
+  },
+  {
+   "id": "moab",
+   "name": "Moab",
+   "fam": 1,
+   "aliases": [
+    "Moabites"
+   ]
+  },
+  {
+   "id": "edom",
+   "name": "Edom",
+   "fam": 1,
+   "aliases": [
+    "Edomites"
+   ]
+  },
+  {
+   "id": "nabataeans",
+   "name": "Nabataeans",
+   "fam": 2,
+   "aliases": [
+    "Nabataean Kingdom",
+    "Nabatea",
+    "Nabataea",
+    "Nabateans",
+    "Nabatean Kingdom"
+   ]
+  },
+  {
+   "id": "palmyra",
+   "name": "Palmyra",
+   "fam": 1,
+   "aliases": [
+    "Palmyrene Empire",
+    "Palmyrenes"
+   ]
+  },
+  {
+   "id": "kingdom_of_osroene",
+   "name": "Kingdom of Osroene",
+   "fam": 1,
+   "aliases": [
+    "Osroene",
+    "Edessa kingdom"
+   ]
+  },
+  {
+   "id": "kingdom_of_hatra",
+   "name": "Kingdom of Hatra",
+   "fam": 1,
+   "aliases": [
+    "Hatra"
+   ]
+  },
+  {
+   "id": "adiabene",
+   "name": "Adiabene",
+   "fam": 1
+  },
+  {
+   "id": "characene",
+   "name": "Characene",
+   "fam": 1,
+   "aliases": [
+    "Mesene"
+   ]
+  },
+  {
+   "id": "saba",
+   "name": "Saba",
+   "fam": 2,
+   "aliases": [
+    "Sheba",
+    "Kingdom of Sheba",
+    "Sabaeans",
+    "Kingdom of Saba",
+    "Sabaean Kingdom"
+   ]
+  },
+  {
+   "id": "himyarite_kingdom",
+   "name": "Himyarite Kingdom",
+   "fam": 1,
+   "aliases": [
+    "Himyar",
+    "Himyarites"
+   ]
+  },
+  {
+   "id": "qataban",
+   "name": "Qataban",
+   "fam": 1,
+   "aliases": [
+    "Qatabanians"
+   ]
+  },
+  {
+   "id": "hadhramaut",
+   "name": "Hadhramaut",
+   "fam": 1,
+   "aliases": [
+    "Hadramawt",
+    "Kingdom of Hadhramaut"
+   ]
+  },
+  {
+   "id": "main",
+   "name": "Ma'in",
+   "fam": 1,
+   "aliases": [
+    "Minaeans",
+    "Minaean Kingdom"
+   ]
+  },
+  {
+   "id": "awsan",
+   "name": "Awsan",
+   "fam": 1
+  },
+  {
+   "id": "dilmun",
+   "name": "Dilmun",
+   "fam": 1,
+   "aliases": [
+    "Dilmun civilization"
+   ]
+  },
+  {
+   "id": "magan",
+   "name": "Magan",
+   "fam": 1,
+   "aliases": [
+    "Umm an-Nar culture"
+   ]
+  },
+  {
+   "id": "lihyan",
+   "name": "Lihyan",
+   "fam": 1,
+   "aliases": [
+    "Lihyanites",
+    "Dedan"
+   ]
+  },
+  {
+   "id": "kindah",
+   "name": "Kindah",
+   "fam": 1,
+   "aliases": [
+    "Kingdom of Kinda"
+   ]
+  },
+  {
+   "id": "gerrha",
+   "name": "Gerrha",
+   "fam": 1
+  },
+  {
+   "id": "kingdom_of_kush",
+   "name": "Kingdom of Kush",
+   "fam": 3,
+   "aliases": [
+    "Kush",
+    "Kushites",
+    "Nubia",
+    "Nubians",
+    "Ancient Nubia",
+    "Meroë",
+    "Napata",
+    "Kingdom of Meroe",
+    "Meroitic kingdom",
+    "Cush"
+   ]
+  },
+  {
+   "id": "kerma_culture",
+   "name": "Kerma culture",
+   "fam": 1,
+   "aliases": [
+    "Kerma",
+    "Kingdom of Kerma"
+   ]
+  },
+  {
+   "id": "aksum",
+   "name": "Aksum",
+   "fam": 2,
+   "aliases": [
+    "Axum",
+    "Aksumite Empire",
+    "Kingdom of Aksum",
+    "Axumite Empire",
+    "Aksumites"
+   ]
+  },
+  {
+   "id": "dmt",
+   "name": "D'mt",
+   "fam": 1,
+   "aliases": [
+    "Damot kingdom",
+    "Kingdom of D'mt"
+   ]
+  },
+  {
+   "id": "land_of_punt",
+   "name": "Land of Punt",
+   "fam": 1
+  },
+  {
+   "id": "numidia",
+   "name": "Numidia",
+   "fam": 1,
+   "aliases": [
+    "Numidians"
+   ]
+  },
+  {
+   "id": "mauretania",
+   "name": "Mauretania",
+   "fam": 1,
+   "aliases": [
+    "Mauri",
+    "Kingdom of Mauretania"
+   ]
+  },
+  {
+   "id": "garamantes",
+   "name": "Garamantes",
+   "fam": 1,
+   "aliases": [
+    "Garamantian civilization"
+   ]
+  },
+  {
+   "id": "cyrene",
+   "name": "Cyrene",
+   "fam": 1,
+   "aliases": [
+    "Cyrenaica",
+    "Ancient Cyrene"
+   ]
+  },
+  {
+   "id": "nok_culture",
+   "name": "Nok culture",
+   "fam": 1,
+   "aliases": [
+    "Nok",
+    "Nok civilization"
+   ]
+  },
+  {
+   "id": "djenne_djenno",
+   "name": "Djenné-Djenno",
+   "fam": 1,
+   "aliases": [
+    "Jenne-jeno"
+   ]
+  },
+  {
+   "id": "sao_civilization",
+   "name": "Sao civilization",
+   "fam": 1,
+   "aliases": [
+    "Sao people"
+   ]
+  },
+  {
+   "id": "blemmyes",
+   "name": "Blemmyes",
+   "fam": 1
+  },
+  {
+   "id": "hyksos",
+   "name": "Hyksos",
+   "fam": 1,
+   "aliases": [
+    "Hyksos dynasty",
+    "Fifteenth Dynasty of Egypt"
+   ]
+  },
+  {
+   "id": "old_kingdom_of_egypt",
+   "name": "Old Kingdom of Egypt",
+   "fam": 1,
+   "aliases": [
+    "Old Kingdom",
+    "Age of the Pyramids"
+   ]
+  },
+  {
+   "id": "middle_kingdom_of_egypt",
+   "name": "Middle Kingdom of Egypt",
+   "fam": 1,
+   "aliases": [
+    "Middle Kingdom Egypt"
+   ]
+  },
+  {
+   "id": "new_kingdom_of_egypt",
+   "name": "New Kingdom of Egypt",
+   "fam": 1,
+   "aliases": [
+    "New Kingdom",
+    "Egyptian New Kingdom"
+   ]
+  },
+  {
+   "id": "indus_valley_civilization",
+   "name": "Indus Valley Civilization",
+   "fam": 4,
+   "aliases": [
+    "Indus Valley",
+    "Harappan civilization",
+    "Harappa",
+    "Harappans",
+    "Indus civilization",
+    "Harappan",
+    "Indus Valley Civilisation",
+    "Meluhha",
+    "Sindhu-Sarasvati civilization",
+    "Mohenjo-daro civilization"
+   ]
+  },
+  {
+   "id": "vedic_civilization",
+   "name": "Vedic civilization",
+   "fam": 2,
+   "aliases": [
+    "Vedic period",
+    "Vedic India",
+    "Vedic age"
+   ]
+  },
+  {
+   "id": "ancient_india",
+   "name": "Ancient India",
+   "fam": 2,
+   "aliases": [
+    "Ancient Indian civilization",
+    "India"
+   ]
+  },
+  {
+   "id": "maurya_empire",
+   "name": "Maurya Empire",
+   "fam": 3,
+   "aliases": [
+    "Mauryan Empire",
+    "Mauryas",
+    "Mauryan dynasty",
+    "Maurya dynasty"
+   ]
+  },
+  {
+   "id": "gupta_empire",
+   "name": "Gupta Empire",
+   "fam": 3,
+   "aliases": [
+    "Guptas",
+    "Gupta dynasty"
+   ]
+  },
+  {
+   "id": "magadha",
+   "name": "Magadha",
+   "fam": 1,
+   "aliases": [
+    "Magadha Empire",
+    "Kingdom of Magadha"
+   ]
+  },
+  {
+   "id": "nanda_empire",
+   "name": "Nanda Empire",
+   "fam": 1,
+   "aliases": [
+    "Nanda dynasty",
+    "Nandas"
+   ]
+  },
+  {
+   "id": "haryanka_dynasty",
+   "name": "Haryanka dynasty",
+   "fam": 1,
+   "aliases": [
+    "Haryanka"
+   ]
+  },
+  {
+   "id": "shishunaga_dynasty",
+   "name": "Shishunaga dynasty",
+   "fam": 1,
+   "aliases": [
+    "Shishunaga"
+   ]
+  },
+  {
+   "id": "kosala",
+   "name": "Kosala",
+   "fam": 1,
+   "aliases": [
+    "Kingdom of Kosala"
+   ]
+  },
+  {
+   "id": "avanti",
+   "name": "Avanti",
+   "fam": 1,
+   "aliases": [
+    "Avanti kingdom"
+   ]
+  },
+  {
+   "id": "vatsa",
+   "name": "Vatsa",
+   "fam": 1
+  },
+  {
+   "id": "gandhara",
+   "name": "Gandhara",
+   "fam": 1,
+   "aliases": [
+    "Kingdom of Gandhara"
+   ]
+  },
+  {
+   "id": "kuru_kingdom",
+   "name": "Kuru Kingdom",
+   "fam": 1,
+   "aliases": [
+    "Kuru"
+   ]
+  },
+  {
+   "id": "panchala",
+   "name": "Panchala",
+   "fam": 1
+  },
+  {
+   "id": "vajji",
+   "name": "Vajji",
+   "fam": 1,
+   "aliases": [
+    "Vajji confederacy",
+    "Licchavi republic",
+    "Licchavis"
+   ]
+  },
+  {
+   "id": "mahajanapadas",
+   "name": "Mahajanapadas",
+   "fam": 1,
+   "aliases": [
+    "Sixteen Mahajanapadas"
+   ]
+  },
+  {
+   "id": "kalinga",
+   "name": "Kalinga",
+   "fam": 1,
+   "aliases": [
+    "Kalinga kingdom",
+    "Mahameghavahana dynasty"
+   ]
+  },
+  {
+   "id": "shunga_empire",
+   "name": "Shunga Empire",
+   "fam": 1,
+   "aliases": [
+    "Shunga dynasty",
+    "Sunga Empire",
+    "Shungas"
+   ]
+  },
+  {
+   "id": "kanva_dynasty",
+   "name": "Kanva dynasty",
+   "fam": 1,
+   "aliases": [
+    "Kanvas"
+   ]
+  },
+  {
+   "id": "satavahana_dynasty",
+   "name": "Satavahana dynasty",
+   "fam": 1,
+   "aliases": [
+    "Satavahanas",
+    "Satavahana Empire"
+   ]
+  },
+  {
+   "id": "kushan_empire",
+   "name": "Kushan Empire",
+   "fam": 2,
+   "aliases": [
+    "Kushans",
+    "Kushana Empire",
+    "Kushan"
+   ]
+  },
+  {
+   "id": "indo_greek_kingdom",
+   "name": "Indo-Greek Kingdom",
+   "fam": 1,
+   "aliases": [
+    "Indo-Greeks",
+    "Yavana kingdom"
+   ]
+  },
+  {
+   "id": "indo_scythians",
+   "name": "Indo-Scythians",
+   "fam": 1,
+   "aliases": [
+    "Saka",
+    "Indo-Scythian kingdom"
+   ]
+  },
+  {
+   "id": "indo_parthian_kingdom",
+   "name": "Indo-Parthian Kingdom",
+   "fam": 1,
+   "aliases": [
+    "Indo-Parthians"
+   ]
+  },
+  {
+   "id": "western_satraps",
+   "name": "Western Satraps",
+   "fam": 1,
+   "aliases": [
+    "Western Kshatrapas"
+   ]
+  },
+  {
+   "id": "vakataka_dynasty",
+   "name": "Vakataka dynasty",
+   "fam": 1,
+   "aliases": [
+    "Vakatakas"
+   ]
+  },
+  {
+   "id": "chera_dynasty",
+   "name": "Chera dynasty",
+   "fam": 1,
+   "aliases": [
+    "Cheras",
+    "Chera kingdom"
+   ]
+  },
+  {
+   "id": "pandya_dynasty",
+   "name": "Pandya dynasty",
+   "fam": 1,
+   "aliases": [
+    "Pandyas",
+    "Pandyan kingdom",
+    "Pandya"
+   ]
+  },
+  {
+   "id": "kadamba_dynasty",
+   "name": "Kadamba dynasty",
+   "fam": 1,
+   "aliases": [
+    "Kadambas"
+   ]
+  },
+  {
+   "id": "anuradhapura_kingdom",
+   "name": "Anuradhapura Kingdom",
+   "fam": 1,
+   "aliases": [
+    "Anuradhapura",
+    "Rajarata"
+   ]
+  },
+  {
+   "id": "greco_bactrian_kingdom",
+   "name": "Greco-Bactrian Kingdom",
+   "fam": 1,
+   "aliases": [
+    "Bactria",
+    "Bactrians",
+    "Graeco-Bactrian Kingdom"
+   ]
+  },
+  {
+   "id": "bactria_margiana_archaeological_complex",
+   "name": "Bactria–Margiana Archaeological Complex",
+   "fam": 1,
+   "aliases": [
+    "BMAC",
+    "Oxus civilization",
+    "Oxus culture",
+    "Bactria-Margiana"
+   ]
+  },
+  {
+   "id": "sogdia",
+   "name": "Sogdia",
+   "fam": 1,
+   "aliases": [
+    "Sogdiana",
+    "Sogdians"
+   ]
+  },
+  {
+   "id": "khwarazm",
+   "name": "Khwarazm",
+   "fam": 1,
+   "aliases": [
+    "Chorasmia",
+    "Chorasmians"
+   ]
+  },
+  {
+   "id": "kangju",
+   "name": "Kangju",
+   "fam": 1
+  },
+  {
+   "id": "dayuan",
+   "name": "Dayuan",
+   "fam": 1,
+   "aliases": [
+    "Ferghana kingdom",
+    "Dawan"
+   ]
+  },
+  {
+   "id": "yuezhi",
+   "name": "Yuezhi",
+   "fam": 1,
+   "aliases": [
+    "Yuezhi people"
+   ]
+  },
+  {
+   "id": "xiongnu",
+   "name": "Xiongnu",
+   "fam": 2,
+   "aliases": [
+    "Xiongnu Empire",
+    "Hsiung-nu"
+   ]
+  },
+  {
+   "id": "xianbei",
+   "name": "Xianbei",
+   "fam": 1,
+   "aliases": [
+    "Xianbei state"
+   ]
+  },
+  {
+   "id": "rouran_khaganate",
+   "name": "Rouran Khaganate",
+   "fam": 1,
+   "aliases": [
+    "Rouran",
+    "Juan-juan"
+   ]
+  },
+  {
+   "id": "wusun",
+   "name": "Wusun",
+   "fam": 1
+  },
+  {
+   "id": "kingdom_of_khotan",
+   "name": "Kingdom of Khotan",
+   "fam": 1,
+   "aliases": [
+    "Khotan"
+   ]
+  },
+  {
+   "id": "loulan_kingdom",
+   "name": "Loulan Kingdom",
+   "fam": 1,
+   "aliases": [
+    "Loulan",
+    "Kroran",
+    "Shanshan"
+   ]
+  },
+  {
+   "id": "kingdom_of_kucha",
+   "name": "Kingdom of Kucha",
+   "fam": 1,
+   "aliases": [
+    "Kucha",
+    "Qiuci"
+   ]
+  },
+  {
+   "id": "tocharians",
+   "name": "Tocharians",
+   "fam": 1,
+   "aliases": [
+    "Tocharian"
+   ]
+  },
+  {
+   "id": "hephthalites",
+   "name": "Hephthalites",
+   "fam": 1,
+   "aliases": [
+    "White Huns",
+    "Hephthalite Empire"
+   ]
+  },
+  {
+   "id": "kidarites",
+   "name": "Kidarites",
+   "fam": 1,
+   "aliases": [
+    "Kidarite Kingdom"
+   ]
+  },
+  {
+   "id": "ancient_china",
+   "name": "Ancient China",
+   "fam": 4,
+   "aliases": [
+    "Chinese civilization",
+    "Ancient Chinese",
+    "China"
+   ]
+  },
+  {
+   "id": "xia_dynasty",
+   "name": "Xia dynasty",
+   "fam": 2,
+   "aliases": [
+    "Xia",
+    "Hsia dynasty"
+   ]
+  },
+  {
+   "id": "shang_dynasty",
+   "name": "Shang dynasty",
+   "fam": 3,
+   "aliases": [
+    "Shang",
+    "Yin dynasty",
+    "Shang civilization"
+   ]
+  },
+  {
+   "id": "zhou_dynasty",
+   "name": "Zhou dynasty",
+   "fam": 3,
+   "aliases": [
+    "Zhou",
+    "Chou dynasty",
+    "Western Zhou",
+    "Eastern Zhou"
+   ]
+  },
+  {
+   "id": "qin_dynasty",
+   "name": "Qin dynasty",
+   "fam": 3,
+   "aliases": [
+    "Qin",
+    "Ch'in dynasty",
+    "Qin Empire",
+    "State of Qin"
+   ]
+  },
+  {
+   "id": "han_dynasty",
+   "name": "Han dynasty",
+   "fam": 3,
+   "aliases": [
+    "Han",
+    "Han Empire",
+    "Han China",
+    "Western Han",
+    "Eastern Han"
+   ]
+  },
+  {
+   "id": "jin_dynasty",
+   "name": "Jin dynasty (266–420)",
+   "fam": 1,
+   "aliases": [
+    "Jin dynasty",
+    "Western Jin",
+    "Eastern Jin",
+    "Sima Jin"
+   ]
+  },
+  {
+   "id": "cao_wei",
+   "name": "Cao Wei",
+   "fam": 1,
+   "aliases": [
+    "Wei (Three Kingdoms)"
+   ]
+  },
+  {
+   "id": "shu_han",
+   "name": "Shu Han",
+   "fam": 1,
+   "aliases": [
+    "Shu (Three Kingdoms)",
+    "Kingdom of Shu Han"
+   ]
+  },
+  {
+   "id": "eastern_wu",
+   "name": "Eastern Wu",
+   "fam": 1,
+   "aliases": [
+    "Wu (Three Kingdoms)",
+    "Sun Wu"
+   ]
+  },
+  {
+   "id": "three_kingdoms",
+   "name": "Three Kingdoms",
+   "fam": 2,
+   "aliases": [
+    "Three Kingdoms of China",
+    "Three Kingdoms period"
+   ]
+  },
+  {
+   "id": "northern_wei",
+   "name": "Northern Wei",
+   "fam": 1,
+   "aliases": [
+    "Tuoba Wei",
+    "Northern Wei dynasty"
+   ]
+  },
+  {
+   "id": "liu_song_dynasty",
+   "name": "Liu Song dynasty",
+   "fam": 1,
+   "aliases": [
+    "Liu Song"
+   ]
+  },
+  {
+   "id": "sixteen_kingdoms",
+   "name": "Sixteen Kingdoms",
+   "fam": 1,
+   "aliases": [
+    "Sixteen Kingdoms period"
+   ]
+  },
+  {
+   "id": "chu_state",
+   "name": "Chu (state)",
+   "fam": 1,
+   "aliases": [
+    "State of Chu",
+    "Chu kingdom"
+   ]
+  },
+  {
+   "id": "qi_state",
+   "name": "Qi (state)",
+   "fam": 1,
+   "aliases": [
+    "State of Qi"
+   ]
+  },
+  {
+   "id": "yan_state",
+   "name": "Yan (state)",
+   "fam": 1,
+   "aliases": [
+    "State of Yan"
+   ]
+  },
+  {
+   "id": "zhao_state",
+   "name": "Zhao (state)",
+   "fam": 1,
+   "aliases": [
+    "State of Zhao"
+   ]
+  },
+  {
+   "id": "wei_state",
+   "name": "Wei (state)",
+   "fam": 1,
+   "aliases": [
+    "State of Wei"
+   ]
+  },
+  {
+   "id": "han_state",
+   "name": "Han (state)",
+   "fam": 1,
+   "aliases": [
+    "State of Han"
+   ]
+  },
+  {
+   "id": "jin_chinese_state",
+   "name": "Jin (Chinese state)",
+   "fam": 1,
+   "aliases": [
+    "State of Jin"
+   ]
+  },
+  {
+   "id": "lu_state",
+   "name": "Lu (state)",
+   "fam": 1,
+   "aliases": [
+    "State of Lu"
+   ]
+  },
+  {
+   "id": "wu_state",
+   "name": "Wu (state)",
+   "fam": 1,
+   "aliases": [
+    "State of Wu"
+   ]
+  },
+  {
+   "id": "yue_state",
+   "name": "Yue (state)",
+   "fam": 1,
+   "aliases": [
+    "State of Yue"
+   ]
+  },
+  {
+   "id": "shu_ancient_state",
+   "name": "Shu (ancient state)",
+   "fam": 1,
+   "aliases": [
+    "Ancient Shu",
+    "Kingdom of Shu"
+   ]
+  },
+  {
+   "id": "ba_state",
+   "name": "Ba (state)",
+   "fam": 1,
+   "aliases": [
+    "State of Ba"
+   ]
+  },
+  {
+   "id": "dian_kingdom",
+   "name": "Dian Kingdom",
+   "fam": 1,
+   "aliases": [
+    "Dian"
+   ]
+  },
+  {
+   "id": "yelang",
+   "name": "Yelang",
+   "fam": 1
+  },
+  {
+   "id": "nanyue",
+   "name": "Nanyue",
+   "fam": 1,
+   "aliases": [
+    "Nam Viet",
+    "Southern Yue"
+   ]
+  },
+  {
+   "id": "minyue",
+   "name": "Minyue",
+   "fam": 1
+  },
+  {
+   "id": "sanxingdui",
+   "name": "Sanxingdui",
+   "fam": 1,
+   "aliases": [
+    "Sanxingdui culture",
+    "Sanxingdui civilization"
+   ]
+  },
+  {
+   "id": "erlitou_culture",
+   "name": "Erlitou culture",
+   "fam": 1,
+   "aliases": [
+    "Erlitou"
+   ]
+  },
+  {
+   "id": "liangzhu_culture",
+   "name": "Liangzhu culture",
+   "fam": 1,
+   "aliases": [
+    "Liangzhu",
+    "Liangzhu civilization"
+   ]
+  },
+  {
+   "id": "longshan_culture",
+   "name": "Longshan culture",
+   "fam": 1,
+   "aliases": [
+    "Longshan"
+   ]
+  },
+  {
+   "id": "yangshao_culture",
+   "name": "Yangshao culture",
+   "fam": 1,
+   "aliases": [
+    "Yangshao"
+   ]
+  },
+  {
+   "id": "hongshan_culture",
+   "name": "Hongshan culture",
+   "fam": 1,
+   "aliases": [
+    "Hongshan"
+   ]
+  },
+  {
+   "id": "gojoseon",
+   "name": "Gojoseon",
+   "fam": 1,
+   "aliases": [
+    "Old Joseon",
+    "Ancient Joseon"
+   ]
+  },
+  {
+   "id": "goguryeo",
+   "name": "Goguryeo",
+   "fam": 1,
+   "aliases": [
+    "Koguryo",
+    "Kingdom of Goguryeo"
+   ]
+  },
+  {
+   "id": "baekje",
+   "name": "Baekje",
+   "fam": 1,
+   "aliases": [
+    "Paekche",
+    "Kingdom of Baekje"
+   ]
+  },
+  {
+   "id": "silla",
+   "name": "Silla",
+   "fam": 1,
+   "aliases": [
+    "Kingdom of Silla",
+    "Shilla"
+   ]
+  },
+  {
+   "id": "gaya_confederacy",
+   "name": "Gaya confederacy",
+   "fam": 1,
+   "aliases": [
+    "Gaya",
+    "Kaya confederacy"
+   ]
+  },
+  {
+   "id": "buyeo",
+   "name": "Buyeo",
+   "fam": 1,
+   "aliases": [
+    "Puyo",
+    "Buyeo kingdom"
+   ]
+  },
+  {
+   "id": "samhan",
+   "name": "Samhan",
+   "fam": 1,
+   "aliases": [
+    "Mahan",
+    "Jinhan",
+    "Byeonhan"
+   ]
+  },
+  {
+   "id": "three_kingdoms_of_korea",
+   "name": "Three Kingdoms of Korea",
+   "fam": 1,
+   "aliases": [
+    "Korean Three Kingdoms"
+   ]
+  },
+  {
+   "id": "jomon",
+   "name": "Jōmon",
+   "fam": 1,
+   "aliases": [
+    "Jōmon culture",
+    "Jomon period"
+   ]
+  },
+  {
+   "id": "yayoi",
+   "name": "Yayoi",
+   "fam": 1,
+   "aliases": [
+    "Yayoi culture",
+    "Yayoi period"
+   ]
+  },
+  {
+   "id": "yamato",
+   "name": "Yamato",
+   "fam": 1,
+   "aliases": [
+    "Yamato period",
+    "Yamato kingdom",
+    "Kofun period",
+    "Yamato Japan"
+   ]
+  },
+  {
+   "id": "yamatai",
+   "name": "Yamatai",
+   "fam": 1,
+   "aliases": [
+    "Yamataikoku"
+   ]
+  },
+  {
+   "id": "funan",
+   "name": "Funan",
+   "fam": 1,
+   "aliases": [
+    "Kingdom of Funan",
+    "Phù Nam",
+    "Nokor Phnom"
+   ]
+  },
+  {
+   "id": "champa",
+   "name": "Champa",
+   "fam": 1,
+   "aliases": [
+    "Linyi",
+    "Lâm Ấp",
+    "Cham kingdom"
+   ]
+  },
+  {
+   "id": "van_lang",
+   "name": "Văn Lang",
+   "fam": 1,
+   "aliases": [
+    "Hồng Bàng dynasty"
+   ]
+  },
+  {
+   "id": "au_lac",
+   "name": "Âu Lạc",
+   "fam": 1
+  },
+  {
+   "id": "ong_son_culture",
+   "name": "Đông Sơn culture",
+   "fam": 1,
+   "aliases": [
+    "Dong Son culture",
+    "Đông Sơn",
+    "Dong Son"
+   ]
+  },
+  {
+   "id": "sa_huynh_culture",
+   "name": "Sa Huỳnh culture",
+   "fam": 1,
+   "aliases": [
+    "Sa Huynh"
+   ]
+  },
+  {
+   "id": "pyu_city_states",
+   "name": "Pyu city-states",
+   "fam": 1,
+   "aliases": [
+    "Pyu",
+    "Pyu civilization",
+    "Sri Ksetra"
+   ]
+  },
+  {
+   "id": "ban_chiang",
+   "name": "Ban Chiang",
+   "fam": 1,
+   "aliases": [
+    "Ban Chiang culture"
+   ]
+  },
+  {
+   "id": "kutai",
+   "name": "Kutai",
+   "fam": 1,
+   "aliases": [
+    "Kutai Martadipura"
+   ]
+  },
+  {
+   "id": "tarumanagara",
+   "name": "Tarumanagara",
+   "fam": 1,
+   "aliases": [
+    "Tarumanegara",
+    "Taruma"
+   ]
+  },
+  {
+   "id": "langkasuka",
+   "name": "Langkasuka",
+   "fam": 1
+  },
+  {
+   "id": "lapita_culture",
+   "name": "Lapita culture",
+   "fam": 1,
+   "aliases": [
+    "Lapita"
+   ]
+  },
+  {
+   "id": "maya_civilization",
+   "name": "Maya civilization",
+   "fam": 5,
+   "aliases": [
+    "Maya",
+    "Mayans",
+    "Mayan civilization",
+    "Mayan",
+    "Mayan Empire",
+    "Ancient Maya",
+    "los mayas"
+   ]
+  },
+  {
+   "id": "olmecs",
+   "name": "Olmecs",
+   "fam": 3,
+   "aliases": [
+    "Olmec",
+    "Olmec civilization",
+    "Olmeca"
+   ]
+  },
+  {
+   "id": "zapotec_civilization",
+   "name": "Zapotec civilization",
+   "fam": 2,
+   "aliases": [
+    "Zapotecs",
+    "Zapotec",
+    "Monte Albán",
+    "Cloud People"
+   ]
+  },
+  {
+   "id": "teotihuacan",
+   "name": "Teotihuacan",
+   "fam": 2,
+   "aliases": [
+    "Teotihuacanos",
+    "Teotihuacan civilization"
+   ]
+  },
+  {
+   "id": "epi_olmec_culture",
+   "name": "Epi-Olmec culture",
+   "fam": 1,
+   "aliases": [
+    "Epi-Olmec"
+   ]
+  },
+  {
+   "id": "izapa_culture",
+   "name": "Izapa culture",
+   "fam": 1,
+   "aliases": [
+    "Izapa"
+   ]
+  },
+  {
+   "id": "capacha_culture",
+   "name": "Capacha culture",
+   "fam": 1,
+   "aliases": [
+    "Capacha"
+   ]
+  },
+  {
+   "id": "norte_chico_civilization",
+   "name": "Norte Chico civilization",
+   "fam": 1,
+   "aliases": [
+    "Norte Chico",
+    "Caral",
+    "Caral-Supe",
+    "Caral–Supe civilization"
+   ]
+  },
+  {
+   "id": "chavin_culture",
+   "name": "Chavín culture",
+   "fam": 2,
+   "aliases": [
+    "Chavin",
+    "Chavin de Huantar culture"
+   ]
+  },
+  {
+   "id": "paracas_culture",
+   "name": "Paracas culture",
+   "fam": 1,
+   "aliases": [
+    "Paracas"
+   ]
+  },
+  {
+   "id": "nazca_culture",
+   "name": "Nazca culture",
+   "fam": 2,
+   "aliases": [
+    "Nazca",
+    "Nasca",
+    "Nazca civilization",
+    "Nazca people"
+   ]
+  },
+  {
+   "id": "moche_culture",
+   "name": "Moche culture",
+   "fam": 2,
+   "aliases": [
+    "Moche",
+    "Mochica",
+    "Moche civilization"
+   ]
+  },
+  {
+   "id": "lima_culture",
+   "name": "Lima culture",
+   "fam": 1
+  },
+  {
+   "id": "recuay_culture",
+   "name": "Recuay culture",
+   "fam": 1,
+   "aliases": [
+    "Recuay"
+   ]
+  },
+  {
+   "id": "cupisnique_culture",
+   "name": "Cupisnique culture",
+   "fam": 1,
+   "aliases": [
+    "Cupisnique"
+   ]
+  },
+  {
+   "id": "pukara_culture",
+   "name": "Pukará culture",
+   "fam": 1,
+   "aliases": [
+    "Pukara"
+   ]
+  },
+  {
+   "id": "valdivia_culture",
+   "name": "Valdivia culture",
+   "fam": 1,
+   "aliases": [
+    "Valdivia"
+   ]
+  },
+  {
+   "id": "chorrera_culture",
+   "name": "Chorrera culture",
+   "fam": 1,
+   "aliases": [
+    "Chorrera"
+   ]
+  },
+  {
+   "id": "tumaco_la_tolita_culture",
+   "name": "Tumaco-La Tolita culture",
+   "fam": 1,
+   "aliases": [
+    "La Tolita",
+    "Tolita culture"
+   ]
+  },
+  {
+   "id": "san_agustin_culture",
+   "name": "San Agustín culture",
+   "fam": 1
+  },
+  {
+   "id": "hopewell_culture",
+   "name": "Hopewell culture",
+   "fam": 1,
+   "aliases": [
+    "Hopewell",
+    "Hopewell tradition"
+   ]
+  },
+  {
+   "id": "adena_culture",
+   "name": "Adena culture",
+   "fam": 1,
+   "aliases": [
+    "Adena"
+   ]
+  },
+  {
+   "id": "poverty_point_culture",
+   "name": "Poverty Point culture",
+   "fam": 1,
+   "aliases": [
+    "Poverty Point"
+   ]
+  },
+  {
+   "id": "basketmaker_culture",
+   "name": "Basketmaker culture",
+   "fam": 1,
+   "aliases": [
+    "Basketmakers"
+   ]
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Aztecs",
+   "note": "flourished c. 1300-1521, too late"
+  },
+  {
+   "name": "Aztec",
+   "note": "flourished c. 1300-1521, too late"
+  },
+  {
+   "name": "Aztec Empire",
+   "note": "flourished c. 1300-1521, too late"
+  },
+  {
+   "name": "Mexica",
+   "note": "the Aztecs, too late"
+  },
+  {
+   "name": "Inca",
+   "note": "Inca Empire 1438-1533, too late"
+  },
+  {
+   "name": "Incas",
+   "note": "Inca Empire 1438-1533, too late"
+  },
+  {
+   "name": "Inca Empire",
+   "note": "1438-1533, too late"
+  },
+  {
+   "name": "Vikings",
+   "note": "Viking Age c. 793-1066, too late"
+  },
+  {
+   "name": "Viking",
+   "note": "Viking Age c. 793-1066, too late"
+  },
+  {
+   "name": "Norse",
+   "note": "Viking Age, too late"
+  },
+  {
+   "name": "Mongols",
+   "note": "Mongol Empire 1206-1368, too late"
+  },
+  {
+   "name": "Mongol Empire",
+   "note": "1206-1368, too late"
+  },
+  {
+   "name": "Ottoman Empire",
+   "note": "1299-1922, too late"
+  },
+  {
+   "name": "Ottomans",
+   "note": "1299-1922, too late"
+  },
+  {
+   "name": "Holy Roman Empire",
+   "note": "800/962-1806, too late"
+  },
+  {
+   "name": "Khmer Empire",
+   "note": "802-1431, too late"
+  },
+  {
+   "name": "Angkor",
+   "note": "Khmer capital, too late"
+  },
+  {
+   "name": "Mali Empire",
+   "note": "1235-1670, too late"
+  },
+  {
+   "name": "Songhai Empire",
+   "note": "15th-16th century, too late"
+  },
+  {
+   "name": "Songhai",
+   "note": "15th-16th century, too late"
+  },
+  {
+   "name": "Great Zimbabwe",
+   "note": "11th-15th century, too late"
+  },
+  {
+   "name": "Kingdom of Zimbabwe",
+   "note": "11th-15th century, too late"
+  },
+  {
+   "name": "Benin Empire",
+   "note": "1180-1897, too late"
+  },
+  {
+   "name": "Ethiopian Empire",
+   "note": "1270-1974, too late"
+  },
+  {
+   "name": "Toltecs",
+   "note": "10th-12th century, too late"
+  },
+  {
+   "name": "Toltec",
+   "note": "10th-12th century, too late"
+  },
+  {
+   "name": "Chimú",
+   "note": "900-1470, too late"
+  },
+  {
+   "name": "Wari",
+   "note": "500-1000, flourished after 500"
+  },
+  {
+   "name": "Huari",
+   "note": "500-1000, flourished after 500"
+  },
+  {
+   "name": "Mississippian culture",
+   "note": "800-1600, too late"
+  },
+  {
+   "name": "Cahokia",
+   "note": "1050-1350, too late"
+  },
+  {
+   "name": "Taíno",
+   "note": "encountered by Columbus, too late"
+  },
+  {
+   "name": "Muisca",
+   "note": "600-1540, too late"
+  },
+  {
+   "name": "Tarascan Empire",
+   "note": "1300s-1530, too late"
+  },
+  {
+   "name": "Purépecha",
+   "note": "1300s-1530, too late"
+  },
+  {
+   "name": "Moors",
+   "note": "medieval"
+  },
+  {
+   "name": "Umayyad Caliphate",
+   "note": "661-750, too late"
+  },
+  {
+   "name": "Abbasid Caliphate",
+   "note": "750-1258, too late"
+  },
+  {
+   "name": "Rashidun Caliphate",
+   "note": "632-661, too late"
+  },
+  {
+   "name": "Caliphate",
+   "note": "medieval"
+  },
+  {
+   "name": "Carolingian Empire",
+   "note": "800-888, too late"
+  },
+  {
+   "name": "Franks",
+   "note": "Frankish kingdom flourished after 500"
+  },
+  {
+   "name": "Frankish Empire",
+   "note": "flourished after 500"
+  },
+  {
+   "name": "Anglo-Saxons",
+   "note": "flourished after 500"
+  },
+  {
+   "name": "Normans",
+   "note": "medieval"
+  },
+  {
+   "name": "Kievan Rus",
+   "note": "9th-13th century, too late"
+  },
+  {
+   "name": "Tang dynasty",
+   "note": "618-907, too late"
+  },
+  {
+   "name": "Song dynasty",
+   "note": "960-1279, too late"
+  },
+  {
+   "name": "Ming dynasty",
+   "note": "1368-1644, too late"
+  },
+  {
+   "name": "Qing dynasty",
+   "note": "1644-1912, too late"
+  },
+  {
+   "name": "Yuan dynasty",
+   "note": "1271-1368, too late"
+  },
+  {
+   "name": "Sui dynasty",
+   "note": "581-618, too late"
+  },
+  {
+   "name": "Mughal Empire",
+   "note": "1526-1857, too late"
+  },
+  {
+   "name": "Mughals",
+   "note": "1526-1857, too late"
+  },
+  {
+   "name": "Vijayanagara Empire",
+   "note": "1336-1646, too late"
+  },
+  {
+   "name": "Delhi Sultanate",
+   "note": "1206-1526, too late"
+  },
+  {
+   "name": "Maratha Empire",
+   "note": "1674-1818, too late"
+  },
+  {
+   "name": "Pala Empire",
+   "note": "750-1174, too late"
+  },
+  {
+   "name": "Rashtrakuta dynasty",
+   "note": "753-982, too late"
+  },
+  {
+   "name": "Chalukya dynasty",
+   "note": "543-753, too late"
+  },
+  {
+   "name": "Srivijaya",
+   "note": "7th-13th century, too late"
+  },
+  {
+   "name": "Majapahit",
+   "note": "1293-1527, too late"
+  },
+  {
+   "name": "Pagan Kingdom",
+   "note": "849-1297, too late"
+  },
+  {
+   "name": "Dvaravati",
+   "note": "6th-11th century, too late"
+  },
+  {
+   "name": "Unified Silla",
+   "note": "668-935, too late"
+  },
+  {
+   "name": "Goryeo",
+   "note": "918-1392, too late"
+  },
+  {
+   "name": "Joseon",
+   "note": "1392-1897, too late"
+  },
+  {
+   "name": "Heian",
+   "note": "Japanese period 794-1185, too late"
+  },
+  {
+   "name": "Samurai",
+   "note": "warrior class, not a civilization"
+  },
+  {
+   "name": "Shogunate",
+   "note": "medieval Japan"
+  },
+  {
+   "name": "Seljuk Empire",
+   "note": "11th-12th century, too late"
+  },
+  {
+   "name": "Timurid Empire",
+   "note": "14th-15th century, too late"
+  },
+  {
+   "name": "Safavid Empire",
+   "note": "1501-1736, too late"
+  },
+  {
+   "name": "Golden Horde",
+   "note": "13th-15th century, too late"
+  },
+  {
+   "name": "Venetian Republic",
+   "note": "medieval"
+  },
+  {
+   "name": "Republic of Venice",
+   "note": "697-1797, flourished in the Middle Ages"
+  },
+  {
+   "name": "Kingdom of Kongo",
+   "note": "1390-1914, too late"
+  },
+  {
+   "name": "Zulu Kingdom",
+   "note": "19th century"
+  },
+  {
+   "name": "Ashanti Empire",
+   "note": "1701-1901"
+  },
+  {
+   "name": "Kanem Empire",
+   "note": "c. 700-1380, too late"
+  },
+  {
+   "name": "Atlantis",
+   "note": "mythical"
+  },
+  {
+   "name": "Lemuria",
+   "note": "mythical"
+  },
+  {
+   "name": "Mu",
+   "note": "mythical lost continent"
+  },
+  {
+   "name": "El Dorado",
+   "note": "mythical"
+  },
+  {
+   "name": "Shambhala",
+   "note": "mythical"
+  },
+  {
+   "name": "Hyperborea",
+   "note": "mythical"
+  },
+  {
+   "name": "Avalon",
+   "note": "mythical"
+  },
+  {
+   "name": "Camelot",
+   "note": "legendary"
+  },
+  {
+   "name": "Asgard",
+   "note": "mythical"
+  },
+  {
+   "name": "Olympus",
+   "note": "mythical home of the gods"
+  },
+  {
+   "name": "Wakanda",
+   "note": "fictional"
+  },
+  {
+   "name": "Stonehenge",
+   "note": "monument, not a civilization"
+  },
+  {
+   "name": "Pyramids",
+   "note": "monuments, not a civilization"
+  },
+  {
+   "name": "Pyramids of Giza",
+   "note": "monuments, not a civilization"
+  },
+  {
+   "name": "Great Wall of China",
+   "note": "monument"
+  },
+  {
+   "name": "Colosseum",
+   "note": "monument"
+  },
+  {
+   "name": "Parthenon",
+   "note": "monument"
+  },
+  {
+   "name": "Machu Picchu",
+   "note": "Inca site, too late"
+  },
+  {
+   "name": "Chichen Itza",
+   "note": "site; flourished after 600"
+  },
+  {
+   "name": "Pompeii",
+   "note": "a city, not a civilization"
+  },
+  {
+   "name": "Neanderthals",
+   "note": "a species, not a civilization"
+  },
+  {
+   "name": "Neanderthal",
+   "note": "a species, not a civilization"
+  },
+  {
+   "name": "Cavemen",
+   "note": "not a civilization"
+  },
+  {
+   "name": "Homo erectus",
+   "note": "a species"
+  },
+  {
+   "name": "Dinosaurs",
+   "note": "animals"
+  },
+  {
+   "name": "Pharaohs",
+   "note": "rulers; Ancient Egypt counts"
+  },
+  {
+   "name": "Pharaoh",
+   "note": "a ruler; Ancient Egypt counts"
+  },
+  {
+   "name": "Cleopatra",
+   "note": "a person"
+  },
+  {
+   "name": "Julius Caesar",
+   "note": "a person"
+  },
+  {
+   "name": "Alexander the Great",
+   "note": "a person"
+  },
+  {
+   "name": "Caesar",
+   "note": "a person"
+  },
+  {
+   "name": "Hammurabi",
+   "note": "a person"
+  },
+  {
+   "name": "Tutankhamun",
+   "note": "a person"
+  },
+  {
+   "name": "King Tut",
+   "note": "a person"
+  },
+  {
+   "name": "Nefertiti",
+   "note": "a person"
+  },
+  {
+   "name": "Ramses",
+   "note": "a person"
+  },
+  {
+   "name": "Spartacus",
+   "note": "a person"
+  },
+  {
+   "name": "Gladiators",
+   "note": "not a civilization"
+  },
+  {
+   "name": "Romulus",
+   "note": "a person"
+  },
+  {
+   "name": "Mesoamerica",
+   "note": "a cultural region, not a civilization"
+  },
+  {
+   "name": "Fertile Crescent",
+   "note": "a region"
+  },
+  {
+   "name": "Levant",
+   "note": "a region"
+  },
+  {
+   "name": "Middle East",
+   "note": "a region"
+  },
+  {
+   "name": "Near East",
+   "note": "a region"
+  },
+  {
+   "name": "Anatolia",
+   "note": "a region"
+  },
+  {
+   "name": "Asia Minor",
+   "note": "a region"
+  },
+  {
+   "name": "Arabia",
+   "note": "a region"
+  },
+  {
+   "name": "Iraq",
+   "note": "modern country"
+  },
+  {
+   "name": "Iran",
+   "note": "modern country"
+  },
+  {
+   "name": "Turkey",
+   "note": "modern country"
+  },
+  {
+   "name": "Syria",
+   "note": "modern country"
+  },
+  {
+   "name": "Lebanon",
+   "note": "modern country"
+  },
+  {
+   "name": "Italy",
+   "note": "modern country"
+  },
+  {
+   "name": "Mexico",
+   "note": "modern country"
+  },
+  {
+   "name": "Peru",
+   "note": "modern country"
+  },
+  {
+   "name": "Japan",
+   "note": "modern country"
+  },
+  {
+   "name": "Korea",
+   "note": "a peninsula and modern countries"
+  },
+  {
+   "name": "Ethiopia",
+   "note": "modern country"
+  },
+  {
+   "name": "Sudan",
+   "note": "modern country"
+  },
+  {
+   "name": "Libya",
+   "note": "modern country"
+  },
+  {
+   "name": "Palestine",
+   "note": "modern territory"
+  },
+  {
+   "name": "Native Americans",
+   "note": "too broad"
+  },
+  {
+   "name": "Aboriginal Australians",
+   "note": "a people and continuous culture, not an ancient civilization"
+  },
+  {
+   "name": "Maori",
+   "note": "arrived in New Zealand c. 1300"
+  },
+  {
+   "name": "Polynesians",
+   "note": "too broad"
+  },
+  {
+   "name": "Easter Island",
+   "note": "island; Rapa Nui culture flourished later"
+  },
+  {
+   "name": "Rapa Nui",
+   "note": "flourished after 1000"
+  },
+  {
+   "name": "Hawaii",
+   "note": "island chain"
+  },
+  {
+   "name": "Iroquois",
+   "note": "later confederacy"
+  },
+  {
+   "name": "Stone Age",
+   "note": "a period, not a civilization"
+  },
+  {
+   "name": "Bronze Age",
+   "note": "a period, not a civilization"
+  },
+  {
+   "name": "Iron Age",
+   "note": "a period, not a civilization"
+  },
+  {
+   "name": "Neolithic",
+   "note": "a period, not a civilization"
+  },
+  {
+   "name": "Paleolithic",
+   "note": "a period, not a civilization"
+  },
+  {
+   "name": "Middle Ages",
+   "note": "a period"
+  },
+  {
+   "name": "Renaissance",
+   "note": "a period"
+  },
+  {
+   "name": "Dark Ages",
+   "note": "a period"
+  },
+  {
+   "name": "Antiquity",
+   "note": "a period"
+  },
+  {
+   "name": "Classical antiquity",
+   "note": "a period"
+  },
+  {
+   "name": "Hellenistic period",
+   "note": "a period"
+  },
+  {
+   "name": "Bronze Age collapse",
+   "note": "an event"
+  },
+  {
+   "name": "Tribe",
+   "note": "generic"
+  },
+  {
+   "name": "Empire",
+   "note": "generic"
+  },
+  {
+   "name": "Pagan",
+   "note": "generic"
+  },
+  {
+   "name": "Druids",
+   "note": "priestly class"
+  },
+  {
+   "name": "Atlanteans",
+   "note": "mythical"
+  },
+  {
+   "name": "Trojan Horse",
+   "note": "object in a myth"
+  },
+  {
+   "name": "Annunaki",
+   "note": "mythological figures"
+  },
+  {
+   "name": "Anunnaki",
+   "note": "mythological figures"
+  },
+  {
+   "name": "Nephilim",
+   "note": "mythological figures"
+  },
+  {
+   "name": "Amazons",
+   "note": "mythical"
+  },
+  {
+   "name": "Titans",
+   "note": "mythological figures"
+  },
+  {
+   "name": "Aztlan",
+   "note": "mythical homeland"
+  }
+ ],
+ "unsure": [
+  "Mixtec civilization",
+  "Ghana Empire",
+  "Trojans",
+  "Byzantine Empire",
+  "Byzantium",
+  "Eastern Roman Empire",
+  "Troy",
+  "Çatalhöyük",
+  "Göbekli Tepe",
+  "Jericho",
+  "Tiwanaku",
+  "Ancestral Puebloans",
+  "Anasazi",
+  "Hohokam",
+  "Chola dynasty",
+  "Pallava dynasty",
+  "Visigoths",
+  "Ostrogoths",
+  "Goths",
+  "Sea Peoples",
+  "Germanic tribes"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_ancient_civilizations",
+  "https://en.wikipedia.org/wiki/Cradle_of_civilization",
+  "https://en.wikipedia.org/wiki/List_of_largest_empires",
+  "https://en.wikipedia.org/wiki/Mahajanapadas",
+  "https://en.wikipedia.org/wiki/List_of_Chinese_dynasties"
+ ]
+}

@@ -1,0 +1,1421 @@
+{
+"promptId": "megacity",
+"entries": [
+{
+"id": "tokyo",
+"name": "Tokyo",
+"aliases": [
+"Tokio",
+"Greater Tokyo",
+"Tokyo-Yokohama",
+"Edo",
+"Tokyo metropolitan area",
+"Tokyo Metropolis"
+],
+"fam": 5
+},
+{
+"id": "new_york_city",
+"name": "New York City",
+"aliases": [
+"New York",
+"NYC",
+"New York metropolitan area",
+"Nueva York",
+"New York-Newark",
+"Big Apple",
+"the Big Apple",
+"New Amsterdam",
+"Nova Iorque"
+],
+"fam": 5
+},
+{
+"id": "shanghai",
+"name": "Shanghai",
+"aliases": [
+"Shangai",
+"Xangai",
+"Schanghai"
+],
+"fam": 5
+},
+{
+"id": "mexico_city",
+"name": "Mexico City",
+"aliases": [
+"Ciudad de México",
+"CDMX",
+"Mexico DF",
+"Greater Mexico City",
+"Valley of Mexico",
+"Mexico-Stadt",
+"Mexiko-Stadt",
+"Cidade do México"
+],
+"fam": 5
+},
+{
+"id": "beijing",
+"name": "Beijing",
+"aliases": [
+"Peking",
+"Pekin",
+"Pequim",
+"Bejing",
+"Beijin",
+"Peiping"
+],
+"fam": 5
+},
+{
+"id": "delhi",
+"name": "Delhi",
+"aliases": [
+"New Delhi",
+"Dilli",
+"Delhi NCR",
+"Nueva Delhi",
+"Nova Deli",
+"Nouvelle-Delhi",
+"Neu-Delhi",
+"Dehli"
+],
+"fam": 4
+},
+{
+"id": "mumbai",
+"name": "Mumbai",
+"aliases": [
+"Bombay",
+"Bombai",
+"Mumbay",
+"Mumbai Metropolitan Region",
+"Bambai"
+],
+"fam": 4
+},
+{
+"id": "sao_paulo",
+"name": "São Paulo",
+"aliases": [
+"Sao Paolo",
+"San Paulo",
+"Sampa",
+"São Paulo metropolitan area",
+"San Pablo"
+],
+"fam": 4
+},
+{
+"id": "cairo",
+"name": "Cairo",
+"aliases": [
+"Al-Qahira",
+"Al Qahirah",
+"El Cairo",
+"Le Caire",
+"Kairo",
+"Il Cairo",
+"Greater Cairo"
+],
+"fam": 4
+},
+{
+"id": "london",
+"name": "London",
+"aliases": [
+"Londres",
+"Londra",
+"Londen",
+"Greater London",
+"London metropolitan area"
+],
+"fam": 4
+},
+{
+"id": "los_angeles",
+"name": "Los Angeles",
+"aliases": [
+"LA",
+"Greater Los Angeles",
+"Los Angeles metropolitan area",
+"Los Angles",
+"City of Angels"
+],
+"fam": 4
+},
+{
+"id": "seoul",
+"name": "Seoul",
+"aliases": [
+"Soul",
+"Seúl",
+"Seoul Capital Area",
+"Sudogwon"
+],
+"fam": 4
+},
+{
+"id": "istanbul",
+"name": "Istanbul",
+"aliases": [
+"Estambul",
+"Istambul",
+"Constantinople",
+"Stamboul",
+"Konstantinopel"
+],
+"fam": 4
+},
+{
+"id": "moscow",
+"name": "Moscow",
+"aliases": [
+"Moskva",
+"Moscú",
+"Moscou",
+"Moskau",
+"Mosca",
+"Moskow"
+],
+"fam": 4
+},
+{
+"id": "jakarta",
+"name": "Jakarta",
+"aliases": [
+"Djakarta",
+"Yakarta",
+"Jabodetabek",
+"Greater Jakarta",
+"Jakarta metropolitan area",
+"Jacarta"
+],
+"fam": 4
+},
+{
+"id": "paris",
+"name": "Paris",
+"aliases": [
+"Parigi",
+"Île-de-France",
+"Paris metropolitan area",
+"Paris region",
+"Grand Paris"
+],
+"fam": 4
+},
+{
+"id": "osaka",
+"name": "Osaka",
+"aliases": [
+"Keihanshin",
+"Osaka-Kobe-Kyoto",
+"Osaka-Kobe",
+"Oosaka"
+],
+"fam": 3
+},
+{
+"id": "karachi",
+"name": "Karachi",
+"aliases": [
+"Karachi city",
+"Kurrachee"
+],
+"fam": 3
+},
+{
+"id": "lagos",
+"name": "Lagos",
+"aliases": [
+"Lagos Nigeria",
+"Èkó",
+"Lagos metropolitan area"
+],
+"fam": 3
+},
+{
+"id": "buenos_aires",
+"name": "Buenos Aires",
+"aliases": [
+"Greater Buenos Aires",
+"Gran Buenos Aires",
+"Bs As",
+"CABA",
+"Buenos Ayres"
+],
+"fam": 3
+},
+{
+"id": "bangkok",
+"name": "Bangkok",
+"aliases": [
+"Krung Thep",
+"Krung Thep Maha Nakhon",
+"Bangkok Metropolitan Region",
+"Banguecoque",
+"Bangkock"
+],
+"fam": 3
+},
+{
+"id": "manila",
+"name": "Manila",
+"aliases": [
+"Metro Manila",
+"Greater Manila",
+"Maynila",
+"Manille",
+"Manilla"
+],
+"fam": 3
+},
+{
+"id": "dhaka",
+"name": "Dhaka",
+"aliases": [
+"Dacca",
+"Dhaka city",
+"Daca",
+"Dakka",
+"Dhakka",
+"Greater Dhaka"
+],
+"fam": 3
+},
+{
+"id": "kolkata",
+"name": "Kolkata",
+"aliases": [
+"Calcutta",
+"Kolkatta",
+"Kalkata",
+"Calcuta",
+"Kalkutta",
+"Kolkata Metropolitan Area"
+],
+"fam": 3
+},
+{
+"id": "rio_de_janeiro",
+"name": "Rio de Janeiro",
+"aliases": [
+"Rio",
+"Rio de Janiero",
+"Rio de Janerio",
+"Greater Rio"
+],
+"fam": 3
+},
+{
+"id": "tehran",
+"name": "Tehran",
+"aliases": [
+"Teheran",
+"Tehran metropolitan area"
+],
+"fam": 3
+},
+{
+"id": "guangzhou",
+"name": "Guangzhou",
+"aliases": [
+"Canton",
+"Kwangchow",
+"Guangzhou-Foshan",
+"Cantão",
+"Kanton",
+"Guangjou"
+],
+"fam": 3
+},
+{
+"id": "shenzhen",
+"name": "Shenzhen",
+"aliases": [
+"Shenzen",
+"Shumchun"
+],
+"fam": 3
+},
+{
+"id": "lima",
+"name": "Lima",
+"aliases": [
+"Lima Metropolitana",
+"Lima Peru",
+"Ciudad de los Reyes"
+],
+"fam": 3
+},
+{
+"id": "bogota",
+"name": "Bogotá",
+"aliases": [
+"Santa Fe de Bogotá",
+"Bogota DC"
+],
+"fam": 3
+},
+{
+"id": "chongqing",
+"name": "Chongqing",
+"aliases": [
+"Chungking",
+"Ch'ung-ch'ing",
+"Chongquing",
+"Chungking city"
+],
+"fam": 3
+},
+{
+"id": "lahore",
+"name": "Lahore",
+"aliases": [
+"Lahore Pakistan",
+"Lahor"
+],
+"fam": 2
+},
+{
+"id": "kinshasa",
+"name": "Kinshasa",
+"aliases": [
+"Léopoldville",
+"Kinshasha"
+],
+"fam": 2
+},
+{
+"id": "chennai",
+"name": "Chennai",
+"aliases": [
+"Madras",
+"Chenai",
+"Chennai Metropolitan Area"
+],
+"fam": 2
+},
+{
+"id": "bangalore",
+"name": "Bangalore",
+"aliases": [
+"Bengaluru",
+"Bangaluru",
+"Bengalooru",
+"Banglore"
+],
+"fam": 2
+},
+{
+"id": "hyderabad",
+"name": "Hyderabad",
+"aliases": [
+"Hyderabad India",
+"Hyderbad",
+"Haidarabad"
+],
+"fam": 2
+},
+{
+"id": "ho_chi_minh_city",
+"name": "Ho Chi Minh City",
+"aliases": [
+"Saigon",
+"HCMC",
+"Thành phố Hồ Chí Minh",
+"Ho Chi Minh",
+"HCM City"
+],
+"fam": 2
+},
+{
+"id": "tianjin",
+"name": "Tianjin",
+"aliases": [
+"Tientsin",
+"Tiensin"
+],
+"fam": 2
+},
+{
+"id": "wuhan",
+"name": "Wuhan",
+"aliases": [
+"Hankow"
+],
+"fam": 2
+},
+{
+"id": "chengdu",
+"name": "Chengdu",
+"aliases": [
+"Chengtu"
+],
+"fam": 2
+},
+{
+"id": "johannesburg",
+"name": "Johannesburg",
+"aliases": [
+"Joburg",
+"Jozi",
+"Egoli",
+"Johannesberg",
+"Johannesburg-Pretoria",
+"Johannesburg-East Rand"
+],
+"fam": 2
+},
+{
+"id": "taipei",
+"name": "Taipei",
+"aliases": [
+"Taibei",
+"Taipeh",
+"Taipé",
+"Taipei-Keelung",
+"Taipei metropolitan area"
+],
+"fam": 2
+},
+{
+"id": "luanda",
+"name": "Luanda",
+"aliases": [
+"Loanda",
+"São Paulo da Assunção de Loanda"
+],
+"fam": 2
+},
+{
+"id": "hangzhou",
+"name": "Hangzhou",
+"aliases": [
+"Hangchow",
+"Hangchou"
+],
+"fam": 1
+},
+{
+"id": "suzhou",
+"name": "Suzhou",
+"aliases": [
+"Soochow",
+"Suchow"
+],
+"fam": 1
+},
+{
+"id": "chaoshan",
+"name": "Chaoshan",
+"aliases": [
+"Shantou",
+"Swatow",
+"Shantou-Chaozhou-Jieyang",
+"Chaozhou-Shantou"
+],
+"fam": 1
+},
+{
+"id": "surabaya",
+"name": "Surabaya",
+"aliases": [
+"Soerabaja",
+"Surabaja",
+"Gerbangkertosusila",
+"Surabaia"
+],
+"fam": 1
+}
+],
+"rejects": [
+{
+"name": "Hong Kong",
+"note": "about 7.5 million, below 10 million"
+},
+{
+"name": "Singapore",
+"note": "about 6 million"
+},
+{
+"name": "Chicago",
+"note": "metro about 9.4-9.8 million, below 10 million"
+},
+{
+"name": "Toronto",
+"note": "about 7 million"
+},
+{
+"name": "Sydney",
+"note": "about 5.5 million"
+},
+{
+"name": "Melbourne",
+"note": "about 5.2 million"
+},
+{
+"name": "Berlin",
+"note": "about 6 million in the metro"
+},
+{
+"name": "Madrid",
+"note": "about 6.8 million"
+},
+{
+"name": "Barcelona",
+"note": "about 5.6 million"
+},
+{
+"name": "Rome",
+"note": "about 4.3 million"
+},
+{
+"name": "Milan",
+"note": "about 5 million"
+},
+{
+"name": "Athens",
+"note": "about 3.6 million"
+},
+{
+"name": "Kyiv",
+"note": "about 3.5 million"
+},
+{
+"name": "Kiev",
+"note": "about 3.5 million"
+},
+{
+"name": "Saint Petersburg",
+"note": "about 5.6 million"
+},
+{
+"name": "Riyadh",
+"note": "about 7.5 million"
+},
+{
+"name": "Dubai",
+"note": "about 3.8 million"
+},
+{
+"name": "Abu Dhabi",
+"note": "about 1.5 million"
+},
+{
+"name": "Doha",
+"note": "about 2.4 million"
+},
+{
+"name": "Baghdad",
+"note": "about 8 million, below 10 million"
+},
+{
+"name": "Kuala Lumpur",
+"note": "Klang Valley about 8.9 million, below 10 million"
+},
+{
+"name": "Hanoi",
+"note": "about 8.6 million municipality, below 10 million"
+},
+{
+"name": "Yangon",
+"note": "about 6 million"
+},
+{
+"name": "Nairobi",
+"note": "about 5 million"
+},
+{
+"name": "Addis Ababa",
+"note": "about 5.5 million"
+},
+{
+"name": "Khartoum",
+"note": "about 6 million"
+},
+{
+"name": "Cape Town",
+"note": "about 4.9 million"
+},
+{
+"name": "Casablanca",
+"note": "about 4 million"
+},
+{
+"name": "Algiers",
+"note": "about 3 million"
+},
+{
+"name": "Abidjan",
+"note": "about 6 million"
+},
+{
+"name": "Accra",
+"note": "about 5 million"
+},
+{
+"name": "Kano",
+"note": "about 4.5 million"
+},
+{
+"name": "Ibadan",
+"note": "about 4 million"
+},
+{
+"name": "Santiago",
+"note": "about 7 million"
+},
+{
+"name": "Caracas",
+"note": "about 3 million"
+},
+{
+"name": "Havana",
+"note": "about 2 million"
+},
+{
+"name": "Guadalajara",
+"note": "about 5.3 million"
+},
+{
+"name": "Monterrey",
+"note": "about 5.3 million"
+},
+{
+"name": "Belo Horizonte",
+"note": "about 6 million"
+},
+{
+"name": "Brasília",
+"note": "about 4.8 million"
+},
+{
+"name": "Salvador",
+"note": "about 4 million"
+},
+{
+"name": "Houston",
+"note": "about 7.5 million"
+},
+{
+"name": "Dallas",
+"note": "metro about 8.3-9 million, below 10 million"
+},
+{
+"name": "Miami",
+"note": "about 6.2 million"
+},
+{
+"name": "San Francisco",
+"note": "Bay Area about 7.7-9 million, below 10 million"
+},
+{
+"name": "Philadelphia",
+"note": "about 6.2 million"
+},
+{
+"name": "Atlanta",
+"note": "about 6.3 million"
+},
+{
+"name": "Boston",
+"note": "about 4.9 million"
+},
+{
+"name": "Montreal",
+"note": "about 4.3 million"
+},
+{
+"name": "Vancouver",
+"note": "about 2.7 million"
+},
+{
+"name": "Yokohama",
+"note": "city of 3.8 million inside Greater Tokyo, not its own megacity"
+},
+{
+"name": "Kawasaki",
+"note": "part of Greater Tokyo, city about 1.5 million"
+},
+{
+"name": "Saitama",
+"note": "part of Greater Tokyo, city about 1.3 million"
+},
+{
+"name": "Chiba",
+"note": "part of Greater Tokyo, city about 1 million"
+},
+{
+"name": "Kobe",
+"note": "part of the Osaka metro, city about 1.5 million"
+},
+{
+"name": "Kyoto",
+"note": "part of the Osaka metro, city about 1.5 million"
+},
+{
+"name": "Busan",
+"note": "about 3.3 million"
+},
+{
+"name": "Incheon",
+"note": "part of the Seoul Capital Area, city about 3 million"
+},
+{
+"name": "Pyongyang",
+"note": "about 3 million"
+},
+{
+"name": "Ulaanbaatar",
+"note": "about 1.6 million"
+},
+{
+"name": "Taichung",
+"note": "about 2.8 million"
+},
+{
+"name": "Kaohsiung",
+"note": "about 2.7 million"
+},
+{
+"name": "Nanjing",
+"note": "about 9 million, below 10 million"
+},
+{
+"name": "Shenyang",
+"note": "about 8 million"
+},
+{
+"name": "Foshan",
+"note": "counted inside the Guangzhou urban area, city itself about 9.6 million"
+},
+{
+"name": "Macau",
+"note": "about 0.7 million"
+},
+{
+"name": "Kowloon",
+"note": "part of Hong Kong"
+},
+{
+"name": "Ahmedabad",
+"note": "about 8.5-9 million, below 10 million"
+},
+{
+"name": "Pune",
+"note": "about 7 million"
+},
+{
+"name": "Surat",
+"note": "about 8 million"
+},
+{
+"name": "Jaipur",
+"note": "about 4 million"
+},
+{
+"name": "Lucknow",
+"note": "about 4 million"
+},
+{
+"name": "Kanpur",
+"note": "about 3.5 million"
+},
+{
+"name": "Islamabad",
+"note": "about 2.5 million (with Rawalpindi about 5 million)"
+},
+{
+"name": "Faisalabad",
+"note": "about 3.7 million"
+},
+{
+"name": "Rawalpindi",
+"note": "about 2.5 million"
+},
+{
+"name": "Kabul",
+"note": "about 4.5 million"
+},
+{
+"name": "Tashkent",
+"note": "about 3 million"
+},
+{
+"name": "Almaty",
+"note": "about 2.2 million"
+},
+{
+"name": "Baku",
+"note": "about 2.3 million"
+},
+{
+"name": "Ankara",
+"note": "about 5.8 million"
+},
+{
+"name": "Izmir",
+"note": "about 3 million"
+},
+{
+"name": "Alexandria",
+"note": "about 5.5 million"
+},
+{
+"name": "Giza",
+"note": "part of Greater Cairo, not its own megacity"
+},
+{
+"name": "Tel Aviv",
+"note": "about 4 million"
+},
+{
+"name": "Jerusalem",
+"note": "about 1 million"
+},
+{
+"name": "Beirut",
+"note": "about 2.4 million"
+},
+{
+"name": "Damascus",
+"note": "about 2.5 million"
+},
+{
+"name": "Amman",
+"note": "about 4 million"
+},
+{
+"name": "Jeddah",
+"note": "about 4.7 million"
+},
+{
+"name": "Mecca",
+"note": "about 2.4 million"
+},
+{
+"name": "Mashhad",
+"note": "about 3.4 million"
+},
+{
+"name": "Isfahan",
+"note": "about 2.2 million"
+},
+{
+"name": "Chittagong",
+"note": "about 5.5 million"
+},
+{
+"name": "Colombo",
+"note": "about 5.6 million"
+},
+{
+"name": "Kathmandu",
+"note": "about 3 million"
+},
+{
+"name": "Bandung",
+"note": "about 8.5-9 million, below 10 million"
+},
+{
+"name": "Medan",
+"note": "about 4.5 million"
+},
+{
+"name": "Bekasi",
+"note": "part of Greater Jakarta, not its own megacity"
+},
+{
+"name": "Tangerang",
+"note": "part of Greater Jakarta, not its own megacity"
+},
+{
+"name": "Quezon City",
+"note": "a city inside Metro Manila, about 3 million"
+},
+{
+"name": "Cebu",
+"note": "about 3 million"
+},
+{
+"name": "Phnom Penh",
+"note": "about 2.3 million"
+},
+{
+"name": "Auckland",
+"note": "about 1.7 million"
+},
+{
+"name": "Perth",
+"note": "about 2.3 million"
+},
+{
+"name": "Lisbon",
+"note": "about 2.9 million"
+},
+{
+"name": "Vienna",
+"note": "about 2 million"
+},
+{
+"name": "Warsaw",
+"note": "about 3.1 million"
+},
+{
+"name": "Budapest",
+"note": "about 3 million"
+},
+{
+"name": "Prague",
+"note": "about 2.7 million"
+},
+{
+"name": "Amsterdam",
+"note": "about 2.5 million"
+},
+{
+"name": "Randstad",
+"note": "polycentric region of about 8 million, not a city"
+},
+{
+"name": "Brussels",
+"note": "about 2.1 million"
+},
+{
+"name": "Munich",
+"note": "about 3 million"
+},
+{
+"name": "Hamburg",
+"note": "about 3.3 million"
+},
+{
+"name": "Stockholm",
+"note": "about 2.4 million"
+},
+{
+"name": "Dublin",
+"note": "about 2 million"
+},
+{
+"name": "Manchester",
+"note": "about 2.9 million"
+},
+{
+"name": "Birmingham",
+"note": "about 2.9 million"
+},
+{
+"name": "Naples",
+"note": "about 3 million"
+},
+{
+"name": "Minsk",
+"note": "about 2 million"
+},
+{
+"name": "Bucharest",
+"note": "about 2.3 million"
+},
+{
+"name": "Thane",
+"note": "part of the Mumbai region, city about 2 million"
+},
+{
+"name": "Navi Mumbai",
+"note": "part of the Mumbai region"
+},
+{
+"name": "Howrah",
+"note": "part of the Kolkata region"
+},
+{
+"name": "Gurgaon",
+"note": "part of the Delhi NCR, not its own megacity"
+},
+{
+"name": "Gurugram",
+"note": "part of the Delhi NCR, not its own megacity"
+},
+{
+"name": "Noida",
+"note": "part of the Delhi NCR, not its own megacity"
+},
+{
+"name": "Ghaziabad",
+"note": "part of the Delhi NCR, not its own megacity"
+},
+{
+"name": "Faridabad",
+"note": "part of the Delhi NCR, not its own megacity"
+},
+{
+"name": "Brooklyn",
+"note": "a borough of New York City, about 2.6 million"
+},
+{
+"name": "Manhattan",
+"note": "a borough of New York City, about 1.6 million"
+},
+{
+"name": "Queens",
+"note": "a borough of New York City, about 2.3 million"
+},
+{
+"name": "Newark",
+"note": "part of the New York metro, not its own megacity"
+},
+{
+"name": "Jersey City",
+"note": "part of the New York metro, not its own megacity"
+},
+{
+"name": "Long Beach",
+"note": "part of Greater Los Angeles, not its own megacity"
+},
+{
+"name": "Hollywood",
+"note": "a district of Los Angeles"
+},
+{
+"name": "Guarulhos",
+"note": "part of Greater São Paulo, not its own megacity"
+},
+{
+"name": "Niterói",
+"note": "part of Greater Rio, not its own megacity"
+},
+{
+"name": "Soweto",
+"note": "part of Johannesburg, not its own megacity"
+},
+{
+"name": "Pretoria",
+"note": "city about 2.5 million (sometimes grouped with Johannesburg as Gauteng)"
+},
+{
+"name": "Gauteng",
+"note": "a province, not a city"
+},
+{
+"name": "Pearl River Delta",
+"note": "a region of many cities, not a single city"
+},
+{
+"name": "Greater Bay Area",
+"note": "a region of many cities, not a single city"
+},
+{
+"name": "Guangdong",
+"note": "a province, not a city"
+},
+{
+"name": "Sichuan",
+"note": "a province, not a city"
+},
+{
+"name": "Punjab",
+"note": "a region, not a city"
+},
+{
+"name": "Maharashtra",
+"note": "a state, not a city"
+},
+{
+"name": "California",
+"note": "a state, not a city"
+},
+{
+"name": "Nagpur",
+"note": "about 3 million"
+},
+{
+"name": "Indore",
+"note": "about 3 million"
+},
+{
+"name": "Patna",
+"note": "about 2.5 million"
+},
+{
+"name": "Bhopal",
+"note": "about 2.4 million"
+},
+{
+"name": "Visakhapatnam",
+"note": "about 2.3 million"
+},
+{
+"name": "Peshawar",
+"note": "about 4.7 million"
+},
+{
+"name": "Multan",
+"note": "about 2.2 million"
+},
+{
+"name": "Hyderabad Pakistan",
+"note": "Hyderabad in Pakistan has about 2 million (the Indian Hyderabad counts)"
+},
+{
+"name": "Kampala",
+"note": "about 3.6 million"
+},
+{
+"name": "Lusaka",
+"note": "about 3 million"
+},
+{
+"name": "Harare",
+"note": "about 2.5 million"
+},
+{
+"name": "Dakar",
+"note": "about 4 million"
+},
+{
+"name": "Douala",
+"note": "about 4 million"
+},
+{
+"name": "Kumasi",
+"note": "about 3.5 million"
+},
+{
+"name": "Antananarivo",
+"note": "about 3.7 million"
+},
+{
+"name": "Mogadishu",
+"note": "about 2.6 million"
+},
+{
+"name": "Tripoli",
+"note": "about 1.2 million"
+},
+{
+"name": "Tunis",
+"note": "about 2.7 million"
+},
+{
+"name": "Rabat",
+"note": "about 1.9 million"
+},
+{
+"name": "Guatemala City",
+"note": "about 3 million"
+},
+{
+"name": "Panama City",
+"note": "about 2 million"
+},
+{
+"name": "San Juan",
+"note": "about 2.3 million"
+},
+{
+"name": "Santo Domingo",
+"note": "about 3.7 million"
+},
+{
+"name": "Quito",
+"note": "about 2.9 million"
+},
+{
+"name": "Guayaquil",
+"note": "about 3.1 million"
+},
+{
+"name": "Medellín",
+"note": "about 4 million"
+},
+{
+"name": "Cali",
+"note": "about 3 million"
+},
+{
+"name": "La Paz",
+"note": "about 2.3 million"
+},
+{
+"name": "Montevideo",
+"note": "about 1.8 million"
+},
+{
+"name": "Asunción",
+"note": "about 3.4 million"
+},
+{
+"name": "Recife",
+"note": "about 4 million"
+},
+{
+"name": "Fortaleza",
+"note": "about 4 million"
+},
+{
+"name": "Porto Alegre",
+"note": "about 4.3 million"
+},
+{
+"name": "Curitiba",
+"note": "about 3.7 million"
+},
+{
+"name": "Puebla",
+"note": "about 3.2 million"
+},
+{
+"name": "Tijuana",
+"note": "about 2.2 million"
+},
+{
+"name": "Sapporo",
+"note": "about 2.6 million"
+},
+{
+"name": "Fukuoka",
+"note": "about 2.6 million"
+},
+{
+"name": "Hiroshima",
+"note": "about 1.4 million"
+},
+{
+"name": "Xiamen",
+"note": "about 5 million"
+},
+{
+"name": "Changsha",
+"note": "urban area under 10 million (prefecture total is administrative)"
+},
+{
+"name": "Linyi",
+"note": "prefecture total is administrative, urban area far under 10 million"
+},
+{
+"name": "Ningbo",
+"note": "about 6-7 million urban"
+},
+{
+"name": "Hefei",
+"note": "about 7 million urban"
+},
+{
+"name": "Kunming",
+"note": "about 5 million"
+},
+{
+"name": "Dalian",
+"note": "about 6 million"
+},
+{
+"name": "Jinan",
+"note": "about 7 million"
+},
+{
+"name": "Lhasa",
+"note": "about 0.9 million"
+},
+{
+"name": "Urumqi",
+"note": "about 4 million"
+},
+{
+"name": "Ottawa",
+"note": "about 1.5 million"
+},
+{
+"name": "Japan",
+"note": "a country, not a city"
+},
+{
+"name": "China",
+"note": "a country, not a city"
+},
+{
+"name": "India",
+"note": "a country, not a city"
+},
+{
+"name": "Brazil",
+"note": "a country, not a city"
+},
+{
+"name": "Indonesia",
+"note": "a country, not a city"
+},
+{
+"name": "Nigeria",
+"note": "a country, not a city"
+},
+{
+"name": "Bangladesh",
+"note": "a country, not a city"
+},
+{
+"name": "Pakistan",
+"note": "a country, not a city"
+},
+{
+"name": "Gotham",
+"note": "fictional city"
+},
+{
+"name": "Atlantis",
+"note": "fictional city"
+},
+{
+"name": "Metropolis",
+"note": "fictional city"
+},
+{
+"name": "Mega-City One",
+"note": "fictional city"
+},
+{
+"name": "Coruscant",
+"note": "fictional city"
+},
+{
+"name": "Tokyo-3",
+"note": "fictional city"
+},
+{
+"name": "Babylon",
+"note": "ancient city"
+},
+{
+"name": "Tenochtitlan",
+"note": "ancient city, now Mexico City but far smaller then"
+},
+{
+"name": "Ctesiphon",
+"note": "ancient city"
+},
+{
+"name": "Angkor",
+"note": "ancient city"
+}
+],
+"unsure": [
+"Washington, D.C.",
+"Nagoya",
+"Rhine-Ruhr",
+"Harbin",
+"Qingdao",
+"Dar es Salaam",
+"Zhengzhou",
+"Xi'an",
+"Dongguan",
+"Shijiazhuang"
+],
+"sources": [
+"https://en.wikipedia.org/wiki/Megacity",
+"https://en.wikipedia.org/wiki/List_of_largest_cities",
+"https://en.wikipedia.org/wiki/List_of_urban_areas_by_population"
+]
+}

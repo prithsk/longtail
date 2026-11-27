@@ -1,0 +1,2835 @@
+{
+ "promptId": "board_game",
+ "entries": [
+  {
+   "id": "chess",
+   "name": "Chess",
+   "aliases": [
+    "Ajedrez",
+    "Échecs",
+    "Schach",
+    "Xadrez",
+    "Scacchi",
+    "Szachy",
+    "Shakhmaty",
+    "Western chess",
+    "International chess"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "monopoly",
+   "name": "Monopoly",
+   "aliases": [
+    "Monopolio",
+    "Monopoli",
+    "Monopolly",
+    "Monoply"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "scrabble",
+   "name": "Scrabble",
+   "aliases": [
+    "Scrabel",
+    "Scrable",
+    "Skrabble"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "checkers",
+   "name": "Checkers",
+   "aliases": [
+    "Draughts",
+    "English draughts",
+    "American checkers",
+    "Chequers",
+    "Damas",
+    "Dames",
+    "Dame",
+    "Damespiel",
+    "Dama inglesa"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "clue",
+   "name": "Clue",
+   "aliases": [
+    "Cluedo"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "risk",
+   "name": "Risk",
+   "aliases": [
+    "Risiko",
+    "La Conquête du Monde"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "backgammon",
+   "name": "Backgammon",
+   "aliases": [
+    "Tavla",
+    "Tavli",
+    "Shesh besh",
+    "Takhte nard",
+    "Backgamon"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "go",
+   "name": "Go",
+   "aliases": [
+    "Weiqi",
+    "Wei-chi",
+    "Baduk",
+    "Igo",
+    "Game of Go"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "snakes_and_ladders",
+   "name": "Snakes and Ladders",
+   "aliases": [
+    "Chutes and Ladders",
+    "Snakes & Ladders",
+    "Moksha Patam",
+    "Paramapadam",
+    "Gyan chaupar",
+    "Saanp Seedi",
+    "Saap Sidi",
+    "Serpientes y escaleras",
+    "Serpentes e escadas",
+    "Leiterspiel",
+    "Vaikunthapali"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "ludo",
+   "name": "Ludo",
+   "fam": 4
+  },
+  {
+   "id": "uckers",
+   "name": "Uckers",
+   "aliases": [
+    "Ludo naval"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fia",
+   "name": "Fia",
+   "aliases": [
+    "Fia med knuff"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "petits_chevaux",
+   "name": "Petits chevaux",
+   "aliases": [
+    "Jeu des petits chevaux"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "headache",
+   "name": "Headache",
+   "aliases": [
+    "Headache game"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tock",
+   "name": "Tock",
+   "aliases": [
+    "Tock board game"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wahoo",
+   "name": "Wahoo",
+   "aliases": [
+    "Wahoo marble game"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "game_of_the_goose",
+   "name": "Game of the Goose",
+   "aliases": [
+    "Goose game",
+    "Juego de la oca",
+    "Jeu de l'oie",
+    "Gioco dell'oca",
+    "Gänsespiel",
+    "Jogo da Glória",
+    "Ganzenbord"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chaturaji",
+   "name": "Chaturaji",
+   "aliases": [
+    "Four-handed chaturanga"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "l_game",
+   "name": "L game",
+   "fam": 1
+  },
+  {
+   "id": "1830",
+   "name": "1830",
+   "aliases": [
+    "1830: Railways and Robber Barons",
+    "1830: The Game of Railroads and Robber Barons"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "squatter",
+   "name": "Squatter",
+   "aliases": [
+    "Squatter board game"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "buccaneer",
+   "name": "Buccaneer",
+   "aliases": [
+    "Buccaneer board game"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "railway_rivals",
+   "name": "Railway Rivals",
+   "aliases": [
+    "Railway Rivals board game"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kingmaker",
+   "name": "Kingmaker",
+   "aliases": [
+    "Kingmaker board game"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "squad_leader",
+   "name": "Squad Leader",
+   "aliases": [
+    "Squad Leader board game"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "panzerblitz",
+   "name": "PanzerBlitz",
+   "fam": 1
+  },
+  {
+   "id": "hoot_owl_hoot",
+   "name": "Hoot Owl Hoot!",
+   "fam": 1
+  },
+  {
+   "id": "outfoxed",
+   "name": "Outfoxed!",
+   "fam": 1
+  },
+  {
+   "id": "first_orchard",
+   "name": "First Orchard",
+   "aliases": [
+    "Orchard game",
+    "My Very First Games First Orchard"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "catan",
+   "name": "Catan",
+   "aliases": [
+    "Settlers of Catan",
+    "The Settlers of Catan",
+    "Die Siedler von Catan",
+    "Siedler von Catan",
+    "Colonos de Catán",
+    "Los Colonos de Catan",
+    "Settlers"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "battleship",
+   "name": "Battleship",
+   "aliases": [
+    "Sea Battle",
+    "Batalla naval",
+    "Schiffe versenken",
+    "Bataille navale"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "connect_four",
+   "name": "Connect Four",
+   "aliases": [
+    "Connect 4",
+    "Four in a Row",
+    "Captain's Mistress",
+    "Vier gewinnt",
+    "Puissance 4",
+    "4 en raya",
+    "Conecta 4"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "candy_land",
+   "name": "Candy Land",
+   "fam": 4
+  },
+  {
+   "id": "the_game_of_life",
+   "name": "The Game of Life",
+   "aliases": [
+    "Game of Life",
+    "Life",
+    "LIFE board game",
+    "Das Spiel des Lebens"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "trivial_pursuit",
+   "name": "Trivial Pursuit",
+   "aliases": [
+    "Trivial",
+    "Trivia Pursuit"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "sorry",
+   "name": "Sorry!",
+   "fam": 4
+  },
+  {
+   "id": "chinese_checkers",
+   "name": "Chinese checkers",
+   "aliases": [
+    "Chinese chequers",
+    "Sternhalma",
+    "Damas chinas"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "mancala",
+   "name": "Mancala",
+   "fam": 4
+  },
+  {
+   "id": "othello",
+   "name": "Othello",
+   "fam": 4
+  },
+  {
+   "id": "stratego",
+   "name": "Stratego",
+   "fam": 4
+  },
+  {
+   "id": "guess_who",
+   "name": "Guess Who?",
+   "aliases": [
+    "Qui est-ce?",
+    "Wer ist es?",
+    "¿Quién es quién?"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "pictionary",
+   "name": "Pictionary",
+   "fam": 4
+  },
+  {
+   "id": "ticket_to_ride",
+   "name": "Ticket to Ride",
+   "aliases": [
+    "TTR",
+    "Zug um Zug",
+    "Les Aventuriers du Rail",
+    "Aventureros al Tren"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "carcassonne",
+   "name": "Carcassonne",
+   "aliases": [
+    "Carcasonne"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pandemic",
+   "name": "Pandemic",
+   "aliases": [
+    "Pandemie"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "trouble",
+   "name": "Trouble",
+   "aliases": [
+    "Pop-O-Matic Trouble",
+    "Frustration",
+    "Kimble"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "mouse_trap",
+   "name": "Mouse Trap",
+   "fam": 3
+  },
+  {
+   "id": "mastermind",
+   "name": "Mastermind",
+   "fam": 3
+  },
+  {
+   "id": "parcheesi",
+   "name": "Parcheesi",
+   "aliases": [
+    "Parchisi",
+    "Parcheezi"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pachisi",
+   "name": "Pachisi",
+   "aliases": [
+    "Twenty-five"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "shogi",
+   "name": "Shogi",
+   "aliases": [
+    "Japanese chess"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "xiangqi",
+   "name": "Xiangqi",
+   "aliases": [
+    "Chinese chess",
+    "Cờ tướng",
+    "Hsiang-chi"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "reversi",
+   "name": "Reversi",
+   "fam": 3
+  },
+  {
+   "id": "axis_allies",
+   "name": "Axis & Allies",
+   "aliases": [
+    "Axis and Allies"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "diplomacy",
+   "name": "Diplomacy",
+   "fam": 3
+  },
+  {
+   "id": "carrom",
+   "name": "Carrom",
+   "aliases": [
+    "Carom",
+    "Karrom",
+    "Carrom board"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "operation",
+   "name": "Operation",
+   "fam": 2
+  },
+  {
+   "id": "cranium",
+   "name": "Cranium",
+   "fam": 3
+  },
+  {
+   "id": "hungry_hungry_hippos",
+   "name": "Hungry Hungry Hippos",
+   "aliases": [
+    "Hungry Hippos"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "parchis",
+   "name": "Parchís",
+   "aliases": [
+    "Parxís",
+    "Parqués"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mensch_argere_dich_nicht",
+   "name": "Mensch ärgere Dich nicht",
+   "aliases": [
+    "Don't Get Angry",
+    "Non t'arrabbiare"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "scotland_yard",
+   "name": "Scotland Yard",
+   "fam": 3
+  },
+  {
+   "id": "gomoku",
+   "name": "Gomoku",
+   "aliases": [
+    "Five in a Row",
+    "Gobang",
+    "Wuziqi",
+    "Omok",
+    "Caro"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nine_mens_morris",
+   "name": "Nine men's morris",
+   "aliases": [
+    "Mill",
+    "Morris",
+    "Merels",
+    "Merrills",
+    "Mühle",
+    "Muehle",
+    "Molenspel",
+    "Jeu du moulin",
+    "Filetto",
+    "Cowboy checkers",
+    "Navakankari",
+    "Daadi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "halma",
+   "name": "Halma",
+   "fam": 2
+  },
+  {
+   "id": "senet",
+   "name": "Senet",
+   "aliases": [
+    "Senat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "royal_game_of_ur",
+   "name": "Royal Game of Ur",
+   "aliases": [
+    "Game of Ur",
+    "Game of Twenty Squares",
+    "Ur",
+    "The Royal Game of Ur"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hnefatafl",
+   "name": "Hnefatafl",
+   "aliases": [
+    "Viking chess",
+    "Tafl"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "twilight_imperium",
+   "name": "Twilight Imperium",
+   "aliases": [
+    "TI4",
+    "Twilight Imperium 4"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "terraforming_mars",
+   "name": "Terraforming Mars",
+   "aliases": [
+    "TFM"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "wingspan",
+   "name": "Wingspan",
+   "fam": 2
+  },
+  {
+   "id": "gloomhaven",
+   "name": "Gloomhaven",
+   "fam": 2
+  },
+  {
+   "id": "azul",
+   "name": "Azul",
+   "fam": 2
+  },
+  {
+   "id": "dixit",
+   "name": "Dixit",
+   "fam": 2
+  },
+  {
+   "id": "agricola",
+   "name": "Agricola",
+   "fam": 2
+  },
+  {
+   "id": "puerto_rico",
+   "name": "Puerto Rico",
+   "fam": 2
+  },
+  {
+   "id": "power_grid",
+   "name": "Power Grid",
+   "aliases": [
+    "Funkenschlag"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "small_world",
+   "name": "Small World",
+   "fam": 2
+  },
+  {
+   "id": "king_of_tokyo",
+   "name": "King of Tokyo",
+   "fam": 2
+  },
+  {
+   "id": "betrayal_at_house_on_the_hill",
+   "name": "Betrayal at House on the Hill",
+   "aliases": [
+    "Betrayal",
+    "Betrayal at the House on the Hill"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "arkham_horror",
+   "name": "Arkham Horror",
+   "fam": 2
+  },
+  {
+   "id": "heroquest",
+   "name": "HeroQuest",
+   "fam": 2
+  },
+  {
+   "id": "scythe",
+   "name": "Scythe",
+   "fam": 2
+  },
+  {
+   "id": "root",
+   "name": "Root",
+   "fam": 2
+  },
+  {
+   "id": "everdell",
+   "name": "Everdell",
+   "fam": 2
+  },
+  {
+   "id": "kingdomino",
+   "name": "Kingdomino",
+   "fam": 2
+  },
+  {
+   "id": "pandemic_legacy",
+   "name": "Pandemic Legacy",
+   "aliases": [
+    "Pandemic Legacy Season 1"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "forbidden_island",
+   "name": "Forbidden Island",
+   "fam": 2
+  },
+  {
+   "id": "pay_day",
+   "name": "Pay Day",
+   "fam": 2
+  },
+  {
+   "id": "mall_madness",
+   "name": "Mall Madness",
+   "aliases": [
+    "Electronic Mall Madness"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hi_ho_cherry_o",
+   "name": "Hi Ho! Cherry-O",
+   "aliases": [
+    "Cherry-O"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "aggravation",
+   "name": "Aggravation",
+   "fam": 2
+  },
+  {
+   "id": "balderdash",
+   "name": "Balderdash",
+   "aliases": [
+    "Absolute Balderdash"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "upwords",
+   "name": "Upwords",
+   "fam": 2
+  },
+  {
+   "id": "battle_of_the_sexes",
+   "name": "Battle of the Sexes",
+   "fam": 1
+  },
+  {
+   "id": "monopoly_junior",
+   "name": "Monopoly Junior",
+   "aliases": [
+    "Monopoly Jr"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "scrabble_junior",
+   "name": "Scrabble Junior",
+   "aliases": [
+    "Scrabble Jr"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "abalone",
+   "name": "Abalone",
+   "fam": 2
+  },
+  {
+   "id": "blokus",
+   "name": "Blokus",
+   "fam": 2
+  },
+  {
+   "id": "quoridor",
+   "name": "Quoridor",
+   "fam": 2
+  },
+  {
+   "id": "santorini",
+   "name": "Santorini",
+   "fam": 2
+  },
+  {
+   "id": "onitama",
+   "name": "Onitama",
+   "fam": 1
+  },
+  {
+   "id": "hive",
+   "name": "Hive",
+   "fam": 1
+  },
+  {
+   "id": "hex",
+   "name": "Hex",
+   "aliases": [
+    "Con-tac-tix"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fanorona",
+   "name": "Fanorona",
+   "fam": 1
+  },
+  {
+   "id": "oware",
+   "name": "Oware",
+   "aliases": [
+    "Awale",
+    "Awari",
+    "Ayo",
+    "Wari",
+    "Warri",
+    "Ouri"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bao",
+   "name": "Bao",
+   "aliases": [
+    "Bao la Kiswahili"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kalah",
+   "name": "Kalah",
+   "aliases": [
+    "Kalaha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "congkak",
+   "name": "Congkak",
+   "aliases": [
+    "Congklak",
+    "Dakon",
+    "Jongkak"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sungka",
+   "name": "Sungka",
+   "fam": 1
+  },
+  {
+   "id": "pallanguzhi",
+   "name": "Pallanguzhi",
+   "aliases": [
+    "Pallankuzhi",
+    "Pallanguli"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "omweso",
+   "name": "Omweso",
+   "fam": 1
+  },
+  {
+   "id": "toguz_korgool",
+   "name": "Toguz korgool",
+   "aliases": [
+    "Toguz kumalak",
+    "Togyz kumalak"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mangala",
+   "name": "Mangala",
+   "fam": 1
+  },
+  {
+   "id": "igisoro",
+   "name": "Igisoro",
+   "fam": 1
+  },
+  {
+   "id": "hus",
+   "name": "Hus",
+   "fam": 1
+  },
+  {
+   "id": "ali_guli_mane",
+   "name": "Ali Guli Mane",
+   "aliases": [
+    "Alaguli mane"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chaupar",
+   "name": "Chaupar",
+   "aliases": [
+    "Chopad",
+    "Chausar",
+    "Chaupad",
+    "Chaupur"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ashta_chamma",
+   "name": "Ashta chamma",
+   "aliases": [
+    "Chowka bhara",
+    "Chowkabara",
+    "Kavidi kali"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bagh_chal",
+   "name": "Bagh-Chal",
+   "aliases": [
+    "Tigers and goats"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "aadu_puli_attam",
+   "name": "Aadu puli attam",
+   "aliases": [
+    "Lambs and tigers",
+    "Aadu Huli",
+    "Puli joodam"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fox_and_geese",
+   "name": "Fox and geese",
+   "aliases": [
+    "Fox and hounds"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shatranj",
+   "name": "Shatranj",
+   "fam": 1
+  },
+  {
+   "id": "chaturanga",
+   "name": "Chaturanga",
+   "fam": 1
+  },
+  {
+   "id": "janggi",
+   "name": "Janggi",
+   "aliases": [
+    "Korean chess",
+    "Changgi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "makruk",
+   "name": "Makruk",
+   "aliases": [
+    "Thai chess"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sittuyin",
+   "name": "Sittuyin",
+   "aliases": [
+    "Burmese chess"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ouk_chatrang",
+   "name": "Ouk Chatrang",
+   "aliases": [
+    "Cambodian chess",
+    "Ouk",
+    "Ouk Chaktrang"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shatar",
+   "name": "Shatar",
+   "aliases": [
+    "Mongolian chess"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "courier_chess",
+   "name": "Courier chess",
+   "aliases": [
+    "Kurierspiel"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tamerlane_chess",
+   "name": "Tamerlane chess",
+   "aliases": [
+    "Timur's chess"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "capablanca_chess",
+   "name": "Capablanca chess",
+   "aliases": [
+    "Capablanca chess variant"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "grand_chess",
+   "name": "Grand chess",
+   "aliases": [
+    "Grand chess variant"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chess960",
+   "name": "Chess960",
+   "aliases": [
+    "Fischer Random Chess",
+    "Fischer Random",
+    "Freestyle chess"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bughouse_chess",
+   "name": "Bughouse chess",
+   "aliases": [
+    "Bughouse",
+    "Siamese chess"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "three_player_chess",
+   "name": "Three-player chess",
+   "aliases": [
+    "Three-handed chess",
+    "Chess for three"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "three_dimensional_chess",
+   "name": "Three-dimensional chess",
+   "aliases": [
+    "3D chess",
+    "Tri-Dimensional Chess",
+    "Star Trek chess"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hexagonal_chess",
+   "name": "Hexagonal chess",
+   "aliases": [
+    "Glinski's hexagonal chess"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "crazyhouse",
+   "name": "Crazyhouse",
+   "aliases": [
+    "Crazyhouse chess"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "atomic_chess",
+   "name": "Atomic chess",
+   "aliases": [
+    "Atomic chess variant"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "duck_chess",
+   "name": "Duck chess",
+   "aliases": [
+    "Duck chess variant"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "losing_chess",
+   "name": "Losing chess",
+   "aliases": [
+    "Antichess",
+    "Suicide chess",
+    "Giveaway chess"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chu_shogi",
+   "name": "Chu shogi",
+   "fam": 1
+  },
+  {
+   "id": "dai_shogi",
+   "name": "Dai shogi",
+   "fam": 1
+  },
+  {
+   "id": "tai_shogi",
+   "name": "Tai shogi",
+   "fam": 1
+  },
+  {
+   "id": "minishogi",
+   "name": "Minishogi",
+   "aliases": [
+    "5x5 shogi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kyoto_shogi",
+   "name": "Kyoto shogi",
+   "fam": 1
+  },
+  {
+   "id": "dobutsu_shogi",
+   "name": "Dōbutsu shōgi",
+   "aliases": [
+    "Let's Catch the Lion!"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hasami_shogi",
+   "name": "Hasami shogi",
+   "fam": 1
+  },
+  {
+   "id": "banqi",
+   "name": "Banqi",
+   "aliases": [
+    "Half chess",
+    "Dark chess",
+    "Blind chess"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "luzhanqi",
+   "name": "Luzhanqi",
+   "aliases": [
+    "Army chess",
+    "Land battle chess",
+    "Junqi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dou_shou_qi",
+   "name": "Dou Shou Qi",
+   "aliases": [
+    "Animal chess",
+    "Jungle chess",
+    "Children's chess"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "renju",
+   "name": "Renju",
+   "fam": 1
+  },
+  {
+   "id": "pente",
+   "name": "Pente",
+   "fam": 1
+  },
+  {
+   "id": "connect6",
+   "name": "Connect6",
+   "aliases": [
+    "Connect Six",
+    "Liuziqi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "havannah",
+   "name": "Havannah",
+   "fam": 1
+  },
+  {
+   "id": "twixt",
+   "name": "TwixT",
+   "fam": 1
+  },
+  {
+   "id": "game_of_the_amazons",
+   "name": "Game of the Amazons",
+   "aliases": [
+    "Amazons"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arimaa",
+   "name": "Arimaa",
+   "fam": 1
+  },
+  {
+   "id": "quarto",
+   "name": "Quarto",
+   "fam": 1
+  },
+  {
+   "id": "tak",
+   "name": "Tak",
+   "fam": 1
+  },
+  {
+   "id": "yinsh",
+   "name": "YINSH",
+   "fam": 1
+  },
+  {
+   "id": "gipf",
+   "name": "GIPF",
+   "fam": 1
+  },
+  {
+   "id": "dvonn",
+   "name": "DVONN",
+   "fam": 1
+  },
+  {
+   "id": "zertz",
+   "name": "ZÈRTZ",
+   "fam": 1
+  },
+  {
+   "id": "tzaar",
+   "name": "TZAAR",
+   "fam": 1
+  },
+  {
+   "id": "punct",
+   "name": "PÜNCT",
+   "fam": 1
+  },
+  {
+   "id": "lines_of_action",
+   "name": "Lines of Action",
+   "aliases": [
+    "LOA"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kamisado",
+   "name": "Kamisado",
+   "fam": 1
+  },
+  {
+   "id": "cathedral",
+   "name": "Cathedral",
+   "fam": 1
+  },
+  {
+   "id": "tsuro",
+   "name": "Tsuro",
+   "fam": 1
+  },
+  {
+   "id": "ingenious",
+   "name": "Ingenious",
+   "aliases": [
+    "Einfach Genial"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "patchwork",
+   "name": "Patchwork",
+   "fam": 1
+  },
+  {
+   "id": "alquerque",
+   "name": "Alquerque",
+   "aliases": [
+    "Qirkat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zamma",
+   "name": "Zamma",
+   "fam": 1
+  },
+  {
+   "id": "dameo",
+   "name": "Dameo",
+   "fam": 1
+  },
+  {
+   "id": "konane",
+   "name": "Konane",
+   "fam": 1
+  },
+  {
+   "id": "mu_torere",
+   "name": "Mū tōrere",
+   "fam": 1
+  },
+  {
+   "id": "yote",
+   "name": "Yoté",
+   "fam": 1
+  },
+  {
+   "id": "seega",
+   "name": "Seega",
+   "aliases": [
+    "Siga"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tablut",
+   "name": "Tablut",
+   "fam": 1
+  },
+  {
+   "id": "brandubh",
+   "name": "Brandubh",
+   "fam": 1
+  },
+  {
+   "id": "fidchell",
+   "name": "Fidchell",
+   "fam": 1
+  },
+  {
+   "id": "ludus_latrunculorum",
+   "name": "Ludus latrunculorum",
+   "aliases": [
+    "Latrunculi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ludus_duodecim_scriptorum",
+   "name": "Ludus duodecim scriptorum",
+   "aliases": [
+    "Duodecim scripta",
+    "Twelve lines game"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tabula",
+   "name": "Tabula",
+   "fam": 1
+  },
+  {
+   "id": "nard",
+   "name": "Nard",
+   "aliases": [
+    "Nardshir",
+    "Narde",
+    "Long nardy",
+    "Nardy"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "plakoto",
+   "name": "Plakoto",
+   "fam": 1
+  },
+  {
+   "id": "acey_deucey",
+   "name": "Acey-deucey",
+   "fam": 1
+  },
+  {
+   "id": "trictrac",
+   "name": "Trictrac",
+   "fam": 1
+  },
+  {
+   "id": "mehen",
+   "name": "Mehen",
+   "aliases": [
+    "Game of the snake"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hounds_and_jackals",
+   "name": "Hounds and jackals",
+   "aliases": [
+    "58 holes",
+    "Fifty-eight holes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "patolli",
+   "name": "Patolli",
+   "fam": 1
+  },
+  {
+   "id": "puluc",
+   "name": "Puluc",
+   "aliases": [
+    "Bul-pul"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bul",
+   "name": "Bul",
+   "fam": 1
+  },
+  {
+   "id": "liubo",
+   "name": "Liubo",
+   "aliases": [
+    "Liu po"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yut",
+   "name": "Yut",
+   "aliases": [
+    "Yunnori",
+    "Yutnori",
+    "Yoot"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sugoroku",
+   "name": "Sugoroku",
+   "aliases": [
+    "Ban-sugoroku"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pong_hau_ki",
+   "name": "Pong hau k'i",
+   "aliases": [
+    "Ou-moul-ko-no"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "madelinette",
+   "name": "Madelinette",
+   "fam": 1
+  },
+  {
+   "id": "three_mens_morris",
+   "name": "Three men's morris",
+   "fam": 1
+  },
+  {
+   "id": "six_mens_morris",
+   "name": "Six men's morris",
+   "fam": 1
+  },
+  {
+   "id": "twelve_mens_morris",
+   "name": "Twelve men's morris",
+   "aliases": [
+    "Morabaraba"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "achi",
+   "name": "Achi",
+   "fam": 1
+  },
+  {
+   "id": "surakarta",
+   "name": "Surakarta",
+   "fam": 1
+  },
+  {
+   "id": "mak_yek",
+   "name": "Mak-yek",
+   "fam": 1
+  },
+  {
+   "id": "ming_mang",
+   "name": "Ming Mang",
+   "aliases": [
+    "Mig mang"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tablan",
+   "name": "Tablan",
+   "fam": 1
+  },
+  {
+   "id": "dald_s",
+   "name": "Daldøs",
+   "aliases": [
+    "Daldos",
+    "Daldøsa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sahkku",
+   "name": "Sáhkku",
+   "fam": 1
+  },
+  {
+   "id": "peg_solitaire",
+   "name": "Peg solitaire",
+   "aliases": [
+    "Solo noble",
+    "Hi-Q",
+    "Brainvita",
+    "English peg solitaire"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "crokinole",
+   "name": "Crokinole",
+   "fam": 1
+  },
+  {
+   "id": "international_draughts",
+   "name": "International draughts",
+   "aliases": [
+    "Polish draughts",
+    "10x10 draughts",
+    "Dammen"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "russian_draughts",
+   "name": "Russian draughts",
+   "aliases": [
+    "Shashki"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "turkish_draughts",
+   "name": "Turkish draughts",
+   "fam": 1
+  },
+  {
+   "id": "brazilian_draughts",
+   "name": "Brazilian draughts",
+   "aliases": [
+    "Damas brasileiras"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "italian_draughts",
+   "name": "Italian draughts",
+   "aliases": [
+    "Dama italiana"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "frisian_draughts",
+   "name": "Frisian draughts",
+   "aliases": [
+    "Fryske Dammen"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "canadian_checkers",
+   "name": "Canadian checkers",
+   "aliases": [
+    "Canadian draughts"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pool_checkers",
+   "name": "Pool checkers",
+   "aliases": [
+    "Spanish pool checkers"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "masterpiece",
+   "name": "Masterpiece",
+   "fam": 1
+  },
+  {
+   "id": "careers",
+   "name": "Careers",
+   "fam": 1
+  },
+  {
+   "id": "acquire",
+   "name": "Acquire",
+   "fam": 1
+  },
+  {
+   "id": "hotels",
+   "name": "Hotels",
+   "aliases": [
+    "Hotel board game"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dream_phone",
+   "name": "Dream Phone",
+   "fam": 1
+  },
+  {
+   "id": "fireball_island",
+   "name": "Fireball Island",
+   "fam": 1
+  },
+  {
+   "id": "ghost_castle",
+   "name": "Ghost Castle",
+   "fam": 1
+  },
+  {
+   "id": "dont_wake_daddy",
+   "name": "Don't Wake Daddy",
+   "fam": 1
+  },
+  {
+   "id": "malefiz",
+   "name": "Malefiz",
+   "aliases": [
+    "Barricade"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fang_den_hut",
+   "name": "Fang den Hut",
+   "aliases": [
+    "Catch the Hat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "labyrinth",
+   "name": "Labyrinth",
+   "aliases": [
+    "Das verrückte Labyrinth",
+    "The aMAZEing Labyrinth",
+    "Amazing Labyrinth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "heimlich_co",
+   "name": "Heimlich & Co.",
+   "aliases": [
+    "Top Secret Spies",
+    "Heimlich and Co"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hare_and_tortoise",
+   "name": "Hare and Tortoise",
+   "aliases": [
+    "Hase und Igel"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sagaland",
+   "name": "Sagaland",
+   "fam": 1
+  },
+  {
+   "id": "cartagena",
+   "name": "Cartagena",
+   "fam": 1
+  },
+  {
+   "id": "totopoly",
+   "name": "Totopoly",
+   "fam": 1
+  },
+  {
+   "id": "escape_from_colditz",
+   "name": "Escape from Colditz",
+   "aliases": [
+    "Colditz board game"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kensington",
+   "name": "Kensington",
+   "fam": 1
+  },
+  {
+   "id": "formula_d",
+   "name": "Formula D",
+   "aliases": [
+    "Formule Dé"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "articulate",
+   "name": "Articulate!",
+   "fam": 1
+  },
+  {
+   "id": "the_logo_board_game",
+   "name": "The Logo Board Game",
+   "aliases": [
+    "Logo board game"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "scene_it",
+   "name": "Scene It?",
+   "fam": 1
+  },
+  {
+   "id": "monopoly_city",
+   "name": "Monopoly City",
+   "fam": 1
+  },
+  {
+   "id": "bermuda_triangle",
+   "name": "Bermuda Triangle",
+   "fam": 1
+  },
+  {
+   "id": "snails_pace_race",
+   "name": "Snail's Pace Race",
+   "fam": 1
+  },
+  {
+   "id": "sequence",
+   "name": "Sequence",
+   "fam": 2
+  },
+  {
+   "id": "twilight_struggle",
+   "name": "Twilight Struggle",
+   "fam": 1
+  },
+  {
+   "id": "brass_birmingham",
+   "name": "Brass: Birmingham",
+   "fam": 1
+  },
+  {
+   "id": "brass_lancashire",
+   "name": "Brass: Lancashire",
+   "aliases": [
+    "Brass"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "terra_mystica",
+   "name": "Terra Mystica",
+   "fam": 1
+  },
+  {
+   "id": "gaia_project",
+   "name": "Gaia Project",
+   "fam": 1
+  },
+  {
+   "id": "through_the_ages",
+   "name": "Through the Ages",
+   "aliases": [
+    "Through the Ages: A New Story of Civilization"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "great_western_trail",
+   "name": "Great Western Trail",
+   "aliases": [
+    "GWT"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "concordia",
+   "name": "Concordia",
+   "fam": 1
+  },
+  {
+   "id": "le_havre",
+   "name": "Le Havre",
+   "fam": 1
+  },
+  {
+   "id": "orleans",
+   "name": "Orléans",
+   "fam": 1
+  },
+  {
+   "id": "five_tribes",
+   "name": "Five Tribes",
+   "fam": 1
+  },
+  {
+   "id": "lords_of_waterdeep",
+   "name": "Lords of Waterdeep",
+   "fam": 1
+  },
+  {
+   "id": "stone_age",
+   "name": "Stone Age",
+   "fam": 1
+  },
+  {
+   "id": "tzolkin",
+   "name": "Tzolk'in",
+   "aliases": [
+    "Tzolk'in: The Mayan Calendar"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "trajan",
+   "name": "Trajan",
+   "fam": 1
+  },
+  {
+   "id": "the_castles_of_burgundy",
+   "name": "The Castles of Burgundy",
+   "aliases": [
+    "Castles of Burgundy"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "caylus",
+   "name": "Caylus",
+   "fam": 1
+  },
+  {
+   "id": "el_grande",
+   "name": "El Grande",
+   "fam": 1
+  },
+  {
+   "id": "tigris_and_euphrates",
+   "name": "Tigris and Euphrates",
+   "aliases": [
+    "Tigris & Euphrates",
+    "Euphrat & Tigris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tikal",
+   "name": "Tikal",
+   "fam": 1
+  },
+  {
+   "id": "torres",
+   "name": "Torres",
+   "fam": 1
+  },
+  {
+   "id": "samurai",
+   "name": "Samurai",
+   "fam": 1
+  },
+  {
+   "id": "ra",
+   "name": "Ra",
+   "fam": 1
+  },
+  {
+   "id": "through_the_desert",
+   "name": "Through the Desert",
+   "aliases": [
+    "Durch die Wüste"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "thurn_and_taxis",
+   "name": "Thurn and Taxis",
+   "aliases": [
+    "Thurn und Taxis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mexica",
+   "name": "Mexica",
+   "fam": 1
+  },
+  {
+   "id": "spirit_island",
+   "name": "Spirit Island",
+   "fam": 1
+  },
+  {
+   "id": "mage_knight",
+   "name": "Mage Knight",
+   "fam": 1
+  },
+  {
+   "id": "frosthaven",
+   "name": "Frosthaven",
+   "fam": 1
+  },
+  {
+   "id": "gloomhaven_jaws_of_the_lion",
+   "name": "Gloomhaven: Jaws of the Lion",
+   "aliases": [
+    "Jaws of the Lion"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "viticulture",
+   "name": "Viticulture",
+   "fam": 1
+  },
+  {
+   "id": "ark_nova",
+   "name": "Ark Nova",
+   "fam": 1
+  },
+  {
+   "id": "dune",
+   "name": "Dune",
+   "fam": 1
+  },
+  {
+   "id": "dune_imperium",
+   "name": "Dune: Imperium",
+   "fam": 1
+  },
+  {
+   "id": "forbidden_desert",
+   "name": "Forbidden Desert",
+   "fam": 1
+  },
+  {
+   "id": "flash_point_fire_rescue",
+   "name": "Flash Point: Fire Rescue",
+   "aliases": [
+    "Flash Point"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dead_of_winter",
+   "name": "Dead of Winter",
+   "fam": 1
+  },
+  {
+   "id": "mysterium",
+   "name": "Mysterium",
+   "fam": 1
+  },
+  {
+   "id": "cosmic_encounter",
+   "name": "Cosmic Encounter",
+   "fam": 1
+  },
+  {
+   "id": "eclipse",
+   "name": "Eclipse",
+   "fam": 1
+  },
+  {
+   "id": "star_wars_rebellion",
+   "name": "Star Wars: Rebellion",
+   "fam": 1
+  },
+  {
+   "id": "war_of_the_ring",
+   "name": "War of the Ring",
+   "fam": 1
+  },
+  {
+   "id": "blood_rage",
+   "name": "Blood Rage",
+   "fam": 1
+  },
+  {
+   "id": "rising_sun",
+   "name": "Rising Sun",
+   "fam": 1
+  },
+  {
+   "id": "kemet",
+   "name": "Kemet",
+   "fam": 1
+  },
+  {
+   "id": "cyclades",
+   "name": "Cyclades",
+   "fam": 1
+  },
+  {
+   "id": "inis",
+   "name": "Inis",
+   "fam": 1
+  },
+  {
+   "id": "chaos_in_the_old_world",
+   "name": "Chaos in the Old World",
+   "fam": 1
+  },
+  {
+   "id": "eldritch_horror",
+   "name": "Eldritch Horror",
+   "fam": 1
+  },
+  {
+   "id": "mansions_of_madness",
+   "name": "Mansions of Madness",
+   "fam": 1
+  },
+  {
+   "id": "zombicide",
+   "name": "Zombicide",
+   "fam": 1
+  },
+  {
+   "id": "descent_journeys_in_the_dark",
+   "name": "Descent: Journeys in the Dark",
+   "aliases": [
+    "Descent"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "star_wars_imperial_assault",
+   "name": "Star Wars: Imperial Assault",
+   "aliases": [
+    "Imperial Assault"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "talisman",
+   "name": "Talisman",
+   "fam": 1
+  },
+  {
+   "id": "dungeon",
+   "name": "Dungeon!",
+   "aliases": [
+    "Dungeon board game"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "space_hulk",
+   "name": "Space Hulk",
+   "fam": 1
+  },
+  {
+   "id": "blood_bowl",
+   "name": "Blood Bowl",
+   "fam": 1
+  },
+  {
+   "id": "space_crusade",
+   "name": "Space Crusade",
+   "fam": 1
+  },
+  {
+   "id": "warhammer_quest",
+   "name": "Warhammer Quest",
+   "fam": 1
+  },
+  {
+   "id": "battle_masters",
+   "name": "Battle Masters",
+   "fam": 1
+  },
+  {
+   "id": "fortress_america",
+   "name": "Fortress America",
+   "fam": 1
+  },
+  {
+   "id": "shogun",
+   "name": "Shogun",
+   "aliases": [
+    "Samurai Swords",
+    "Ikusa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "conquest_of_the_empire",
+   "name": "Conquest of the Empire",
+   "fam": 1
+  },
+  {
+   "id": "memoir_44",
+   "name": "Memoir '44",
+   "fam": 1
+  },
+  {
+   "id": "battle_cry",
+   "name": "Battle Cry",
+   "fam": 1
+  },
+  {
+   "id": "risk_legacy",
+   "name": "Risk Legacy",
+   "fam": 1
+  },
+  {
+   "id": "risk_2210_a_d",
+   "name": "Risk 2210 A.D.",
+   "aliases": [
+    "Risk 2210"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tobago",
+   "name": "Tobago",
+   "fam": 1
+  },
+  {
+   "id": "robo_rally",
+   "name": "Robo Rally",
+   "fam": 1
+  },
+  {
+   "id": "ricochet_robots",
+   "name": "Ricochet Robots",
+   "aliases": [
+    "Rasende Roboter"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "survive_escape_from_atlantis",
+   "name": "Survive: Escape from Atlantis!",
+   "aliases": [
+    "Survive!",
+    "Escape from Atlantis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fury_of_dracula",
+   "name": "Fury of Dracula",
+   "fam": 1
+  },
+  {
+   "id": "letters_from_whitechapel",
+   "name": "Letters from Whitechapel",
+   "fam": 1
+  },
+  {
+   "id": "mr_jack",
+   "name": "Mr. Jack",
+   "fam": 1
+  },
+  {
+   "id": "clank",
+   "name": "Clank!",
+   "fam": 1
+  },
+  {
+   "id": "lost_ruins_of_arnak",
+   "name": "Lost Ruins of Arnak",
+   "aliases": [
+    "Arnak"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cascadia",
+   "name": "Cascadia",
+   "fam": 1
+  },
+  {
+   "id": "parks",
+   "name": "Parks",
+   "fam": 1
+  },
+  {
+   "id": "calico",
+   "name": "Calico",
+   "fam": 1
+  },
+  {
+   "id": "sagrada",
+   "name": "Sagrada",
+   "fam": 1
+  },
+  {
+   "id": "istanbul",
+   "name": "Istanbul",
+   "fam": 1
+  },
+  {
+   "id": "takenoko",
+   "name": "Takenoko",
+   "fam": 1
+  },
+  {
+   "id": "tokaido",
+   "name": "Tokaido",
+   "fam": 1
+  },
+  {
+   "id": "photosynthesis",
+   "name": "Photosynthesis",
+   "fam": 1
+  },
+  {
+   "id": "galaxy_trucker",
+   "name": "Galaxy Trucker",
+   "fam": 1
+  },
+  {
+   "id": "camel_up",
+   "name": "Camel Up",
+   "aliases": [
+    "Camel Cup"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ticket_to_ride_europe",
+   "name": "Ticket to Ride: Europe",
+   "aliases": [
+    "TTR Europe"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "catan_junior",
+   "name": "Catan Junior",
+   "aliases": [
+    "Catan Jr"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "isle_of_skye",
+   "name": "Isle of Skye",
+   "fam": 1
+  },
+  {
+   "id": "alhambra",
+   "name": "Alhambra",
+   "fam": 1
+  },
+  {
+   "id": "hansa_teutonica",
+   "name": "Hansa Teutonica",
+   "fam": 1
+  },
+  {
+   "id": "age_of_steam",
+   "name": "Age of Steam",
+   "fam": 1
+  },
+  {
+   "id": "steam",
+   "name": "Steam",
+   "fam": 1
+  },
+  {
+   "id": "18xx",
+   "name": "18xx",
+   "fam": 1
+  },
+  {
+   "id": "civilization",
+   "name": "Civilization",
+   "aliases": [
+    "Advanced Civilization"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sid_meiers_civilization_the_board_game",
+   "name": "Sid Meier's Civilization: The Board Game",
+   "aliases": [
+    "Civilization: The Board Game"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "taj_mahal",
+   "name": "Taj Mahal",
+   "fam": 1
+  },
+  {
+   "id": "lost_cities_the_board_game",
+   "name": "Lost Cities: The Board Game",
+   "aliases": [
+    "Lost Cities board game"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "heroscape",
+   "name": "Heroscape",
+   "fam": 1
+  },
+  {
+   "id": "kingdom_builder",
+   "name": "Kingdom Builder",
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Uno",
+   "note": "a card game"
+  },
+  {
+   "name": "Poker",
+   "note": "a card game"
+  },
+  {
+   "name": "Bridge",
+   "note": "a card game"
+  },
+  {
+   "name": "Blackjack",
+   "note": "a card game"
+  },
+  {
+   "name": "Rummy",
+   "note": "a card game"
+  },
+  {
+   "name": "Gin rummy",
+   "note": "a card game"
+  },
+  {
+   "name": "Canasta",
+   "note": "a card game"
+  },
+  {
+   "name": "Go Fish",
+   "note": "a card game"
+  },
+  {
+   "name": "Crazy Eights",
+   "note": "a card game"
+  },
+  {
+   "name": "Old Maid",
+   "note": "a card game"
+  },
+  {
+   "name": "War",
+   "note": "a card game"
+  },
+  {
+   "name": "Solitaire",
+   "note": "a card game (peg solitaire is a board game)"
+  },
+  {
+   "name": "Hearts",
+   "note": "a card game"
+  },
+  {
+   "name": "Spades",
+   "note": "a card game"
+  },
+  {
+   "name": "Euchre",
+   "note": "a card game"
+  },
+  {
+   "name": "Phase 10",
+   "note": "a card game"
+  },
+  {
+   "name": "Skip-Bo",
+   "note": "a card game"
+  },
+  {
+   "name": "Rack-O",
+   "note": "a card game"
+  },
+  {
+   "name": "Exploding Kittens",
+   "note": "a card game"
+  },
+  {
+   "name": "Cards Against Humanity",
+   "note": "a card game"
+  },
+  {
+   "name": "Apples to Apples",
+   "note": "a card game"
+  },
+  {
+   "name": "Magic: The Gathering",
+   "note": "a card game"
+  },
+  {
+   "name": "Pokémon Trading Card Game",
+   "note": "a card game"
+  },
+  {
+   "name": "Yu-Gi-Oh!",
+   "note": "a card game"
+  },
+  {
+   "name": "Dominion",
+   "note": "a card-only deck-building game"
+  },
+  {
+   "name": "Star Realms",
+   "note": "a card game"
+  },
+  {
+   "name": "Love Letter",
+   "note": "a card game"
+  },
+  {
+   "name": "Sushi Go!",
+   "note": "a card game"
+  },
+  {
+   "name": "Coup",
+   "note": "a card game"
+  },
+  {
+   "name": "The Resistance",
+   "note": "a card game"
+  },
+  {
+   "name": "Bang!",
+   "note": "a card game"
+  },
+  {
+   "name": "Citadels",
+   "note": "a card game"
+  },
+  {
+   "name": "Saboteur",
+   "note": "a card game"
+  },
+  {
+   "name": "Munchkin",
+   "note": "a card game"
+  },
+  {
+   "name": "Fluxx",
+   "note": "a card game"
+  },
+  {
+   "name": "Hanabi",
+   "note": "a card game"
+  },
+  {
+   "name": "The Mind",
+   "note": "a card game"
+  },
+  {
+   "name": "The Crew",
+   "note": "a card game"
+  },
+  {
+   "name": "Bohnanza",
+   "note": "a card game"
+  },
+  {
+   "name": "6 nimmt!",
+   "note": "a card game"
+  },
+  {
+   "name": "Lost Cities",
+   "note": "a two-player card game"
+  },
+  {
+   "name": "Jaipur",
+   "note": "a card game"
+  },
+  {
+   "name": "Century: Spice Road",
+   "note": "a card game with no board"
+  },
+  {
+   "name": "Shut the Box",
+   "note": "a dice game"
+  },
+  {
+   "name": "Boggle",
+   "note": "a letter-dice word game played in a tray, not on a board"
+  },
+  {
+   "name": "Codenames",
+   "note": "a word-card game with no board"
+  },
+  {
+   "name": "Monopoly Deal",
+   "note": "the card-game version of Monopoly"
+  },
+  {
+   "name": "Taboo",
+   "note": "a card game"
+  },
+  {
+   "name": "Scattergories",
+   "note": "a list game with no board"
+  },
+  {
+   "name": "Yahtzee",
+   "note": "a dice game"
+  },
+  {
+   "name": "Farkle",
+   "note": "a dice game"
+  },
+  {
+   "name": "Liar's Dice",
+   "note": "a dice game"
+  },
+  {
+   "name": "Pass the Pigs",
+   "note": "a dice game"
+  },
+  {
+   "name": "Bunco",
+   "note": "a dice game"
+  },
+  {
+   "name": "Craps",
+   "note": "a dice game"
+  },
+  {
+   "name": "Dominoes",
+   "note": "a tile game, not a board game"
+  },
+  {
+   "name": "Domino",
+   "note": "a tile game, not a board game"
+  },
+  {
+   "name": "Jenga",
+   "note": "a block-stacking game"
+  },
+  {
+   "name": "Twister",
+   "note": "a physical game played on a mat"
+  },
+  {
+   "name": "Kerplunk",
+   "note": "a dexterity toy game"
+  },
+  {
+   "name": "Bananagrams",
+   "note": "a tile word game with no board"
+  },
+  {
+   "name": "Charades",
+   "note": "a party game"
+  },
+  {
+   "name": "Mafia",
+   "note": "a party game"
+  },
+  {
+   "name": "Werewolf",
+   "note": "a party game"
+  },
+  {
+   "name": "Dungeons & Dragons",
+   "note": "a role-playing game"
+  },
+  {
+   "name": "Warhammer 40,000",
+   "note": "a miniature wargame without a board"
+  },
+  {
+   "name": "Mario Party",
+   "note": "a video game"
+  },
+  {
+   "name": "Monopoly Go",
+   "note": "a mobile video game"
+  },
+  {
+   "name": "Tetris",
+   "note": "a video game"
+  },
+  {
+   "name": "Minecraft",
+   "note": "a video game"
+  },
+  {
+   "name": "Fortnite",
+   "note": "a video game"
+  },
+  {
+   "name": "Pac-Man",
+   "note": "a video game"
+  },
+  {
+   "name": "Pong",
+   "note": "a video game"
+  },
+  {
+   "name": "Wordle",
+   "note": "an online word game"
+  },
+  {
+   "name": "Words with Friends",
+   "note": "a video game"
+  },
+  {
+   "name": "Sudoku",
+   "note": "a puzzle"
+  },
+  {
+   "name": "Crossword",
+   "note": "a puzzle"
+  },
+  {
+   "name": "Rubik's Cube",
+   "note": "a puzzle"
+  },
+  {
+   "name": "Jigsaw puzzle",
+   "note": "a puzzle"
+  },
+  {
+   "name": "Hangman",
+   "note": "a pencil-and-paper game"
+  },
+  {
+   "name": "Dots and Boxes",
+   "note": "a pencil-and-paper game"
+  },
+  {
+   "name": "Billiards",
+   "note": "a cue sport"
+  },
+  {
+   "name": "Pool",
+   "note": "a cue sport"
+  },
+  {
+   "name": "Snooker",
+   "note": "a cue sport"
+  },
+  {
+   "name": "Foosball",
+   "note": "a table game"
+  },
+  {
+   "name": "Table football",
+   "note": "a table game"
+  },
+  {
+   "name": "Air hockey",
+   "note": "a table game"
+  },
+  {
+   "name": "Table tennis",
+   "note": "a sport"
+  },
+  {
+   "name": "Ping pong",
+   "note": "a sport"
+  },
+  {
+   "name": "Shuffleboard",
+   "note": "a table or deck game"
+  },
+  {
+   "name": "Darts",
+   "note": "the dartboard is a target, not a game board"
+  },
+  {
+   "name": "Cornhole",
+   "note": "a lawn game"
+  },
+  {
+   "name": "Pinball",
+   "note": "an arcade machine"
+  },
+  {
+   "name": "Pachinko",
+   "note": "an arcade machine"
+  },
+  {
+   "name": "Marbles",
+   "note": "not a board game"
+  },
+  {
+   "name": "Jacks",
+   "note": "not a board game"
+  },
+  {
+   "name": "Tiddlywinks",
+   "note": "not a board game"
+  },
+  {
+   "name": "Pick-up sticks",
+   "note": "not a board game"
+  },
+  {
+   "name": "Bingo",
+   "note": "not a board game"
+  },
+  {
+   "name": "Lottery",
+   "note": "not a game board"
+  },
+  {
+   "name": "Roulette",
+   "note": "a casino game"
+  },
+  {
+   "name": "Baccarat",
+   "note": "a card game"
+  },
+  {
+   "name": "Simon",
+   "note": "an electronic memory game"
+  },
+  {
+   "name": "Bop It",
+   "note": "an electronic toy"
+  },
+  {
+   "name": "Rubik's Race",
+   "note": "a puzzle"
+  },
+  {
+   "name": "Chessboxing",
+   "note": "a hybrid sport"
+  },
+  {
+   "name": "Checkmate",
+   "note": "a chess term, not a game"
+  },
+  {
+   "name": "Chessboard",
+   "note": "the board, not a game"
+  },
+  {
+   "name": "Dice",
+   "note": "game equipment"
+  },
+  {
+   "name": "Cards",
+   "note": "game equipment"
+  },
+  {
+   "name": "Board",
+   "note": "not a game"
+  },
+  {
+   "name": "Puzzle",
+   "note": "not a board game"
+  },
+  {
+   "name": "Lego",
+   "note": "a toy"
+  },
+  {
+   "name": "Barbie",
+   "note": "a toy"
+  },
+  {
+   "name": "Hot Wheels",
+   "note": "a toy"
+  }
+ ],
+ "unsure": [
+  "Splendor",
+  "Mahjong",
+  "Rummikub",
+  "Cribbage",
+  "Tic-tac-toe",
+  "Ouija",
+  "Qwirkle"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_board_games",
+  "https://en.wikipedia.org/wiki/List_of_abstract_strategy_games",
+  "https://en.wikipedia.org/wiki/List_of_mancala_games",
+  "https://en.wikipedia.org/wiki/List_of_chess_variants",
+  "https://boardgamegeek.com/browse/boardgame"
+ ]
+}

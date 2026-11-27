@@ -1,0 +1,2834 @@
+{
+ "promptId": "tea",
+ "entries": [
+  {
+   "id": "green_tea",
+   "name": "Green tea",
+   "aliases": [
+    "green",
+    "lüchá",
+    "lvcha",
+    "ryokucha",
+    "nokcha",
+    "té verde",
+    "thé vert",
+    "grüner Tee",
+    "gruener Tee",
+    "chá verde",
+    "hari chai"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "black_tea",
+   "name": "Black tea",
+   "aliases": [
+    "black",
+    "hongcha",
+    "kōcha",
+    "koucha",
+    "té negro",
+    "thé noir",
+    "schwarzer Tee",
+    "chá preto",
+    "tè nero",
+    "kali chai"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "earl_grey",
+   "name": "Earl Grey",
+   "aliases": [
+    "Earl Gray",
+    "Earl Grey tea",
+    "Early Grey"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "chamomile",
+   "name": "Chamomile",
+   "aliases": [
+    "chamomile tea",
+    "camomile",
+    "camomile tea",
+    "chamomille",
+    "chammomile",
+    "manzanilla",
+    "camomilla",
+    "camomille",
+    "Kamille",
+    "Kamillentee",
+    "camomila",
+    "babunah"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "masala_chai",
+   "name": "Masala chai",
+   "aliases": [
+    "chai",
+    "chai tea",
+    "masala tea",
+    "spiced chai",
+    "masala chaa",
+    "masala chay"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "white_tea",
+   "name": "White tea",
+   "aliases": [
+    "white",
+    "bai cha",
+    "té blanco",
+    "thé blanc",
+    "weißer Tee"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "oolong",
+   "name": "Oolong",
+   "aliases": [
+    "oolong tea",
+    "wulong",
+    "ulong",
+    "oolang",
+    "olong",
+    "wūlóng chá"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "matcha",
+   "name": "Matcha",
+   "aliases": [
+    "macha",
+    "maccha",
+    "matcha tea",
+    "matcha green tea",
+    "mattcha"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "peppermint_tea",
+   "name": "Peppermint tea",
+   "aliases": [
+    "peppermint",
+    "peppermint infusion",
+    "Pfefferminztee",
+    "Pfefferminze"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "mint_tea",
+   "name": "Mint tea",
+   "aliases": [
+    "mint",
+    "té de menta",
+    "thé à la menthe",
+    "menthe",
+    "Minztee",
+    "tè alla menta",
+    "chá de hortelã",
+    "pudina chai"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "english_breakfast",
+   "name": "English Breakfast",
+   "aliases": [
+    "English Breakfast tea",
+    "breakfast tea"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "jasmine_tea",
+   "name": "Jasmine tea",
+   "aliases": [
+    "jasmine",
+    "jasmine green tea",
+    "mo li hua cha",
+    "jasmin tea",
+    "jasmin",
+    "Jasmintee",
+    "té de jazmín"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "iced_tea",
+   "name": "Iced tea",
+   "aliases": [
+    "ice tea",
+    "té helado",
+    "thé glacé",
+    "Eistee",
+    "tè freddo",
+    "chá gelado"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "ginger_tea",
+   "name": "Ginger tea",
+   "aliases": [
+    "ginger",
+    "ginger infusion",
+    "saenggang-cha",
+    "té de jengibre",
+    "Ingwertee"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "bubble_tea",
+   "name": "Bubble tea",
+   "aliases": [
+    "boba",
+    "boba tea",
+    "boba milk tea",
+    "pearl milk tea",
+    "tapioca tea",
+    "zhenzhu naicha"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "rooibos",
+   "name": "Rooibos",
+   "aliases": [
+    "rooibos tea",
+    "red bush tea",
+    "redbush",
+    "rooibus",
+    "roibos",
+    "rooiboos",
+    "rooibosch"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "hibiscus_tea",
+   "name": "Hibiscus tea",
+   "aliases": [
+    "hibiscus",
+    "karkade",
+    "bissap",
+    "agua de jamaica",
+    "flor de jamaica",
+    "roselle tea",
+    "sorrel tea",
+    "té de jamaica"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lemon_tea",
+   "name": "Lemon tea",
+   "aliases": [
+    "tea with lemon",
+    "lemon black tea",
+    "té de limón",
+    "thé au citron"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lemon_and_ginger",
+   "name": "Lemon and ginger",
+   "aliases": [
+    "lemon ginger tea",
+    "ginger and lemon",
+    "lemon & ginger"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sweet_tea",
+   "name": "Sweet tea",
+   "aliases": [
+    "southern sweet tea",
+    "sweetened iced tea"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "milk_tea",
+   "name": "Milk tea",
+   "aliases": [
+    "tea with milk",
+    "naicha",
+    "té con leche"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "thai_tea",
+   "name": "Thai tea",
+   "aliases": [
+    "cha yen",
+    "Thai iced tea",
+    "cha nom yen",
+    "Thai milk tea"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "darjeeling",
+   "name": "Darjeeling",
+   "aliases": [
+    "Darjeeling tea",
+    "champagne of teas",
+    "Darjiling"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "assam",
+   "name": "Assam",
+   "aliases": [
+    "Assam tea",
+    "Assam black tea"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ceylon_tea",
+   "name": "Ceylon tea",
+   "aliases": [
+    "Ceylon",
+    "Ceylon black tea",
+    "Sri Lankan tea"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pu_erh",
+   "name": "Pu-erh",
+   "aliases": [
+    "pu'er",
+    "bo lei",
+    "po lei",
+    "pu'er cha"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "yerba_mate",
+   "name": "Yerba mate",
+   "aliases": [
+    "mate",
+    "chimarrão",
+    "cimarrón",
+    "erva-mate"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "chai_latte",
+   "name": "Chai latte",
+   "aliases": [
+    "chai tea latte",
+    "spiced chai latte"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "herbal_tea",
+   "name": "Herbal tea",
+   "aliases": [
+    "tisane",
+    "herbal infusion",
+    "tisana",
+    "Kräutertee",
+    "infusión"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "fruit_tea",
+   "name": "Fruit tea",
+   "aliases": [
+    "fruit infusion",
+    "Früchtetee",
+    "fruit tisane"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lavender_tea",
+   "name": "Lavender tea",
+   "aliases": [
+    "lavender",
+    "lavender infusion",
+    "té de lavanda"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "spearmint_tea",
+   "name": "Spearmint tea",
+   "aliases": [
+    "spearmint",
+    "hierbabuena",
+    "yerba buena",
+    "té de hierbabuena",
+    "garden mint tea"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lemongrass_tea",
+   "name": "Lemongrass tea",
+   "aliases": [
+    "lemongrass",
+    "fever grass tea",
+    "fevergrass",
+    "té de limoncillo",
+    "capim-santo",
+    "capim-limão"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "irish_breakfast",
+   "name": "Irish Breakfast",
+   "aliases": [
+    "Irish Breakfast tea"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "green_tea_latte",
+   "name": "Green tea latte",
+   "aliases": [
+    "matcha latte",
+    "matcha milk tea"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "london_fog",
+   "name": "London Fog",
+   "aliases": [
+    "Earl Grey latte",
+    "Earl Grey tea latte",
+    "Vanilla Earl Grey latte"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lady_grey",
+   "name": "Lady Grey",
+   "aliases": [
+    "Lady Grey tea"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "russian_caravan",
+   "name": "Russian Caravan",
+   "aliases": [
+    "Russian Caravan tea",
+    "caravan tea"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "scottish_breakfast",
+   "name": "Scottish Breakfast",
+   "aliases": [
+    "Scottish Breakfast tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "prince_of_wales",
+   "name": "Prince of Wales",
+   "aliases": [
+    "Prince of Wales tea",
+    "Prince of Wales blend"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "afternoon_blend",
+   "name": "Afternoon blend",
+   "aliases": [
+    "Afternoon tea blend"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "builder_s_tea",
+   "name": "Builder's tea",
+   "aliases": [
+    "builder's brew"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cream_earl_grey",
+   "name": "Cream Earl Grey",
+   "aliases": [
+    "Earl Grey Cream",
+    "Earl Grey crème"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "earl_grey_green",
+   "name": "Earl Grey green",
+   "aliases": [
+    "green Earl Grey"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yellow_tea",
+   "name": "Yellow tea",
+   "aliases": [
+    "huangcha",
+    "té amarillo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dark_tea",
+   "name": "Dark tea",
+   "aliases": [
+    "heicha",
+    "post-fermented tea",
+    "té oscuro"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sencha",
+   "name": "Sencha",
+   "aliases": [
+    "sencha green tea"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gyokuro",
+   "name": "Gyokuro",
+   "aliases": [
+    "jade dew",
+    "gyokuro green tea"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hojicha",
+   "name": "Hojicha",
+   "aliases": [
+    "houjicha",
+    "roasted green tea"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "genmaicha",
+   "name": "Genmaicha",
+   "aliases": [
+    "genmai",
+    "popcorn tea"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bancha",
+   "name": "Bancha",
+   "fam": 2
+  },
+  {
+   "id": "kukicha",
+   "name": "Kukicha",
+   "aliases": [
+    "twig tea",
+    "stem tea",
+    "bocha"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lapsang_souchong",
+   "name": "Lapsang souchong",
+   "aliases": [
+    "lapsang",
+    "lapsang suchong",
+    "smoked tea",
+    "zhengshan xiaozhong",
+    "tarry lapsang"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "keemun",
+   "name": "Keemun",
+   "aliases": [
+    "qimen",
+    "qimen hongcha",
+    "Keemun black tea",
+    "Qihong"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "longjing",
+   "name": "Longjing",
+   "aliases": [
+    "Dragon Well",
+    "Lung Ching",
+    "Xihu Longjing",
+    "West Lake Dragon Well"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tieguanyin",
+   "name": "Tieguanyin",
+   "aliases": [
+    "Ti Kuan Yin",
+    "Iron Goddess",
+    "Iron Goddess of Mercy",
+    "Iron Buddha"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "da_hong_pao",
+   "name": "Da Hong Pao",
+   "aliases": [
+    "Big Red Robe",
+    "Ta Hung Pao",
+    "Da Hong Bao"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gunpowder_tea",
+   "name": "Gunpowder tea",
+   "aliases": [
+    "gunpowder",
+    "gunpowder green tea",
+    "zhu cha",
+    "pinhead gunpowder"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "moroccan_mint_tea",
+   "name": "Moroccan mint tea",
+   "aliases": [
+    "Maghrebi mint tea",
+    "atay",
+    "Touareg tea",
+    "Moroccan tea",
+    "Tuareg tea",
+    "whisky berbère",
+    "Berber whiskey"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "turkish_tea",
+   "name": "Turkish tea",
+   "aliases": [
+    "çay",
+    "Turkish çay",
+    "Rize tea",
+    "Türk çayı"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "butter_tea",
+   "name": "Butter tea",
+   "aliases": [
+    "po cha",
+    "Tibetan butter tea",
+    "gur gur",
+    "gur-gur cha",
+    "suyou cha"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hong_kong_milk_tea",
+   "name": "Hong Kong milk tea",
+   "aliases": [
+    "HK milk tea",
+    "pantyhose tea",
+    "silk stocking tea",
+    "si mat nai cha"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "teh_tarik",
+   "name": "Teh tarik",
+   "aliases": [
+    "pulled tea",
+    "teh tarek"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nettle_tea",
+   "name": "Nettle tea",
+   "aliases": [
+    "nettle",
+    "stinging nettle tea",
+    "Brennnesseltee"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dandelion_tea",
+   "name": "Dandelion tea",
+   "aliases": [
+    "dandelion",
+    "dandelion root tea",
+    "Löwenzahntee"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "echinacea_tea",
+   "name": "Echinacea tea",
+   "aliases": [
+    "echinacea",
+    "coneflower tea"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fennel_tea",
+   "name": "Fennel tea",
+   "aliases": [
+    "fennel",
+    "fennel seed tea",
+    "saunf chai",
+    "Fencheltee",
+    "té de hinojo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "licorice_tea",
+   "name": "Licorice tea",
+   "aliases": [
+    "liquorice tea",
+    "licorice root tea",
+    "liquorice root",
+    "mulethi tea"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ginseng_tea",
+   "name": "Ginseng tea",
+   "aliases": [
+    "ginseng",
+    "insam-cha",
+    "renshen cha"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chrysanthemum_tea",
+   "name": "Chrysanthemum tea",
+   "aliases": [
+    "chrysanthemum",
+    "ju hua cha",
+    "gukhwa-cha",
+    "kikuka-cha"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "barley_tea",
+   "name": "Barley tea",
+   "aliases": [
+    "mugicha",
+    "boricha",
+    "damai cha",
+    "roasted barley tea"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rose_tea",
+   "name": "Rose tea",
+   "aliases": [
+    "rose",
+    "rosebud tea",
+    "rose petal tea",
+    "meigui hua cha"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rosehip_tea",
+   "name": "Rosehip tea",
+   "aliases": [
+    "rosehip",
+    "Hagebuttentee",
+    "escaramujo",
+    "té de rosa mosqueta"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "elderflower_tea",
+   "name": "Elderflower tea",
+   "aliases": [
+    "elderflower",
+    "Holunderblütentee"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cinnamon_tea",
+   "name": "Cinnamon tea",
+   "aliases": [
+    "cinnamon",
+    "té de canela",
+    "canela",
+    "dalchini chai"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "turmeric_tea",
+   "name": "Turmeric tea",
+   "aliases": [
+    "turmeric",
+    "haldi tea",
+    "turmeric ginger tea"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lemon_balm_tea",
+   "name": "Lemon balm tea",
+   "aliases": [
+    "lemon balm",
+    "melissa tea",
+    "melissa",
+    "Melissentee",
+    "toronjil"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tulsi_tea",
+   "name": "Tulsi tea",
+   "aliases": [
+    "tulsi",
+    "holy basil tea",
+    "holy basil",
+    "tulasi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kashmiri_kahwa",
+   "name": "Kashmiri kahwa",
+   "aliases": [
+    "kahwa",
+    "kehwa",
+    "kahwah",
+    "Kashmiri kehwa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "noon_chai",
+   "name": "Noon chai",
+   "aliases": [
+    "Kashmiri pink tea",
+    "pink tea",
+    "sheer chai",
+    "namkeen chai",
+    "gulabi chai"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "karak_chai",
+   "name": "Karak chai",
+   "aliases": [
+    "karak",
+    "karak tea"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "irani_chai",
+   "name": "Irani chai",
+   "aliases": [
+    "Irani tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cutting_chai",
+   "name": "Cutting chai",
+   "fam": 1
+  },
+  {
+   "id": "sulaimani",
+   "name": "Sulaimani",
+   "aliases": [
+    "suleimani",
+    "sulaimani chai",
+    "suleimani tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cardamom_tea",
+   "name": "Cardamom tea",
+   "aliases": [
+    "elaichi chai",
+    "cardamom chai",
+    "té de cardamomo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kenyan_tea",
+   "name": "Kenyan tea",
+   "aliases": [
+    "Kenya tea",
+    "Kenyan black tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nilgiri",
+   "name": "Nilgiri",
+   "aliases": [
+    "Nilgiri tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kangra_tea",
+   "name": "Kangra tea",
+   "aliases": [
+    "Kangra"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dooars_tea",
+   "name": "Dooars tea",
+   "aliases": [
+    "Dooars"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sikkim_tea",
+   "name": "Sikkim tea",
+   "aliases": [
+    "Temi tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "munnar_tea",
+   "name": "Munnar tea",
+   "aliases": [
+    "Munnar"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "uva",
+   "name": "Uva",
+   "aliases": [
+    "Uva tea",
+    "Uva Highlands"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dimbula",
+   "name": "Dimbula",
+   "aliases": [
+    "Dimbula tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nuwara_eliya",
+   "name": "Nuwara Eliya",
+   "aliases": [
+    "Nuwara Eliya tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kandy_tea",
+   "name": "Kandy tea",
+   "fam": 1
+  },
+  {
+   "id": "ruhuna_tea",
+   "name": "Ruhuna tea",
+   "aliases": [
+    "Ruhuna"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rwandan_tea",
+   "name": "Rwandan tea",
+   "fam": 1
+  },
+  {
+   "id": "malawi_tea",
+   "name": "Malawi tea",
+   "fam": 1
+  },
+  {
+   "id": "georgian_tea",
+   "name": "Georgian tea",
+   "fam": 1
+  },
+  {
+   "id": "azerbaijani_tea",
+   "name": "Azerbaijani tea",
+   "fam": 1
+  },
+  {
+   "id": "nepal_tea",
+   "name": "Nepal tea",
+   "aliases": [
+    "Nepali tea",
+    "Ilam tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vietnamese_lotus_tea",
+   "name": "Vietnamese lotus tea",
+   "aliases": [
+    "lotus tea",
+    "trà sen"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "artichoke_tea",
+   "name": "Artichoke tea",
+   "aliases": [
+    "trà atisô"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "butterfly_pea_tea",
+   "name": "Butterfly pea tea",
+   "aliases": [
+    "butterfly pea",
+    "blue tea",
+    "anchan tea",
+    "dok anchan",
+    "bunga telang",
+    "blue pea tea"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pandan_tea",
+   "name": "Pandan tea",
+   "aliases": [
+    "pandan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lotus_leaf_tea",
+   "name": "Lotus leaf tea",
+   "aliases": [
+    "he ye cha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "moringa_tea",
+   "name": "Moringa tea",
+   "aliases": [
+    "moringa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "guayusa",
+   "name": "Guayusa",
+   "aliases": [
+    "guayusa tea",
+    "wayusa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yaupon",
+   "name": "Yaupon",
+   "aliases": [
+    "yaupon tea",
+    "yaupon holly tea",
+    "cassina",
+    "black drink"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "coca_tea",
+   "name": "Coca tea",
+   "aliases": [
+    "mate de coca",
+    "coca leaf tea",
+    "té de coca"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "terere",
+   "name": "Tereré",
+   "aliases": [
+    "tereré mate"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mate_cocido",
+   "name": "Mate cocido",
+   "fam": 1
+  },
+  {
+   "id": "boldo_tea",
+   "name": "Boldo tea",
+   "aliases": [
+    "boldo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lemon_verbena",
+   "name": "Lemon verbena",
+   "aliases": [
+    "lemon verbena tea",
+    "hierba luisa",
+    "cedrón",
+    "Zitronenverbene"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "linden_tea",
+   "name": "Linden tea",
+   "aliases": [
+    "linden",
+    "lime blossom tea",
+    "lime flower tea",
+    "tilleul",
+    "tila",
+    "Lindenblütentee",
+    "tiglio"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sage_tea",
+   "name": "Sage tea",
+   "aliases": [
+    "sage",
+    "maramiya",
+    "meramieh",
+    "salvia tea",
+    "Salbeitee"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "thyme_tea",
+   "name": "Thyme tea",
+   "aliases": [
+    "thyme",
+    "Thymiantee",
+    "té de tomillo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rosemary_tea",
+   "name": "Rosemary tea",
+   "aliases": [
+    "rosemary",
+    "té de romero"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "anise_tea",
+   "name": "Anise tea",
+   "aliases": [
+    "aniseed tea",
+    "anise",
+    "yansoon",
+    "yansun",
+    "té de anís"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "star_anise_tea",
+   "name": "Star anise tea",
+   "fam": 1
+  },
+  {
+   "id": "clove_tea",
+   "name": "Clove tea",
+   "fam": 1
+  },
+  {
+   "id": "valerian_tea",
+   "name": "Valerian tea",
+   "aliases": [
+    "valerian",
+    "valerian root tea",
+    "Baldriantee"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "passionflower_tea",
+   "name": "Passionflower tea",
+   "aliases": [
+    "passionflower",
+    "passiflora tea",
+    "pasiflora"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "raspberry_leaf_tea",
+   "name": "Raspberry leaf tea",
+   "aliases": [
+    "raspberry leaf",
+    "red raspberry leaf tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "blackberry_leaf_tea",
+   "name": "Blackberry leaf tea",
+   "fam": 1
+  },
+  {
+   "id": "mullein_tea",
+   "name": "Mullein tea",
+   "aliases": [
+    "mullein",
+    "gordolobo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yarrow_tea",
+   "name": "Yarrow tea",
+   "aliases": [
+    "yarrow"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "st_john_s_wort_tea",
+   "name": "St John's wort tea",
+   "aliases": [
+    "St John's wort",
+    "hypericum tea",
+    "Johanniskrauttee"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ginkgo_tea",
+   "name": "Ginkgo tea",
+   "aliases": [
+    "ginkgo leaf tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "goji_tea",
+   "name": "Goji tea",
+   "aliases": [
+    "goji berry tea",
+    "gugija-cha",
+    "wolfberry tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jujube_tea",
+   "name": "Jujube tea",
+   "aliases": [
+    "daechu-cha",
+    "red date tea",
+    "hong zao cha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yuja_tea",
+   "name": "Yuja tea",
+   "aliases": [
+    "yujacha",
+    "yuzu tea",
+    "yuzu-cha",
+    "citron tea",
+    "Korean citron tea"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "corn_tea",
+   "name": "Corn tea",
+   "aliases": [
+    "oksusu-cha",
+    "roasted corn tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "corn_silk_tea",
+   "name": "Corn silk tea",
+   "aliases": [
+    "oksusu-suyeom-cha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "buckwheat_tea",
+   "name": "Buckwheat tea",
+   "aliases": [
+    "sobacha",
+    "soba tea",
+    "tartary buckwheat tea",
+    "kuqiao cha",
+    "memil-cha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "brown_rice_tea",
+   "name": "Brown rice tea",
+   "aliases": [
+    "hyeonmi-cha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "omija_tea",
+   "name": "Omija tea",
+   "aliases": [
+    "omija-cha",
+    "schisandra tea",
+    "five-flavor berry tea",
+    "wuweizi tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "maesil_tea",
+   "name": "Maesil tea",
+   "aliases": [
+    "maesil-cha",
+    "plum tea",
+    "green plum tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ssanghwa_tea",
+   "name": "Ssanghwa tea",
+   "aliases": [
+    "ssanghwa-cha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mugwort_tea",
+   "name": "Mugwort tea",
+   "aliases": [
+    "ssuk-cha",
+    "yomogi tea",
+    "mugwort"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pine_needle_tea",
+   "name": "Pine needle tea",
+   "aliases": [
+    "solip-cha",
+    "pine tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "persimmon_leaf_tea",
+   "name": "Persimmon leaf tea",
+   "aliases": [
+    "gam-ip-cha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "quince_tea",
+   "name": "Quince tea",
+   "aliases": [
+    "mogwa-cha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tangerine_peel_tea",
+   "name": "Tangerine peel tea",
+   "aliases": [
+    "gyulpi-cha",
+    "chenpi tea",
+    "mandarin peel tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "solomon_s_seal_tea",
+   "name": "Solomon's seal tea",
+   "aliases": [
+    "dunggulle-cha",
+    "dungulle-cha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kuromamecha",
+   "name": "Kuromamecha",
+   "aliases": [
+    "black soybean tea",
+    "kuromame tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gobo_tea",
+   "name": "Gobo tea",
+   "aliases": [
+    "gobocha",
+    "burdock tea",
+    "burdock root tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sakura_tea",
+   "name": "Sakura tea",
+   "aliases": [
+    "sakurayu",
+    "cherry blossom tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kelp_tea",
+   "name": "Kelp tea",
+   "aliases": [
+    "konbu-cha",
+    "kombu tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ume_tea",
+   "name": "Ume tea",
+   "aliases": [
+    "umecha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kabusecha",
+   "name": "Kabusecha",
+   "aliases": [
+    "kabuse",
+    "covered tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shincha",
+   "name": "Shincha",
+   "aliases": [
+    "ichibancha",
+    "first flush sencha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tencha",
+   "name": "Tencha",
+   "fam": 1
+  },
+  {
+   "id": "konacha",
+   "name": "Konacha",
+   "fam": 1
+  },
+  {
+   "id": "mecha",
+   "name": "Mecha",
+   "aliases": [
+    "bud tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kamairicha",
+   "name": "Kamairicha",
+   "aliases": [
+    "pan-fired green tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tamaryokucha",
+   "name": "Tamaryokucha",
+   "aliases": [
+    "guricha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fukamushi_sencha",
+   "name": "Fukamushi sencha",
+   "aliases": [
+    "fukamushi",
+    "deep-steamed sencha",
+    "fukamushicha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "aracha",
+   "name": "Aracha",
+   "fam": 1
+  },
+  {
+   "id": "kyobancha",
+   "name": "Kyobancha",
+   "aliases": [
+    "sannenbancha",
+    "three-year bancha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "awabancha",
+   "name": "Awabancha",
+   "fam": 1
+  },
+  {
+   "id": "goishicha",
+   "name": "Goishicha",
+   "fam": 1
+  },
+  {
+   "id": "batabatacha",
+   "name": "Batabatacha",
+   "fam": 1
+  },
+  {
+   "id": "benifuki",
+   "name": "Benifuki",
+   "fam": 1
+  },
+  {
+   "id": "wakocha",
+   "name": "Wakocha",
+   "aliases": [
+    "Japanese black tea",
+    "wakoucha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bi_luo_chun",
+   "name": "Bi Luo Chun",
+   "aliases": [
+    "Pi Lo Chun",
+    "Green Snail Spring",
+    "Dongting Biluochun"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "huangshan_maofeng",
+   "name": "Huangshan Maofeng",
+   "aliases": [
+    "Mao Feng",
+    "Yellow Mountain Fur Peak"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lu_an_guapian",
+   "name": "Lu'an Guapian",
+   "aliases": [
+    "Liu An Gua Pian",
+    "Melon Seed tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "taiping_houkui",
+   "name": "Taiping Houkui",
+   "aliases": [
+    "Monkey King tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "xinyang_maojian",
+   "name": "Xinyang Maojian",
+   "aliases": [
+    "Maojian"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chun_mee",
+   "name": "Chun Mee",
+   "aliases": [
+    "precious eyebrows"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "anji_bai_cha",
+   "name": "Anji Bai Cha",
+   "aliases": [
+    "Anji white tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "enshi_yulu",
+   "name": "Enshi Yulu",
+   "fam": 1
+  },
+  {
+   "id": "lushan_yunwu",
+   "name": "Lushan Yunwu",
+   "aliases": [
+    "Cloud and Mist tea",
+    "Yunwu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "meng_ding_gan_lu",
+   "name": "Meng Ding Gan Lu",
+   "aliases": [
+    "Sweet Dew tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zhuyeqing",
+   "name": "Zhuyeqing",
+   "aliases": [
+    "Bamboo Leaf Green"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jasmine_pearls",
+   "name": "Jasmine pearls",
+   "aliases": [
+    "jasmine dragon pearls",
+    "dragon pearl jasmine",
+    "jasmine pearl tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "silver_needle",
+   "name": "Silver Needle",
+   "aliases": [
+    "Bai Hao Yinzhen",
+    "Yin Zhen",
+    "Silver Needle white tea"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "white_peony",
+   "name": "White Peony",
+   "aliases": [
+    "Bai Mudan",
+    "Pai Mu Tan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shou_mei",
+   "name": "Shou Mei",
+   "aliases": [
+    "Sow Mee",
+    "Longevity Eyebrow"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gong_mei",
+   "name": "Gong Mei",
+   "aliases": [
+    "Tribute Eyebrow"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "junshan_yinzhen",
+   "name": "Junshan Yinzhen",
+   "fam": 1
+  },
+  {
+   "id": "huoshan_huangya",
+   "name": "Huoshan Huangya",
+   "fam": 1
+  },
+  {
+   "id": "meng_ding_huang_ya",
+   "name": "Meng Ding Huang Ya",
+   "fam": 1
+  },
+  {
+   "id": "sheng_pu_erh",
+   "name": "Sheng pu-erh",
+   "aliases": [
+    "raw pu-erh",
+    "sheng puer",
+    "raw puer",
+    "sheng cha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shou_pu_erh",
+   "name": "Shou pu-erh",
+   "aliases": [
+    "ripe pu-erh",
+    "shou puer",
+    "ripe puer",
+    "cooked pu-erh"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tuocha",
+   "name": "Tuocha",
+   "fam": 1
+  },
+  {
+   "id": "brick_tea",
+   "name": "Brick tea",
+   "aliases": [
+    "tea brick",
+    "zhuancha",
+    "pressed tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "liu_bao",
+   "name": "Liu Bao",
+   "aliases": [
+    "Liu Pao"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fu_brick_tea",
+   "name": "Fu brick tea",
+   "aliases": [
+    "Fu Zhuan",
+    "Fu brick"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "anhua_dark_tea",
+   "name": "Anhua dark tea",
+   "aliases": [
+    "Anhua heicha",
+    "Qianliang tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rou_gui",
+   "name": "Rou Gui",
+   "aliases": [
+    "Cinnamon oolong"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shui_xian",
+   "name": "Shui Xian",
+   "aliases": [
+    "Water Sprite oolong",
+    "Narcissus oolong"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "huang_jin_gui",
+   "name": "Huang Jin Gui",
+   "aliases": [
+    "Golden Osmanthus oolong"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "phoenix_dancong",
+   "name": "Phoenix Dancong",
+   "aliases": [
+    "Dancong",
+    "Fenghuang Dancong",
+    "Phoenix oolong"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mi_lan_xiang",
+   "name": "Mi Lan Xiang",
+   "aliases": [
+    "Honey Orchid"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ya_shi_xiang",
+   "name": "Ya Shi Xiang",
+   "aliases": [
+    "Duck Shit Aroma"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wuyi_rock_tea",
+   "name": "Wuyi rock tea",
+   "aliases": [
+    "yancha",
+    "Wuyi oolong",
+    "Wuyi yancha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tie_luo_han",
+   "name": "Tie Luo Han",
+   "aliases": [
+    "Iron Arhat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bai_ji_guan",
+   "name": "Bai Ji Guan",
+   "aliases": [
+    "White Cockscomb"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shui_jin_gui",
+   "name": "Shui Jin Gui",
+   "aliases": [
+    "Golden Water Turtle"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ben_shan",
+   "name": "Ben Shan",
+   "fam": 1
+  },
+  {
+   "id": "dong_ding",
+   "name": "Dong Ding",
+   "aliases": [
+    "Tung Ting",
+    "Dongding oolong",
+    "Frozen Summit"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "alishan",
+   "name": "Alishan",
+   "aliases": [
+    "Alishan oolong"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lishan",
+   "name": "Lishan",
+   "aliases": [
+    "Lishan oolong"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jin_xuan",
+   "name": "Jin Xuan",
+   "aliases": [
+    "milk oolong",
+    "nai xiang"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "oriental_beauty",
+   "name": "Oriental Beauty",
+   "aliases": [
+    "Dongfang Meiren",
+    "Bai Hao oolong",
+    "Champagne oolong",
+    "Pong Fong"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "baozhong",
+   "name": "Baozhong",
+   "aliases": [
+    "Pouchong",
+    "Wenshan Baozhong"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "four_seasons_oolong",
+   "name": "Four Seasons oolong",
+   "aliases": [
+    "Si Ji Chun",
+    "Four Seasons Spring"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "high_mountain_oolong",
+   "name": "High mountain oolong",
+   "aliases": [
+    "gaoshan cha",
+    "gao shan",
+    "high mountain tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gaba_tea",
+   "name": "GABA tea",
+   "aliases": [
+    "GABA oolong",
+    "gabalong"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sun_moon_lake_black_tea",
+   "name": "Sun Moon Lake black tea",
+   "aliases": [
+    "Ruby Red tea",
+    "Hong Yu",
+    "Ruby 18"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dian_hong",
+   "name": "Dian Hong",
+   "aliases": [
+    "Yunnan black tea",
+    "Yunnan gold",
+    "Yunnan red"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jin_jun_mei",
+   "name": "Jin Jun Mei",
+   "aliases": [
+    "Golden Eyebrow"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "golden_monkey",
+   "name": "Golden Monkey",
+   "aliases": [
+    "Jin Hou",
+    "Golden Monkey black tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yingde_hong",
+   "name": "Yingde Hong",
+   "aliases": [
+    "Ying Hong",
+    "Ying Hong No. 9"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tanyang_gongfu",
+   "name": "Tanyang Gongfu",
+   "fam": 1
+  },
+  {
+   "id": "zhenghe_gongfu",
+   "name": "Zhenghe Gongfu",
+   "fam": 1
+  },
+  {
+   "id": "bailin_gongfu",
+   "name": "Bailin Gongfu",
+   "fam": 1
+  },
+  {
+   "id": "panyong_congou",
+   "name": "Panyong Congou",
+   "aliases": [
+    "Panyang Congou"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "congou",
+   "name": "Congou",
+   "aliases": [
+    "gongfu black tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yixing_black_tea",
+   "name": "Yixing black tea",
+   "fam": 1
+  },
+  {
+   "id": "osmanthus_tea",
+   "name": "Osmanthus tea",
+   "aliases": [
+    "osmanthus",
+    "gui hua cha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "honeysuckle_tea",
+   "name": "Honeysuckle tea",
+   "aliases": [
+    "jin yin hua cha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jiaogulan",
+   "name": "Jiaogulan",
+   "aliases": [
+    "gynostemma tea",
+    "jiaogulan tea",
+    "xiancao"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kuding_tea",
+   "name": "Kuding tea",
+   "aliases": [
+    "kuding cha",
+    "bitter nail tea",
+    "ku ding"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "blooming_tea",
+   "name": "Blooming tea",
+   "aliases": [
+    "flowering tea",
+    "display tea",
+    "tea flower ball"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eight_treasure_tea",
+   "name": "Eight Treasure tea",
+   "aliases": [
+    "ba bao cha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "leicha",
+   "name": "Leicha",
+   "aliases": [
+    "pounded tea",
+    "thunder tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "suutei_tsai",
+   "name": "Suutei tsai",
+   "aliases": [
+    "Mongolian milk tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kalmyk_tea",
+   "name": "Kalmyk tea",
+   "aliases": [
+    "Jomba"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ivan_chai",
+   "name": "Ivan chai",
+   "aliases": [
+    "fireweed tea",
+    "Koporye tea",
+    "Koporsky tea",
+    "willowherb tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "labrador_tea",
+   "name": "Labrador tea",
+   "fam": 1
+  },
+  {
+   "id": "sassafras_tea",
+   "name": "Sassafras tea",
+   "fam": 1
+  },
+  {
+   "id": "mormon_tea",
+   "name": "Mormon tea",
+   "aliases": [
+    "Brigham tea",
+    "ephedra tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "muna_tea",
+   "name": "Muña tea",
+   "aliases": [
+    "muña",
+    "muña muña"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "honeybush",
+   "name": "Honeybush",
+   "aliases": [
+    "honeybush tea",
+    "heuningbos"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cerasee_tea",
+   "name": "Cerasee tea",
+   "aliases": [
+    "cerasee",
+    "bitter melon tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "soursop_tea",
+   "name": "Soursop tea",
+   "aliases": [
+    "soursop leaf tea",
+    "graviola tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lemon_myrtle_tea",
+   "name": "Lemon myrtle tea",
+   "aliases": [
+    "lemon myrtle"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "catnip_tea",
+   "name": "Catnip tea",
+   "fam": 1
+  },
+  {
+   "id": "hawthorn_tea",
+   "name": "Hawthorn tea",
+   "aliases": [
+    "hawthorn berry tea",
+    "shan zha tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lingzhi_tea",
+   "name": "Lingzhi tea",
+   "aliases": [
+    "reishi tea",
+    "reishi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chaga_tea",
+   "name": "Chaga tea",
+   "aliases": [
+    "chaga"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cascara",
+   "name": "Cascara",
+   "aliases": [
+    "cascara tea",
+    "coffee cherry tea",
+    "qishr"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "guava_leaf_tea",
+   "name": "Guava leaf tea",
+   "fam": 1
+  },
+  {
+   "id": "olive_leaf_tea",
+   "name": "Olive leaf tea",
+   "fam": 1
+  },
+  {
+   "id": "bay_leaf_tea",
+   "name": "Bay leaf tea",
+   "aliases": [
+    "té de laurel"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "oregano_tea",
+   "name": "Oregano tea",
+   "fam": 1
+  },
+  {
+   "id": "apple_tea",
+   "name": "Apple tea",
+   "aliases": [
+    "elma çayı",
+    "elma cayi",
+    "apple çay"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pomegranate_tea",
+   "name": "Pomegranate tea",
+   "aliases": [
+    "nar çayı"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cranberry_tea",
+   "name": "Cranberry tea",
+   "fam": 1
+  },
+  {
+   "id": "berry_tea",
+   "name": "Berry tea",
+   "aliases": [
+    "mixed berry tea",
+    "wild berry tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "orange_blossom_tea",
+   "name": "Orange blossom tea",
+   "aliases": [
+    "orange blossom",
+    "zahr tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "blue_lotus_tea",
+   "name": "Blue lotus tea",
+   "fam": 1
+  },
+  {
+   "id": "sun_tea",
+   "name": "Sun tea",
+   "fam": 1
+  },
+  {
+   "id": "cold_brew_tea",
+   "name": "Cold brew tea",
+   "aliases": [
+    "cold-brewed tea",
+    "mizudashi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cheese_tea",
+   "name": "Cheese tea",
+   "aliases": [
+    "cheese foam tea",
+    "cheese milk tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "taro_milk_tea",
+   "name": "Taro milk tea",
+   "aliases": [
+    "taro bubble tea",
+    "taro tea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "brown_sugar_milk_tea",
+   "name": "Brown sugar milk tea",
+   "aliases": [
+    "tiger milk tea",
+    "brown sugar boba"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lemon_iced_tea",
+   "name": "Lemon iced tea",
+   "aliases": [
+    "iced lemon tea",
+    "dong ning cha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "royal_milk_tea",
+   "name": "Royal milk tea",
+   "fam": 1
+  },
+  {
+   "id": "tibetan_tea",
+   "name": "Tibetan tea",
+   "aliases": [
+    "Tibetan brick tea"
+   ],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Coffee",
+   "note": "a different drink, not tea"
+  },
+  {
+   "name": "Espresso",
+   "note": "coffee, not tea"
+  },
+  {
+   "name": "Latte",
+   "note": "coffee drink unless named (try chai latte or matcha latte)"
+  },
+  {
+   "name": "Cappuccino",
+   "note": "coffee, not tea"
+  },
+  {
+   "name": "Americano",
+   "note": "coffee, not tea"
+  },
+  {
+   "name": "Mocha",
+   "note": "coffee and chocolate, not tea"
+  },
+  {
+   "name": "Frappuccino",
+   "note": "coffee drink, not tea"
+  },
+  {
+   "name": "Macchiato",
+   "note": "coffee, not tea"
+  },
+  {
+   "name": "Hot chocolate",
+   "note": "not a tea"
+  },
+  {
+   "name": "Cocoa",
+   "note": "not a tea"
+  },
+  {
+   "name": "Milo",
+   "note": "malted chocolate drink, not tea"
+  },
+  {
+   "name": "Ovaltine",
+   "note": "malted drink, not tea"
+  },
+  {
+   "name": "Horlicks",
+   "note": "malted drink, not tea"
+  },
+  {
+   "name": "Postum",
+   "note": "coffee substitute, not tea"
+  },
+  {
+   "name": "Bovril",
+   "note": "beef extract drink"
+  },
+  {
+   "name": "Beef tea",
+   "note": "a beef broth, not tea"
+  },
+  {
+   "name": "Long Island iced tea",
+   "note": "a cocktail with no tea in it"
+  },
+  {
+   "name": "Long Island",
+   "note": "a cocktail with no tea in it"
+  },
+  {
+   "name": "High tea",
+   "note": "a meal, not a kind of tea"
+  },
+  {
+   "name": "Afternoon tea",
+   "note": "a meal, not a kind of tea"
+  },
+  {
+   "name": "Cream tea",
+   "note": "a meal of tea with scones, not a kind of tea"
+  },
+  {
+   "name": "Tea party",
+   "note": "an event, not a tea"
+  },
+  {
+   "name": "Boston Tea Party",
+   "note": "a historical event"
+  },
+  {
+   "name": "Tea cake",
+   "note": "a bun or cake"
+  },
+  {
+   "name": "Tea bag",
+   "note": "a bag, not a kind of tea"
+  },
+  {
+   "name": "Teapot",
+   "note": "a vessel, not a tea"
+  },
+  {
+   "name": "Teacup",
+   "note": "a cup, not a tea"
+  },
+  {
+   "name": "Samovar",
+   "note": "an urn for making tea"
+  },
+  {
+   "name": "Tea",
+   "note": "the general word, not a kind of tea"
+  },
+  {
+   "name": "Regular tea",
+   "note": "not a named kind"
+  },
+  {
+   "name": "Normal tea",
+   "note": "not a named kind"
+  },
+  {
+   "name": "Hot tea",
+   "note": "not a named kind"
+  },
+  {
+   "name": "Lemonade",
+   "note": "not a tea"
+  },
+  {
+   "name": "Juice",
+   "note": "not a tea"
+  },
+  {
+   "name": "Soda",
+   "note": "not a tea"
+  },
+  {
+   "name": "Water",
+   "note": "not a tea"
+  },
+  {
+   "name": "Hot water",
+   "note": "not a tea"
+  },
+  {
+   "name": "Milk",
+   "note": "not a tea"
+  },
+  {
+   "name": "Chia",
+   "note": "a seed, not a tea (chai is the tea)"
+  },
+  {
+   "name": "Chia seed",
+   "note": "a seed, not a tea"
+  },
+  {
+   "name": "Kava",
+   "note": "a root drink, not usually counted as tea"
+  },
+  {
+   "name": "Horchata",
+   "note": "a rice or nut drink, not tea"
+  },
+  {
+   "name": "Qahwa",
+   "note": "Arabic coffee, not tea"
+  },
+  {
+   "name": "Kopi",
+   "note": "coffee, not tea"
+  },
+  {
+   "name": "Cafe de olla",
+   "note": "spiced coffee, not tea"
+  },
+  {
+   "name": "Lassi",
+   "note": "a yogurt drink"
+  },
+  {
+   "name": "Smoothie",
+   "note": "not a tea"
+  },
+  {
+   "name": "Milkshake",
+   "note": "not a tea"
+  },
+  {
+   "name": "Kefir",
+   "note": "a fermented milk drink"
+  },
+  {
+   "name": "Sake",
+   "note": "rice wine, not tea"
+  },
+  {
+   "name": "Lipton",
+   "note": "a tea brand, not a kind of tea"
+  },
+  {
+   "name": "Twinings",
+   "note": "a tea brand, not a kind of tea"
+  },
+  {
+   "name": "Tetley",
+   "note": "a tea brand, not a kind of tea"
+  },
+  {
+   "name": "PG Tips",
+   "note": "a tea brand, not a kind of tea"
+  },
+  {
+   "name": "Yorkshire Tea",
+   "note": "a tea brand, not a kind of tea"
+  },
+  {
+   "name": "Typhoo",
+   "note": "a tea brand, not a kind of tea"
+  },
+  {
+   "name": "Bigelow",
+   "note": "a tea brand, not a kind of tea"
+  },
+  {
+   "name": "Celestial Seasonings",
+   "note": "a tea brand, not a kind of tea"
+  },
+  {
+   "name": "Sleepytime",
+   "note": "a branded blend name"
+  },
+  {
+   "name": "Teavana",
+   "note": "a tea brand, not a kind of tea"
+  },
+  {
+   "name": "Tazo",
+   "note": "a tea brand, not a kind of tea"
+  },
+  {
+   "name": "Dilmah",
+   "note": "a tea brand, not a kind of tea"
+  },
+  {
+   "name": "Ahmad Tea",
+   "note": "a tea brand, not a kind of tea"
+  },
+  {
+   "name": "Brooke Bond",
+   "note": "a tea brand, not a kind of tea"
+  },
+  {
+   "name": "Red Rose",
+   "note": "a tea brand, not a kind of tea"
+  },
+  {
+   "name": "Barry's",
+   "note": "a tea brand, not a kind of tea"
+  },
+  {
+   "name": "Lyons",
+   "note": "a tea brand, not a kind of tea"
+  },
+  {
+   "name": "Arizona",
+   "note": "a drinks brand, not a kind of tea"
+  },
+  {
+   "name": "Snapple",
+   "note": "a drinks brand, not a kind of tea"
+  },
+  {
+   "name": "Nestea",
+   "note": "a drinks brand, not a kind of tea"
+  },
+  {
+   "name": "Pure Leaf",
+   "note": "a drinks brand, not a kind of tea"
+  },
+  {
+   "name": "Gold Peak",
+   "note": "a drinks brand, not a kind of tea"
+  },
+  {
+   "name": "Harney & Sons",
+   "note": "a tea brand, not a kind of tea"
+  },
+  {
+   "name": "Yogi Tea",
+   "note": "a tea brand, not a kind of tea"
+  },
+  {
+   "name": "Pukka",
+   "note": "a tea brand, not a kind of tea"
+  },
+  {
+   "name": "Clipper",
+   "note": "a tea brand, not a kind of tea"
+  },
+  {
+   "name": "Peppermint Patty",
+   "note": "a candy"
+  },
+  {
+   "name": "Mint julep",
+   "note": "a cocktail, not a tea"
+  },
+  {
+   "name": "Gin",
+   "note": "a spirit"
+  },
+  {
+   "name": "Tequila",
+   "note": "a spirit"
+  },
+  {
+   "name": "Earl",
+   "note": "not a tea on its own; perhaps Earl Grey"
+  },
+  {
+   "name": "Grey",
+   "note": "not a tea on its own; perhaps Earl Grey"
+  },
+  {
+   "name": "Tea tree",
+   "note": "a plant whose oil is not drunk as tea"
+  },
+  {
+   "name": "Tea tree oil",
+   "note": "an oil, not a drink"
+  },
+  {
+   "name": "Tea rose",
+   "note": "a rose variety, not a tea"
+  },
+  {
+   "name": "Tee",
+   "note": "a golf tee"
+  },
+  {
+   "name": "Tease",
+   "note": "not a tea"
+  },
+  {
+   "name": "Cola",
+   "note": "a soft drink, not tea"
+  },
+  {
+   "name": "Red Bull",
+   "note": "an energy drink, not tea"
+  },
+  {
+   "name": "Gatorade",
+   "note": "a sports drink, not tea"
+  },
+  {
+   "name": "Kool-Aid",
+   "note": "a drink mix, not tea"
+  },
+  {
+   "name": "Tang",
+   "note": "a drink mix, not tea"
+  },
+  {
+   "name": "Sangria",
+   "note": "a wine punch, not tea"
+  },
+  {
+   "name": "Mulled wine",
+   "note": "spiced wine, not tea"
+  },
+  {
+   "name": "Eggnog",
+   "note": "not a tea"
+  },
+  {
+   "name": "Hot toddy",
+   "note": "a whisky drink, not tea"
+  },
+  {
+   "name": "Cider",
+   "note": "not a tea"
+  },
+  {
+   "name": "Ginger ale",
+   "note": "a soft drink, not tea"
+  },
+  {
+   "name": "Ginger beer",
+   "note": "a soft drink, not tea"
+  },
+  {
+   "name": "Root beer",
+   "note": "a soft drink, not tea"
+  },
+  {
+   "name": "Yakult",
+   "note": "a probiotic milk drink"
+  },
+  {
+   "name": "Ayran",
+   "note": "a yogurt drink"
+  },
+  {
+   "name": "Turkish coffee",
+   "note": "coffee, not tea"
+  },
+  {
+   "name": "Irish coffee",
+   "note": "coffee cocktail, not tea"
+  },
+  {
+   "name": "Dalgona",
+   "note": "whipped coffee, not tea"
+  },
+  {
+   "name": "Flat white",
+   "note": "coffee, not tea"
+  },
+  {
+   "name": "Cortado",
+   "note": "coffee, not tea"
+  },
+  {
+   "name": "Affogato",
+   "note": "coffee dessert, not tea"
+  },
+  {
+   "name": "Chair",
+   "note": "not a tea"
+  },
+  {
+   "name": "Chain",
+   "note": "not a tea"
+  }
+ ],
+ "unsure": [
+  "Kombucha",
+  "Chicory",
+  "Yuenyeung",
+  "Arnold Palmer"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_teas",
+  "https://en.wikipedia.org/wiki/List_of_Chinese_teas",
+  "https://en.wikipedia.org/wiki/Japanese_tea",
+  "https://en.wikipedia.org/wiki/Korean_tea",
+  "https://en.wikipedia.org/wiki/Herbal_tea"
+ ]
+}

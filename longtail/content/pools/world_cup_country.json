@@ -1,0 +1,1384 @@
+{
+ "promptId": "world_cup_country",
+ "entries": [
+  {
+   "id": "brazil",
+   "name": "Brazil",
+   "aliases": [
+    "Brasil",
+    "Brasilien",
+    "Brésil",
+    "Brasile"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "argentina",
+   "name": "Argentina",
+   "aliases": [
+    "Argentinien",
+    "Argentine",
+    "Albiceleste"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "germany",
+   "name": "Germany",
+   "aliases": [
+    "West Germany",
+    "Deutschland",
+    "Alemania",
+    "Allemagne",
+    "Germania",
+    "Alemanha",
+    "FRG",
+    "Federal Republic of Germany",
+    "BRD",
+    "Die Mannschaft"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "france",
+   "name": "France",
+   "aliases": [
+    "Francia",
+    "Frankreich",
+    "Les Bleus",
+    "França"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "italy",
+   "name": "Italy",
+   "aliases": [
+    "Italia",
+    "Italien",
+    "Italie",
+    "Azzurri"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "england",
+   "name": "England",
+   "aliases": [
+    "Inglaterra",
+    "Angleterre",
+    "Inghilterra",
+    "Three Lions"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "spain",
+   "name": "Spain",
+   "aliases": [
+    "España",
+    "Spanien",
+    "Espagne",
+    "Spagna",
+    "Espanha"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "netherlands",
+   "name": "Netherlands",
+   "aliases": [
+    "Holland",
+    "The Netherlands",
+    "Nederland",
+    "Países Bajos",
+    "Pays-Bas",
+    "Niederlande",
+    "Paesi Bassi",
+    "Olanda",
+    "Holanda",
+    "Oranje"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "portugal",
+   "name": "Portugal",
+   "fam": 4
+  },
+  {
+   "id": "mexico",
+   "name": "Mexico",
+   "aliases": [
+    "Mejico",
+    "Mexique",
+    "Mexiko",
+    "Messico",
+    "El Tri"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "united_states",
+   "name": "United States",
+   "aliases": [
+    "USA",
+    "US",
+    "United States of America",
+    "America",
+    "USMNT",
+    "Estados Unidos",
+    "États-Unis",
+    "Vereinigte Staaten",
+    "Stati Uniti",
+    "EEUU"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "uruguay",
+   "name": "Uruguay",
+   "aliases": [
+    "La Celeste"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "croatia",
+   "name": "Croatia",
+   "aliases": [
+    "Hrvatska",
+    "Croacia",
+    "Croatie",
+    "Kroatien",
+    "Croazia"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "belgium",
+   "name": "Belgium",
+   "aliases": [
+    "Belgique",
+    "België",
+    "Belgien",
+    "Bélgica",
+    "Belgio"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "japan",
+   "name": "Japan",
+   "aliases": [
+    "Nippon",
+    "Nihon",
+    "Japón",
+    "Giappone",
+    "Japão"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "south_korea",
+   "name": "South Korea",
+   "aliases": [
+    "Korea Republic",
+    "Republic of Korea",
+    "Korea",
+    "Corea del Sur",
+    "Corée du Sud",
+    "Südkorea",
+    "Corea del Sud",
+    "Coreia do Sul",
+    "Hanguk"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "morocco",
+   "name": "Morocco",
+   "aliases": [
+    "Maroc",
+    "Marruecos",
+    "Marokko",
+    "Marocco",
+    "Marrocos",
+    "Atlas Lions"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cameroon",
+   "name": "Cameroon",
+   "aliases": [
+    "Cameroun",
+    "Camerún",
+    "Kamerun",
+    "Camarões",
+    "Indomitable Lions"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "nigeria",
+   "name": "Nigeria",
+   "aliases": [
+    "Super Eagles"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sweden",
+   "name": "Sweden",
+   "aliases": [
+    "Sverige",
+    "Suecia",
+    "Suède",
+    "Schweden",
+    "Svezia"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "switzerland",
+   "name": "Switzerland",
+   "aliases": [
+    "Suisse",
+    "Schweiz",
+    "Svizzera",
+    "Suiza",
+    "Suíça",
+    "Helvetia"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "denmark",
+   "name": "Denmark",
+   "aliases": [
+    "Danmark",
+    "Dinamarca",
+    "Danemark",
+    "Danimarca"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "poland",
+   "name": "Poland",
+   "aliases": [
+    "Polska",
+    "Polonia",
+    "Pologne",
+    "Polen"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "scotland",
+   "name": "Scotland",
+   "aliases": [
+    "Escocia",
+    "Écosse",
+    "Schottland",
+    "Scozia"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "australia",
+   "name": "Australia",
+   "aliases": [
+    "Socceroos",
+    "Australie",
+    "Australien"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "saudi_arabia",
+   "name": "Saudi Arabia",
+   "aliases": [
+    "KSA",
+    "Arabia Saudita",
+    "Arabie saoudite",
+    "Saudi-Arabien"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "senegal",
+   "name": "Senegal",
+   "fam": 3
+  },
+  {
+   "id": "ghana",
+   "name": "Ghana",
+   "aliases": [
+    "Black Stars"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "colombia",
+   "name": "Colombia",
+   "aliases": [
+    "Colombie",
+    "Kolumbien"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "chile",
+   "name": "Chile",
+   "fam": 3
+  },
+  {
+   "id": "canada",
+   "name": "Canada",
+   "aliases": [
+    "Kanada"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "costa_rica",
+   "name": "Costa Rica",
+   "fam": 3
+  },
+  {
+   "id": "russia",
+   "name": "Russia",
+   "aliases": [
+    "Russian Federation",
+    "Rusia",
+    "Russie",
+    "Russland"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "wales",
+   "name": "Wales",
+   "aliases": [
+    "Cymru",
+    "Gales",
+    "Pays de Galles",
+    "País de Gales",
+    "Galles"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "republic_of_ireland",
+   "name": "Republic of Ireland",
+   "aliases": [
+    "Ireland",
+    "Eire",
+    "Irlanda",
+    "Irlande",
+    "Irland"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "qatar",
+   "name": "Qatar",
+   "aliases": [
+    "Katar"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "iran",
+   "name": "Iran",
+   "aliases": [
+    "IR Iran",
+    "Islamic Republic of Iran",
+    "Persia"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "egypt",
+   "name": "Egypt",
+   "aliases": [
+    "Egipto",
+    "Égypte",
+    "Ägypten",
+    "Egitto",
+    "Egito",
+    "Misr"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tunisia",
+   "name": "Tunisia",
+   "aliases": [
+    "Tunisie",
+    "Túnez",
+    "Tunesien"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "algeria",
+   "name": "Algeria",
+   "aliases": [
+    "Algérie",
+    "Argelia",
+    "Algerien"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ecuador",
+   "name": "Ecuador",
+   "aliases": [
+    "Équateur",
+    "Equador"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "peru",
+   "name": "Peru",
+   "aliases": [
+    "Pérou"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "paraguay",
+   "name": "Paraguay",
+   "fam": 2
+  },
+  {
+   "id": "serbia",
+   "name": "Serbia",
+   "aliases": [
+    "Srbija",
+    "Serbie",
+    "Serbien"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "austria",
+   "name": "Austria",
+   "aliases": [
+    "Österreich",
+    "Autriche"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hungary",
+   "name": "Hungary",
+   "aliases": [
+    "Magyarország",
+    "Hungría",
+    "Hongrie",
+    "Ungarn",
+    "Ungheria"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "czech_republic",
+   "name": "Czech Republic",
+   "aliases": [
+    "Czechia",
+    "Česko",
+    "Česká republika",
+    "Tschechien",
+    "République tchèque",
+    "República Checa",
+    "Chequia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "romania",
+   "name": "Romania",
+   "aliases": [
+    "Rumania",
+    "Roumanie",
+    "Rumänien",
+    "Romênia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bulgaria",
+   "name": "Bulgaria",
+   "aliases": [
+    "Bulgarie",
+    "Bulgarien"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "greece",
+   "name": "Greece",
+   "aliases": [
+    "Hellas",
+    "Grecia",
+    "Grèce",
+    "Griechenland"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "turkey",
+   "name": "Turkey",
+   "aliases": [
+    "Türkiye",
+    "Turquía",
+    "Turquie",
+    "Türkei",
+    "Turchia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "norway",
+   "name": "Norway",
+   "aliases": [
+    "Norge",
+    "Noruega",
+    "Norvège",
+    "Norwegen",
+    "Norvegia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ukraine",
+   "name": "Ukraine",
+   "aliases": [
+    "Ucrania",
+    "Ucraina"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "iceland",
+   "name": "Iceland",
+   "aliases": [
+    "Ísland",
+    "Islandia",
+    "Islande",
+    "Islanda"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "northern_ireland",
+   "name": "Northern Ireland",
+   "aliases": [
+    "Norn Iron",
+    "Irlanda del Norte",
+    "Irlande du Nord",
+    "Nordirland"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "south_africa",
+   "name": "South Africa",
+   "aliases": [
+    "RSA",
+    "Bafana Bafana",
+    "Sudáfrica",
+    "Afrique du Sud",
+    "Südafrika",
+    "África do Sul"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ivory_coast",
+   "name": "Ivory Coast",
+   "aliases": [
+    "Côte d'Ivoire",
+    "Costa de Marfil",
+    "Elfenbeinküste",
+    "Costa do Marfim",
+    "Costa d'Avorio"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "china",
+   "name": "China",
+   "aliases": [
+    "China PR",
+    "People's Republic of China",
+    "PRC",
+    "Chine",
+    "Cina"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "north_korea",
+   "name": "North Korea",
+   "aliases": [
+    "Korea DPR",
+    "DPR Korea",
+    "DPRK",
+    "Democratic People's Republic of Korea",
+    "Corea del Norte",
+    "Corée du Nord",
+    "Nordkorea"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "honduras",
+   "name": "Honduras",
+   "fam": 2
+  },
+  {
+   "id": "panama",
+   "name": "Panama",
+   "fam": 2
+  },
+  {
+   "id": "jamaica",
+   "name": "Jamaica",
+   "aliases": [
+    "Reggae Boyz",
+    "Jamaïque"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bolivia",
+   "name": "Bolivia",
+   "aliases": [
+    "Bolivie"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "new_zealand",
+   "name": "New Zealand",
+   "aliases": [
+    "All Whites",
+    "Aotearoa",
+    "Nueva Zelanda",
+    "Nouvelle-Zélande",
+    "Neuseeland"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "soviet_union",
+   "name": "Soviet Union",
+   "aliases": [
+    "USSR",
+    "CCCP",
+    "Union of Soviet Socialist Republics",
+    "Unión Soviética",
+    "Union soviétique",
+    "Sowjetunion"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "yugoslavia",
+   "name": "Yugoslavia",
+   "aliases": [
+    "SFR Yugoslavia",
+    "Socialist Federal Republic of Yugoslavia",
+    "Kingdom of Yugoslavia",
+    "Jugoslavija",
+    "Yugoslavija",
+    "Jugoslawien",
+    "Yougoslavie",
+    "Jugoslavia",
+    "Iugoslávia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "czechoslovakia",
+   "name": "Czechoslovakia",
+   "aliases": [
+    "Československo",
+    "Checoslovaquia",
+    "Tchécoslovaquie",
+    "Tschechoslowakei",
+    "Cecoslovacchia",
+    "ČSSR"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "east_germany",
+   "name": "East Germany",
+   "aliases": [
+    "GDR",
+    "DDR",
+    "German Democratic Republic",
+    "Alemania Oriental",
+    "Allemagne de l'Est",
+    "Ostdeutschland"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "slovakia",
+   "name": "Slovakia",
+   "aliases": [
+    "Slovensko",
+    "Eslovaquia",
+    "Slovaquie",
+    "Slowakei"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "slovenia",
+   "name": "Slovenia",
+   "aliases": [
+    "Slovenija",
+    "Eslovenia",
+    "Slovénie",
+    "Slowenien"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bosnia_and_herzegovina",
+   "name": "Bosnia and Herzegovina",
+   "aliases": [
+    "Bosnia",
+    "Bosnia-Herzegovina",
+    "BiH",
+    "Bosna i Hercegovina"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "angola",
+   "name": "Angola",
+   "fam": 1
+  },
+  {
+   "id": "togo",
+   "name": "Togo",
+   "fam": 1
+  },
+  {
+   "id": "trinidad_and_tobago",
+   "name": "Trinidad and Tobago",
+   "aliases": [
+    "Trinidad",
+    "Trinidad & Tobago",
+    "T&T",
+    "Soca Warriors"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "haiti",
+   "name": "Haiti",
+   "fam": 1
+  },
+  {
+   "id": "el_salvador",
+   "name": "El Salvador",
+   "fam": 1
+  },
+  {
+   "id": "cuba",
+   "name": "Cuba",
+   "fam": 1
+  },
+  {
+   "id": "kuwait",
+   "name": "Kuwait",
+   "fam": 1
+  },
+  {
+   "id": "iraq",
+   "name": "Iraq",
+   "aliases": [
+    "Irak"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "united_arab_emirates",
+   "name": "United Arab Emirates",
+   "aliases": [
+    "UAE",
+    "Émirats arabes unis",
+    "Emiratos Árabes Unidos"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "israel",
+   "name": "Israel",
+   "fam": 1
+  },
+  {
+   "id": "dr_congo",
+   "name": "DR Congo",
+   "aliases": [
+    "Zaire",
+    "Democratic Republic of the Congo",
+    "Democratic Republic of Congo",
+    "DRC",
+    "Congo DR",
+    "Congo-Kinshasa",
+    "RD Congo",
+    "RDC"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "indonesia",
+   "name": "Indonesia",
+   "aliases": [
+    "Dutch East Indies",
+    "Netherlands East Indies",
+    "Nederlands-Indië",
+    "Hindia Belanda",
+    "Indonésie"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "serbia_and_montenegro",
+   "name": "Serbia and Montenegro",
+   "aliases": [
+    "FR Yugoslavia",
+    "Federal Republic of Yugoslavia",
+    "Serbia & Montenegro",
+    "Srbija i Crna Gora"
+   ],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Venezuela",
+   "note": "only CONMEBOL nation never to qualify through 2022"
+  },
+  {
+   "name": "Finland",
+   "note": "never qualified for a World Cup (Euro 2020 only)"
+  },
+  {
+   "name": "Albania",
+   "note": "never qualified for a World Cup (Euro only)"
+  },
+  {
+   "name": "North Macedonia",
+   "note": "never qualified for a World Cup (Euro 2020 only)"
+  },
+  {
+   "name": "Macedonia",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Georgia",
+   "note": "never qualified for a World Cup (Euro 2024 only)"
+  },
+  {
+   "name": "Montenegro",
+   "note": "never qualified as an independent nation; played only within Serbia and Montenegro in 2006"
+  },
+  {
+   "name": "Kosovo",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Armenia",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Azerbaijan",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Belarus",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Lithuania",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Latvia",
+   "note": "never qualified for a World Cup (Euro 2004 only)"
+  },
+  {
+   "name": "Estonia",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Moldova",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Cyprus",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Malta",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Luxembourg",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Liechtenstein",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Andorra",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "San Marino",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Faroe Islands",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Gibraltar",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Monaco",
+   "note": "not a FIFA member; never played a World Cup"
+  },
+  {
+   "name": "Vatican City",
+   "note": "not a FIFA member"
+  },
+  {
+   "name": "Great Britain",
+   "note": "not a FIFA team; the home nations (England, Scotland, Wales, Northern Ireland) enter separately"
+  },
+  {
+   "name": "United Kingdom",
+   "note": "not a FIFA team; the home nations enter separately"
+  },
+  {
+   "name": "UK",
+   "note": "not a FIFA team; the home nations enter separately"
+  },
+  {
+   "name": "Catalonia",
+   "note": "not a FIFA member"
+  },
+  {
+   "name": "Basque Country",
+   "note": "not a FIFA member"
+  },
+  {
+   "name": "Greenland",
+   "note": "not a FIFA member"
+  },
+  {
+   "name": "Saar",
+   "note": "Saarland entered 1954 qualifying only; never reached the finals"
+  },
+  {
+   "name": "CIS",
+   "note": "the CIS/Unified Team played Euro 1992, never a World Cup"
+  },
+  {
+   "name": "Cape Verde",
+   "note": "debuted at the 2026 World Cup; rules count only finals through 2022"
+  },
+  {
+   "name": "Curaçao",
+   "note": "debuted at the 2026 World Cup; rules count only finals through 2022"
+  },
+  {
+   "name": "Jordan",
+   "note": "debuted at the 2026 World Cup; rules count only finals through 2022"
+  },
+  {
+   "name": "Uzbekistan",
+   "note": "debuted at the 2026 World Cup; rules count only finals through 2022"
+  },
+  {
+   "name": "Kazakhstan",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Kyrgyzstan",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Tajikistan",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Turkmenistan",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Afghanistan",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Pakistan",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Bangladesh",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Sri Lanka",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Nepal",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Bhutan",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Maldives",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Mongolia",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Thailand",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Vietnam",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Malaysia",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Singapore",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Philippines",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Myanmar",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Burma",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Cambodia",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Laos",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Hong Kong",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Taiwan",
+   "note": "never qualified for a World Cup (plays as Chinese Taipei)"
+  },
+  {
+   "name": "Chinese Taipei",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Macau",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Syria",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Lebanon",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Palestine",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Oman",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Bahrain",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Yemen",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Libya",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Sudan",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Mali",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Burkina Faso",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Guinea",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Zambia",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Zimbabwe",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Kenya",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Uganda",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Tanzania",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Ethiopia",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Gabon",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Republic of the Congo",
+   "note": "Congo-Brazzaville never qualified; the DR Congo played in 1974 as Zaire"
+  },
+  {
+   "name": "Congo-Brazzaville",
+   "note": "never qualified; the DR Congo played in 1974 as Zaire"
+  },
+  {
+   "name": "Benin",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Madagascar",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Mozambique",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Namibia",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Botswana",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Equatorial Guinea",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Mauritania",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Sierra Leone",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Liberia",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Gambia",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Guinea-Bissau",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Rwanda",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Burundi",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Malawi",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Niger",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Chad",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Somalia",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Eritrea",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Guatemala",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Nicaragua",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Belize",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Suriname",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Guyana",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Dominican Republic",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Puerto Rico",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Bahamas",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Barbados",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Bermuda",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Martinique",
+   "note": "not a FIFA member"
+  },
+  {
+   "name": "Guadeloupe",
+   "note": "not a FIFA member"
+  },
+  {
+   "name": "Fiji",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Papua New Guinea",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Solomon Islands",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Tahiti",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "New Caledonia",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Vanuatu",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Samoa",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Tonga",
+   "note": "never qualified for a World Cup"
+  },
+  {
+   "name": "Austria-Hungary",
+   "note": "dissolved in 1918, before the first World Cup"
+  },
+  {
+   "name": "Prussia",
+   "note": "ceased to exist before the first World Cup"
+  },
+  {
+   "name": "Ottoman Empire",
+   "note": "dissolved before the first World Cup"
+  },
+  {
+   "name": "Irish Free State",
+   "note": "entered 1934 qualifying but never reached the finals"
+  },
+  {
+   "name": "Bohemia",
+   "note": "never played a World Cup"
+  },
+  {
+   "name": "Tibet",
+   "note": "not a FIFA member"
+  }
+ ],
+ "unsure": [
+  "Congo",
+  "India"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/National_team_appearances_in_the_FIFA_World_Cup",
+  "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+ ]
+}

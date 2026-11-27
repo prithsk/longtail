@@ -1,0 +1,2069 @@
+{
+ "promptId": "desert",
+ "entries": [
+  {
+   "id": "sahara",
+   "name": "Sahara",
+   "fam": 5,
+   "aliases": [
+    "Sahara Desert",
+    "Saharan Desert",
+    "désert du Sahara",
+    "Sahara-Wüste",
+    "desierto del Sahara"
+   ]
+  },
+  {
+   "id": "kalahari",
+   "name": "Kalahari",
+   "fam": 5,
+   "aliases": [
+    "Kalahari Desert",
+    "Kgalagadi",
+    "Kalihari",
+    "desierto de Kalahari"
+   ]
+  },
+  {
+   "id": "namib",
+   "name": "Namib",
+   "fam": 4,
+   "aliases": [
+    "Namib Desert",
+    "Namib-Wüste"
+   ]
+  },
+  {
+   "id": "libyan_desert",
+   "name": "Libyan Desert",
+   "fam": 2,
+   "aliases": [
+    "Libyan",
+    "Eastern Sahara"
+   ]
+  },
+  {
+   "id": "western_desert",
+   "name": "Western Desert (Egypt)",
+   "fam": 2,
+   "aliases": [
+    "Western Desert",
+    "Egyptian Western Desert",
+    "Western Desert of Egypt"
+   ]
+  },
+  {
+   "id": "eastern_desert",
+   "name": "Eastern Desert",
+   "fam": 2,
+   "aliases": [
+    "Arabian Desert of Egypt",
+    "Eastern Desert of Egypt",
+    "Red Sea Desert"
+   ]
+  },
+  {
+   "id": "nubian_desert",
+   "name": "Nubian Desert",
+   "fam": 2,
+   "aliases": [
+    "Nubian"
+   ]
+  },
+  {
+   "id": "bayuda_desert",
+   "name": "Bayuda Desert",
+   "fam": 1,
+   "aliases": [
+    "Bayuda"
+   ]
+  },
+  {
+   "id": "white_desert",
+   "name": "White Desert",
+   "fam": 2,
+   "aliases": [
+    "Sahara el Beyda",
+    "White Desert National Park",
+    "Sahara el Beida"
+   ]
+  },
+  {
+   "id": "black_desert_egypt",
+   "name": "Black Desert (Egypt)",
+   "fam": 1,
+   "aliases": [
+    "Egyptian Black Desert",
+    "Sahara Suda"
+   ]
+  },
+  {
+   "id": "tenere",
+   "name": "Ténéré",
+   "fam": 2,
+   "aliases": [
+    "Tenere Desert"
+   ]
+  },
+  {
+   "id": "tanezrouft",
+   "name": "Tanezrouft",
+   "fam": 1,
+   "aliases": [
+    "Tanezrouft Desert",
+    "Land of Thirst"
+   ]
+  },
+  {
+   "id": "el_djouf",
+   "name": "El Djouf",
+   "fam": 1,
+   "aliases": [
+    "Djouf",
+    "Majabat al-Koubra",
+    "El Djouf Desert"
+   ]
+  },
+  {
+   "id": "djurab_desert",
+   "name": "Djurab Desert",
+   "fam": 1,
+   "aliases": [
+    "Djourab",
+    "Djurab",
+    "Erg du Djourab"
+   ]
+  },
+  {
+   "id": "tin_toumma_desert",
+   "name": "Tin-Toumma Desert",
+   "fam": 1,
+   "aliases": [
+    "Tin Toumma"
+   ]
+  },
+  {
+   "id": "great_sand_sea",
+   "name": "Great Sand Sea",
+   "fam": 1,
+   "aliases": [
+    "Egyptian Sand Sea",
+    "Calanshio Sand Sea"
+   ]
+  },
+  {
+   "id": "grand_erg_oriental",
+   "name": "Grand Erg Oriental",
+   "fam": 1,
+   "aliases": [
+    "Great Eastern Erg"
+   ]
+  },
+  {
+   "id": "grand_erg_occidental",
+   "name": "Grand Erg Occidental",
+   "fam": 1,
+   "aliases": [
+    "Great Western Erg"
+   ]
+  },
+  {
+   "id": "erg_chebbi",
+   "name": "Erg Chebbi",
+   "fam": 1,
+   "aliases": [
+    "Merzouga dunes"
+   ]
+  },
+  {
+   "id": "erg_chech",
+   "name": "Erg Chech",
+   "fam": 1,
+   "aliases": [
+    "Erg Chech desert"
+   ]
+  },
+  {
+   "id": "ubari_sand_sea",
+   "name": "Ubari Sand Sea",
+   "fam": 1,
+   "aliases": [
+    "Awbari Sand Sea",
+    "Ubari Desert",
+    "Idehan Ubari"
+   ]
+  },
+  {
+   "id": "murzuq_desert",
+   "name": "Murzuq Desert",
+   "fam": 1,
+   "aliases": [
+    "Idehan Murzuq",
+    "Murzuk Desert"
+   ]
+  },
+  {
+   "id": "rebiana_sand_sea",
+   "name": "Rebiana Sand Sea",
+   "fam": 1,
+   "aliases": [
+    "Rebiana"
+   ]
+  },
+  {
+   "id": "atlantic_coastal_desert",
+   "name": "Atlantic Coastal Desert",
+   "fam": 1
+  },
+  {
+   "id": "ferlo_desert",
+   "name": "Ferlo Desert",
+   "fam": 1,
+   "aliases": [
+    "Ferlo"
+   ]
+  },
+  {
+   "id": "lompoul_desert",
+   "name": "Lompoul Desert",
+   "fam": 1,
+   "aliases": [
+    "Lompoul"
+   ]
+  },
+  {
+   "id": "danakil_desert",
+   "name": "Danakil Desert",
+   "fam": 2,
+   "aliases": [
+    "Danakil",
+    "Danakil Depression",
+    "Afar Desert"
+   ]
+  },
+  {
+   "id": "ogaden_desert",
+   "name": "Ogaden Desert",
+   "fam": 1,
+   "aliases": [
+    "Ogaden"
+   ]
+  },
+  {
+   "id": "guban_desert",
+   "name": "Guban Desert",
+   "fam": 1,
+   "aliases": [
+    "Guban"
+   ]
+  },
+  {
+   "id": "grand_bara_desert",
+   "name": "Grand Bara Desert",
+   "fam": 1,
+   "aliases": [
+    "Grand Bara"
+   ]
+  },
+  {
+   "id": "eritrean_coastal_desert",
+   "name": "Eritrean Coastal Desert",
+   "fam": 1
+  },
+  {
+   "id": "chalbi_desert",
+   "name": "Chalbi Desert",
+   "fam": 1,
+   "aliases": [
+    "Chalbi"
+   ]
+  },
+  {
+   "id": "nyiri_desert",
+   "name": "Nyiri Desert",
+   "fam": 1,
+   "aliases": [
+    "Taru Desert",
+    "Nyiri"
+   ]
+  },
+  {
+   "id": "karoo",
+   "name": "Karoo",
+   "fam": 2,
+   "aliases": [
+    "Great Karoo",
+    "Karoo Desert",
+    "Karroo"
+   ]
+  },
+  {
+   "id": "succulent_karoo",
+   "name": "Succulent Karoo",
+   "fam": 1
+  },
+  {
+   "id": "nama_karoo",
+   "name": "Nama Karoo",
+   "fam": 1
+  },
+  {
+   "id": "tankwa_karoo",
+   "name": "Tankwa Karoo",
+   "fam": 1,
+   "aliases": [
+    "Tankwa Desert"
+   ]
+  },
+  {
+   "id": "kaokoveld_desert",
+   "name": "Kaokoveld Desert",
+   "fam": 1,
+   "aliases": [
+    "Kaokoveld"
+   ]
+  },
+  {
+   "id": "mocamedes_desert",
+   "name": "Moçâmedes Desert",
+   "fam": 1,
+   "aliases": [
+    "Mossamedes Desert",
+    "Namibe Desert"
+   ]
+  },
+  {
+   "id": "red_desert_south_africa",
+   "name": "Red Desert (South Africa)",
+   "fam": 1,
+   "aliases": [
+    "Red Desert Nature Reserve"
+   ]
+  },
+  {
+   "id": "arabian_desert",
+   "name": "Arabian Desert",
+   "fam": 4,
+   "aliases": [
+    "Arabian",
+    "Arabian Peninsula Desert"
+   ]
+  },
+  {
+   "id": "rub_al_khali",
+   "name": "Rub' al Khali",
+   "fam": 3,
+   "aliases": [
+    "Empty Quarter",
+    "Ar-Rub al-Khali"
+   ]
+  },
+  {
+   "id": "nafud",
+   "name": "Nafud",
+   "fam": 2,
+   "aliases": [
+    "Nefud",
+    "Great Nafud",
+    "An Nafud",
+    "Nefud Desert",
+    "Nafud Desert"
+   ]
+  },
+  {
+   "id": "ad_dahna_desert",
+   "name": "Ad-Dahna Desert",
+   "fam": 1,
+   "aliases": [
+    "Dahna",
+    "Al-Dahna",
+    "Ad Dahna",
+    "Dahna Desert"
+   ]
+  },
+  {
+   "id": "al_jafurah",
+   "name": "Al Jafurah",
+   "fam": 1,
+   "aliases": [
+    "Jafurah Desert",
+    "Jafura"
+   ]
+  },
+  {
+   "id": "ramlat_al_sabatayn",
+   "name": "Ramlat al-Sab'atayn",
+   "fam": 1,
+   "aliases": [
+    "Sayhad",
+    "Ramlat as-Sab'atayn"
+   ]
+  },
+  {
+   "id": "wahiba_sands",
+   "name": "Wahiba Sands",
+   "fam": 1,
+   "aliases": [
+    "Sharqiya Sands",
+    "Ramlat al-Wahiba"
+   ]
+  },
+  {
+   "id": "al_khatim_desert",
+   "name": "Al Khatim Desert",
+   "fam": 1,
+   "aliases": [
+    "Al Khatim"
+   ]
+  },
+  {
+   "id": "syrian_desert",
+   "name": "Syrian Desert",
+   "fam": 2,
+   "aliases": [
+    "Badiyat al-Sham",
+    "Syro-Arabian Desert"
+   ]
+  },
+  {
+   "id": "black_desert_jordan",
+   "name": "Black Desert (Jordan)",
+   "fam": 1,
+   "aliases": [
+    "Harrat al-Sham",
+    "Harrat ash Shamah",
+    "Jordanian Black Desert"
+   ]
+  },
+  {
+   "id": "negev",
+   "name": "Negev",
+   "fam": 3,
+   "aliases": [
+    "Negev Desert",
+    "Naqab",
+    "Negeb"
+   ]
+  },
+  {
+   "id": "judaean_desert",
+   "name": "Judaean Desert",
+   "fam": 2,
+   "aliases": [
+    "Judean Desert",
+    "Desert of Judah",
+    "Wilderness of Judea",
+    "Judaean Wilderness"
+   ]
+  },
+  {
+   "id": "sinai_desert",
+   "name": "Sinai Desert",
+   "fam": 3,
+   "aliases": [
+    "Sinai",
+    "Sinai Peninsula Desert"
+   ]
+  },
+  {
+   "id": "arabah_desert",
+   "name": "Arabah Desert",
+   "fam": 1,
+   "aliases": [
+    "Arava",
+    "Wadi Araba",
+    "Arabah"
+   ]
+  },
+  {
+   "id": "karap_nar_desert",
+   "name": "Karapınar Desert",
+   "fam": 1,
+   "aliases": [
+    "Karapinar"
+   ]
+  },
+  {
+   "id": "dasht_e_kavir",
+   "name": "Dasht-e Kavir",
+   "fam": 2,
+   "aliases": [
+    "Great Salt Desert",
+    "Kavir-e Namak",
+    "Dasht-i-Kavir",
+    "Kavir Desert"
+   ]
+  },
+  {
+   "id": "dasht_e_lut",
+   "name": "Dasht-e Lut",
+   "fam": 2,
+   "aliases": [
+    "Lut Desert",
+    "Lut",
+    "Dasht-i-Lut"
+   ]
+  },
+  {
+   "id": "maranjab_desert",
+   "name": "Maranjab Desert",
+   "fam": 1,
+   "aliases": [
+    "Maranjab"
+   ]
+  },
+  {
+   "id": "polond_desert",
+   "name": "Polond Desert",
+   "fam": 1,
+   "aliases": [
+    "Polond"
+   ]
+  },
+  {
+   "id": "dasht_e_margo",
+   "name": "Dasht-e Margo",
+   "fam": 1,
+   "aliases": [
+    "Margo Desert",
+    "Dasht-i-Margo",
+    "Desert of Death"
+   ]
+  },
+  {
+   "id": "registan_desert",
+   "name": "Registan Desert",
+   "fam": 1,
+   "aliases": [
+    "Rigestan",
+    "Registan"
+   ]
+  },
+  {
+   "id": "dasht_e_naomid",
+   "name": "Dasht-e Naomid",
+   "fam": 1,
+   "aliases": [
+    "Desert of Despair",
+    "Dasht-i-Naomid"
+   ]
+  },
+  {
+   "id": "dasht_e_khash",
+   "name": "Dasht-e Khash",
+   "fam": 1,
+   "aliases": [
+    "Khash Desert",
+    "Dasht-i-Khash"
+   ]
+  },
+  {
+   "id": "kharan_desert",
+   "name": "Kharan Desert",
+   "fam": 1,
+   "aliases": [
+    "Kharan"
+   ]
+  },
+  {
+   "id": "thal_desert",
+   "name": "Thal Desert",
+   "fam": 1,
+   "aliases": [
+    "Thal"
+   ]
+  },
+  {
+   "id": "cholistan_desert",
+   "name": "Cholistan Desert",
+   "fam": 1,
+   "aliases": [
+    "Cholistan",
+    "Rohi"
+   ]
+  },
+  {
+   "id": "indus_valley_desert",
+   "name": "Indus Valley Desert",
+   "fam": 1
+  },
+  {
+   "id": "katpana_desert",
+   "name": "Katpana Desert",
+   "fam": 1,
+   "aliases": [
+    "Cold Desert Skardu",
+    "Katpana"
+   ]
+  },
+  {
+   "id": "sarfaranga_desert",
+   "name": "Sarfaranga Desert",
+   "fam": 1,
+   "aliases": [
+    "Sarfaranga Cold Desert",
+    "Sarfaranga"
+   ]
+  },
+  {
+   "id": "thar_desert",
+   "name": "Thar Desert",
+   "fam": 3,
+   "aliases": [
+    "Thar",
+    "Great Indian Desert",
+    "Marusthali",
+    "Marusthal"
+   ]
+  },
+  {
+   "id": "ladakh_cold_desert",
+   "name": "Ladakh Cold Desert",
+   "fam": 1,
+   "aliases": [
+    "Ladakh desert",
+    "Cold Desert of Ladakh"
+   ]
+  },
+  {
+   "id": "spiti_cold_desert",
+   "name": "Spiti Cold Desert",
+   "fam": 1,
+   "aliases": [
+    "Spiti desert"
+   ]
+  },
+  {
+   "id": "karakum_desert",
+   "name": "Karakum Desert",
+   "fam": 2,
+   "aliases": [
+    "Karakum",
+    "Garagum",
+    "Karakoum",
+    "Black Sand Desert"
+   ]
+  },
+  {
+   "id": "kyzylkum_desert",
+   "name": "Kyzylkum Desert",
+   "fam": 2,
+   "aliases": [
+    "Kyzylkum",
+    "Qizilqum",
+    "Kizilkum",
+    "Red Sand Desert"
+   ]
+  },
+  {
+   "id": "aralkum_desert",
+   "name": "Aralkum Desert",
+   "fam": 1,
+   "aliases": [
+    "Aralkum",
+    "Aral Karakum"
+   ]
+  },
+  {
+   "id": "betpak_dala",
+   "name": "Betpak-Dala",
+   "fam": 1,
+   "aliases": [
+    "Hunger Steppe Desert"
+   ]
+  },
+  {
+   "id": "moiynkum_desert",
+   "name": "Moiynkum Desert",
+   "fam": 1,
+   "aliases": [
+    "Moyynkum",
+    "Muyunkum",
+    "Moiynkum"
+   ]
+  },
+  {
+   "id": "taukum_desert",
+   "name": "Taukum Desert",
+   "fam": 1,
+   "aliases": [
+    "Taukum"
+   ]
+  },
+  {
+   "id": "sary_ishikotrau",
+   "name": "Sary-Ishikotrau",
+   "fam": 1,
+   "aliases": [
+    "Saryesik-Atyrau"
+   ]
+  },
+  {
+   "id": "ustyurt_plateau",
+   "name": "Ustyurt Plateau",
+   "fam": 1,
+   "aliases": [
+    "Ustyurt",
+    "Ustyurt Desert"
+   ]
+  },
+  {
+   "id": "ryn_desert",
+   "name": "Ryn Desert",
+   "fam": 1,
+   "aliases": [
+    "Naryn Sands",
+    "Ryn-Peski"
+   ]
+  },
+  {
+   "id": "chara_sands",
+   "name": "Chara Sands",
+   "fam": 1,
+   "aliases": [
+    "Chara Desert",
+    "Charskiye Peski"
+   ]
+  },
+  {
+   "id": "kalmykia_semi_desert",
+   "name": "Kalmykia Semi-Desert",
+   "fam": 1,
+   "aliases": [
+    "Black Lands",
+    "Chyornye Zemli"
+   ]
+  },
+  {
+   "id": "gobi",
+   "name": "Gobi",
+   "fam": 5,
+   "aliases": [
+    "Gobi Desert",
+    "Gobi-Wüste",
+    "desierto de Gobi"
+   ]
+  },
+  {
+   "id": "taklamakan",
+   "name": "Taklamakan",
+   "fam": 3,
+   "aliases": [
+    "Taklamakan Desert",
+    "Taklimakan",
+    "Teklimakan"
+   ]
+  },
+  {
+   "id": "badain_jaran_desert",
+   "name": "Badain Jaran Desert",
+   "fam": 1,
+   "aliases": [
+    "Badain Jaran",
+    "Badanjilin"
+   ]
+  },
+  {
+   "id": "tengger_desert",
+   "name": "Tengger Desert",
+   "fam": 1,
+   "aliases": [
+    "Tengger"
+   ]
+  },
+  {
+   "id": "ulan_buh_desert",
+   "name": "Ulan Buh Desert",
+   "fam": 1,
+   "aliases": [
+    "Ulan Buh"
+   ]
+  },
+  {
+   "id": "kubuqi_desert",
+   "name": "Kubuqi Desert",
+   "fam": 1,
+   "aliases": [
+    "Hobq Desert",
+    "Kubuqi",
+    "Hobq"
+   ]
+  },
+  {
+   "id": "mu_us_desert",
+   "name": "Mu Us Desert",
+   "fam": 1,
+   "aliases": [
+    "Mu Us",
+    "Maowusu",
+    "Ordos Desert"
+   ]
+  },
+  {
+   "id": "kumtag_desert",
+   "name": "Kumtag Desert",
+   "fam": 1,
+   "aliases": [
+    "Kumtag"
+   ]
+  },
+  {
+   "id": "gurbantunggut_desert",
+   "name": "Gurbantünggüt Desert",
+   "fam": 1,
+   "aliases": [
+    "Gurbantunggut",
+    "Dzungarian Desert",
+    "Gurbantonggut"
+   ]
+  },
+  {
+   "id": "lop_desert",
+   "name": "Lop Desert",
+   "fam": 1,
+   "aliases": [
+    "Lop Nur Desert",
+    "Lop"
+   ]
+  },
+  {
+   "id": "qaidam_desert",
+   "name": "Qaidam Desert",
+   "fam": 1,
+   "aliases": [
+    "Qaidam Basin desert",
+    "Tsaidam"
+   ]
+  },
+  {
+   "id": "hami_desert",
+   "name": "Hami Desert",
+   "fam": 1,
+   "aliases": [
+    "Gashun Gobi",
+    "Hami"
+   ]
+  },
+  {
+   "id": "horqin_sandy_land",
+   "name": "Horqin Sandy Land",
+   "fam": 1,
+   "aliases": [
+    "Horqin Desert",
+    "Horqin"
+   ]
+  },
+  {
+   "id": "otindag_desert",
+   "name": "Otindag Desert",
+   "fam": 1,
+   "aliases": [
+    "Hunshandake",
+    "Hunshandake Desert",
+    "Otindag Sandy Land"
+   ]
+  },
+  {
+   "id": "alxa_desert",
+   "name": "Alxa Desert",
+   "fam": 1,
+   "aliases": [
+    "Alashan Desert",
+    "Alxa Plateau",
+    "Alashan"
+   ]
+  },
+  {
+   "id": "bromo_sand_sea",
+   "name": "Bromo Sand Sea",
+   "fam": 1,
+   "aliases": [
+    "Tengger Sand Sea",
+    "Lautan Pasir"
+   ]
+  },
+  {
+   "id": "great_victoria_desert",
+   "name": "Great Victoria Desert",
+   "fam": 3,
+   "aliases": [
+    "Great Victoria"
+   ]
+  },
+  {
+   "id": "great_sandy_desert",
+   "name": "Great Sandy Desert (Australia)",
+   "fam": 3,
+   "aliases": [
+    "Great Sandy Desert",
+    "Great Sandy"
+   ]
+  },
+  {
+   "id": "little_sandy_desert",
+   "name": "Little Sandy Desert",
+   "fam": 1,
+   "aliases": [
+    "Little Sandy"
+   ]
+  },
+  {
+   "id": "gibson_desert",
+   "name": "Gibson Desert",
+   "fam": 2,
+   "aliases": [
+    "Gibson"
+   ]
+  },
+  {
+   "id": "tanami_desert",
+   "name": "Tanami Desert",
+   "fam": 2,
+   "aliases": [
+    "Tanami"
+   ]
+  },
+  {
+   "id": "simpson_desert",
+   "name": "Simpson Desert",
+   "fam": 3,
+   "aliases": [
+    "Simpson"
+   ]
+  },
+  {
+   "id": "strzelecki_desert",
+   "name": "Strzelecki Desert",
+   "fam": 1,
+   "aliases": [
+    "Strzelecki",
+    "Strezlecki Desert"
+   ]
+  },
+  {
+   "id": "sturt_stony_desert",
+   "name": "Sturt Stony Desert",
+   "fam": 1,
+   "aliases": [
+    "Sturt's Stony Desert",
+    "Sturt Stony"
+   ]
+  },
+  {
+   "id": "tirari_desert",
+   "name": "Tirari Desert",
+   "fam": 1,
+   "aliases": [
+    "Tirari"
+   ]
+  },
+  {
+   "id": "pedirka_desert",
+   "name": "Pedirka Desert",
+   "fam": 1,
+   "aliases": [
+    "Pedirka"
+   ]
+  },
+  {
+   "id": "great_australian_desert",
+   "name": "Great Australian Desert",
+   "fam": 1,
+   "aliases": [
+    "Australian Desert"
+   ]
+  },
+  {
+   "id": "little_desert",
+   "name": "Little Desert",
+   "fam": 1,
+   "aliases": [
+    "Little Desert National Park"
+   ]
+  },
+  {
+   "id": "big_desert",
+   "name": "Big Desert",
+   "fam": 1,
+   "aliases": [
+    "Big Desert Wilderness"
+   ]
+  },
+  {
+   "id": "painted_desert_australia",
+   "name": "Painted Desert (Australia)",
+   "fam": 1,
+   "aliases": [
+    "Arckaringa Painted Desert",
+    "Painted Hills of Arckaringa"
+   ]
+  },
+  {
+   "id": "kau_desert",
+   "name": "Ka'ū Desert",
+   "fam": 1
+  },
+  {
+   "id": "mojave_desert",
+   "name": "Mojave Desert",
+   "fam": 4,
+   "aliases": [
+    "Mojave",
+    "Mohave Desert",
+    "Mohave",
+    "desierto de Mojave"
+   ]
+  },
+  {
+   "id": "sonoran_desert",
+   "name": "Sonoran Desert",
+   "fam": 4,
+   "aliases": [
+    "Sonoran",
+    "Sonora Desert",
+    "Desierto de Sonora",
+    "Desierto Sonorense"
+   ]
+  },
+  {
+   "id": "chihuahuan_desert",
+   "name": "Chihuahuan Desert",
+   "fam": 3,
+   "aliases": [
+    "Chihuahuan",
+    "Chihuahua Desert",
+    "Desierto Chihuahuense",
+    "Desierto de Chihuahua"
+   ]
+  },
+  {
+   "id": "great_basin_desert",
+   "name": "Great Basin Desert",
+   "fam": 3,
+   "aliases": [
+    "Great Basin"
+   ]
+  },
+  {
+   "id": "colorado_desert",
+   "name": "Colorado Desert",
+   "fam": 2,
+   "aliases": [
+    "Low Desert"
+   ]
+  },
+  {
+   "id": "painted_desert",
+   "name": "Painted Desert",
+   "fam": 3,
+   "aliases": [
+    "Painted Desert Arizona"
+   ]
+  },
+  {
+   "id": "black_rock_desert",
+   "name": "Black Rock Desert",
+   "fam": 2,
+   "aliases": [
+    "Black Rock",
+    "Black Rock Playa"
+   ]
+  },
+  {
+   "id": "great_salt_lake_desert",
+   "name": "Great Salt Lake Desert",
+   "fam": 2,
+   "aliases": [
+    "Salt Lake Desert"
+   ]
+  },
+  {
+   "id": "red_desert",
+   "name": "Red Desert (Wyoming)",
+   "fam": 1,
+   "aliases": [
+    "Red Desert",
+    "Great Divide Basin desert"
+   ]
+  },
+  {
+   "id": "owyhee_desert",
+   "name": "Owyhee Desert",
+   "fam": 1,
+   "aliases": [
+    "Owyhee"
+   ]
+  },
+  {
+   "id": "alvord_desert",
+   "name": "Alvord Desert",
+   "fam": 1,
+   "aliases": [
+    "Alvord"
+   ]
+  },
+  {
+   "id": "smoke_creek_desert",
+   "name": "Smoke Creek Desert",
+   "fam": 1,
+   "aliases": [
+    "Smoke Creek"
+   ]
+  },
+  {
+   "id": "forty_mile_desert",
+   "name": "Forty Mile Desert",
+   "fam": 1,
+   "aliases": [
+    "Carson Desert",
+    "Carson Sink"
+   ]
+  },
+  {
+   "id": "sevier_desert",
+   "name": "Sevier Desert",
+   "fam": 1,
+   "aliases": [
+    "Sevier"
+   ]
+  },
+  {
+   "id": "escalante_desert",
+   "name": "Escalante Desert",
+   "fam": 1,
+   "aliases": [
+    "Escalante"
+   ]
+  },
+  {
+   "id": "san_rafael_desert",
+   "name": "San Rafael Desert",
+   "fam": 1,
+   "aliases": [
+    "San Rafael"
+   ]
+  },
+  {
+   "id": "oregon_high_desert",
+   "name": "Oregon High Desert",
+   "fam": 1,
+   "aliases": [
+    "High Desert of Oregon",
+    "Great Sandy Desert (Oregon)",
+    "Oregon Great Sandy Desert"
+   ]
+  },
+  {
+   "id": "high_desert_california",
+   "name": "High Desert (California)",
+   "fam": 1,
+   "aliases": [
+    "High Desert",
+    "California High Desert"
+   ]
+  },
+  {
+   "id": "amargosa_desert",
+   "name": "Amargosa Desert",
+   "fam": 1,
+   "aliases": [
+    "Amargosa"
+   ]
+  },
+  {
+   "id": "yuha_desert",
+   "name": "Yuha Desert",
+   "fam": 1,
+   "aliases": [
+    "Yuha"
+   ]
+  },
+  {
+   "id": "yuma_desert",
+   "name": "Yuma Desert",
+   "fam": 1
+  },
+  {
+   "id": "lechuguilla_desert",
+   "name": "Lechuguilla Desert",
+   "fam": 1,
+   "aliases": [
+    "Lechuguilla"
+   ]
+  },
+  {
+   "id": "tule_desert",
+   "name": "Tule Desert",
+   "fam": 1
+  },
+  {
+   "id": "gran_desierto_de_altar",
+   "name": "Gran Desierto de Altar",
+   "fam": 1,
+   "aliases": [
+    "Altar Desert",
+    "Gran Desierto",
+    "Desierto de Altar"
+   ]
+  },
+  {
+   "id": "vizcaino_desert",
+   "name": "Vizcaíno Desert",
+   "fam": 1,
+   "aliases": [
+    "Vizcaino",
+    "Desierto de Vizcaíno"
+   ]
+  },
+  {
+   "id": "baja_california_desert",
+   "name": "Baja California Desert",
+   "fam": 1,
+   "aliases": [
+    "Baja Desert",
+    "Desierto de Baja California"
+   ]
+  },
+  {
+   "id": "trans_pecos_desert",
+   "name": "Trans-Pecos Desert",
+   "fam": 1,
+   "aliases": [
+    "Trans-Pecos"
+   ]
+  },
+  {
+   "id": "white_sands",
+   "name": "White Sands",
+   "fam": 2,
+   "aliases": [
+    "White Sands Desert",
+    "White Sands dune field",
+    "White Sands National Park"
+   ]
+  },
+  {
+   "id": "jornada_del_muerto",
+   "name": "Jornada del Muerto",
+   "fam": 1,
+   "aliases": [
+    "Jornada del Muerto Desert"
+   ]
+  },
+  {
+   "id": "y_p_desert",
+   "name": "Y P Desert",
+   "fam": 1
+  },
+  {
+   "id": "great_kobuk_sand_dunes",
+   "name": "Great Kobuk Sand Dunes",
+   "fam": 1,
+   "aliases": [
+    "Kobuk Sand Dunes",
+    "Kobuk Desert"
+   ]
+  },
+  {
+   "id": "carcross_desert",
+   "name": "Carcross Desert",
+   "fam": 1,
+   "aliases": [
+    "Carcross"
+   ]
+  },
+  {
+   "id": "desert_of_maine",
+   "name": "Desert of Maine",
+   "fam": 1
+  },
+  {
+   "id": "atacama",
+   "name": "Atacama",
+   "fam": 4,
+   "aliases": [
+    "Atacama Desert",
+    "Desierto de Atacama"
+   ]
+  },
+  {
+   "id": "sechura_desert",
+   "name": "Sechura Desert",
+   "fam": 2,
+   "aliases": [
+    "Sechura"
+   ]
+  },
+  {
+   "id": "patagonian_desert",
+   "name": "Patagonian Desert",
+   "fam": 3,
+   "aliases": [
+    "Patagonian Steppe",
+    "Patagonia Desert",
+    "Desierto Patagónico",
+    "Patagonian"
+   ]
+  },
+  {
+   "id": "monte_desert",
+   "name": "Monte Desert",
+   "fam": 1
+  },
+  {
+   "id": "la_guajira_desert",
+   "name": "La Guajira Desert",
+   "fam": 1,
+   "aliases": [
+    "Guajira Desert",
+    "Desierto de La Guajira"
+   ]
+  },
+  {
+   "id": "tatacoa_desert",
+   "name": "Tatacoa Desert",
+   "fam": 1,
+   "aliases": [
+    "Tatacoa",
+    "Desierto de la Tatacoa"
+   ]
+  },
+  {
+   "id": "medanos_de_coro",
+   "name": "Médanos de Coro",
+   "fam": 1,
+   "aliases": [
+    "Coro Desert",
+    "Coro dunes"
+   ]
+  },
+  {
+   "id": "jalapao",
+   "name": "Jalapão",
+   "fam": 1,
+   "aliases": [
+    "Jalapão Desert"
+   ]
+  },
+  {
+   "id": "puna_de_atacama",
+   "name": "Puna de Atacama",
+   "fam": 1,
+   "aliases": [
+    "Atacama Plateau",
+    "Puna Atacama"
+   ]
+  },
+  {
+   "id": "tabernas_desert",
+   "name": "Tabernas Desert",
+   "fam": 2,
+   "aliases": [
+    "Tabernas",
+    "Desierto de Tabernas"
+   ]
+  },
+  {
+   "id": "bardenas_reales",
+   "name": "Bardenas Reales",
+   "fam": 1,
+   "aliases": [
+    "Bardenas"
+   ]
+  },
+  {
+   "id": "monegros_desert",
+   "name": "Monegros Desert",
+   "fam": 1,
+   "aliases": [
+    "Los Monegros",
+    "Monegros"
+   ]
+  },
+  {
+   "id": "accona_desert",
+   "name": "Accona Desert",
+   "fam": 1,
+   "aliases": [
+    "Deserto di Accona",
+    "Accona"
+   ]
+  },
+  {
+   "id": "oltenian_sahara",
+   "name": "Oltenian Sahara",
+   "fam": 1,
+   "aliases": [
+    "Sahara of Oltenia",
+    "Saharei Oltene"
+   ]
+  },
+  {
+   "id": "deliblato_sands",
+   "name": "Deliblato Sands",
+   "fam": 1,
+   "aliases": [
+    "Deliblatska Peščara",
+    "Banat Sands"
+   ]
+  },
+  {
+   "id": "b_edow_desert",
+   "name": "Błędów Desert",
+   "fam": 1,
+   "aliases": [
+    "Bledow Desert",
+    "Pustynia Błędowska",
+    "Błędowska Desert",
+    "Polish Sahara"
+   ]
+  },
+  {
+   "id": "oleshky_sands",
+   "name": "Oleshky Sands",
+   "fam": 1,
+   "aliases": [
+    "Oleshky Desert",
+    "Aleshky Sands",
+    "Oleshkivski Pisky"
+   ]
+  },
+  {
+   "id": "lieberose_desert",
+   "name": "Lieberose Desert",
+   "fam": 1,
+   "aliases": [
+    "Lieberoser Wüste"
+   ]
+  },
+  {
+   "id": "oda_ahraun",
+   "name": "Ódáðahraun",
+   "fam": 1,
+   "aliases": [
+    "Odadahraun"
+   ]
+  },
+  {
+   "id": "desert_of_wales",
+   "name": "Desert of Wales",
+   "fam": 1,
+   "aliases": [
+    "Green Desert of Wales",
+    "Elenydd"
+   ]
+  },
+  {
+   "id": "antarctic_desert",
+   "name": "Antarctic Desert",
+   "fam": 4,
+   "aliases": [
+    "Antarctica",
+    "Antarctic polar desert",
+    "Antarctic"
+   ]
+  },
+  {
+   "id": "arctic_desert",
+   "name": "Arctic Desert",
+   "fam": 3,
+   "aliases": [
+    "Arctic polar desert",
+    "Arctic"
+   ]
+  },
+  {
+   "id": "mcmurdo_dry_valleys",
+   "name": "McMurdo Dry Valleys",
+   "fam": 2,
+   "aliases": [
+    "Dry Valleys",
+    "McMurdo Desert"
+   ]
+  },
+  {
+   "id": "meyer_desert",
+   "name": "Meyer Desert",
+   "fam": 1,
+   "aliases": [
+    "Meyer"
+   ]
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Dessert",
+   "note": "spelling trap: a sweet course, not a desert"
+  },
+  {
+   "name": "Desert",
+   "note": "the category itself, not a named desert"
+  },
+  {
+   "name": "Sahel",
+   "note": "semi-arid belt south of the Sahara, not a desert"
+  },
+  {
+   "name": "Savanna",
+   "note": "grassland biome"
+  },
+  {
+   "name": "Steppe",
+   "note": "grassland biome"
+  },
+  {
+   "name": "Tundra",
+   "note": "biome; Arctic Desert is the accepted answer"
+  },
+  {
+   "name": "Outback",
+   "note": "Australian region, not a named desert"
+  },
+  {
+   "name": "The Outback",
+   "note": "Australian region, not a named desert"
+  },
+  {
+   "name": "Prairie",
+   "note": "grassland"
+  },
+  {
+   "name": "Great Plains",
+   "note": "grassland region"
+  },
+  {
+   "name": "Serengeti",
+   "note": "savanna in Tanzania"
+  },
+  {
+   "name": "Okavango Delta",
+   "note": "inland delta in the Kalahari, not a desert"
+  },
+  {
+   "name": "Okavango",
+   "note": "inland delta in the Kalahari, not a desert"
+  },
+  {
+   "name": "Grand Canyon",
+   "note": "canyon, not a desert"
+  },
+  {
+   "name": "Monument Valley",
+   "note": "valley on the Colorado Plateau, not a named desert"
+  },
+  {
+   "name": "Uluru",
+   "note": "rock formation"
+  },
+  {
+   "name": "Ayers Rock",
+   "note": "rock formation"
+  },
+  {
+   "name": "Joshua Tree",
+   "note": "national park, not a desert"
+  },
+  {
+   "name": "Joshua Tree National Park",
+   "note": "national park spanning Mojave and Colorado deserts"
+  },
+  {
+   "name": "Coachella Valley",
+   "note": "valley in the Colorado Desert"
+  },
+  {
+   "name": "Palm Springs",
+   "note": "city"
+  },
+  {
+   "name": "Las Vegas",
+   "note": "city in the Mojave"
+  },
+  {
+   "name": "Phoenix",
+   "note": "city in the Sonoran Desert"
+  },
+  {
+   "name": "Dubai",
+   "note": "city"
+  },
+  {
+   "name": "Timbuktu",
+   "note": "city"
+  },
+  {
+   "name": "Badlands",
+   "note": "eroded terrain, not a named desert"
+  },
+  {
+   "name": "Salar de Uyuni",
+   "note": "salt flat"
+  },
+  {
+   "name": "Uyuni",
+   "note": "salt flat"
+  },
+  {
+   "name": "Bonneville Salt Flats",
+   "note": "salt flat in the Great Salt Lake Desert"
+  },
+  {
+   "name": "Salt flat",
+   "note": "landform"
+  },
+  {
+   "name": "Atlas Mountains",
+   "note": "mountain range"
+  },
+  {
+   "name": "Hoggar Mountains",
+   "note": "mountain range in the Sahara"
+  },
+  {
+   "name": "Tibesti Mountains",
+   "note": "mountain range in the Sahara"
+  },
+  {
+   "name": "Tibetan Plateau",
+   "note": "high plateau, not a desert"
+  },
+  {
+   "name": "Altiplano",
+   "note": "high plateau"
+  },
+  {
+   "name": "Mesopotamia",
+   "note": "historical region"
+  },
+  {
+   "name": "Arizona",
+   "note": "US state"
+  },
+  {
+   "name": "Nevada",
+   "note": "US state"
+  },
+  {
+   "name": "Namibia",
+   "note": "country; the desert is the Namib"
+  },
+  {
+   "name": "Mongolia",
+   "note": "country; the desert is the Gobi"
+  },
+  {
+   "name": "Chile",
+   "note": "country"
+  },
+  {
+   "name": "Egypt",
+   "note": "country"
+  },
+  {
+   "name": "Libya",
+   "note": "country"
+  },
+  {
+   "name": "Arabia",
+   "note": "peninsula; the desert is the Arabian Desert"
+  },
+  {
+   "name": "Oasis",
+   "note": "landform"
+  },
+  {
+   "name": "Mirage",
+   "note": "optical phenomenon"
+  },
+  {
+   "name": "Dune",
+   "note": "landform"
+  },
+  {
+   "name": "Sand dune",
+   "note": "landform"
+  },
+  {
+   "name": "Erg",
+   "note": "generic term for a sand sea"
+  },
+  {
+   "name": "Wadi",
+   "note": "generic term for a dry riverbed"
+  },
+  {
+   "name": "Mesa",
+   "note": "landform"
+  },
+  {
+   "name": "Cactus",
+   "note": "plant"
+  },
+  {
+   "name": "Camel",
+   "note": "animal"
+  },
+  {
+   "name": "Tumbleweed",
+   "note": "plant"
+  },
+  {
+   "name": "Dust Bowl",
+   "note": "1930s drought era, not a desert"
+  },
+  {
+   "name": "Arrakis",
+   "note": "fictional planet from Dune"
+  },
+  {
+   "name": "Tatooine",
+   "note": "fictional planet from Star Wars"
+  },
+  {
+   "name": "Dune Sea",
+   "note": "fictional desert from Star Wars"
+  },
+  {
+   "name": "Jakku",
+   "note": "fictional desert planet"
+  },
+  {
+   "name": "Mars",
+   "note": "planet"
+  },
+  {
+   "name": "Moon",
+   "note": "not on Earth"
+  },
+  {
+   "name": "Desierto de los Leones",
+   "note": "national park in Mexico City; \"desierto\" here means a hermitage"
+  },
+  {
+   "name": "Petra",
+   "note": "ancient city"
+  },
+  {
+   "name": "Goby",
+   "note": "a fish; the desert is the Gobi"
+  },
+  {
+   "name": "Tahr",
+   "note": "a goat; the desert is the Thar"
+  },
+  {
+   "name": "Atacama Large Millimeter Array",
+   "note": "observatory"
+  },
+  {
+   "name": "Sonora",
+   "note": "Mexican state; the desert is the Sonoran"
+  },
+  {
+   "name": "Chihuahua",
+   "note": "Mexican state and dog breed; the desert is the Chihuahuan"
+  },
+  {
+   "name": "Great Rift Valley",
+   "note": "rift valley"
+  },
+  {
+   "name": "Rift Valley",
+   "note": "rift valley"
+  },
+  {
+   "name": "Dead Sea",
+   "note": "lake"
+  },
+  {
+   "name": "Red Sea",
+   "note": "sea"
+  },
+  {
+   "name": "Caspian Sea",
+   "note": "sea"
+  },
+  {
+   "name": "Aral Sea",
+   "note": "lake; the new desert is the Aralkum"
+  },
+  {
+   "name": "Lake Eyre",
+   "note": "lake in the Australian deserts"
+  },
+  {
+   "name": "Nullarbor Plain",
+   "note": "semi-arid limestone plain, not a named desert"
+  },
+  {
+   "name": "Nullarbor",
+   "note": "semi-arid limestone plain, not a named desert"
+  },
+  {
+   "name": "Mallee",
+   "note": "scrubland region"
+  },
+  {
+   "name": "Great Dividing Range",
+   "note": "mountain range"
+  },
+  {
+   "name": "Kimberley",
+   "note": "region"
+  },
+  {
+   "name": "Pilbara",
+   "note": "region"
+  },
+  {
+   "name": "Rocky Mountains",
+   "note": "mountain range"
+  },
+  {
+   "name": "Sierra Nevada",
+   "note": "mountain range"
+  },
+  {
+   "name": "Andes",
+   "note": "mountain range"
+  },
+  {
+   "name": "Himalayas",
+   "note": "mountain range"
+  },
+  {
+   "name": "Hindu Kush",
+   "note": "mountain range"
+  },
+  {
+   "name": "Kunlun Mountains",
+   "note": "mountain range"
+  },
+  {
+   "name": "Tian Shan",
+   "note": "mountain range"
+  },
+  {
+   "name": "Ural Mountains",
+   "note": "mountain range"
+  },
+  {
+   "name": "Siberia",
+   "note": "region"
+  },
+  {
+   "name": "Saudi Arabia",
+   "note": "country"
+  },
+  {
+   "name": "Oman",
+   "note": "country"
+  },
+  {
+   "name": "Iran",
+   "note": "country"
+  },
+  {
+   "name": "Kazakhstan",
+   "note": "country"
+  },
+  {
+   "name": "Turkmenistan",
+   "note": "country"
+  },
+  {
+   "name": "Australia",
+   "note": "continent and country"
+  },
+  {
+   "name": "Africa",
+   "note": "continent"
+  },
+  {
+   "name": "Asia",
+   "note": "continent"
+  },
+  {
+   "name": "Antarctic Ocean",
+   "note": "ocean"
+  },
+  {
+   "name": "Southern Ocean",
+   "note": "ocean"
+  },
+  {
+   "name": "Arctic Ocean",
+   "note": "ocean"
+  },
+  {
+   "name": "North Pole",
+   "note": "point, not a desert"
+  },
+  {
+   "name": "South Pole",
+   "note": "point on the Antarctic Desert, not a desert name"
+  },
+  {
+   "name": "Sea of Sand",
+   "note": "generic phrase"
+  },
+  {
+   "name": "Sand Sea",
+   "note": "generic term"
+  },
+  {
+   "name": "Valley of the Kings",
+   "note": "archaeological site"
+  },
+  {
+   "name": "Giza",
+   "note": "city"
+  },
+  {
+   "name": "Atlantis",
+   "note": "mythical"
+  },
+  {
+   "name": "Shangri-La",
+   "note": "fictional"
+  },
+  {
+   "name": "El Dorado",
+   "note": "mythical"
+  },
+  {
+   "name": "Wilderness",
+   "note": "generic term"
+  },
+  {
+   "name": "Badlands National Park",
+   "note": "national park"
+  },
+  {
+   "name": "Zion",
+   "note": "national park"
+  },
+  {
+   "name": "Arches",
+   "note": "national park"
+  },
+  {
+   "name": "Mesa Verde",
+   "note": "national park"
+  },
+  {
+   "name": "Petrified Forest",
+   "note": "national park on the Painted Desert"
+  },
+  {
+   "name": "Saguaro",
+   "note": "cactus and national park"
+  },
+  {
+   "name": "Moab",
+   "note": "town"
+  },
+  {
+   "name": "Burning Man",
+   "note": "festival held on the Black Rock Desert"
+  },
+  {
+   "name": "Coachella",
+   "note": "festival"
+  },
+  {
+   "name": "Kenya",
+   "note": "country"
+  },
+  {
+   "name": "Ethiopia",
+   "note": "country"
+  },
+  {
+   "name": "Somalia",
+   "note": "country"
+  },
+  {
+   "name": "Sudan",
+   "note": "country"
+  },
+  {
+   "name": "Siwa Oasis",
+   "note": "oasis in the Western Desert"
+  },
+  {
+   "name": "Arctic Circle",
+   "note": "line of latitude"
+  },
+  {
+   "name": "Antarctic Circle",
+   "note": "line of latitude"
+  },
+  {
+   "name": "Karakoram",
+   "note": "mountain range"
+  },
+  {
+   "name": "Pamir Mountains",
+   "note": "mountain range"
+  },
+  {
+   "name": "Sinai Peninsula",
+   "note": "peninsula; the desert is the Sinai Desert"
+  },
+  {
+   "name": "Nile",
+   "note": "river"
+  },
+  {
+   "name": "Nile Valley",
+   "note": "river valley"
+  },
+  {
+   "name": "Great Barrier Reef",
+   "note": "reef"
+  },
+  {
+   "name": "Kalahari Basin",
+   "note": "sedimentary basin; the desert is the Kalahari"
+  },
+  {
+   "name": "Chaco",
+   "note": "dry forest region of South America"
+  },
+  {
+   "name": "Gran Chaco",
+   "note": "dry forest region of South America"
+  },
+  {
+   "name": "Caatinga",
+   "note": "dry shrubland biome in Brazil"
+  },
+  {
+   "name": "Pampas",
+   "note": "grassland"
+  },
+  {
+   "name": "Llanos",
+   "note": "grassland"
+  }
+ ],
+ "unsure": [
+  "Death Valley",
+  "Wadi Rum",
+  "Rann of Kutch",
+  "Lençóis Maranhenses",
+  "Great American Desert",
+  "Colorado Plateau",
+  "Columbia Basin",
+  "Greenland",
+  "Cabo de Gata"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_deserts",
+  "https://en.wikipedia.org/wiki/List_of_deserts_by_area",
+  "https://en.wikipedia.org/wiki/List_of_North_American_deserts",
+  "https://en.wikipedia.org/wiki/Deserts_of_Australia",
+  "https://www.worldatlas.com/deserts/deserts-of-europe.html"
+ ]
+}
