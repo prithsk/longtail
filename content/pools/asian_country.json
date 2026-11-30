@@ -1,0 +1,953 @@
+{
+ "promptId": "asian_country",
+ "entries": [
+  {
+   "id": "afghanistan",
+   "name": "Afghanistan",
+   "aliases": [
+    "Afganistan",
+    "Afghanestan",
+    "Islamic Emirate of Afghanistan",
+    "Afghanistão"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "armenia",
+   "name": "Armenia",
+   "aliases": [
+    "Hayastan",
+    "Arménie",
+    "Armenien"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "azerbaijan",
+   "name": "Azerbaijan",
+   "aliases": [
+    "Azerbaidjan",
+    "Azerbaijan Republic",
+    "Azerbaiyán",
+    "Aserbaidschan",
+    "Azerbaijão",
+    "Azerbajan"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bahrain",
+   "name": "Bahrain",
+   "aliases": [
+    "Bahrein",
+    "Baréin",
+    "Bahrém"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bangladesh",
+   "name": "Bangladesh",
+   "aliases": [
+    "Bangladés"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bhutan",
+   "name": "Bhutan",
+   "aliases": [
+    "Bután",
+    "Bhoutan",
+    "Butão",
+    "Druk Yul"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "brunei",
+   "name": "Brunei",
+   "aliases": [
+    "Brunei Darussalam"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cambodia",
+   "name": "Cambodia",
+   "aliases": [
+    "Kampuchea",
+    "Camboya",
+    "Cambodge",
+    "Kambodscha",
+    "Camboja",
+    "Cambogia"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "china",
+   "name": "China",
+   "aliases": [
+    "People's Republic of China",
+    "PRC",
+    "Zhongguo",
+    "Chine",
+    "Cina",
+    "Chinese mainland",
+    "Mainland China"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "cyprus",
+   "name": "Cyprus",
+   "aliases": [
+    "Kypros",
+    "Chypre",
+    "Zypern",
+    "Chipre",
+    "Cipro",
+    "Kıbrıs",
+    "Republic of Cyprus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "egypt",
+   "name": "Egypt",
+   "aliases": [
+    "Misr",
+    "Égypte",
+    "Egipto",
+    "Ägypten",
+    "Egito",
+    "Egitto"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "georgia",
+   "name": "Georgia",
+   "aliases": [
+    "Sakartvelo",
+    "Géorgie",
+    "Georgien",
+    "Republic of Georgia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "india",
+   "name": "India",
+   "aliases": [
+    "Bharat",
+    "Inde",
+    "Indien",
+    "Hindustan",
+    "Republic of India"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "indonesia",
+   "name": "Indonesia",
+   "aliases": [
+    "Indonésie",
+    "Indonesien",
+    "Republik Indonesia"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "iran",
+   "name": "Iran",
+   "aliases": [
+    "Persia",
+    "Islamic Republic of Iran",
+    "Persien"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "iraq",
+   "name": "Iraq",
+   "aliases": [
+    "Irak",
+    "Iraque"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "israel",
+   "name": "Israel",
+   "aliases": [
+    "Medinat Yisrael"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "japan",
+   "name": "Japan",
+   "aliases": [
+    "Nippon",
+    "Nihon",
+    "Japón",
+    "Giappone",
+    "Japão"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "jordan",
+   "name": "Jordan",
+   "aliases": [
+    "Jordanie",
+    "Jordania",
+    "Jordanien",
+    "Hashemite Kingdom of Jordan"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "kazakhstan",
+   "name": "Kazakhstan",
+   "aliases": [
+    "Kazakstan",
+    "Kazajistán",
+    "Kasachstan",
+    "Cazaquistão",
+    "Qazaqstan",
+    "Kazahkstan"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "kuwait",
+   "name": "Kuwait",
+   "aliases": [
+    "Koweït",
+    "Kuwayt"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "kyrgyzstan",
+   "name": "Kyrgyzstan",
+   "aliases": [
+    "Kyrgyz Republic",
+    "Kirghizia",
+    "Kirgizstan",
+    "Kirgistan",
+    "Kyrgystan",
+    "Kirguistán",
+    "Kirghizistan",
+    "Kirgisistan",
+    "Quirguistão",
+    "Kyrgyzia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "laos",
+   "name": "Laos",
+   "aliases": [
+    "Lao PDR",
+    "Lao People's Democratic Republic"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lebanon",
+   "name": "Lebanon",
+   "aliases": [
+    "Liban",
+    "Líbano",
+    "Libanon"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "malaysia",
+   "name": "Malaysia",
+   "aliases": [
+    "Malasia",
+    "Malaisie",
+    "Malesia"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "maldives",
+   "name": "Maldives",
+   "aliases": [
+    "Maldive Islands",
+    "Maldivas",
+    "Malediven",
+    "Maldive"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "mongolia",
+   "name": "Mongolia",
+   "aliases": [
+    "Mongolie",
+    "Mongolei",
+    "Outer Mongolia"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "myanmar",
+   "name": "Myanmar",
+   "aliases": [
+    "Burma",
+    "Birmania",
+    "Birmanie",
+    "Birma",
+    "Mianmar",
+    "Republic of the Union of Myanmar"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "nepal",
+   "name": "Nepal",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "north_korea",
+   "name": "North Korea",
+   "aliases": [
+    "DPRK",
+    "Democratic People's Republic of Korea",
+    "Corea del Norte",
+    "Corée du Nord",
+    "Nordkorea",
+    "Coreia do Norte",
+    "Bukhan"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "oman",
+   "name": "Oman",
+   "aliases": [
+    "Sultanate of Oman"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pakistan",
+   "name": "Pakistan",
+   "aliases": [
+    "Islamic Republic of Pakistan",
+    "Paquistão"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "philippines",
+   "name": "Philippines",
+   "aliases": [
+    "Pilipinas",
+    "Filipinas",
+    "Philippinen",
+    "Filippine",
+    "Phillipines",
+    "Phillippines",
+    "Philipines"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "qatar",
+   "name": "Qatar",
+   "aliases": [
+    "Katar"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "russia",
+   "name": "Russia",
+   "aliases": [
+    "Russian Federation",
+    "Rossiya",
+    "Rusia",
+    "Russie",
+    "Russland",
+    "Russia Federation"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "saudi_arabia",
+   "name": "Saudi Arabia",
+   "aliases": [
+    "KSA",
+    "Kingdom of Saudi Arabia",
+    "Arabia Saudita",
+    "Arabie saoudite",
+    "Saudi-Arabien"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "singapore",
+   "name": "Singapore",
+   "aliases": [
+    "Singapur",
+    "Singapour",
+    "Singapura",
+    "Cingapura"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "south_korea",
+   "name": "South Korea",
+   "aliases": [
+    "Republic of Korea",
+    "ROK",
+    "Corea del Sur",
+    "Corée du Sud",
+    "Südkorea",
+    "Coreia do Sul",
+    "Hanguk",
+    "Daehan Minguk"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "sri_lanka",
+   "name": "Sri Lanka",
+   "aliases": [
+    "Ceylon",
+    "Shri Lanka"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "syria",
+   "name": "Syria",
+   "aliases": [
+    "Syrian Arab Republic",
+    "Siria",
+    "Syrie",
+    "Syrien"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tajikistan",
+   "name": "Tajikistan",
+   "aliases": [
+    "Tadjikistan",
+    "Tadzhikistan",
+    "Tajikstan",
+    "Tayikistán",
+    "Tadschikistan",
+    "Tajiquistão"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "thailand",
+   "name": "Thailand",
+   "aliases": [
+    "Siam",
+    "Tailandia",
+    "Thaïlande",
+    "Prathet Thai",
+    "Muang Thai"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "timor_leste",
+   "name": "Timor-Leste",
+   "aliases": [
+    "East Timor",
+    "Timor Oriental",
+    "Timor-Est",
+    "Osttimor",
+    "Democratic Republic of Timor-Leste"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "turkey",
+   "name": "Turkey",
+   "aliases": [
+    "Türkiye",
+    "Turquie",
+    "Turquía",
+    "Türkei",
+    "Turchia"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "turkmenistan",
+   "name": "Turkmenistan",
+   "aliases": [
+    "Turkmenia",
+    "Turcomenistão"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "united_arab_emirates",
+   "name": "United Arab Emirates",
+   "aliases": [
+    "UAE",
+    "Emiratos Árabes Unidos",
+    "Émirats arabes unis",
+    "Vereinigte Arabische Emirate",
+    "Emirados Árabes Unidos"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "uzbekistan",
+   "name": "Uzbekistan",
+   "aliases": [
+    "Ouzbékistan",
+    "Usbekistan",
+    "Uzbequistão",
+    "Uzbekstan"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "vietnam",
+   "name": "Vietnam",
+   "aliases": [
+    "Vietnã"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "yemen",
+   "name": "Yemen",
+   "aliases": [
+    "Republic of Yemen",
+    "Jemen",
+    "Iémen"
+   ],
+   "fam": 3
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Hong Kong",
+   "note": "special administrative region of China, not a sovereign country"
+  },
+  {
+   "name": "Macau",
+   "note": "special administrative region of China, not a sovereign country"
+  },
+  {
+   "name": "Macao",
+   "note": "special administrative region of China, not a sovereign country"
+  },
+  {
+   "name": "Tibet",
+   "note": "region of China, not a sovereign country"
+  },
+  {
+   "name": "Xinjiang",
+   "note": "region of China"
+  },
+  {
+   "name": "Inner Mongolia",
+   "note": "region of China (Outer Mongolia is the country Mongolia)"
+  },
+  {
+   "name": "Manchuria",
+   "note": "historical region of China"
+  },
+  {
+   "name": "Kurdistan",
+   "note": "region, not a sovereign country"
+  },
+  {
+   "name": "Iraqi Kurdistan",
+   "note": "autonomous region of Iraq"
+  },
+  {
+   "name": "Kashmir",
+   "note": "disputed region, not a sovereign country"
+  },
+  {
+   "name": "Punjab",
+   "note": "region split between India and Pakistan"
+  },
+  {
+   "name": "Bengal",
+   "note": "region, not a country"
+  },
+  {
+   "name": "Balochistan",
+   "note": "region, not a country"
+  },
+  {
+   "name": "Siberia",
+   "note": "region of Russia"
+  },
+  {
+   "name": "Chechnya",
+   "note": "republic within Russia"
+  },
+  {
+   "name": "Tatarstan",
+   "note": "republic within Russia"
+  },
+  {
+   "name": "Kamchatka",
+   "note": "region of Russia"
+  },
+  {
+   "name": "Sakhalin",
+   "note": "island of Russia"
+  },
+  {
+   "name": "Okinawa",
+   "note": "prefecture of Japan"
+  },
+  {
+   "name": "Hokkaido",
+   "note": "island of Japan"
+  },
+  {
+   "name": "Borneo",
+   "note": "island shared by Brunei, Indonesia and Malaysia"
+  },
+  {
+   "name": "Sumatra",
+   "note": "island of Indonesia"
+  },
+  {
+   "name": "Java",
+   "note": "island of Indonesia"
+  },
+  {
+   "name": "Bali",
+   "note": "island of Indonesia"
+  },
+  {
+   "name": "Mindanao",
+   "note": "island of the Philippines"
+  },
+  {
+   "name": "Andaman Islands",
+   "note": "territory of India"
+  },
+  {
+   "name": "Christmas Island",
+   "note": "Australian territory"
+  },
+  {
+   "name": "Cocos Islands",
+   "note": "Australian territory"
+  },
+  {
+   "name": "British Indian Ocean Territory",
+   "note": "overseas territory, not a sovereign country"
+  },
+  {
+   "name": "Chagos Islands",
+   "note": "territory, not a sovereign country"
+  },
+  {
+   "name": "Northern Cyprus",
+   "note": "recognized only by Turkey"
+  },
+  {
+   "name": "Abkhazia",
+   "note": "breakaway region with very limited recognition"
+  },
+  {
+   "name": "South Ossetia",
+   "note": "breakaway region with very limited recognition"
+  },
+  {
+   "name": "Nagorno-Karabakh",
+   "note": "former breakaway region, dissolved 2024"
+  },
+  {
+   "name": "Artsakh",
+   "note": "former breakaway republic, dissolved 2024"
+  },
+  {
+   "name": "Arabia",
+   "note": "peninsula, not a country"
+  },
+  {
+   "name": "Mesopotamia",
+   "note": "historical region"
+  },
+  {
+   "name": "Indochina",
+   "note": "historical region"
+  },
+  {
+   "name": "Persian Empire",
+   "note": "historical state"
+  },
+  {
+   "name": "Ottoman Empire",
+   "note": "historical state, no longer exists"
+  },
+  {
+   "name": "Soviet Union",
+   "note": "dissolved in 1991"
+  },
+  {
+   "name": "USSR",
+   "note": "dissolved in 1991"
+  },
+  {
+   "name": "South Vietnam",
+   "note": "former state, reunified 1976"
+  },
+  {
+   "name": "North Vietnam",
+   "note": "former state, reunified 1976"
+  },
+  {
+   "name": "East Pakistan",
+   "note": "former name of Bangladesh's territory, not a current country"
+  },
+  {
+   "name": "Sikkim",
+   "note": "former kingdom, now an Indian state"
+  },
+  {
+   "name": "Tartary",
+   "note": "historical name, not a country"
+  },
+  {
+   "name": "Dubai",
+   "note": "city/emirate in the UAE"
+  },
+  {
+   "name": "Abu Dhabi",
+   "note": "emirate in the UAE"
+  },
+  {
+   "name": "Tokyo",
+   "note": "city"
+  },
+  {
+   "name": "Beijing",
+   "note": "city"
+  },
+  {
+   "name": "Seoul",
+   "note": "city"
+  },
+  {
+   "name": "Bangkok",
+   "note": "city"
+  },
+  {
+   "name": "Mumbai",
+   "note": "city"
+  },
+  {
+   "name": "Kabul",
+   "note": "city"
+  },
+  {
+   "name": "Jerusalem",
+   "note": "city"
+  },
+  {
+   "name": "Mecca",
+   "note": "city"
+  },
+  {
+   "name": "Australia",
+   "note": "Oceania"
+  },
+  {
+   "name": "New Zealand",
+   "note": "Oceania"
+  },
+  {
+   "name": "Papua New Guinea",
+   "note": "Oceania"
+  },
+  {
+   "name": "Fiji",
+   "note": "Oceania"
+  },
+  {
+   "name": "Palau",
+   "note": "Oceania"
+  },
+  {
+   "name": "Micronesia",
+   "note": "Oceania"
+  },
+  {
+   "name": "Marshall Islands",
+   "note": "Oceania"
+  },
+  {
+   "name": "Solomon Islands",
+   "note": "Oceania"
+  },
+  {
+   "name": "Nauru",
+   "note": "Oceania"
+  },
+  {
+   "name": "Guam",
+   "note": "US territory in Oceania"
+  },
+  {
+   "name": "Ukraine",
+   "note": "Europe"
+  },
+  {
+   "name": "Belarus",
+   "note": "Europe"
+  },
+  {
+   "name": "Moldova",
+   "note": "Europe"
+  },
+  {
+   "name": "Bulgaria",
+   "note": "Europe"
+  },
+  {
+   "name": "Romania",
+   "note": "Europe"
+  },
+  {
+   "name": "Albania",
+   "note": "Europe"
+  },
+  {
+   "name": "Malta",
+   "note": "Europe"
+  },
+  {
+   "name": "Austria",
+   "note": "Europe"
+  },
+  {
+   "name": "Ethiopia",
+   "note": "Africa"
+  },
+  {
+   "name": "Eritrea",
+   "note": "Africa"
+  },
+  {
+   "name": "Djibouti",
+   "note": "Africa"
+  },
+  {
+   "name": "Somalia",
+   "note": "Africa"
+  },
+  {
+   "name": "Sudan",
+   "note": "Africa"
+  },
+  {
+   "name": "Libya",
+   "note": "Africa"
+  },
+  {
+   "name": "Morocco",
+   "note": "Africa"
+  },
+  {
+   "name": "Madagascar",
+   "note": "Africa"
+  },
+  {
+   "name": "Mauritius",
+   "note": "Africa"
+  },
+  {
+   "name": "Seychelles",
+   "note": "Africa"
+  },
+  {
+   "name": "Comoros",
+   "note": "Africa"
+  },
+  {
+   "name": "Chad",
+   "note": "Africa"
+  },
+  {
+   "name": "Mali",
+   "note": "Africa"
+  },
+  {
+   "name": "Malawi",
+   "note": "Africa"
+  },
+  {
+   "name": "Niger",
+   "note": "Africa"
+  },
+  {
+   "name": "Guinea",
+   "note": "Africa"
+  },
+  {
+   "name": "Oceania",
+   "note": "a region"
+  },
+  {
+   "name": "Middle East",
+   "note": "a region"
+  },
+  {
+   "name": "Central Asia",
+   "note": "a region"
+  },
+  {
+   "name": "Southeast Asia",
+   "note": "a region"
+  },
+  {
+   "name": "Asia Minor",
+   "note": "historical name for Anatolia, part of Turkey"
+  },
+  {
+   "name": "Anatolia",
+   "note": "region of Turkey"
+  },
+  {
+   "name": "Mongol Empire",
+   "note": "historical state"
+  },
+  {
+   "name": "Bangalore",
+   "note": "city"
+  }
+ ],
+ "unsure": [
+  "Taiwan (Republic of China; sovereignty recognized by few states)",
+  "Palestine (State of Palestine; UN observer state recognized by most UN members)",
+  "Korea (does not say which of the two Koreas)",
+  "Greece (its East Aegean islands lie off Asia but it is generally counted as European)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_Asian_countries_by_area",
+  "https://en.wikipedia.org/wiki/List_of_transcontinental_countries",
+  "https://en.wikipedia.org/wiki/United_Nations_geoscheme_for_Asia"
+ ]
+}

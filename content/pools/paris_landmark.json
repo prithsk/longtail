@@ -1,0 +1,3717 @@
+{
+ "promptId": "paris_landmark",
+ "entries": [
+  {
+   "id": "eiffel_tower",
+   "name": "Eiffel Tower",
+   "aliases": [
+    "Tour Eiffel",
+    "La Tour Eiffel",
+    "Torre Eiffel",
+    "Eiffelturm",
+    "Eifel Tower"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "louvre",
+   "name": "Louvre",
+   "aliases": [
+    "Louvre Museum",
+    "Musée du Louvre",
+    "The Louvre",
+    "Palais du Louvre",
+    "Louvre Palace",
+    "Museo del Louvre",
+    "Le Louvre",
+    "Loure"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "notre_dame_de_paris",
+   "name": "Notre-Dame de Paris",
+   "aliases": [
+    "Notre-Dame",
+    "Notre Dame Cathedral",
+    "Cathédrale Notre-Dame de Paris",
+    "Our Lady of Paris"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "arc_de_triomphe",
+   "name": "Arc de Triomphe",
+   "aliases": [
+    "Arc de Triomphe de l'Étoile",
+    "Arch of Triumph",
+    "Arco del Triunfo",
+    "Triumphal Arch",
+    "Arc de Triomph",
+    "Arc de Triumph"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "champs_elysees",
+   "name": "Champs-Élysées",
+   "aliases": [
+    "Avenue des Champs-Élysées",
+    "Elysian Fields",
+    "Campos Elíseos",
+    "Champs"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "sacre_c_ur",
+   "name": "Sacré-Cœur",
+   "aliases": [
+    "Sacre Coeur",
+    "Basilica of the Sacred Heart",
+    "Basilique du Sacré-Cœur",
+    "Sacred Heart Basilica",
+    "Sacre-Coeur Basilica"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "musee_d_orsay",
+   "name": "Musée d'Orsay",
+   "aliases": [
+    "Orsay Museum",
+    "Orsay",
+    "Gare d'Orsay",
+    "Museum d'Orsay"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "moulin_rouge",
+   "name": "Moulin Rouge",
+   "aliases": [
+    "Le Moulin Rouge",
+    "Moulin rouge cabaret"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "centre_pompidou",
+   "name": "Centre Pompidou",
+   "aliases": [
+    "Pompidou Centre",
+    "Pompidou Center",
+    "Beaubourg",
+    "Centre Georges Pompidou",
+    "Georges Pompidou Centre",
+    "Musée National d'Art Moderne"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "pantheon",
+   "name": "Panthéon",
+   "aliases": [
+    "Panthéon de Paris",
+    "Paris Pantheon"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "les_invalides",
+   "name": "Les Invalides",
+   "aliases": [
+    "Invalides",
+    "Hôtel des Invalides",
+    "Napoleon's Tomb",
+    "Tomb of Napoleon",
+    "Dôme des Invalides",
+    "Église du Dôme"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "palais_garnier",
+   "name": "Palais Garnier",
+   "aliases": [
+    "Opéra Garnier",
+    "Paris Opera House",
+    "Paris Opera",
+    "Garnier Opera House",
+    "Opéra de Paris"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "tuileries_garden",
+   "name": "Tuileries Garden",
+   "aliases": [
+    "Jardin des Tuileries",
+    "Tuileries",
+    "Tuileries Gardens",
+    "Les Tuileries"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "jardin_du_luxembourg",
+   "name": "Jardin du Luxembourg",
+   "aliases": [
+    "Luxembourg Gardens",
+    "Luxembourg Garden",
+    "Jardins du Luxembourg",
+    "Jardin du Luxemburg"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "catacombs_of_paris",
+   "name": "Catacombs of Paris",
+   "aliases": [
+    "Paris Catacombs",
+    "Catacombes de Paris",
+    "Catacombs",
+    "Catacombes",
+    "Les Catacombes",
+    "Denfert-Rochereau Ossuary"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "louvre_pyramid",
+   "name": "Louvre Pyramid",
+   "aliases": [
+    "Pyramide du Louvre",
+    "Pyramid of the Louvre",
+    "Glass Pyramid",
+    "Louvre pyramid entrance",
+    "I. M. Pei Pyramid"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "place_de_la_concorde",
+   "name": "Place de la Concorde",
+   "aliases": [
+    "Place Concorde",
+    "Plaza de la Concordia"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "sainte_chapelle",
+   "name": "Sainte-Chapelle",
+   "aliases": [
+    "Saint Chapelle",
+    "La Sainte-Chapelle",
+    "Holy Chapel"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pere_lachaise_cemetery",
+   "name": "Père Lachaise Cemetery",
+   "aliases": [
+    "Père Lachaise",
+    "Cimetière du Père-Lachaise"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "musee_de_l_orangerie",
+   "name": "Musée de l'Orangerie",
+   "aliases": [
+    "Orangerie",
+    "Orangerie Museum",
+    "L'Orangerie"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "musee_rodin",
+   "name": "Musée Rodin",
+   "aliases": [
+    "Rodin Museum",
+    "Hôtel Biron"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "place_vendome",
+   "name": "Place Vendôme",
+   "aliases": [
+    "Vendôme"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "place_des_vosges",
+   "name": "Place des Vosges",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "pont_neuf",
+   "name": "Pont Neuf",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "pont_alexandre_iii",
+   "name": "Pont Alexandre III",
+   "aliases": [
+    "Alexandre III Bridge",
+    "Pont Alexandre 3",
+    "Alexander III Bridge"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pont_des_arts",
+   "name": "Pont des Arts",
+   "aliases": [
+    "Passerelle des Arts",
+    "Love lock bridge",
+    "Bridge of the Arts"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "rue_de_rivoli",
+   "name": "Rue de Rivoli",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "grand_palais",
+   "name": "Grand Palais",
+   "aliases": [
+    "Grand Palais des Champs-Élysées",
+    "The Grand Palais"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "petit_palais",
+   "name": "Petit Palais",
+   "aliases": [
+    "Musée des Beaux-Arts de la Ville de Paris",
+    "Petit Palais museum"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "conciergerie",
+   "name": "Conciergerie",
+   "aliases": [
+    "La Conciergerie"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "hotel_de_ville",
+   "name": "Hôtel de Ville",
+   "aliases": [
+    "Paris City Hall",
+    "Hôtel de Ville de Paris"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "palais_royal",
+   "name": "Palais Royal",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "champ_de_mars",
+   "name": "Champ de Mars",
+   "aliases": [
+    "Field of Mars"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "parc_des_buttes_chaumont",
+   "name": "Parc des Buttes-Chaumont",
+   "aliases": [
+    "Buttes-Chaumont"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bois_de_boulogne",
+   "name": "Bois de Boulogne",
+   "aliases": [
+    "Boulogne Woods",
+    "Bois de Boulogne park"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "jardin_des_plantes",
+   "name": "Jardin des Plantes",
+   "aliases": [
+    "Jardin des plantes de Paris",
+    "Botanical Garden of Paris",
+    "Jardin du Roi"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "opera_bastille",
+   "name": "Opéra Bastille",
+   "aliases": [
+    "Bastille Opera",
+    "Opéra de la Bastille"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tour_montparnasse",
+   "name": "Tour Montparnasse",
+   "aliases": [
+    "Montparnasse Tower",
+    "Tour Maine-Montparnasse"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "place_de_la_bastille",
+   "name": "Place de la Bastille",
+   "aliases": [
+    "Bastille Square"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bastille",
+   "name": "Bastille",
+   "aliases": [
+    "The Bastille",
+    "Bastille Saint-Antoine",
+    "Bastille fortress"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "elysee_palace",
+   "name": "Élysée Palace",
+   "aliases": [
+    "Palais de l'Élysée",
+    "Élysée"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "saint_germain_des_pres",
+   "name": "Saint-Germain-des-Prés",
+   "aliases": [
+    "Abbey of Saint-Germain-des-Prés",
+    "Église Saint-Germain-des-Prés",
+    "Saint-Germain-des-Pres church"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sorbonne",
+   "name": "Sorbonne",
+   "aliases": [
+    "La Sorbonne",
+    "Sorbonne University",
+    "University of Paris"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "galeries_lafayette",
+   "name": "Galeries Lafayette",
+   "aliases": [
+    "Galeries Lafayette Haussmann",
+    "Galerie Lafayette",
+    "Lafayette Galleries"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "shakespeare_and_company",
+   "name": "Shakespeare and Company",
+   "aliases": [
+    "Shakespeare & Company",
+    "Shakespeare and Co"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cafe_de_flore",
+   "name": "Café de Flore",
+   "aliases": [
+    "Le Flore",
+    "Flore café"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "les_deux_magots",
+   "name": "Les Deux Magots",
+   "aliases": [
+    "Deux Magots",
+    "Café Les Deux Magots"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "boulevard_saint_germain",
+   "name": "Boulevard Saint-Germain",
+   "aliases": [
+    "Bd Saint-Germain",
+    "Boulevard St Germain"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "boulevard_haussmann",
+   "name": "Boulevard Haussmann",
+   "aliases": [
+    "Bd Haussmann",
+    "Haussmann Boulevard"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "avenue_montaigne",
+   "name": "Avenue Montaigne",
+   "aliases": [
+    "Av. Montaigne"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "trocadero",
+   "name": "Trocadéro",
+   "aliases": [
+    "Place du Trocadéro",
+    "Trocadéro Gardens",
+    "Jardins du Trocadéro"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "palais_de_chaillot",
+   "name": "Palais de Chaillot",
+   "aliases": [
+    "Chaillot",
+    "Chaillot Palace"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "gare_du_nord",
+   "name": "Gare du Nord",
+   "aliases": [
+    "Paris Gare du Nord",
+    "Paris-Nord"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "gare_de_lyon",
+   "name": "Gare de Lyon",
+   "aliases": [
+    "Paris Gare de Lyon"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "musee_picasso",
+   "name": "Musée Picasso",
+   "aliases": [
+    "Picasso Museum",
+    "Musée national Picasso-Paris",
+    "Hôtel Salé"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "la_madeleine",
+   "name": "La Madeleine",
+   "aliases": [
+    "Église de la Madeleine",
+    "Madeleine Church",
+    "Church of the Madeleine",
+    "Sainte-Marie-Madeleine"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "montmartre_cemetery",
+   "name": "Montmartre Cemetery",
+   "aliases": [
+    "Cimetière de Montmartre"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "parc_monceau",
+   "name": "Parc Monceau",
+   "aliases": [
+    "Monceau Park",
+    "Parc Monceau Paris"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "place_du_tertre",
+   "name": "Place du Tertre",
+   "aliases": [
+    "Tertre"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "luxembourg_palace",
+   "name": "Luxembourg Palace",
+   "aliases": [
+    "Palais du Luxembourg",
+    "French Senate building"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "fondation_louis_vuitton",
+   "name": "Fondation Louis Vuitton",
+   "aliases": [
+    "Louis Vuitton Foundation",
+    "Fondation LV",
+    "LV Foundation"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "musee_du_quai_branly",
+   "name": "Musée du quai Branly",
+   "aliases": [
+    "Quai Branly Museum",
+    "Musée du quai Branly – Jacques Chirac"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "arc_de_triomphe_du_carrousel",
+   "name": "Arc de Triomphe du Carrousel",
+   "aliases": [
+    "Carrousel Arch",
+    "Arc du Carrousel"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "rue_mouffetard",
+   "name": "Rue Mouffetard",
+   "aliases": [
+    "La Mouffe",
+    "Mouffetard"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "saint_sulpice",
+   "name": "Saint-Sulpice",
+   "aliases": [
+    "Église Saint-Sulpice",
+    "Church of Saint-Sulpice",
+    "St Sulpice"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "saint_eustache",
+   "name": "Saint-Eustache",
+   "aliases": [
+    "Église Saint-Eustache",
+    "Church of Saint-Eustache",
+    "St Eustache"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "le_bon_marche",
+   "name": "Le Bon Marché",
+   "aliases": [
+    "Bon Marché"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "printemps",
+   "name": "Printemps",
+   "aliases": [
+    "Printemps Haussmann",
+    "Au Printemps",
+    "Le Printemps"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "forum_des_halles",
+   "name": "Forum des Halles",
+   "aliases": [
+    "Les Halles",
+    "Westfield Forum des Halles",
+    "Le Forum des Halles",
+    "Halles"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "parc_des_princes",
+   "name": "Parc des Princes",
+   "aliases": [
+    "Le Parc des Princes",
+    "Parc des Princes stadium"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "stade_roland_garros",
+   "name": "Stade Roland-Garros",
+   "aliases": [
+    "Roland Garros"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pont_de_bir_hakeim",
+   "name": "Pont de Bir-Hakeim",
+   "aliases": [
+    "Bir-Hakeim Bridge",
+    "Pont de Passy"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "musee_grevin",
+   "name": "Musée Grévin",
+   "aliases": [
+    "Grévin",
+    "Grévin wax museum"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "luxor_obelisk",
+   "name": "Luxor Obelisk",
+   "aliases": [
+    "Obélisque de Louxor",
+    "Obelisk of Luxor",
+    "Concorde Obelisk",
+    "Luxor obelisk Paris"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "la_samaritaine",
+   "name": "La Samaritaine",
+   "aliases": [
+    "Samaritaine"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "institut_du_monde_arabe",
+   "name": "Institut du Monde Arabe",
+   "aliases": [
+    "Arab World Institute"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "grande_mosquee_de_paris",
+   "name": "Grande Mosquée de Paris",
+   "aliases": [
+    "Great Mosque of Paris",
+    "Grand Mosque of Paris",
+    "Mosquée de Paris"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cite_des_sciences_et_de_l_industrie",
+   "name": "Cité des Sciences et de l'Industrie",
+   "aliases": [
+    "Cité des sciences",
+    "City of Science and Industry"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "parc_de_la_villette",
+   "name": "Parc de la Villette",
+   "aliases": [
+    "La Villette",
+    "Villette park"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bois_de_vincennes",
+   "name": "Bois de Vincennes",
+   "aliases": [
+    "Vincennes Woods"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "musee_de_cluny",
+   "name": "Musée de Cluny",
+   "aliases": [
+    "Musée national du Moyen Âge",
+    "Cluny Museum",
+    "Hôtel de Cluny",
+    "Thermes de Cluny"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "musee_carnavalet",
+   "name": "Musée Carnavalet",
+   "aliases": [
+    "Carnavalet",
+    "Carnavalet Museum",
+    "Hôtel Carnavalet"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "musee_marmottan_monet",
+   "name": "Musée Marmottan Monet",
+   "aliases": [
+    "Marmottan",
+    "Musée Marmottan",
+    "Marmottan Monet"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "musee_jacquemart_andre",
+   "name": "Musée Jacquemart-André",
+   "aliases": [
+    "Jacquemart-André"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "palais_de_tokyo",
+   "name": "Palais de Tokyo",
+   "aliases": [
+    "Palais de Tokyo museum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bourse_de_commerce",
+   "name": "Bourse de Commerce",
+   "aliases": [
+    "Bourse de Commerce – Pinault Collection",
+    "Pinault Collection"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "museum_national_d_histoire_naturelle",
+   "name": "Muséum national d'Histoire naturelle",
+   "aliases": [
+    "MNHN",
+    "French National Museum of Natural History"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "grande_galerie_de_l_evolution",
+   "name": "Grande Galerie de l'Évolution",
+   "aliases": [
+    "Great Gallery of Evolution"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "musee_de_l_armee",
+   "name": "Musée de l'Armée",
+   "aliases": [
+    "Army Museum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "musee_des_arts_decoratifs",
+   "name": "Musée des Arts Décoratifs",
+   "aliases": [
+    "MAD Paris",
+    "Les Arts Décoratifs"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "musee_d_art_moderne_de_paris",
+   "name": "Musée d'Art Moderne de Paris",
+   "aliases": [
+    "MAM Paris",
+    "Musée d'Art Moderne de la Ville de Paris",
+    "Paris Museum of Modern Art"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "musee_des_egouts_de_paris",
+   "name": "Musée des Égouts de Paris",
+   "aliases": [
+    "Paris Sewer Museum",
+    "Sewers of Paris",
+    "Musée des égouts",
+    "Paris sewers"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "palais_bourbon",
+   "name": "Palais Bourbon",
+   "aliases": [
+    "National Assembly",
+    "Assemblée nationale"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hotel_matignon",
+   "name": "Hôtel Matignon",
+   "aliases": [
+    "Matignon",
+    "Hôtel de Matignon"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "palais_de_justice",
+   "name": "Palais de Justice",
+   "aliases": [
+    "Palais de Justice de Paris",
+    "Paris Law Courts"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "institut_de_france",
+   "name": "Institut de France",
+   "aliases": [
+    "Académie française",
+    "Institute of France"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "college_de_france",
+   "name": "Collège de France",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ecole_militaire",
+   "name": "École Militaire",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "val_de_grace",
+   "name": "Val-de-Grâce",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "saint_etienne_du_mont",
+   "name": "Saint-Étienne-du-Mont",
+   "aliases": [
+    "St Etienne du Mont"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "saint_severin",
+   "name": "Saint-Séverin",
+   "aliases": [
+    "Église Saint-Séverin"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "saint_germain_l_auxerrois",
+   "name": "Saint-Germain-l'Auxerrois",
+   "aliases": [
+    "Saint-Germain-l'Auxerrois church"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "saint_roch",
+   "name": "Saint-Roch",
+   "aliases": [
+    "Église Saint-Roch"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "saint_gervais_saint_protais",
+   "name": "Saint-Gervais-Saint-Protais",
+   "aliases": [
+    "Saint-Gervais"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "saint_paul_saint_louis",
+   "name": "Saint-Paul-Saint-Louis",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "saint_augustin",
+   "name": "Saint-Augustin",
+   "aliases": [
+    "Église Saint-Augustin"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "la_trinite",
+   "name": "La Trinité",
+   "aliases": [
+    "Église de la Sainte-Trinité",
+    "Sainte-Trinité"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tour_saint_jacques",
+   "name": "Tour Saint-Jacques",
+   "aliases": [
+    "Saint-Jacques Tower",
+    "Tour St Jacques"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "place_de_la_republique",
+   "name": "Place de la République",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "place_de_la_nation",
+   "name": "Place de la Nation",
+   "aliases": [
+    "Place du Trône"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "place_de_l_etoile",
+   "name": "Place de l'Étoile",
+   "aliases": [
+    "Place Charles de Gaulle"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "place_saint_michel",
+   "name": "Place Saint-Michel",
+   "aliases": [
+    "Fontaine Saint-Michel",
+    "Saint-Michel fountain",
+    "Place St Michel"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "place_des_victoires",
+   "name": "Place des Victoires",
+   "aliases": [
+    "Place des Victoires Paris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "place_dauphine",
+   "name": "Place Dauphine",
+   "aliases": [
+    "Place Dauphine Paris"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "place_pigalle",
+   "name": "Place Pigalle",
+   "aliases": [
+    "Pigalle square"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "place_du_chatelet",
+   "name": "Place du Châtelet",
+   "aliases": [
+    "Châtelet"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "place_de_l_opera",
+   "name": "Place de l'Opéra",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "place_des_abbesses",
+   "name": "Place des Abbesses",
+   "aliases": [
+    "Abbesses square"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "place_de_la_contrescarpe",
+   "name": "Place de la Contrescarpe",
+   "aliases": [
+    "Contrescarpe"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "place_de_furstemberg",
+   "name": "Place de Furstemberg",
+   "aliases": [
+    "Place Furstenberg",
+    "Place de Fürstenberg"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "place_denfert_rochereau",
+   "name": "Place Denfert-Rochereau",
+   "aliases": [
+    "Denfert-Rochereau"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "place_d_italie",
+   "name": "Place d'Italie",
+   "aliases": [
+    "Place d'Italie Paris"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "place_de_clichy",
+   "name": "Place de Clichy",
+   "aliases": [
+    "Place Clichy"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "place_saint_sulpice",
+   "name": "Place Saint-Sulpice",
+   "aliases": [
+    "Fontaine Saint-Sulpice"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "place_du_pantheon",
+   "name": "Place du Panthéon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rue_du_faubourg_saint_honore",
+   "name": "Rue du Faubourg Saint-Honoré",
+   "aliases": [
+    "Faubourg Saint-Honoré"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rue_saint_honore",
+   "name": "Rue Saint-Honoré",
+   "aliases": [
+    "Rue St Honoré"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rue_de_la_paix",
+   "name": "Rue de la Paix",
+   "aliases": [
+    "Rue de la Paix Paris"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rue_cler",
+   "name": "Rue Cler",
+   "aliases": [
+    "Rue Cler market"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rue_des_martyrs",
+   "name": "Rue des Martyrs",
+   "aliases": [
+    "Rue des Martyrs Paris"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rue_montorgueil",
+   "name": "Rue Montorgueil",
+   "aliases": [
+    "Montorgueil"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rue_des_rosiers",
+   "name": "Rue des Rosiers",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "rue_oberkampf",
+   "name": "Rue Oberkampf",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "rue_de_la_huchette",
+   "name": "Rue de la Huchette",
+   "aliases": [
+    "Huchette"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rue_lepic",
+   "name": "Rue Lepic",
+   "aliases": [
+    "Rue Lepic Montmartre"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rue_de_l_abreuvoir",
+   "name": "Rue de l'Abreuvoir",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rue_cremieux",
+   "name": "Rue Crémieux",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rue_de_vaugirard",
+   "name": "Rue de Vaugirard",
+   "aliases": [
+    "Vaugirard"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rue_du_bac",
+   "name": "Rue du Bac",
+   "aliases": [
+    "Rue du Bac Paris"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "avenue_foch",
+   "name": "Avenue Foch",
+   "aliases": [
+    "Avenue de l'Impératrice"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "avenue_de_l_opera",
+   "name": "Avenue de l'Opéra",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "boulevard_saint_michel",
+   "name": "Boulevard Saint-Michel",
+   "aliases": [
+    "Boul'Mich",
+    "Bd Saint-Michel",
+    "Boulevard St Michel"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "boulevard_du_montparnasse",
+   "name": "Boulevard du Montparnasse",
+   "aliases": [
+    "Bd du Montparnasse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "boulevard_de_clichy",
+   "name": "Boulevard de Clichy",
+   "aliases": [
+    "Bd de Clichy"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "boulevard_des_capucines",
+   "name": "Boulevard des Capucines",
+   "aliases": [
+    "Bd des Capucines"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "boulevard_des_italiens",
+   "name": "Boulevard des Italiens",
+   "aliases": [
+    "Bd des Italiens"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "boulevard_peripherique",
+   "name": "Boulevard Périphérique",
+   "aliases": [
+    "Périphérique",
+    "Paris ring road",
+    "Le Périph"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "quai_d_orsay",
+   "name": "Quai d'Orsay",
+   "aliases": [
+    "Quai d'Orsay Paris"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "quai_des_orfevres",
+   "name": "Quai des Orfèvres",
+   "aliases": [
+    "36 Quai des Orfèvres"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "galerie_vivienne",
+   "name": "Galerie Vivienne",
+   "aliases": [
+    "Galerie Vivienne Paris"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "passage_des_panoramas",
+   "name": "Passage des Panoramas",
+   "aliases": [
+    "Passage des Panoramas Paris"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "passage_jouffroy",
+   "name": "Passage Jouffroy",
+   "aliases": [
+    "Passage Jouffroy Paris"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "colonne_vendome",
+   "name": "Colonne Vendôme",
+   "aliases": [
+    "Vendôme Column"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "july_column",
+   "name": "July Column",
+   "aliases": [
+    "Colonne de Juillet",
+    "Bastille column",
+    "July Column Bastille"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "flame_of_liberty",
+   "name": "Flame of Liberty",
+   "aliases": [
+    "Flamme de la Liberté"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "stravinsky_fountain",
+   "name": "Stravinsky Fountain",
+   "aliases": [
+    "Fontaine Stravinsky",
+    "Place Stravinsky"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fontaine_des_innocents",
+   "name": "Fontaine des Innocents",
+   "aliases": [
+    "Fountain of the Innocents"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fontaine_medicis",
+   "name": "Fontaine Médicis",
+   "aliases": [
+    "Medici Fountain"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "wall_of_love",
+   "name": "Wall of Love",
+   "aliases": [
+    "Le Mur des je t'aime",
+    "Mur des je t'aime",
+    "I love you wall"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "colonnes_de_buren",
+   "name": "Colonnes de Buren",
+   "aliases": [
+    "Buren's Columns",
+    "Les Deux Plateaux",
+    "Buren Columns"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pont_marie",
+   "name": "Pont Marie",
+   "aliases": [
+    "Pont Marie Paris"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pont_de_la_concorde",
+   "name": "Pont de la Concorde",
+   "aliases": [
+    "Concorde Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pont_saint_michel",
+   "name": "Pont Saint-Michel",
+   "aliases": [
+    "Pont St Michel"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pont_au_change",
+   "name": "Pont au Change",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "pont_royal",
+   "name": "Pont Royal",
+   "aliases": [
+    "Pont Royal Paris"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pont_de_l_alma",
+   "name": "Pont de l'Alma",
+   "aliases": [
+    "Alma Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pont_d_iena",
+   "name": "Pont d'Iéna",
+   "aliases": [
+    "Iéna Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pont_mirabeau",
+   "name": "Pont Mirabeau",
+   "aliases": [
+    "Mirabeau Bridge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pont_louis_philippe",
+   "name": "Pont Louis-Philippe",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pont_notre_dame",
+   "name": "Pont Notre-Dame",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pont_de_sully",
+   "name": "Pont de Sully",
+   "aliases": [
+    "Sully Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pont_de_la_tournelle",
+   "name": "Pont de la Tournelle",
+   "aliases": [
+    "Tournelle Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pont_de_l_archeveche",
+   "name": "Pont de l'Archevêché",
+   "aliases": [
+    "Archbishop's Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pont_saint_louis",
+   "name": "Pont Saint-Louis",
+   "aliases": [
+    "Pont St Louis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pont_des_invalides",
+   "name": "Pont des Invalides",
+   "aliases": [
+    "Invalides Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pont_de_bercy",
+   "name": "Pont de Bercy",
+   "aliases": [
+    "Bercy Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pont_du_carrousel",
+   "name": "Pont du Carrousel",
+   "aliases": [
+    "Carrousel Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "passerelle_simone_de_beauvoir",
+   "name": "Passerelle Simone-de-Beauvoir",
+   "aliases": [
+    "Simone de Beauvoir Bridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "passerelle_leopold_sedar_senghor",
+   "name": "Passerelle Léopold-Sédar-Senghor",
+   "aliases": [
+    "Passerelle Solférino",
+    "Solferino footbridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gare_de_l_est",
+   "name": "Gare de l'Est",
+   "aliases": [
+    "Paris Gare de l'Est",
+    "Paris-Est"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gare_montparnasse",
+   "name": "Gare Montparnasse",
+   "aliases": [
+    "Paris Montparnasse",
+    "Montparnasse station"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gare_saint_lazare",
+   "name": "Gare Saint-Lazare",
+   "aliases": [
+    "Saint-Lazare",
+    "Paris Saint-Lazare",
+    "Gare St Lazare"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gare_d_austerlitz",
+   "name": "Gare d'Austerlitz",
+   "aliases": [
+    "Austerlitz station",
+    "Paris Austerlitz"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "accor_arena",
+   "name": "Accor Arena",
+   "aliases": [
+    "AccorHotels Arena",
+    "Bercy Arena",
+    "Palais Omnisports de Paris-Bercy",
+    "POPB"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "philharmonie_de_paris",
+   "name": "Philharmonie de Paris",
+   "aliases": [
+    "Paris Philharmonic"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "l_olympia",
+   "name": "L'Olympia",
+   "aliases": [
+    "Olympia Paris",
+    "Paris Olympia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bataclan",
+   "name": "Bataclan",
+   "aliases": [
+    "Le Bataclan"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "folies_bergere",
+   "name": "Folies Bergère",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "crazy_horse",
+   "name": "Crazy Horse",
+   "aliases": [
+    "Crazy Horse Paris",
+    "Crazy Horse Saloon"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lido_de_paris",
+   "name": "Lido de Paris",
+   "aliases": [
+    "Le Lido"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "au_lapin_agile",
+   "name": "Au Lapin Agile",
+   "aliases": [
+    "Lapin Agile",
+    "Le Lapin Agile"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "comedie_francaise",
+   "name": "Comédie-Française",
+   "aliases": [
+    "Salle Richelieu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "theatre_du_chatelet",
+   "name": "Théâtre du Châtelet",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "theatre_de_l_odeon",
+   "name": "Théâtre de l'Odéon",
+   "aliases": [
+    "Odéon",
+    "Odéon-Théâtre de l'Europe"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "theatre_des_champs_elysees",
+   "name": "Théâtre des Champs-Élysées",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "opera_comique",
+   "name": "Opéra-Comique",
+   "aliases": [
+    "Salle Favart"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "le_grand_rex",
+   "name": "Le Grand Rex",
+   "aliases": [
+    "Grand Rex",
+    "Rex cinema"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bibliotheque_nationale_de_france",
+   "name": "Bibliothèque nationale de France",
+   "aliases": [
+    "BnF",
+    "Bibliothèque François-Mitterrand",
+    "National Library of France",
+    "French National Library",
+    "Bibliotheque nationale"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "montparnasse_cemetery",
+   "name": "Montparnasse Cemetery",
+   "aliases": [
+    "Cimetière du Montparnasse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "parc_montsouris",
+   "name": "Parc Montsouris",
+   "aliases": [
+    "Montsouris",
+    "Parc Montsouris Paris"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "promenade_plantee",
+   "name": "Promenade plantée",
+   "aliases": [
+    "Coulée verte René-Dumont",
+    "Coulee verte"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jardin_d_acclimatation",
+   "name": "Jardin d'Acclimatation",
+   "aliases": [
+    "Jardin d'Acclimatation Paris"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jardin_du_palais_royal",
+   "name": "Jardin du Palais-Royal",
+   "aliases": [
+    "Palais Royal Garden",
+    "Palais-Royal gardens"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hotel_de_crillon",
+   "name": "Hôtel de Crillon",
+   "aliases": [
+    "Crillon"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ritz_paris",
+   "name": "Ritz Paris",
+   "aliases": [
+    "Hôtel Ritz Paris",
+    "The Ritz Paris",
+    "Hotel Ritz"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hotel_plaza_athenee",
+   "name": "Hôtel Plaza Athénée",
+   "aliases": [
+    "Plaza Athénée"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "le_meurice",
+   "name": "Le Meurice",
+   "aliases": [
+    "Hôtel Le Meurice",
+    "Meurice"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "four_seasons_hotel_george_v",
+   "name": "Four Seasons Hotel George V",
+   "aliases": [
+    "Hôtel George V",
+    "Four Seasons George V"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "la_coupole",
+   "name": "La Coupole",
+   "aliases": [
+    "Brasserie La Coupole"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "le_procope",
+   "name": "Le Procope",
+   "aliases": [
+    "Café Procope",
+    "Procope"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cafe_de_la_paix",
+   "name": "Café de la Paix",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "brasserie_lipp",
+   "name": "Brasserie Lipp",
+   "aliases": [
+    "Lipp"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "maxim_s",
+   "name": "Maxim's",
+   "aliases": [
+    "Maxim's de Paris"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "la_tour_d_argent",
+   "name": "La Tour d'Argent",
+   "aliases": [
+    "Tour d'Argent"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "le_train_bleu",
+   "name": "Le Train Bleu",
+   "aliases": [
+    "Train Bleu restaurant"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "angelina",
+   "name": "Angelina",
+   "aliases": [
+    "Angelina Paris",
+    "Angelina tea room"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "marche_des_enfants_rouges",
+   "name": "Marché des Enfants Rouges",
+   "aliases": [
+    "Enfants Rouges market"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "marche_d_aligre",
+   "name": "Marché d'Aligre",
+   "aliases": [
+    "Aligre market"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "marche_aux_fleurs",
+   "name": "Marché aux Fleurs",
+   "aliases": [
+    "Marché aux fleurs Reine-Elizabeth-II"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "memorial_de_la_shoah",
+   "name": "Mémorial de la Shoah",
+   "aliases": [
+    "Shoah Memorial"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "memorial_des_martyrs_de_la_deportation",
+   "name": "Mémorial des Martyrs de la Déportation",
+   "aliases": [
+    "Memorial of the Martyrs of the Deportation",
+    "Deportation Memorial"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tomb_of_the_unknown_soldier_paris",
+   "name": "Tomb of the Unknown Soldier (Paris)",
+   "aliases": [
+    "Tombe du Soldat inconnu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "arenes_de_lutece",
+   "name": "Arènes de Lutèce",
+   "aliases": [
+    "Arena of Lutetia",
+    "Lutetia arena"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "moulin_de_la_galette",
+   "name": "Moulin de la Galette",
+   "aliases": [
+    "Moulin de la Galette Montmartre",
+    "Le Moulin de la Galette"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bateau_lavoir",
+   "name": "Bateau-Lavoir",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "la_maison_rose",
+   "name": "La Maison Rose",
+   "aliases": [
+    "Maison Rose"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "musee_de_montmartre",
+   "name": "Musée de Montmartre",
+   "aliases": [
+    "Montmartre Museum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "maison_de_victor_hugo",
+   "name": "Maison de Victor Hugo",
+   "aliases": [
+    "Victor Hugo House"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "musee_gustave_moreau",
+   "name": "Musée Gustave Moreau",
+   "aliases": [
+    "Gustave Moreau Museum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "musee_de_la_vie_romantique",
+   "name": "Musée de la Vie romantique",
+   "aliases": [
+    "Museum of Romantic Life"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "musee_nissim_de_camondo",
+   "name": "Musée Nissim de Camondo",
+   "aliases": [
+    "Nissim de Camondo",
+    "Camondo Museum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "musee_cognacq_jay",
+   "name": "Musée Cognacq-Jay",
+   "aliases": [
+    "Cognacq-Jay"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "musee_national_eugene_delacroix",
+   "name": "Musée national Eugène-Delacroix",
+   "aliases": [
+    "Musée Delacroix",
+    "Delacroix Museum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "musee_bourdelle",
+   "name": "Musée Bourdelle",
+   "aliases": [
+    "Bourdelle Museum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "musee_zadkine",
+   "name": "Musée Zadkine",
+   "aliases": [
+    "Zadkine Museum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "musee_cernuschi",
+   "name": "Musée Cernuschi",
+   "aliases": [
+    "Cernuschi Museum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "musee_guimet",
+   "name": "Musée Guimet",
+   "aliases": [
+    "Guimet",
+    "Musée national des arts asiatiques – Guimet",
+    "Guimet Museum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "musee_des_arts_et_metiers",
+   "name": "Musée des Arts et Métiers",
+   "aliases": [
+    "Arts et Métiers museum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "musee_de_la_musique",
+   "name": "Musée de la Musique",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "musee_de_la_chasse_et_de_la_nature",
+   "name": "Musée de la Chasse et de la Nature",
+   "aliases": [
+    "Museum of Hunting and Nature"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "musee_yves_saint_laurent_paris",
+   "name": "Musée Yves Saint Laurent Paris",
+   "aliases": [
+    "Yves Saint Laurent Museum",
+    "Musée YSL"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "monnaie_de_paris",
+   "name": "Monnaie de Paris",
+   "aliases": [
+    "Paris Mint",
+    "Musée de la Monnaie",
+    "Hôtel de la Monnaie"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "musee_curie",
+   "name": "Musée Curie",
+   "aliases": [
+    "Curie Museum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "musee_de_la_liberation_de_paris",
+   "name": "Musée de la Libération de Paris",
+   "aliases": [
+    "Musée de la Libération",
+    "Liberation Museum Paris",
+    "Musée de la Libération de Paris – musée du Général Leclerc – musée Jean Moulin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "musee_du_luxembourg",
+   "name": "Musée du Luxembourg",
+   "aliases": [
+    "Luxembourg Museum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "musee_maillol",
+   "name": "Musée Maillol",
+   "aliases": [
+    "Maillol Museum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "palais_de_la_porte_doree",
+   "name": "Palais de la Porte Dorée",
+   "aliases": [
+    "Musée de l'Histoire de l'immigration",
+    "Aquarium tropical de la Porte Dorée"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "musee_des_arts_forains",
+   "name": "Musée des Arts forains",
+   "aliases": [
+    "Museum of Fairground Arts",
+    "Pavillons de Bercy"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "palais_galliera",
+   "name": "Palais Galliera",
+   "aliases": [
+    "Musée de la Mode de la Ville de Paris",
+    "Galliera",
+    "Fashion Museum of Paris"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "musee_de_l_homme",
+   "name": "Musée de l'Homme",
+   "aliases": [
+    "Museum of Mankind"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "musee_national_de_la_marine",
+   "name": "Musée national de la Marine",
+   "aliases": [
+    "Musée de la Marine",
+    "Naval Museum Paris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cite_de_l_architecture_et_du_patrimoine",
+   "name": "Cité de l'architecture et du patrimoine",
+   "aliases": [
+    "Cité de l'architecture"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "aquarium_de_paris",
+   "name": "Aquarium de Paris",
+   "aliases": [
+    "Cinéaqua",
+    "Paris Aquarium"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "paris_zoological_park",
+   "name": "Paris Zoological Park",
+   "aliases": [
+    "Parc zoologique de Paris",
+    "Zoo de Vincennes",
+    "Vincennes Zoo",
+    "Paris Zoo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "menagerie_du_jardin_des_plantes",
+   "name": "Ménagerie du Jardin des Plantes",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "la_geode",
+   "name": "La Géode",
+   "aliases": [
+    "Geode"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "palais_de_la_decouverte",
+   "name": "Palais de la Découverte",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "fondation_cartier",
+   "name": "Fondation Cartier",
+   "aliases": [
+    "Fondation Cartier pour l'art contemporain",
+    "Cartier Foundation"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "atelier_des_lumieres",
+   "name": "Atelier des Lumières",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "le_centquatre",
+   "name": "Le Centquatre",
+   "aliases": [
+    "CENTQUATRE",
+    "Le 104",
+    "Centquatre-Paris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hotel_de_la_marine",
+   "name": "Hôtel de la Marine",
+   "aliases": [
+    "Hôtel de la Marine museum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hotel_de_sully",
+   "name": "Hôtel de Sully",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "hotel_de_soubise",
+   "name": "Hôtel de Soubise",
+   "aliases": [
+    "Archives nationales"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hotel_de_sens",
+   "name": "Hôtel de Sens",
+   "aliases": [
+    "Bibliothèque Forney"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hotel_lambert",
+   "name": "Hôtel Lambert",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hotel_de_lauzun",
+   "name": "Hôtel de Lauzun",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hotel_lutetia",
+   "name": "Hôtel Lutetia",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "le_bristol_paris",
+   "name": "Le Bristol Paris",
+   "aliases": [
+    "Hôtel Le Bristol",
+    "Bristol Paris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "palais_brongniart",
+   "name": "Palais Brongniart",
+   "aliases": [
+    "Paris Bourse",
+    "Bourse de Paris",
+    "Palais de la Bourse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "american_cathedral_in_paris",
+   "name": "American Cathedral in Paris",
+   "aliases": [
+    "American Cathedral"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "alexander_nevsky_cathedral_paris",
+   "name": "Alexander Nevsky Cathedral (Paris)",
+   "aliases": [
+    "Cathédrale Saint-Alexandre-Nevsky",
+    "Russian Cathedral Paris",
+    "Saint-Alexandre-Nevsky"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "holy_trinity_cathedral_paris",
+   "name": "Holy Trinity Cathedral (Paris)",
+   "aliases": [
+    "Russian Orthodox Cathedral Quai Branly",
+    "Cathédrale de la Sainte-Trinité de Paris",
+    "Russian Orthodox Spiritual and Cultural Centre"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "grand_synagogue_of_paris",
+   "name": "Grand Synagogue of Paris",
+   "aliases": [
+    "Synagogue de la Victoire",
+    "Grande Synagogue de Paris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "notre_dame_de_lorette",
+   "name": "Notre-Dame-de-Lorette",
+   "aliases": [
+    "Église Notre-Dame-de-Lorette"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "saint_vincent_de_paul_paris",
+   "name": "Saint-Vincent-de-Paul (Paris)",
+   "aliases": [
+    "Église Saint-Vincent-de-Paul",
+    "Saint-Vincent-de-Paul church"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "saint_pierre_de_montmartre",
+   "name": "Saint-Pierre de Montmartre",
+   "aliases": [
+    "Église Saint-Pierre de Montmartre"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "saint_jean_de_montmartre",
+   "name": "Saint-Jean de Montmartre",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "saint_merry",
+   "name": "Saint-Merry",
+   "aliases": [
+    "Église Saint-Merri",
+    "Saint-Merri"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "saint_nicolas_des_champs",
+   "name": "Saint-Nicolas-des-Champs",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "saint_louis_en_l_ile",
+   "name": "Saint-Louis-en-l'Île",
+   "aliases": [
+    "Église Saint-Louis-en-l'Île"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "saint_julien_le_pauvre",
+   "name": "Saint-Julien-le-Pauvre",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "basilica_of_sainte_clotilde",
+   "name": "Basilica of Sainte-Clotilde",
+   "aliases": [
+    "Sainte-Clotilde",
+    "Basilique Sainte-Clotilde"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "notre_dame_des_victoires",
+   "name": "Notre-Dame-des-Victoires",
+   "aliases": [
+    "Basilique Notre-Dame-des-Victoires"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chapel_of_our_lady_of_the_miraculous_medal",
+   "name": "Chapel of Our Lady of the Miraculous Medal",
+   "aliases": [
+    "Chapelle Notre-Dame de la Médaille miraculeuse",
+    "Miraculous Medal chapel",
+    "Rue du Bac chapel"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chapelle_expiatoire",
+   "name": "Chapelle expiatoire",
+   "aliases": [
+    "Expiatory Chapel"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "square_du_vert_galant",
+   "name": "Square du Vert-Galant",
+   "aliases": [
+    "Vert-Galant"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "square_rene_viviani",
+   "name": "Square René-Viviani",
+   "aliases": [
+    "Square Viviani"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "square_du_temple",
+   "name": "Square du Temple",
+   "aliases": [
+    "Square du Temple – Elie-Wiesel"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "parc_andre_citroen",
+   "name": "Parc André-Citroën",
+   "aliases": [
+    "André Citroën Park"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "parc_de_bercy",
+   "name": "Parc de Bercy",
+   "aliases": [
+    "Bercy Park"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "parc_de_belleville",
+   "name": "Parc de Belleville",
+   "aliases": [
+    "Belleville Park"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "parc_de_bagatelle",
+   "name": "Parc de Bagatelle",
+   "aliases": [
+    "Château de Bagatelle",
+    "Bagatelle Gardens"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jardin_des_serres_d_auteuil",
+   "name": "Jardin des Serres d'Auteuil",
+   "aliases": [
+    "Serres d'Auteuil",
+    "Auteuil greenhouses"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "parc_floral_de_paris",
+   "name": "Parc Floral de Paris",
+   "aliases": [
+    "Parc Floral"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "parc_georges_brassens",
+   "name": "Parc Georges-Brassens",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jardin_du_ranelagh",
+   "name": "Jardin du Ranelagh",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jardin_nelson_mandela",
+   "name": "Jardin Nelson-Mandela",
+   "aliases": [
+    "Jardin des Halles"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "parc_clichy_batignolles_martin_luther_king",
+   "name": "Parc Clichy-Batignolles – Martin Luther King",
+   "aliases": [
+    "Parc Martin Luther King",
+    "Parc Clichy-Batignolles"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "square_des_batignolles",
+   "name": "Square des Batignolles",
+   "aliases": [
+    "Batignolles Square"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "esplanade_des_invalides",
+   "name": "Esplanade des Invalides",
+   "aliases": [
+    "Invalides esplanade"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "petite_ceinture",
+   "name": "Petite Ceinture",
+   "aliases": [
+    "Chemin de fer de Petite Ceinture",
+    "Petite Ceinture railway"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "passy_cemetery",
+   "name": "Passy Cemetery",
+   "aliases": [
+    "Cimetière de Passy"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "picpus_cemetery",
+   "name": "Picpus Cemetery",
+   "aliases": [
+    "Cimetière de Picpus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cite_internationale_universitaire_de_paris",
+   "name": "Cité internationale universitaire de Paris",
+   "aliases": [
+    "Cité universitaire",
+    "Cite U"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "unesco_headquarters",
+   "name": "UNESCO Headquarters",
+   "aliases": [
+    "Maison de l'UNESCO",
+    "UNESCO House"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "maison_de_la_radio",
+   "name": "Maison de la Radio",
+   "aliases": [
+    "Maison de la Radio et de la Musique",
+    "Radio France House"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "maison_de_balzac",
+   "name": "Maison de Balzac",
+   "aliases": [
+    "Balzac House"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "maison_de_nicolas_flamel",
+   "name": "Maison de Nicolas Flamel",
+   "aliases": [
+    "Nicolas Flamel's house",
+    "House of Nicolas Flamel"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "la_ruche",
+   "name": "La Ruche",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pagode_de_paris",
+   "name": "Pagode de Paris",
+   "aliases": [
+    "La Pagode",
+    "Maison Loo",
+    "Pagoda Paris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "statue_of_liberty_paris",
+   "name": "Statue of Liberty replica (Île aux Cygnes)",
+   "aliases": [
+    "Paris Statue of Liberty",
+    "Statue de la Liberté de Paris",
+    "Île aux Cygnes Statue of Liberty"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "joan_of_arc_statue_paris",
+   "name": "Statue of Joan of Arc (Place des Pyramides)",
+   "aliases": [
+    "Jeanne d'Arc statue",
+    "Joan of Arc statue Paris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wallace_fountain",
+   "name": "Wallace fountain",
+   "aliases": [
+    "Wallace fountains",
+    "Fontaine Wallace"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fontaine_de_l_observatoire",
+   "name": "Fontaine de l'Observatoire",
+   "aliases": [
+    "Fontaine Carpeaux",
+    "Fountain of the Observatory"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fontaines_de_la_concorde",
+   "name": "Fontaines de la Concorde",
+   "aliases": [
+    "Concorde fountains"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "paris_observatory",
+   "name": "Paris Observatory",
+   "aliases": [
+    "Observatoire de Paris",
+    "Observatoire de Paris – PSL"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "point_zero",
+   "name": "Point zéro",
+   "aliases": [
+    "Point zero des routes de France"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hotel_dieu",
+   "name": "Hôtel-Dieu",
+   "aliases": [
+    "Hotel-Dieu de Paris"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pitie_salpetriere_hospital",
+   "name": "Pitié-Salpêtrière Hospital",
+   "aliases": [
+    "Salpêtrière",
+    "Pitie-Salpetriere",
+    "Hôpital de la Salpêtrière"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ecole_des_beaux_arts",
+   "name": "École des Beaux-Arts",
+   "aliases": [
+    "Beaux-Arts de Paris",
+    "École nationale supérieure des Beaux-Arts"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ecole_normale_superieure",
+   "name": "École normale supérieure",
+   "aliases": [
+    "ENS Ulm"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lycee_henri_iv",
+   "name": "Lycée Henri-IV",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bibliotheque_sainte_genevieve",
+   "name": "Bibliothèque Sainte-Geneviève",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bibliotheque_mazarine",
+   "name": "Bibliothèque Mazarine",
+   "aliases": [
+    "Mazarine Library"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "stade_charlety",
+   "name": "Stade Charléty",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "stade_jean_bouin",
+   "name": "Stade Jean-Bouin",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "adidas_arena",
+   "name": "Adidas Arena",
+   "aliases": [
+    "Arena Porte de la Chapelle",
+    "Arena Paris Nord"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "zenith_paris",
+   "name": "Zénith Paris",
+   "aliases": [
+    "Zénith de Paris",
+    "Le Zénith"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cinematheque_francaise",
+   "name": "Cinémathèque française",
+   "aliases": [
+    "Cinémathèque"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "salle_pleyel",
+   "name": "Salle Pleyel",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "theatre_de_la_ville",
+   "name": "Théâtre de la Ville",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tuileries_palace",
+   "name": "Tuileries Palace",
+   "aliases": [
+    "Palais des Tuileries",
+    "Palace of the Tuileries"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "palais_du_trocadero",
+   "name": "Palais du Trocadéro",
+   "aliases": [
+    "Trocadéro Palace",
+    "Old Trocadéro"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "velodrome_d_hiver",
+   "name": "Vélodrome d'Hiver",
+   "aliases": [
+    "Vel d'Hiv"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tour_jean_sans_peur",
+   "name": "Tour Jean-sans-Peur",
+   "aliases": [
+    "Tower of John the Fearless"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wall_of_philip_ii_augustus",
+   "name": "Wall of Philip II Augustus",
+   "aliases": [
+    "Enceinte de Philippe Auguste",
+    "Philippe Auguste wall"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rotonde_de_la_villette",
+   "name": "Rotonde de la Villette",
+   "aliases": [
+    "Rotonde Ledoux",
+    "Barrière de la Villette"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mur_des_federes",
+   "name": "Mur des Fédérés",
+   "aliases": [
+    "Communards' Wall"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "le_select",
+   "name": "Le Select",
+   "aliases": [
+    "Le Select Montparnasse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "le_dome_cafe",
+   "name": "Le Dôme Café",
+   "aliases": [
+    "Le Dôme",
+    "Café du Dôme"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "la_rotonde",
+   "name": "La Rotonde",
+   "aliases": [
+    "Café de la Rotonde",
+    "La Rotonde Montparnasse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bhv_marais",
+   "name": "BHV Marais",
+   "aliases": [
+    "BHV",
+    "Bazar de l'Hôtel de Ville"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "galerie_vero_dodat",
+   "name": "Galerie Véro-Dodat",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "passage_verdeau",
+   "name": "Passage Verdeau",
+   "aliases": [
+    "Passage Verdeau Paris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "passage_du_grand_cerf",
+   "name": "Passage du Grand-Cerf",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "passage_choiseul",
+   "name": "Passage Choiseul",
+   "aliases": [
+    "Passage Choiseul Paris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "passage_des_princes",
+   "name": "Passage des Princes",
+   "aliases": [
+    "Passage des Princes Paris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "avenue_victor_hugo",
+   "name": "Avenue Victor-Hugo",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "avenue_de_la_grande_armee",
+   "name": "Avenue de la Grande-Armée",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "avenue_kleber",
+   "name": "Avenue Kléber",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "avenue_d_iena",
+   "name": "Avenue d'Iéna",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "avenue_george_v",
+   "name": "Avenue George-V",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "avenue_marceau",
+   "name": "Avenue Marceau",
+   "aliases": [
+    "Avenue Marceau Paris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "avenue_de_wagram",
+   "name": "Avenue de Wagram",
+   "aliases": [
+    "Avenue Wagram"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "boulevard_de_sebastopol",
+   "name": "Boulevard de Sébastopol",
+   "aliases": [
+    "Sébasto"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "boulevard_raspail",
+   "name": "Boulevard Raspail",
+   "aliases": [
+    "Bd Raspail"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "boulevard_voltaire",
+   "name": "Boulevard Voltaire",
+   "aliases": [
+    "Bd Voltaire"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rue_de_la_roquette",
+   "name": "Rue de la Roquette",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rue_de_charonne",
+   "name": "Rue de Charonne",
+   "aliases": [
+    "Charonne"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rue_du_faubourg_saint_antoine",
+   "name": "Rue du Faubourg Saint-Antoine",
+   "aliases": [
+    "Faubourg Saint-Antoine"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rue_de_grenelle",
+   "name": "Rue de Grenelle",
+   "aliases": [
+    "Grenelle"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rue_de_varenne",
+   "name": "Rue de Varenne",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rue_royale",
+   "name": "Rue Royale",
+   "aliases": [
+    "Rue Royale Paris"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rue_de_castiglione",
+   "name": "Rue de Castiglione",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rue_saint_antoine",
+   "name": "Rue Saint-Antoine",
+   "aliases": [
+    "Rue St Antoine"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rue_saint_jacques",
+   "name": "Rue Saint-Jacques",
+   "aliases": [
+    "Rue St Jacques"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rue_saint_denis",
+   "name": "Rue Saint-Denis",
+   "aliases": [
+    "Rue St Denis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rue_de_belleville",
+   "name": "Rue de Belleville",
+   "aliases": [
+    "Belleville street"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rue_des_francs_bourgeois",
+   "name": "Rue des Francs-Bourgeois",
+   "aliases": [
+    "Francs-Bourgeois"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rue_vieille_du_temple",
+   "name": "Rue Vieille-du-Temple",
+   "aliases": [
+    "Vieille du Temple"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rue_du_temple",
+   "name": "Rue du Temple",
+   "aliases": [
+    "Rue du Temple Paris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rue_de_turenne",
+   "name": "Rue de Turenne",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rue_de_bretagne",
+   "name": "Rue de Bretagne",
+   "aliases": [
+    "Rue de Bretagne Paris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rue_saint_dominique",
+   "name": "Rue Saint-Dominique",
+   "aliases": [
+    "Rue St Dominique"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rue_du_chat_qui_peche",
+   "name": "Rue du Chat-qui-Pêche",
+   "aliases": [
+    "Cat that Fishes Street"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rue_de_buci",
+   "name": "Rue de Buci",
+   "aliases": [
+    "Buci"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rue_jacob",
+   "name": "Rue Jacob",
+   "aliases": [
+    "Rue Jacob Paris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rue_bonaparte",
+   "name": "Rue Bonaparte",
+   "aliases": [
+    "Rue Bonaparte Paris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rue_de_tournon",
+   "name": "Rue de Tournon",
+   "aliases": [
+    "Rue de Tournon Paris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rue_de_lappe",
+   "name": "Rue de Lappe",
+   "aliases": [
+    "Lappe"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rue_denoyez",
+   "name": "Rue Dénoyez",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rue_daguerre",
+   "name": "Rue Daguerre",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rue_de_la_gaite",
+   "name": "Rue de la Gaîté",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rue_des_abbesses",
+   "name": "Rue des Abbesses",
+   "aliases": [
+    "Rue des Abbesses Paris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rue_la_fayette",
+   "name": "Rue La Fayette",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rue_saint_lazare",
+   "name": "Rue Saint-Lazare",
+   "aliases": [
+    "Rue St Lazare"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rue_de_rennes",
+   "name": "Rue de Rennes",
+   "aliases": [
+    "Rue de Rennes Paris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rue_de_seine",
+   "name": "Rue de Seine",
+   "aliases": [
+    "Rue de Seine Paris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rue_de_provence",
+   "name": "Rue de Provence",
+   "aliases": [
+    "Rue de Provence Paris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rue_sainte_croix_de_la_bretonnerie",
+   "name": "Rue Sainte-Croix-de-la-Bretonnerie",
+   "aliases": [
+    "Sainte-Croix-de-la-Bretonnerie"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "quai_de_valmy",
+   "name": "Quai de Valmy",
+   "aliases": [
+    "Quai de Valmy Paris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "quai_voltaire",
+   "name": "Quai Voltaire",
+   "aliases": [
+    "Quai Voltaire Paris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "quai_branly",
+   "name": "Quai Branly",
+   "aliases": [
+    "Quai Branly Paris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "quai_de_la_tournelle",
+   "name": "Quai de la Tournelle",
+   "aliases": [
+    "Quai de la Tournelle Paris"
+   ],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Palace of Versailles",
+   "note": "in Versailles, outside Paris"
+  },
+  {
+   "name": "Versailles",
+   "note": "in Versailles, outside Paris"
+  },
+  {
+   "name": "Château de Versailles",
+   "note": "in Versailles, outside Paris"
+  },
+  {
+   "name": "Hall of Mirrors",
+   "note": "in Versailles, outside Paris"
+  },
+  {
+   "name": "Petit Trianon",
+   "note": "in Versailles, outside Paris"
+  },
+  {
+   "name": "Disneyland Paris",
+   "note": "in Marne-la-Vallée, outside Paris"
+  },
+  {
+   "name": "Disneyland",
+   "note": "outside Paris"
+  },
+  {
+   "name": "Parc Astérix",
+   "note": "outside Paris"
+  },
+  {
+   "name": "Fontainebleau",
+   "note": "outside Paris"
+  },
+  {
+   "name": "Château de Fontainebleau",
+   "note": "outside Paris"
+  },
+  {
+   "name": "Grande Arche",
+   "note": "in Puteaux (La Défense), outside Paris"
+  },
+  {
+   "name": "La Grande Arche de la Défense",
+   "note": "in Puteaux, outside Paris"
+  },
+  {
+   "name": "La Défense",
+   "note": "business district outside the city of Paris"
+  },
+  {
+   "name": "Paris La Défense Arena",
+   "note": "in Nanterre, outside Paris"
+  },
+  {
+   "name": "Stade de France",
+   "note": "in Saint-Denis, outside Paris"
+  },
+  {
+   "name": "Basilica of Saint-Denis",
+   "note": "in Saint-Denis, outside Paris"
+  },
+  {
+   "name": "Saint-Denis Basilica",
+   "note": "in Saint-Denis, outside Paris"
+  },
+  {
+   "name": "Château de Vincennes",
+   "note": "in the commune of Vincennes, outside the city of Paris"
+  },
+  {
+   "name": "Château de Malmaison",
+   "note": "in Rueil-Malmaison, outside Paris"
+  },
+  {
+   "name": "Malmaison",
+   "note": "outside Paris"
+  },
+  {
+   "name": "Giverny",
+   "note": "outside Paris"
+  },
+  {
+   "name": "Monet's Garden",
+   "note": "in Giverny, outside Paris"
+  },
+  {
+   "name": "Chantilly",
+   "note": "outside Paris"
+  },
+  {
+   "name": "Château de Chantilly",
+   "note": "outside Paris"
+  },
+  {
+   "name": "Saint-Germain-en-Laye",
+   "note": "outside Paris"
+  },
+  {
+   "name": "Château de Sceaux",
+   "note": "outside Paris"
+  },
+  {
+   "name": "Parc de Saint-Cloud",
+   "note": "outside Paris"
+  },
+  {
+   "name": "Domaine national de Saint-Cloud",
+   "note": "outside Paris"
+  },
+  {
+   "name": "Jardin Albert-Kahn",
+   "note": "in Boulogne-Billancourt, outside Paris"
+  },
+  {
+   "name": "La Seine Musicale",
+   "note": "in Boulogne-Billancourt, outside Paris"
+  },
+  {
+   "name": "Marché aux puces de Saint-Ouen",
+   "note": "in Saint-Ouen, outside Paris"
+  },
+  {
+   "name": "Saint-Ouen flea market",
+   "note": "in Saint-Ouen, outside Paris"
+  },
+  {
+   "name": "Charles de Gaulle Airport",
+   "note": "outside Paris"
+  },
+  {
+   "name": "Orly Airport",
+   "note": "outside Paris"
+  },
+  {
+   "name": "Le Bourget",
+   "note": "outside Paris"
+  },
+  {
+   "name": "Musée de l'Air et de l'Espace",
+   "note": "in Le Bourget, outside Paris"
+  },
+  {
+   "name": "Rungis Market",
+   "note": "outside Paris"
+  },
+  {
+   "name": "Vaux-le-Vicomte",
+   "note": "outside Paris"
+  },
+  {
+   "name": "Château de Chambord",
+   "note": "in the Loire Valley"
+  },
+  {
+   "name": "Mont Saint-Michel",
+   "note": "in Normandy"
+  },
+  {
+   "name": "Chartres Cathedral",
+   "note": "in Chartres"
+  },
+  {
+   "name": "Reims Cathedral",
+   "note": "in Reims"
+  },
+  {
+   "name": "Rouen Cathedral",
+   "note": "in Rouen"
+  },
+  {
+   "name": "Promenade des Anglais",
+   "note": "in Nice"
+  },
+  {
+   "name": "Pont du Gard",
+   "note": "in southern France"
+  },
+  {
+   "name": "Palais des Papes",
+   "note": "in Avignon"
+  },
+  {
+   "name": "Carcassonne",
+   "note": "a city in southern France"
+  },
+  {
+   "name": "Lourdes",
+   "note": "a town in southern France"
+  },
+  {
+   "name": "Auvers-sur-Oise",
+   "note": "outside Paris"
+  },
+  {
+   "name": "MAC VAL",
+   "note": "in Vitry-sur-Seine, outside Paris"
+  },
+  {
+   "name": "Big Ben",
+   "note": "in London"
+  },
+  {
+   "name": "Tower of London",
+   "note": "in London"
+  },
+  {
+   "name": "Buckingham Palace",
+   "note": "in London"
+  },
+  {
+   "name": "London Eye",
+   "note": "in London"
+  },
+  {
+   "name": "Tower Bridge",
+   "note": "in London"
+  },
+  {
+   "name": "Colosseum",
+   "note": "in Rome"
+  },
+  {
+   "name": "Trevi Fountain",
+   "note": "in Rome"
+  },
+  {
+   "name": "Leaning Tower of Pisa",
+   "note": "in Pisa"
+  },
+  {
+   "name": "Brandenburg Gate",
+   "note": "in Berlin"
+  },
+  {
+   "name": "Sagrada Família",
+   "note": "in Barcelona"
+  },
+  {
+   "name": "Empire State Building",
+   "note": "in New York"
+  },
+  {
+   "name": "Atomium",
+   "note": "in Brussels"
+  },
+  {
+   "name": "Manneken Pis",
+   "note": "in Brussels"
+  },
+  {
+   "name": "Eiffel Tower (Las Vegas)",
+   "note": "a replica in Las Vegas"
+  },
+  {
+   "name": "Seine",
+   "note": "a river, not a landmark building or street"
+  },
+  {
+   "name": "River Seine",
+   "note": "a river"
+  },
+  {
+   "name": "Paris",
+   "note": "the city itself"
+  },
+  {
+   "name": "France",
+   "note": "a country"
+  },
+  {
+   "name": "Île-de-France",
+   "note": "a region"
+  },
+  {
+   "name": "Paris Métro",
+   "note": "a transit system"
+  },
+  {
+   "name": "Metro",
+   "note": "a transit system"
+  },
+  {
+   "name": "RER",
+   "note": "a transit system"
+  },
+  {
+   "name": "Mona Lisa",
+   "note": "a painting in the Louvre"
+  },
+  {
+   "name": "Venus de Milo",
+   "note": "a sculpture in the Louvre"
+  },
+  {
+   "name": "Winged Victory of Samothrace",
+   "note": "a sculpture in the Louvre"
+  },
+  {
+   "name": "Liberty Leading the People",
+   "note": "a painting"
+  },
+  {
+   "name": "The Thinker",
+   "note": "a sculpture (in the Musée Rodin)"
+  },
+  {
+   "name": "Water Lilies",
+   "note": "paintings in the Orangerie"
+  },
+  {
+   "name": "Croissant",
+   "note": "a pastry"
+  },
+  {
+   "name": "Baguette",
+   "note": "bread"
+  },
+  {
+   "name": "Ladurée",
+   "note": "a pastry shop chain"
+  },
+  {
+   "name": "Paris Fashion Week",
+   "note": "an event"
+  },
+  {
+   "name": "Tour de France",
+   "note": "a race"
+  },
+  {
+   "name": "Bastille Day",
+   "note": "a holiday"
+  },
+  {
+   "name": "Napoleon",
+   "note": "a person"
+  },
+  {
+   "name": "Gustave Eiffel",
+   "note": "a person"
+  },
+  {
+   "name": "Victor Hugo",
+   "note": "a person"
+  },
+  {
+   "name": "Hunchback of Notre-Dame",
+   "note": "a novel"
+  },
+  {
+   "name": "Les Misérables",
+   "note": "a novel"
+  },
+  {
+   "name": "Phantom of the Opera",
+   "note": "a novel and musical"
+  },
+  {
+   "name": "Disney",
+   "note": "a company"
+  },
+  {
+   "name": "Euro Disney",
+   "note": "former name of Disneyland Paris, outside the city"
+  },
+  {
+   "name": "Notre-Dame de Montréal",
+   "note": "in Montreal"
+  },
+  {
+   "name": "Arc de Triomphe (Barcelona)",
+   "note": "in Barcelona"
+  },
+  {
+   "name": "Arch of Constantine",
+   "note": "in Rome"
+  },
+  {
+   "name": "Louvre Abu Dhabi",
+   "note": "in Abu Dhabi"
+  },
+  {
+   "name": "Louvre-Lens",
+   "note": "in Lens"
+  },
+  {
+   "name": "Centre Pompidou-Metz",
+   "note": "in Metz"
+  },
+  {
+   "name": "Sacré-Cœur (Montreal)",
+   "note": "not in Paris"
+  },
+  {
+   "name": "Eiffel Bridge",
+   "note": "not in Paris"
+  }
+ ],
+ "unsure": [
+  "Montmartre (district and hill)",
+  "Le Marais (district)",
+  "Latin Quarter (district)",
+  "Montparnasse (district)",
+  "Pigalle (district)",
+  "Belleville (district)",
+  "Île de la Cité (island)",
+  "Île Saint-Louis (island)",
+  "Île aux Cygnes (island)",
+  "Canal Saint-Martin (waterway)",
+  "Statue of Liberty (the New York original vs the Paris replicas)",
+  "Paris Opera (company vs building)",
+  "Rodin's The Thinker"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_tourist_attractions_in_Paris",
+  "https://en.wikipedia.org/wiki/List_of_museums_in_Paris",
+  "https://en.wikipedia.org/wiki/List_of_bridges_in_Paris",
+  "https://en.wikipedia.org/wiki/Passages_couverts_de_Paris"
+ ]
+}

@@ -1,0 +1,609 @@
+{
+ "promptId": "greek_letter",
+ "entries": [
+  {
+   "id": "alpha",
+   "name": "Alpha",
+   "aliases": [
+    "alfa"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "beta",
+   "name": "Beta",
+   "aliases": [
+    "vita"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "gamma",
+   "name": "Gamma",
+   "aliases": [
+    "gama"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "delta",
+   "name": "Delta",
+   "aliases": [],
+   "fam": 5
+  },
+  {
+   "id": "epsilon",
+   "name": "Epsilon",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "zeta",
+   "name": "Zeta",
+   "aliases": [
+    "zita"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "eta",
+   "name": "Eta",
+   "aliases": [
+    "ita"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "theta",
+   "name": "Theta",
+   "aliases": [
+    "thita"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "iota",
+   "name": "Iota",
+   "aliases": [
+    "yota",
+    "giota"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "kappa",
+   "name": "Kappa",
+   "aliases": [
+    "kapa"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lambda",
+   "name": "Lambda",
+   "aliases": [
+    "lamda",
+    "lamvda"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "mu",
+   "name": "Mu",
+   "aliases": [
+    "mi",
+    "my"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "nu",
+   "name": "Nu",
+   "aliases": [
+    "ni",
+    "ny"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "xi",
+   "name": "Xi",
+   "aliases": [
+    "ksi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "omicron",
+   "name": "Omicron",
+   "aliases": [
+    "omikron",
+    "omnicron"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pi",
+   "name": "Pi",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "rho",
+   "name": "Rho",
+   "aliases": [
+    "ro"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sigma",
+   "name": "Sigma",
+   "aliases": [
+    "final sigma",
+    "lunate sigma"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "tau",
+   "name": "Tau",
+   "aliases": [
+    "taf"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "upsilon",
+   "name": "Upsilon",
+   "aliases": [
+    "ypsilon",
+    "ipsilon"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "phi",
+   "name": "Phi",
+   "aliases": [
+    "fi"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "chi",
+   "name": "Chi",
+   "aliases": [
+    "khi"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "psi",
+   "name": "Psi",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "omega",
+   "name": "Omega",
+   "aliases": [],
+   "fam": 5
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Digamma",
+   "note": "archaic Greek letter, not in the modern 24"
+  },
+  {
+   "name": "Wau",
+   "note": "archaic Greek letter (digamma), not in the modern 24"
+  },
+  {
+   "name": "Koppa",
+   "note": "archaic Greek letter, not in the modern 24"
+  },
+  {
+   "name": "Qoppa",
+   "note": "archaic Greek letter, not in the modern 24"
+  },
+  {
+   "name": "Sampi",
+   "note": "archaic Greek numeral letter, not in the modern 24"
+  },
+  {
+   "name": "Stigma",
+   "note": "ligature/numeral sign, not one of the 24 letters"
+  },
+  {
+   "name": "San",
+   "note": "archaic Greek letter, not in the modern 24"
+  },
+  {
+   "name": "Sho",
+   "note": "Bactrian letter, not in the modern 24"
+  },
+  {
+   "name": "Heta",
+   "note": "archaic Greek letter, not in the modern 24"
+  },
+  {
+   "name": "Yot",
+   "note": "archaic Greek letter, not in the modern 24"
+  },
+  {
+   "name": "Aleph",
+   "note": "Hebrew letter"
+  },
+  {
+   "name": "Alef",
+   "note": "Hebrew letter"
+  },
+  {
+   "name": "Bet",
+   "note": "Hebrew letter"
+  },
+  {
+   "name": "Beth",
+   "note": "Hebrew letter"
+  },
+  {
+   "name": "Gimel",
+   "note": "Hebrew letter"
+  },
+  {
+   "name": "Dalet",
+   "note": "Hebrew letter"
+  },
+  {
+   "name": "Daleth",
+   "note": "Hebrew letter"
+  },
+  {
+   "name": "Vav",
+   "note": "Hebrew letter"
+  },
+  {
+   "name": "Zayin",
+   "note": "Hebrew letter"
+  },
+  {
+   "name": "Het",
+   "note": "Hebrew letter"
+  },
+  {
+   "name": "Chet",
+   "note": "Hebrew letter"
+  },
+  {
+   "name": "Tet",
+   "note": "Hebrew letter"
+  },
+  {
+   "name": "Yod",
+   "note": "Hebrew letter"
+  },
+  {
+   "name": "Yodh",
+   "note": "Hebrew letter"
+  },
+  {
+   "name": "Kaph",
+   "note": "Hebrew letter"
+  },
+  {
+   "name": "Lamed",
+   "note": "Hebrew letter"
+  },
+  {
+   "name": "Lamedh",
+   "note": "Hebrew letter"
+  },
+  {
+   "name": "Mem",
+   "note": "Hebrew letter"
+  },
+  {
+   "name": "Nun",
+   "note": "Hebrew letter"
+  },
+  {
+   "name": "Samekh",
+   "note": "Hebrew letter"
+  },
+  {
+   "name": "Ayin",
+   "note": "Hebrew letter"
+  },
+  {
+   "name": "Pe",
+   "note": "Hebrew letter"
+  },
+  {
+   "name": "Tsade",
+   "note": "Hebrew letter"
+  },
+  {
+   "name": "Tsadi",
+   "note": "Hebrew letter"
+  },
+  {
+   "name": "Qoph",
+   "note": "Hebrew letter"
+  },
+  {
+   "name": "Resh",
+   "note": "Hebrew letter"
+  },
+  {
+   "name": "Shin",
+   "note": "Hebrew letter"
+  },
+  {
+   "name": "Tav",
+   "note": "Hebrew letter"
+  },
+  {
+   "name": "Taw",
+   "note": "Hebrew/Phoenician letter, not Greek tau"
+  },
+  {
+   "name": "Zhe",
+   "note": "Cyrillic letter"
+  },
+  {
+   "name": "Sha",
+   "note": "Cyrillic letter"
+  },
+  {
+   "name": "Shcha",
+   "note": "Cyrillic letter"
+  },
+  {
+   "name": "Yery",
+   "note": "Cyrillic letter"
+  },
+  {
+   "name": "Yu",
+   "note": "Cyrillic letter"
+  },
+  {
+   "name": "Ya",
+   "note": "Cyrillic letter"
+  },
+  {
+   "name": "Ye",
+   "note": "Cyrillic letter"
+  },
+  {
+   "name": "Yo",
+   "note": "Cyrillic letter"
+  },
+  {
+   "name": "Tse",
+   "note": "Cyrillic letter"
+  },
+  {
+   "name": "Che",
+   "note": "Cyrillic letter"
+  },
+  {
+   "name": "Ze",
+   "note": "Cyrillic letter"
+  },
+  {
+   "name": "El",
+   "note": "Cyrillic/Latin letter name"
+  },
+  {
+   "name": "Em",
+   "note": "Latin letter name"
+  },
+  {
+   "name": "En",
+   "note": "Latin letter name"
+  },
+  {
+   "name": "Ef",
+   "note": "Cyrillic/Latin letter name"
+  },
+  {
+   "name": "Ka",
+   "note": "Cyrillic letter name"
+  },
+  {
+   "name": "Soft sign",
+   "note": "Cyrillic letter"
+  },
+  {
+   "name": "Hard sign",
+   "note": "Cyrillic letter"
+  },
+  {
+   "name": "Izhitsa",
+   "note": "old Cyrillic letter"
+  },
+  {
+   "name": "Fita",
+   "note": "old Cyrillic letter"
+  },
+  {
+   "name": "Yat",
+   "note": "old Cyrillic letter"
+  },
+  {
+   "name": "Shima",
+   "note": "Coptic letter"
+  },
+  {
+   "name": "Fai",
+   "note": "Coptic letter"
+  },
+  {
+   "name": "Khei",
+   "note": "Coptic letter"
+  },
+  {
+   "name": "Hori",
+   "note": "Coptic letter"
+  },
+  {
+   "name": "Gangia",
+   "note": "Coptic letter"
+  },
+  {
+   "name": "Shai",
+   "note": "Coptic letter"
+  },
+  {
+   "name": "Thorn",
+   "note": "Old English/Icelandic letter"
+  },
+  {
+   "name": "Eth",
+   "note": "Old English/Icelandic letter"
+  },
+  {
+   "name": "Yogh",
+   "note": "Middle English letter"
+  },
+  {
+   "name": "Wynn",
+   "note": "Old English letter"
+  },
+  {
+   "name": "Ash",
+   "note": "Old English letter (æ)"
+  },
+  {
+   "name": "Zed",
+   "note": "English name of the Latin letter Z"
+  },
+  {
+   "name": "Aitch",
+   "note": "English name of the Latin letter H"
+  },
+  {
+   "name": "Ess",
+   "note": "English name of the Latin letter S"
+  },
+  {
+   "name": "Ex",
+   "note": "English name of the Latin letter X"
+  },
+  {
+   "name": "Wye",
+   "note": "English name of the Latin letter Y"
+  },
+  {
+   "name": "Double-u",
+   "note": "Latin letter W"
+  },
+  {
+   "name": "Gee",
+   "note": "Latin letter G"
+  },
+  {
+   "name": "Jay",
+   "note": "Latin letter J"
+  },
+  {
+   "name": "Cue",
+   "note": "Latin letter Q"
+  },
+  {
+   "name": "Ar",
+   "note": "Latin letter R"
+  },
+  {
+   "name": "Vee",
+   "note": "Latin letter V"
+  },
+  {
+   "name": "Omega-3",
+   "note": "a fatty acid"
+  },
+  {
+   "name": "Gammon",
+   "note": "ham, not gamma"
+  },
+  {
+   "name": "Lambada",
+   "note": "a dance, not lambda"
+  },
+  {
+   "name": "Kappa Alpha",
+   "note": "fraternity name, not a single letter"
+  },
+  {
+   "name": "Alpha Beta",
+   "note": "two letters, not one"
+  },
+  {
+   "name": "Delta Force",
+   "note": "military unit"
+  },
+  {
+   "name": "Psy",
+   "note": "K-pop singer, not psi"
+  },
+  {
+   "name": "Rhoda",
+   "note": "a name, not rho"
+  },
+  {
+   "name": "Kai",
+   "note": "Greek word 'and', not a letter"
+  },
+  {
+   "name": "Ypsilanti",
+   "note": "a city, not upsilon"
+  },
+  {
+   "name": "Uppsala",
+   "note": "a city, not upsilon"
+  },
+  {
+   "name": "Sigma male",
+   "note": "slang, not a letter"
+  },
+  {
+   "name": "Kappa Kappa Gamma",
+   "note": "sorority name"
+  },
+  {
+   "name": "Ankh",
+   "note": "Egyptian hieroglyph"
+  },
+  {
+   "name": "Rune",
+   "note": "Germanic letter type"
+  },
+  {
+   "name": "Fehu",
+   "note": "Germanic rune"
+  },
+  {
+   "name": "Thurisaz",
+   "note": "Germanic rune"
+  },
+  {
+   "name": "Algiz",
+   "note": "Germanic rune"
+  },
+  {
+   "name": "Epsom",
+   "note": "a town, not epsilon"
+  },
+  {
+   "name": "Thetis",
+   "note": "a sea nymph, not theta"
+  }
+ ],
+ "unsure": [],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Greek_alphabet",
+  "https://en.wikipedia.org/wiki/Archaic_Greek_alphabets"
+ ]
+}

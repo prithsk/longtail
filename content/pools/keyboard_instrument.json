@@ -1,0 +1,1637 @@
+{
+ "promptId": "keyboard_instrument",
+ "entries": [
+  {
+   "id": "piano",
+   "name": "Piano",
+   "aliases": [
+    "pianoforte",
+    "Klavier",
+    "piyano",
+    "gangqin"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "organ",
+   "name": "Organ",
+   "aliases": [
+    "órgano",
+    "orgue",
+    "Orgel",
+    "órgão"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "synthesizer",
+   "name": "Synthesizer",
+   "aliases": [
+    "synth",
+    "synthesiser",
+    "sintetizador",
+    "synthétiseur",
+    "sintetizzatore",
+    "synthi"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "electronic_keyboard",
+   "name": "Electronic keyboard",
+   "aliases": [
+    "keyboard",
+    "keyboards",
+    "keys",
+    "portable keyboard",
+    "home keyboard",
+    "arranger keyboard",
+    "teclado",
+    "clavier électronique"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "harpsichord",
+   "name": "Harpsichord",
+   "aliases": [
+    "cembalo",
+    "clavicembalo",
+    "clavecin",
+    "cravo"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "accordion",
+   "name": "Accordion",
+   "aliases": [
+    "piano accordion",
+    "accordian",
+    "acordeón",
+    "accordéon",
+    "Akkordeon",
+    "fisarmonica",
+    "acordeão",
+    "Ziehharmonika",
+    "Schifferklavier"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "grand_piano",
+   "name": "Grand piano",
+   "aliases": [
+    "piano de cola",
+    "piano à queue",
+    "Flügel",
+    "pianoforte a coda"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "upright_piano",
+   "name": "Upright piano",
+   "aliases": [
+    "vertical piano",
+    "piano vertical",
+    "piano droit",
+    "Pianino"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "electric_piano",
+   "name": "Electric piano",
+   "aliases": [
+    "e-piano",
+    "electronic piano"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "keytar",
+   "name": "Keytar",
+   "aliases": [
+    "keyboard guitar",
+    "remote keyboard"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "pipe_organ",
+   "name": "Pipe organ",
+   "aliases": [
+    "church organ",
+    "cathedral organ",
+    "órgano de tubos",
+    "orgue à tuyaux",
+    "Pfeifenorgel",
+    "organo a canne"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "digital_piano",
+   "name": "Digital piano",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "clavichord",
+   "name": "Clavichord",
+   "aliases": [
+    "clavicordio",
+    "clavicorde",
+    "clavicordo"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "celesta",
+   "name": "Celesta",
+   "aliases": [
+    "celeste"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "melodica",
+   "name": "Melodica",
+   "aliases": [
+    "pianica",
+    "melodion",
+    "blow organ",
+    "keyboard harmonica",
+    "Melodika"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "harmonium",
+   "name": "Harmonium",
+   "aliases": [
+    "baaja",
+    "peti",
+    "peti baja",
+    "hand harmonium",
+    "Indian harmonium",
+    "armonio",
+    "armónium"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "hammond_organ",
+   "name": "Hammond organ",
+   "aliases": [
+    "Hammond",
+    "Hammond B-3",
+    "B-3 organ",
+    "tonewheel organ",
+    "Hammond C3"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "baby_grand_piano",
+   "name": "Baby grand piano",
+   "aliases": [
+    "baby grand"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "player_piano",
+   "name": "Player piano",
+   "aliases": [
+    "pianola",
+    "autopiano",
+    "self-playing piano",
+    "reproducing piano"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "fortepiano",
+   "name": "Fortepiano",
+   "aliases": [
+    "Hammerflügel"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "spinet",
+   "name": "Spinet",
+   "aliases": [
+    "spinetta",
+    "épinette",
+    "espineta",
+    "Spinett",
+    "spinet piano"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "virginal",
+   "name": "Virginal",
+   "aliases": [
+    "virginals",
+    "pair of virginals",
+    "virginale"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "electronic_organ",
+   "name": "Electronic organ",
+   "aliases": [
+    "electric organ",
+    "home organ",
+    "e-organ",
+    "digital organ"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "rhodes_piano",
+   "name": "Rhodes piano",
+   "aliases": [
+    "Fender Rhodes",
+    "Rhodes",
+    "Rhodes Mark I",
+    "Rhodes Stage piano",
+    "Rhodes electric piano"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "wurlitzer_electric_piano",
+   "name": "Wurlitzer electric piano",
+   "aliases": [
+    "Wurlitzer piano",
+    "Wurly",
+    "Wurli",
+    "Wurlitzer 200A",
+    "Wurlitzer EP"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "clavinet",
+   "name": "Clavinet",
+   "aliases": [
+    "Hohner Clavinet",
+    "Clav",
+    "Clavinet D6"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mellotron",
+   "name": "Mellotron",
+   "aliases": [
+    "Mellotron M400"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "moog_synthesizer",
+   "name": "Moog synthesizer",
+   "aliases": [
+    "Moog",
+    "Moog modular",
+    "modular Moog"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "minimoog",
+   "name": "Minimoog",
+   "aliases": [
+    "Minimoog Model D",
+    "Model D"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "theatre_organ",
+   "name": "Theatre organ",
+   "aliases": [
+    "theater organ",
+    "cinema organ",
+    "Mighty Wurlitzer",
+    "Wurlitzer organ",
+    "unit orchestra"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "reed_organ",
+   "name": "Reed organ",
+   "aliases": [
+    "pump organ",
+    "parlor organ",
+    "parlour organ",
+    "cabinet organ",
+    "American organ"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "carillon",
+   "name": "Carillon",
+   "aliases": [
+    "beiaard"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "toy_piano",
+   "name": "Toy piano",
+   "aliases": [
+    "toy pianos",
+    "kinderklavier"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "stage_piano",
+   "name": "Stage piano",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "square_piano",
+   "name": "Square piano",
+   "aliases": [
+    "tafelklavier",
+    "table piano"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "prepared_piano",
+   "name": "Prepared piano",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "calliope",
+   "name": "Calliope",
+   "aliases": [
+    "steam organ",
+    "steam piano",
+    "calliaphone"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "portative_organ",
+   "name": "Portative organ",
+   "aliases": [
+    "portative",
+    "organetto",
+    "portativ"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "positive_organ",
+   "name": "Positive organ",
+   "aliases": [
+    "positiv",
+    "positif",
+    "chamber organ",
+    "continuo organ",
+    "box organ"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "regal",
+   "name": "Regal",
+   "aliases": [
+    "regals",
+    "regal organ"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hydraulis",
+   "name": "Hydraulis",
+   "aliases": [
+    "water organ",
+    "hydraulos",
+    "hydraulic organ"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "claviorgan",
+   "name": "Claviorgan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "clavicytherium",
+   "name": "Clavicytherium",
+   "aliases": [
+    "upright harpsichord",
+    "clavicytherium harpsichord"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lautenwerck",
+   "name": "Lautenwerck",
+   "aliases": [
+    "lute-harpsichord",
+    "Lautenclavicymbel"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "geigenwerk",
+   "name": "Geigenwerk",
+   "aliases": [
+    "viola organista",
+    "bowed keyboard",
+    "Gambenwerk"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ottavino",
+   "name": "Ottavino",
+   "aliases": [
+    "octave spinet",
+    "spinettino"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "muselar",
+   "name": "Muselar",
+   "aliases": [
+    "muselaar",
+    "muselar virginal"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "archicembalo",
+   "name": "Archicembalo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tangent_piano",
+   "name": "Tangent piano",
+   "aliases": [
+    "Tangentenflügel"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "giraffe_piano",
+   "name": "Giraffe piano",
+   "aliases": [
+    "Giraffenflügel"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pedal_piano",
+   "name": "Pedal piano",
+   "aliases": [
+    "pedal pianoforte",
+    "pédalier"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pedal_harpsichord",
+   "name": "Pedal harpsichord",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "orphica",
+   "name": "Orphica",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ondes_martenot",
+   "name": "Ondes Martenot",
+   "aliases": [
+    "ondes",
+    "ondium Martenot",
+    "Martenot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "clavioline",
+   "name": "Clavioline",
+   "aliases": [
+    "Selmer Clavioline"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ondioline",
+   "name": "Ondioline",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "novachord",
+   "name": "Novachord",
+   "aliases": [
+    "Hammond Novachord"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "solovox",
+   "name": "Solovox",
+   "aliases": [
+    "Hammond Solovox"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chamberlin",
+   "name": "Chamberlin",
+   "aliases": [
+    "Chamberlin Rhythmate"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "optigan",
+   "name": "Optigan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "vako_orchestron",
+   "name": "Vako Orchestron",
+   "aliases": [
+    "Orchestron"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "combo_organ",
+   "name": "Combo organ",
+   "aliases": [
+    "transistor organ",
+    "portable organ"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "farfisa",
+   "name": "Farfisa",
+   "aliases": [
+    "Farfisa organ",
+    "Farfisa Compact"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "vox_continental",
+   "name": "Vox Continental",
+   "aliases": [
+    "Continental organ"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lowrey_organ",
+   "name": "Lowrey organ",
+   "aliases": [
+    "Lowrey"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "electone",
+   "name": "Electone",
+   "aliases": [
+    "Yamaha Electone"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "clavinova",
+   "name": "Clavinova",
+   "aliases": [
+    "Yamaha Clavinova"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pianet",
+   "name": "Pianet",
+   "aliases": [
+    "Hohner Pianet"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cembalet",
+   "name": "Cembalet",
+   "aliases": [
+    "Hohner Cembalet"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "electric_grand_piano",
+   "name": "Electric grand piano",
+   "aliases": [
+    "Yamaha CP-70",
+    "CP-70",
+    "CP-80",
+    "electric grand"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rmi_electra_piano",
+   "name": "RMI Electra-piano",
+   "aliases": [
+    "Electra-piano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dulcitone",
+   "name": "Dulcitone",
+   "aliases": [
+    "tuning-fork piano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "keyboard_glockenspiel",
+   "name": "Keyboard glockenspiel",
+   "aliases": [
+    "keyed glockenspiel",
+    "Tastenglockenspiel",
+    "glockenspiel à clavier"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "seaboard",
+   "name": "Seaboard",
+   "aliases": [
+    "ROLI Seaboard"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fairlight_cmi",
+   "name": "Fairlight CMI",
+   "aliases": [
+    "Fairlight",
+    "Fairlight Computer Musical Instrument"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "synclavier",
+   "name": "Synclavier",
+   "aliases": [
+    "New England Digital Synclavier"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "e_mu_emulator",
+   "name": "E-mu Emulator",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "yamaha_dx7",
+   "name": "Yamaha DX7",
+   "aliases": [
+    "DX7"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "yamaha_cs_80",
+   "name": "Yamaha CS-80",
+   "aliases": [
+    "CS-80"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "roland_juno_106",
+   "name": "Roland Juno-106",
+   "aliases": [
+    "Juno-106",
+    "Roland Juno"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "roland_jupiter_8",
+   "name": "Roland Jupiter-8",
+   "aliases": [
+    "Jupiter-8"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "roland_d_50",
+   "name": "Roland D-50",
+   "aliases": [
+    "D-50"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "roland_jx_3p",
+   "name": "Roland JX-3P",
+   "aliases": [
+    "JX-3P"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "roland_sh_101",
+   "name": "Roland SH-101",
+   "aliases": [
+    "SH-101"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "korg_m1",
+   "name": "Korg M1",
+   "aliases": [
+    "M1 workstation"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "korg_ms_20",
+   "name": "Korg MS-20",
+   "aliases": [
+    "MS-20"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "korg_triton",
+   "name": "Korg Triton",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "korg_minilogue",
+   "name": "Korg Minilogue",
+   "aliases": [
+    "Minilogue"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "korg_kronos",
+   "name": "Korg Kronos",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "korg_polysix",
+   "name": "Korg Polysix",
+   "aliases": [
+    "Polysix"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sequential_prophet_5",
+   "name": "Sequential Prophet-5",
+   "aliases": [
+    "Prophet-5",
+    "Sequential Circuits Prophet-5"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "oberheim_ob_xa",
+   "name": "Oberheim OB-Xa",
+   "aliases": [
+    "OB-Xa",
+    "Oberheim OB-X",
+    "OB-X"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arp_odyssey",
+   "name": "ARP Odyssey",
+   "aliases": [
+    "Odyssey synthesizer"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arp_2600",
+   "name": "ARP 2600",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "memorymoog",
+   "name": "Memorymoog",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "moog_voyager",
+   "name": "Moog Voyager",
+   "aliases": [
+    "Minimoog Voyager"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ppg_wave",
+   "name": "PPG Wave",
+   "aliases": [
+    "PPG Wave 2.2"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "casio_cz_101",
+   "name": "Casio CZ-101",
+   "aliases": [
+    "CZ-101"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "casio_vl_1",
+   "name": "Casio VL-1",
+   "aliases": [
+    "VL-Tone",
+    "Casio VL-Tone"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ensoniq_esq_1",
+   "name": "Ensoniq ESQ-1",
+   "aliases": [
+    "ESQ-1"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nord_lead",
+   "name": "Nord Lead",
+   "aliases": [
+    "Clavia Nord Lead"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nord_stage",
+   "name": "Nord Stage",
+   "aliases": [
+    "Clavia Nord Stage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yamaha_motif",
+   "name": "Yamaha Motif",
+   "aliases": [
+    "Motif XS",
+    "Motif XF"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "roland_fantom",
+   "name": "Roland Fantom",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "yamaha_cp_80",
+   "name": "Yamaha CP-80",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "workstation_keyboard",
+   "name": "Workstation keyboard",
+   "aliases": [
+    "music workstation",
+    "keyboard workstation"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sampler_keyboard",
+   "name": "Sampler keyboard",
+   "aliases": [
+    "sampling keyboard"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "midi_keyboard",
+   "name": "MIDI keyboard",
+   "aliases": [
+    "MIDI controller keyboard",
+    "keyboard controller",
+    "controller keyboard",
+    "master keyboard"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "analog_synthesizer",
+   "name": "Analog synthesizer",
+   "aliases": [
+    "analogue synthesizer",
+    "analog synth"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "modular_synthesizer",
+   "name": "Modular synthesizer",
+   "aliases": [
+    "modular synth"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "polyphonic_synthesizer",
+   "name": "Polyphonic synthesizer",
+   "aliases": [
+    "polysynth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "harmoniphon",
+   "name": "Harmoniphon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "physharmonica",
+   "name": "Physharmonica",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "melodeon_reed_organ",
+   "name": "Melodeon (reed organ)",
+   "aliases": [
+    "American melodeon",
+    "lap organ"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "concert_grand_piano",
+   "name": "Concert grand piano",
+   "aliases": [
+    "concert grand",
+    "nine-foot grand"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "console_piano",
+   "name": "Console piano",
+   "aliases": [
+    "studio piano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "silent_piano",
+   "name": "Silent piano",
+   "aliases": [
+    "hybrid piano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bosendorfer_imperial",
+   "name": "Bösendorfer Imperial",
+   "aliases": [
+    "Imperial grand"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "janko_piano",
+   "name": "Janko piano",
+   "aliases": [
+    "Janko keyboard piano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "emanuel_moor_piano",
+   "name": "Emánuel Moór piano",
+   "aliases": [
+    "Moor double keyboard piano",
+    "Duplex-Coupler piano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "electric_harpsichord",
+   "name": "Electric harpsichord",
+   "aliases": [
+    "Baldwin electric harpsichord",
+    "clavecin électrique"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pyramid_piano",
+   "name": "Pyramid piano",
+   "aliases": [
+    "Pyramidenflügel"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lyre_piano",
+   "name": "Lyre piano",
+   "aliases": [
+    "Lyraflügel"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "korg_microkorg",
+   "name": "Korg microKORG",
+   "aliases": [
+    "microKORG"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "casio_sk_1",
+   "name": "Casio SK-1",
+   "aliases": [
+    "SK-1"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yamaha_reface",
+   "name": "Yamaha Reface",
+   "aliases": [
+    "Reface CS",
+    "Reface DX"
+   ],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Xylophone",
+   "note": "mallet percussion, no keyboard"
+  },
+  {
+   "name": "Marimba",
+   "note": "mallet percussion, no keyboard"
+  },
+  {
+   "name": "Vibraphone",
+   "note": "mallet percussion, no keyboard"
+  },
+  {
+   "name": "Vibes",
+   "note": "mallet percussion (vibraphone), no keyboard"
+  },
+  {
+   "name": "Glockenspiel",
+   "note": "struck with mallets; only the keyboard glockenspiel has keys"
+  },
+  {
+   "name": "Metallophone",
+   "note": "mallet percussion"
+  },
+  {
+   "name": "Tubular bells",
+   "note": "struck with hammers"
+  },
+  {
+   "name": "Chimes",
+   "note": "struck with hammers"
+  },
+  {
+   "name": "Steel drum",
+   "note": "struck with sticks"
+  },
+  {
+   "name": "Steelpan",
+   "note": "struck with sticks"
+  },
+  {
+   "name": "Kalimba",
+   "note": "thumb-plucked tines, no keyboard"
+  },
+  {
+   "name": "Mbira",
+   "note": "thumb-plucked tines, no keyboard"
+  },
+  {
+   "name": "Thumb piano",
+   "note": "thumb-plucked tines (kalimba), not a keyboard"
+  },
+  {
+   "name": "Hammered dulcimer",
+   "note": "struck with hammers, no keyboard"
+  },
+  {
+   "name": "Dulcimer",
+   "note": "zither family, no keyboard"
+  },
+  {
+   "name": "Cimbalom",
+   "note": "struck with beaters, no keyboard"
+  },
+  {
+   "name": "Santoor",
+   "note": "struck with mallets, no keyboard"
+  },
+  {
+   "name": "Yangqin",
+   "note": "struck with bamboo beaters"
+  },
+  {
+   "name": "Zither",
+   "note": "plucked strings, no keyboard"
+  },
+  {
+   "name": "Autoharp",
+   "note": "chord bars, not a keyboard"
+  },
+  {
+   "name": "Harp",
+   "note": "plucked strings"
+  },
+  {
+   "name": "Guitar",
+   "note": "plucked strings"
+  },
+  {
+   "name": "Electric guitar",
+   "note": "plucked strings"
+  },
+  {
+   "name": "Bass guitar",
+   "note": "plucked strings"
+  },
+  {
+   "name": "Ukulele",
+   "note": "plucked strings"
+  },
+  {
+   "name": "Banjo",
+   "note": "plucked strings"
+  },
+  {
+   "name": "Mandolin",
+   "note": "plucked strings"
+  },
+  {
+   "name": "Lute",
+   "note": "plucked strings"
+  },
+  {
+   "name": "Sitar",
+   "note": "plucked strings"
+  },
+  {
+   "name": "Violin",
+   "note": "bowed strings"
+  },
+  {
+   "name": "Viola",
+   "note": "bowed strings"
+  },
+  {
+   "name": "Cello",
+   "note": "bowed strings"
+  },
+  {
+   "name": "Double bass",
+   "note": "bowed strings"
+  },
+  {
+   "name": "Upright bass",
+   "note": "double bass, not an upright piano"
+  },
+  {
+   "name": "Flute",
+   "note": "has keys but no keyboard"
+  },
+  {
+   "name": "Clarinet",
+   "note": "has keys but no keyboard"
+  },
+  {
+   "name": "Saxophone",
+   "note": "has keys but no keyboard"
+  },
+  {
+   "name": "Oboe",
+   "note": "has keys but no keyboard"
+  },
+  {
+   "name": "Bassoon",
+   "note": "has keys but no keyboard"
+  },
+  {
+   "name": "Piccolo",
+   "note": "has keys but no keyboard"
+  },
+  {
+   "name": "Keyed bugle",
+   "note": "keyed brass, no keyboard"
+  },
+  {
+   "name": "Ophicleide",
+   "note": "keyed brass, no keyboard"
+  },
+  {
+   "name": "Keyed trumpet",
+   "note": "keyed brass, no keyboard"
+  },
+  {
+   "name": "Trumpet",
+   "note": "valves, no keyboard"
+  },
+  {
+   "name": "Trombone",
+   "note": "slide brass"
+  },
+  {
+   "name": "Tuba",
+   "note": "valves, no keyboard"
+  },
+  {
+   "name": "French horn",
+   "note": "valves, no keyboard"
+  },
+  {
+   "name": "Harmonica",
+   "note": "blown reeds, no keyboard"
+  },
+  {
+   "name": "Mouth organ",
+   "note": "harmonica, no keyboard"
+  },
+  {
+   "name": "Bagpipes",
+   "note": "no keyboard"
+  },
+  {
+   "name": "Recorder",
+   "note": "no keyboard"
+  },
+  {
+   "name": "Ocarina",
+   "note": "no keyboard"
+  },
+  {
+   "name": "Pan flute",
+   "note": "no keyboard"
+  },
+  {
+   "name": "Kazoo",
+   "note": "no keyboard"
+  },
+  {
+   "name": "Didgeridoo",
+   "note": "no keyboard"
+  },
+  {
+   "name": "Theremin",
+   "note": "played without touch, no keyboard"
+  },
+  {
+   "name": "Trautonium",
+   "note": "played on a wire fingerboard"
+  },
+  {
+   "name": "Omnichord",
+   "note": "touch strip and chord buttons, no keyboard"
+  },
+  {
+   "name": "Glass harmonica",
+   "note": "played by rubbing glass bowls"
+  },
+  {
+   "name": "Glass armonica",
+   "note": "played by rubbing glass bowls"
+  },
+  {
+   "name": "Musical saw",
+   "note": "bowed saw"
+  },
+  {
+   "name": "Music box",
+   "note": "mechanical, no keyboard"
+  },
+  {
+   "name": "Barrel organ",
+   "note": "crank-operated, no keyboard"
+  },
+  {
+   "name": "Street organ",
+   "note": "crank or book operated, no keyboard"
+  },
+  {
+   "name": "Hand organ",
+   "note": "crank-operated barrel organ"
+  },
+  {
+   "name": "Fairground organ",
+   "note": "book or roll operated"
+  },
+  {
+   "name": "Orchestrion",
+   "note": "mechanical, no keyboard"
+  },
+  {
+   "name": "Drum machine",
+   "note": "pads and buttons, not a keyboard"
+  },
+  {
+   "name": "Roland TR-808",
+   "note": "drum machine"
+  },
+  {
+   "name": "TR-808",
+   "note": "drum machine"
+  },
+  {
+   "name": "Akai MPC",
+   "note": "sampler with pads"
+  },
+  {
+   "name": "Launchpad",
+   "note": "grid controller"
+  },
+  {
+   "name": "Turntable",
+   "note": "DJ equipment"
+  },
+  {
+   "name": "Leslie speaker",
+   "note": "speaker cabinet, not an instrument"
+  },
+  {
+   "name": "Amplifier",
+   "note": "equipment, not an instrument"
+  },
+  {
+   "name": "Vocoder",
+   "note": "voice effect"
+  },
+  {
+   "name": "Talk box",
+   "note": "effects unit"
+  },
+  {
+   "name": "Computer keyboard",
+   "note": "typing device, not an instrument"
+  },
+  {
+   "name": "Typewriter",
+   "note": "not a musical instrument"
+  },
+  {
+   "name": "QWERTY",
+   "note": "not a musical instrument"
+  },
+  {
+   "name": "Drum kit",
+   "note": "percussion"
+  },
+  {
+   "name": "Drums",
+   "note": "percussion"
+  },
+  {
+   "name": "Snare drum",
+   "note": "percussion"
+  },
+  {
+   "name": "Timpani",
+   "note": "percussion"
+  },
+  {
+   "name": "Cymbal",
+   "note": "percussion"
+  },
+  {
+   "name": "Gong",
+   "note": "percussion"
+  },
+  {
+   "name": "Triangle",
+   "note": "percussion"
+  },
+  {
+   "name": "Tambourine",
+   "note": "percussion"
+  },
+  {
+   "name": "Castanets",
+   "note": "percussion"
+  },
+  {
+   "name": "Tabla",
+   "note": "percussion"
+  },
+  {
+   "name": "Handbells",
+   "note": "hand-held bells"
+  },
+  {
+   "name": "Bell",
+   "note": "percussion"
+  },
+  {
+   "name": "Cajón",
+   "note": "percussion"
+  },
+  {
+   "name": "Steinway",
+   "note": "piano maker, not an instrument type"
+  },
+  {
+   "name": "Yamaha",
+   "note": "instrument maker"
+  },
+  {
+   "name": "Kawai",
+   "note": "piano maker"
+  },
+  {
+   "name": "Casio",
+   "note": "instrument maker"
+  },
+  {
+   "name": "Roland",
+   "note": "instrument maker"
+  },
+  {
+   "name": "Korg",
+   "note": "instrument maker"
+  },
+  {
+   "name": "Bösendorfer",
+   "note": "piano maker"
+  },
+  {
+   "name": "Fazioli",
+   "note": "piano maker"
+  },
+  {
+   "name": "Bechstein",
+   "note": "piano maker"
+  },
+  {
+   "name": "Baldwin",
+   "note": "piano maker"
+  },
+  {
+   "name": "Pianist",
+   "note": "a player, not an instrument"
+  },
+  {
+   "name": "Organist",
+   "note": "a player, not an instrument"
+  },
+  {
+   "name": "Keyboardist",
+   "note": "a player, not an instrument"
+  },
+  {
+   "name": "Lyre",
+   "note": "plucked strings"
+  },
+  {
+   "name": "Koto",
+   "note": "plucked strings"
+  },
+  {
+   "name": "Erhu",
+   "note": "bowed strings"
+  },
+  {
+   "name": "Shamisen",
+   "note": "plucked strings"
+  },
+  {
+   "name": "Guzheng",
+   "note": "plucked strings"
+  },
+  {
+   "name": "Balalaika",
+   "note": "plucked strings"
+  },
+  {
+   "name": "Sheet music",
+   "note": "not an instrument"
+  },
+  {
+   "name": "Metronome",
+   "note": "not an instrument"
+  },
+  {
+   "name": "Tuning fork",
+   "note": "not an instrument"
+  },
+  {
+   "name": "Orchestra",
+   "note": "ensemble"
+  },
+  {
+   "name": "Synthwave",
+   "note": "music genre"
+  },
+  {
+   "name": "Mellophone",
+   "note": "brass, valves"
+  },
+  {
+   "name": "Euphonium",
+   "note": "brass, valves"
+  },
+  {
+   "name": "Sousaphone",
+   "note": "brass, valves"
+  },
+  {
+   "name": "Bugle",
+   "note": "brass"
+  },
+  {
+   "name": "Pipa",
+   "note": "plucked strings"
+  },
+  {
+   "name": "Oud",
+   "note": "plucked strings"
+  },
+  {
+   "name": "Bouzouki",
+   "note": "plucked strings"
+  },
+  {
+   "name": "Harmonizer",
+   "note": "effects unit"
+  },
+  {
+   "name": "Sequencer",
+   "note": "device, not a keyboard instrument"
+  }
+ ],
+ "unsure": [
+  "Hurdy-gurdy (keyed tangents, sometimes called a keybox)",
+  "Nyckelharpa (keyed fiddle)",
+  "Concertina (button keyboard)",
+  "Bandoneon (button keyboard)",
+  "Bayan (chromatic button accordion)",
+  "Button accordion",
+  "Melodeon (diatonic button accordion or US reed organ)",
+  "Stylophone (stylus played on a metal keyboard)",
+  "Roland TB-303 (button keyboard)",
+  "Wurlitzer (electric piano, theatre organ, or jukebox maker)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Keyboard_instrument",
+  "https://en.wikipedia.org/wiki/List_of_keyboard_instruments",
+  "https://en.wikipedia.org/wiki/List_of_synthesizers"
+ ]
+}

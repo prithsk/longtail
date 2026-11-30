@@ -1,0 +1,1730 @@
+{
+ "promptId": "cell_part",
+ "entries": [
+  {
+   "id": "nucleus",
+   "name": "Nucleus",
+   "aliases": [
+    "cell nucleus",
+    "nuclei",
+    "núcleo",
+    "noyau",
+    "Zellkern"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "mitochondria",
+   "name": "Mitochondria",
+   "aliases": [
+    "mitochondrion",
+    "mitochondrium",
+    "powerhouse of the cell",
+    "mitocondria",
+    "mitochondrie",
+    "Mitochondrien"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "cell_membrane",
+   "name": "Cell membrane",
+   "aliases": [
+    "plasma membrane",
+    "plasmalemma",
+    "cytoplasmic membrane",
+    "cell surface membrane",
+    "membrana celular",
+    "membrane plasmique",
+    "Zellmembran"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "ribosome",
+   "name": "Ribosome",
+   "aliases": [
+    "ribosomes",
+    "ribosoma",
+    "Ribosom"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "cytoplasm",
+   "name": "Cytoplasm",
+   "aliases": [
+    "cytoplasma",
+    "citoplasma",
+    "cytoplasme",
+    "Zytoplasma"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "cell_wall",
+   "name": "Cell wall",
+   "aliases": [
+    "pared celular",
+    "paroi cellulaire",
+    "Zellwand",
+    "parede celular"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "chloroplast",
+   "name": "Chloroplast",
+   "aliases": [
+    "chloroplasts",
+    "cloroplasto",
+    "chloroplaste"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "vacuole",
+   "name": "Vacuole",
+   "aliases": [
+    "vacuola",
+    "vacuolo",
+    "Vakuole"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "golgi_apparatus",
+   "name": "Golgi apparatus",
+   "aliases": [
+    "Golgi body",
+    "Golgi complex",
+    "Golgi",
+    "Golgi bodies",
+    "dictyosome",
+    "aparato de Golgi",
+    "appareil de Golgi",
+    "Golgi-Apparat",
+    "complexo de Golgi"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "endoplasmic_reticulum",
+   "name": "Endoplasmic reticulum",
+   "aliases": [
+    "ER",
+    "retículo endoplasmático",
+    "réticulum endoplasmique",
+    "endoplasmatisches Retikulum",
+    "endoplasmic reticula"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "rough_endoplasmic_reticulum",
+   "name": "Rough endoplasmic reticulum",
+   "aliases": [
+    "rough ER",
+    "RER",
+    "granular endoplasmic reticulum"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "smooth_endoplasmic_reticulum",
+   "name": "Smooth endoplasmic reticulum",
+   "aliases": [
+    "smooth ER",
+    "SER",
+    "agranular endoplasmic reticulum"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lysosome",
+   "name": "Lysosome",
+   "aliases": [
+    "lysosomes",
+    "lisosoma",
+    "Lysosom"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "nucleolus",
+   "name": "Nucleolus",
+   "aliases": [
+    "nucleoli",
+    "nucléolo",
+    "nucléole"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "nuclear_envelope",
+   "name": "Nuclear envelope",
+   "aliases": [
+    "nuclear membrane",
+    "karyotheca",
+    "nucleolemma",
+    "nuclear envelop"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "nuclear_pore",
+   "name": "Nuclear pore",
+   "aliases": [
+    "nuclear pores",
+    "nuclear pore complex"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chromosome",
+   "name": "Chromosome",
+   "aliases": [
+    "chromosomes",
+    "cromosoma",
+    "Chromosom"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "chromatin",
+   "name": "Chromatin",
+   "aliases": [
+    "cromatina",
+    "chromatine"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "chromatid",
+   "name": "Chromatid",
+   "aliases": [
+    "sister chromatid",
+    "chromatids"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "centromere",
+   "name": "Centromere",
+   "aliases": [
+    "centromeres",
+    "primary constriction"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "telomere",
+   "name": "Telomere",
+   "aliases": [
+    "telomeres"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kinetochore",
+   "name": "Kinetochore",
+   "aliases": [
+    "kinetochores"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nucleosome",
+   "name": "Nucleosome",
+   "aliases": [
+    "nucleosomes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "heterochromatin",
+   "name": "Heterochromatin",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "euchromatin",
+   "name": "Euchromatin",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nucleoplasm",
+   "name": "Nucleoplasm",
+   "aliases": [
+    "karyoplasm",
+    "nuclear sap"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nuclear_lamina",
+   "name": "Nuclear lamina",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nuclear_matrix",
+   "name": "Nuclear matrix",
+   "aliases": [
+    "nucleoskeleton"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cajal_body",
+   "name": "Cajal body",
+   "aliases": [
+    "coiled body",
+    "Cajal bodies"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nuclear_speckle",
+   "name": "Nuclear speckle",
+   "aliases": [
+    "interchromatin granule cluster",
+    "splicing speckle"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pml_body",
+   "name": "PML body",
+   "aliases": [
+    "PML nuclear body"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "paraspeckle",
+   "name": "Paraspeckle",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "centrosome",
+   "name": "Centrosome",
+   "aliases": [
+    "centrosomes",
+    "microtubule organizing center",
+    "MTOC"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "centriole",
+   "name": "Centriole",
+   "aliases": [
+    "centrioles"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cytoskeleton",
+   "name": "Cytoskeleton",
+   "aliases": [
+    "cytoskeletal",
+    "citoesqueleto"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "microtubule",
+   "name": "Microtubule",
+   "aliases": [
+    "microtubules"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "microfilament",
+   "name": "Microfilament",
+   "aliases": [
+    "microfilaments",
+    "actin filament",
+    "F-actin"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "intermediate_filament",
+   "name": "Intermediate filament",
+   "aliases": [
+    "intermediate filaments"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spindle",
+   "name": "Spindle",
+   "aliases": [
+    "mitotic spindle",
+    "spindle fibers",
+    "spindle fibres",
+    "spindle apparatus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "aster",
+   "name": "Aster",
+   "aliases": [
+    "asters"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "flagellum",
+   "name": "Flagellum",
+   "aliases": [
+    "flagella",
+    "flagelo",
+    "Geißel"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cilium",
+   "name": "Cilium",
+   "aliases": [
+    "cilia",
+    "cilio",
+    "Zilien"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "primary_cilium",
+   "name": "Primary cilium",
+   "aliases": [
+    "primary cilia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "basal_body",
+   "name": "Basal body",
+   "aliases": [
+    "basal bodies",
+    "kinetosome",
+    "blepharoplast"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "axoneme",
+   "name": "Axoneme",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kinocilium",
+   "name": "Kinocilium",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "stereocilia",
+   "name": "Stereocilia",
+   "aliases": [
+    "stereocilium"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "microvilli",
+   "name": "Microvilli",
+   "aliases": [
+    "microvillus",
+    "brush border"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pseudopod",
+   "name": "Pseudopod",
+   "aliases": [
+    "pseudopodia",
+    "pseudopodium",
+    "false foot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lamellipodium",
+   "name": "Lamellipodium",
+   "aliases": [
+    "lamellipodia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "filopodium",
+   "name": "Filopodium",
+   "aliases": [
+    "filopodia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pilus",
+   "name": "Pilus",
+   "aliases": [
+    "pili",
+    "sex pilus",
+    "F pilus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fimbriae",
+   "name": "Fimbriae",
+   "aliases": [
+    "fimbria"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "capsule",
+   "name": "Capsule",
+   "aliases": [
+    "bacterial capsule"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "slime_layer",
+   "name": "Slime layer",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "glycocalyx",
+   "name": "Glycocalyx",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "s_layer",
+   "name": "S-layer",
+   "aliases": [
+    "surface layer"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "plasmid",
+   "name": "Plasmid",
+   "aliases": [
+    "plasmids"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nucleoid",
+   "name": "Nucleoid",
+   "aliases": [
+    "nuclear region",
+    "nucleoid region"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "peptidoglycan_layer",
+   "name": "Peptidoglycan layer",
+   "aliases": [
+    "murein layer",
+    "peptidoglycan",
+    "murein"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "outer_membrane",
+   "name": "Outer membrane",
+   "aliases": [
+    "bacterial outer membrane"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "periplasm",
+   "name": "Periplasm",
+   "aliases": [
+    "periplasmic space"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cell_envelope",
+   "name": "Cell envelope",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "endospore",
+   "name": "Endospore",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "carboxysome",
+   "name": "Carboxysome",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "magnetosome",
+   "name": "Magnetosome",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gas_vesicle",
+   "name": "Gas vesicle",
+   "aliases": [
+    "gas vacuole"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "inclusion_body",
+   "name": "Inclusion body",
+   "aliases": [
+    "inclusion bodies",
+    "inclusions"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chlorosome",
+   "name": "Chlorosome",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "phycobilisome",
+   "name": "Phycobilisome",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "volutin_granule",
+   "name": "Volutin granule",
+   "aliases": [
+    "metachromatic granule",
+    "polyphosphate granule",
+    "volutin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "peroxisome",
+   "name": "Peroxisome",
+   "aliases": [
+    "peroxisomes",
+    "microbody"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "glyoxysome",
+   "name": "Glyoxysome",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "vesicle",
+   "name": "Vesicle",
+   "aliases": [
+    "vesicles",
+    "vesícula"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "secretory_vesicle",
+   "name": "Secretory vesicle",
+   "aliases": [
+    "secretory granule"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "transport_vesicle",
+   "name": "Transport vesicle",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "synaptic_vesicle",
+   "name": "Synaptic vesicle",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "endosome",
+   "name": "Endosome",
+   "aliases": [
+    "early endosome",
+    "late endosome",
+    "endosomes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "phagosome",
+   "name": "Phagosome",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "autophagosome",
+   "name": "Autophagosome",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "exosome",
+   "name": "Exosome",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "caveola",
+   "name": "Caveola",
+   "aliases": [
+    "caveolae"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lipid_droplet",
+   "name": "Lipid droplet",
+   "aliases": [
+    "lipid body",
+    "oil body",
+    "adiposome"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "glycogen_granule",
+   "name": "Glycogen granule",
+   "aliases": [
+    "glycogen granules"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "proteasome",
+   "name": "Proteasome",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "spliceosome",
+   "name": "Spliceosome",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "polysome",
+   "name": "Polysome",
+   "aliases": [
+    "polyribosome"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vault",
+   "name": "Vault",
+   "aliases": [
+    "vault organelle"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "stress_granule",
+   "name": "Stress granule",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "p_body",
+   "name": "P-body",
+   "aliases": [
+    "processing body"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "central_vacuole",
+   "name": "Central vacuole",
+   "aliases": [
+    "large central vacuole"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "contractile_vacuole",
+   "name": "Contractile vacuole",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "food_vacuole",
+   "name": "Food vacuole",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tonoplast",
+   "name": "Tonoplast",
+   "aliases": [
+    "vacuolar membrane"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cell_sap",
+   "name": "Cell sap",
+   "aliases": [
+    "vacuolar sap"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "plastid",
+   "name": "Plastid",
+   "aliases": [
+    "plastids"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chromoplast",
+   "name": "Chromoplast",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "leucoplast",
+   "name": "Leucoplast",
+   "aliases": [
+    "leukoplast"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "amyloplast",
+   "name": "Amyloplast",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "elaioplast",
+   "name": "Elaioplast",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "proteinoplast",
+   "name": "Proteinoplast",
+   "aliases": [
+    "aleuroplast"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "etioplast",
+   "name": "Etioplast",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "thylakoid",
+   "name": "Thylakoid",
+   "aliases": [
+    "thylakoids"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "granum",
+   "name": "Granum",
+   "aliases": [
+    "grana"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "stroma",
+   "name": "Stroma",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "stroma_lamella",
+   "name": "Stroma lamella",
+   "aliases": [
+    "stroma lamellae",
+    "intergranal lamella"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "starch_granule",
+   "name": "Starch granule",
+   "aliases": [
+    "starch grain"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cristae",
+   "name": "Cristae",
+   "aliases": [
+    "crista"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mitochondrial_matrix",
+   "name": "Mitochondrial matrix",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "inner_mitochondrial_membrane",
+   "name": "Inner mitochondrial membrane",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "outer_mitochondrial_membrane",
+   "name": "Outer mitochondrial membrane",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "intermembrane_space",
+   "name": "Intermembrane space",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cytosol",
+   "name": "Cytosol",
+   "aliases": [
+    "intracellular fluid"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "endoplasm",
+   "name": "Endoplasm",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ectoplasm",
+   "name": "Ectoplasm",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "plasmodesmata",
+   "name": "Plasmodesmata",
+   "aliases": [
+    "plasmodesma",
+    "plasmodesmos"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "middle_lamella",
+   "name": "Middle lamella",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "primary_cell_wall",
+   "name": "Primary cell wall",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "secondary_cell_wall",
+   "name": "Secondary cell wall",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cell_plate",
+   "name": "Cell plate",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "phragmoplast",
+   "name": "Phragmoplast",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cell_wall_pit",
+   "name": "Cell wall pit",
+   "aliases": [
+    "pit field",
+    "pit pair"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lipid_bilayer",
+   "name": "Lipid bilayer",
+   "aliases": [
+    "phospholipid bilayer"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lipid_raft",
+   "name": "Lipid raft",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "desmosome",
+   "name": "Desmosome",
+   "aliases": [
+    "macula adherens"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hemidesmosome",
+   "name": "Hemidesmosome",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tight_junction",
+   "name": "Tight junction",
+   "aliases": [
+    "zonula occludens",
+    "occluding junction"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gap_junction",
+   "name": "Gap junction",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "adherens_junction",
+   "name": "Adherens junction",
+   "aliases": [
+    "zonula adherens"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "melanosome",
+   "name": "Melanosome",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "acrosome",
+   "name": "Acrosome",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sarcoplasmic_reticulum",
+   "name": "Sarcoplasmic reticulum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sarcolemma",
+   "name": "Sarcolemma",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sarcomere",
+   "name": "Sarcomere",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "myofibril",
+   "name": "Myofibril",
+   "aliases": [
+    "myofibrils"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "t_tubule",
+   "name": "T-tubule",
+   "aliases": [
+    "transverse tubule"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "axon",
+   "name": "Axon",
+   "aliases": [
+    "axons"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dendrite",
+   "name": "Dendrite",
+   "aliases": [
+    "dendrites"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "axon_hillock",
+   "name": "Axon hillock",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "axon_terminal",
+   "name": "Axon terminal",
+   "aliases": [
+    "synaptic bouton",
+    "terminal bouton",
+    "synaptic knob"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nissl_body",
+   "name": "Nissl body",
+   "aliases": [
+    "Nissl bodies",
+    "Nissl substance"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cell_body",
+   "name": "Cell body",
+   "aliases": [
+    "soma",
+    "perikaryon"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "myelin_sheath",
+   "name": "Myelin sheath",
+   "aliases": [
+    "myelin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pyrenoid",
+   "name": "Pyrenoid",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "eyespot",
+   "name": "Eyespot",
+   "aliases": [
+    "eyespot apparatus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pellicle",
+   "name": "Pellicle",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "trichocyst",
+   "name": "Trichocyst",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "macronucleus",
+   "name": "Macronucleus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "micronucleus",
+   "name": "Micronucleus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hydrogenosome",
+   "name": "Hydrogenosome",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mitosome",
+   "name": "Mitosome",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kinetoplast",
+   "name": "Kinetoplast",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "apicoplast",
+   "name": "Apicoplast",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rhoptry",
+   "name": "Rhoptry",
+   "aliases": [
+    "rhoptries"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "microneme",
+   "name": "Microneme",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cytostome",
+   "name": "Cytostome",
+   "aliases": [
+    "cell mouth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "oral_groove",
+   "name": "Oral groove",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cytoproct",
+   "name": "Cytoproct",
+   "aliases": [
+    "cell anus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cytopharynx",
+   "name": "Cytopharynx",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "extrusome",
+   "name": "Extrusome",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "weibel_palade_body",
+   "name": "Weibel–Palade body",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lamellar_body",
+   "name": "Lamellar body",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "zymogen_granule",
+   "name": "Zymogen granule",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cortical_granule",
+   "name": "Cortical granule",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chromaffin_granule",
+   "name": "Chromaffin granule",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dense_core_vesicle",
+   "name": "Dense core vesicle",
+   "aliases": [],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Organelle",
+   "note": "names the category"
+  },
+  {
+   "name": "Cell",
+   "note": "the whole cell, not a part"
+  },
+  {
+   "name": "Tissue",
+   "note": "a group of cells"
+  },
+  {
+   "name": "Organ",
+   "note": "made of tissues"
+  },
+  {
+   "name": "Organ system",
+   "note": "made of organs"
+  },
+  {
+   "name": "Neuron",
+   "note": "a whole cell"
+  },
+  {
+   "name": "Red blood cell",
+   "note": "a whole cell"
+  },
+  {
+   "name": "White blood cell",
+   "note": "a whole cell"
+  },
+  {
+   "name": "Platelet",
+   "note": "a cell fragment in blood, not a cell part"
+  },
+  {
+   "name": "Guard cell",
+   "note": "a whole cell"
+  },
+  {
+   "name": "Stomata",
+   "note": "a leaf pore made by guard cells"
+  },
+  {
+   "name": "Stoma",
+   "note": "a leaf pore made by guard cells"
+  },
+  {
+   "name": "Xylem",
+   "note": "a plant tissue"
+  },
+  {
+   "name": "Phloem",
+   "note": "a plant tissue"
+  },
+  {
+   "name": "Cuticle",
+   "note": "a tissue layer"
+  },
+  {
+   "name": "Epidermis",
+   "note": "a tissue"
+  },
+  {
+   "name": "Mesophyll",
+   "note": "a leaf tissue"
+  },
+  {
+   "name": "Cambium",
+   "note": "a plant tissue"
+  },
+  {
+   "name": "Chlorophyll",
+   "note": "a pigment molecule"
+  },
+  {
+   "name": "ATP",
+   "note": "a molecule"
+  },
+  {
+   "name": "Glucose",
+   "note": "a molecule"
+  },
+  {
+   "name": "Protein",
+   "note": "a class of molecules"
+  },
+  {
+   "name": "Enzyme",
+   "note": "a class of molecules"
+  },
+  {
+   "name": "Lipid",
+   "note": "a class of molecules"
+  },
+  {
+   "name": "Carbohydrate",
+   "note": "a class of molecules"
+  },
+  {
+   "name": "Water",
+   "note": "a molecule"
+  },
+  {
+   "name": "Hemoglobin",
+   "note": "a protein"
+  },
+  {
+   "name": "Keratin",
+   "note": "a protein"
+  },
+  {
+   "name": "Collagen",
+   "note": "an extracellular protein"
+  },
+  {
+   "name": "Actin",
+   "note": "a protein (see microfilament)"
+  },
+  {
+   "name": "Myosin",
+   "note": "a protein"
+  },
+  {
+   "name": "Tubulin",
+   "note": "a protein (see microtubule)"
+  },
+  {
+   "name": "Insulin",
+   "note": "a hormone"
+  },
+  {
+   "name": "Hormone",
+   "note": "a signalling molecule"
+  },
+  {
+   "name": "Antibody",
+   "note": "a protein"
+  },
+  {
+   "name": "Atom",
+   "note": "not a cell structure"
+  },
+  {
+   "name": "Proton",
+   "note": "a part of an atom"
+  },
+  {
+   "name": "Neutron",
+   "note": "a part of an atom"
+  },
+  {
+   "name": "Electron",
+   "note": "a part of an atom"
+  },
+  {
+   "name": "Nucleon",
+   "note": "a part of an atomic nucleus"
+  },
+  {
+   "name": "Quark",
+   "note": "a subatomic particle"
+  },
+  {
+   "name": "Molecule",
+   "note": "not a cell structure"
+  },
+  {
+   "name": "Mesosome",
+   "note": "an artifact of electron microscope preparation, not a real structure"
+  },
+  {
+   "name": "Virus",
+   "note": "not a cell part"
+  },
+  {
+   "name": "Capsid",
+   "note": "a virus part"
+  },
+  {
+   "name": "Viral envelope",
+   "note": "a virus part"
+  },
+  {
+   "name": "Bacteriophage",
+   "note": "a virus"
+  },
+  {
+   "name": "Bacteria",
+   "note": "whole organisms"
+  },
+  {
+   "name": "Blood",
+   "note": "a tissue"
+  },
+  {
+   "name": "Plasma",
+   "note": "blood plasma, a fluid"
+  },
+  {
+   "name": "Lymph",
+   "note": "a body fluid"
+  },
+  {
+   "name": "Alveoli",
+   "note": "lung structures made of many cells"
+  },
+  {
+   "name": "Villi",
+   "note": "intestinal folds made of many cells (see microvilli)"
+  },
+  {
+   "name": "Villus",
+   "note": "intestinal fold made of many cells (see microvilli)"
+  },
+  {
+   "name": "Nephron",
+   "note": "a kidney unit made of many cells"
+  },
+  {
+   "name": "Synaptic cleft",
+   "note": "a gap between cells"
+  },
+  {
+   "name": "Neurotransmitter",
+   "note": "a molecule"
+  },
+  {
+   "name": "Retina",
+   "note": "an eye tissue"
+  },
+  {
+   "name": "Lens",
+   "note": "an eye part"
+  },
+  {
+   "name": "Cortex",
+   "note": "a tissue region"
+  },
+  {
+   "name": "Medulla",
+   "note": "an organ region"
+  },
+  {
+   "name": "Skin",
+   "note": "an organ"
+  },
+  {
+   "name": "Bone",
+   "note": "a tissue"
+  },
+  {
+   "name": "Muscle",
+   "note": "a tissue"
+  },
+  {
+   "name": "Fat",
+   "note": "a tissue"
+  },
+  {
+   "name": "Seed",
+   "note": "a plant organ"
+  },
+  {
+   "name": "Pollen",
+   "note": "a plant structure of many cells"
+  },
+  {
+   "name": "Spore",
+   "note": "a reproductive cell"
+  },
+  {
+   "name": "Egg",
+   "note": "a cell"
+  },
+  {
+   "name": "Sperm",
+   "note": "a cell"
+  },
+  {
+   "name": "Zygote",
+   "note": "a cell"
+  },
+  {
+   "name": "Gamete",
+   "note": "a cell"
+  },
+  {
+   "name": "Stem cell",
+   "note": "a cell"
+  },
+  {
+   "name": "Mitosis",
+   "note": "a process"
+  },
+  {
+   "name": "Meiosis",
+   "note": "a process"
+  },
+  {
+   "name": "Cytokinesis",
+   "note": "a process"
+  },
+  {
+   "name": "Osmosis",
+   "note": "a process"
+  },
+  {
+   "name": "Diffusion",
+   "note": "a process"
+  },
+  {
+   "name": "Photosynthesis",
+   "note": "a process"
+  },
+  {
+   "name": "Respiration",
+   "note": "a process"
+  },
+  {
+   "name": "Cellular respiration",
+   "note": "a process"
+  },
+  {
+   "name": "Glycolysis",
+   "note": "a process"
+  },
+  {
+   "name": "Krebs cycle",
+   "note": "a process"
+  },
+  {
+   "name": "Citric acid cycle",
+   "note": "a process"
+  },
+  {
+   "name": "Electron transport chain",
+   "note": "a process (in the inner mitochondrial membrane)"
+  },
+  {
+   "name": "Transcription",
+   "note": "a process"
+  },
+  {
+   "name": "Translation",
+   "note": "a process"
+  },
+  {
+   "name": "Apoptosis",
+   "note": "a process"
+  },
+  {
+   "name": "Endocytosis",
+   "note": "a process"
+  },
+  {
+   "name": "Exocytosis",
+   "note": "a process"
+  },
+  {
+   "name": "Phagocytosis",
+   "note": "a process"
+  },
+  {
+   "name": "Prophase",
+   "note": "a stage of cell division"
+  },
+  {
+   "name": "Interphase",
+   "note": "a stage of the cell cycle"
+  },
+  {
+   "name": "Mitochondrial DNA",
+   "note": "a molecule"
+  },
+  {
+   "name": "Organism",
+   "note": "a whole living thing"
+  },
+  {
+   "name": "Membrane",
+   "note": "too vague; name the membrane"
+  },
+  {
+   "name": "Wall",
+   "note": "too vague"
+  },
+  {
+   "name": "Nucleus accumbens",
+   "note": "a brain region"
+  },
+  {
+   "name": "Nucleic acid",
+   "note": "a class of molecules"
+  },
+  {
+   "name": "Gland",
+   "note": "an organ"
+  },
+  {
+   "name": "Hair",
+   "note": "a structure made of many cells"
+  },
+  {
+   "name": "Nail",
+   "note": "a structure made of many cells"
+  },
+  {
+   "name": "Tooth",
+   "note": "an organ"
+  },
+  {
+   "name": "Cell theory",
+   "note": "an idea"
+  },
+  {
+   "name": "Cell division",
+   "note": "a process"
+  }
+ ],
+ "unsure": [
+  "DNA",
+  "RNA",
+  "Gene",
+  "Histone",
+  "Protoplasm",
+  "Synapse",
+  "Extracellular matrix",
+  "Ion channel"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Organelle",
+  "https://en.wikipedia.org/wiki/Cell_(biology)",
+  "https://en.wikipedia.org/wiki/Prokaryote"
+ ]
+}

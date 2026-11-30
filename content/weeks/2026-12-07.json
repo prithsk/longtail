@@ -1,0 +1,434 @@
+{
+ "days": [
+  {
+   "date": "2026-12-07",
+   "prompts": [
+    "rodent",
+    "asian_capital",
+    "cocktail",
+    "percussion",
+    "rhymes_with_blue",
+    "eye_part",
+    "boat"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "prompts": [
+    "horse_breed",
+    "south_american_country",
+    "japanese_dish",
+    "ballet",
+    "rock_mineral",
+    "us_president",
+    "web_browser"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "prompts": [
+    "shark",
+    "european_country",
+    "pastry",
+    "keyboard_instrument",
+    "sea_ocean",
+    "skyscraper",
+    "ology"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "prompts": [
+    "whale_dolphin",
+    "european_capital",
+    "sausage",
+    "poet",
+    "cell_part",
+    "garden_tool",
+    "currency"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "prompts": [
+    "wild_cat",
+    "asian_country",
+    "noodle",
+    "jazz_musician",
+    "famous_ship",
+    "car_part",
+    "greek_letter"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "prompts": [
+    "snake",
+    "canadian_province",
+    "legume",
+    "sculpture",
+    "gas",
+    "stick_sport",
+    "french_loanword"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "prompts": [
+    "butterfly_moth",
+    "caribbean_country",
+    "salad",
+    "philosopher",
+    "paris_landmark",
+    "computer_part",
+    "knot"
+   ]
+  }
+ ],
+ "prompts": {
+  "rodent": {
+   "prompt": "A rodent",
+   "rules": "Living or extinct species and common group names count, like mouse or squirrel. Rabbits and shrews are not rodents.",
+   "category": "animals",
+   "region": "global",
+   "set": "semi"
+  },
+  "asian_capital": {
+   "prompt": "A capital city in Asia",
+   "rules": "Current capitals of sovereign countries in Asia, transcontinental countries included. Former capitals do not count.",
+   "category": "geography",
+   "region": "Asia",
+   "set": "closed"
+  },
+  "cocktail": {
+   "prompt": "A cocktail",
+   "rules": "Named mixed drinks made with alcohol. Plain spirits, beer, wine and alcohol-free drinks do not count.",
+   "category": "food",
+   "region": "global",
+   "set": "open"
+  },
+  "percussion": {
+   "prompt": "A percussion instrument",
+   "rules": "Any instrument played by striking, shaking or scraping, from any culture.",
+   "category": "music",
+   "region": "global",
+   "set": "open"
+  },
+  "rhymes_with_blue": {
+   "prompt": "A word that rhymes with \"blue\"",
+   "rules": "Real single English words that rhyme fully with blue. Names and made-up words do not count.",
+   "category": "words",
+   "region": "global",
+   "set": "open",
+   "form": "exact"
+  },
+  "eye_part": {
+   "prompt": "A part of the eye",
+   "rules": "Named anatomical parts of the human eye. Eyelids and eyelashes count.",
+   "category": "body",
+   "region": "global",
+   "set": "closed"
+  },
+  "boat": {
+   "prompt": "A type of boat or ship",
+   "rules": "Kinds of vessel, like canoe or tanker. Brand names and named individual ships do not count.",
+   "category": "transport",
+   "region": "global",
+   "set": "open"
+  },
+  "horse_breed": {
+   "prompt": "A horse breed",
+   "rules": "Recognised breeds of horse or pony. Colours and markings like palomino do not count.",
+   "category": "animals",
+   "region": "global",
+   "set": "semi"
+  },
+  "south_american_country": {
+   "prompt": "A country in South America",
+   "rules": "Sovereign countries on the South American continent. Territories like French Guiana do not count.",
+   "category": "geography",
+   "region": "Americas",
+   "set": "closed"
+  },
+  "japanese_dish": {
+   "prompt": "A Japanese dish",
+   "rules": "Named dishes or foods from Japanese cuisine. Drinks do not count.",
+   "category": "food",
+   "region": "Asia",
+   "set": "open"
+  },
+  "ballet": {
+   "prompt": "A ballet",
+   "rules": "Named ballets, classical or modern. Dance styles do not count.",
+   "category": "arts",
+   "region": "Europe",
+   "set": "semi"
+  },
+  "rock_mineral": {
+   "prompt": "A rock or mineral",
+   "rules": "Named rocks or minerals. Gemstone names count when they are minerals.",
+   "category": "nature",
+   "region": "global",
+   "set": "open"
+  },
+  "us_president": {
+   "prompt": "A US president",
+   "rules": "Anyone who has served as President of the United States.",
+   "category": "history",
+   "region": "US",
+   "set": "closed"
+  },
+  "web_browser": {
+   "prompt": "A web browser",
+   "rules": "Web browsers, past or present. Search engines do not count.",
+   "category": "tech",
+   "region": "global",
+   "set": "semi"
+  },
+  "shark": {
+   "prompt": "A shark",
+   "rules": "Species or groups of sharks, living or extinct. Rays and skates do not count.",
+   "category": "animals",
+   "region": "global",
+   "set": "semi"
+  },
+  "european_country": {
+   "prompt": "A country in Europe",
+   "rules": "Sovereign countries in Europe, transcontinental countries included.",
+   "category": "geography",
+   "region": "Europe",
+   "set": "closed"
+  },
+  "pastry": {
+   "prompt": "A pastry",
+   "rules": "Named pastries or pastry types from anywhere. Cakes and cookies do not count.",
+   "category": "food",
+   "region": "global",
+   "set": "open"
+  },
+  "keyboard_instrument": {
+   "prompt": "A keyboard instrument",
+   "rules": "Instruments played with a keyboard, acoustic or electronic.",
+   "category": "music",
+   "region": "global",
+   "set": "semi"
+  },
+  "sea_ocean": {
+   "prompt": "A sea or ocean",
+   "rules": "Named oceans and seas. Lakes and gulfs do not count, but the Caspian Sea does.",
+   "category": "water",
+   "region": "global",
+   "set": "closed"
+  },
+  "skyscraper": {
+   "prompt": "A famous skyscraper",
+   "rules": "Named skyscrapers or supertall towers, existing today.",
+   "category": "places",
+   "region": "global",
+   "set": "open"
+  },
+  "ology": {
+   "prompt": "A word ending in -ology",
+   "rules": "Real English words for a field of study that end in -ology.",
+   "category": "words",
+   "region": "global",
+   "set": "open"
+  },
+  "whale_dolphin": {
+   "prompt": "A whale or dolphin",
+   "rules": "Species or common names of whales, dolphins and porpoises, living or extinct.",
+   "category": "animals",
+   "region": "global",
+   "set": "semi"
+  },
+  "european_capital": {
+   "prompt": "A capital city in Europe",
+   "rules": "Current capitals of sovereign countries in Europe. Former capitals do not count.",
+   "category": "geography",
+   "region": "Europe",
+   "set": "closed"
+  },
+  "sausage": {
+   "prompt": "A type of sausage",
+   "rules": "Named sausages from anywhere in the world.",
+   "category": "food",
+   "region": "global",
+   "set": "open"
+  },
+  "poet": {
+   "prompt": "A famous poet",
+   "rules": "Real poets known mainly for their poetry, from any era or language.",
+   "category": "literature",
+   "region": "global",
+   "set": "open"
+  },
+  "cell_part": {
+   "prompt": "A part of a cell",
+   "rules": "Named structures found in living cells, plant, animal or bacterial.",
+   "category": "science",
+   "region": "global",
+   "set": "semi"
+  },
+  "garden_tool": {
+   "prompt": "A garden tool",
+   "rules": "Tools used for gardening or yard work. Plants and furniture do not count.",
+   "category": "objects",
+   "region": "global",
+   "set": "semi"
+  },
+  "currency": {
+   "prompt": "A currency in use today",
+   "rules": "National or shared currencies in official use today. Cryptocurrencies do not count.",
+   "category": "money",
+   "region": "global",
+   "set": "closed"
+  },
+  "wild_cat": {
+   "prompt": "A wild cat",
+   "rules": "Wild species of the cat family, living or extinct. Domestic breeds do not count.",
+   "category": "animals",
+   "region": "global",
+   "set": "semi"
+  },
+  "asian_country": {
+   "prompt": "A country in Asia",
+   "rules": "Sovereign countries in Asia, transcontinental countries included.",
+   "category": "geography",
+   "region": "Asia",
+   "set": "closed"
+  },
+  "noodle": {
+   "prompt": "A type of noodle or noodle dish",
+   "rules": "Named noodles or noodle dishes from anywhere. Italian pasta does not count.",
+   "category": "food",
+   "region": "global",
+   "set": "open"
+  },
+  "jazz_musician": {
+   "prompt": "A jazz musician",
+   "rules": "Real musicians known mainly for jazz, from any era.",
+   "category": "music",
+   "region": "global",
+   "set": "open"
+  },
+  "famous_ship": {
+   "prompt": "A famous ship",
+   "rules": "Named individual ships, real and historical. Fictional ships do not count.",
+   "category": "history",
+   "region": "global",
+   "set": "open"
+  },
+  "car_part": {
+   "prompt": "A part of a car",
+   "rules": "Named parts or systems of a car.",
+   "category": "objects",
+   "region": "global",
+   "set": "open"
+  },
+  "greek_letter": {
+   "prompt": "A letter of the Greek alphabet",
+   "rules": "The 24 letters of the modern Greek alphabet.",
+   "category": "words",
+   "region": "global",
+   "set": "closed"
+  },
+  "snake": {
+   "prompt": "A snake",
+   "rules": "Species or common names of snakes, living or extinct. Legless lizards do not count.",
+   "category": "animals",
+   "region": "global",
+   "set": "semi"
+  },
+  "canadian_province": {
+   "prompt": "A Canadian province or territory",
+   "rules": "The 10 provinces and 3 territories of Canada.",
+   "category": "geography",
+   "region": "Americas",
+   "set": "closed"
+  },
+  "legume": {
+   "prompt": "A bean or legume",
+   "rules": "Edible beans, peas, lentils and other legumes.",
+   "category": "food",
+   "region": "global",
+   "set": "semi"
+  },
+  "sculpture": {
+   "prompt": "A famous sculpture",
+   "rules": "Named individual sculptures or statues, existing or lost.",
+   "category": "art",
+   "region": "global",
+   "set": "open"
+  },
+  "gas": {
+   "prompt": "A gas at room temperature",
+   "rules": "Elements or compounds that are gases at about 20 \u00b0C and normal pressure.",
+   "category": "science",
+   "region": "global",
+   "set": "semi"
+  },
+  "stick_sport": {
+   "prompt": "A sport played with a racket, bat or stick",
+   "rules": "Sports where players hit with a racket, bat, club, cue or stick.",
+   "category": "sport",
+   "region": "global",
+   "set": "semi"
+  },
+  "french_loanword": {
+   "prompt": "An English word borrowed from French",
+   "rules": "Words used in English that came from French, like ballet or menu.",
+   "category": "words",
+   "region": "Europe",
+   "set": "open"
+  },
+  "butterfly_moth": {
+   "prompt": "A butterfly or moth",
+   "rules": "Species or common names of butterflies and moths.",
+   "category": "animals",
+   "region": "global",
+   "set": "semi"
+  },
+  "caribbean_country": {
+   "prompt": "A Caribbean country or territory",
+   "rules": "Countries and territories in the Caribbean islands.",
+   "category": "geography",
+   "region": "Americas",
+   "set": "closed"
+  },
+  "salad": {
+   "prompt": "A type of salad",
+   "rules": "Named salads from anywhere in the world.",
+   "category": "food",
+   "region": "global",
+   "set": "open"
+  },
+  "philosopher": {
+   "prompt": "A philosopher",
+   "rules": "Real philosophers from any era or tradition.",
+   "category": "people",
+   "region": "global",
+   "set": "open"
+  },
+  "paris_landmark": {
+   "prompt": "A landmark in Paris",
+   "rules": "Named buildings, monuments, museums, parks and streets in Paris.",
+   "category": "places",
+   "region": "Europe",
+   "set": "open"
+  },
+  "computer_part": {
+   "prompt": "A part of a computer",
+   "rules": "Named hardware parts of a computer, inside or attached.",
+   "category": "tech",
+   "region": "global",
+   "set": "semi"
+  },
+  "knot": {
+   "prompt": "A knot",
+   "rules": "Named knots, hitches and bends.",
+   "category": "objects",
+   "region": "global",
+   "set": "semi"
+  }
+ }
+}

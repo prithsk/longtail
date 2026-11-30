@@ -1,0 +1,2738 @@
+{
+ "promptId": "knot",
+ "entries": [
+  {
+   "id": "square_knot",
+   "name": "Square knot",
+   "aliases": [
+    "Reef knot",
+    "Hercules knot",
+    "Kreuzknoten",
+    "nœud plat",
+    "nudo llano",
+    "nó direito",
+    "nodo piano",
+    "square knots"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "bowline",
+   "name": "Bowline",
+   "aliases": [
+    "Bowline knot",
+    "Boling knot",
+    "Palstek",
+    "nœud de chaise",
+    "as de guía",
+    "lais de guia",
+    "gassa d'amante",
+    "bowlin"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "slip_knot",
+   "name": "Slip knot",
+   "aliases": [
+    "nœud coulant",
+    "nudo corredizo",
+    "Slippery knot"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "clove_hitch",
+   "name": "Clove hitch",
+   "aliases": [
+    "Clove hitch knot",
+    "Clover hitch",
+    "Webeleinstek",
+    "nœud de cabestan",
+    "ballestrinque",
+    "nodo parlato"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "figure_eight_knot",
+   "name": "Figure-eight knot",
+   "aliases": [
+    "Figure 8 knot",
+    "Figure of eight knot",
+    "Figure-of-eight",
+    "Figure eight",
+    "Figure 8",
+    "Savoy knot",
+    "Flemish knot",
+    "Achterknoten",
+    "nœud en huit",
+    "nudo ocho",
+    "nudo de ocho",
+    "nó de oito"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "overhand_knot",
+   "name": "Overhand knot",
+   "aliases": [
+    "Thumb knot",
+    "Half knot",
+    "Single knot",
+    "Simple overhand"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "granny_knot",
+   "name": "Granny knot",
+   "aliases": [
+    "Lubber's knot",
+    "Calf knot",
+    "False knot"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "sheepshank",
+   "name": "Sheepshank",
+   "aliases": [
+    "Sheepshank knot"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "hangman_s_knot",
+   "name": "Hangman's knot",
+   "aliases": [
+    "Hangman's noose",
+    "Hangman knot",
+    "Jack Ketch's knot",
+    "Hangman's loop"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "noose",
+   "name": "Noose",
+   "aliases": [
+    "Running noose"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "half_hitch",
+   "name": "Half hitch",
+   "aliases": [
+    "Single hitch"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "sheet_bend",
+   "name": "Sheet bend",
+   "aliases": [
+    "Becket bend",
+    "Weaver's knot",
+    "Weaver's hitch",
+    "Schotstek",
+    "nœud d'écoute",
+    "vuelta de escota"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "windsor_knot",
+   "name": "Windsor knot",
+   "aliases": [
+    "Full Windsor",
+    "Double Windsor",
+    "Windsor tie knot"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "four_in_hand_knot",
+   "name": "Four-in-hand knot",
+   "aliases": [
+    "Four in hand",
+    "Schoolboy knot",
+    "Four-in-hand tie knot"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "half_windsor_knot",
+   "name": "Half-Windsor knot",
+   "aliases": [
+    "Half Windsor",
+    "Single Windsor"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "fisherman_s_knot",
+   "name": "Fisherman's knot",
+   "aliases": [
+    "Englishman's knot",
+    "Angler's knot",
+    "Waterman's knot"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "double_fisherman_s_knot",
+   "name": "Double fisherman's knot",
+   "aliases": [
+    "Grapevine knot",
+    "Grapevine bend",
+    "Double fisherman's bend",
+    "Double fisherman"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "two_half_hitches",
+   "name": "Two half hitches",
+   "aliases": [
+    "Double half hitch"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "round_turn_and_two_half_hitches",
+   "name": "Round turn and two half hitches",
+   "aliases": [
+    "Round turn & two half hitches",
+    "Round turn and 2 half hitches"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "taut_line_hitch",
+   "name": "Taut-line hitch",
+   "aliases": [
+    "Taughtline hitch",
+    "Tent-line hitch",
+    "Tent hitch",
+    "Adjustable hitch",
+    "Rigger's hitch"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "trucker_s_hitch",
+   "name": "Trucker's hitch",
+   "aliases": [
+    "Power cinch",
+    "Lorry driver's hitch",
+    "Waggoner's hitch",
+    "Wagoner's hitch",
+    "Trucker's knot"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cow_hitch",
+   "name": "Cow hitch",
+   "aliases": [
+    "Lark's head",
+    "Lark's head knot",
+    "Lark's foot",
+    "Girth hitch",
+    "Ring hitch",
+    "Tag knot",
+    "Baggage tag loop",
+    "Ankerstich"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "prusik_knot",
+   "name": "Prusik knot",
+   "aliases": [
+    "Prussik",
+    "Prusik hitch",
+    "Prusik loop",
+    "Prussik knot"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "monkey_s_fist",
+   "name": "Monkey's fist",
+   "aliases": [
+    "Monkey fist",
+    "Monkey's paw knot",
+    "Monkey fist knot",
+    "Monkey's fist knot"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "alpine_butterfly_knot",
+   "name": "Alpine butterfly knot",
+   "aliases": [
+    "Alpine butterfly",
+    "Butterfly loop",
+    "Butterfly knot",
+    "Lineman's loop",
+    "Lineman's rider",
+    "Alpine butterfly loop"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "figure_eight_loop",
+   "name": "Figure-eight loop",
+   "aliases": [
+    "Figure 8 loop",
+    "Figure-eight on a bight",
+    "Flemish loop",
+    "Figure-eight follow-through",
+    "Figure 8 follow through",
+    "Rewoven figure eight",
+    "Figure of eight loop"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "timber_hitch",
+   "name": "Timber hitch",
+   "aliases": [
+    "Timber knot"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "rolling_hitch",
+   "name": "Rolling hitch",
+   "aliases": [
+    "Rolling knot"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "carrick_bend",
+   "name": "Carrick bend",
+   "aliases": [
+    "Carrick knot"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "surgeon_s_knot",
+   "name": "Surgeon's knot",
+   "aliases": [
+    "Surgical knot",
+    "Double surgeon's knot"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "palomar_knot",
+   "name": "Palomar knot",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "improved_clinch_knot",
+   "name": "Improved clinch knot",
+   "aliases": [
+    "Improved clinch",
+    "Improved cinch knot",
+    "Tucked half blood knot"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "blood_knot",
+   "name": "Blood knot",
+   "aliases": [
+    "Barrel knot",
+    "Blood bend"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "munter_hitch",
+   "name": "Munter hitch",
+   "aliases": [
+    "Italian hitch",
+    "HMS knot",
+    "Halbmastwurf",
+    "Mezzo barcaiolo",
+    "Munter knot"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "gordian_knot",
+   "name": "Gordian knot",
+   "aliases": [
+    "Gordian"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "shoelace_knot",
+   "name": "Shoelace knot",
+   "aliases": [
+    "Bow knot",
+    "Shoe knot",
+    "Shoelace bow",
+    "Shoelace tie"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pratt_knot",
+   "name": "Pratt knot",
+   "aliases": [
+    "Shelby knot",
+    "Pratt-Shelby knot"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cleat_hitch",
+   "name": "Cleat hitch",
+   "aliases": [
+    "Cleat knot"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "constrictor_knot",
+   "name": "Constrictor knot",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "thief_knot",
+   "name": "Thief knot",
+   "aliases": [
+    "Thieves' knot"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bimini_twist",
+   "name": "Bimini twist",
+   "aliases": [
+    "Bimini twist knot"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "uni_knot",
+   "name": "Uni knot",
+   "aliases": [
+    "Duncan loop",
+    "Grinner knot",
+    "Duncan knot"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "celtic_button_knot",
+   "name": "Celtic button knot",
+   "aliases": [
+    "Celtic button"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "true_lover_s_knot",
+   "name": "True lover's knot",
+   "aliases": [
+    "Lover's knot",
+    "Love knot",
+    "True love knot"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "turk_s_head_knot",
+   "name": "Turk's head knot",
+   "aliases": [
+    "Turk's head"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "double_bowline",
+   "name": "Double bowline",
+   "aliases": [
+    "Round turn bowline",
+    "Double bowline knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bowline_on_a_bight",
+   "name": "Bowline on a bight",
+   "aliases": [
+    "Bowline on the bight",
+    "Double bowline on a bight"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "running_bowline",
+   "name": "Running bowline",
+   "aliases": [
+    "Running bowline knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "water_bowline",
+   "name": "Water bowline",
+   "aliases": [
+    "Water bowline knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "yosemite_bowline",
+   "name": "Yosemite bowline",
+   "aliases": [
+    "Yosemite tie-off",
+    "Yosemite finish"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "spanish_bowline",
+   "name": "Spanish bowline",
+   "aliases": [
+    "Spanish bowline knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "portuguese_bowline",
+   "name": "Portuguese bowline",
+   "aliases": [
+    "French bowline"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cowboy_bowline",
+   "name": "Cowboy bowline",
+   "aliases": [
+    "Left-hand bowline",
+    "Dutch marine bowline",
+    "Dutch bowline",
+    "Left-handed bowline"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "triple_bowline",
+   "name": "Triple bowline",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "eskimo_bowline",
+   "name": "Eskimo bowline",
+   "aliases": [
+    "Inuit bowline",
+    "Kalmyk bowline"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "double_figure_eight_loop",
+   "name": "Double figure-eight loop",
+   "aliases": [
+    "Bunny ears knot",
+    "Bunny ears loop",
+    "Double loop figure eight"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "flemish_bend",
+   "name": "Flemish bend",
+   "aliases": [
+    "Figure-eight bend",
+    "Figure 8 bend",
+    "Rewoven figure-eight bend",
+    "Double figure-eight bend"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "stevedore_knot",
+   "name": "Stevedore knot",
+   "aliases": [
+    "Stevedore stopper",
+    "Stevedore's knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "double_overhand_knot",
+   "name": "Double overhand knot",
+   "aliases": [
+    "Double overhand",
+    "Double overhand stopper"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "triple_overhand_knot",
+   "name": "Triple overhand knot",
+   "aliases": [
+    "Triple overhand"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "overhand_loop",
+   "name": "Overhand loop",
+   "aliases": [
+    "Overhand on a bight",
+    "Overhand loop knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "overhand_bend",
+   "name": "Overhand bend",
+   "aliases": [
+    "Overhand bend knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "water_knot",
+   "name": "Water knot",
+   "aliases": [
+    "Ring bend",
+    "Tape knot",
+    "Overhand follow-through",
+    "Water bend"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "offset_overhand_bend",
+   "name": "Offset overhand bend",
+   "aliases": [
+    "European death knot",
+    "Euro death knot",
+    "EDK",
+    "One-sided overhand bend",
+    "Flat overhand bend"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "offset_figure_eight_bend",
+   "name": "Offset figure-eight bend",
+   "aliases": [
+    "Flat figure-eight bend",
+    "Figure-eight EDK"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "zeppelin_bend",
+   "name": "Zeppelin bend",
+   "aliases": [
+    "Rosendahl bend",
+    "Zeppelin knot",
+    "Rosendahl knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "zeppelin_loop",
+   "name": "Zeppelin loop",
+   "aliases": [
+    "Rosendahl loop"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hunter_s_bend",
+   "name": "Hunter's bend",
+   "aliases": [
+    "Rigger's bend"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ashley_bend",
+   "name": "Ashley bend",
+   "aliases": [
+    "Ashley's bend"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "butterfly_bend",
+   "name": "Butterfly bend",
+   "aliases": [
+    "Alpine butterfly bend"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "heaving_line_bend",
+   "name": "Heaving line bend",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "heaving_line_knot",
+   "name": "Heaving line knot",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "double_sheet_bend",
+   "name": "Double sheet bend",
+   "aliases": [
+    "Double becket bend"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "anchor_bend",
+   "name": "Anchor bend",
+   "aliases": [
+    "Fisherman's bend",
+    "Anchor hitch",
+    "Anchor knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "buntline_hitch",
+   "name": "Buntline hitch",
+   "aliases": [
+    "Buntline knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "midshipman_s_hitch",
+   "name": "Midshipman's hitch",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "magnus_hitch",
+   "name": "Magnus hitch",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "highwayman_s_hitch",
+   "name": "Highwayman's hitch",
+   "aliases": [
+    "Highwayman's knot",
+    "Highwayman hitch"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pile_hitch",
+   "name": "Pile hitch",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "double_constrictor_knot",
+   "name": "Double constrictor knot",
+   "aliases": [
+    "Double constrictor"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "klemheist_knot",
+   "name": "Klemheist knot",
+   "aliases": [
+    "Klemheist",
+    "Klemheist hitch"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bachmann_hitch",
+   "name": "Bachmann hitch",
+   "aliases": [
+    "Bachmann knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "autoblock_knot",
+   "name": "Autoblock knot",
+   "aliases": [
+    "Autoblock",
+    "French Prusik",
+    "Autoblock hitch"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "garda_hitch",
+   "name": "Garda hitch",
+   "aliases": [
+    "Alpine clutch",
+    "Garda knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "blake_s_hitch",
+   "name": "Blake's hitch",
+   "aliases": [
+    "Blake hitch"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "icicle_hitch",
+   "name": "Icicle hitch",
+   "aliases": [
+    "Icicle knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "halter_hitch",
+   "name": "Halter hitch",
+   "aliases": [
+    "Halter knot",
+    "Manger tie"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mooring_hitch",
+   "name": "Mooring hitch",
+   "aliases": [
+    "Mooring knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "marlinespike_hitch",
+   "name": "Marlinespike hitch",
+   "aliases": [
+    "Marlinspike hitch",
+    "Marlinespike knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "diamond_hitch",
+   "name": "Diamond hitch",
+   "aliases": [
+    "Diamond hitch knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cat_s_paw",
+   "name": "Cat's paw",
+   "aliases": [
+    "Cat's paw knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ground_line_hitch",
+   "name": "Ground-line hitch",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "killick_hitch",
+   "name": "Killick hitch",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "siberian_hitch",
+   "name": "Siberian hitch",
+   "aliases": [
+    "Evenk hitch",
+    "Siberian knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lighterman_s_hitch",
+   "name": "Lighterman's hitch",
+   "aliases": [
+    "Tugboat hitch",
+    "Lighterman's knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tensionless_hitch",
+   "name": "Tensionless hitch",
+   "aliases": [
+    "Tensionless anchor",
+    "No-knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fireman_s_chair_knot",
+   "name": "Fireman's chair knot",
+   "aliases": [
+    "Chair knot",
+    "Fireman's chair"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "handcuff_knot",
+   "name": "Handcuff knot",
+   "aliases": [
+    "Handcuff hitch"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tom_fool_s_knot",
+   "name": "Tom fool's knot",
+   "aliases": [
+    "Tom fool knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ashley_s_stopper_knot",
+   "name": "Ashley's stopper knot",
+   "aliases": [
+    "Ashley stopper knot",
+    "Oysterman's stopper knot",
+    "Oysterman's knot",
+    "Ashley's stopper"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "matthew_walker_knot",
+   "name": "Matthew Walker knot",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "wall_knot",
+   "name": "Wall knot",
+   "aliases": [
+    "Wall knot stopper"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "crown_knot",
+   "name": "Crown knot",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "wall_and_crown_knot",
+   "name": "Wall and crown knot",
+   "aliases": [
+    "Wall and crown",
+    "Crown and wall knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "diamond_knot",
+   "name": "Diamond knot",
+   "aliases": [
+    "Knife lanyard knot",
+    "Lanyard knot",
+    "Bosun's whistle knot",
+    "Single diamond knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "manrope_knot",
+   "name": "Manrope knot",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "chain_sinnet",
+   "name": "Chain sinnet",
+   "aliases": [
+    "Daisy chain",
+    "Chain sennit",
+    "Monkey braid",
+    "Chain stitch knot",
+    "Crochet knot",
+    "Monkey chain"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "packer_s_knot",
+   "name": "Packer's knot",
+   "aliases": [
+    "Butcher's knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "miller_s_knot",
+   "name": "Miller's knot",
+   "aliases": [
+    "Bag knot",
+    "Sack knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "strangle_knot",
+   "name": "Strangle knot",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "boa_knot",
+   "name": "Boa knot",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "perfection_loop",
+   "name": "Perfection loop",
+   "aliases": [
+    "Angler's loop",
+    "Perfection knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "surgeon_s_loop",
+   "name": "Surgeon's loop",
+   "aliases": [
+    "Double surgeon's loop"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dropper_loop",
+   "name": "Dropper loop",
+   "aliases": [
+    "Blood loop",
+    "Blood loop knot",
+    "Blood loop dropper knot",
+    "Dropper knot",
+    "Dropper loop knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "clinch_knot",
+   "name": "Clinch knot",
+   "aliases": [
+    "Half blood knot",
+    "Fisherman's clinch"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "albright_knot",
+   "name": "Albright knot",
+   "aliases": [
+    "Albright special",
+    "Albright special knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nail_knot",
+   "name": "Nail knot",
+   "aliases": [
+    "Tube knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "trilene_knot",
+   "name": "Trilene knot",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "snell_knot",
+   "name": "Snell knot",
+   "aliases": [
+    "Snelling knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "arbor_knot",
+   "name": "Arbor knot",
+   "aliases": [
+    "Arbour knot",
+    "Reel knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fg_knot",
+   "name": "FG knot",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "double_uni_knot",
+   "name": "Double uni knot",
+   "aliases": [
+    "Double uni",
+    "Uni-to-uni knot",
+    "Double grinner",
+    "Double grinner knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kelvin_knot",
+   "name": "Kelvin knot",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "eldredge_knot",
+   "name": "Eldredge knot",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "trinity_knot",
+   "name": "Trinity knot",
+   "aliases": [
+    "Triquetra knot",
+    "Trinity tie knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "josephine_knot",
+   "name": "Josephine knot",
+   "aliases": [
+    "Double coin knot",
+    "Awaji knot",
+    "Double carrick bend"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pan_chang_knot",
+   "name": "Pan Chang knot",
+   "aliases": [
+    "Endless knot",
+    "Mystic knot",
+    "Eternal knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chinese_button_knot",
+   "name": "Chinese button knot",
+   "aliases": [
+    "Chinese button",
+    "Chinese knot button"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "good_luck_knot",
+   "name": "Good luck knot",
+   "aliases": [
+    "Chinese good luck knot",
+    "Lucky knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "carrick_mat",
+   "name": "Carrick mat",
+   "aliases": [
+    "Carrick mat knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "friendship_knot",
+   "name": "Friendship knot",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "stafford_knot",
+   "name": "Stafford knot",
+   "aliases": [
+    "Staffordshire knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sailor_s_hitch",
+   "name": "Sailor's hitch",
+   "aliases": [
+    "Sailor's hitch knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "trefoil_knot",
+   "name": "Trefoil knot",
+   "aliases": [
+    "Threefoil knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "running_knot",
+   "name": "Running knot",
+   "aliases": [
+    "Running loop"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "double_overhand_noose",
+   "name": "Double overhand noose",
+   "aliases": [
+    "Scaffold knot",
+    "Poacher's knot",
+    "Strangle snare"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "halyard_hitch",
+   "name": "Halyard hitch",
+   "aliases": [
+    "Halyard knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "barrel_hitch",
+   "name": "Barrel hitch",
+   "aliases": [
+    "Barrel sling"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hitching_tie",
+   "name": "Hitching tie",
+   "aliases": [
+    "Hitching tie knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "quick_release_knot",
+   "name": "Quick release knot",
+   "aliases": [
+    "Quick release hitch"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "oriental_knot",
+   "name": "Oriental knot",
+   "aliases": [
+    "Small knot",
+    "Oriental tie knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "st_andrew_knot",
+   "name": "St Andrew knot",
+   "aliases": [
+    "Saint Andrew knot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "prince_albert_knot",
+   "name": "Prince Albert knot",
+   "aliases": [
+    "Prince Albert"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nicky_knot",
+   "name": "Nicky knot",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "simple_simon_bend",
+   "name": "Simple Simon bend",
+   "aliases": [
+    "Simple Simon over",
+    "Simple Simon under",
+    "Simple Simon"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hanover_knot",
+   "name": "Hanover knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "plattsburgh_knot",
+   "name": "Plattsburgh knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "balthus_knot",
+   "name": "Balthus knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cavendish_knot",
+   "name": "Cavendish knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "christensen_knot",
+   "name": "Christensen knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "grantchester_knot",
+   "name": "Grantchester knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hoxton_knot",
+   "name": "Hoxton knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "merovingian_knot",
+   "name": "Merovingian knot",
+   "aliases": [
+    "Ediety knot",
+    "Ediety"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "van_wijk_knot",
+   "name": "Van Wijk knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "victoria_knot",
+   "name": "Victoria knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bowen_knot",
+   "name": "Bowen knot",
+   "aliases": [
+    "Bowen cross"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wake_knot",
+   "name": "Wake knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bourchier_knot",
+   "name": "Bourchier knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "harrington_knot",
+   "name": "Harrington knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lacy_knot",
+   "name": "Lacy knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dacre_knot",
+   "name": "Dacre knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hungerford_knot",
+   "name": "Hungerford knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "heneage_knot",
+   "name": "Heneage knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "knot_of_isis",
+   "name": "Knot of Isis",
+   "aliases": [
+    "Tyet",
+    "Isis knot",
+    "Girdle of Isis",
+    "Blood of Isis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "solomon_s_knot",
+   "name": "Solomon's knot",
+   "aliases": [
+    "Solomon knot"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cloverleaf_knot",
+   "name": "Cloverleaf knot",
+   "aliases": [
+    "Clover knot",
+    "Chinese cloverleaf knot"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pipa_knot",
+   "name": "Pipa knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "prosperity_knot",
+   "name": "Prosperity knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "plafond_knot",
+   "name": "Plafond knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "snake_knot",
+   "name": "Snake knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "star_knot",
+   "name": "Star knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "footrope_knot",
+   "name": "Footrope knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "triple_crown_knot",
+   "name": "Triple crown knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ocean_plait_mat",
+   "name": "Ocean plait mat",
+   "aliases": [
+    "Ocean plait",
+    "Ocean mat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "square_turk_s_head",
+   "name": "Square Turk's head",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "becket_hitch",
+   "name": "Becket hitch",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "halyard_bend",
+   "name": "Halyard bend",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "studding_sail_bend",
+   "name": "Studding sail bend",
+   "aliases": [
+    "Stunsail bend"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "topsail_halyard_bend",
+   "name": "Topsail halyard bend",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "racking_bend",
+   "name": "Racking bend",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "harness_bend",
+   "name": "Harness bend",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bowline_bend",
+   "name": "Bowline bend",
+   "aliases": [
+    "Interlocking bowlines"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dutch_bend",
+   "name": "Dutch bend",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "adjustable_bend",
+   "name": "Adjustable bend",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "vice_versa_bend",
+   "name": "Vice versa bend",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pretzel_link",
+   "name": "Pretzel link",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "shake_hands_bend",
+   "name": "Shake hands bend",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "seizing_bend",
+   "name": "Seizing bend",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "artillery_loop",
+   "name": "Artillery loop",
+   "aliases": [
+    "Manharness knot",
+    "Artilleryman's loop"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "farmer_s_loop",
+   "name": "Farmer's loop",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "honda_knot",
+   "name": "Honda knot",
+   "aliases": [
+    "Lariat loop",
+    "Hondo knot"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "directional_figure_eight",
+   "name": "Directional figure-eight",
+   "aliases": [
+    "Inline figure-eight loop",
+    "In-line figure eight",
+    "Directional figure 8"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "figure_nine_loop",
+   "name": "Figure-nine loop",
+   "aliases": [
+    "Figure-of-nine loop",
+    "Figure 9 loop"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "figure_nine_knot",
+   "name": "Figure-nine knot",
+   "aliases": [
+    "Figure-of-nine knot",
+    "Figure 9 knot",
+    "Figure nine stopper"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "span_loop",
+   "name": "Span loop",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "trident_loop",
+   "name": "Trident loop",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "karash_double_loop",
+   "name": "Karash double loop",
+   "aliases": [
+    "Karash loop"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jury_mast_knot",
+   "name": "Jury mast knot",
+   "aliases": [
+    "Jury masthead knot"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tarbuck_knot",
+   "name": "Tarbuck knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "fiador_knot",
+   "name": "Fiador knot",
+   "aliases": [
+    "Theodore knot"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rigid_double_splayed_loop",
+   "name": "Rigid double splayed loop",
+   "aliases": [
+    "Rigid double splayed loop in the bight"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bell_ringer_s_knot",
+   "name": "Bell ringer's knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dogshank",
+   "name": "Dogshank",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "catshank",
+   "name": "Catshank",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "double_ring_knot",
+   "name": "Double ring knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kreh_loop",
+   "name": "Kreh loop",
+   "aliases": [
+    "Non-slip loop",
+    "Non-slip mono loop",
+    "Lefty's loop",
+    "Lefty Kreh loop"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "homer_rhode_loop",
+   "name": "Homer Rhode loop",
+   "aliases": [
+    "Homer Rhode knot"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "egg_loop",
+   "name": "Egg loop",
+   "aliases": [
+    "Bait loop",
+    "Egg loop knot"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "knotless_knot",
+   "name": "Knotless knot",
+   "aliases": [
+    "Knotless knot rig"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "san_diego_jam_knot",
+   "name": "San Diego jam knot",
+   "aliases": [
+    "San Diego jam",
+    "Reverse clinch knot"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pr_bone_knot",
+   "name": "PR bone knot",
+   "aliases": [
+    "PR knot",
+    "PR bobbin knot"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gt_knot",
+   "name": "GT knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "alberto_knot",
+   "name": "Alberto knot",
+   "aliases": [
+    "Crazy Alberto",
+    "Crazy Alberto knot"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rapala_knot",
+   "name": "Rapala knot",
+   "aliases": [
+    "Rapala loop knot"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "orvis_knot",
+   "name": "Orvis knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "davy_knot",
+   "name": "Davy knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "turle_knot",
+   "name": "Turle knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "eugene_bend",
+   "name": "Eugene bend",
+   "aliases": [
+    "Eugene knot"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pitzen_knot",
+   "name": "Pitzen knot",
+   "aliases": [
+    "16-20 knot",
+    "Sixteen-twenty knot"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yucatan_knot",
+   "name": "Yucatan knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "slim_beauty_knot",
+   "name": "Slim Beauty knot",
+   "aliases": [
+    "Slim Beauty"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spider_hitch",
+   "name": "Spider hitch",
+   "aliases": [
+    "Spider hitch knot"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "huffnagle_knot",
+   "name": "Huffnagle knot",
+   "aliases": [
+    "Huffnagle"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "haywire_twist",
+   "name": "Haywire twist",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "beer_knot",
+   "name": "Beer knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jamming_knot",
+   "name": "Jamming knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lapp_knot",
+   "name": "Lapp knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "overhand_knot_with_draw_loop",
+   "name": "Overhand knot with draw-loop",
+   "aliases": [
+    "Slipped overhand knot",
+    "Slipped overhand"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "slipped_half_hitch",
+   "name": "Slipped half hitch",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "slipped_buntline_hitch",
+   "name": "Slipped buntline hitch",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "slippery_hitch",
+   "name": "Slippery hitch",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "slippery_eight_loop",
+   "name": "Slippery eight loop",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "man_o_war_sheepshank",
+   "name": "Man-o'-war sheepshank",
+   "aliases": [
+    "Man of war sheepshank"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tumble_hitch",
+   "name": "Tumble hitch",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "swing_hitch",
+   "name": "Swing hitch",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "snuggle_hitch",
+   "name": "Snuggle hitch",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pipe_hitch",
+   "name": "Pipe hitch",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "axle_hitch",
+   "name": "Axle hitch",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "boom_hitch",
+   "name": "Boom hitch",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ossel_hitch",
+   "name": "Ossel hitch",
+   "aliases": [
+    "Ossel knot"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lobster_buoy_hitch",
+   "name": "Lobster buoy hitch",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "knute_hitch",
+   "name": "Knute hitch",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "highpoint_hitch",
+   "name": "Highpoint hitch",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "farrimond_friction_hitch",
+   "name": "Farrimond friction hitch",
+   "aliases": [
+    "Farrimond hitch"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "adjustable_grip_hitch",
+   "name": "Adjustable grip hitch",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "distel_hitch",
+   "name": "Distel hitch",
+   "aliases": [
+    "Distel knot"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "valdotain_tresse",
+   "name": "Valdotain tresse",
+   "aliases": [
+    "VT hitch",
+    "Valdotain tresse hitch"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "schwabisch_hitch",
+   "name": "Schwabisch hitch",
+   "aliases": [
+    "Schwabisch"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "purcell_prusik",
+   "name": "Purcell prusik",
+   "aliases": [
+    "Purcell prusik loop"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "munter_mule_hitch",
+   "name": "Munter mule hitch",
+   "aliases": [
+    "Munter mule",
+    "Mule hitch",
+    "Mule knot"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gripping_sailor_s_hitch",
+   "name": "Gripping sailor's hitch",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "radium_release_hitch",
+   "name": "Radium release hitch",
+   "aliases": [
+    "Radium release"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "blackwall_hitch",
+   "name": "Blackwall hitch",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "double_blackwall_hitch",
+   "name": "Double Blackwall hitch",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bale_sling_hitch",
+   "name": "Bale sling hitch",
+   "aliases": [
+    "Strap hitch",
+    "Bale sling"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jug_sling",
+   "name": "Jug sling",
+   "aliases": [
+    "Bottle sling",
+    "Jug sling knot",
+    "Bottle sling knot"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "transom_knot",
+   "name": "Transom knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hackamore_knot",
+   "name": "Hackamore knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "versatackle_knot",
+   "name": "Versatackle knot",
+   "aliases": [
+    "Versatackle"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "poldo_tackle",
+   "name": "Poldo tackle",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "corned_beef_knot",
+   "name": "Corned beef knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "elusive_knot",
+   "name": "Elusive knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "firm_knot",
+   "name": "Firm knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "grief_knot",
+   "name": "Grief knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tack_knot",
+   "name": "Tack knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "shroud_knot",
+   "name": "Shroud knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "underwriter_s_knot",
+   "name": "Underwriter's knot",
+   "aliases": [
+    "Electrician's knot"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ring_hitching",
+   "name": "Ring hitching",
+   "aliases": [
+    "Continuous ring hitching",
+    "Ringbolt hitching",
+    "Alternate ring hitching"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "marline_hitching",
+   "name": "Marline hitching",
+   "aliases": [
+    "Marling hitch"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "butterfly_coil",
+   "name": "Butterfly coil",
+   "aliases": [
+    "Backpacker's coil"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mountaineer_s_coil",
+   "name": "Mountaineer's coil",
+   "aliases": [
+    "Alpine coil"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "double_anchorman_knot",
+   "name": "Double anchorman knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rose_knot",
+   "name": "Rose knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "swab_hitch",
+   "name": "Swab hitch",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cinquefoil_knot",
+   "name": "Cinquefoil knot",
+   "aliases": [
+    "Pentafoil knot"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lissajous_knot",
+   "name": "Lissajous knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "falconer_s_knot",
+   "name": "Falconer's knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "aberdeen_knot",
+   "name": "Aberdeen knot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bowline_on_a_coil",
+   "name": "Bowline on a coil",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chain_stitch",
+   "name": "Chain stitch",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "stake_hitch",
+   "name": "Stake hitch",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lanyard_hitch",
+   "name": "Lanyard hitch",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "eskimo_bowstring",
+   "name": "Eskimo bowstring",
+   "aliases": [
+    "Eskimo bowstring loop knot"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ian_knot",
+   "name": "Ian knot",
+   "aliases": [
+    "Ian's knot",
+    "Ian's secure shoelace knot",
+    "Ian's secure knot",
+    "Ian Fieggen knot"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "double_slip_knot",
+   "name": "Double slip knot",
+   "aliases": [
+    "Double slipped knot"
+   ],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Knot (unit)",
+   "note": "a unit of speed, not a tied knot"
+  },
+  {
+   "name": "Nautical mile",
+   "note": "a unit of distance"
+  },
+  {
+   "name": "Red knot",
+   "note": "a shorebird"
+  },
+  {
+   "name": "Knot (bird)",
+   "note": "a shorebird"
+  },
+  {
+   "name": "Knotweed",
+   "note": "a plant"
+  },
+  {
+   "name": "Knotgrass",
+   "note": "a plant"
+  },
+  {
+   "name": "Knot garden",
+   "note": "a type of formal garden"
+  },
+  {
+   "name": "Knothole",
+   "note": "a hole in wood"
+  },
+  {
+   "name": "Knot in wood",
+   "note": "a grain feature of timber"
+  },
+  {
+   "name": "Muscle knot",
+   "note": "a muscle spasm, not a tied knot"
+  },
+  {
+   "name": "Top knot",
+   "note": "a hairstyle"
+  },
+  {
+   "name": "Bantu knots",
+   "note": "a hairstyle"
+  },
+  {
+   "name": "Bun",
+   "note": "a hairstyle"
+  },
+  {
+   "name": "Chignon",
+   "note": "a hairstyle"
+  },
+  {
+   "name": "Braid",
+   "note": "a plait, not a knot"
+  },
+  {
+   "name": "Plait",
+   "note": "a braid, not a knot"
+  },
+  {
+   "name": "French braid",
+   "note": "a hairstyle"
+  },
+  {
+   "name": "Cornrow",
+   "note": "a hairstyle"
+  },
+  {
+   "name": "Dreadlock",
+   "note": "a hairstyle"
+  },
+  {
+   "name": "Pretzel",
+   "note": "a baked good"
+  },
+  {
+   "name": "Macrame",
+   "note": "a craft, not a named knot"
+  },
+  {
+   "name": "Crochet",
+   "note": "a craft"
+  },
+  {
+   "name": "Knitting",
+   "note": "a craft"
+  },
+  {
+   "name": "Purl",
+   "note": "a knitting stitch"
+  },
+  {
+   "name": "Granny square",
+   "note": "a crochet motif"
+  },
+  {
+   "name": "Friendship bracelet",
+   "note": "an object made with knots"
+  },
+  {
+   "name": "Paracord bracelet",
+   "note": "an object made with knots"
+  },
+  {
+   "name": "Cobra weave",
+   "note": "a paracord weave pattern"
+  },
+  {
+   "name": "Tie",
+   "note": "a garment, not a knot"
+  },
+  {
+   "name": "Necktie",
+   "note": "a garment, not a knot"
+  },
+  {
+   "name": "Bow tie",
+   "note": "a garment, not a knot"
+  },
+  {
+   "name": "Cravat",
+   "note": "a garment"
+  },
+  {
+   "name": "Ascot",
+   "note": "a garment"
+  },
+  {
+   "name": "Lanyard",
+   "note": "a cord, not a knot"
+  },
+  {
+   "name": "Rope",
+   "note": "the material, not a knot"
+  },
+  {
+   "name": "Cord",
+   "note": "the material"
+  },
+  {
+   "name": "Twine",
+   "note": "the material"
+  },
+  {
+   "name": "String",
+   "note": "the material"
+  },
+  {
+   "name": "Bight",
+   "note": "a curve in rope, not a knot"
+  },
+  {
+   "name": "Loop",
+   "note": "a generic shape, not a named knot"
+  },
+  {
+   "name": "Hitch",
+   "note": "generic category, not a named knot"
+  },
+  {
+   "name": "Bend",
+   "note": "generic category, not a named knot"
+  },
+  {
+   "name": "Kink",
+   "note": "a twist in rope, not a knot"
+  },
+  {
+   "name": "Tangle",
+   "note": "not a named knot"
+  },
+  {
+   "name": "Carabiner",
+   "note": "climbing hardware"
+  },
+  {
+   "name": "Belay",
+   "note": "a climbing technique"
+  },
+  {
+   "name": "Rappel",
+   "note": "a climbing technique"
+  },
+  {
+   "name": "Abseil",
+   "note": "a climbing technique"
+  },
+  {
+   "name": "Zip tie",
+   "note": "a fastener, not a knot"
+  },
+  {
+   "name": "Cable tie",
+   "note": "a fastener"
+  },
+  {
+   "name": "Velcro",
+   "note": "a fastener"
+  },
+  {
+   "name": "Buckle",
+   "note": "a fastener"
+  },
+  {
+   "name": "Trailer hitch",
+   "note": "a tow bar fitting, not a knot"
+  },
+  {
+   "name": "Tow hitch",
+   "note": "a tow bar fitting, not a knot"
+  },
+  {
+   "name": "Pintle hitch",
+   "note": "a towing coupling, not a knot"
+  },
+  {
+   "name": "Ball hitch",
+   "note": "a towing coupling"
+  },
+  {
+   "name": "Fifth wheel",
+   "note": "a towing coupling"
+  },
+  {
+   "name": "Half nelson",
+   "note": "a wrestling hold"
+  },
+  {
+   "name": "Full nelson",
+   "note": "a wrestling hold"
+  },
+  {
+   "name": "Headlock",
+   "note": "a wrestling hold"
+  },
+  {
+   "name": "Hitchhike",
+   "note": "not a knot"
+  },
+  {
+   "name": "Tie the knot",
+   "note": "an idiom for marriage"
+  },
+  {
+   "name": "Knot theory",
+   "note": "a field of mathematics"
+  },
+  {
+   "name": "Unknot",
+   "note": "the trivial loop in knot theory, not a tied knot"
+  },
+  {
+   "name": "Borromean rings",
+   "note": "a link of three rings, not a knot"
+  },
+  {
+   "name": "Hopf link",
+   "note": "a link of two rings, not a knot"
+  },
+  {
+   "name": "Mobius strip",
+   "note": "a surface, not a knot"
+  },
+  {
+   "name": "Klein bottle",
+   "note": "a surface"
+  },
+  {
+   "name": "Infinity symbol",
+   "note": "a symbol"
+  },
+  {
+   "name": "Celtic cross",
+   "note": "a symbol, not a knot"
+  },
+  {
+   "name": "Swastika",
+   "note": "a symbol"
+  },
+  {
+   "name": "Bow",
+   "note": "a weapon or a ribbon, not a named knot"
+  },
+  {
+   "name": "Ribbon",
+   "note": "not a knot"
+  },
+  {
+   "name": "Stitch",
+   "note": "a sewing term"
+  },
+  {
+   "name": "Suture",
+   "note": "a stitch, not a named knot"
+  },
+  {
+   "name": "Granny bend",
+   "note": "not a standard knot name"
+  },
+  {
+   "name": "Square hitch",
+   "note": "not a standard knot name"
+  },
+  {
+   "name": "Bowtie knot",
+   "note": "tie name confusion; not a standard knot name"
+  },
+  {
+   "name": "Cow knot",
+   "note": "not a standard knot name"
+  },
+  {
+   "name": "Sheep knot",
+   "note": "not a standard knot name"
+  },
+  {
+   "name": "Gnot",
+   "note": "not a knot"
+  },
+  {
+   "name": "Knob",
+   "note": "not a knot"
+  },
+  {
+   "name": "Node",
+   "note": "not a knot"
+  },
+  {
+   "name": "Burl",
+   "note": "a wood growth"
+  },
+  {
+   "name": "Gnarl",
+   "note": "a wood growth"
+  },
+  {
+   "name": "Hockle",
+   "note": "a rope kink"
+  },
+  {
+   "name": "Seaman",
+   "note": "not a knot"
+  },
+  {
+   "name": "Anchor",
+   "note": "an object"
+  },
+  {
+   "name": "Cleat",
+   "note": "hardware, not a knot"
+  },
+  {
+   "name": "Bollard",
+   "note": "a post, not a knot"
+  },
+  {
+   "name": "Shackle",
+   "note": "hardware"
+  },
+  {
+   "name": "Pulley",
+   "note": "hardware"
+  },
+  {
+   "name": "Block and tackle",
+   "note": "a pulley system, not a knot"
+  },
+  {
+   "name": "Windlass",
+   "note": "a winch"
+  },
+  {
+   "name": "Sailor",
+   "note": "not a knot"
+  },
+  {
+   "name": "Nautical knot",
+   "note": "generic, not a named knot"
+  },
+  {
+   "name": "Decorative knot",
+   "note": "generic, not a named knot"
+  },
+  {
+   "name": "Climbing knot",
+   "note": "generic, not a named knot"
+  },
+  {
+   "name": "Fishing knot",
+   "note": "generic, not a named knot"
+  },
+  {
+   "name": "Tie knot",
+   "note": "generic, not a named knot"
+  },
+  {
+   "name": "Hair tie",
+   "note": "an object"
+  },
+  {
+   "name": "Scrunchie",
+   "note": "an object"
+  },
+  {
+   "name": "Pony tail",
+   "note": "a hairstyle"
+  },
+  {
+   "name": "Pigtail",
+   "note": "a hairstyle"
+  },
+  {
+   "name": "Gordon knot",
+   "note": "misremembered name of the Gordian knot"
+  },
+  {
+   "name": "Hangman",
+   "note": "a game, not the knot"
+  },
+  {
+   "name": "Lasso",
+   "note": "a rope tool, not a knot name"
+  },
+  {
+   "name": "Lariat",
+   "note": "a rope tool, not a knot name"
+  },
+  {
+   "name": "Noodle",
+   "note": "food"
+  },
+  {
+   "name": "Gordian worm",
+   "note": "an animal"
+  }
+ ],
+ "unsure": [
+  "Celtic knot (a decorative motif rather than a tied knot)",
+  "Double knot (generic shoelace double-knotting)",
+  "Stopper knot (category name)",
+  "Round turn (a wrap rather than a knot)",
+  "Splices (eye splice, short splice, long splice, back splice)",
+  "Whippings (common whipping, West Country whipping, sailmaker's whipping)",
+  "Lashings (square lashing, diagonal lashing, shear lashing, tripod lashing)",
+  "Seizing",
+  "Shoelace (the lace itself, not the knot)",
+  "Sailor's knot (generic or carrick bend)",
+  "Simple knot (overhand or four-in-hand)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_knots",
+  "https://en.wikipedia.org/wiki/List_of_tie_knots",
+  "https://en.wikipedia.org/wiki/Heraldic_knot"
+ ]
+}

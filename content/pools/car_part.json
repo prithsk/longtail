@@ -1,0 +1,3808 @@
+{
+ "promptId": "car_part",
+ "entries": [
+  {
+   "id": "engine",
+   "name": "Engine",
+   "aliases": [
+    "motor",
+    "moteur",
+    "motore",
+    "car engine"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "steering_wheel",
+   "name": "Steering wheel",
+   "aliases": [
+    "volante",
+    "volant",
+    "Lenkrad"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "wheel",
+   "name": "Wheel",
+   "aliases": [
+    "wheels",
+    "rueda",
+    "roue",
+    "roda",
+    "ruota",
+    "road wheel"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "tire",
+   "name": "Tire",
+   "aliases": [
+    "tyre",
+    "tires",
+    "llanta",
+    "neumático",
+    "pneu",
+    "Reifen",
+    "pneumatico"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "brakes",
+   "name": "Brakes",
+   "aliases": [
+    "brake",
+    "breaks",
+    "brake system",
+    "braking system",
+    "frenos",
+    "freins",
+    "Bremse",
+    "Bremsen",
+    "freio",
+    "freni"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "transmission",
+   "name": "Transmission",
+   "aliases": [
+    "gearbox",
+    "transmission system",
+    "caja de cambios",
+    "boîte de vitesses",
+    "Getriebe",
+    "câmbio"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "battery",
+   "name": "Battery",
+   "aliases": [
+    "car battery",
+    "batería",
+    "batterie",
+    "batteria",
+    "12-volt battery",
+    "12V battery",
+    "starter battery"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "seat",
+   "name": "Seat",
+   "aliases": [
+    "seats",
+    "asiento",
+    "siège",
+    "Sitz",
+    "sedile"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "seatbelt",
+   "name": "Seatbelt",
+   "aliases": [
+    "safety belt",
+    "cinturón de seguridad",
+    "ceinture de sécurité",
+    "Sicherheitsgurt",
+    "cinto de segurança"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "airbag",
+   "name": "Airbag",
+   "aliases": [
+    "airbags",
+    "bolsa de aire"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "windshield",
+   "name": "Windshield",
+   "aliases": [
+    "windscreen",
+    "front windshield",
+    "parabrisas",
+    "pare-brise",
+    "Windschutzscheibe",
+    "para-brisa",
+    "parabrezza"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "windshield_wipers",
+   "name": "Windshield wipers",
+   "aliases": [
+    "wipers",
+    "wiper",
+    "windscreen wipers",
+    "wiper blades",
+    "windshield wiper",
+    "limpiaparabrisas",
+    "essuie-glace",
+    "Scheibenwischer"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "headlights",
+   "name": "Headlights",
+   "aliases": [
+    "headlight",
+    "headlamp",
+    "headlamps",
+    "front lights"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "taillights",
+   "name": "Taillights",
+   "aliases": [
+    "taillight",
+    "rear lights",
+    "tail lamp",
+    "rear lamp"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "bumper",
+   "name": "Bumper",
+   "aliases": [
+    "bumpers",
+    "front bumper",
+    "rear bumper",
+    "parachoques",
+    "pare-chocs",
+    "Stoßstange",
+    "para-choque"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "hood",
+   "name": "Hood",
+   "aliases": [
+    "bonnet",
+    "engine hood",
+    "capó",
+    "capot",
+    "Motorhaube",
+    "cofano"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "trunk",
+   "name": "Trunk",
+   "aliases": [
+    "boot",
+    "car trunk",
+    "maletero",
+    "Kofferraum",
+    "porta-malas",
+    "bagagliaio",
+    "baúl"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "door",
+   "name": "Door",
+   "aliases": [
+    "doors",
+    "car door",
+    "puerta",
+    "portière",
+    "Tür"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "dashboard",
+   "name": "Dashboard",
+   "aliases": [
+    "dash",
+    "tablero",
+    "tableau de bord",
+    "Armaturenbrett"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "horn",
+   "name": "Horn",
+   "aliases": [
+    "car horn",
+    "claxon",
+    "klaxon",
+    "bocina",
+    "Hupe",
+    "buzina",
+    "clacson"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "muffler",
+   "name": "Muffler",
+   "aliases": [
+    "silencer",
+    "exhaust muffler",
+    "silenciador"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "exhaust_pipe",
+   "name": "Exhaust pipe",
+   "aliases": [
+    "exhaust",
+    "tailpipe",
+    "exhaust system",
+    "tubo de escape",
+    "Auspuff"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "radiator",
+   "name": "Radiator",
+   "aliases": [
+    "radiador",
+    "radiateur",
+    "Kühler"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "spark_plug",
+   "name": "Spark plug",
+   "aliases": [
+    "spark plugs",
+    "bujía",
+    "bougie",
+    "Zündkerze",
+    "vela de ignição"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "clutch",
+   "name": "Clutch",
+   "aliases": [
+    "clutch plate",
+    "clutch disc",
+    "embrague",
+    "embrayage",
+    "Kupplung",
+    "embreagem",
+    "frizione"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "gear_stick",
+   "name": "Gear stick",
+   "aliases": [
+    "gear shift",
+    "shifter",
+    "gear lever",
+    "gear selector",
+    "stick shift",
+    "shift lever",
+    "shift knob",
+    "gear knob",
+    "palanca de cambios"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "gas_pedal",
+   "name": "Gas pedal",
+   "aliases": [
+    "accelerator",
+    "accelerator pedal",
+    "throttle pedal",
+    "acelerador",
+    "accélérateur"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "brake_pedal",
+   "name": "Brake pedal",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "clutch_pedal",
+   "name": "Clutch pedal",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "rearview_mirror",
+   "name": "Rearview mirror",
+   "aliases": [
+    "interior mirror",
+    "retrovisor"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "side_mirror",
+   "name": "Side mirror",
+   "aliases": [
+    "wing mirror",
+    "side-view mirror",
+    "door mirror",
+    "outside mirror",
+    "side mirrors",
+    "espejo lateral"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "mirror",
+   "name": "Mirror",
+   "aliases": [
+    "mirrors",
+    "car mirror",
+    "espejo"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "carburetor",
+   "name": "Carburetor",
+   "aliases": [
+    "carburettor",
+    "carb",
+    "carburator",
+    "carburador",
+    "carburateur",
+    "Vergaser",
+    "carburatore"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "alternator",
+   "name": "Alternator",
+   "aliases": [
+    "alternador",
+    "alternateur",
+    "Lichtmaschine"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "starter_motor",
+   "name": "Starter motor",
+   "aliases": [
+    "starter",
+    "starter solenoid",
+    "self starter",
+    "motor de arranque",
+    "démarreur",
+    "Anlasser"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "fuel_tank",
+   "name": "Fuel tank",
+   "aliases": [
+    "gas tank",
+    "petrol tank",
+    "tanque de gasolina",
+    "depósito de combustible"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "fuel_pump",
+   "name": "Fuel pump",
+   "aliases": [
+    "bomba de gasolina"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "fuel_injector",
+   "name": "Fuel injector",
+   "aliases": [
+    "injector",
+    "injectors",
+    "fuel injectors",
+    "fuel injection",
+    "fuel injection system"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "fuel_filter",
+   "name": "Fuel filter",
+   "aliases": [
+    "gas filter"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "fuel_line",
+   "name": "Fuel line",
+   "aliases": [
+    "fuel lines",
+    "gas line"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "gas_cap",
+   "name": "Gas cap",
+   "aliases": [
+    "fuel cap",
+    "petrol cap",
+    "filler cap",
+    "fuel filler cap",
+    "tank cap"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "fuel_door",
+   "name": "Fuel door",
+   "aliases": [
+    "gas door",
+    "fuel flap",
+    "fuel filler door",
+    "petrol flap"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fuel_gauge",
+   "name": "Fuel gauge",
+   "aliases": [
+    "gas gauge",
+    "petrol gauge"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "speedometer",
+   "name": "Speedometer",
+   "aliases": [
+    "speedo",
+    "velocímetro",
+    "compteur de vitesse"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "odometer",
+   "name": "Odometer",
+   "aliases": [
+    "mileometer",
+    "odo",
+    "trip meter",
+    "trip odometer",
+    "cuentakilómetros"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tachometer",
+   "name": "Tachometer",
+   "aliases": [
+    "rev counter",
+    "tach",
+    "rpm gauge",
+    "cuentarrevoluciones",
+    "Drehzahlmesser"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "instrument_cluster",
+   "name": "Instrument cluster",
+   "aliases": [
+    "instrument panel",
+    "gauge cluster",
+    "gauges"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "temperature_gauge",
+   "name": "Temperature gauge",
+   "aliases": [
+    "temp gauge",
+    "coolant temperature gauge"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "oil_pressure_gauge",
+   "name": "Oil pressure gauge",
+   "aliases": [
+    "oil gauge"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "check_engine_light",
+   "name": "Check engine light",
+   "aliases": [
+    "engine light",
+    "malfunction indicator lamp",
+    "warning light",
+    "warning lights",
+    "dashboard lights"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "axle",
+   "name": "Axle",
+   "aliases": [
+    "axles",
+    "front axle",
+    "rear axle",
+    "eje"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "driveshaft",
+   "name": "Driveshaft",
+   "aliases": [
+    "propeller shaft",
+    "propshaft",
+    "cardan shaft"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "half_shaft",
+   "name": "Half shaft",
+   "aliases": [
+    "CV axle",
+    "axle shaft"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "differential",
+   "name": "Differential",
+   "aliases": [
+    "diff",
+    "rear differential",
+    "front differential",
+    "limited-slip differential"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "transfer_case",
+   "name": "Transfer case",
+   "aliases": [
+    "transfer box"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cv_joint",
+   "name": "CV joint",
+   "aliases": [
+    "constant velocity joint",
+    "CV joints"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "u_joint",
+   "name": "U-joint",
+   "aliases": [
+    "universal joint",
+    "cardan joint"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "suspension",
+   "name": "Suspension",
+   "aliases": [
+    "suspension system",
+    "Federung"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "shock_absorber",
+   "name": "Shock absorber",
+   "aliases": [
+    "shocks",
+    "shock",
+    "shock absorbers",
+    "damper",
+    "dampers",
+    "amortiguador",
+    "amortisseur",
+    "Stoßdämpfer"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "strut",
+   "name": "Strut",
+   "aliases": [
+    "struts",
+    "MacPherson strut",
+    "McPherson strut"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "coil_spring",
+   "name": "Coil spring",
+   "aliases": [
+    "coil springs"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "leaf_spring",
+   "name": "Leaf spring",
+   "aliases": [
+    "leaf springs",
+    "cart spring"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "control_arm",
+   "name": "Control arm",
+   "aliases": [
+    "control arms",
+    "wishbone",
+    "A-arm",
+    "lower control arm",
+    "upper control arm",
+    "track control arm"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ball_joint",
+   "name": "Ball joint",
+   "aliases": [
+    "ball joints"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tie_rod",
+   "name": "Tie rod",
+   "aliases": [
+    "tie rods",
+    "tie rod end",
+    "track rod",
+    "track rod end"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sway_bar",
+   "name": "Sway bar",
+   "aliases": [
+    "anti-roll bar",
+    "stabilizer bar",
+    "anti-sway bar",
+    "stabiliser bar"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sway_bar_link",
+   "name": "Sway bar link",
+   "aliases": [
+    "stabilizer link",
+    "drop link",
+    "end link"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bushing",
+   "name": "Bushing",
+   "aliases": [
+    "bushings",
+    "suspension bushing"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "trailing_arm",
+   "name": "Trailing arm",
+   "aliases": [
+    "trailing arms"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "panhard_rod",
+   "name": "Panhard rod",
+   "aliases": [
+    "panhard bar",
+    "track bar"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "torsion_bar",
+   "name": "Torsion bar",
+   "aliases": [
+    "torsion bars"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "air_suspension",
+   "name": "Air suspension",
+   "aliases": [
+    "air springs",
+    "airbag suspension"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "subframe",
+   "name": "Subframe",
+   "aliases": [
+    "crossmember"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "steering_column",
+   "name": "Steering column",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "steering_rack",
+   "name": "Steering rack",
+   "aliases": [
+    "rack and pinion",
+    "steering gear",
+    "steering box",
+    "steering gearbox"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "power_steering",
+   "name": "Power steering",
+   "aliases": [
+    "power steering pump",
+    "power steering system",
+    "electric power steering",
+    "EPS"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "steering_system",
+   "name": "Steering system",
+   "aliases": [
+    "steering"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pitman_arm",
+   "name": "Pitman arm",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "idler_arm",
+   "name": "Idler arm",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "wheel_bearing",
+   "name": "Wheel bearing",
+   "aliases": [
+    "wheel bearings",
+    "hub bearing"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "wheel_hub",
+   "name": "Wheel hub",
+   "aliases": [
+    "hub",
+    "hubs",
+    "hub assembly"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hubcap",
+   "name": "Hubcap",
+   "aliases": [
+    "hubcaps",
+    "wheel cover",
+    "wheel trim"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "rim",
+   "name": "Rim",
+   "aliases": [
+    "rims",
+    "alloy wheels",
+    "alloys",
+    "alloy wheel",
+    "mag wheels",
+    "mags",
+    "llantas aleación"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lug_nut",
+   "name": "Lug nut",
+   "aliases": [
+    "lug nuts",
+    "wheel nut",
+    "wheel nuts",
+    "lug bolt",
+    "wheel bolt",
+    "wheel bolts"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "wheel_stud",
+   "name": "Wheel stud",
+   "aliases": [
+    "wheel studs",
+    "lug stud"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "spare_tire",
+   "name": "Spare tire",
+   "aliases": [
+    "spare tyre",
+    "spare wheel",
+    "spare",
+    "donut spare",
+    "space saver"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tread",
+   "name": "Tread",
+   "aliases": [
+    "tire tread",
+    "tyre tread"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "valve_stem",
+   "name": "Valve stem",
+   "aliases": [
+    "tire valve",
+    "tyre valve",
+    "Schrader valve"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tpms",
+   "name": "TPMS",
+   "aliases": [
+    "tire pressure monitoring system",
+    "tire pressure sensor",
+    "tyre pressure monitoring system",
+    "TPMS sensor"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "brake_pads",
+   "name": "Brake pads",
+   "aliases": [
+    "brake pad",
+    "pads",
+    "disc pads"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "brake_disc",
+   "name": "Brake disc",
+   "aliases": [
+    "brake rotor",
+    "rotor",
+    "rotors",
+    "brake discs",
+    "brake rotors",
+    "disc brake",
+    "disc brakes"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "brake_caliper",
+   "name": "Brake caliper",
+   "aliases": [
+    "caliper",
+    "calipers",
+    "brake calipers",
+    "calliper"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "brake_drum",
+   "name": "Brake drum",
+   "aliases": [
+    "drum brake",
+    "drum brakes",
+    "brake drums"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "brake_shoe",
+   "name": "Brake shoe",
+   "aliases": [
+    "brake shoes"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "brake_line",
+   "name": "Brake line",
+   "aliases": [
+    "brake lines",
+    "brake hose",
+    "brake hoses",
+    "brake pipe"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "master_cylinder",
+   "name": "Master cylinder",
+   "aliases": [
+    "brake master cylinder"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "brake_booster",
+   "name": "Brake booster",
+   "aliases": [
+    "vacuum booster",
+    "brake servo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "wheel_cylinder",
+   "name": "Wheel cylinder",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "abs",
+   "name": "ABS",
+   "aliases": [
+    "anti-lock braking system",
+    "anti-lock brakes",
+    "anti-lock braking",
+    "ABS module"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "parking_brake",
+   "name": "Parking brake",
+   "aliases": [
+    "handbrake",
+    "emergency brake",
+    "e-brake",
+    "park brake",
+    "freno de mano",
+    "frein à main",
+    "Handbremse"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "brake_light_switch",
+   "name": "Brake light switch",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "regenerative_braking",
+   "name": "Regenerative braking",
+   "aliases": [
+    "regenerative brakes",
+    "regen braking"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "piston",
+   "name": "Piston",
+   "aliases": [
+    "pistons"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cylinder",
+   "name": "Cylinder",
+   "aliases": [
+    "cylinders",
+    "engine cylinder",
+    "cilindro"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cylinder_head",
+   "name": "Cylinder head",
+   "aliases": [
+    "cylinder heads",
+    "culata"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "head_gasket",
+   "name": "Head gasket",
+   "aliases": [
+    "cylinder head gasket"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "engine_block",
+   "name": "Engine block",
+   "aliases": [
+    "cylinder block",
+    "motor block"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "crankshaft",
+   "name": "Crankshaft",
+   "aliases": [
+    "crank",
+    "cigüeñal"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "camshaft",
+   "name": "Camshaft",
+   "aliases": [
+    "camshafts",
+    "árbol de levas"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "timing_belt",
+   "name": "Timing belt",
+   "aliases": [
+    "cambelt",
+    "timing belt kit",
+    "correa de distribución"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "timing_chain",
+   "name": "Timing chain",
+   "aliases": [
+    "cam chain"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "valves",
+   "name": "Valves",
+   "aliases": [
+    "valve",
+    "engine valves",
+    "intake valve",
+    "exhaust valve",
+    "poppet valve"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "valve_cover",
+   "name": "Valve cover",
+   "aliases": [
+    "rocker cover",
+    "cam cover",
+    "valve cover gasket"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rocker_arm",
+   "name": "Rocker arm",
+   "aliases": [
+    "rocker arms",
+    "rockers"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pushrod",
+   "name": "Pushrod",
+   "aliases": [
+    "pushrods"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lifters",
+   "name": "Lifters",
+   "aliases": [
+    "lifter",
+    "tappets",
+    "tappet",
+    "hydraulic lifters"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "valve_spring",
+   "name": "Valve spring",
+   "aliases": [
+    "valve springs"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "connecting_rod",
+   "name": "Connecting rod",
+   "aliases": [
+    "con rod",
+    "connecting rods"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "piston_rings",
+   "name": "Piston rings",
+   "aliases": [
+    "piston ring"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "oil_pan",
+   "name": "Oil pan",
+   "aliases": [
+    "sump",
+    "oil sump",
+    "crankcase",
+    "cárter"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "oil_filter",
+   "name": "Oil filter",
+   "aliases": [
+    "filtro de aceite"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "oil_pump",
+   "name": "Oil pump",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "dipstick",
+   "name": "Dipstick",
+   "aliases": [
+    "oil dipstick"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "oil_cap",
+   "name": "Oil cap",
+   "aliases": [
+    "oil filler cap"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gasket",
+   "name": "Gasket",
+   "aliases": [
+    "gaskets"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "crankshaft_pulley",
+   "name": "Crankshaft pulley",
+   "aliases": [
+    "harmonic balancer",
+    "crank pulley",
+    "damper pulley"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "flexplate",
+   "name": "Flexplate",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "flywheel",
+   "name": "Flywheel",
+   "aliases": [
+    "dual-mass flywheel"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "air_filter",
+   "name": "Air filter",
+   "aliases": [
+    "air cleaner",
+    "engine air filter",
+    "filtro de aire"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cabin_air_filter",
+   "name": "Cabin air filter",
+   "aliases": [
+    "cabin filter",
+    "pollen filter"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "air_intake",
+   "name": "Air intake",
+   "aliases": [
+    "cold air intake",
+    "intake",
+    "air box",
+    "intake system"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "intake_manifold",
+   "name": "Intake manifold",
+   "aliases": [
+    "inlet manifold",
+    "intake manifold gasket"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "exhaust_manifold",
+   "name": "Exhaust manifold",
+   "aliases": [
+    "header",
+    "headers",
+    "exhaust headers"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "throttle_body",
+   "name": "Throttle body",
+   "aliases": [
+    "throttle valve",
+    "butterfly valve"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "turbocharger",
+   "name": "Turbocharger",
+   "aliases": [
+    "turbo",
+    "turbos",
+    "turbocharger system"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "supercharger",
+   "name": "Supercharger",
+   "aliases": [
+    "blower",
+    "supercharger system"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "intercooler",
+   "name": "Intercooler",
+   "aliases": [
+    "charge air cooler"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "wastegate",
+   "name": "Wastegate",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "blow_off_valve",
+   "name": "Blow-off valve",
+   "aliases": [
+    "dump valve",
+    "BOV"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "catalytic_converter",
+   "name": "Catalytic converter",
+   "aliases": [
+    "catalytic convertor",
+    "catalyst",
+    "cat converter",
+    "catalizador"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "resonator",
+   "name": "Resonator",
+   "aliases": [
+    "exhaust resonator"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "oxygen_sensor",
+   "name": "Oxygen sensor",
+   "aliases": [
+    "O2 sensor",
+    "lambda sensor",
+    "lambda probe"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "egr_valve",
+   "name": "EGR valve",
+   "aliases": [
+    "exhaust gas recirculation",
+    "EGR"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "diesel_particulate_filter",
+   "name": "Diesel particulate filter",
+   "aliases": [
+    "DPF",
+    "particulate filter"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pcv_valve",
+   "name": "PCV valve",
+   "aliases": [
+    "positive crankcase ventilation"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "glow_plug",
+   "name": "Glow plug",
+   "aliases": [
+    "glow plugs"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mass_airflow_sensor",
+   "name": "Mass airflow sensor",
+   "aliases": [
+    "MAF sensor",
+    "MAF"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "map_sensor",
+   "name": "MAP sensor",
+   "aliases": [
+    "manifold absolute pressure sensor"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "crankshaft_position_sensor",
+   "name": "Crankshaft position sensor",
+   "aliases": [
+    "crank sensor",
+    "crank position sensor"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "camshaft_position_sensor",
+   "name": "Camshaft position sensor",
+   "aliases": [
+    "cam sensor"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "knock_sensor",
+   "name": "Knock sensor",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "throttle_position_sensor",
+   "name": "Throttle position sensor",
+   "aliases": [
+    "TPS"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "coolant_temperature_sensor",
+   "name": "Coolant temperature sensor",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sensors",
+   "name": "Sensors",
+   "aliases": [
+    "sensor"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ecu",
+   "name": "ECU",
+   "aliases": [
+    "engine control unit",
+    "ECM",
+    "engine control module",
+    "engine computer",
+    "car computer",
+    "PCM",
+    "powertrain control module"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ignition_coil",
+   "name": "Ignition coil",
+   "aliases": [
+    "coil pack",
+    "coil packs",
+    "ignition coils"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "distributor",
+   "name": "Distributor",
+   "aliases": [
+    "distributor cap",
+    "rotor arm"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "spark_plug_wires",
+   "name": "Spark plug wires",
+   "aliases": [
+    "ignition leads",
+    "plug leads",
+    "spark plug leads",
+    "HT leads",
+    "ignition wires"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ignition",
+   "name": "Ignition",
+   "aliases": [
+    "ignition system",
+    "ignition switch",
+    "key ignition"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ignition_key",
+   "name": "Ignition key",
+   "aliases": [
+    "car key",
+    "key",
+    "car keys"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "key_fob",
+   "name": "Key fob",
+   "aliases": [
+    "remote key",
+    "smart key",
+    "fob",
+    "keyless entry remote"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "push_button_start",
+   "name": "Push-button start",
+   "aliases": [
+    "start button",
+    "push start button",
+    "engine start button"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "thermostat",
+   "name": "Thermostat",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "water_pump",
+   "name": "Water pump",
+   "aliases": [
+    "coolant pump"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "radiator_hose",
+   "name": "Radiator hose",
+   "aliases": [
+    "radiator hoses",
+    "coolant hose",
+    "hoses",
+    "hose"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "coolant_reservoir",
+   "name": "Coolant reservoir",
+   "aliases": [
+    "expansion tank",
+    "overflow tank",
+    "coolant tank",
+    "coolant overflow tank"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cooling_fan",
+   "name": "Cooling fan",
+   "aliases": [
+    "radiator fan",
+    "fan",
+    "electric fan"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "fan_belt",
+   "name": "Fan belt",
+   "aliases": [
+    "serpentine belt",
+    "drive belt",
+    "V-belt",
+    "accessory belt",
+    "auxiliary belt",
+    "alternator belt",
+    "poly-V belt"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "belt_tensioner",
+   "name": "Belt tensioner",
+   "aliases": [
+    "tensioner"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "idler_pulley",
+   "name": "Idler pulley",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cooling_system",
+   "name": "Cooling system",
+   "aliases": [
+    "engine cooling system"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "heater_core",
+   "name": "Heater core",
+   "aliases": [
+    "heater matrix"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "heater",
+   "name": "Heater",
+   "aliases": [
+    "car heater",
+    "heating"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "air_conditioning",
+   "name": "Air conditioning",
+   "aliases": [
+    "AC",
+    "air conditioner",
+    "aircon",
+    "HVAC",
+    "climate control",
+    "aire acondicionado",
+    "climatisation",
+    "Klimaanlage"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ac_compressor",
+   "name": "AC compressor",
+   "aliases": [
+    "air conditioning compressor",
+    "compressor"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "condenser",
+   "name": "Condenser",
+   "aliases": [
+    "AC condenser"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "evaporator",
+   "name": "Evaporator",
+   "aliases": [
+    "AC evaporator"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "blower_motor",
+   "name": "Blower motor",
+   "aliases": [
+    "blower fan",
+    "heater blower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "defroster",
+   "name": "Defroster",
+   "aliases": [
+    "defogger",
+    "rear defroster",
+    "demister",
+    "rear window defroster",
+    "defrost"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "vents",
+   "name": "Vents",
+   "aliases": [
+    "air vents",
+    "vent",
+    "air vent"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fuse_box",
+   "name": "Fuse box",
+   "aliases": [
+    "fuse panel",
+    "fuse block"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fuse",
+   "name": "Fuse",
+   "aliases": [
+    "fuses"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "relay",
+   "name": "Relay",
+   "aliases": [
+    "relays"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "wiring_harness",
+   "name": "Wiring harness",
+   "aliases": [
+    "wiring",
+    "wire harness",
+    "wires",
+    "electrical wiring"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "electrical_system",
+   "name": "Electrical system",
+   "aliases": [
+    "car electrics",
+    "electrics"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "voltage_regulator",
+   "name": "Voltage regulator",
+   "aliases": [
+    "regulator"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "battery_terminals",
+   "name": "Battery terminals",
+   "aliases": [
+    "battery terminal",
+    "battery clamps",
+    "battery cables",
+    "battery cable"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ground_strap",
+   "name": "Ground strap",
+   "aliases": [
+    "earth strap"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "torque_converter",
+   "name": "Torque converter",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "gears",
+   "name": "Gears",
+   "aliases": [
+    "gear",
+    "gearset",
+    "gear train"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "planetary_gearset",
+   "name": "Planetary gearset",
+   "aliases": [
+    "planetary gears",
+    "epicyclic gear"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "valve_body",
+   "name": "Valve body",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "synchromesh",
+   "name": "Synchromesh",
+   "aliases": [
+    "synchronizer",
+    "synchro",
+    "synchros"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pressure_plate",
+   "name": "Pressure plate",
+   "aliases": [
+    "clutch pressure plate"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "throwout_bearing",
+   "name": "Throwout bearing",
+   "aliases": [
+    "release bearing",
+    "clutch release bearing"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "clutch_master_cylinder",
+   "name": "Clutch master cylinder",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "slave_cylinder",
+   "name": "Slave cylinder",
+   "aliases": [
+    "clutch slave cylinder"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "drivetrain",
+   "name": "Drivetrain",
+   "aliases": [
+    "driveline",
+    "powertrain"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "final_drive",
+   "name": "Final drive",
+   "aliases": [
+    "ring and pinion"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chassis",
+   "name": "Chassis",
+   "aliases": [
+    "frame",
+    "car frame",
+    "chasis",
+    "Fahrgestell"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "body",
+   "name": "Body",
+   "aliases": [
+    "bodywork",
+    "car body",
+    "body panel",
+    "body panels",
+    "carrosserie",
+    "Karosserie"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "unibody",
+   "name": "Unibody",
+   "aliases": [
+    "monocoque",
+    "unit body"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fender",
+   "name": "Fender",
+   "aliases": [
+    "fenders",
+    "mudguard",
+    "guardabarros"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "quarter_panel",
+   "name": "Quarter panel",
+   "aliases": [
+    "quarter panels",
+    "rear quarter panel"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "wheel_arch",
+   "name": "Wheel arch",
+   "aliases": [
+    "wheel well",
+    "wheel arches",
+    "wheel wells"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rocker_panel",
+   "name": "Rocker panel",
+   "aliases": [
+    "sill",
+    "sills",
+    "rocker panels",
+    "side sill"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pillars",
+   "name": "Pillars",
+   "aliases": [
+    "pillar",
+    "A-pillar",
+    "B-pillar",
+    "C-pillar",
+    "D-pillar"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "roof",
+   "name": "Roof",
+   "aliases": [
+    "car roof",
+    "roof panel"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "grille",
+   "name": "Grille",
+   "aliases": [
+    "radiator grille",
+    "front grille",
+    "kidney grille"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "spoiler",
+   "name": "Spoiler",
+   "aliases": [
+    "rear spoiler",
+    "wing spoiler",
+    "rear wing",
+    "lip spoiler"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "diffuser",
+   "name": "Diffuser",
+   "aliases": [
+    "rear diffuser"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "splitter",
+   "name": "Splitter",
+   "aliases": [
+    "front splitter"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mud_flaps",
+   "name": "Mud flaps",
+   "aliases": [
+    "mud flap",
+    "splash guards",
+    "splash guard"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "running_boards",
+   "name": "Running boards",
+   "aliases": [
+    "running board",
+    "side steps",
+    "side step"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tow_hitch",
+   "name": "Tow hitch",
+   "aliases": [
+    "trailer hitch",
+    "tow bar",
+    "tow ball",
+    "hitch"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "roof_rack",
+   "name": "Roof rack",
+   "aliases": [
+    "roof racks",
+    "roof rails",
+    "luggage rack",
+    "cargo carrier",
+    "roof box"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "license_plate",
+   "name": "License plate",
+   "aliases": [
+    "number plate",
+    "registration plate",
+    "license plates",
+    "licence plate",
+    "matrícula",
+    "placa",
+    "Nummernschild",
+    "plaque d'immatriculation"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tailgate",
+   "name": "Tailgate",
+   "aliases": [
+    "liftgate",
+    "hatch",
+    "rear hatch"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "firewall",
+   "name": "Firewall",
+   "aliases": [
+    "bulkhead"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "floor_pan",
+   "name": "Floor pan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "crumple_zone",
+   "name": "Crumple zone",
+   "aliases": [
+    "crumple zones"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sunroof",
+   "name": "Sunroof",
+   "aliases": [
+    "moonroof",
+    "panoramic roof",
+    "panoramic sunroof",
+    "T-top",
+    "T-tops"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "convertible_top",
+   "name": "Convertible top",
+   "aliases": [
+    "soft top",
+    "hardtop",
+    "ragtop",
+    "folding roof"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "windows",
+   "name": "Windows",
+   "aliases": [
+    "window",
+    "side window",
+    "car window",
+    "rear window",
+    "back window",
+    "ventana",
+    "vitre"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "power_windows",
+   "name": "Power windows",
+   "aliases": [
+    "power window",
+    "electric windows",
+    "window switch"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "window_regulator",
+   "name": "Window regulator",
+   "aliases": [
+    "window motor",
+    "window winder",
+    "window crank",
+    "crank window"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "door_handle",
+   "name": "Door handle",
+   "aliases": [
+    "door handles",
+    "handle"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "door_lock",
+   "name": "Door lock",
+   "aliases": [
+    "door locks",
+    "lock",
+    "locks",
+    "power locks",
+    "central locking"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "door_panel",
+   "name": "Door panel",
+   "aliases": [
+    "door card",
+    "door trim"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "door_hinge",
+   "name": "Door hinge",
+   "aliases": [
+    "door hinges",
+    "hinges"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "weatherstripping",
+   "name": "Weatherstripping",
+   "aliases": [
+    "door seal",
+    "window seal",
+    "rubber seal",
+    "weatherstrip"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "glove_compartment",
+   "name": "Glove compartment",
+   "aliases": [
+    "glovebox",
+    "glove compartment box"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cup_holder",
+   "name": "Cup holder",
+   "aliases": [
+    "cup holders"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "center_console",
+   "name": "Center console",
+   "aliases": [
+    "centre console",
+    "console",
+    "center consoles"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "armrest",
+   "name": "Armrest",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "headrest",
+   "name": "Headrest",
+   "aliases": [
+    "head restraint"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sun_visor",
+   "name": "Sun visor",
+   "aliases": [
+    "visor",
+    "sun visors",
+    "sunshade"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "headliner",
+   "name": "Headliner",
+   "aliases": [
+    "roof lining",
+    "headlining"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "floor_mats",
+   "name": "Floor mats",
+   "aliases": [
+    "floor mat",
+    "car mats",
+    "mats"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "carpet",
+   "name": "Carpet",
+   "aliases": [
+    "car carpet",
+    "carpeting"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "upholstery",
+   "name": "Upholstery",
+   "aliases": [
+    "seat covers",
+    "seat upholstery"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "seat_adjuster",
+   "name": "Seat adjuster",
+   "aliases": [
+    "seat rails",
+    "seat track"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "child_lock",
+   "name": "Child lock",
+   "aliases": [
+    "child safety lock",
+    "child locks"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "isofix",
+   "name": "ISOFIX",
+   "aliases": [
+    "LATCH",
+    "isofix anchors",
+    "child seat anchors"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "seatbelt_pretensioner",
+   "name": "Seatbelt pretensioner",
+   "aliases": [
+    "pretensioner"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "grab_handle",
+   "name": "Grab handle",
+   "aliases": [
+    "grab handles"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pedals",
+   "name": "Pedals",
+   "aliases": [
+    "pedal",
+    "pedal box"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "footrest",
+   "name": "Footrest",
+   "aliases": [
+    "dead pedal"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "radio",
+   "name": "Radio",
+   "aliases": [
+    "car radio",
+    "stereo",
+    "car stereo",
+    "head unit",
+    "audio system",
+    "sound system",
+    "cassette player",
+    "CD player"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "infotainment_system",
+   "name": "Infotainment system",
+   "aliases": [
+    "infotainment",
+    "touchscreen",
+    "entertainment system"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "navigation_system",
+   "name": "Navigation system",
+   "aliases": [
+    "GPS",
+    "sat nav",
+    "navigation",
+    "nav system"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "speakers",
+   "name": "Speakers",
+   "aliases": [
+    "speaker",
+    "car speakers",
+    "subwoofer"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "antenna",
+   "name": "Antenna",
+   "aliases": [
+    "aerial",
+    "radio antenna",
+    "shark fin antenna"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "backup_camera",
+   "name": "Backup camera",
+   "aliases": [
+    "reverse camera",
+    "reversing camera",
+    "rear camera",
+    "rearview camera",
+    "360 camera"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "parking_sensors",
+   "name": "Parking sensors",
+   "aliases": [
+    "parking sensor",
+    "proximity sensors",
+    "reverse sensors",
+    "park assist"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cruise_control",
+   "name": "Cruise control",
+   "aliases": [
+    "adaptive cruise control",
+    "ACC"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "turn_signal",
+   "name": "Turn signal",
+   "aliases": [
+    "indicator",
+    "indicators",
+    "blinker",
+    "blinkers",
+    "turn signals",
+    "turn indicator",
+    "directional",
+    "signal light",
+    "intermitente",
+    "clignotant"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "hazard_lights",
+   "name": "Hazard lights",
+   "aliases": [
+    "hazards",
+    "hazard warning lights",
+    "flashers",
+    "emergency flashers",
+    "four-way flashers"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fog_lights",
+   "name": "Fog lights",
+   "aliases": [
+    "fog lamp",
+    "fog lamps",
+    "fog light"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "brake_lights",
+   "name": "Brake lights",
+   "aliases": [
+    "brake light",
+    "stop lights",
+    "stop lamp",
+    "third brake light"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "reverse_lights",
+   "name": "Reverse lights",
+   "aliases": [
+    "reversing lights",
+    "backup lights",
+    "reverse light"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "daytime_running_lights",
+   "name": "Daytime running lights",
+   "aliases": [
+    "DRL",
+    "DRLs",
+    "daytime running lamps"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dome_light",
+   "name": "Dome light",
+   "aliases": [
+    "interior light",
+    "courtesy light",
+    "map light",
+    "cabin light"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "license_plate_light",
+   "name": "License plate light",
+   "aliases": [
+    "number plate light"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "high_beams",
+   "name": "High beams",
+   "aliases": [
+    "high beam",
+    "full beam",
+    "brights"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "low_beams",
+   "name": "Low beams",
+   "aliases": [
+    "low beam",
+    "dipped beam"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "headlight_switch",
+   "name": "Headlight switch",
+   "aliases": [
+    "light switch"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wiper_motor",
+   "name": "Wiper motor",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "washer_fluid_reservoir",
+   "name": "Washer fluid reservoir",
+   "aliases": [
+    "washer reservoir",
+    "washer bottle",
+    "washer jet",
+    "washer nozzle",
+    "windshield washer"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wiper_arm",
+   "name": "Wiper arm",
+   "aliases": [
+    "wiper arms"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "stalk",
+   "name": "Stalk",
+   "aliases": [
+    "indicator stalk",
+    "wiper stalk",
+    "turn signal stalk"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "obd_port",
+   "name": "OBD port",
+   "aliases": [
+    "OBD-II port",
+    "OBD2 port",
+    "diagnostic port",
+    "OBD"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cigarette_lighter",
+   "name": "Cigarette lighter",
+   "aliases": [
+    "lighter",
+    "12V socket",
+    "power outlet",
+    "accessory socket"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "usb_port",
+   "name": "USB port",
+   "aliases": [
+    "USB ports"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "charging_port",
+   "name": "Charging port",
+   "aliases": [
+    "charge port",
+    "EV charging port",
+    "charging socket",
+    "charge inlet"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "electric_motor",
+   "name": "Electric motor",
+   "aliases": [
+    "EV motor",
+    "traction motor",
+    "e-motor"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "traction_battery",
+   "name": "Traction battery",
+   "aliases": [
+    "battery pack",
+    "EV battery",
+    "high-voltage battery",
+    "lithium-ion battery pack"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "inverter",
+   "name": "Inverter",
+   "aliases": [
+    "power inverter"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "on_board_charger",
+   "name": "On-board charger",
+   "aliases": [
+    "OBC"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dc_dc_converter",
+   "name": "DC-DC converter",
+   "aliases": [
+    "DC to DC converter"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hybrid_system",
+   "name": "Hybrid system",
+   "aliases": [
+    "hybrid drive"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "traction_control",
+   "name": "Traction control",
+   "aliases": [
+    "traction control system",
+    "TCS"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "stability_control",
+   "name": "Stability control",
+   "aliases": [
+    "ESC",
+    "ESP",
+    "electronic stability control",
+    "electronic stability program"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lane_assist",
+   "name": "Lane assist",
+   "aliases": [
+    "lane keeping assist",
+    "lane departure warning",
+    "lane keep assist"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "blind_spot_monitor",
+   "name": "Blind spot monitor",
+   "aliases": [
+    "blind spot monitoring",
+    "blind spot detection",
+    "blind spot sensor"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "automatic_emergency_braking",
+   "name": "Automatic emergency braking",
+   "aliases": [
+    "AEB",
+    "collision avoidance system"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "steering_lock",
+   "name": "Steering lock",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "immobilizer",
+   "name": "Immobilizer",
+   "aliases": [
+    "immobiliser",
+    "engine immobilizer"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "car_alarm",
+   "name": "Car alarm",
+   "aliases": [
+    "alarm",
+    "alarm system"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "seat_heater",
+   "name": "Seat heater",
+   "aliases": [
+    "heated seats",
+    "seat heating"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "steering_wheel_controls",
+   "name": "Steering wheel controls",
+   "aliases": [
+    "steering wheel buttons"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "paddle_shifters",
+   "name": "Paddle shifters",
+   "aliases": [
+    "paddles",
+    "paddle shift"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bumper_cover",
+   "name": "Bumper cover",
+   "aliases": [
+    "bumper fascia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bumper_reinforcement",
+   "name": "Bumper reinforcement",
+   "aliases": [
+    "impact bar",
+    "crash bar"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lamp",
+   "name": "Lamp",
+   "aliases": [
+    "bulb",
+    "headlight bulb"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hood_ornament",
+   "name": "Hood ornament",
+   "aliases": [
+    "bonnet mascot",
+    "car mascot"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dynamo",
+   "name": "Dynamo",
+   "aliases": [
+    "generator",
+    "DC dynamo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "badge",
+   "name": "Badge",
+   "aliases": [
+    "emblem",
+    "car badge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hood_latch",
+   "name": "Hood latch",
+   "aliases": [
+    "bonnet catch",
+    "hood release"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gas_struts",
+   "name": "Gas struts",
+   "aliases": [
+    "hood strut",
+    "boot strut",
+    "lift supports",
+    "gas spring"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "trunk_lid",
+   "name": "Trunk lid",
+   "aliases": [
+    "boot lid",
+    "decklid"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cargo_cover",
+   "name": "Cargo cover",
+   "aliases": [
+    "parcel shelf",
+    "tonneau cover"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "truck_bed",
+   "name": "Truck bed",
+   "aliases": [
+    "pickup bed",
+    "bed liner"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "engine_mount",
+   "name": "Engine mount",
+   "aliases": [
+    "engine mounts",
+    "motor mount",
+    "motor mounts"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "transmission_mount",
+   "name": "Transmission mount",
+   "aliases": [
+    "gearbox mount"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "heat_shield",
+   "name": "Heat shield",
+   "aliases": [
+    "heat shields"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "skid_plate",
+   "name": "Skid plate",
+   "aliases": [
+    "sump guard",
+    "bash plate"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "undertray",
+   "name": "Undertray",
+   "aliases": [
+    "splash shield",
+    "engine undertray"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "exhaust_hanger",
+   "name": "Exhaust hanger",
+   "aliases": [
+    "exhaust hangers"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "catalytic_heat_shield",
+   "name": "Catalytic heat shield",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "oil_cooler",
+   "name": "Oil cooler",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "fuel_rail",
+   "name": "Fuel rail",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "fuel_pressure_regulator",
+   "name": "Fuel pressure regulator",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "carbon_canister",
+   "name": "Carbon canister",
+   "aliases": [
+    "charcoal canister",
+    "EVAP canister",
+    "EVAP system"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "evaporative_emission_system",
+   "name": "Evaporative emission system",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "adblue_tank",
+   "name": "AdBlue tank",
+   "aliases": [
+    "DEF tank",
+    "urea tank"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "selective_catalytic_reduction",
+   "name": "Selective catalytic reduction",
+   "aliases": [
+    "SCR"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "flex_pipe",
+   "name": "Flex pipe",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "downpipe",
+   "name": "Downpipe",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "variable_valve_timing",
+   "name": "Variable valve timing",
+   "aliases": [
+    "VVT",
+    "VTEC",
+    "variable valve timing system"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rotary_engine",
+   "name": "Rotary engine",
+   "aliases": [
+    "Wankel engine",
+    "Wankel"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "v8_engine",
+   "name": "V8 engine",
+   "aliases": [
+    "V8"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "v6_engine",
+   "name": "V6 engine",
+   "aliases": [
+    "V6"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "straight_six_engine",
+   "name": "Straight-six engine",
+   "aliases": [
+    "inline six",
+    "inline-6",
+    "straight six",
+    "I6"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "four_cylinder_engine",
+   "name": "Four-cylinder engine",
+   "aliases": [
+    "inline four",
+    "inline-4",
+    "straight four",
+    "I4",
+    "four cylinder"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "boxer_engine",
+   "name": "Boxer engine",
+   "aliases": [
+    "flat engine",
+    "flat-four",
+    "flat-six"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "diesel_engine",
+   "name": "Diesel engine",
+   "aliases": [
+    "diesel motor"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "locking_hubs",
+   "name": "Locking hubs",
+   "aliases": [
+    "lockout hubs"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "four_wheel_drive",
+   "name": "Four-wheel drive",
+   "aliases": [
+    "4WD",
+    "4x4",
+    "all-wheel drive",
+    "AWD"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hydraulic_system",
+   "name": "Hydraulic system",
+   "aliases": [
+    "hydraulics"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "emissions_system",
+   "name": "Emissions system",
+   "aliases": [
+    "emission control system"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "headlight_assembly",
+   "name": "Headlight assembly",
+   "aliases": [
+    "headlamp assembly"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "taillight_assembly",
+   "name": "Taillight assembly",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bumper_bracket",
+   "name": "Bumper bracket",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "steering_wheel_airbag",
+   "name": "Steering wheel airbag",
+   "aliases": [
+    "driver airbag"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "side_airbags",
+   "name": "Side airbags",
+   "aliases": [
+    "curtain airbags",
+    "side curtain airbags"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "knee_airbag",
+   "name": "Knee airbag",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "third_row",
+   "name": "Third row",
+   "aliases": [
+    "third-row seat",
+    "jump seat",
+    "rumble seat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bench_seat",
+   "name": "Bench seat",
+   "aliases": [
+    "bench seats"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bucket_seat",
+   "name": "Bucket seat",
+   "aliases": [
+    "bucket seats"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "roll_cage",
+   "name": "Roll cage",
+   "aliases": [
+    "roll bar"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "harness_belt",
+   "name": "Harness belt",
+   "aliases": [
+    "racing harness"
+   ],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Gasoline",
+   "note": "a fuel, not a part"
+  },
+  {
+   "name": "Gas station",
+   "note": "not a part"
+  },
+  {
+   "name": "Petrol",
+   "note": "a fuel, not a part"
+  },
+  {
+   "name": "Diesel",
+   "note": "a fuel, not a part"
+  },
+  {
+   "name": "Motor oil",
+   "note": "a fluid, not a part"
+  },
+  {
+   "name": "Engine oil",
+   "note": "a fluid, not a part"
+  },
+  {
+   "name": "Oil",
+   "note": "a fluid, not a part"
+  },
+  {
+   "name": "Coolant",
+   "note": "a fluid, not a part"
+  },
+  {
+   "name": "Antifreeze",
+   "note": "a fluid, not a part"
+  },
+  {
+   "name": "Brake fluid",
+   "note": "a fluid, not a part"
+  },
+  {
+   "name": "Transmission fluid",
+   "note": "a fluid, not a part"
+  },
+  {
+   "name": "Windshield washer fluid",
+   "note": "a fluid, not a part"
+  },
+  {
+   "name": "Power steering fluid",
+   "note": "a fluid, not a part"
+  },
+  {
+   "name": "Air",
+   "note": "not a part"
+  },
+  {
+   "name": "Road",
+   "note": "not a part"
+  },
+  {
+   "name": "Garage",
+   "note": "not a part"
+  },
+  {
+   "name": "Driveway",
+   "note": "not a part"
+  },
+  {
+   "name": "Parking lot",
+   "note": "not a part"
+  },
+  {
+   "name": "Driver",
+   "note": "a person"
+  },
+  {
+   "name": "Passenger",
+   "note": "a person"
+  },
+  {
+   "name": "Mechanic",
+   "note": "a person"
+  },
+  {
+   "name": "Chauffeur",
+   "note": "a person"
+  },
+  {
+   "name": "Car wash",
+   "note": "a service"
+  },
+  {
+   "name": "Tollbooth",
+   "note": "not a part"
+  },
+  {
+   "name": "Traffic light",
+   "note": "road infrastructure"
+  },
+  {
+   "name": "Speed bump",
+   "note": "road infrastructure"
+  },
+  {
+   "name": "Jack",
+   "note": "a tool, not a car part"
+  },
+  {
+   "name": "Car jack",
+   "note": "a tool, not a car part"
+  },
+  {
+   "name": "Tire iron",
+   "note": "a tool"
+  },
+  {
+   "name": "Lug wrench",
+   "note": "a tool"
+  },
+  {
+   "name": "Wrench",
+   "note": "a tool"
+  },
+  {
+   "name": "Screwdriver",
+   "note": "a tool"
+  },
+  {
+   "name": "Jumper cables",
+   "note": "an accessory, not a part"
+  },
+  {
+   "name": "Booster cables",
+   "note": "an accessory, not a part"
+  },
+  {
+   "name": "Air freshener",
+   "note": "an accessory"
+  },
+  {
+   "name": "Fuzzy dice",
+   "note": "an accessory"
+  },
+  {
+   "name": "Bumper sticker",
+   "note": "an accessory"
+  },
+  {
+   "name": "Dash cam",
+   "note": "an accessory"
+  },
+  {
+   "name": "Phone mount",
+   "note": "an accessory"
+  },
+  {
+   "name": "Car cover",
+   "note": "an accessory"
+  },
+  {
+   "name": "Sunshade windshield",
+   "note": "an accessory"
+  },
+  {
+   "name": "Child seat",
+   "note": "an accessory"
+  },
+  {
+   "name": "Booster seat",
+   "note": "an accessory"
+  },
+  {
+   "name": "Trailer",
+   "note": "a separate vehicle"
+  },
+  {
+   "name": "Caravan",
+   "note": "a separate vehicle"
+  },
+  {
+   "name": "Propeller",
+   "note": "boat or aircraft part"
+  },
+  {
+   "name": "Rudder",
+   "note": "boat or aircraft part"
+  },
+  {
+   "name": "Sail",
+   "note": "boat part"
+  },
+  {
+   "name": "Mast",
+   "note": "boat part"
+  },
+  {
+   "name": "Keel",
+   "note": "boat part"
+  },
+  {
+   "name": "Hull",
+   "note": "boat part"
+  },
+  {
+   "name": "Anchor",
+   "note": "boat part"
+  },
+  {
+   "name": "Oar",
+   "note": "boat part"
+  },
+  {
+   "name": "Fuselage",
+   "note": "aircraft part"
+  },
+  {
+   "name": "Aileron",
+   "note": "aircraft part"
+  },
+  {
+   "name": "Landing gear",
+   "note": "aircraft part"
+  },
+  {
+   "name": "Cockpit",
+   "note": "aircraft part"
+  },
+  {
+   "name": "Jet engine",
+   "note": "aircraft part"
+  },
+  {
+   "name": "Joystick",
+   "note": "aircraft control"
+  },
+  {
+   "name": "Yoke",
+   "note": "aircraft control"
+  },
+  {
+   "name": "Rotor blade",
+   "note": "helicopter part"
+  },
+  {
+   "name": "Handlebars",
+   "note": "bicycle or motorcycle part"
+  },
+  {
+   "name": "Handlebar",
+   "note": "bicycle or motorcycle part"
+  },
+  {
+   "name": "Kickstand",
+   "note": "bicycle or motorcycle part"
+  },
+  {
+   "name": "Saddle",
+   "note": "bicycle part"
+  },
+  {
+   "name": "Derailleur",
+   "note": "bicycle part"
+  },
+  {
+   "name": "Bike chain",
+   "note": "bicycle part"
+  },
+  {
+   "name": "Chain",
+   "note": "bicycle part (timing chain counts)"
+  },
+  {
+   "name": "Crankset",
+   "note": "bicycle part"
+  },
+  {
+   "name": "Bell",
+   "note": "bicycle part"
+  },
+  {
+   "name": "Training wheels",
+   "note": "bicycle part"
+  },
+  {
+   "name": "Sidecar",
+   "note": "motorcycle accessory"
+  },
+  {
+   "name": "Pantograph",
+   "note": "train part"
+  },
+  {
+   "name": "Caboose",
+   "note": "train car"
+  },
+  {
+   "name": "Cowcatcher",
+   "note": "train part"
+  },
+  {
+   "name": "Locomotive",
+   "note": "train"
+  },
+  {
+   "name": "Turret",
+   "note": "tank part"
+  },
+  {
+   "name": "Caterpillar track",
+   "note": "tank or bulldozer part"
+  },
+  {
+   "name": "Tank tread",
+   "note": "tank part"
+  },
+  {
+   "name": "Bucket",
+   "note": "excavator part"
+  },
+  {
+   "name": "Forklift",
+   "note": "a vehicle"
+  },
+  {
+   "name": "Toyota",
+   "note": "a car brand"
+  },
+  {
+   "name": "Ferrari",
+   "note": "a car brand"
+  },
+  {
+   "name": "Tesla",
+   "note": "a car brand"
+  },
+  {
+   "name": "Ford",
+   "note": "a car brand"
+  },
+  {
+   "name": "BMW",
+   "note": "a car brand"
+  },
+  {
+   "name": "Michelin",
+   "note": "a tire brand"
+  },
+  {
+   "name": "Goodyear",
+   "note": "a tire brand"
+  },
+  {
+   "name": "Pirelli",
+   "note": "a tire brand"
+  },
+  {
+   "name": "Bosch",
+   "note": "a parts company"
+  },
+  {
+   "name": "Car",
+   "note": "the whole vehicle"
+  },
+  {
+   "name": "Vehicle",
+   "note": "the whole vehicle"
+  },
+  {
+   "name": "Automobile",
+   "note": "the whole vehicle"
+  },
+  {
+   "name": "Sedan",
+   "note": "a body style"
+  },
+  {
+   "name": "Hatchback",
+   "note": "a body style"
+  },
+  {
+   "name": "SUV",
+   "note": "a vehicle type"
+  },
+  {
+   "name": "Coupe",
+   "note": "a body style"
+  },
+  {
+   "name": "Convertible",
+   "note": "a body style"
+  },
+  {
+   "name": "Pickup truck",
+   "note": "a vehicle type"
+  },
+  {
+   "name": "Minivan",
+   "note": "a vehicle type"
+  },
+  {
+   "name": "Limousine",
+   "note": "a vehicle type"
+  },
+  {
+   "name": "Wheelbarrow",
+   "note": "not a car"
+  },
+  {
+   "name": "Screw",
+   "note": "generic hardware"
+  },
+  {
+   "name": "Nail",
+   "note": "generic hardware"
+  },
+  {
+   "name": "Bolt",
+   "note": "generic hardware"
+  },
+  {
+   "name": "Nut",
+   "note": "generic hardware"
+  },
+  {
+   "name": "Rivet",
+   "note": "generic hardware"
+  },
+  {
+   "name": "Muffin",
+   "note": "a baked good, not a muffler"
+  },
+  {
+   "name": "Steering wheel cover",
+   "note": "an accessory"
+  },
+  {
+   "name": "Seat cover",
+   "note": "an accessory"
+  },
+  {
+   "name": "License",
+   "note": "a document, not a part"
+  },
+  {
+   "name": "Driver's license",
+   "note": "a document"
+  },
+  {
+   "name": "Registration",
+   "note": "a document"
+  },
+  {
+   "name": "Insurance",
+   "note": "not a part"
+  },
+  {
+   "name": "Warranty",
+   "note": "not a part"
+  },
+  {
+   "name": "Horsepower",
+   "note": "a measurement"
+  },
+  {
+   "name": "Torque",
+   "note": "a measurement"
+  },
+  {
+   "name": "Mileage",
+   "note": "a measurement"
+  },
+  {
+   "name": "MPG",
+   "note": "a measurement"
+  },
+  {
+   "name": "Speed",
+   "note": "a measurement"
+  },
+  {
+   "name": "Fuel economy",
+   "note": "a measurement"
+  },
+  {
+   "name": "Wheelie",
+   "note": "a stunt"
+  },
+  {
+   "name": "Burnout",
+   "note": "a stunt"
+  },
+  {
+   "name": "Drift",
+   "note": "a driving technique"
+  },
+  {
+   "name": "Pothole",
+   "note": "road defect"
+  },
+  {
+   "name": "Highway",
+   "note": "road"
+  },
+  {
+   "name": "Bumper car",
+   "note": "amusement ride"
+  },
+  {
+   "name": "Go-kart",
+   "note": "a vehicle"
+  },
+  {
+   "name": "Hot rod",
+   "note": "a car type"
+  }
+ ],
+ "unsure": [
+  "Spokes (wire wheels and steering wheels can have spokes)",
+  "Autopilot (a driver-assistance feature)",
+  "Tank (fuel tank or the military vehicle)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_auto_parts",
+  "https://en.wikipedia.org/wiki/Automobile"
+ ]
+}

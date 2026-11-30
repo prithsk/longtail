@@ -1,0 +1,1131 @@
+{
+ "promptId": "asian_capital",
+ "entries": [
+  {
+   "id": "tokyo",
+   "name": "Tokyo",
+   "aliases": [
+    "Tokio",
+    "Tōkyō",
+    "Toquio",
+    "Tóquio"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "beijing",
+   "name": "Beijing",
+   "aliases": [
+    "Peking",
+    "Pekin",
+    "Pékin",
+    "Pequim",
+    "Pechino",
+    "Peiping",
+    "Beijin",
+    "Bejing"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "seoul",
+   "name": "Seoul",
+   "aliases": [
+    "Seúl",
+    "Séoul"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "bangkok",
+   "name": "Bangkok",
+   "aliases": [
+    "Krung Thep",
+    "Krung Thep Maha Nakhon",
+    "Bancoc",
+    "Banguecoque"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "new_delhi",
+   "name": "New Delhi",
+   "aliases": [
+    "Nueva Delhi",
+    "Nouvelle-Delhi",
+    "Neu-Delhi",
+    "Nova Deli",
+    "Nuova Delhi",
+    "Nai Dilli",
+    "Nayi Dilli"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "delhi",
+   "name": "Delhi",
+   "aliases": [
+    "Dilli",
+    "National Capital Territory of Delhi"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "moscow",
+   "name": "Moscow",
+   "aliases": [
+    "Moskva",
+    "Moscú",
+    "Moscou",
+    "Moskau",
+    "Moscovo",
+    "Mosca"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jakarta",
+   "name": "Jakarta",
+   "aliases": [
+    "Djakarta",
+    "Yakarta",
+    "Giacarta",
+    "Jacarta"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "manila",
+   "name": "Manila",
+   "aliases": [
+    "Manille",
+    "Manilha",
+    "Maynila"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "hanoi",
+   "name": "Hanoi",
+   "aliases": [
+    "Ha Noi",
+    "Hà Nội"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "kabul",
+   "name": "Kabul",
+   "aliases": [
+    "Cabul",
+    "Kaboul"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tehran",
+   "name": "Tehran",
+   "aliases": [
+    "Teheran",
+    "Teherán",
+    "Téhéran",
+    "Teerã"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "baghdad",
+   "name": "Baghdad",
+   "aliases": [
+    "Bagdad",
+    "Bagdá",
+    "Bagdade",
+    "Baghdād"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "riyadh",
+   "name": "Riyadh",
+   "aliases": [
+    "Riade",
+    "Riyad",
+    "Ar Riyad",
+    "Ar-Riyadh"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ankara",
+   "name": "Ankara",
+   "aliases": [
+    "Ancara"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "islamabad",
+   "name": "Islamabad",
+   "aliases": [
+    "Islamabade"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "kathmandu",
+   "name": "Kathmandu",
+   "aliases": [
+    "Katmandu",
+    "Katmandou",
+    "Catmandu",
+    "Kathmandou"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "singapore",
+   "name": "Singapore",
+   "aliases": [
+    "Singapur",
+    "Singapour",
+    "Cingapura",
+    "Singapura",
+    "Singapore City"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "kuala_lumpur",
+   "name": "Kuala Lumpur",
+   "aliases": [
+    "KL",
+    "Kuala Lumpor",
+    "Cuala Lumpur"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "damascus",
+   "name": "Damascus",
+   "aliases": [
+    "Damasco",
+    "Damas",
+    "Damaskus",
+    "Dimashq"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "beirut",
+   "name": "Beirut",
+   "aliases": [
+    "Beyrouth",
+    "Beirute",
+    "Bayrut",
+    "Beyrut"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "jerusalem",
+   "name": "Jerusalem",
+   "aliases": [
+    "Jerusalén",
+    "Jérusalem",
+    "Jerusalém",
+    "Gerusalemme",
+    "Yerushalayim",
+    "Al-Quds",
+    "Al Quds"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "doha",
+   "name": "Doha",
+   "aliases": [
+    "Ad Dawhah",
+    "Ad-Dawha"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "abu_dhabi",
+   "name": "Abu Dhabi",
+   "aliases": [
+    "Abu Dabi",
+    "Abou Dabi",
+    "Abu Zabi",
+    "Abou Dhabi"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "dhaka",
+   "name": "Dhaka",
+   "aliases": [
+    "Dacca",
+    "Daca",
+    "Dacca City"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "kuwait_city",
+   "name": "Kuwait City",
+   "aliases": [
+    "Kuwait-Stadt",
+    "Ciudad de Kuwait",
+    "Koweït",
+    "Cidade do Kuwait",
+    "Al Kuwayt"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pyongyang",
+   "name": "Pyongyang",
+   "aliases": [
+    "Pyeongyang",
+    "Pionyang",
+    "Pyongyang City",
+    "P'yŏngyang"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "taipei",
+   "name": "Taipei",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "amman",
+   "name": "Amman",
+   "aliases": [
+    "Ammán",
+    "Amã"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "muscat",
+   "name": "Muscat",
+   "aliases": [
+    "Mascate",
+    "Masqat",
+    "Mascat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "manama",
+   "name": "Manama",
+   "aliases": [
+    "Al Manamah",
+    "Manamá"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "astana",
+   "name": "Astana",
+   "aliases": [
+    "Nur-Sultan",
+    "Nursultan",
+    "Tselinograd",
+    "Akmolinsk"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tashkent",
+   "name": "Tashkent",
+   "aliases": [
+    "Toshkent",
+    "Taschkent",
+    "Tachkent",
+    "Tasquente"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "baku",
+   "name": "Baku",
+   "aliases": [
+    "Bakou",
+    "Bacu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tbilisi",
+   "name": "Tbilisi",
+   "aliases": [
+    "Tiflis",
+    "Tbilissi",
+    "Tblisi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "yerevan",
+   "name": "Yerevan",
+   "aliases": [
+    "Erevan",
+    "Ereván",
+    "Eriwan",
+    "Jerevan",
+    "Ierevan",
+    "Yerevan City"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ulaanbaatar",
+   "name": "Ulaanbaatar",
+   "aliases": [
+    "Ulan Bator",
+    "Ulaanbator",
+    "Oulan-Bator",
+    "Ulan-Bator",
+    "Ulan Bator City",
+    "Ulaan Baatar"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "phnom_penh",
+   "name": "Phnom Penh",
+   "aliases": [
+    "Pnom Penh",
+    "Phnom-Penh",
+    "Nom Pen",
+    "Pnom Pen"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "vientiane",
+   "name": "Vientiane",
+   "aliases": [
+    "Viangchan",
+    "Vientián",
+    "Vientiana",
+    "Vien Chan"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "naypyidaw",
+   "name": "Naypyidaw",
+   "aliases": [
+    "Naypyitaw",
+    "Nay Pyi Taw",
+    "Naypyitaw City",
+    "Nay Pyi Daw"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "thimphu",
+   "name": "Thimphu",
+   "aliases": [
+    "Timphu",
+    "Thimpu",
+    "Timbu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "male",
+   "name": "Malé",
+   "aliases": [
+    "Malé City"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "colombo",
+   "name": "Colombo",
+   "aliases": [
+    "Kolamba",
+    "Kolomba"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sri_jayawardenepura_kotte",
+   "name": "Sri Jayawardenepura Kotte",
+   "aliases": [
+    "Kotte",
+    "Sri Jayewardenepura Kotte",
+    "Jayawardenepura",
+    "Sri Jayawardenapura",
+    "Jayewardenepura"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nicosia",
+   "name": "Nicosia",
+   "aliases": [
+    "Lefkosia",
+    "Lefkoşa",
+    "Nicosie",
+    "Nikosia",
+    "Nicósia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cairo",
+   "name": "Cairo",
+   "aliases": [
+    "El Cairo",
+    "Le Caire",
+    "Kairo",
+    "Il Cairo",
+    "Al-Qahira",
+    "Al Qahirah",
+    "Cairo City"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bishkek",
+   "name": "Bishkek",
+   "aliases": [
+    "Pishpek",
+    "Biškek"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dushanbe",
+   "name": "Dushanbe",
+   "aliases": [
+    "Douchanbé",
+    "Stalinabad",
+    "Duschanbe"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ashgabat",
+   "name": "Ashgabat",
+   "aliases": [
+    "Ashkhabad",
+    "Asgabat",
+    "Aşgabat",
+    "Ashgabad",
+    "Achgabat",
+    "Poltoratsk"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sanaa",
+   "name": "Sanaa",
+   "aliases": [
+    "Sana'a",
+    "Saná",
+    "Sanaá",
+    "Sanaa City",
+    "Sana’a"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bandar_seri_begawan",
+   "name": "Bandar Seri Begawan",
+   "aliases": [
+    "BSB",
+    "Bandar Seri Begawan City"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dili",
+   "name": "Dili",
+   "aliases": [
+    "Díli"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "putrajaya",
+   "name": "Putrajaya",
+   "aliases": [],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Shanghai",
+   "note": "largest city of China, not the capital"
+  },
+  {
+   "name": "Hong Kong",
+   "note": "a Chinese special administrative region, not a sovereign capital"
+  },
+  {
+   "name": "Macau",
+   "note": "a Chinese special administrative region, not a sovereign capital"
+  },
+  {
+   "name": "Macao",
+   "note": "a Chinese special administrative region, not a sovereign capital"
+  },
+  {
+   "name": "Osaka",
+   "note": "not Japan's capital (Tokyo)"
+  },
+  {
+   "name": "Kyoto",
+   "note": "former capital of Japan"
+  },
+  {
+   "name": "Nara",
+   "note": "former capital of Japan"
+  },
+  {
+   "name": "Kamakura",
+   "note": "former seat of the shogunate, not a capital"
+  },
+  {
+   "name": "Yokohama",
+   "note": "not Japan's capital"
+  },
+  {
+   "name": "Busan",
+   "note": "not South Korea's capital (Seoul)"
+  },
+  {
+   "name": "Incheon",
+   "note": "not South Korea's capital"
+  },
+  {
+   "name": "Gyeongju",
+   "note": "former capital of Silla, not current"
+  },
+  {
+   "name": "Mumbai",
+   "note": "not India's capital (New Delhi)"
+  },
+  {
+   "name": "Bombay",
+   "note": "old name of Mumbai, not India's capital"
+  },
+  {
+   "name": "Kolkata",
+   "note": "former capital of British India"
+  },
+  {
+   "name": "Calcutta",
+   "note": "former capital of British India"
+  },
+  {
+   "name": "Bangalore",
+   "note": "not India's capital"
+  },
+  {
+   "name": "Bengaluru",
+   "note": "not India's capital"
+  },
+  {
+   "name": "Chennai",
+   "note": "not India's capital"
+  },
+  {
+   "name": "Karachi",
+   "note": "former capital of Pakistan"
+  },
+  {
+   "name": "Lahore",
+   "note": "not Pakistan's capital"
+  },
+  {
+   "name": "Rawalpindi",
+   "note": "former interim capital of Pakistan"
+  },
+  {
+   "name": "Istanbul",
+   "note": "not Turkey's capital (Ankara)"
+  },
+  {
+   "name": "Constantinople",
+   "note": "former Ottoman capital, now Istanbul"
+  },
+  {
+   "name": "Saint Petersburg",
+   "note": "former capital of Russia"
+  },
+  {
+   "name": "St Petersburg",
+   "note": "former capital of Russia"
+  },
+  {
+   "name": "Vladivostok",
+   "note": "not Russia's capital"
+  },
+  {
+   "name": "Novosibirsk",
+   "note": "not Russia's capital"
+  },
+  {
+   "name": "Almaty",
+   "note": "former capital of Kazakhstan (until 1997)"
+  },
+  {
+   "name": "Alma-Ata",
+   "note": "former capital of Kazakhstan"
+  },
+  {
+   "name": "Samarkand",
+   "note": "not Uzbekistan's capital"
+  },
+  {
+   "name": "Bukhara",
+   "note": "not Uzbekistan's capital"
+  },
+  {
+   "name": "Dubai",
+   "note": "not the UAE's capital (Abu Dhabi)"
+  },
+  {
+   "name": "Sharjah",
+   "note": "not the UAE's capital"
+  },
+  {
+   "name": "Jeddah",
+   "note": "not Saudi Arabia's capital (Riyadh)"
+  },
+  {
+   "name": "Mecca",
+   "note": "not Saudi Arabia's capital"
+  },
+  {
+   "name": "Medina",
+   "note": "not Saudi Arabia's capital"
+  },
+  {
+   "name": "Tel Aviv",
+   "note": "most embassies are there, but it is not Israel's declared capital"
+  },
+  {
+   "name": "Haifa",
+   "note": "not a capital"
+  },
+  {
+   "name": "Gaza",
+   "note": "not a capital"
+  },
+  {
+   "name": "Bethlehem",
+   "note": "not a capital"
+  },
+  {
+   "name": "Aleppo",
+   "note": "not Syria's capital"
+  },
+  {
+   "name": "Basra",
+   "note": "not Iraq's capital"
+  },
+  {
+   "name": "Mosul",
+   "note": "not Iraq's capital"
+  },
+  {
+   "name": "Erbil",
+   "note": "capital of Iraqi Kurdistan, a region not a sovereign country"
+  },
+  {
+   "name": "Babylon",
+   "note": "ancient city, not a current capital"
+  },
+  {
+   "name": "Isfahan",
+   "note": "former capital of Persia"
+  },
+  {
+   "name": "Shiraz",
+   "note": "not Iran's capital"
+  },
+  {
+   "name": "Tabriz",
+   "note": "former capital of Persia"
+  },
+  {
+   "name": "Persepolis",
+   "note": "ancient Persian capital"
+  },
+  {
+   "name": "Kandahar",
+   "note": "not Afghanistan's capital"
+  },
+  {
+   "name": "Herat",
+   "note": "not Afghanistan's capital"
+  },
+  {
+   "name": "Ho Chi Minh City",
+   "note": "not Vietnam's capital (Hanoi)"
+  },
+  {
+   "name": "Saigon",
+   "note": "former capital of South Vietnam"
+  },
+  {
+   "name": "Hue",
+   "note": "former imperial capital of Vietnam"
+  },
+  {
+   "name": "Chiang Mai",
+   "note": "not Thailand's capital"
+  },
+  {
+   "name": "Ayutthaya",
+   "note": "former capital of Siam"
+  },
+  {
+   "name": "Phuket",
+   "note": "not a capital"
+  },
+  {
+   "name": "Yangon",
+   "note": "former capital of Myanmar (until 2006)"
+  },
+  {
+   "name": "Rangoon",
+   "note": "former capital of Myanmar"
+  },
+  {
+   "name": "Mandalay",
+   "note": "former royal capital of Myanmar"
+  },
+  {
+   "name": "Kandy",
+   "note": "former royal capital of Sri Lanka"
+  },
+  {
+   "name": "Quezon City",
+   "note": "former capital of the Philippines"
+  },
+  {
+   "name": "Cebu",
+   "note": "not the Philippines' capital"
+  },
+  {
+   "name": "Davao",
+   "note": "not the Philippines' capital"
+  },
+  {
+   "name": "Surabaya",
+   "note": "not Indonesia's capital"
+  },
+  {
+   "name": "Bali",
+   "note": "an island, not a capital"
+  },
+  {
+   "name": "Denpasar",
+   "note": "a provincial capital, not national"
+  },
+  {
+   "name": "Bandung",
+   "note": "not Indonesia's capital"
+  },
+  {
+   "name": "Yogyakarta",
+   "note": "former revolutionary capital of Indonesia"
+  },
+  {
+   "name": "Penang",
+   "note": "not Malaysia's capital"
+  },
+  {
+   "name": "George Town",
+   "note": "not Malaysia's capital"
+  },
+  {
+   "name": "Siem Reap",
+   "note": "not Cambodia's capital"
+  },
+  {
+   "name": "Angkor",
+   "note": "ancient capital, not current"
+  },
+  {
+   "name": "Luang Prabang",
+   "note": "former royal capital of Laos"
+  },
+  {
+   "name": "Chittagong",
+   "note": "not Bangladesh's capital"
+  },
+  {
+   "name": "Pokhara",
+   "note": "not Nepal's capital"
+  },
+  {
+   "name": "Lhasa",
+   "note": "capital of Tibet, a Chinese region"
+  },
+  {
+   "name": "Urumqi",
+   "note": "a Chinese regional capital"
+  },
+  {
+   "name": "Nanjing",
+   "note": "former capital of China"
+  },
+  {
+   "name": "Xi'an",
+   "note": "former capital of China"
+  },
+  {
+   "name": "Chongqing",
+   "note": "former wartime capital of China"
+  },
+  {
+   "name": "Guangzhou",
+   "note": "not China's capital"
+  },
+  {
+   "name": "Shenzhen",
+   "note": "not China's capital"
+  },
+  {
+   "name": "Kaohsiung",
+   "note": "not a sovereign capital"
+  },
+  {
+   "name": "Kaesong",
+   "note": "former capital of Korea"
+  },
+  {
+   "name": "Aden",
+   "note": "Yemen's temporary seat of government; Sanaa is the de jure capital"
+  },
+  {
+   "name": "Sukhumi",
+   "note": "capital of breakaway Abkhazia, not widely recognized"
+  },
+  {
+   "name": "Tskhinvali",
+   "note": "capital of breakaway South Ossetia, not widely recognized"
+  },
+  {
+   "name": "Stepanakert",
+   "note": "former capital of the dissolved Nagorno-Karabakh Republic"
+  },
+  {
+   "name": "Kutaisi",
+   "note": "former legislative capital of Georgia"
+  },
+  {
+   "name": "Batumi",
+   "note": "not Georgia's capital"
+  },
+  {
+   "name": "Ganja",
+   "note": "not Azerbaijan's capital"
+  },
+  {
+   "name": "Limassol",
+   "note": "not Cyprus's capital"
+  },
+  {
+   "name": "Alexandria",
+   "note": "former capital of Egypt"
+  },
+  {
+   "name": "Giza",
+   "note": "not Egypt's capital"
+  },
+  {
+   "name": "Luxor",
+   "note": "ancient Thebes, not current capital"
+  },
+  {
+   "name": "Thebes",
+   "note": "ancient capital, not current"
+  },
+  {
+   "name": "London",
+   "note": "not in Asia"
+  },
+  {
+   "name": "Paris",
+   "note": "not in Asia"
+  },
+  {
+   "name": "Canberra",
+   "note": "Oceania, not Asia"
+  },
+  {
+   "name": "Athens",
+   "note": "Europe, not Asia"
+  },
+  {
+   "name": "Kiev",
+   "note": "Europe, not Asia"
+  },
+  {
+   "name": "Kyiv",
+   "note": "Europe, not Asia"
+  },
+  {
+   "name": "Minsk",
+   "note": "Europe, not Asia"
+  },
+  {
+   "name": "Bucharest",
+   "note": "Europe, not Asia"
+  },
+  {
+   "name": "Port Moresby",
+   "note": "Papua New Guinea is in Oceania"
+  },
+  {
+   "name": "Wellington",
+   "note": "Oceania, not Asia"
+  },
+  {
+   "name": "Addis Ababa",
+   "note": "Africa, not Asia"
+  },
+  {
+   "name": "Khartoum",
+   "note": "Africa, not Asia"
+  },
+  {
+   "name": "Mogadishu",
+   "note": "Africa, not Asia"
+  },
+  {
+   "name": "Djibouti",
+   "note": "Africa, not Asia"
+  },
+  {
+   "name": "Asmara",
+   "note": "Africa, not Asia"
+  },
+  {
+   "name": "Tripoli",
+   "note": "Libya's capital (Africa) or a Lebanese city, not an Asian capital"
+  },
+  {
+   "name": "Sidon",
+   "note": "not a capital"
+  },
+  {
+   "name": "Byblos",
+   "note": "not a capital"
+  },
+  {
+   "name": "Hyderabad",
+   "note": "not India's capital"
+  },
+  {
+   "name": "Agra",
+   "note": "former Mughal capital"
+  },
+  {
+   "name": "Fatehpur Sikri",
+   "note": "former Mughal capital"
+  },
+  {
+   "name": "Kowloon",
+   "note": "part of Hong Kong"
+  },
+  {
+   "name": "Ulsan",
+   "note": "not a capital"
+  },
+  {
+   "name": "Sejong",
+   "note": "South Korea's administrative city, but Seoul is the capital"
+  },
+  {
+   "name": "Sapporo",
+   "note": "not a capital"
+  },
+  {
+   "name": "Nagoya",
+   "note": "not a capital"
+  },
+  {
+   "name": "Hiroshima",
+   "note": "not a capital"
+  },
+  {
+   "name": "Chiang Rai",
+   "note": "not a capital"
+  },
+  {
+   "name": "Kathmandu Valley",
+   "note": "a region, not a city"
+  },
+  {
+   "name": "Taiwan",
+   "note": "a country name, not a capital"
+  },
+  {
+   "name": "Thailand",
+   "note": "a country name, not a capital"
+  },
+  {
+   "name": "Mongolia",
+   "note": "a country name, not a capital"
+  },
+  {
+   "name": "Nepal",
+   "note": "a country name, not a capital"
+  },
+  {
+   "name": "Brunei",
+   "note": "a country name; its capital is Bandar Seri Begawan"
+  },
+  {
+   "name": "Bahrain",
+   "note": "a country name; its capital is Manama"
+  },
+  {
+   "name": "Qatar",
+   "note": "a country name; its capital is Doha"
+  },
+  {
+   "name": "Palestine",
+   "note": "a country name, not a capital"
+  },
+  {
+   "name": "Burma",
+   "note": "a country name, not a capital"
+  },
+  {
+   "name": "Ceylon",
+   "note": "old name of Sri Lanka, a country"
+  },
+  {
+   "name": "Siam",
+   "note": "old name of Thailand, a country"
+  },
+  {
+   "name": "Timor",
+   "note": "an island, not a capital"
+  }
+ ],
+ "unsure": [
+  "Nusantara (Indonesia's planned capital; Jakarta remains capital until a presidential decree)",
+  "Ramallah (de facto administrative seat of Palestine)",
+  "East Jerusalem (proclaimed capital of Palestine)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_national_capitals",
+  "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/05/15/court-ruling-raises-further-questions-over-future-of-indonesia039s-nusantara",
+  "https://www.asia-pacific-solidarity.net/news/2026-05-13/constitutional-court-confirms-jakarta-still-indonesias-capital-not-nusantara.html"
+ ]
+}

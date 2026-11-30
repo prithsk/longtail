@@ -1,0 +1,3316 @@
+{
+ "promptId": "sculpture",
+ "entries": [
+  {
+   "id": "statue_of_liberty",
+   "name": "Statue of Liberty",
+   "aliases": [
+    "Lady Liberty",
+    "Liberty Enlightening the World",
+    "La Liberté éclairant le monde",
+    "Estatua de la Libertad",
+    "Freiheitsstatue",
+    "Statua della Libertà",
+    "Estátua da Liberdade",
+    "Liberty statue",
+    "statue of libery"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "david",
+   "name": "David",
+   "aliases": [
+    "Michelangelo's David",
+    "David by Michelangelo",
+    "David (Michelangelo)",
+    "Statue of David",
+    "David statue",
+    "il David"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "the_thinker",
+   "name": "The Thinker",
+   "aliases": [
+    "Thinker",
+    "Le Penseur",
+    "Rodin's Thinker",
+    "The Thinker (Rodin)",
+    "El pensador",
+    "Der Denker",
+    "Il pensatore",
+    "O Pensador"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "venus_de_milo",
+   "name": "Venus de Milo",
+   "aliases": [
+    "Aphrodite of Milos",
+    "Venus of Milo",
+    "Venus de Milos",
+    "Venere di Milo"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "christ_the_redeemer",
+   "name": "Christ the Redeemer",
+   "aliases": [
+    "Cristo Redentor",
+    "Christ the Redeemer statue",
+    "Cristo Redentor (Rio)",
+    "Rio Jesus statue",
+    "Christ of Corcovado",
+    "Cristo do Corcovado"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "pieta",
+   "name": "Pietà",
+   "aliases": [
+    "Vatican Pietà",
+    "Michelangelo's Pietà",
+    "Pietà (Michelangelo)",
+    "Pietà of St Peter's"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "great_sphinx_of_giza",
+   "name": "Great Sphinx of Giza",
+   "aliases": [
+    "Great Sphinx",
+    "Sphinx of Giza",
+    "The Sphinx",
+    "Giza Sphinx",
+    "Sphinx (Giza)"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "mount_rushmore",
+   "name": "Mount Rushmore",
+   "aliases": [
+    "Mount Rushmore National Memorial",
+    "Rushmore",
+    "Mt. Rushmore",
+    "Shrine of Democracy"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "winged_victory_of_samothrace",
+   "name": "Winged Victory of Samothrace",
+   "aliases": [
+    "Nike of Samothrace",
+    "Winged Victory",
+    "Victoire de Samothrace",
+    "Victory of Samothrace",
+    "Samothrace Nike"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "discobolus",
+   "name": "Discobolus",
+   "aliases": [
+    "Discus Thrower",
+    "Discobolos",
+    "Diskobolos",
+    "Discobolus of Myron",
+    "The Discus Thrower"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "laocoon_and_his_sons",
+   "name": "Laocoön and His Sons",
+   "aliases": [
+    "Laocoön Group",
+    "Laocoön statue",
+    "Laocoonte"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "bust_of_nefertiti",
+   "name": "Bust of Nefertiti",
+   "aliases": [
+    "Nefertiti Bust",
+    "Nefertiti bust (Berlin)"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "moses_michelangelo",
+   "name": "Moses (Michelangelo)",
+   "aliases": [
+    "Michelangelo's Moses",
+    "Mosè"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "the_kiss",
+   "name": "The Kiss",
+   "aliases": [
+    "Le Baiser",
+    "Rodin's The Kiss",
+    "The Kiss (Rodin)"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "the_little_mermaid_statue",
+   "name": "The Little Mermaid (statue)",
+   "aliases": [
+    "Little Mermaid statue",
+    "Den lille Havfrue",
+    "Little Mermaid (Copenhagen)",
+    "Copenhagen mermaid",
+    "Lille Havfrue"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "manneken_pis",
+   "name": "Manneken Pis",
+   "aliases": [
+    "Petit Julien",
+    "peeing boy statue",
+    "Brussels peeing boy"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "charging_bull",
+   "name": "Charging Bull",
+   "aliases": [
+    "Wall Street Bull",
+    "Bull of Wall Street",
+    "Bowling Green Bull",
+    "Wall Street bull statue"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "cloud_gate",
+   "name": "Cloud Gate",
+   "aliases": [
+    "The Bean",
+    "Chicago Bean",
+    "Bean (Chicago)"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "angel_of_the_north",
+   "name": "Angel of the North",
+   "aliases": [
+    "Angel of the North statue"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "statue_of_unity",
+   "name": "Statue of Unity",
+   "aliases": [
+    "Sardar Patel statue",
+    "Statue of Sardar Vallabhbhai Patel",
+    "Ekta Murti"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "the_motherland_calls",
+   "name": "The Motherland Calls",
+   "aliases": [
+    "Motherland Calls",
+    "Rodina-mat' zovyot!",
+    "Mamayev Kurgan statue",
+    "Volgograd Motherland statue",
+    "Motherland Calls statue"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "leshan_giant_buddha",
+   "name": "Leshan Giant Buddha",
+   "aliases": [
+    "Leshan Buddha",
+    "Giant Buddha of Leshan",
+    "Lèshān Dàfó"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tian_tan_buddha",
+   "name": "Tian Tan Buddha",
+   "aliases": [
+    "Big Buddha (Hong Kong)",
+    "Big Buddha Lantau"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "spring_temple_buddha",
+   "name": "Spring Temple Buddha",
+   "aliases": [
+    "Zhongyuan Buddha"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "great_buddha_of_kamakura",
+   "name": "Great Buddha of Kamakura",
+   "aliases": [
+    "Kamakura Daibutsu",
+    "Kamakura Buddha",
+    "Daibutsu of Kamakura",
+    "Amida Buddha (Kōtoku-in)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "venus_of_willendorf",
+   "name": "Venus of Willendorf",
+   "aliases": [
+    "Woman of Willendorf",
+    "Willendorf Venus"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "apollo_belvedere",
+   "name": "Apollo Belvedere",
+   "aliases": [
+    "Apollo of the Belvedere",
+    "Pythian Apollo",
+    "Belvedere Apollo"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "dying_gaul",
+   "name": "Dying Gaul",
+   "aliases": [
+    "The Dying Gaul",
+    "Dying Galatian",
+    "Capitoline Gaul"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "capitoline_wolf",
+   "name": "Capitoline Wolf",
+   "aliases": [
+    "Lupa Capitolina",
+    "She-wolf of Rome",
+    "Romulus and Remus statue"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ecstasy_of_saint_teresa",
+   "name": "Ecstasy of Saint Teresa",
+   "aliases": [
+    "The Ecstasy of St. Teresa",
+    "Ecstasy of St Teresa",
+    "Transverberation of Saint Teresa",
+    "Estasi di Santa Teresa"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "apollo_and_daphne",
+   "name": "Apollo and Daphne",
+   "aliases": [
+    "Apollo and Daphne (Bernini)",
+    "Apollo e Dafne"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "the_rape_of_proserpina",
+   "name": "The Rape of Proserpina",
+   "aliases": [
+    "Rape of Proserpina",
+    "Ratto di Proserpina",
+    "Abduction of Proserpina",
+    "Pluto and Proserpina"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "david_donatello",
+   "name": "David (Donatello)",
+   "aliases": [
+    "Donatello's David",
+    "bronze David"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "perseus_with_the_head_of_medusa",
+   "name": "Perseus with the Head of Medusa",
+   "aliases": [
+    "Perseus with the Head of Medusa (Cellini)",
+    "Cellini's Perseus",
+    "Perseus (Cellini)",
+    "Perseo con la testa di Medusa"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "the_burghers_of_calais",
+   "name": "The Burghers of Calais",
+   "aliases": [
+    "Burghers of Calais",
+    "Les Bourgeois de Calais"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "the_gates_of_hell_rodin",
+   "name": "The Gates of Hell (Rodin)",
+   "aliases": [
+    "La Porte de l'Enfer",
+    "Rodin's Gates of Hell"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "little_dancer_aged_fourteen",
+   "name": "Little Dancer Aged Fourteen",
+   "aliases": [
+    "Little Dancer",
+    "La Petite Danseuse de Quatorze Ans",
+    "Degas's Little Dancer",
+    "Little Dancer of Fourteen Years"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bird_in_space",
+   "name": "Bird in Space",
+   "aliases": [
+    "L'Oiseau dans l'espace",
+    "Brâncuși's Bird in Space"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "balloon_dog_koons",
+   "name": "Balloon Dog (Koons)",
+   "aliases": [
+    "Koons Balloon Dog",
+    "Jeff Koons Balloon Dog"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "maman_bourgeois",
+   "name": "Maman (Bourgeois)",
+   "aliases": [
+    "Louise Bourgeois spider",
+    "Maman spider"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "fearless_girl",
+   "name": "Fearless Girl",
+   "aliases": [
+    "Fearless Girl statue"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "crazy_horse_memorial",
+   "name": "Crazy Horse Memorial",
+   "aliases": [
+    "Crazy Horse monument",
+    "Crazy Horse statue"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "statue_of_zeus_at_olympia",
+   "name": "Statue of Zeus at Olympia",
+   "aliases": [
+    "Zeus at Olympia",
+    "Statue of Zeus",
+    "Olympian Zeus statue"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "colossus_of_rhodes",
+   "name": "Colossus of Rhodes",
+   "aliases": [
+    "Colossus of Helios",
+    "Rhodes Colossus"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lion_of_lucerne",
+   "name": "Lion of Lucerne",
+   "aliases": [
+    "Lion Monument",
+    "Löwendenkmal",
+    "Dying Lion of Lucerne"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bronze_horseman",
+   "name": "Bronze Horseman",
+   "aliases": [
+    "The Bronze Horseman",
+    "Equestrian statue of Peter the Great (Saint Petersburg)",
+    "Mednyy vsadnik"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "unique_forms_of_continuity_in_space",
+   "name": "Unique Forms of Continuity in Space",
+   "aliases": [
+    "Forme uniche della continuità nello spazio",
+    "Boccioni's striding figure"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "fountain_duchamp",
+   "name": "Fountain (Duchamp)",
+   "aliases": [
+    "Duchamp's Fountain",
+    "Fountain urinal",
+    "Duchamp urinal",
+    "R. Mutt urinal"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "merlion",
+   "name": "Merlion",
+   "aliases": [
+    "Merlion statue",
+    "Merlion Park statue"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "hachiko_statue",
+   "name": "Hachikō statue",
+   "aliases": [
+    "statue of Hachikō",
+    "Hachikō statue (Shibuya)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "marine_corps_war_memorial",
+   "name": "Marine Corps War Memorial",
+   "aliases": [
+    "Iwo Jima Memorial",
+    "Iwo Jima statue",
+    "Raising the Flag on Iwo Jima (memorial)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "rocky_statue",
+   "name": "Rocky statue",
+   "aliases": [
+    "Rocky Balboa statue",
+    "Rocky statue Philadelphia"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "atlas_rockefeller_center",
+   "name": "Atlas (Rockefeller Center)",
+   "aliases": [
+    "Rockefeller Center Atlas"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "prometheus_rockefeller_center",
+   "name": "Prometheus (Rockefeller Center)",
+   "aliases": [
+    "Rockefeller Prometheus",
+    "Prometheus statue (Rockefeller)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "nelson_s_column",
+   "name": "Nelson's Column",
+   "aliases": [
+    "Nelson Column",
+    "Nelson's column statue"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "statue_of_eros_shaftesbury_memorial_fountain",
+   "name": "Statue of Eros (Shaftesbury Memorial Fountain)",
+   "aliases": [
+    "Eros statue",
+    "Shaftesbury Memorial Fountain",
+    "Eros (Piccadilly Circus)",
+    "Piccadilly Eros"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "spoonbridge_and_cherry",
+   "name": "Spoonbridge and Cherry",
+   "aliases": [
+    "Spoonbridge",
+    "Spoon and cherry"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "love_robert_indiana",
+   "name": "LOVE (Robert Indiana)",
+   "aliases": [
+    "LOVE sculpture",
+    "Love statue (Indiana)",
+    "LOVE Park sculpture"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "augustus_of_prima_porta",
+   "name": "Augustus of Prima Porta",
+   "aliases": [
+    "Augustus Prima Porta",
+    "Prima Porta Augustus"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "equestrian_statue_of_marcus_aurelius",
+   "name": "Equestrian Statue of Marcus Aurelius",
+   "aliases": [
+    "Marcus Aurelius statue",
+    "Statue of Marcus Aurelius",
+    "Marcus Aurelius equestrian statue"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "rape_of_the_sabine_women_giambologna",
+   "name": "Rape of the Sabine Women (Giambologna)",
+   "aliases": [
+    "Ratto delle Sabine",
+    "Giambologna's Sabine Women"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "psyche_revived_by_cupid_s_kiss",
+   "name": "Psyche Revived by Cupid's Kiss",
+   "aliases": [
+    "Cupid and Psyche (Canova)",
+    "Amore e Psiche",
+    "Psyche Revived by Love's Kiss",
+    "Psiche rianimata dal bacio di Amore"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bacchus_michelangelo",
+   "name": "Bacchus (Michelangelo)",
+   "aliases": [
+    "Michelangelo's Bacchus",
+    "Bacco"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "gates_of_paradise",
+   "name": "Gates of Paradise",
+   "aliases": [
+    "Porta del Paradiso",
+    "Ghiberti's Gates of Paradise",
+    "Gates of Paradise (Ghiberti)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lion_capital_of_ashoka",
+   "name": "Lion Capital of Ashoka",
+   "aliases": [
+    "Ashoka Lion Capital",
+    "Sarnath Lion Capital",
+    "Lion Capital",
+    "Ashokan Lion Capital"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "aztec_calendar_stone",
+   "name": "Aztec calendar stone",
+   "aliases": [
+    "Sun Stone",
+    "Piedra del Sol",
+    "Aztec Sun Stone",
+    "Stone of the Sun",
+    "Calendario azteca"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "colossi_of_memnon",
+   "name": "Colossi of Memnon",
+   "aliases": [
+    "Colossus of Memnon",
+    "Memnon Colossi"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "riace_bronzes",
+   "name": "Riace bronzes",
+   "aliases": [
+    "Riace Warriors",
+    "Bronzi di Riace",
+    "Warriors of Riace"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "charioteer_of_delphi",
+   "name": "Charioteer of Delphi",
+   "aliases": [
+    "Delphi Charioteer",
+    "Heniokhos",
+    "Delphic Charioteer"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "spiral_jetty",
+   "name": "Spiral Jetty",
+   "aliases": [
+    "Spiral Jetty (Smithson)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "statue_of_freedom",
+   "name": "Statue of Freedom",
+   "aliases": [
+    "Freedom Triumphant in War and Peace",
+    "Armed Freedom",
+    "Capitol dome statue"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "statue_of_abraham_lincoln_lincoln_memorial",
+   "name": "Statue of Abraham Lincoln (Lincoln Memorial)",
+   "aliases": [
+    "Seated Lincoln",
+    "Lincoln Memorial statue",
+    "Lincoln statue (Lincoln Memorial)",
+    "Abraham Lincoln (Daniel Chester French)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cristo_rei",
+   "name": "Cristo Rei",
+   "aliases": [
+    "Sanctuary of Christ the King (Almada)",
+    "Christ the King (Lisbon)",
+    "Cristo Rei Lisbon"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "reclining_buddha_wat_pho",
+   "name": "Reclining Buddha (Wat Pho)",
+   "aliases": [
+    "Wat Pho Reclining Buddha",
+    "Phra Buddhasaiyas",
+    "Wat Pho Buddha"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "emerald_buddha",
+   "name": "Emerald Buddha",
+   "aliases": [
+    "Phra Kaew Morakot",
+    "Phra Kaeo",
+    "Emerald Buddha (Bangkok)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "great_buddha_of_nara",
+   "name": "Great Buddha of Nara",
+   "aliases": [
+    "Nara Daibutsu",
+    "Tōdai-ji Daibutsu",
+    "Todaiji Buddha",
+    "Vairocana of Tōdai-ji",
+    "Daibutsu of Nara"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ushiku_daibutsu",
+   "name": "Ushiku Daibutsu",
+   "aliases": [
+    "Ushiku Great Buddha",
+    "Ushiku Amida Buddha"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "statue_of_equality",
+   "name": "Statue of Equality",
+   "aliases": [
+    "Ramanuja statue",
+    "Statue of Equality (Ramanuja)",
+    "Sri Ramanuja statue"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "african_renaissance_monument",
+   "name": "African Renaissance Monument",
+   "aliases": [
+    "Monument de la Renaissance africaine",
+    "Renaissance Monument (Dakar)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "worker_and_kolkhoz_woman",
+   "name": "Worker and Kolkhoz Woman",
+   "aliases": [
+    "Rabochiy i kolkhoznitsa",
+    "Worker and Collective Farm Woman",
+    "Worker and Kolkhoz Girl"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "mother_ukraine",
+   "name": "Mother Ukraine",
+   "aliases": [
+    "Motherland Monument (Kyiv)",
+    "Rodina-Mat (Kyiv)",
+    "Batkivshchyna-Maty",
+    "Kyiv Motherland Monument"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "genghis_khan_equestrian_statue",
+   "name": "Genghis Khan Equestrian Statue",
+   "aliases": [
+    "Chinggis Khaan Statue Complex",
+    "Genghis Khan statue",
+    "Chinggis Khaan equestrian statue"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "the_kelpies_sculpture",
+   "name": "The Kelpies (sculpture)",
+   "aliases": [
+    "Kelpies sculpture",
+    "Falkirk Kelpies",
+    "The Kelpies Falkirk"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "farnese_hercules",
+   "name": "Farnese Hercules",
+   "aliases": [
+    "Hercules Farnese",
+    "Weary Herakles",
+    "Farnese Herakles"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "farnese_bull",
+   "name": "Farnese Bull",
+   "aliases": [
+    "Toro Farnese",
+    "Punishment of Dirce"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "barberini_faun",
+   "name": "Barberini Faun",
+   "aliases": [
+    "Drunken Satyr",
+    "Sleeping Satyr",
+    "Fauno Barberini"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "belvedere_torso",
+   "name": "Belvedere Torso",
+   "aliases": [
+    "Torso Belvedere",
+    "Torso del Belvedere"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "doryphoros",
+   "name": "Doryphoros",
+   "aliases": [
+    "Spear-Bearer",
+    "Doryphorus",
+    "Spear Bearer of Polykleitos"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "aphrodite_of_knidos",
+   "name": "Aphrodite of Knidos",
+   "aliases": [
+    "Venus of Knidos",
+    "Knidian Aphrodite",
+    "Aphrodite of Cnidus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hermes_and_the_infant_dionysus",
+   "name": "Hermes and the Infant Dionysus",
+   "aliases": [
+    "Hermes of Praxiteles",
+    "Hermes of Olympia",
+    "Hermes Bearing the Infant Dionysus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "venus_de_medici",
+   "name": "Venus de' Medici",
+   "aliases": [
+    "Medici Venus",
+    "Venere de' Medici"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "artemision_bronze",
+   "name": "Artemision Bronze",
+   "aliases": [
+    "Poseidon of Cape Artemision",
+    "Zeus of Artemision",
+    "Artemision Zeus",
+    "Artemision Poseidon"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "boxer_at_rest",
+   "name": "Boxer at Rest",
+   "aliases": [
+    "Terme Boxer",
+    "Seated Boxer",
+    "Boxer of the Quirinal",
+    "Pugile in riposo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kritios_boy",
+   "name": "Kritios Boy",
+   "aliases": [
+    "Critian Boy",
+    "Kritian Boy"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "peplos_kore",
+   "name": "Peplos Kore",
+   "aliases": [
+    "Peplos Kore (Acropolis)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "moschophoros",
+   "name": "Moschophoros",
+   "aliases": [
+    "Calf-Bearer",
+    "Moscophoros"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sleeping_hermaphroditus",
+   "name": "Sleeping Hermaphroditus",
+   "aliases": [
+    "Borghese Hermaphroditus",
+    "Sleeping Hermaphrodite"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "athena_parthenos",
+   "name": "Athena Parthenos",
+   "aliases": [
+    "Athena Parthenos statue",
+    "Parthenos statue"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lady_of_elche",
+   "name": "Lady of Elche",
+   "aliases": [
+    "Dama de Elche",
+    "Lady of Elx",
+    "Dama d'Elx"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "seated_scribe",
+   "name": "Seated Scribe",
+   "aliases": [
+    "The Seated Scribe",
+    "Le Scribe accroupi",
+    "Squatting Scribe"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "khafre_enthroned",
+   "name": "Khafre Enthroned",
+   "aliases": [
+    "Seated Statue of Khafre",
+    "Statue of Khafre",
+    "Khafra Enthroned"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "menkaure_and_his_queen",
+   "name": "Menkaure and His Queen",
+   "aliases": [
+    "Menkaure and Khamerernebty",
+    "King Menkaure and queen"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dancing_girl_mohenjo_daro",
+   "name": "Dancing Girl (Mohenjo-daro)",
+   "aliases": [
+    "Dancing Girl of Mohenjo-daro",
+    "Mohenjo-daro Dancing Girl",
+    "Dancing Girl of Harappa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "priest_king_mohenjo_daro",
+   "name": "Priest-King (Mohenjo-daro)",
+   "aliases": [
+    "Priest-King",
+    "Priest King of Mohenjo-daro",
+    "Priest-King statue"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lion_man",
+   "name": "Lion-man",
+   "aliases": [
+    "Löwenmensch",
+    "Lion Man of Hohlenstein-Stadel",
+    "Löwenmensch figurine",
+    "Lion-Man of the Hohlenstein-Stadel"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "venus_of_hohle_fels",
+   "name": "Venus of Hohle Fels",
+   "aliases": [
+    "Venus of Schelklingen",
+    "Hohle Fels Venus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "venus_of_brassempouy",
+   "name": "Venus of Brassempouy",
+   "aliases": [
+    "Lady of Brassempouy",
+    "Dame de Brassempouy",
+    "Lady with the Hood"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "venus_of_dolni_vestonice",
+   "name": "Venus of Dolní Věstonice",
+   "aliases": [
+    "Dolní Věstonice Venus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "buddhas_of_bamiyan",
+   "name": "Buddhas of Bamiyan",
+   "aliases": [
+    "Bamiyan Buddhas",
+    "Bamyan Buddhas",
+    "Buddhas of Bamyan"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rondanini_pieta",
+   "name": "Rondanini Pietà",
+   "aliases": [
+    "Pietà Rondanini"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "florentine_pieta",
+   "name": "Florentine Pietà",
+   "aliases": [
+    "Bandini Pietà",
+    "Deposition (Michelangelo)",
+    "Pietà Bandini"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "madonna_of_bruges",
+   "name": "Madonna of Bruges",
+   "aliases": [
+    "Bruges Madonna",
+    "Madonna and Child (Bruges)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dying_slave",
+   "name": "Dying Slave",
+   "aliases": [
+    "The Dying Slave",
+    "Esclave mourant"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rebellious_slave",
+   "name": "Rebellious Slave",
+   "aliases": [
+    "The Rebellious Slave",
+    "Esclave rebelle"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "david_bernini",
+   "name": "David (Bernini)",
+   "aliases": [
+    "Bernini's David",
+    "David of Bernini"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "david_verrocchio",
+   "name": "David (Verrocchio)",
+   "aliases": [
+    "Verrocchio's David"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gattamelata",
+   "name": "Gattamelata",
+   "aliases": [
+    "Equestrian Statue of Gattamelata",
+    "Equestrian monument of Gattamelata"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "judith_and_holofernes_donatello",
+   "name": "Judith and Holofernes (Donatello)",
+   "aliases": [
+    "Donatello's Judith"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "penitent_magdalene_donatello",
+   "name": "Penitent Magdalene (Donatello)",
+   "aliases": [
+    "Donatello's Magdalene",
+    "Magdalene Penitent",
+    "Mary Magdalene (Donatello)",
+    "Wooden Magdalene"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "equestrian_statue_of_bartolomeo_colleoni",
+   "name": "Equestrian statue of Bartolomeo Colleoni",
+   "aliases": [
+    "Colleoni statue",
+    "Colleoni monument",
+    "Bartolomeo Colleoni statue"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "saliera",
+   "name": "Saliera",
+   "aliases": [
+    "Cellini Salt Cellar",
+    "Salt Cellar (Cellini)",
+    "Cellini Saliera"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "flying_mercury",
+   "name": "Flying Mercury",
+   "aliases": [
+    "Mercury (Giambologna)",
+    "Giambologna's Mercury",
+    "Mercurio volante"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hercules_and_cacus",
+   "name": "Hercules and Cacus",
+   "aliases": [
+    "Ercole e Caco",
+    "Bandinelli's Hercules"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "il_porcellino",
+   "name": "Il Porcellino",
+   "aliases": [
+    "Porcellino",
+    "Fontana del Porcellino",
+    "Bronze boar of Florence"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fountain_of_the_four_rivers",
+   "name": "Fountain of the Four Rivers",
+   "aliases": [
+    "Fontana dei Quattro Fiumi",
+    "Four Rivers Fountain"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "elephant_and_obelisk",
+   "name": "Elephant and Obelisk",
+   "aliases": [
+    "Pulcino della Minerva",
+    "Bernini's elephant",
+    "Elephant obelisk"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "truth_unveiled_by_time",
+   "name": "Truth Unveiled by Time",
+   "aliases": [
+    "Truth (Bernini)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "blessed_ludovica_albertoni",
+   "name": "Blessed Ludovica Albertoni",
+   "aliases": [
+    "Beata Ludovica Albertoni",
+    "Ecstasy of Blessed Ludovica Albertoni"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bocca_della_verita",
+   "name": "Bocca della Verità",
+   "aliases": [
+    "Mouth of Truth",
+    "La Bocca della Verità"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pasquino",
+   "name": "Pasquino",
+   "aliases": [
+    "Statue of Pasquino",
+    "Pasquino statue"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "colossus_of_constantine",
+   "name": "Colossus of Constantine",
+   "aliases": [
+    "Constantine colossus",
+    "Colossal statue of Constantine"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "spinario",
+   "name": "Spinario",
+   "aliases": [
+    "Boy with Thorn",
+    "Boy Pulling a Thorn from His Foot",
+    "Thorn Puller"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "capitoline_venus",
+   "name": "Capitoline Venus",
+   "aliases": [
+    "Venus Capitolina",
+    "Capitoline Aphrodite"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ludovisi_gaul",
+   "name": "Ludovisi Gaul",
+   "aliases": [
+    "Gaul Killing Himself and His Wife",
+    "Galata suicida",
+    "Suicidal Gaul"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "apoxyomenos",
+   "name": "Apoxyomenos",
+   "aliases": [
+    "Croatian Apoxyomenos",
+    "Apoxyomenos of Lysippos"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "victorious_youth",
+   "name": "Victorious Youth",
+   "aliases": [
+    "Getty Bronze",
+    "Fano Athlete",
+    "Atleta di Fano"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_three_graces_canova",
+   "name": "The Three Graces (Canova)",
+   "aliases": [
+    "Canova's Three Graces"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "paolina_borghese_as_venus_victrix",
+   "name": "Paolina Borghese as Venus Victrix",
+   "aliases": [
+    "Pauline Bonaparte as Venus Victrix",
+    "Venere vincitrice",
+    "Canova's Paolina"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "theseus_and_the_minotaur_canova",
+   "name": "Theseus and the Minotaur (Canova)",
+   "aliases": [
+    "Canova's Theseus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hebe_canova",
+   "name": "Hebe (Canova)",
+   "aliases": [
+    "Canova's Hebe"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "penitent_magdalene_canova",
+   "name": "Penitent Magdalene (Canova)",
+   "aliases": [
+    "Canova's Magdalene",
+    "Repentant Magdalene"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "george_washington_houdon",
+   "name": "George Washington (Houdon)",
+   "aliases": [
+    "Houdon's Washington",
+    "Washington statue (Houdon)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "voltaire_seated",
+   "name": "Voltaire Seated",
+   "aliases": [
+    "Seated Voltaire",
+    "Voltaire (Houdon)",
+    "Houdon's Voltaire"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "departure_of_the_volunteers_of_1792",
+   "name": "Departure of the Volunteers of 1792",
+   "aliases": [
+    "La Marseillaise (Rude)",
+    "Le Départ des volontaires",
+    "The Departure of the Volunteers"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lion_of_belfort",
+   "name": "Lion of Belfort",
+   "aliases": [
+    "Lion de Belfort",
+    "Belfort Lion"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ugolino_and_his_sons",
+   "name": "Ugolino and His Sons",
+   "aliases": [
+    "Ugolino (Carpeaux)",
+    "Ugolin et ses enfants"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_dance_carpeaux",
+   "name": "The Dance (Carpeaux)",
+   "aliases": [
+    "La Danse (Carpeaux)",
+    "Carpeaux's The Dance"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "joan_of_arc_fremiet",
+   "name": "Joan of Arc (Frémiet)",
+   "aliases": [
+    "Jeanne d'Arc (Frémiet)",
+    "Joan of Arc equestrian statue (Paris)",
+    "Golden Joan of Arc"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "genie_de_la_liberte",
+   "name": "Génie de la Liberté",
+   "aliases": [
+    "Genius of Liberty",
+    "July Column statue",
+    "Spirit of Liberty (Bastille)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "monument_to_balzac",
+   "name": "Monument to Balzac",
+   "aliases": [
+    "Balzac (Rodin)",
+    "Rodin's Balzac",
+    "Balzac monument"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_age_of_bronze",
+   "name": "The Age of Bronze",
+   "aliases": [
+    "L'Âge d'airain",
+    "The Age of Bronze (Rodin)",
+    "Age of Bronze"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "walking_man_rodin",
+   "name": "Walking Man (Rodin)",
+   "aliases": [
+    "L'Homme qui marche",
+    "The Walking Man (Rodin)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eternal_springtime",
+   "name": "Eternal Springtime",
+   "aliases": [
+    "L'Éternel Printemps",
+    "Eternal Spring (Rodin)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_three_shades",
+   "name": "The Three Shades",
+   "aliases": [
+    "Les Trois Ombres",
+    "Three Shades"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_cathedral_rodin",
+   "name": "The Cathedral (Rodin)",
+   "aliases": [
+    "La Cathédrale (Rodin)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_waltz_claudel",
+   "name": "The Waltz (Claudel)",
+   "aliases": [
+    "La Valse",
+    "The Waltz (Camille Claudel)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_mature_age",
+   "name": "The Mature Age",
+   "aliases": [
+    "L'Âge mûr",
+    "Maturity (Claudel)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_kiss_brancusi",
+   "name": "The Kiss (Brancusi)",
+   "aliases": [
+    "Brancusi's The Kiss",
+    "Le Baiser (Brâncuși)",
+    "The Kiss by Brancusi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_endless_column",
+   "name": "The Endless Column",
+   "aliases": [
+    "Endless Column",
+    "Coloana infinitului",
+    "Column of the Infinite"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sleeping_muse",
+   "name": "Sleeping Muse",
+   "aliases": [
+    "The Sleeping Muse",
+    "La Muse endormie"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mademoiselle_pogany",
+   "name": "Mademoiselle Pogany",
+   "aliases": [
+    "Mlle Pogany"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "walking_man_i",
+   "name": "Walking Man I",
+   "aliases": [
+    "L'Homme qui marche I",
+    "Giacometti's Walking Man",
+    "Walking Man (Giacometti)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pointing_man",
+   "name": "Pointing Man",
+   "aliases": [
+    "L'Homme au doigt",
+    "Man Pointing"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chicago_picasso",
+   "name": "Chicago Picasso",
+   "aliases": [
+    "The Picasso (Chicago)",
+    "Untitled (Picasso, Chicago)",
+    "Daley Plaza Picasso"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bull_s_head_picasso",
+   "name": "Bull's Head (Picasso)",
+   "aliases": [
+    "Tête de taureau (Picasso)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bicycle_wheel",
+   "name": "Bicycle Wheel",
+   "aliases": [
+    "Roue de bicyclette",
+    "Duchamp's Bicycle Wheel"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rabbit_koons",
+   "name": "Rabbit (Koons)",
+   "aliases": [
+    "Koons Rabbit",
+    "Jeff Koons Rabbit",
+    "Rabbit (Jeff Koons)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "puppy_koons",
+   "name": "Puppy (Koons)",
+   "aliases": [
+    "Puppy (Guggenheim Bilbao)",
+    "Koons Puppy",
+    "flower puppy",
+    "Puppy (Jeff Koons)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "michael_jackson_and_bubbles",
+   "name": "Michael Jackson and Bubbles",
+   "aliases": [
+    "Michael Jackson and Bubbles (Koons)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "for_the_love_of_god",
+   "name": "For the Love of God",
+   "aliases": [
+    "diamond skull (Hirst)",
+    "Hirst diamond skull",
+    "For the Love of God (Hirst)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_physical_impossibility_of_death_in_the_mind_of_someone_living",
+   "name": "The Physical Impossibility of Death in the Mind of Someone Living",
+   "aliases": [
+    "Hirst's shark",
+    "Hirst shark",
+    "The Physical Impossibility of Death"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "arcelormittal_orbit",
+   "name": "ArcelorMittal Orbit",
+   "aliases": [
+    "Orbit tower",
+    "ArcelorMittal Orbit tower"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sky_mirror",
+   "name": "Sky Mirror",
+   "aliases": [
+    "Sky Mirror (Kapoor)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "another_place_gormley",
+   "name": "Another Place (Gormley)",
+   "aliases": [
+    "Iron Men (Crosby Beach)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "comedian_cattelan",
+   "name": "Comedian (Cattelan)",
+   "aliases": [
+    "banana duct-taped to a wall",
+    "Cattelan banana",
+    "duct-taped banana",
+    "Comedian banana"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "america_cattelan",
+   "name": "America (Cattelan)",
+   "aliases": [
+    "golden toilet",
+    "gold toilet (Cattelan)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tilted_arc",
+   "name": "Tilted Arc",
+   "aliases": [
+    "Tilted Arc (Serra)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "la_grande_vitesse",
+   "name": "La Grande Vitesse",
+   "aliases": [
+    "Calder Plaza sculpture",
+    "Grand Rapids Calder"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "flamingo_calder",
+   "name": "Flamingo (Calder)",
+   "aliases": [
+    "Calder Flamingo",
+    "Flamingo sculpture (Chicago)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "red_cube_noguchi",
+   "name": "Red Cube (Noguchi)",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "clothespin_oldenburg",
+   "name": "Clothespin (Oldenburg)",
+   "aliases": [
+    "Oldenburg Clothespin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shuttlecocks_oldenburg",
+   "name": "Shuttlecocks (Oldenburg)",
+   "aliases": [
+    "Shuttlecocks (Oldenburg and van Bruggen)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "king_and_queen_moore",
+   "name": "King and Queen (Moore)",
+   "aliases": [
+    "Henry Moore King and Queen"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "single_form_hepworth",
+   "name": "Single Form (Hepworth)",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "spirit_of_detroit",
+   "name": "Spirit of Detroit",
+   "aliases": [
+    "The Spirit of Detroit"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "stone_of_hope",
+   "name": "Stone of Hope",
+   "aliases": [
+    "Martin Luther King Jr. Memorial statue",
+    "MLK Memorial statue",
+    "Stone of Hope (MLK)",
+    "Martin Luther King Jr. Memorial"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_embrace_boston",
+   "name": "The Embrace (Boston)",
+   "aliases": [
+    "Embrace (MLK sculpture)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "make_way_for_ducklings_sculpture",
+   "name": "Make Way for Ducklings (sculpture)",
+   "aliases": [
+    "Make Way for Ducklings statue",
+    "Boston ducklings statue"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fremont_troll",
+   "name": "Fremont Troll",
+   "aliases": [
+    "Troll under the bridge",
+    "The Troll (Fremont)",
+    "Fremont Bridge Troll"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "paul_bunyan_and_babe_the_blue_ox_bemidji",
+   "name": "Paul Bunyan and Babe the Blue Ox (Bemidji)",
+   "aliases": [
+    "Paul Bunyan and Babe statues",
+    "Bemidji Paul Bunyan"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "stone_mountain_carving",
+   "name": "Stone Mountain carving",
+   "aliases": [
+    "Confederate Memorial Carving",
+    "Stone Mountain memorial carving"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "christ_of_the_ozarks",
+   "name": "Christ of the Ozarks",
+   "aliases": [
+    "Christ of the Ozarks statue"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "christ_of_the_abyss",
+   "name": "Christ of the Abyss",
+   "aliases": [
+    "Cristo degli Abissi",
+    "Christ of the Deep",
+    "underwater Christ statue"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "christ_of_havana",
+   "name": "Christ of Havana",
+   "aliases": [
+    "Cristo de La Habana"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "christ_of_the_andes",
+   "name": "Christ of the Andes",
+   "aliases": [
+    "Cristo Redentor de los Andes",
+    "Christ the Redeemer of the Andes"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cristo_de_la_concordia",
+   "name": "Cristo de la Concordia",
+   "aliases": [
+    "Christ of Peace (Cochabamba)",
+    "Cristo de la Concordia (Cochabamba)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "christ_the_king_swiebodzin",
+   "name": "Christ the King (Świebodzin)",
+   "aliases": [
+    "Pomnik Chrystusa Króla",
+    "Świebodzin Christ",
+    "Swiebodzin Jesus statue"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "christ_of_vung_tau",
+   "name": "Christ of Vũng Tàu",
+   "aliases": [
+    "Chúa Kitô Vua (Vũng Tàu)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cristo_rei_dili",
+   "name": "Cristo Rei (Dili)",
+   "aliases": [
+    "Cristo Rei of Dili",
+    "Christ the King of Dili"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "angel_of_independence",
+   "name": "Angel of Independence",
+   "aliases": [
+    "El Ángel de la Independencia",
+    "Ángel de la Independencia",
+    "Independence Angel (Mexico City)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "la_mano",
+   "name": "La Mano",
+   "aliases": [
+    "The Hand (Punta del Este)",
+    "Monumento al Ahogado",
+    "Man Emerging into Life",
+    "Los Dedos",
+    "La Mano de Punta del Este"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "floralis_generica",
+   "name": "Floralis Genérica",
+   "aliases": [
+    "giant flower Buenos Aires"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "coatlicue_statue",
+   "name": "Coatlicue (statue)",
+   "aliases": [
+    "Coatlicue Mayor"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "queen_mother_idia",
+   "name": "Queen Mother Idia",
+   "aliases": [
+    "Queen Idia mask",
+    "Idia mask",
+    "Mask of Queen Idia",
+    "FESTAC mask"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gommateshwara_statue",
+   "name": "Gommateshwara statue",
+   "aliases": [
+    "Bahubali statue",
+    "Shravanabelagola Bahubali",
+    "Bahubali (Shravanabelagola)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "didarganj_yakshi",
+   "name": "Didarganj Yakshi",
+   "aliases": [
+    "Didarganj Chauri Bearer",
+    "Patna Yakshi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "statue_of_thiruvalluvar",
+   "name": "Statue of Thiruvalluvar",
+   "aliases": [
+    "Thiruvalluvar Statue",
+    "Valluvar Statue",
+    "Kanyakumari Thiruvalluvar"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "adiyogi_shiva_statue",
+   "name": "Adiyogi Shiva statue",
+   "aliases": [
+    "Adiyogi statue",
+    "Adiyogi Shiva"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "murudeshwar_shiva_statue",
+   "name": "Murudeshwar Shiva statue",
+   "aliases": [
+    "Murudeshwar Shiva",
+    "Murudeshwar statue"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lord_murugan_statue_batu_caves",
+   "name": "Lord Murugan statue (Batu Caves)",
+   "aliases": [
+    "Batu Caves Murugan",
+    "Murugan statue",
+    "Batu Caves statue"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "garuda_wisnu_kencana",
+   "name": "Garuda Wisnu Kencana",
+   "aliases": [
+    "GWK statue",
+    "Garuda Wisnu Kencana statue",
+    "GWK"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "laykyun_sekkya",
+   "name": "Laykyun Sekkya",
+   "aliases": [
+    "Laykyun Setkyar",
+    "Laykyun Sekkya Buddha"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "great_buddha_of_thailand",
+   "name": "Great Buddha of Thailand",
+   "aliases": [
+    "Phra Buddha Maha Nawamin",
+    "Big Buddha (Ang Thong)",
+    "Wat Muang Buddha"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "golden_buddha_wat_traimit",
+   "name": "Golden Buddha (Wat Traimit)",
+   "aliases": [
+    "Phra Phuttha Maha Suwana Patimakon",
+    "Wat Traimit Buddha"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "phra_phuttha_chinnarat",
+   "name": "Phra Phuttha Chinnarat",
+   "aliases": [
+    "Phra Buddha Chinnarat",
+    "Chinnarat Buddha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "big_buddha_phuket",
+   "name": "Big Buddha (Phuket)",
+   "aliases": [
+    "Phuket Big Buddha",
+    "Great Buddha of Phuket"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "seokguram_buddha",
+   "name": "Seokguram Buddha",
+   "aliases": [
+    "Seokguram Grotto Buddha",
+    "Seokguram Bonjon Buddha"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "statue_of_admiral_yi_sun_sin",
+   "name": "Statue of Admiral Yi Sun-sin",
+   "aliases": [
+    "Admiral Yi Sun-sin statue",
+    "Yi Sun-sin statue (Gwanghwamun)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ashura_kofuku_ji",
+   "name": "Ashura (Kōfuku-ji)",
+   "aliases": [
+    "Ashura statue",
+    "Ashura of Kofukuji",
+    "Kōfuku-ji Ashura"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sendai_daikannon",
+   "name": "Sendai Daikannon",
+   "aliases": [
+    "Sendai Great Kannon",
+    "Sendai Daikannon statue"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "unicorn_gundam_statue",
+   "name": "Unicorn Gundam statue",
+   "aliases": [
+    "life-size Gundam",
+    "RX-0 Unicorn Gundam statue",
+    "Odaiba Gundam",
+    "Gundam statue"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "flying_horse_of_gansu",
+   "name": "Flying Horse of Gansu",
+   "aliases": [
+    "Bronze Running Horse",
+    "Galloping Horse Treading on a Flying Swallow",
+    "Flying Horse of Wuwei",
+    "Horse Treading on a Swallow"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mother_armenia",
+   "name": "Mother Armenia",
+   "aliases": [
+    "Mayr Hayastan",
+    "Mother Armenia statue"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mother_of_georgia",
+   "name": "Mother of Georgia",
+   "aliases": [
+    "Kartlis Deda",
+    "Mother of Georgia statue"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "monument_to_minin_and_pozharsky",
+   "name": "Monument to Minin and Pozharsky",
+   "aliases": [
+    "Minin and Pozharsky",
+    "Minin and Pozharsky monument"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "peter_the_great_statue_moscow",
+   "name": "Peter the Great Statue (Moscow)",
+   "aliases": [
+    "Monument to Peter the Great (Moscow)",
+    "Tsereteli's Peter the Great",
+    "Peter the Great monument Moscow"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "monument_to_the_conquerors_of_space",
+   "name": "Monument to the Conquerors of Space",
+   "aliases": [
+    "Conquerors of Space monument"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "quadriga_brandenburg_gate",
+   "name": "Quadriga (Brandenburg Gate)",
+   "aliases": [
+    "Brandenburg Gate Quadriga",
+    "Quadriga of Victoria",
+    "Brandenburg Quadriga"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "berlin_victory_column",
+   "name": "Berlin Victory Column",
+   "aliases": [
+    "Siegessäule",
+    "Victory Column (Berlin)",
+    "Goldelse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hermannsdenkmal",
+   "name": "Hermannsdenkmal",
+   "aliases": [
+    "Hermann Monument",
+    "Arminius monument",
+    "Hermannsdenkmal statue"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bavaria_statue",
+   "name": "Bavaria (statue)",
+   "aliases": [
+    "Bavaria statue Munich"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "niederwalddenkmal",
+   "name": "Niederwalddenkmal",
+   "aliases": [
+    "Niederwald Monument",
+    "Germania (Niederwald)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bremen_roland",
+   "name": "Bremen Roland",
+   "aliases": [
+    "Roland statue (Bremen)",
+    "Bremer Roland",
+    "Roland of Bremen"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "molecule_man",
+   "name": "Molecule Man",
+   "aliases": [
+    "Molecule Men",
+    "Molecule Man (Berlin)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bamberg_horseman",
+   "name": "Bamberg Horseman",
+   "aliases": [
+    "Bamberger Reiter",
+    "Bamberg Rider"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "uta_of_naumburg",
+   "name": "Uta of Naumburg",
+   "aliases": [
+    "Uta von Naumburg",
+    "Naumburg Uta"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "magdeburg_rider",
+   "name": "Magdeburg Rider",
+   "aliases": [
+    "Magdeburger Reiter"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gero_cross",
+   "name": "Gero Cross",
+   "aliases": [
+    "Gero Crucifix",
+    "Gerokreuz"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "well_of_moses",
+   "name": "Well of Moses",
+   "aliases": [
+    "Puits de Moïse",
+    "Moses Well (Sluter)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rottgen_pieta",
+   "name": "Röttgen Pietà",
+   "aliases": [
+    "Roettgen Pieta"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lion_of_chaeronea",
+   "name": "Lion of Chaeronea",
+   "aliases": [
+    "Chaeronea Lion"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mermaid_of_warsaw",
+   "name": "Mermaid of Warsaw",
+   "aliases": [
+    "Warsaw Mermaid",
+    "Syrenka",
+    "Syrenka Warszawska",
+    "Warsaw Mermaid statue"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "peter_pan_statue",
+   "name": "Peter Pan statue",
+   "aliases": [
+    "Peter Pan statue (Kensington Gardens)",
+    "Kensington Gardens Peter Pan"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "statue_of_achilles_hyde_park",
+   "name": "Statue of Achilles (Hyde Park)",
+   "aliases": [
+    "Achilles statue (Hyde Park)",
+    "Wellington Monument (Hyde Park)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "boadicea_and_her_daughters",
+   "name": "Boadicea and Her Daughters",
+   "aliases": [
+    "Boudica statue",
+    "Boudicca statue (Westminster)",
+    "Boadicea statue"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "greyfriars_bobby_statue",
+   "name": "Greyfriars Bobby statue",
+   "aliases": [
+    "Greyfriars Bobby memorial"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "verity_hirst",
+   "name": "Verity (Hirst)",
+   "aliases": [
+    "Verity statue (Ilfracombe)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "alison_lapper_pregnant",
+   "name": "Alison Lapper Pregnant",
+   "aliases": [
+    "Alison Lapper Pregnant (Quinn)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "self_quinn",
+   "name": "Self (Quinn)",
+   "aliases": [
+    "Self (Marc Quinn)",
+    "Marc Quinn blood head"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gefion_fountain",
+   "name": "Gefion Fountain",
+   "aliases": [
+    "Gefionspringvandet",
+    "Gefion statue"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sun_voyager",
+   "name": "Sun Voyager",
+   "aliases": [
+    "Sólfar",
+    "Sun Voyager (Reykjavík)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_singing_ringing_tree",
+   "name": "The Singing Ringing Tree",
+   "aliases": [
+    "Singing Ringing Tree"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kissing_sailor_statue",
+   "name": "Kissing Sailor statue",
+   "aliases": [
+    "Unconditional Surrender (sculpture)",
+    "Embracing Peace"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "spirit_of_ecstasy",
+   "name": "Spirit of Ecstasy",
+   "aliases": [
+    "Flying Lady",
+    "Rolls-Royce hood ornament",
+    "Spirit of Ecstasy (Rolls-Royce)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "christopher_columbus_monument_barcelona",
+   "name": "Christopher Columbus monument (Barcelona)",
+   "aliases": [
+    "Columbus Monument (Barcelona)",
+    "Mirador de Colom",
+    "Monument a Colom"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "neptune_fountain_bologna",
+   "name": "Neptune Fountain (Bologna)",
+   "aliases": [
+    "Fountain of Neptune (Bologna)",
+    "Fontana del Nettuno (Bologna)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fountain_of_neptune_florence",
+   "name": "Fountain of Neptune (Florence)",
+   "aliases": [
+    "Fontana del Nettuno (Florence)",
+    "Biancone",
+    "Ammannati's Neptune"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "appennine_colossus",
+   "name": "Appennine Colossus",
+   "aliases": [
+    "Colosso dell'Appennino",
+    "Appennino",
+    "Giant of the Apennines"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "triton_fountain",
+   "name": "Triton Fountain",
+   "aliases": [
+    "Fontana del Tritone",
+    "Bernini's Triton"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "saint_longinus_bernini",
+   "name": "Saint Longinus (Bernini)",
+   "aliases": [
+    "Bernini's Longinus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "neptune_and_triton_bernini",
+   "name": "Neptune and Triton (Bernini)",
+   "aliases": [
+    "Neptune and Triton"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dancing_satyr_of_mazara_del_vallo",
+   "name": "Dancing Satyr of Mazara del Vallo",
+   "aliases": [
+    "Satiro Danzante"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "antikythera_youth",
+   "name": "Antikythera Youth",
+   "aliases": [
+    "Ephebe of Antikythera",
+    "Antikythera Ephebe"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ram_in_a_thicket",
+   "name": "Ram in a Thicket",
+   "aliases": [
+    "Ram in the Thicket"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lady_of_auxerre",
+   "name": "Lady of Auxerre",
+   "aliases": [
+    "Auxerre Kore",
+    "Dame d'Auxerre"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nike_of_paionios",
+   "name": "Nike of Paionios",
+   "aliases": [
+    "Nike of Paeonius",
+    "Paionios Nike"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "great_sphinx_of_tanis",
+   "name": "Great Sphinx of Tanis",
+   "aliases": [
+    "Sphinx of Tanis",
+    "Louvre Sphinx"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "statue_of_ramesses_ii_memphis",
+   "name": "Statue of Ramesses II (Memphis)",
+   "aliases": [
+    "Colossus of Ramesses II",
+    "Ramesses II colossus",
+    "Ramses II statue"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "swimming_reindeer",
+   "name": "Swimming Reindeer",
+   "aliases": [
+    "Swimming Reindeer (British Museum)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ain_sakhri_lovers",
+   "name": "Ain Sakhri lovers",
+   "aliases": [
+    "Ain Sakhri figurine",
+    "Ain Sakhri Lovers figurine"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "venus_of_laussel",
+   "name": "Venus of Laussel",
+   "aliases": [
+    "Woman with a Horn",
+    "Venus with a Horn"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "venus_of_lespugue",
+   "name": "Venus of Lespugue",
+   "aliases": [
+    "Lespugue Venus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kouros_of_anavyssos",
+   "name": "Kouros of Anavyssos",
+   "aliases": [
+    "Anavyssos Kouros",
+    "Kroisos Kouros"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "new_york_kouros",
+   "name": "New York Kouros",
+   "aliases": [
+    "Metropolitan Kouros"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "marathon_boy",
+   "name": "Marathon Boy",
+   "aliases": [
+    "Youth of Marathon",
+    "Marathon Youth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "diadumenos",
+   "name": "Diadumenos",
+   "aliases": [
+    "Diadumenus",
+    "Diadoumenos"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sleeping_ariadne",
+   "name": "Sleeping Ariadne",
+   "aliases": [
+    "Vatican Ariadne",
+    "Sleeping Ariadne (Vatican)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "antinous_mondragone",
+   "name": "Antinous Mondragone",
+   "aliases": [
+    "Mondragone Antinous"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bust_of_commodus_as_hercules",
+   "name": "Bust of Commodus as Hercules",
+   "aliases": [
+    "Commodus as Hercules"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gladiator_borghese",
+   "name": "Gladiator Borghese",
+   "aliases": [
+    "Borghese Gladiator"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "crouching_venus",
+   "name": "Crouching Venus",
+   "aliases": [
+    "Lely's Venus",
+    "Crouching Aphrodite"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "esquiline_venus",
+   "name": "Esquiline Venus",
+   "aliases": [
+    "Venus of the Esquiline"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "townley_venus",
+   "name": "Townley Venus",
+   "aliases": [
+    "Townley Venus statue"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lion_gate_mycenae",
+   "name": "Lion Gate (Mycenae)",
+   "aliases": [
+    "Lion Gate of Mycenae",
+    "Mycenae Lion Gate"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "monument_to_the_ghetto_heroes",
+   "name": "Monument to the Ghetto Heroes",
+   "aliases": [
+    "Ghetto Heroes Monument"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pieta_kollwitz",
+   "name": "Pietà (Kollwitz)",
+   "aliases": [
+    "Mother with her Dead Son",
+    "Kollwitz Pietà"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_grieving_parents",
+   "name": "The Grieving Parents",
+   "aliases": [
+    "Grieving Parents (Kollwitz)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "thinker_of_cernavoda",
+   "name": "Thinker of Cernavodă",
+   "aliases": [
+    "Gânditorul de la Hamangia",
+    "Hamangia Thinker",
+    "The Thinker of Hamangia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "veiled_christ",
+   "name": "Veiled Christ",
+   "aliases": [
+    "Cristo velato",
+    "Sanmartino's Veiled Christ"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "veiled_virgin",
+   "name": "Veiled Virgin",
+   "aliases": [
+    "Strazza's Veiled Virgin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "modesty_corradini",
+   "name": "Modesty (Corradini)",
+   "aliases": [
+    "Pudicizia",
+    "Veiled Truth (Corradini)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "farnese_atlas",
+   "name": "Farnese Atlas",
+   "aliases": [
+    "Atlante Farnese"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "duke_of_wellington_statue_glasgow",
+   "name": "Duke of Wellington statue (Glasgow)",
+   "aliases": [
+    "Glasgow cone statue",
+    "Wellington statue with traffic cone"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "silent_sam",
+   "name": "Silent Sam",
+   "aliases": [
+    "Confederate Monument (UNC)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "statue_of_edward_colston",
+   "name": "Statue of Edward Colston",
+   "aliases": [
+    "Edward Colston statue",
+    "Colston statue"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "angel_of_grief",
+   "name": "Angel of Grief",
+   "aliases": [
+    "Angel of Grief (Story)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "statue_of_peace_seoul",
+   "name": "Statue of Peace (Seoul)",
+   "aliases": [
+    "Peace Girl statue",
+    "comfort woman statue (Seoul)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "younger_memnon",
+   "name": "Younger Memnon",
+   "aliases": [
+    "Younger Memnon (Ramesses II)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hoa_hakananai_a",
+   "name": "Hoa Hakananai'a",
+   "aliases": [
+    "Hoa Hakananai'a moai",
+    "British Museum moai"
+   ],
+   "fam": 2
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Mona Lisa",
+   "note": "a painting"
+  },
+  {
+   "name": "The Starry Night",
+   "note": "a painting"
+  },
+  {
+   "name": "Starry Night",
+   "note": "a painting"
+  },
+  {
+   "name": "The Scream",
+   "note": "a painting"
+  },
+  {
+   "name": "The Last Supper",
+   "note": "a mural painting"
+  },
+  {
+   "name": "Last Supper",
+   "note": "a mural painting"
+  },
+  {
+   "name": "Girl with a Pearl Earring",
+   "note": "a painting"
+  },
+  {
+   "name": "The Birth of Venus",
+   "note": "a painting (Botticelli)"
+  },
+  {
+   "name": "Birth of Venus",
+   "note": "a painting (Botticelli)"
+  },
+  {
+   "name": "The Creation of Adam",
+   "note": "a fresco"
+  },
+  {
+   "name": "Creation of Adam",
+   "note": "a fresco"
+  },
+  {
+   "name": "Sistine Chapel ceiling",
+   "note": "frescoes"
+  },
+  {
+   "name": "Sistine Chapel",
+   "note": "a chapel with frescoes"
+  },
+  {
+   "name": "The Last Judgment",
+   "note": "a fresco"
+  },
+  {
+   "name": "Guernica",
+   "note": "a painting"
+  },
+  {
+   "name": "American Gothic",
+   "note": "a painting"
+  },
+  {
+   "name": "The Persistence of Memory",
+   "note": "a painting"
+  },
+  {
+   "name": "Water Lilies",
+   "note": "paintings"
+  },
+  {
+   "name": "The Night Watch",
+   "note": "a painting"
+  },
+  {
+   "name": "Las Meninas",
+   "note": "a painting"
+  },
+  {
+   "name": "The Garden of Earthly Delights",
+   "note": "a painting"
+  },
+  {
+   "name": "The Great Wave off Kanagawa",
+   "note": "a woodblock print"
+  },
+  {
+   "name": "Nighthawks",
+   "note": "a painting"
+  },
+  {
+   "name": "Whistler's Mother",
+   "note": "a painting"
+  },
+  {
+   "name": "The Son of Man",
+   "note": "a painting"
+  },
+  {
+   "name": "Liberty Leading the People",
+   "note": "a painting"
+  },
+  {
+   "name": "The School of Athens",
+   "note": "a fresco"
+  },
+  {
+   "name": "Venus of Urbino",
+   "note": "a painting"
+  },
+  {
+   "name": "Sunflowers",
+   "note": "paintings by Van Gogh"
+  },
+  {
+   "name": "The Kiss (Klimt)",
+   "note": "a painting"
+  },
+  {
+   "name": "Klimt's The Kiss",
+   "note": "a painting"
+  },
+  {
+   "name": "The Arnolfini Portrait",
+   "note": "a painting"
+  },
+  {
+   "name": "Campbell's Soup Cans",
+   "note": "paintings"
+  },
+  {
+   "name": "Bayeux Tapestry",
+   "note": "an embroidery"
+  },
+  {
+   "name": "Eiffel Tower",
+   "note": "a tower, not a sculpture"
+  },
+  {
+   "name": "Taj Mahal",
+   "note": "a mausoleum building"
+  },
+  {
+   "name": "Colosseum",
+   "note": "an amphitheatre"
+  },
+  {
+   "name": "Parthenon",
+   "note": "a temple"
+  },
+  {
+   "name": "Pantheon",
+   "note": "a temple building"
+  },
+  {
+   "name": "Arc de Triomphe",
+   "note": "a triumphal arch"
+  },
+  {
+   "name": "Big Ben",
+   "note": "a clock tower"
+  },
+  {
+   "name": "Leaning Tower of Pisa",
+   "note": "a bell tower"
+  },
+  {
+   "name": "Great Pyramid of Giza",
+   "note": "a pyramid"
+  },
+  {
+   "name": "Pyramids",
+   "note": "buildings"
+  },
+  {
+   "name": "Stonehenge",
+   "note": "a megalithic monument, not a sculpture"
+  },
+  {
+   "name": "Washington Monument",
+   "note": "an obelisk"
+  },
+  {
+   "name": "Cleopatra's Needle",
+   "note": "an obelisk"
+  },
+  {
+   "name": "Luxor Obelisk",
+   "note": "an obelisk"
+  },
+  {
+   "name": "Space Needle",
+   "note": "a tower"
+  },
+  {
+   "name": "Sydney Opera House",
+   "note": "a building"
+  },
+  {
+   "name": "Burj Khalifa",
+   "note": "a building"
+  },
+  {
+   "name": "Golden Gate Bridge",
+   "note": "a bridge"
+  },
+  {
+   "name": "Hollywood Sign",
+   "note": "a sign"
+  },
+  {
+   "name": "Brandenburg Gate",
+   "note": "a gate; its Quadriga is the sculpture"
+  },
+  {
+   "name": "Great Wall of China",
+   "note": "a wall"
+  },
+  {
+   "name": "Machu Picchu",
+   "note": "a city"
+  },
+  {
+   "name": "Petra",
+   "note": "a city"
+  },
+  {
+   "name": "Angkor Wat",
+   "note": "a temple"
+  },
+  {
+   "name": "Hagia Sophia",
+   "note": "a building"
+  },
+  {
+   "name": "Notre-Dame",
+   "note": "a cathedral"
+  },
+  {
+   "name": "Sagrada Família",
+   "note": "a basilica"
+  },
+  {
+   "name": "Jefferson Memorial",
+   "note": "a building"
+  },
+  {
+   "name": "Vietnam Veterans Memorial",
+   "note": "a memorial wall"
+  },
+  {
+   "name": "Michelangelo",
+   "note": "an artist, not a sculpture"
+  },
+  {
+   "name": "Rodin",
+   "note": "an artist"
+  },
+  {
+   "name": "Auguste Rodin",
+   "note": "an artist"
+  },
+  {
+   "name": "Bernini",
+   "note": "an artist"
+  },
+  {
+   "name": "Donatello",
+   "note": "an artist"
+  },
+  {
+   "name": "Canova",
+   "note": "an artist"
+  },
+  {
+   "name": "Brancusi",
+   "note": "an artist"
+  },
+  {
+   "name": "Giacometti",
+   "note": "an artist"
+  },
+  {
+   "name": "Henry Moore",
+   "note": "an artist"
+  },
+  {
+   "name": "Jeff Koons",
+   "note": "an artist"
+  },
+  {
+   "name": "Anish Kapoor",
+   "note": "an artist"
+  },
+  {
+   "name": "Antony Gormley",
+   "note": "an artist"
+  },
+  {
+   "name": "Louise Bourgeois",
+   "note": "an artist"
+  },
+  {
+   "name": "Banksy",
+   "note": "an artist"
+  },
+  {
+   "name": "Leonardo da Vinci",
+   "note": "an artist"
+  },
+  {
+   "name": "Picasso",
+   "note": "an artist"
+  },
+  {
+   "name": "Pablo Picasso",
+   "note": "an artist"
+  },
+  {
+   "name": "Phidias",
+   "note": "an artist"
+  },
+  {
+   "name": "Praxiteles",
+   "note": "an artist"
+  },
+  {
+   "name": "Cellini",
+   "note": "an artist"
+  },
+  {
+   "name": "Damien Hirst",
+   "note": "an artist"
+  },
+  {
+   "name": "Venus",
+   "note": "a goddess or planet"
+  },
+  {
+   "name": "Aphrodite",
+   "note": "a goddess"
+  },
+  {
+   "name": "Zeus",
+   "note": "a god"
+  },
+  {
+   "name": "Athena",
+   "note": "a goddess"
+  },
+  {
+   "name": "Nike",
+   "note": "a goddess or brand"
+  },
+  {
+   "name": "Liberty",
+   "note": "too general"
+  },
+  {
+   "name": "Statue",
+   "note": "too general"
+  },
+  {
+   "name": "Bust",
+   "note": "too general"
+  },
+  {
+   "name": "Sculpture",
+   "note": "too general"
+  },
+  {
+   "name": "Gargoyle",
+   "note": "a type of carving"
+  },
+  {
+   "name": "Totem pole",
+   "note": "a type of carving"
+  },
+  {
+   "name": "Cherub",
+   "note": "a type of figure"
+  },
+  {
+   "name": "Gnome",
+   "note": "garden ornament type"
+  },
+  {
+   "name": "Garden gnome",
+   "note": "garden ornament type"
+  },
+  {
+   "name": "Buddha",
+   "note": "a person"
+  },
+  {
+   "name": "Jesus",
+   "note": "a person"
+  },
+  {
+   "name": "Abraham Lincoln",
+   "note": "a person"
+  },
+  {
+   "name": "Goliath",
+   "note": "a person"
+  },
+  {
+   "name": "Medusa",
+   "note": "a mythical figure"
+  },
+  {
+   "name": "Madame Tussauds",
+   "note": "a wax museum"
+  },
+  {
+   "name": "Wax figure",
+   "note": "a type of object"
+  },
+  {
+   "name": "Mannequin",
+   "note": "a display figure"
+  },
+  {
+   "name": "Oscar",
+   "note": "an award"
+  },
+  {
+   "name": "Liberty Bell",
+   "note": "a bell"
+  },
+  {
+   "name": "Plymouth Rock",
+   "note": "a rock"
+  },
+  {
+   "name": "Uluru",
+   "note": "a rock formation"
+  },
+  {
+   "name": "Mount Rainier",
+   "note": "a mountain"
+  },
+  {
+   "name": "Nefertari",
+   "note": "a queen"
+  },
+  {
+   "name": "Tutankhamun",
+   "note": "a pharaoh"
+  },
+  {
+   "name": "King Tut",
+   "note": "a pharaoh"
+  },
+  {
+   "name": "Mount Everest",
+   "note": "a mountain"
+  },
+  {
+   "name": "Spirit of St. Louis",
+   "note": "an airplane"
+  },
+  {
+   "name": "Ice sculpture",
+   "note": "a type of artwork"
+  },
+  {
+   "name": "Sand castle",
+   "note": "not a named sculpture"
+  },
+  {
+   "name": "Snowman",
+   "note": "not a named sculpture"
+  },
+  {
+   "name": "Il Duomo",
+   "note": "a cathedral"
+  },
+  {
+   "name": "Scream",
+   "note": "a painting"
+  }
+ ],
+ "unsure": [
+  "Terracotta Army (thousands of figures)",
+  "Moai (Easter Island statues, a group)",
+  "Elgin / Parthenon Marbles (a group)",
+  "Trevi Fountain (a sculptural fountain)",
+  "Atomium (a building-like monument)",
+  "Oscar statuette (a trophy design)",
+  "Olmec colossal heads (a group)",
+  "Mask of Tutankhamun (a funerary mask)",
+  "Trajan's Column (relief-carved column)",
+  "Benin Bronzes (a group)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_sculptures",
+  "https://en.wikipedia.org/wiki/List_of_tallest_statues",
+  "https://en.wikipedia.org/wiki/List_of_works_by_Michelangelo",
+  "https://en.wikipedia.org/wiki/List_of_works_by_Gian_Lorenzo_Bernini",
+  "https://en.wikipedia.org/wiki/List_of_works_by_Auguste_Rodin"
+ ]
+}

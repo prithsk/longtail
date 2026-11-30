@@ -1,0 +1,2444 @@
+{
+ "promptId": "ballet",
+ "entries": [
+  {
+   "id": "swan_lake",
+   "name": "Swan Lake",
+   "aliases": [
+    "Le Lac des cygnes",
+    "Lac des cygnes",
+    "El lago de los cisnes",
+    "Schwanensee",
+    "O Lago dos Cisnes",
+    "Il lago dei cigni",
+    "Lebedinoye ozero",
+    "Swan Lake ballet"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "the_nutcracker",
+   "name": "The Nutcracker",
+   "aliases": [
+    "Nutcracker",
+    "Casse-Noisette",
+    "Der Nussknacker",
+    "El cascanueces",
+    "O Quebra-Nozes",
+    "Lo schiaccianoci",
+    "Shchelkunchik",
+    "The Nutcracker ballet",
+    "Nutcraker"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "the_sleeping_beauty",
+   "name": "The Sleeping Beauty",
+   "aliases": [
+    "Sleeping Beauty",
+    "La Belle au bois dormant",
+    "La bella durmiente",
+    "Dornröschen",
+    "A Bela Adormecida",
+    "La bella addormentata nel bosco"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "giselle",
+   "name": "Giselle",
+   "aliases": [
+    "Giselle ou les Wilis",
+    "Gisele",
+    "Giselle ballet"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "romeo_and_juliet",
+   "name": "Romeo and Juliet",
+   "aliases": [
+    "Romeo & Juliet",
+    "Romeo and Juliet ballet",
+    "Roméo et Juliette",
+    "Romeo y Julieta",
+    "Romeo und Julia"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "cinderella",
+   "name": "Cinderella",
+   "aliases": [
+    "Cendrillon",
+    "Zolushka",
+    "Cenicienta"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "don_quixote",
+   "name": "Don Quixote",
+   "aliases": [
+    "Don Quichotte",
+    "Don Quijote",
+    "Don Kikhot"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "the_firebird",
+   "name": "The Firebird",
+   "aliases": [
+    "Firebird",
+    "L'Oiseau de feu",
+    "El pájaro de fuego",
+    "Der Feuervogel",
+    "Zhar-ptitsa"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "the_rite_of_spring",
+   "name": "The Rite of Spring",
+   "aliases": [
+    "Rite of Spring",
+    "Le Sacre du printemps",
+    "Sacre du printemps",
+    "La consagración de la primavera",
+    "Frühlingsopfer",
+    "Vesna svyashchennaya"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "coppelia",
+   "name": "Coppélia",
+   "aliases": [
+    "Coppélia ou la Fille aux yeux d'émail"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "la_bayadere",
+   "name": "La Bayadère",
+   "aliases": [
+    "Bayadère",
+    "The Temple Dancer"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "petrushka",
+   "name": "Petrushka",
+   "aliases": [
+    "Petrouchka",
+    "Petruschka",
+    "Petrushka ballet"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "la_sylphide",
+   "name": "La Sylphide",
+   "aliases": [
+    "The Sylph"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "les_sylphides",
+   "name": "Les Sylphides",
+   "aliases": [
+    "Chopiniana"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "le_corsaire",
+   "name": "Le Corsaire",
+   "aliases": [
+    "The Corsair",
+    "Corsaire"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "spartacus",
+   "name": "Spartacus",
+   "aliases": [
+    "Spartak"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "raymonda",
+   "name": "Raymonda",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "paquita",
+   "name": "Paquita",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "la_fille_mal_gardee",
+   "name": "La Fille mal gardée",
+   "aliases": [
+    "The Wayward Daughter",
+    "Vain Precautions",
+    "The Badly Guarded Daughter"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "daphnis_et_chloe",
+   "name": "Daphnis et Chloé",
+   "aliases": [
+    "Daphnis and Chloe"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "l_apres_midi_d_un_faune",
+   "name": "L'Après-midi d'un faune",
+   "aliases": [
+    "Afternoon of a Faun",
+    "Apres-midi d'un faune",
+    "Prélude à l'après-midi d'un faune ballet"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "appalachian_spring",
+   "name": "Appalachian Spring",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "the_dying_swan",
+   "name": "The Dying Swan",
+   "aliases": [
+    "Dying Swan",
+    "Le Cygne",
+    "La Mort du cygne",
+    "The Swan ballet"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sylvia",
+   "name": "Sylvia",
+   "aliases": [
+    "Sylvia ou la Nymphe de Diane"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "scheherazade",
+   "name": "Scheherazade",
+   "aliases": [
+    "Shéhérazade"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "le_spectre_de_la_rose",
+   "name": "Le Spectre de la rose",
+   "aliases": [
+    "Spectre de la rose",
+    "The Spirit of the Rose",
+    "The Spectre of the Rose"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_red_shoes",
+   "name": "The Red Shoes",
+   "aliases": [
+    "Red Shoes"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "onegin",
+   "name": "Onegin",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "manon",
+   "name": "Manon",
+   "aliases": [
+    "L'Histoire de Manon"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mayerling",
+   "name": "Mayerling",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "les_noces",
+   "name": "Les Noces",
+   "aliases": [
+    "Svadebka"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "apollo",
+   "name": "Apollo",
+   "aliases": [
+    "Apollon musagète",
+    "Apollo Musagetes"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jewels",
+   "name": "Jewels",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "serenade",
+   "name": "Serenade",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "agon",
+   "name": "Agon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rodeo",
+   "name": "Rodeo",
+   "aliases": [
+    "Rodeo: The Courting at Burnt Ranch"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "billy_the_kid",
+   "name": "Billy the Kid",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "fancy_free",
+   "name": "Fancy Free",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "napoli",
+   "name": "Napoli",
+   "aliases": [
+    "Napoli or The Fisherman and His Bride"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "la_esmeralda",
+   "name": "La Esmeralda",
+   "aliases": [
+    "Esmeralda"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_pharaoh_s_daughter",
+   "name": "The Pharaoh's Daughter",
+   "aliases": [
+    "La Fille du Pharaon",
+    "Pharaoh's Daughter"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_little_humpbacked_horse",
+   "name": "The Little Humpbacked Horse",
+   "aliases": [
+    "The Humpbacked Horse",
+    "Konyok-Gorbunok"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "le_pavillon_d_armide",
+   "name": "Le Pavillon d'Armide",
+   "aliases": [
+    "Pavillon d'Armide"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "carnaval",
+   "name": "Carnaval",
+   "aliases": [
+    "Le Carnaval"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cleopatre",
+   "name": "Cléopâtre",
+   "aliases": [
+    "Une Nuit d'Égypte",
+    "Egyptian Nights"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "le_dieu_bleu",
+   "name": "Le Dieu bleu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "narcisse",
+   "name": "Narcisse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "thamar",
+   "name": "Thamar",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jeux",
+   "name": "Jeux",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "parade",
+   "name": "Parade",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pulcinella",
+   "name": "Pulcinella",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "le_chant_du_rossignol",
+   "name": "Le Chant du rossignol",
+   "aliases": [
+    "The Song of the Nightingale"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "les_biches",
+   "name": "Les Biches",
+   "aliases": [
+    "The House Party"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "le_train_bleu",
+   "name": "Le Train bleu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "la_boutique_fantasque",
+   "name": "La Boutique fantasque",
+   "aliases": [
+    "The Magic Toyshop",
+    "The Fantastic Toyshop"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_three_cornered_hat",
+   "name": "The Three-Cornered Hat",
+   "aliases": [
+    "El sombrero de tres picos",
+    "Le Tricorne",
+    "Three Cornered Hat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "el_amor_brujo",
+   "name": "El amor brujo",
+   "aliases": [
+    "Love, the Magician",
+    "Love the Sorcerer"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_prodigal_son",
+   "name": "The Prodigal Son",
+   "aliases": [
+    "Le Fils prodigue",
+    "Prodigal Son"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "le_bal",
+   "name": "Le Bal",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "les_presages",
+   "name": "Les Présages",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "choreartium",
+   "name": "Choreartium",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "le_baiser_de_la_fee",
+   "name": "Le Baiser de la fée",
+   "aliases": [
+    "The Fairy's Kiss"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jeu_de_cartes",
+   "name": "Jeu de cartes",
+   "aliases": [
+    "Card Game",
+    "The Card Party"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "orpheus",
+   "name": "Orpheus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "the_cage",
+   "name": "The Cage",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "the_four_temperaments",
+   "name": "The Four Temperaments",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "symphony_in_c",
+   "name": "Symphony in C",
+   "aliases": [
+    "Le Palais de cristal"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "theme_and_variations",
+   "name": "Theme and Variations",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "concerto_barocco",
+   "name": "Concerto Barocco",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "stars_and_stripes",
+   "name": "Stars and Stripes",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "western_symphony",
+   "name": "Western Symphony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "who_cares",
+   "name": "Who Cares?",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "vienna_waltzes",
+   "name": "Vienna Waltzes",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "union_jack",
+   "name": "Union Jack",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "liebeslieder_walzer",
+   "name": "Liebeslieder Walzer",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ballo_della_regina",
+   "name": "Ballo della Regina",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "allegro_brillante",
+   "name": "Allegro Brillante",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mozartiana",
+   "name": "Mozartiana",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "brahms_schoenberg_quartet",
+   "name": "Brahms–Schoenberg Quartet",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "davidsbundlertanze",
+   "name": "Davidsbündlertänze",
+   "aliases": [
+    "Robert Schumann's Davidsbündlertänze"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "duo_concertant",
+   "name": "Duo Concertant",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "episodes",
+   "name": "Episodes",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ivesiana",
+   "name": "Ivesiana",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "monumentum_pro_gesualdo",
+   "name": "Monumentum pro Gesualdo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "movements_for_piano_and_orchestra",
+   "name": "Movements for Piano and Orchestra",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "scotch_symphony",
+   "name": "Scotch Symphony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "symphony_in_three_movements",
+   "name": "Symphony in Three Movements",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "stravinsky_violin_concerto",
+   "name": "Stravinsky Violin Concerto",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tschaikovsky_pas_de_deux",
+   "name": "Tschaikovsky Pas de Deux",
+   "aliases": [
+    "Tchaikovsky Pas de Deux"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "la_valse",
+   "name": "La Valse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "la_sonnambula",
+   "name": "La Sonnambula",
+   "aliases": [
+    "La Somnambule",
+    "Night Shadow"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bugaku",
+   "name": "Bugaku",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "harlequinade",
+   "name": "Harlequinade",
+   "aliases": [
+    "Les Millions d'Arlequin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dances_at_a_gathering",
+   "name": "Dances at a Gathering",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "in_the_night",
+   "name": "In the Night",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "the_concert",
+   "name": "The Concert",
+   "aliases": [
+    "The Concert (or, The Perils of Everybody)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "interplay",
+   "name": "Interplay",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "glass_pieces",
+   "name": "Glass Pieces",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "the_goldberg_variations",
+   "name": "The Goldberg Variations",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "other_dances",
+   "name": "Other Dances",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "opus_jazz",
+   "name": "Opus Jazz",
+   "aliases": [
+    "N.Y. Export: Opus Jazz",
+    "NY Export Op. Jazz"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "west_side_story_suite",
+   "name": "West Side Story Suite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "fall_river_legend",
+   "name": "Fall River Legend",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pillar_of_fire",
+   "name": "Pillar of Fire",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jardin_aux_lilas",
+   "name": "Jardin aux lilas",
+   "aliases": [
+    "Lilac Garden"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dark_elegies",
+   "name": "Dark Elegies",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "the_green_table",
+   "name": "The Green Table",
+   "aliases": [
+    "Der grüne Tisch"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "triadic_ballet",
+   "name": "Triadic Ballet",
+   "aliases": [
+    "Triadisches Ballett"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_miraculous_mandarin",
+   "name": "The Miraculous Mandarin",
+   "aliases": [
+    "A csodálatos mandarin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_wooden_prince",
+   "name": "The Wooden Prince",
+   "aliases": [
+    "A fából faragott királyfi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "estancia",
+   "name": "Estancia",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "the_creatures_of_prometheus",
+   "name": "The Creatures of Prometheus",
+   "aliases": [
+    "Die Geschöpfe des Prometheus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "flower_festival_in_genzano",
+   "name": "Flower Festival in Genzano",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "a_folk_tale",
+   "name": "A Folk Tale",
+   "aliases": [
+    "Et Folkesagn"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "konservatoriet",
+   "name": "Konservatoriet",
+   "aliases": [
+    "Le Conservatoire"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "etudes",
+   "name": "Études",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pas_de_quatre",
+   "name": "Pas de Quatre",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ondine",
+   "name": "Ondine",
+   "aliases": [
+    "Undine"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "les_patineurs",
+   "name": "Les Patineurs",
+   "aliases": [
+    "The Skaters"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "facade",
+   "name": "Façade",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "checkmate",
+   "name": "Checkmate",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "job_a_masque_for_dancing",
+   "name": "Job: A Masque for Dancing",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "the_rake_s_progress",
+   "name": "The Rake's Progress",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "les_rendezvous",
+   "name": "Les Rendezvous",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "symphonic_variations",
+   "name": "Symphonic Variations",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "a_month_in_the_country",
+   "name": "A Month in the Country",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "marguerite_and_armand",
+   "name": "Marguerite and Armand",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "the_dream",
+   "name": "The Dream",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "monotones",
+   "name": "Monotones",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "enigma_variations",
+   "name": "Enigma Variations",
+   "aliases": [
+    "Enigma Variations (My Friends Pictured Within)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "birthday_offering",
+   "name": "Birthday Offering",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "homage_to_the_queen",
+   "name": "Homage to the Queen",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tiresias",
+   "name": "Tiresias",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "horoscope",
+   "name": "Horoscope",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pineapple_poll",
+   "name": "Pineapple Poll",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "elite_syncopations",
+   "name": "Elite Syncopations",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "song_of_the_earth",
+   "name": "Song of the Earth",
+   "aliases": [
+    "Das Lied von der Erde ballet"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "anastasia",
+   "name": "Anastasia",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "isadora",
+   "name": "Isadora",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "the_judas_tree",
+   "name": "The Judas Tree",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "winter_dreams",
+   "name": "Winter Dreams",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gaite_parisienne",
+   "name": "Gaîté Parisienne",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "graduation_ball",
+   "name": "Graduation Ball",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "le_beau_danube",
+   "name": "Le Beau Danube",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "le_jeune_homme_et_la_mort",
+   "name": "Le Jeune Homme et la Mort",
+   "aliases": [
+    "The Young Man and Death"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "carmen",
+   "name": "Carmen",
+   "aliases": [
+    "Carmen (Petit)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "carmen_suite",
+   "name": "Carmen Suite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "notre_dame_de_paris",
+   "name": "Notre-Dame de Paris",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "the_fountain_of_bakhchisarai",
+   "name": "The Fountain of Bakhchisarai",
+   "aliases": [
+    "Bakhchisaraysky fontan",
+    "Fountain of Bakhchisaray"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_flames_of_paris",
+   "name": "The Flames of Paris",
+   "aliases": [
+    "Flames of Paris",
+    "Plamya Parizha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_bright_stream",
+   "name": "The Bright Stream",
+   "aliases": [
+    "The Limpid Stream",
+    "Svetly ruchey"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_golden_age",
+   "name": "The Golden Age",
+   "aliases": [
+    "Zolotoy vek"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_bolt",
+   "name": "The Bolt",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "the_red_poppy",
+   "name": "The Red Poppy",
+   "aliases": [
+    "The Red Flower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gayane",
+   "name": "Gayane",
+   "aliases": [
+    "Gayaneh",
+    "Gayne"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "laurencia",
+   "name": "Laurencia",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "the_stone_flower",
+   "name": "The Stone Flower",
+   "aliases": [
+    "The Tale of the Stone Flower",
+    "Kamenny tsvetok"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_legend_of_love",
+   "name": "The Legend of Love",
+   "aliases": [
+    "Legend of Love"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "anna_karenina",
+   "name": "Anna Karenina",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "the_seagull",
+   "name": "The Seagull",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "red_detachment_of_women",
+   "name": "Red Detachment of Women",
+   "aliases": [
+    "The Red Detachment of Women"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_seasons",
+   "name": "The Seasons",
+   "aliases": [
+    "Les Saisons"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_talisman",
+   "name": "The Talisman",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "the_magic_mirror",
+   "name": "The Magic Mirror",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "the_enchanted_forest",
+   "name": "The Enchanted Forest",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "the_awakening_of_flora",
+   "name": "The Awakening of Flora",
+   "aliases": [
+    "Le Réveil de Flore"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_daughter_of_the_snows",
+   "name": "The Daughter of the Snows",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kalkabrino",
+   "name": "Kalkabrino",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mlada",
+   "name": "Mlada",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "roxana",
+   "name": "Roxana",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "zoraiya",
+   "name": "Zoraiya",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "fiametta",
+   "name": "Fiametta",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "the_bandits",
+   "name": "The Bandits",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "la_peri",
+   "name": "La Péri",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "la_source",
+   "name": "La Source",
+   "aliases": [
+    "Naïla"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "le_papillon",
+   "name": "Le Papillon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "la_vivandiere",
+   "name": "La Vivandière",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "catarina",
+   "name": "Catarina",
+   "aliases": [
+    "Catarina, ou La Fille du bandit"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "le_diable_boiteux",
+   "name": "Le Diable boiteux",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "le_diable_a_quatre",
+   "name": "Le Diable à quatre",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "la_fille_du_danube",
+   "name": "La Fille du Danube",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "la_fille_de_marbre",
+   "name": "La Fille de marbre",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "les_deux_pigeons",
+   "name": "Les Deux Pigeons",
+   "aliases": [
+    "The Two Pigeons"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "le_diable_amoureux",
+   "name": "Le Diable amoureux",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "flore_et_zephire",
+   "name": "Flore et Zéphire",
+   "aliases": [
+    "Zephyr and Flora"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ballet_comique_de_la_reine",
+   "name": "Ballet Comique de la Reine",
+   "aliases": [
+    "Balet comique de la Royne"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ballet_royal_de_la_nuit",
+   "name": "Ballet Royal de la Nuit",
+   "aliases": [
+    "Ballet de la Nuit"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "il_ballo_delle_ingrate",
+   "name": "Il ballo delle ingrate",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "les_petits_riens",
+   "name": "Les petits riens",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "la_creation_du_monde",
+   "name": "La Création du monde",
+   "aliases": [
+    "The Creation of the World"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "l_homme_et_son_desir",
+   "name": "L'Homme et son désir",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "relache",
+   "name": "Relâche",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mercure",
+   "name": "Mercure",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "les_maries_de_la_tour_eiffel",
+   "name": "Les Mariés de la tour Eiffel",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "le_b_uf_sur_le_toit",
+   "name": "Le Bœuf sur le toit",
+   "aliases": [
+    "Le Boeuf sur le toit"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "le_pas_d_acier",
+   "name": "Le Pas d'acier",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chout",
+   "name": "Chout",
+   "aliases": [
+    "The Buffoon"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "les_animaux_modeles",
+   "name": "Les Animaux modèles",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bacchus_et_ariane",
+   "name": "Bacchus et Ariane",
+   "aliases": [
+    "Bacchus and Ariadne"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_spider_s_feast",
+   "name": "The Spider's Feast",
+   "aliases": [
+    "Le Festin de l'araignée"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cydalise_et_le_chevre_pied",
+   "name": "Cydalise et le Chèvre-pied",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "josephslegende",
+   "name": "Josephslegende",
+   "aliases": [
+    "The Legend of Joseph"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "schlagobers",
+   "name": "Schlagobers",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "harnasie",
+   "name": "Harnasie",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pan_twardowski",
+   "name": "Pan Twardowski",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "spalicek",
+   "name": "Špalíček",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "okon_fuoko",
+   "name": "Okon Fuoko",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "baldurs_draumar",
+   "name": "Baldurs draumar",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "maiden_tower",
+   "name": "Maiden Tower",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "seven_beauties",
+   "name": "Seven Beauties",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "leyli_and_majnun",
+   "name": "Leyli and Majnun",
+   "aliases": [
+    "Leili and Majnun"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_path_of_thunder",
+   "name": "The Path of Thunder",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "babek",
+   "name": "Babek",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "the_prince_of_the_pagodas",
+   "name": "The Prince of the Pagodas",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "miracle_in_the_gorbals",
+   "name": "Miracle in the Gorbals",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "adam_zero",
+   "name": "Adam Zero",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "corroboree",
+   "name": "Corroboree",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "astarte",
+   "name": "Astarte",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "deuce_coupe",
+   "name": "Deuce Coupe",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "push_comes_to_shove",
+   "name": "Push Comes to Shove",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "in_the_upper_room",
+   "name": "In the Upper Room",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nine_sinatra_songs",
+   "name": "Nine Sinatra Songs",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "the_hard_nut",
+   "name": "The Hard Nut",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "still_life_at_the_penguin_cafe",
+   "name": "Still Life at the Penguin Cafe",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "in_the_middle_somewhat_elevated",
+   "name": "In the Middle, Somewhat Elevated",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "artifact",
+   "name": "Artifact",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "impressing_the_czar",
+   "name": "Impressing the Czar",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "petite_mort",
+   "name": "Petite Mort",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bella_figura",
+   "name": "Bella Figura",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kaguyahime",
+   "name": "Kaguyahime",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "the_lady_of_the_camellias",
+   "name": "The Lady of the Camellias",
+   "aliases": [
+    "Die Kameliendame",
+    "La Dame aux camélias (ballet)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "le_parc",
+   "name": "Le Parc",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "car_man",
+   "name": "Car Man",
+   "aliases": [
+    "The Car Man"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "alice_s_adventures_in_wonderland",
+   "name": "Alice's Adventures in Wonderland",
+   "aliases": [
+    "Alice in Wonderland (ballet)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_winter_s_tale",
+   "name": "The Winter's Tale",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "like_water_for_chocolate",
+   "name": "Like Water for Chocolate",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "woolf_works",
+   "name": "Woolf Works",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chroma",
+   "name": "Chroma",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "infra",
+   "name": "Infra",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "polyphonia",
+   "name": "Polyphonia",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "after_the_rain",
+   "name": "After the Rain",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "frankenstein",
+   "name": "Frankenstein",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "the_most_incredible_thing",
+   "name": "The Most Incredible Thing",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ocean_s_kingdom",
+   "name": "Ocean's Kingdom",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "radio_and_juliet",
+   "name": "Radio and Juliet",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "blake_works_i",
+   "name": "Blake Works I",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "outlier",
+   "name": "Outlier",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "the_times_are_racing",
+   "name": "The Times Are Racing",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bayou",
+   "name": "Bayou",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jazz_calendar",
+   "name": "Jazz Calendar",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "the_invitation",
+   "name": "The Invitation",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "las_hermanas",
+   "name": "Las Hermanas",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "les_fetes_chinoises",
+   "name": "Les Fêtes chinoises",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ballet_egyptien",
+   "name": "Ballet égyptien",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "grand_pas_classique",
+   "name": "Grand Pas Classique",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "diana_and_actaeon",
+   "name": "Diana and Actaeon",
+   "aliases": [],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Tango",
+   "note": "a dance style"
+  },
+  {
+   "name": "Waltz",
+   "note": "a dance style"
+  },
+  {
+   "name": "Salsa",
+   "note": "a dance style"
+  },
+  {
+   "name": "Foxtrot",
+   "note": "a dance style"
+  },
+  {
+   "name": "Quickstep",
+   "note": "a dance style"
+  },
+  {
+   "name": "Cha-cha",
+   "note": "a dance style"
+  },
+  {
+   "name": "Rumba",
+   "note": "a dance style"
+  },
+  {
+   "name": "Samba",
+   "note": "a dance style"
+  },
+  {
+   "name": "Flamenco",
+   "note": "a dance style"
+  },
+  {
+   "name": "Tap",
+   "note": "a dance style"
+  },
+  {
+   "name": "Tap dance",
+   "note": "a dance style"
+  },
+  {
+   "name": "Jazz",
+   "note": "a dance style"
+  },
+  {
+   "name": "Jazz dance",
+   "note": "a dance style"
+  },
+  {
+   "name": "Hip hop",
+   "note": "a dance style"
+  },
+  {
+   "name": "Breakdance",
+   "note": "a dance style"
+  },
+  {
+   "name": "Contemporary",
+   "note": "a dance style"
+  },
+  {
+   "name": "Contemporary dance",
+   "note": "a dance style"
+  },
+  {
+   "name": "Modern dance",
+   "note": "a dance style"
+  },
+  {
+   "name": "Ballroom",
+   "note": "a dance style"
+  },
+  {
+   "name": "Polka",
+   "note": "a dance style"
+  },
+  {
+   "name": "Mazurka",
+   "note": "a dance style"
+  },
+  {
+   "name": "Polonaise",
+   "note": "a dance style"
+  },
+  {
+   "name": "Minuet",
+   "note": "a dance style"
+  },
+  {
+   "name": "Gavotte",
+   "note": "a dance style"
+  },
+  {
+   "name": "Can-can",
+   "note": "a dance style"
+  },
+  {
+   "name": "Charleston",
+   "note": "a dance style"
+  },
+  {
+   "name": "Tarantella",
+   "note": "a dance style"
+  },
+  {
+   "name": "Jive",
+   "note": "a dance style"
+  },
+  {
+   "name": "Swing",
+   "note": "a dance style"
+  },
+  {
+   "name": "Lindy Hop",
+   "note": "a dance style"
+  },
+  {
+   "name": "Paso doble",
+   "note": "a dance style"
+  },
+  {
+   "name": "Fandango",
+   "note": "a dance style"
+  },
+  {
+   "name": "Sarabande",
+   "note": "a dance style"
+  },
+  {
+   "name": "Bharatanatyam",
+   "note": "an Indian dance style"
+  },
+  {
+   "name": "Kathak",
+   "note": "an Indian dance style"
+  },
+  {
+   "name": "Hula",
+   "note": "a dance style"
+  },
+  {
+   "name": "Irish dance",
+   "note": "a dance style"
+  },
+  {
+   "name": "Riverdance",
+   "note": "an Irish dance stage show, not a ballet"
+  },
+  {
+   "name": "Lord of the Dance",
+   "note": "an Irish dance stage show, not a ballet"
+  },
+  {
+   "name": "Classical ballet",
+   "note": "a style, not a named ballet"
+  },
+  {
+   "name": "Romantic ballet",
+   "note": "a style, not a named ballet"
+  },
+  {
+   "name": "Neoclassical ballet",
+   "note": "a style, not a named ballet"
+  },
+  {
+   "name": "Ballet",
+   "note": "the art form, not a named ballet"
+  },
+  {
+   "name": "Pas de deux",
+   "note": "a ballet term, not a named ballet"
+  },
+  {
+   "name": "Pirouette",
+   "note": "a ballet step"
+  },
+  {
+   "name": "Plié",
+   "note": "a ballet step"
+  },
+  {
+   "name": "Arabesque",
+   "note": "a ballet position"
+  },
+  {
+   "name": "Jeté",
+   "note": "a ballet step"
+  },
+  {
+   "name": "Grand jeté",
+   "note": "a ballet step"
+  },
+  {
+   "name": "Fouetté",
+   "note": "a ballet step"
+  },
+  {
+   "name": "Entrechat",
+   "note": "a ballet step"
+  },
+  {
+   "name": "Chassé",
+   "note": "a ballet step"
+  },
+  {
+   "name": "Relevé",
+   "note": "a ballet step"
+  },
+  {
+   "name": "Pointe",
+   "note": "a ballet technique"
+  },
+  {
+   "name": "Tutu",
+   "note": "a costume"
+  },
+  {
+   "name": "Pointe shoes",
+   "note": "footwear"
+  },
+  {
+   "name": "Barre",
+   "note": "equipment"
+  },
+  {
+   "name": "La Traviata",
+   "note": "an opera"
+  },
+  {
+   "name": "Carmen (opera)",
+   "note": "an opera"
+  },
+  {
+   "name": "Aida",
+   "note": "an opera"
+  },
+  {
+   "name": "Madama Butterfly",
+   "note": "an opera"
+  },
+  {
+   "name": "Tosca",
+   "note": "an opera"
+  },
+  {
+   "name": "La Bohème",
+   "note": "an opera"
+  },
+  {
+   "name": "Turandot",
+   "note": "an opera"
+  },
+  {
+   "name": "Rigoletto",
+   "note": "an opera"
+  },
+  {
+   "name": "Don Giovanni",
+   "note": "an opera"
+  },
+  {
+   "name": "The Marriage of Figaro",
+   "note": "an opera"
+  },
+  {
+   "name": "The Barber of Seville",
+   "note": "an opera"
+  },
+  {
+   "name": "Tannhäuser",
+   "note": "an opera"
+  },
+  {
+   "name": "Der Ring des Nibelungen",
+   "note": "an opera cycle"
+  },
+  {
+   "name": "Lohengrin",
+   "note": "an opera"
+  },
+  {
+   "name": "Fidelio",
+   "note": "an opera"
+  },
+  {
+   "name": "Nabucco",
+   "note": "an opera"
+  },
+  {
+   "name": "Otello",
+   "note": "an opera"
+  },
+  {
+   "name": "Prince Igor",
+   "note": "an opera (its Polovtsian Dances are often danced)"
+  },
+  {
+   "name": "Boris Godunov",
+   "note": "an opera"
+  },
+  {
+   "name": "The Queen of Spades",
+   "note": "an opera"
+  },
+  {
+   "name": "Pagliacci",
+   "note": "an opera"
+  },
+  {
+   "name": "Porgy and Bess",
+   "note": "an opera"
+  },
+  {
+   "name": "Cats",
+   "note": "a musical"
+  },
+  {
+   "name": "The Phantom of the Opera",
+   "note": "a musical"
+  },
+  {
+   "name": "Phantom of the Opera",
+   "note": "a musical"
+  },
+  {
+   "name": "Les Misérables",
+   "note": "a musical"
+  },
+  {
+   "name": "Chicago",
+   "note": "a musical"
+  },
+  {
+   "name": "A Chorus Line",
+   "note": "a musical"
+  },
+  {
+   "name": "Billy Elliot",
+   "note": "a film and musical"
+  },
+  {
+   "name": "Fame",
+   "note": "a film and musical"
+  },
+  {
+   "name": "Hamilton",
+   "note": "a musical"
+  },
+  {
+   "name": "Wicked",
+   "note": "a musical"
+  },
+  {
+   "name": "The Lion King",
+   "note": "a film and musical"
+  },
+  {
+   "name": "West Side Story",
+   "note": "a musical; the ballet is West Side Story Suite"
+  },
+  {
+   "name": "Oklahoma!",
+   "note": "a musical"
+  },
+  {
+   "name": "Cabaret",
+   "note": "a musical"
+  },
+  {
+   "name": "Mamma Mia!",
+   "note": "a musical"
+  },
+  {
+   "name": "Dirty Dancing",
+   "note": "a film"
+  },
+  {
+   "name": "Black Swan",
+   "note": "a film"
+  },
+  {
+   "name": "Center Stage",
+   "note": "a film"
+  },
+  {
+   "name": "Step Up",
+   "note": "a film"
+  },
+  {
+   "name": "Flashdance",
+   "note": "a film"
+  },
+  {
+   "name": "Footloose",
+   "note": "a film"
+  },
+  {
+   "name": "Saturday Night Fever",
+   "note": "a film"
+  },
+  {
+   "name": "Fantasia",
+   "note": "a film"
+  },
+  {
+   "name": "The Blue Danube",
+   "note": "a waltz"
+  },
+  {
+   "name": "Messiah",
+   "note": "an oratorio"
+  },
+  {
+   "name": "Moonlight Sonata",
+   "note": "a piano sonata"
+  },
+  {
+   "name": "Für Elise",
+   "note": "a piano piece"
+  },
+  {
+   "name": "Clair de lune",
+   "note": "a piano piece"
+  },
+  {
+   "name": "1812 Overture",
+   "note": "an orchestral piece"
+  },
+  {
+   "name": "Ride of the Valkyries",
+   "note": "an opera excerpt"
+  },
+  {
+   "name": "Eine kleine Nachtmusik",
+   "note": "a serenade"
+  },
+  {
+   "name": "Rudolf Nureyev",
+   "note": "a dancer"
+  },
+  {
+   "name": "Mikhail Baryshnikov",
+   "note": "a dancer"
+  },
+  {
+   "name": "Anna Pavlova",
+   "note": "a dancer"
+  },
+  {
+   "name": "Vaslav Nijinsky",
+   "note": "a dancer"
+  },
+  {
+   "name": "Margot Fonteyn",
+   "note": "a dancer"
+  },
+  {
+   "name": "Misty Copeland",
+   "note": "a dancer"
+  },
+  {
+   "name": "Sylvie Guillem",
+   "note": "a dancer"
+  },
+  {
+   "name": "George Balanchine",
+   "note": "a choreographer"
+  },
+  {
+   "name": "Marius Petipa",
+   "note": "a choreographer"
+  },
+  {
+   "name": "Frederick Ashton",
+   "note": "a choreographer"
+  },
+  {
+   "name": "Kenneth MacMillan",
+   "note": "a choreographer"
+  },
+  {
+   "name": "Jerome Robbins",
+   "note": "a choreographer"
+  },
+  {
+   "name": "Martha Graham",
+   "note": "a modern dance choreographer"
+  },
+  {
+   "name": "Pina Bausch",
+   "note": "a choreographer"
+  },
+  {
+   "name": "Matthew Bourne",
+   "note": "a choreographer"
+  },
+  {
+   "name": "Sergei Diaghilev",
+   "note": "an impresario"
+  },
+  {
+   "name": "Tchaikovsky",
+   "note": "a composer"
+  },
+  {
+   "name": "Stravinsky",
+   "note": "a composer"
+  },
+  {
+   "name": "Prokofiev",
+   "note": "a composer"
+  },
+  {
+   "name": "Bolshoi",
+   "note": "a ballet company"
+  },
+  {
+   "name": "Bolshoi Ballet",
+   "note": "a ballet company"
+  },
+  {
+   "name": "Mariinsky",
+   "note": "a ballet company"
+  },
+  {
+   "name": "Kirov",
+   "note": "a ballet company"
+  },
+  {
+   "name": "Royal Ballet",
+   "note": "a ballet company"
+  },
+  {
+   "name": "American Ballet Theatre",
+   "note": "a ballet company"
+  },
+  {
+   "name": "New York City Ballet",
+   "note": "a ballet company"
+  },
+  {
+   "name": "Paris Opera Ballet",
+   "note": "a ballet company"
+  },
+  {
+   "name": "Ballets Russes",
+   "note": "a ballet company"
+  },
+  {
+   "name": "Joffrey Ballet",
+   "note": "a ballet company"
+  },
+  {
+   "name": "Swan Song",
+   "note": "an idiom"
+  },
+  {
+   "name": "Swan Princess",
+   "note": "an animated film"
+  },
+  {
+   "name": "The Swan Princess",
+   "note": "an animated film"
+  },
+  {
+   "name": "Barbie of Swan Lake",
+   "note": "an animated film"
+  },
+  {
+   "name": "Barbie in the Nutcracker",
+   "note": "an animated film"
+  },
+  {
+   "name": "Angelina Ballerina",
+   "note": "a children's book series"
+  },
+  {
+   "name": "Ballerina",
+   "note": "a dancer, and a film"
+  },
+  {
+   "name": "Tiny Dancer",
+   "note": "a song"
+  },
+  {
+   "name": "Thriller",
+   "note": "a music video"
+  },
+  {
+   "name": "Gangnam Style",
+   "note": "a song"
+  },
+  {
+   "name": "Macarena",
+   "note": "a song and dance"
+  },
+  {
+   "name": "Cotton-Eye Joe",
+   "note": "a song and line dance"
+  },
+  {
+   "name": "Clara",
+   "note": "a character in The Nutcracker"
+  },
+  {
+   "name": "Odette",
+   "note": "a character in Swan Lake"
+  },
+  {
+   "name": "Odile",
+   "note": "a character in Swan Lake"
+  },
+  {
+   "name": "Sugar Plum Fairy",
+   "note": "a character in The Nutcracker"
+  },
+  {
+   "name": "Aurora",
+   "note": "a character in The Sleeping Beauty"
+  },
+  {
+   "name": "Siegfried",
+   "note": "a character in Swan Lake and Wagner opera"
+  },
+  {
+   "name": "Lady Gaga",
+   "note": "a singer"
+  }
+ ],
+ "unsure": [
+  "Boléro",
+  "Bolero",
+  "Carmina Burana",
+  "Peter and the Wolf",
+  "Revelations",
+  "The Magic Flute",
+  "Eugene Onegin",
+  "Carousel",
+  "Hansel and Gretel",
+  "Square Dance",
+  "Chaconne"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_ballets_by_title",
+  "https://en.wikipedia.org/wiki/List_of_ballets_by_George_Balanchine"
+ ]
+}

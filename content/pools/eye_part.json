@@ -1,0 +1,1604 @@
+{
+ "promptId": "eye_part",
+ "entries": [
+  {
+   "id": "pupil",
+   "name": "Pupil",
+   "aliases": [
+    "pupila",
+    "pupille",
+    "Pupille",
+    "pupilla"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "iris",
+   "name": "Iris",
+   "aliases": [
+    "iride",
+    "iris of the eye"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "retina",
+   "name": "Retina",
+   "aliases": [
+    "rétine",
+    "Netzhaut",
+    "retine"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "cornea",
+   "name": "Cornea",
+   "aliases": [
+    "córnea",
+    "cornée",
+    "Hornhaut",
+    "cornee",
+    "cornia",
+    "corena"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "lens",
+   "name": "Lens",
+   "aliases": [
+    "crystalline lens",
+    "cristalino",
+    "cristallin",
+    "lente",
+    "lense",
+    "eye lens",
+    "ocular lens"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "eyelid",
+   "name": "Eyelid",
+   "aliases": [
+    "palpebra",
+    "palpebrae",
+    "eye lid",
+    "párpado",
+    "paupière",
+    "Augenlid",
+    "pálpebra",
+    "palpebra"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "eyelash",
+   "name": "Eyelash",
+   "aliases": [
+    "lashes",
+    "eye lash",
+    "pestaña",
+    "cil",
+    "Wimper",
+    "cílio",
+    "ciglio"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "sclera",
+   "name": "Sclera",
+   "aliases": [
+    "white of the eye",
+    "eye white",
+    "sclerotic",
+    "sclerotic coat",
+    "esclerótica",
+    "sclérotique",
+    "Lederhaut",
+    "sclere"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "optic_nerve",
+   "name": "Optic nerve",
+   "aliases": [
+    "nervio óptico",
+    "nerf optique",
+    "Sehnerv",
+    "nervo óptico",
+    "second cranial nerve",
+    "cranial nerve II",
+    "CN II"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "tear_duct",
+   "name": "Tear duct",
+   "aliases": [
+    "lacrimal duct",
+    "lachrymal duct",
+    "tear ducts"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lacrimal_gland",
+   "name": "Lacrimal gland",
+   "aliases": [
+    "tear gland",
+    "lachrymal gland",
+    "glándula lagrimal",
+    "glande lacrymale",
+    "Tränendrüse"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "conjunctiva",
+   "name": "Conjunctiva",
+   "aliases": [
+    "conjuntiva",
+    "conjonctive",
+    "Bindehaut",
+    "conjunctival membrane"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "macula",
+   "name": "Macula",
+   "aliases": [
+    "macula lutea",
+    "yellow spot",
+    "mácula"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "fovea",
+   "name": "Fovea",
+   "aliases": [
+    "fovea centralis",
+    "central fovea"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "optic_disc",
+   "name": "Optic disc",
+   "aliases": [
+    "optic disk",
+    "blind spot",
+    "optic nerve head",
+    "optic papilla",
+    "punctum caecum",
+    "mancha ciega",
+    "tache aveugle",
+    "blinder Fleck"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "vitreous_humor",
+   "name": "Vitreous humor",
+   "aliases": [
+    "vitreous humour",
+    "vitreous",
+    "vitreous body",
+    "vitreous gel",
+    "humor vítreo",
+    "corps vitré",
+    "Glaskörper"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "aqueous_humor",
+   "name": "Aqueous humor",
+   "aliases": [
+    "aqueous humour",
+    "aqueous",
+    "humor acuoso",
+    "humeur aqueuse",
+    "Kammerwasser"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "rods",
+   "name": "Rods",
+   "aliases": [
+    "rod cells",
+    "bastones",
+    "bâtonnets",
+    "Stäbchen"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cones",
+   "name": "Cones",
+   "aliases": [
+    "cone cells",
+    "conos",
+    "cônes",
+    "Zapfen"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "choroid",
+   "name": "Choroid",
+   "aliases": [
+    "choroid coat",
+    "choroidea",
+    "chorioid",
+    "coroides",
+    "choroïde",
+    "Aderhaut"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ciliary_body",
+   "name": "Ciliary body",
+   "aliases": [
+    "cuerpo ciliar",
+    "corps ciliaire",
+    "Ziliarkörper"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ciliary_muscle",
+   "name": "Ciliary muscle",
+   "aliases": [
+    "músculo ciliar",
+    "muscle ciliaire"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "photoreceptors",
+   "name": "Photoreceptors",
+   "aliases": [
+    "photoreceptor cells",
+    "photoreceptor"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "uvea",
+   "name": "Uvea",
+   "aliases": [
+    "uveal tract",
+    "vascular tunic",
+    "úvea"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "zonules",
+   "name": "Zonules",
+   "aliases": [
+    "zonule of Zinn",
+    "zonular fibers",
+    "zonular fibres",
+    "suspensory ligaments of the lens",
+    "suspensory ligament of the lens",
+    "ciliary zonule",
+    "zonule"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "anterior_chamber",
+   "name": "Anterior chamber",
+   "aliases": [
+    "front chamber"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "posterior_chamber",
+   "name": "Posterior chamber",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "vitreous_chamber",
+   "name": "Vitreous chamber",
+   "aliases": [
+    "vitreous cavity"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lacrimal_sac",
+   "name": "Lacrimal sac",
+   "aliases": [
+    "tear sac",
+    "lachrymal sac",
+    "dacryocyst"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nasolacrimal_duct",
+   "name": "Nasolacrimal duct",
+   "aliases": [
+    "nasal lacrimal duct",
+    "nasolachrymal duct"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lacrimal_puncta",
+   "name": "Lacrimal puncta",
+   "aliases": [
+    "lacrimal punctum",
+    "tear punctum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lacrimal_canaliculi",
+   "name": "Lacrimal canaliculi",
+   "aliases": [
+    "lacrimal canaliculus",
+    "lacrimal canals"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tear_film",
+   "name": "Tear film",
+   "aliases": [
+    "precorneal tear film"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "meibomian_glands",
+   "name": "Meibomian glands",
+   "aliases": [
+    "tarsal glands",
+    "meibomian gland",
+    "glands of Meibom"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "extraocular_muscles",
+   "name": "Extraocular muscles",
+   "aliases": [
+    "eye muscles",
+    "extrinsic eye muscles",
+    "extraocular muscle",
+    "ocular muscles",
+    "eye muscle"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "superior_rectus",
+   "name": "Superior rectus",
+   "aliases": [
+    "superior rectus muscle",
+    "rectus superior"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "inferior_rectus",
+   "name": "Inferior rectus",
+   "aliases": [
+    "inferior rectus muscle",
+    "rectus inferior"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "medial_rectus",
+   "name": "Medial rectus",
+   "aliases": [
+    "medial rectus muscle",
+    "rectus medialis",
+    "internal rectus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lateral_rectus",
+   "name": "Lateral rectus",
+   "aliases": [
+    "lateral rectus muscle",
+    "rectus lateralis",
+    "external rectus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "superior_oblique",
+   "name": "Superior oblique",
+   "aliases": [
+    "superior oblique muscle",
+    "obliquus superior"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "inferior_oblique",
+   "name": "Inferior oblique",
+   "aliases": [
+    "inferior oblique muscle",
+    "obliquus inferior"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rectus_muscles",
+   "name": "Rectus muscles",
+   "aliases": [
+    "recti"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "oblique_muscles",
+   "name": "Oblique muscles",
+   "aliases": [
+    "oblique eye muscles"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "levator_palpebrae_superioris",
+   "name": "Levator palpebrae superioris",
+   "aliases": [
+    "levator palpebrae",
+    "eyelid lifter muscle"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "orbicularis_oculi",
+   "name": "Orbicularis oculi",
+   "aliases": [
+    "orbicularis oculi muscle"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "iris_sphincter",
+   "name": "Iris sphincter",
+   "aliases": [
+    "sphincter pupillae",
+    "pupillary sphincter",
+    "iris sphincter muscle",
+    "sphincter muscle of the iris",
+    "constrictor pupillae"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "iris_dilator",
+   "name": "Iris dilator",
+   "aliases": [
+    "dilator pupillae",
+    "pupillary dilator",
+    "iris dilator muscle",
+    "dilator muscle of the iris"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ciliary_processes",
+   "name": "Ciliary processes",
+   "aliases": [
+    "ciliary process"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "trabecular_meshwork",
+   "name": "Trabecular meshwork",
+   "aliases": [
+    "trabecular network"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "schlemm_s_canal",
+   "name": "Schlemm's canal",
+   "aliases": [
+    "canal of Schlemm",
+    "scleral venous sinus",
+    "Schlemms canal"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "limbus",
+   "name": "Limbus",
+   "aliases": [
+    "corneal limbus",
+    "corneoscleral junction",
+    "sclerocorneal junction"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "upper_eyelid",
+   "name": "Upper eyelid",
+   "aliases": [
+    "upper lid",
+    "superior eyelid"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lower_eyelid",
+   "name": "Lower eyelid",
+   "aliases": [
+    "lower lid",
+    "inferior eyelid"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tarsal_plate",
+   "name": "Tarsal plate",
+   "aliases": [
+    "tarsal plates",
+    "tarsal plate of the eyelid"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "canthus",
+   "name": "Canthus",
+   "aliases": [
+    "canthi",
+    "eye corner",
+    "corner of the eye"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "medial_canthus",
+   "name": "Medial canthus",
+   "aliases": [
+    "inner canthus",
+    "inner corner of the eye"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lateral_canthus",
+   "name": "Lateral canthus",
+   "aliases": [
+    "outer canthus",
+    "outer corner of the eye"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lacrimal_caruncle",
+   "name": "Lacrimal caruncle",
+   "aliases": [
+    "caruncula lacrimalis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "plica_semilunaris",
+   "name": "Plica semilunaris",
+   "aliases": [
+    "semilunar fold",
+    "plica semilunaris of the conjunctiva"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "palpebral_fissure",
+   "name": "Palpebral fissure",
+   "aliases": [
+    "eye opening",
+    "palpebral aperture"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "retinal_pigment_epithelium",
+   "name": "Retinal pigment epithelium",
+   "aliases": [
+    "RPE",
+    "pigment epithelium",
+    "pigmented layer of the retina"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "corneal_epithelium",
+   "name": "Corneal epithelium",
+   "aliases": [
+    "epithelium of the cornea"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "corneal_endothelium",
+   "name": "Corneal endothelium",
+   "aliases": [
+    "endothelium of the cornea"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "corneal_stroma",
+   "name": "Corneal stroma",
+   "aliases": [
+    "substantia propria"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bowman_s_layer",
+   "name": "Bowman's layer",
+   "aliases": [
+    "Bowman's membrane",
+    "Bowmans membrane",
+    "anterior limiting lamina"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "descemet_s_membrane",
+   "name": "Descemet's membrane",
+   "aliases": [
+    "Descemet membrane",
+    "Descemets membrane",
+    "posterior limiting lamina"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "retinal_ganglion_cells",
+   "name": "Retinal ganglion cells",
+   "aliases": [
+    "ganglion cells",
+    "ganglion cell"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bipolar_cells",
+   "name": "Bipolar cells",
+   "aliases": [
+    "bipolar cell",
+    "retinal bipolar cells"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "optic_cup",
+   "name": "Optic cup",
+   "aliases": [
+    "physiological cup"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fundus",
+   "name": "Fundus",
+   "aliases": [
+    "ocular fundus",
+    "fundus of the eye",
+    "eye fundus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lens_capsule",
+   "name": "Lens capsule",
+   "aliases": [
+    "capsule of the lens",
+    "capsular bag"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "central_retinal_artery",
+   "name": "Central retinal artery",
+   "aliases": [
+    "retinal artery"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "central_retinal_vein",
+   "name": "Central retinal vein",
+   "aliases": [
+    "retinal vein"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ora_serrata",
+   "name": "Ora serrata",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bruch_s_membrane",
+   "name": "Bruch's membrane",
+   "aliases": [
+    "Bruch membrane",
+    "Bruchs membrane",
+    "lamina vitrea"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ganglion_cell_layer",
+   "name": "Ganglion cell layer",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "nerve_fiber_layer",
+   "name": "Nerve fiber layer",
+   "aliases": [
+    "retinal nerve fiber layer",
+    "RNFL",
+    "nerve fibre layer"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "foveola",
+   "name": "Foveola",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "horizontal_cells",
+   "name": "Horizontal cells",
+   "aliases": [
+    "horizontal cell"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "amacrine_cells",
+   "name": "Amacrine cells",
+   "aliases": [
+    "amacrine cell"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "muller_cells",
+   "name": "Müller cells",
+   "aliases": [
+    "Muller cells",
+    "Müller glia",
+    "Muller glia",
+    "Mueller cells"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "intrinsically_photosensitive_retinal_ganglion_cells",
+   "name": "Intrinsically photosensitive retinal ganglion cells",
+   "aliases": [
+    "ipRGC",
+    "ipRGCs",
+    "melanopsin ganglion cells"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "outer_nuclear_layer",
+   "name": "Outer nuclear layer",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "inner_nuclear_layer",
+   "name": "Inner nuclear layer",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "outer_plexiform_layer",
+   "name": "Outer plexiform layer",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "inner_plexiform_layer",
+   "name": "Inner plexiform layer",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "inner_limiting_membrane",
+   "name": "Inner limiting membrane",
+   "aliases": [
+    "internal limiting membrane"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "outer_limiting_membrane",
+   "name": "Outer limiting membrane",
+   "aliases": [
+    "external limiting membrane"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "photoreceptor_layer",
+   "name": "Photoreceptor layer",
+   "aliases": [
+    "layer of rods and cones"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dua_s_layer",
+   "name": "Dua's layer",
+   "aliases": [
+    "Duas layer",
+    "pre-Descemet's layer"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "iris_stroma",
+   "name": "Iris stroma",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "iris_pigment_epithelium",
+   "name": "Iris pigment epithelium",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "collarette",
+   "name": "Collarette",
+   "aliases": [
+    "iris collarette"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "iridocorneal_angle",
+   "name": "Iridocorneal angle",
+   "aliases": [
+    "drainage angle",
+    "anterior chamber angle",
+    "filtration angle"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ciliary_epithelium",
+   "name": "Ciliary epithelium",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pars_plana",
+   "name": "Pars plana",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pars_plicata",
+   "name": "Pars plicata",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "choriocapillaris",
+   "name": "Choriocapillaris",
+   "aliases": [
+    "choriocapillary layer"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "haller_s_layer",
+   "name": "Haller's layer",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sattler_s_layer",
+   "name": "Sattler's layer",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "suprachoroidal_space",
+   "name": "Suprachoroidal space",
+   "aliases": [
+    "suprachoroid",
+    "lamina fusca"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "episclera",
+   "name": "Episclera",
+   "aliases": [
+    "episcleral layer"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lamina_cribrosa",
+   "name": "Lamina cribrosa",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tenon_s_capsule",
+   "name": "Tenon's capsule",
+   "aliases": [
+    "Tenon capsule",
+    "Tenons capsule",
+    "fascia bulbi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lens_nucleus",
+   "name": "Lens nucleus",
+   "aliases": [
+    "nucleus of the lens"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lens_cortex",
+   "name": "Lens cortex",
+   "aliases": [
+    "cortex of the lens"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lens_epithelium",
+   "name": "Lens epithelium",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lens_fibers",
+   "name": "Lens fibers",
+   "aliases": [
+    "lens fibres",
+    "lens fiber cells"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hyaloid_canal",
+   "name": "Hyaloid canal",
+   "aliases": [
+    "Cloquet's canal",
+    "Cloquets canal"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hyaloid_membrane",
+   "name": "Hyaloid membrane",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bulbar_conjunctiva",
+   "name": "Bulbar conjunctiva",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "palpebral_conjunctiva",
+   "name": "Palpebral conjunctiva",
+   "aliases": [
+    "tarsal conjunctiva"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "conjunctival_fornix",
+   "name": "Conjunctival fornix",
+   "aliases": [
+    "fornix of the conjunctiva"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "glands_of_zeis",
+   "name": "Glands of Zeis",
+   "aliases": [
+    "Zeis glands",
+    "gland of Zeis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "glands_of_moll",
+   "name": "Glands of Moll",
+   "aliases": [
+    "Moll glands",
+    "gland of Moll"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "accessory_lacrimal_glands",
+   "name": "Accessory lacrimal glands",
+   "aliases": [
+    "glands of Krause",
+    "glands of Wolfring",
+    "Krause glands",
+    "Wolfring glands"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lacrimal_papilla",
+   "name": "Lacrimal papilla",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "superior_tarsal_muscle",
+   "name": "Superior tarsal muscle",
+   "aliases": [
+    "Müller's muscle",
+    "Mullers muscle",
+    "Muller's muscle"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "orbital_septum",
+   "name": "Orbital septum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "eyelid_margin",
+   "name": "Eyelid margin",
+   "aliases": [
+    "lid margin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gray_line",
+   "name": "Gray line",
+   "aliases": [
+    "grey line"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "anterior_segment",
+   "name": "Anterior segment",
+   "aliases": [
+    "anterior segment of the eye"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "posterior_segment",
+   "name": "Posterior segment",
+   "aliases": [
+    "posterior segment of the eye"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vortex_veins",
+   "name": "Vortex veins",
+   "aliases": [
+    "vorticose veins"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ciliary_arteries",
+   "name": "Ciliary arteries",
+   "aliases": [
+    "short posterior ciliary arteries",
+    "long posterior ciliary arteries",
+    "anterior ciliary arteries"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ciliary_nerves",
+   "name": "Ciliary nerves",
+   "aliases": [
+    "short ciliary nerves",
+    "long ciliary nerves"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "trochlea",
+   "name": "Trochlea",
+   "aliases": [
+    "trochlea of the superior oblique"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "annulus_of_zinn",
+   "name": "Annulus of Zinn",
+   "aliases": [
+    "common tendinous ring",
+    "anulus of Zinn"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "retinal_blood_vessels",
+   "name": "Retinal blood vessels",
+   "aliases": [
+    "retinal vessels"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fibrous_tunic",
+   "name": "Fibrous tunic",
+   "aliases": [
+    "outer coat of the eye"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "neural_tunic",
+   "name": "Neural tunic",
+   "aliases": [
+    "inner coat of the eye"
+   ],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Eyebrow",
+   "note": "above the eye, not part of it"
+  },
+  {
+   "name": "Brow",
+   "note": "above the eye, not part of it"
+  },
+  {
+   "name": "Tear",
+   "note": "tears are a secretion, not an anatomical part"
+  },
+  {
+   "name": "Tears",
+   "note": "tears are a secretion, not an anatomical part"
+  },
+  {
+   "name": "Eye socket",
+   "note": "the bony orbit belongs to the skull"
+  },
+  {
+   "name": "Optic chiasm",
+   "note": "part of the brain's visual pathway"
+  },
+  {
+   "name": "Optic chiasma",
+   "note": "part of the brain's visual pathway"
+  },
+  {
+   "name": "Optic tract",
+   "note": "part of the brain's visual pathway"
+  },
+  {
+   "name": "Visual cortex",
+   "note": "part of the brain"
+  },
+  {
+   "name": "Occipital lobe",
+   "note": "part of the brain"
+  },
+  {
+   "name": "Lateral geniculate nucleus",
+   "note": "part of the brain"
+  },
+  {
+   "name": "Thalamus",
+   "note": "part of the brain"
+  },
+  {
+   "name": "Pineal gland",
+   "note": "the 'third eye' of folklore, a brain gland"
+  },
+  {
+   "name": "Third eye",
+   "note": "folklore, not anatomy"
+  },
+  {
+   "name": "Tapetum lucidum",
+   "note": "found in many animals, not in humans"
+  },
+  {
+   "name": "Tapetum",
+   "note": "found in many animals, not in humans"
+  },
+  {
+   "name": "Nictitating membrane",
+   "note": "absent in humans (only a vestigial plica)"
+  },
+  {
+   "name": "Third eyelid",
+   "note": "absent in humans"
+  },
+  {
+   "name": "Haw",
+   "note": "the third eyelid of animals, absent in humans"
+  },
+  {
+   "name": "Ommatidia",
+   "note": "units of insect compound eyes"
+  },
+  {
+   "name": "Ommatidium",
+   "note": "unit of an insect compound eye"
+  },
+  {
+   "name": "Eyespot",
+   "note": "found in simple organisms"
+  },
+  {
+   "name": "Ocelli",
+   "note": "simple eyes of insects"
+  },
+  {
+   "name": "Pecten",
+   "note": "found in bird eyes, not human"
+  },
+  {
+   "name": "Cochlea",
+   "note": "part of the ear"
+  },
+  {
+   "name": "Eardrum",
+   "note": "part of the ear"
+  },
+  {
+   "name": "Ear",
+   "note": "a different organ"
+  },
+  {
+   "name": "Nose",
+   "note": "a different organ"
+  },
+  {
+   "name": "Nostril",
+   "note": "part of the nose"
+  },
+  {
+   "name": "Cheekbone",
+   "note": "part of the face"
+  },
+  {
+   "name": "Temple",
+   "note": "part of the head"
+  },
+  {
+   "name": "Forehead",
+   "note": "part of the face"
+  },
+  {
+   "name": "Eye bag",
+   "note": "skin below the eye, not a named part"
+  },
+  {
+   "name": "Bags",
+   "note": "skin below the eye, not a named part"
+  },
+  {
+   "name": "Crow's feet",
+   "note": "wrinkles, not anatomy"
+  },
+  {
+   "name": "Dark circles",
+   "note": "skin discoloration, not anatomy"
+  },
+  {
+   "name": "Cataract",
+   "note": "a disease, not a part"
+  },
+  {
+   "name": "Glaucoma",
+   "note": "a disease, not a part"
+  },
+  {
+   "name": "Stye",
+   "note": "an infection, not a part"
+  },
+  {
+   "name": "Sty",
+   "note": "an infection, not a part"
+  },
+  {
+   "name": "Pink eye",
+   "note": "an infection, not a part"
+  },
+  {
+   "name": "Myopia",
+   "note": "a condition, not a part"
+  },
+  {
+   "name": "Astigmatism",
+   "note": "a condition, not a part"
+  },
+  {
+   "name": "Floaters",
+   "note": "debris in the vitreous, not a structure"
+  },
+  {
+   "name": "Contact lens",
+   "note": "an artificial lens, not anatomy"
+  },
+  {
+   "name": "Glasses",
+   "note": "eyewear, not anatomy"
+  },
+  {
+   "name": "Spectacles",
+   "note": "eyewear, not anatomy"
+  },
+  {
+   "name": "Monocle",
+   "note": "eyewear"
+  },
+  {
+   "name": "Eyeliner",
+   "note": "makeup"
+  },
+  {
+   "name": "Mascara",
+   "note": "makeup"
+  },
+  {
+   "name": "Eyeshadow",
+   "note": "makeup"
+  },
+  {
+   "name": "Eye patch",
+   "note": "an accessory"
+  },
+  {
+   "name": "Iris scanner",
+   "note": "a device"
+  },
+  {
+   "name": "Pupil dilation",
+   "note": "a process, not a part"
+  },
+  {
+   "name": "Blink",
+   "note": "an action"
+  },
+  {
+   "name": "Rhodopsin",
+   "note": "a pigment molecule, not an anatomical part"
+  },
+  {
+   "name": "Melanin",
+   "note": "a pigment molecule"
+  },
+  {
+   "name": "Iodopsin",
+   "note": "a pigment molecule"
+  },
+  {
+   "name": "Vision",
+   "note": "a sense, not a part"
+  },
+  {
+   "name": "Sight",
+   "note": "a sense, not a part"
+  },
+  {
+   "name": "Eye color",
+   "note": "a trait, not a part"
+  },
+  {
+   "name": "Cilia",
+   "note": "cell structures; eyelashes are cilia only in old usage"
+  },
+  {
+   "name": "Mucus",
+   "note": "a secretion"
+  },
+  {
+   "name": "Eye crust",
+   "note": "dried secretion, not anatomy"
+  },
+  {
+   "name": "Rheum",
+   "note": "dried secretion, not anatomy"
+  },
+  {
+   "name": "Lacrimal bone",
+   "note": "a bone of the orbit, part of the skull"
+  },
+  {
+   "name": "Zygomatic bone",
+   "note": "a skull bone"
+  },
+  {
+   "name": "Sphenoid bone",
+   "note": "a skull bone"
+  },
+  {
+   "name": "Ethmoid bone",
+   "note": "a skull bone"
+  },
+  {
+   "name": "Maxilla",
+   "note": "a skull bone"
+  },
+  {
+   "name": "Frontal bone",
+   "note": "a skull bone"
+  },
+  {
+   "name": "Superior orbital fissure",
+   "note": "an opening in the skull"
+  },
+  {
+   "name": "Optic canal",
+   "note": "a canal in the skull"
+  },
+  {
+   "name": "Supraorbital ridge",
+   "note": "brow ridge of the skull"
+  },
+  {
+   "name": "Brow ridge",
+   "note": "part of the skull"
+  },
+  {
+   "name": "Oculomotor nerve",
+   "note": "a cranial nerve that runs to eye muscles, not part of the eye itself"
+  },
+  {
+   "name": "Trochlear nerve",
+   "note": "a cranial nerve, not part of the eye itself"
+  },
+  {
+   "name": "Abducens nerve",
+   "note": "a cranial nerve, not part of the eye itself"
+  },
+  {
+   "name": "Trigeminal nerve",
+   "note": "a cranial nerve, not part of the eye"
+  },
+  {
+   "name": "Facial nerve",
+   "note": "a cranial nerve"
+  },
+  {
+   "name": "Ophthalmic artery",
+   "note": "branch supplying the orbit, outside the eye"
+  },
+  {
+   "name": "Carotid artery",
+   "note": "not an eye part"
+  },
+  {
+   "name": "Eye",
+   "note": "the whole organ, not a part"
+  },
+  {
+   "name": "Eyes",
+   "note": "the whole organ, not a part"
+  },
+  {
+   "name": "Ocular",
+   "note": "an adjective"
+  },
+  {
+   "name": "Ophthalmology",
+   "note": "a medical field"
+  },
+  {
+   "name": "Kidney",
+   "note": "not an eye part"
+  },
+  {
+   "name": "Lobe",
+   "note": "not an eye part"
+  },
+  {
+   "name": "Choroid plexus",
+   "note": "part of the brain, not the choroid of the eye"
+  },
+  {
+   "name": "Ciliary",
+   "note": "incomplete; adjective"
+  },
+  {
+   "name": "Vitreous detachment",
+   "note": "a condition"
+  },
+  {
+   "name": "Retinal detachment",
+   "note": "a condition"
+  },
+  {
+   "name": "Macular degeneration",
+   "note": "a condition"
+  },
+  {
+   "name": "Iritis",
+   "note": "a condition"
+  },
+  {
+   "name": "Uveitis",
+   "note": "a condition"
+  },
+  {
+   "name": "Blepharitis",
+   "note": "a condition"
+  },
+  {
+   "name": "Chalazion",
+   "note": "a cyst, not a normal part"
+  },
+  {
+   "name": "Pterygium",
+   "note": "a growth, not a normal part"
+  },
+  {
+   "name": "Pinguecula",
+   "note": "a growth, not a normal part"
+  },
+  {
+   "name": "Hordeolum",
+   "note": "an infection"
+  },
+  {
+   "name": "Monolid",
+   "note": "an eyelid shape"
+  }
+ ],
+ "unsure": [
+  "Eyeball (the whole globe of the eye)",
+  "Orbit (bony socket; part of the skull)",
+  "Eyelid crease",
+  "Epicanthic fold"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Human_eye",
+  "https://en.wikipedia.org/wiki/Eye",
+  "https://en.wikipedia.org/wiki/Retina",
+  "https://en.wikipedia.org/wiki/Lacrimal_apparatus",
+  "https://en.wikipedia.org/wiki/Extraocular_muscles"
+ ]
+}

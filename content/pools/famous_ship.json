@@ -1,0 +1,3609 @@
+{
+ "promptId": "famous_ship",
+ "entries": [
+  {
+   "id": "titanic",
+   "name": "Titanic",
+   "aliases": [
+    "RMS Titanic",
+    "SS Titanic",
+    "the Titanic",
+    "Titanik"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "olympic",
+   "name": "Olympic",
+   "aliases": [
+    "RMS Olympic"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "britannic",
+   "name": "Britannic",
+   "aliases": [
+    "HMHS Britannic"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "lusitania",
+   "name": "Lusitania",
+   "aliases": [
+    "RMS Lusitania",
+    "SS Lusitania"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "mauretania",
+   "name": "Mauretania",
+   "aliases": [
+    "RMS Mauretania"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "aquitania",
+   "name": "Aquitania",
+   "aliases": [
+    "RMS Aquitania"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "carpathia",
+   "name": "Carpathia",
+   "aliases": [
+    "RMS Carpathia"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "californian",
+   "name": "Californian",
+   "aliases": [
+    "SS Californian"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "queen_mary",
+   "name": "Queen Mary",
+   "aliases": [
+    "RMS Queen Mary",
+    "HMT Queen Mary"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "queen_mary_2",
+   "name": "Queen Mary 2",
+   "aliases": [
+    "RMS Queen Mary 2",
+    "QM2"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "queen_elizabeth",
+   "name": "Queen Elizabeth",
+   "aliases": [
+    "RMS Queen Elizabeth",
+    "Queen Elizabeth liner"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "queen_elizabeth_2",
+   "name": "Queen Elizabeth 2",
+   "aliases": [
+    "QE2",
+    "RMS Queen Elizabeth 2",
+    "QEII"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "queen_anne",
+   "name": "Queen Anne",
+   "aliases": [
+    "MS Queen Anne"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "queen_victoria",
+   "name": "Queen Victoria",
+   "aliases": [
+    "MS Queen Victoria"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "normandie",
+   "name": "Normandie",
+   "aliases": [
+    "SS Normandie",
+    "USS Lafayette"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ss_united_states",
+   "name": "SS United States",
+   "aliases": [
+    "United States liner",
+    "Big U"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ss_france",
+   "name": "SS France",
+   "aliases": [
+    "France liner",
+    "SS Norway",
+    "Norway liner"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ile_de_france",
+   "name": "Île de France",
+   "aliases": [
+    "SS Île de France",
+    "Ile de France liner"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "andrea_doria",
+   "name": "Andrea Doria",
+   "aliases": [
+    "SS Andrea Doria"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "rex",
+   "name": "Rex",
+   "aliases": [
+    "SS Rex"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bremen",
+   "name": "Bremen",
+   "aliases": [
+    "SS Bremen"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "europa",
+   "name": "Europa",
+   "aliases": [
+    "SS Europa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "imperator",
+   "name": "Imperator",
+   "aliases": [
+    "SS Imperator"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vaterland",
+   "name": "Vaterland",
+   "aliases": [
+    "SS Vaterland",
+    "USS Leviathan",
+    "SS Leviathan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kaiser_wilhelm_der_grosse",
+   "name": "Kaiser Wilhelm der Grosse",
+   "aliases": [
+    "SS Kaiser Wilhelm der Grosse",
+    "Kaiser Wilhelm der Große"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "great_eastern",
+   "name": "Great Eastern",
+   "aliases": [
+    "SS Great Eastern"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ss_great_britain",
+   "name": "SS Great Britain",
+   "aliases": [
+    "Great Britain ship"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ss_great_western",
+   "name": "SS Great Western",
+   "aliases": [
+    "Great Western ship",
+    "PS Great Western"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ss_savannah",
+   "name": "SS Savannah",
+   "aliases": [
+    "Savannah steamship"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ns_savannah",
+   "name": "NS Savannah",
+   "aliases": [
+    "nuclear ship Savannah"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ss_canberra",
+   "name": "SS Canberra",
+   "aliases": [
+    "Canberra liner"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ss_oriana",
+   "name": "SS Oriana",
+   "aliases": [
+    "Oriana liner"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "empress_of_ireland",
+   "name": "Empress of Ireland",
+   "aliases": [
+    "RMS Empress of Ireland"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "empress_of_britain",
+   "name": "Empress of Britain",
+   "aliases": [
+    "RMS Empress of Britain"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ss_morro_castle",
+   "name": "SS Morro Castle",
+   "aliases": [
+    "Morro Castle ship"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "achille_lauro",
+   "name": "Achille Lauro",
+   "aliases": [
+    "MS Achille Lauro"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pacific_princess",
+   "name": "Pacific Princess",
+   "aliases": [
+    "MV Pacific Princess"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "costa_concordia",
+   "name": "Costa Concordia",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "diamond_princess",
+   "name": "Diamond Princess",
+   "aliases": [
+    "MS Diamond Princess"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "grand_princess",
+   "name": "Grand Princess",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ruby_princess",
+   "name": "Ruby Princess",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "carnival_triumph",
+   "name": "Carnival Triumph",
+   "aliases": [
+    "Carnival Sunrise"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "icon_of_the_seas",
+   "name": "Icon of the Seas",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "star_of_the_seas",
+   "name": "Star of the Seas",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "utopia_of_the_seas",
+   "name": "Utopia of the Seas",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "wonder_of_the_seas",
+   "name": "Wonder of the Seas",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "symphony_of_the_seas",
+   "name": "Symphony of the Seas",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "oasis_of_the_seas",
+   "name": "Oasis of the Seas",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "allure_of_the_seas",
+   "name": "Allure of the Seas",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "harmony_of_the_seas",
+   "name": "Harmony of the Seas",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "freedom_of_the_seas",
+   "name": "Freedom of the Seas",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ss_arctic",
+   "name": "SS Arctic",
+   "aliases": [
+    "Arctic steamship"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ss_atlantic",
+   "name": "SS Atlantic",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rms_republic",
+   "name": "RMS Republic",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ss_central_america",
+   "name": "SS Central America",
+   "aliases": [
+    "Ship of Gold"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ss_vestris",
+   "name": "SS Vestris",
+   "aliases": [
+    "Vestris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "empire_windrush",
+   "name": "Empire Windrush",
+   "aliases": [
+    "HMT Empire Windrush",
+    "MV Empire Windrush",
+    "Windrush ship"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ss_exodus",
+   "name": "SS Exodus",
+   "aliases": [
+    "Exodus 1947",
+    "President Warfield"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ms_st_louis",
+   "name": "MS St. Louis",
+   "aliases": [
+    "St. Louis liner",
+    "SS St. Louis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "komagata_maru",
+   "name": "Komagata Maru",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ss_struma",
+   "name": "SS Struma",
+   "aliases": [
+    "Struma"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mefkure",
+   "name": "Mefküre",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "edmund_fitzgerald",
+   "name": "Edmund Fitzgerald",
+   "aliases": [
+    "SS Edmund Fitzgerald",
+    "the Fitz",
+    "Big Fitz",
+    "Mighty Fitz"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "exxon_valdez",
+   "name": "Exxon Valdez",
+   "aliases": [
+    "Valdez tanker"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "wilhelm_gustloff",
+   "name": "Wilhelm Gustloff",
+   "aliases": [
+    "MV Wilhelm Gustloff"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "goya",
+   "name": "Goya",
+   "aliases": [
+    "MV Goya"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cap_arcona",
+   "name": "Cap Arcona",
+   "aliases": [
+    "SS Cap Arcona"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lancastria",
+   "name": "Lancastria",
+   "aliases": [
+    "RMS Lancastria",
+    "HMT Lancastria"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mv_dona_paz",
+   "name": "MV Doña Paz",
+   "aliases": [
+    "Doña Paz"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mv_le_joola",
+   "name": "MV Le Joola",
+   "aliases": [
+    "Le Joola",
+    "Joola"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sultana",
+   "name": "Sultana",
+   "aliases": [
+    "SS Sultana"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "general_slocum",
+   "name": "General Slocum",
+   "aliases": [
+    "PS General Slocum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ss_eastland",
+   "name": "SS Eastland",
+   "aliases": [
+    "Eastland"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ms_estonia",
+   "name": "MS Estonia",
+   "aliases": [
+    "Estonia ferry"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "herald_of_free_enterprise",
+   "name": "Herald of Free Enterprise",
+   "aliases": [
+    "MS Herald of Free Enterprise"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mv_sewol",
+   "name": "MV Sewol",
+   "aliases": [
+    "Sewol",
+    "Sewol ferry"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "princess_alice",
+   "name": "Princess Alice",
+   "aliases": [
+    "SS Princess Alice"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ms_admiral_nakhimov",
+   "name": "MS Admiral Nakhimov",
+   "aliases": [
+    "Admiral Nakhimov"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "al_salam_boccaccio_98",
+   "name": "Al-Salam Boccaccio 98",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mv_princess_of_the_stars",
+   "name": "MV Princess of the Stars",
+   "aliases": [
+    "Princess of the Stars"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tev_wahine",
+   "name": "TEV Wahine",
+   "aliases": [
+    "Wahine",
+    "Wahine ferry"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "toya_maru",
+   "name": "Toya Maru",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tek_sing",
+   "name": "Tek Sing",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ss_kiangya",
+   "name": "SS Kiangya",
+   "aliases": [
+    "Kiangya"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ss_taiping",
+   "name": "SS Taiping",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "junyo_maru",
+   "name": "Junyō Maru",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tsushima_maru",
+   "name": "Tsushima Maru",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ss_mont_blanc",
+   "name": "SS Mont-Blanc",
+   "aliases": [
+    "Mont-Blanc ship",
+    "Halifax explosion ship"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ss_imo",
+   "name": "SS Imo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ss_grandcamp",
+   "name": "SS Grandcamp",
+   "aliases": [
+    "Grandcamp"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ss_richard_montgomery",
+   "name": "SS Richard Montgomery",
+   "aliases": [
+    "Richard Montgomery wreck"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "torrey_canyon",
+   "name": "Torrey Canyon",
+   "aliases": [
+    "SS Torrey Canyon"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "amoco_cadiz",
+   "name": "Amoco Cadiz",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mv_prestige",
+   "name": "MV Prestige",
+   "aliases": [
+    "Prestige tanker"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mv_wakashio",
+   "name": "MV Wakashio",
+   "aliases": [
+    "Wakashio"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mv_golden_ray",
+   "name": "MV Golden Ray",
+   "aliases": [
+    "Golden Ray"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ss_el_faro",
+   "name": "SS El Faro",
+   "aliases": [
+    "El Faro"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "andrea_gail",
+   "name": "Andrea Gail",
+   "aliases": [
+    "FV Andrea Gail"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mv_joyita",
+   "name": "MV Joyita",
+   "aliases": [
+    "Joyita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "carroll_a_deering",
+   "name": "Carroll A. Deering",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ss_baychimo",
+   "name": "SS Baychimo",
+   "aliases": [
+    "Baychimo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mary_celeste",
+   "name": "Mary Celeste",
+   "aliases": [
+    "Marie Celeste",
+    "Amazon brigantine"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bayesian",
+   "name": "Bayesian",
+   "aliases": [
+    "Bayesian superyacht"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ever_given",
+   "name": "Ever Given",
+   "aliases": [
+    "MV Ever Given"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "mv_dali",
+   "name": "MV Dali",
+   "aliases": [
+    "Dali container ship"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "maersk_alabama",
+   "name": "Maersk Alabama",
+   "aliases": [
+    "MV Maersk Alabama"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "seawise_giant",
+   "name": "Seawise Giant",
+   "aliases": [
+    "Knock Nevis",
+    "Jahre Viking",
+    "Happy Giant"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "emma_m_rsk",
+   "name": "Emma Mærsk",
+   "aliases": [
+    "Emma Maersk"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "msc_irina",
+   "name": "MSC Irina",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "prelude_flng",
+   "name": "Prelude FLNG",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pioneering_spirit",
+   "name": "Pioneering Spirit",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mv_tampa",
+   "name": "MV Tampa",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "galaxy_leader",
+   "name": "Galaxy Leader",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mv_mavi_marmara",
+   "name": "MV Mavi Marmara",
+   "aliases": [
+    "Mavi Marmara"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "endurance",
+   "name": "Endurance",
+   "aliases": [
+    "SY Endurance"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "hms_beagle",
+   "name": "HMS Beagle",
+   "aliases": [
+    "Beagle ship",
+    "Darwin's ship"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "hms_endeavour",
+   "name": "HMS Endeavour",
+   "aliases": [
+    "Endeavour",
+    "HM Bark Endeavour"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "hms_resolution",
+   "name": "HMS Resolution",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "rrs_discovery",
+   "name": "RRS Discovery",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "hms_discovery",
+   "name": "HMS Discovery",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "hms_erebus",
+   "name": "HMS Erebus",
+   "aliases": [
+    "Erebus ship"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hms_terror",
+   "name": "HMS Terror",
+   "aliases": [
+    "Terror ship"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fram",
+   "name": "Fram",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "terra_nova",
+   "name": "Terra Nova",
+   "aliases": [
+    "SS Terra Nova"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nimrod",
+   "name": "Nimrod",
+   "aliases": [
+    "Nimrod ship"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "quest",
+   "name": "Quest",
+   "aliases": [
+    "Shackleton Quest"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sy_aurora",
+   "name": "SY Aurora",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gj_a",
+   "name": "Gjøa",
+   "aliases": [
+    "Gjoa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "maud",
+   "name": "Maud",
+   "aliases": [
+    "Maud ship"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "belgica",
+   "name": "Belgica",
+   "aliases": [
+    "RV Belgica"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vega",
+   "name": "Vega",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_jeannette",
+   "name": "USS Jeannette",
+   "aliases": [
+    "Jeannette"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "karluk",
+   "name": "Karluk",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hms_resolute",
+   "name": "HMS Resolute",
+   "aliases": [
+    "Resolute ship"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hms_investigator",
+   "name": "HMS Investigator",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hms_challenger",
+   "name": "HMS Challenger",
+   "aliases": [
+    "Challenger expedition ship"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "calypso",
+   "name": "Calypso",
+   "aliases": [
+    "RV Calypso",
+    "Cousteau's Calypso"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kon_tiki",
+   "name": "Kon-Tiki",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ra_ii",
+   "name": "Ra II",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tigris",
+   "name": "Tigris",
+   "aliases": [
+    "Tigris reed boat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hokule_a",
+   "name": "Hōkūleʻa",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "alvin",
+   "name": "Alvin",
+   "aliases": [
+    "DSV Alvin"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "trieste",
+   "name": "Trieste",
+   "aliases": [
+    "bathyscaphe Trieste"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "titan_submersible",
+   "name": "Titan submersible",
+   "aliases": [
+    "OceanGate Titan",
+    "Titan sub"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "knorr",
+   "name": "Knorr",
+   "aliases": [
+    "RV Knorr"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "glomar_explorer",
+   "name": "Glomar Explorer",
+   "aliases": [
+    "Hughes Glomar Explorer",
+    "GSF Explorer"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "glomar_challenger",
+   "name": "Glomar Challenger",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "joides_resolution",
+   "name": "JOIDES Resolution",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "polarstern",
+   "name": "Polarstern",
+   "aliases": [
+    "RV Polarstern"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spray",
+   "name": "Spray",
+   "aliases": [
+    "Joshua Slocum's Spray"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "suhaili",
+   "name": "Suhaili",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gipsy_moth_iv",
+   "name": "Gipsy Moth IV",
+   "aliases": [
+    "Gipsy Moth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ns_lenin",
+   "name": "NS Lenin",
+   "aliases": [
+    "Lenin icebreaker"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ns_arktika",
+   "name": "NS Arktika",
+   "aliases": [
+    "Arktika"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chelyuskin",
+   "name": "Chelyuskin",
+   "aliases": [
+    "SS Chelyuskin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "krassin",
+   "name": "Krassin",
+   "aliases": [
+    "Krasin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "st_roch",
+   "name": "St. Roch",
+   "aliases": [
+    "RCMPV St. Roch"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pourquoi_pas",
+   "name": "Pourquoi-Pas?",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "astrolabe",
+   "name": "Astrolabe",
+   "aliases": [
+    "L'Astrolabe"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "boussole",
+   "name": "Boussole",
+   "aliases": [
+    "La Boussole"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "half_moon",
+   "name": "Half Moon",
+   "aliases": [
+    "Halve Maen",
+    "De Halve Maen"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "duyfken",
+   "name": "Duyfken",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "batavia",
+   "name": "Batavia",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "zeven_provincien",
+   "name": "Zeven Provinciën",
+   "aliases": [
+    "De Zeven Provinciën"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "santa_maria",
+   "name": "Santa María",
+   "aliases": [
+    "La Santa María",
+    "Santa Maria ship",
+    "La Gallega"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "nina",
+   "name": "Niña",
+   "aliases": [
+    "La Niña"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "pinta",
+   "name": "Pinta",
+   "aliases": [
+    "La Pinta"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "mayflower",
+   "name": "Mayflower",
+   "aliases": [
+    "the Mayflower",
+    "Mayflower ship"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "mayflower_ii",
+   "name": "Mayflower II",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "speedwell",
+   "name": "Speedwell",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "susan_constant",
+   "name": "Susan Constant",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "godspeed",
+   "name": "Godspeed",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "arbella",
+   "name": "Arbella",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "victoria",
+   "name": "Victoria",
+   "aliases": [
+    "Nao Victoria",
+    "Magellan's Victoria"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "golden_hind",
+   "name": "Golden Hind",
+   "aliases": [
+    "Golden Hinde"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "mary_rose",
+   "name": "Mary Rose",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "henry_grace_a_dieu",
+   "name": "Henry Grace à Dieu",
+   "aliases": [
+    "Great Harry"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "grace_dieu",
+   "name": "Grace Dieu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sovereign_of_the_seas",
+   "name": "Sovereign of the Seas",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "vasa",
+   "name": "Vasa",
+   "aliases": [
+    "Wasa",
+    "Vasa ship",
+    "Regalskeppet Vasa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kronan",
+   "name": "Kronan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gotheborg",
+   "name": "Götheborg",
+   "aliases": [
+    "East Indiaman Götheborg"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bucentaur",
+   "name": "Bucentaur",
+   "aliases": [
+    "Bucintoro"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "san_jose_galleon",
+   "name": "San José galleon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nuestra_senora_de_atocha",
+   "name": "Nuestra Señora de Atocha",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "san_martin",
+   "name": "San Martín",
+   "aliases": [
+    "San Martin Armada"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "la_girona",
+   "name": "La Girona",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "santisima_trinidad",
+   "name": "Santísima Trinidad",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "la_belle",
+   "name": "La Belle",
+   "aliases": [
+    "La Salle's La Belle"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bounty",
+   "name": "Bounty",
+   "aliases": [
+    "HMS Bounty",
+    "HMAV Bounty",
+    "HMS Bounty mutiny"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hms_victory",
+   "name": "HMS Victory",
+   "aliases": [
+    "Nelson's flagship"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "hms_temeraire",
+   "name": "HMS Temeraire",
+   "aliases": [
+    "Fighting Temeraire",
+    "Temeraire"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hms_bellerophon",
+   "name": "HMS Bellerophon",
+   "aliases": [
+    "Billy Ruffian"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hms_royal_george",
+   "name": "HMS Royal George",
+   "aliases": [
+    "Royal George"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hms_agamemnon",
+   "name": "HMS Agamemnon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "redoutable",
+   "name": "Redoutable",
+   "aliases": [
+    "French ship Redoutable"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bucentaure",
+   "name": "Bucentaure",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "l_orient",
+   "name": "L'Orient",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "vengeur_du_peuple",
+   "name": "Vengeur du Peuple",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "meduse",
+   "name": "Méduse",
+   "aliases": [
+    "Medusa frigate",
+    "French frigate Méduse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hermione",
+   "name": "Hermione",
+   "aliases": [
+    "L'Hermione"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "uss_constitution",
+   "name": "USS Constitution",
+   "aliases": [
+    "Old Ironsides"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "uss_constellation",
+   "name": "USS Constellation",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_chesapeake",
+   "name": "USS Chesapeake",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hms_shannon",
+   "name": "HMS Shannon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bonhomme_richard",
+   "name": "Bonhomme Richard",
+   "aliases": [
+    "USS Bonhomme Richard"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hms_serapis",
+   "name": "HMS Serapis",
+   "aliases": [
+    "Serapis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hms_guerriere",
+   "name": "HMS Guerriere",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hms_birkenhead",
+   "name": "HMS Birkenhead",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cutty_sark",
+   "name": "Cutty Sark",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "thermopylae",
+   "name": "Thermopylae",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "flying_cloud",
+   "name": "Flying Cloud",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sea_witch",
+   "name": "Sea Witch",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bluenose",
+   "name": "Bluenose",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "yacht_america",
+   "name": "Yacht America",
+   "aliases": [
+    "schooner America",
+    "America yacht"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "charles_w_morgan",
+   "name": "Charles W. Morgan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "essex_whaleship",
+   "name": "Essex whaleship",
+   "aliases": [
+    "Essex whaler",
+    "whaleship Essex"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "amistad",
+   "name": "Amistad",
+   "aliases": [
+    "La Amistad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "clotilda",
+   "name": "Clotilda",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "zong",
+   "name": "Zong",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "brookes",
+   "name": "Brookes",
+   "aliases": [
+    "Brooks slave ship"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "henrietta_marie",
+   "name": "Henrietta Marie",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "queen_anne_s_revenge",
+   "name": "Queen Anne's Revenge",
+   "aliases": [
+    "Blackbeard's ship"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "whydah_gally",
+   "name": "Whydah Gally",
+   "aliases": [
+    "Whydah",
+    "Whydah galley"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "adventure_galley",
+   "name": "Adventure Galley",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "fancy",
+   "name": "Fancy",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "royal_fortune",
+   "name": "Royal Fortune",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "clermont",
+   "name": "Clermont",
+   "aliases": [
+    "North River Steamboat",
+    "Fulton's Clermont"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "natchez",
+   "name": "Natchez",
+   "aliases": [
+    "Natchez steamboat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "robert_e_lee",
+   "name": "Robert E. Lee",
+   "aliases": [
+    "Robert E Lee steamboat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "delta_queen",
+   "name": "Delta Queen",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "belle_of_louisville",
+   "name": "Belle of Louisville",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "khufu_ship",
+   "name": "Khufu ship",
+   "aliases": [
+    "solar barque",
+    "Khufu solar ship"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sutton_hoo_ship",
+   "name": "Sutton Hoo ship",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "oseberg_ship",
+   "name": "Oseberg ship",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gokstad_ship",
+   "name": "Gokstad ship",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "syracusia",
+   "name": "Syracusia",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nemi_ships",
+   "name": "Nemi ships",
+   "aliases": [
+    "Caligula's ships"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "olympias",
+   "name": "Olympias",
+   "aliases": [
+    "trireme Olympias"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kyrenia_ship",
+   "name": "Kyrenia ship",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nanhai_one",
+   "name": "Nanhai One",
+   "aliases": [
+    "Nanhai No. 1"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "keying",
+   "name": "Keying",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hms_hood",
+   "name": "HMS Hood",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "hms_dreadnought",
+   "name": "HMS Dreadnought",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "hms_warrior",
+   "name": "HMS Warrior",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "hms_belfast",
+   "name": "HMS Belfast",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "hms_ark_royal",
+   "name": "HMS Ark Royal",
+   "aliases": [
+    "Ark Royal"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "hms_prince_of_wales",
+   "name": "HMS Prince of Wales",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "hms_repulse",
+   "name": "HMS Repulse",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "hms_warspite",
+   "name": "HMS Warspite",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "hms_rodney",
+   "name": "HMS Rodney",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hms_king_george_v",
+   "name": "HMS King George V",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hms_vanguard",
+   "name": "HMS Vanguard",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hms_invincible",
+   "name": "HMS Invincible",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "hms_hermes",
+   "name": "HMS Hermes",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hms_illustrious",
+   "name": "HMS Illustrious",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hms_glorious",
+   "name": "HMS Glorious",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hms_courageous",
+   "name": "HMS Courageous",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hms_royal_oak",
+   "name": "HMS Royal Oak",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hms_exeter",
+   "name": "HMS Exeter",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hms_ajax",
+   "name": "HMS Ajax",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hms_achilles",
+   "name": "HMS Achilles",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hms_cossack",
+   "name": "HMS Cossack",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "altmark",
+   "name": "Altmark",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hms_amethyst",
+   "name": "HMS Amethyst",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hms_jervis_bay",
+   "name": "HMS Jervis Bay",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hms_glowworm",
+   "name": "HMS Glowworm",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hms_campbeltown",
+   "name": "HMS Campbeltown",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hms_conqueror",
+   "name": "HMS Conqueror",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "hms_sheffield",
+   "name": "HMS Sheffield",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "hms_coventry",
+   "name": "HMS Coventry",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hms_iron_duke",
+   "name": "HMS Iron Duke",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hms_lion",
+   "name": "HMS Lion",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hms_indefatigable",
+   "name": "HMS Indefatigable",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hms_queen_elizabeth",
+   "name": "HMS Queen Elizabeth",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "hmy_britannia",
+   "name": "HMY Britannia",
+   "aliases": [
+    "Royal Yacht Britannia",
+    "Britannia yacht"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ss_athenia",
+   "name": "SS Athenia",
+   "aliases": [
+    "Athenia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rms_laconia",
+   "name": "RMS Laconia",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ss_city_of_benares",
+   "name": "SS City of Benares",
+   "aliases": [
+    "City of Benares"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ss_arandora_star",
+   "name": "SS Arandora Star",
+   "aliases": [
+    "Arandora Star"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "uss_arizona",
+   "name": "USS Arizona",
+   "aliases": [],
+   "fam": 5
+  },
+  {
+   "id": "uss_missouri",
+   "name": "USS Missouri",
+   "aliases": [
+    "Mighty Mo",
+    "Big Mo"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "uss_enterprise",
+   "name": "USS Enterprise",
+   "aliases": [
+    "Big E",
+    "USS Enterprise CV-6",
+    "USS Enterprise CVN-65"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "uss_indianapolis",
+   "name": "USS Indianapolis",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "uss_maine",
+   "name": "USS Maine",
+   "aliases": [
+    "Remember the Maine"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "uss_monitor",
+   "name": "USS Monitor",
+   "aliases": [
+    "Monitor ironclad"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "css_virginia",
+   "name": "CSS Virginia",
+   "aliases": [
+    "USS Merrimack"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "h_l_hunley",
+   "name": "H. L. Hunley",
+   "aliases": [
+    "Hunley",
+    "CSS Hunley"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "uss_nautilus",
+   "name": "USS Nautilus",
+   "aliases": [
+    "USS Nautilus SSN-571"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "uss_iowa",
+   "name": "USS Iowa",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "uss_new_jersey",
+   "name": "USS New Jersey",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "uss_wisconsin",
+   "name": "USS Wisconsin",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_yorktown",
+   "name": "USS Yorktown",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "uss_hornet",
+   "name": "USS Hornet",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "uss_lexington",
+   "name": "USS Lexington",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "uss_saratoga",
+   "name": "USS Saratoga",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_wasp",
+   "name": "USS Wasp",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_franklin",
+   "name": "USS Franklin",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_intrepid",
+   "name": "USS Intrepid",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "uss_midway",
+   "name": "USS Midway",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "uss_nimitz",
+   "name": "USS Nimitz",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "uss_gerald_r_ford",
+   "name": "USS Gerald R. Ford",
+   "aliases": [
+    "USS Gerald Ford"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "uss_ronald_reagan",
+   "name": "USS Ronald Reagan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_harry_s_truman",
+   "name": "USS Harry S. Truman",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_abraham_lincoln",
+   "name": "USS Abraham Lincoln",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_theodore_roosevelt",
+   "name": "USS Theodore Roosevelt",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_kitty_hawk",
+   "name": "USS Kitty Hawk",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_forrestal",
+   "name": "USS Forrestal",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_langley",
+   "name": "USS Langley",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_cole",
+   "name": "USS Cole",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "uss_pueblo",
+   "name": "USS Pueblo",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "uss_liberty",
+   "name": "USS Liberty",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_thresher",
+   "name": "USS Thresher",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_scorpion",
+   "name": "USS Scorpion",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_squalus",
+   "name": "USS Squalus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_holland",
+   "name": "USS Holland",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_juneau",
+   "name": "USS Juneau",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_johnston",
+   "name": "USS Johnston",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_samuel_b_roberts",
+   "name": "USS Samuel B. Roberts",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_the_sullivans",
+   "name": "USS The Sullivans",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_laffey",
+   "name": "USS Laffey",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_ward",
+   "name": "USS Ward",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_texas",
+   "name": "USS Texas",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_alabama",
+   "name": "USS Alabama",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_north_carolina",
+   "name": "USS North Carolina",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_massachusetts",
+   "name": "USS Massachusetts",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_oklahoma",
+   "name": "USS Oklahoma",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_utah",
+   "name": "USS Utah",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_nevada",
+   "name": "USS Nevada",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_west_virginia",
+   "name": "USS West Virginia",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_kearsarge",
+   "name": "USS Kearsarge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "css_alabama",
+   "name": "CSS Alabama",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_housatonic",
+   "name": "USS Housatonic",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_cairo",
+   "name": "USS Cairo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_olympia",
+   "name": "USS Olympia",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_kidd",
+   "name": "USS Kidd",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_zumwalt",
+   "name": "USS Zumwalt",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_vincennes",
+   "name": "USS Vincennes",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_stark",
+   "name": "USS Stark",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_mason",
+   "name": "USS Mason",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pt_109",
+   "name": "PT-109",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "uss_sequoia",
+   "name": "USS Sequoia",
+   "aliases": [
+    "presidential yacht Sequoia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "uss_cyclops",
+   "name": "USS Cyclops",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uss_eldridge",
+   "name": "USS Eldridge",
+   "aliases": [
+    "Philadelphia Experiment ship"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bismarck",
+   "name": "Bismarck",
+   "aliases": [
+    "KMS Bismarck",
+    "German battleship Bismarck",
+    "Schlachtschiff Bismarck"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "tirpitz",
+   "name": "Tirpitz",
+   "aliases": [
+    "KMS Tirpitz",
+    "German battleship Tirpitz"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "admiral_graf_spee",
+   "name": "Admiral Graf Spee",
+   "aliases": [
+    "Graf Spee",
+    "KMS Admiral Graf Spee"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "scharnhorst",
+   "name": "Scharnhorst",
+   "aliases": [
+    "KMS Scharnhorst"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gneisenau",
+   "name": "Gneisenau",
+   "aliases": [
+    "KMS Gneisenau"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "prinz_eugen",
+   "name": "Prinz Eugen",
+   "aliases": [
+    "KMS Prinz Eugen"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "admiral_hipper",
+   "name": "Admiral Hipper",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "blucher",
+   "name": "Blücher",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sms_emden",
+   "name": "SMS Emden",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sms_goeben",
+   "name": "SMS Goeben",
+   "aliases": [
+    "Goeben",
+    "Yavuz Sultan Selim"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sms_breslau",
+   "name": "SMS Breslau",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sms_seeadler",
+   "name": "SMS Seeadler",
+   "aliases": [
+    "Seeadler"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sms_dresden",
+   "name": "SMS Dresden",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sms_konigsberg",
+   "name": "SMS Königsberg",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kormoran",
+   "name": "Kormoran",
+   "aliases": [
+    "HSK Kormoran"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hsk_atlantis",
+   "name": "HSK Atlantis",
+   "aliases": [
+    "German raider Atlantis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "u_505",
+   "name": "U-505",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "u_47",
+   "name": "U-47",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "u_20",
+   "name": "U-20",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "u_110",
+   "name": "U-110",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "u_96",
+   "name": "U-96",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gorch_fock",
+   "name": "Gorch Fock",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "yamato",
+   "name": "Yamato",
+   "aliases": [
+    "IJN Yamato",
+    "battleship Yamato"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "musashi",
+   "name": "Musashi",
+   "aliases": [
+    "IJN Musashi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "shinano",
+   "name": "Shinano",
+   "aliases": [
+    "IJN Shinano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "akagi",
+   "name": "Akagi",
+   "aliases": [
+    "IJN Akagi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kaga",
+   "name": "Kaga",
+   "aliases": [
+    "IJN Kaga"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "soryu",
+   "name": "Sōryū",
+   "aliases": [
+    "IJN Soryu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hiryu",
+   "name": "Hiryū",
+   "aliases": [
+    "IJN Hiryu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shokaku",
+   "name": "Shōkaku",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "zuikaku",
+   "name": "Zuikaku",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nagato",
+   "name": "Nagato",
+   "aliases": [
+    "IJN Nagato"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mikasa",
+   "name": "Mikasa",
+   "aliases": [
+    "IJN Mikasa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kongo",
+   "name": "Kongō",
+   "aliases": [
+    "Kongo battleship",
+    "IJN Kongo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kirishima",
+   "name": "Kirishima",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "taiho",
+   "name": "Taihō",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kanrin_maru",
+   "name": "Kanrin Maru",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "daigo_fukuryu_maru",
+   "name": "Daigo Fukuryū Maru",
+   "aliases": [
+    "Lucky Dragon 5",
+    "Lucky Dragon No. 5"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ehime_maru",
+   "name": "Ehime Maru",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "battleship_potemkin",
+   "name": "Battleship Potemkin",
+   "aliases": [
+    "Potemkin",
+    "Knyaz Potemkin-Tavrichesky"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cruiser_aurora",
+   "name": "Cruiser Aurora",
+   "aliases": [
+    "Avrora",
+    "Aurora cruiser"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kursk",
+   "name": "Kursk",
+   "aliases": [
+    "K-141 Kursk",
+    "Kursk submarine"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "k_19",
+   "name": "K-19",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "moskva",
+   "name": "Moskva",
+   "aliases": [
+    "Moskva cruiser"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "admiral_kuznetsov",
+   "name": "Admiral Kuznetsov",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "varyag",
+   "name": "Varyag",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "petropavlovsk",
+   "name": "Petropavlovsk",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "knyaz_suvorov",
+   "name": "Knyaz Suvorov",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pyotr_veliky",
+   "name": "Pyotr Veliky",
+   "aliases": [
+    "Peter the Great cruiser"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "komsomolets",
+   "name": "Komsomolets",
+   "aliases": [
+    "K-278 Komsomolets"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ara_general_belgrano",
+   "name": "ARA General Belgrano",
+   "aliases": [
+    "General Belgrano"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ara_san_juan",
+   "name": "ARA San Juan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ara_libertad",
+   "name": "ARA Libertad",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "esmeralda",
+   "name": "Esmeralda",
+   "aliases": [
+    "BE Esmeralda"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "huascar",
+   "name": "Huáscar",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hmas_sydney",
+   "name": "HMAS Sydney",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hmas_australia",
+   "name": "HMAS Australia",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hmas_melbourne",
+   "name": "HMAS Melbourne",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ahs_centaur",
+   "name": "AHS Centaur",
+   "aliases": [
+    "Centaur hospital ship"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hmcs_haida",
+   "name": "HMCS Haida",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ins_vikrant",
+   "name": "INS Vikrant",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ins_vikramaditya",
+   "name": "INS Vikramaditya",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ins_viraat",
+   "name": "INS Viraat",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "liaoning",
+   "name": "Liaoning",
+   "aliases": [
+    "Chinese carrier Liaoning"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chinese_carrier_shandong",
+   "name": "Chinese carrier Shandong",
+   "aliases": [
+    "CNS Shandong",
+    "aircraft carrier Shandong"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chinese_carrier_fujian",
+   "name": "Chinese carrier Fujian",
+   "aliases": [
+    "CNS Fujian",
+    "aircraft carrier Fujian"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dingyuan",
+   "name": "Dingyuan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "zhenyuan",
+   "name": "Zhenyuan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cheonan",
+   "name": "Cheonan",
+   "aliases": [
+    "ROKS Cheonan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "charles_de_gaulle",
+   "name": "Charles de Gaulle",
+   "aliases": [
+    "French carrier Charles de Gaulle"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "richelieu",
+   "name": "Richelieu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jean_bart",
+   "name": "Jean Bart",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "italian_battleship_roma",
+   "name": "Italian battleship Roma",
+   "aliases": [
+    "battleship Roma"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "amerigo_vespucci",
+   "name": "Amerigo Vespucci",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "georgios_averof",
+   "name": "Georgios Averof",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ertugrul",
+   "name": "Ertuğrul",
+   "aliases": [
+    "Ottoman frigate Ertuğrul"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "minas_geraes",
+   "name": "Minas Geraes",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "juan_sebastian_de_elcano",
+   "name": "Juan Sebastián de Elcano",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "suphannahong",
+   "name": "Suphannahong",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rainbow_warrior",
+   "name": "Rainbow Warrior",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "arctic_sunrise",
+   "name": "Arctic Sunrise",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sea_watch_3",
+   "name": "Sea-Watch 3",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "my_steve_irwin",
+   "name": "MY Steve Irwin",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "christina_o",
+   "name": "Christina O",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "savarona",
+   "name": "Savarona",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sea_cloud",
+   "name": "Sea Cloud",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "alexander_von_humboldt",
+   "name": "Alexander von Humboldt",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lady_washington",
+   "name": "Lady Washington",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "draken_harald_harfagre",
+   "name": "Draken Harald Hårfagre",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "star_of_india",
+   "name": "Star of India",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "balclutha",
+   "name": "Balclutha",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "moshulu",
+   "name": "Moshulu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ss_nomadic",
+   "name": "SS Nomadic",
+   "aliases": [
+    "Nomadic tender"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ss_waratah",
+   "name": "SS Waratah",
+   "aliases": [
+    "Waratah"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mv_derbyshire",
+   "name": "MV Derbyshire",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "k_benhavn",
+   "name": "København",
+   "aliases": [
+    "Kobenhavn",
+    "Copenhagen five-masted barque"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "flying_enterprise",
+   "name": "Flying Enterprise",
+   "aliases": [
+    "SS Flying Enterprise"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sea_venture",
+   "name": "Sea Venture",
+   "aliases": [],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Black Pearl",
+   "note": "fictional (Pirates of the Caribbean)"
+  },
+  {
+   "name": "Flying Dutchman",
+   "note": "legendary ghost ship"
+  },
+  {
+   "name": "Pequod",
+   "note": "fictional (Moby-Dick)"
+  },
+  {
+   "name": "Hispaniola",
+   "note": "fictional ship in Treasure Island (also an island)"
+  },
+  {
+   "name": "Jolly Roger",
+   "note": "fictional ship in Peter Pan; also the pirate flag"
+  },
+  {
+   "name": "Going Merry",
+   "note": "fictional (One Piece)"
+  },
+  {
+   "name": "Thousand Sunny",
+   "note": "fictional (One Piece)"
+  },
+  {
+   "name": "Millennium Falcon",
+   "note": "fictional spaceship"
+  },
+  {
+   "name": "USS Enterprise NCC-1701",
+   "note": "fictional (Star Trek)"
+  },
+  {
+   "name": "Starship Enterprise",
+   "note": "fictional (Star Trek)"
+  },
+  {
+   "name": "Enterprise-D",
+   "note": "fictional (Star Trek)"
+  },
+  {
+   "name": "Serenity",
+   "note": "fictional spaceship"
+  },
+  {
+   "name": "Nostromo",
+   "note": "fictional spaceship"
+  },
+  {
+   "name": "Sulaco",
+   "note": "fictional spaceship"
+  },
+  {
+   "name": "Battlestar Galactica",
+   "note": "fictional spaceship"
+  },
+  {
+   "name": "Galactica",
+   "note": "fictional spaceship"
+  },
+  {
+   "name": "Bebop",
+   "note": "fictional spaceship"
+  },
+  {
+   "name": "Normandy SR-2",
+   "note": "fictional spaceship (Mass Effect)"
+  },
+  {
+   "name": "Rocinante",
+   "note": "fictional spaceship (The Expanse)"
+  },
+  {
+   "name": "Red October",
+   "note": "fictional submarine"
+  },
+  {
+   "name": "SS Poseidon",
+   "note": "fictional (The Poseidon Adventure)"
+  },
+  {
+   "name": "Poseidon",
+   "note": "fictional ship (The Poseidon Adventure)"
+  },
+  {
+   "name": "Orca",
+   "note": "fictional boat (Jaws)"
+  },
+  {
+   "name": "SS Minnow",
+   "note": "fictional (Gilligan's Island)"
+  },
+  {
+   "name": "Minnow",
+   "note": "fictional (Gilligan's Island)"
+  },
+  {
+   "name": "Love Boat",
+   "note": "TV show; the real ship was Pacific Princess"
+  },
+  {
+   "name": "The Love Boat",
+   "note": "TV show; the real ship was Pacific Princess"
+  },
+  {
+   "name": "USS Dawn Treader",
+   "note": "fictional (Narnia)"
+  },
+  {
+   "name": "Argo",
+   "note": "mythological (Jason and the Argonauts)"
+  },
+  {
+   "name": "Argo Navis",
+   "note": "constellation"
+  },
+  {
+   "name": "Black Freighter",
+   "note": "fictional"
+  },
+  {
+   "name": "Yellow Submarine",
+   "note": "fictional (Beatles)"
+  },
+  {
+   "name": "SS Botany Bay",
+   "note": "fictional (Star Trek)"
+  },
+  {
+   "name": "Nebuchadnezzar",
+   "note": "fictional (The Matrix)"
+  },
+  {
+   "name": "Heart of Gold",
+   "note": "fictional (Hitchhiker's Guide)"
+  },
+  {
+   "name": "Planet Express Ship",
+   "note": "fictional (Futurama)"
+  },
+  {
+   "name": "Moya",
+   "note": "fictional (Farscape)"
+  },
+  {
+   "name": "Space Battleship Yamato",
+   "note": "fictional anime (the real Yamato counts)"
+  },
+  {
+   "name": "Thunder Child",
+   "note": "fictional (The War of the Worlds)"
+  },
+  {
+   "name": "HMS Pinafore",
+   "note": "fictional (Gilbert and Sullivan)"
+  },
+  {
+   "name": "African Queen",
+   "note": "fictional (novel and film)"
+  },
+  {
+   "name": "SS Lady Lovibond",
+   "note": "legendary ghost ship"
+  },
+  {
+   "name": "Octavius",
+   "note": "legendary ghost ship"
+  },
+  {
+   "name": "Caleuche",
+   "note": "mythological ghost ship"
+  },
+  {
+   "name": "Naglfar",
+   "note": "Norse mythology"
+  },
+  {
+   "name": "Skidbladnir",
+   "note": "Norse mythology"
+  },
+  {
+   "name": "Ship of Theseus",
+   "note": "thought experiment"
+  },
+  {
+   "name": "Titanic II",
+   "note": "planned replica, never built"
+  },
+  {
+   "name": "Hindenburg",
+   "note": "an airship, not a ship"
+  },
+  {
+   "name": "Graf Zeppelin airship",
+   "note": "an airship, not a ship"
+  },
+  {
+   "name": "Spirit of St. Louis",
+   "note": "an airplane"
+  },
+  {
+   "name": "Enola Gay",
+   "note": "an airplane"
+  },
+  {
+   "name": "Air Force One",
+   "note": "an airplane"
+  },
+  {
+   "name": "Apollo 11",
+   "note": "a spacecraft"
+  },
+  {
+   "name": "Space Shuttle Challenger",
+   "note": "a spacecraft"
+  },
+  {
+   "name": "Space Shuttle Columbia",
+   "note": "a spacecraft"
+  },
+  {
+   "name": "Space Shuttle Discovery",
+   "note": "a spacecraft"
+  },
+  {
+   "name": "Space Shuttle Endeavour",
+   "note": "a spacecraft"
+  },
+  {
+   "name": "Orient Express",
+   "note": "a train"
+  },
+  {
+   "name": "Flying Scotsman",
+   "note": "a locomotive"
+  },
+  {
+   "name": "Mallard",
+   "note": "a locomotive"
+  },
+  {
+   "name": "Stephenson's Rocket",
+   "note": "a locomotive"
+  },
+  {
+   "name": "Galleon",
+   "note": "a type of ship"
+  },
+  {
+   "name": "Caravel",
+   "note": "a type of ship"
+  },
+  {
+   "name": "Clipper",
+   "note": "a type of ship"
+  },
+  {
+   "name": "Frigate",
+   "note": "a type of ship"
+  },
+  {
+   "name": "Battleship",
+   "note": "a type of ship"
+  },
+  {
+   "name": "Aircraft carrier",
+   "note": "a type of ship"
+  },
+  {
+   "name": "Destroyer",
+   "note": "a type of ship"
+  },
+  {
+   "name": "Submarine",
+   "note": "a type of ship"
+  },
+  {
+   "name": "U-boat",
+   "note": "a type of submarine"
+  },
+  {
+   "name": "Ironclad",
+   "note": "a type of ship"
+  },
+  {
+   "name": "Trireme",
+   "note": "a type of ship"
+  },
+  {
+   "name": "Longship",
+   "note": "a type of ship"
+  },
+  {
+   "name": "Viking ship",
+   "note": "a type of ship"
+  },
+  {
+   "name": "Junk",
+   "note": "a type of ship"
+  },
+  {
+   "name": "Dhow",
+   "note": "a type of ship"
+  },
+  {
+   "name": "Cruise ship",
+   "note": "a type of ship"
+  },
+  {
+   "name": "Yacht",
+   "note": "a type of ship"
+  },
+  {
+   "name": "Tugboat",
+   "note": "a type of ship"
+  },
+  {
+   "name": "Gondola",
+   "note": "a type of boat"
+  },
+  {
+   "name": "Canoe",
+   "note": "a type of boat"
+  },
+  {
+   "name": "Ferry",
+   "note": "a type of ship"
+  },
+  {
+   "name": "Turtle ship",
+   "note": "a type of Korean warship, not one ship"
+  },
+  {
+   "name": "Geobukseon",
+   "note": "a type of Korean warship, not one ship"
+  },
+  {
+   "name": "Liberty ship",
+   "note": "a class of ships"
+  },
+  {
+   "name": "Higgins boat",
+   "note": "a class of landing craft"
+  },
+  {
+   "name": "Dreadnought class",
+   "note": "a class of ships"
+  },
+  {
+   "name": "Moby Dick",
+   "note": "a whale and a novel"
+  },
+  {
+   "name": "Kraken",
+   "note": "mythical creature"
+  },
+  {
+   "name": "Bermuda Triangle",
+   "note": "a region"
+  },
+  {
+   "name": "Mary Poppins",
+   "note": "fictional character"
+  },
+  {
+   "name": "Popeye",
+   "note": "fictional character"
+  },
+  {
+   "name": "Captain Hook",
+   "note": "fictional character"
+  },
+  {
+   "name": "Jack Sparrow",
+   "note": "fictional character"
+  },
+  {
+   "name": "Davy Jones",
+   "note": "fictional/legendary figure"
+  },
+  {
+   "name": "Davy Jones' Locker",
+   "note": "idiom"
+  },
+  {
+   "name": "Captain Nemo",
+   "note": "fictional character"
+  },
+  {
+   "name": "Captain Ahab",
+   "note": "fictional character"
+  },
+  {
+   "name": "Blackbeard",
+   "note": "a pirate, not a ship"
+  },
+  {
+   "name": "Christopher Columbus",
+   "note": "an explorer, not a ship"
+  },
+  {
+   "name": "Magellan",
+   "note": "an explorer, not a ship"
+  },
+  {
+   "name": "Ernest Shackleton",
+   "note": "an explorer, not a ship"
+  },
+  {
+   "name": "Jacques Cousteau",
+   "note": "an explorer, not a ship"
+  },
+  {
+   "name": "Lord Nelson",
+   "note": "an admiral, not a ship"
+  },
+  {
+   "name": "Leonardo DiCaprio",
+   "note": "actor"
+  },
+  {
+   "name": "Jack Dawson",
+   "note": "fictional character"
+  },
+  {
+   "name": "Rose DeWitt Bukater",
+   "note": "fictional character"
+  },
+  {
+   "name": "Iceberg",
+   "note": "not a ship"
+  },
+  {
+   "name": "Lifeboat",
+   "note": "a type of boat"
+  },
+  {
+   "name": "Shipwreck",
+   "note": "not a named ship"
+  }
+ ],
+ "unsure": [
+  "Noah's Ark",
+  "Nautilus (USS Nautilus or Jules Verne's fictional submarine)",
+  "U-571 (real U-boat, but famous from a fictional film)",
+  "HMS Surprise (real ships, but famous from fiction)",
+  "Graf Zeppelin (German aircraft carrier or airship)",
+  "Ourang Medan (legendary ghost ship, existence unverified)",
+  "Deepwater Horizon (drilling rig)",
+  "Discovery (several real ships; no specific one named)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_ships",
+  "https://en.wikipedia.org/wiki/List_of_shipwrecks",
+  "https://en.wikipedia.org/wiki/List_of_fictional_ships"
+ ]
+}

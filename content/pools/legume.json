@@ -1,0 +1,1814 @@
+{
+ "promptId": "legume",
+ "entries": [
+  {
+   "id": "kidney_bean",
+   "name": "Kidney bean",
+   "aliases": [
+    "red kidney bean",
+    "rajma",
+    "rajmah",
+    "frijol rojo",
+    "haricot rouge",
+    "Kidneybohne",
+    "feijão vermelho"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "black_bean",
+   "name": "Black bean",
+   "aliases": [
+    "black turtle bean",
+    "turtle bean",
+    "frijol negro",
+    "frijoles negros",
+    "haricot noir",
+    "schwarze Bohne",
+    "feijão preto"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "chickpea",
+   "name": "Chickpea",
+   "aliases": [
+    "garbanzo",
+    "garbanzo bean",
+    "chana",
+    "channa",
+    "chole",
+    "Bengal gram",
+    "kabuli chana",
+    "kala chana",
+    "Cicer arietinum",
+    "pois chiche",
+    "Kichererbse",
+    "cece",
+    "ceci",
+    "grão-de-bico",
+    "chana dal"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "lentil",
+   "name": "Lentil",
+   "aliases": [
+    "Lens culinaris",
+    "lenteja",
+    "lentille",
+    "Linse",
+    "lenticchia",
+    "lentilha",
+    "masoor",
+    "masur",
+    "adas"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "green_pea",
+   "name": "Green pea",
+   "aliases": [
+    "pea",
+    "garden pea",
+    "English pea",
+    "petit pois",
+    "petits pois",
+    "guisante",
+    "arveja",
+    "chícharo",
+    "Erbse",
+    "pisello",
+    "ervilha",
+    "matar",
+    "mattar"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "pinto_bean",
+   "name": "Pinto bean",
+   "aliases": [
+    "pinto",
+    "frijol pinto",
+    "frijoles pintos",
+    "feijão carioca",
+    "carioca bean"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "soybean",
+   "name": "Soybean",
+   "aliases": [
+    "soya bean",
+    "soya",
+    "soy",
+    "soja",
+    "Sojabohne",
+    "soia",
+    "Glycine max",
+    "daizu",
+    "huang dou"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "green_bean",
+   "name": "Green bean",
+   "aliases": [
+    "string bean",
+    "snap bean",
+    "French bean",
+    "haricot vert",
+    "haricots verts",
+    "ejote",
+    "judía verde",
+    "vainita",
+    "grüne Bohne",
+    "fagiolino",
+    "fagiolini",
+    "vagem"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "lima_bean",
+   "name": "Lima bean",
+   "aliases": [
+    "butter bean",
+    "Phaseolus lunatus",
+    "haba lima",
+    "frijol lima",
+    "Mondbohne"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "peanut",
+   "name": "Peanut",
+   "aliases": [
+    "groundnut",
+    "monkey nut",
+    "goober",
+    "goober pea",
+    "Arachis hypogaea",
+    "cacahuete",
+    "cacahuate",
+    "maní",
+    "arachide",
+    "Erdnuss",
+    "amendoim",
+    "mungfali",
+    "moongphali"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "fava_bean",
+   "name": "Fava bean",
+   "aliases": [
+    "broad bean",
+    "faba bean",
+    "Vicia faba",
+    "haba",
+    "habas",
+    "fève",
+    "Saubohne",
+    "dicke Bohne",
+    "Puffbohne",
+    "fava",
+    "favas",
+    "ful",
+    "Windsor bean"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "navy_bean",
+   "name": "Navy bean",
+   "aliases": [
+    "haricot bean",
+    "pea bean",
+    "Boston bean",
+    "white pea bean"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "black_eyed_pea",
+   "name": "Black-eyed pea",
+   "aliases": [
+    "black-eyed bean",
+    "black eye pea",
+    "lobia",
+    "chawli",
+    "rongi",
+    "frijol de carita",
+    "cornille"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "edamame",
+   "name": "Edamame",
+   "aliases": [
+    "green soybean",
+    "vegetable soybean",
+    "mao dou"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "mung_bean",
+   "name": "Mung bean",
+   "aliases": [
+    "moong",
+    "mung",
+    "moong dal",
+    "mung dal",
+    "green gram",
+    "golden gram",
+    "Vigna radiata",
+    "lu dou"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cannellini_bean",
+   "name": "Cannellini bean",
+   "aliases": [
+    "cannellini",
+    "white kidney bean",
+    "fagioli cannellini"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "split_pea",
+   "name": "Split pea",
+   "aliases": [
+    "yellow split pea",
+    "green split pea",
+    "matar dal"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "snow_pea",
+   "name": "Snow pea",
+   "aliases": [
+    "mangetout",
+    "Chinese pea pod",
+    "Chinese snow pea",
+    "pois mange-tout"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sugar_snap_pea",
+   "name": "Sugar snap pea",
+   "aliases": [
+    "snap pea",
+    "sugar snap"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "adzuki_bean",
+   "name": "Adzuki bean",
+   "aliases": [
+    "azuki",
+    "aduki",
+    "adzuki",
+    "azuki bean",
+    "Vigna angularis",
+    "hong dou"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "white_bean",
+   "name": "White bean",
+   "aliases": [
+    "alubias blancas",
+    "haricot blanc",
+    "weiße Bohne",
+    "fagioli bianchi",
+    "feijão branco"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "red_bean",
+   "name": "Red bean",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "great_northern_bean",
+   "name": "Great Northern bean",
+   "aliases": [
+    "great northern"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cowpea",
+   "name": "Cowpea",
+   "aliases": [
+    "southern pea",
+    "niébé",
+    "Vigna unguiculata"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pigeon_pea",
+   "name": "Pigeon pea",
+   "aliases": [
+    "toor dal",
+    "toor",
+    "tur dal",
+    "arhar",
+    "arhar dal",
+    "red gram",
+    "gandule",
+    "gandules",
+    "gungo pea",
+    "Congo pea",
+    "Cajanus cajan",
+    "tuvar",
+    "tuvar dal",
+    "Angola pea"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "borlotti_bean",
+   "name": "Borlotti bean",
+   "aliases": [
+    "borlotti",
+    "cranberry bean",
+    "cranberry beans",
+    "fagioli borlotti",
+    "saluggia bean",
+    "feijão rajado",
+    "frijol bola roja"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "red_lentil",
+   "name": "Red lentil",
+   "aliases": [
+    "masoor dal",
+    "masoor daal",
+    "masur dal",
+    "split red lentil"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "green_lentil",
+   "name": "Green lentil",
+   "aliases": [
+    "lentejas verdes"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "brown_lentil",
+   "name": "Brown lentil",
+   "aliases": [
+    "whole masoor"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "puy_lentil",
+   "name": "Puy lentil",
+   "aliases": [
+    "French green lentil",
+    "lentilles du Puy",
+    "lentille verte du Puy",
+    "du Puy lentil"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "beluga_lentil",
+   "name": "Beluga lentil",
+   "aliases": [
+    "black lentil",
+    "black beluga lentil"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "yellow_lentil",
+   "name": "Yellow lentil",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "urad_bean",
+   "name": "Urad bean",
+   "aliases": [
+    "urad",
+    "urad dal",
+    "urd",
+    "black gram",
+    "black matpe",
+    "Vigna mungo",
+    "maash",
+    "mash dal",
+    "ulundu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "runner_bean",
+   "name": "Runner bean",
+   "aliases": [
+    "scarlet runner bean",
+    "scarlet runner",
+    "Phaseolus coccineus",
+    "Feuerbohne",
+    "ayocote"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lupin_bean",
+   "name": "Lupin bean",
+   "aliases": [
+    "lupini",
+    "lupini bean",
+    "lupin",
+    "lupine",
+    "tremoço",
+    "tremoços",
+    "altramuz",
+    "altramuces",
+    "chocho",
+    "tarwi",
+    "lupine bean"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "common_bean",
+   "name": "Common bean",
+   "aliases": [
+    "Phaseolus vulgaris"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "yardlong_bean",
+   "name": "Yardlong bean",
+   "aliases": [
+    "asparagus bean",
+    "Chinese long bean",
+    "long bean",
+    "snake bean",
+    "sitaw",
+    "dau gok",
+    "Vigna unguiculata sesquipedalis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lablab_bean",
+   "name": "Lablab bean",
+   "aliases": [
+    "hyacinth bean",
+    "Lablab purpureus",
+    "Dolichos lablab",
+    "bonavist bean",
+    "avarekai",
+    "seim"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tamarind",
+   "name": "Tamarind",
+   "aliases": [
+    "Tamarindus indica",
+    "imli",
+    "tamarindo",
+    "asam jawa",
+    "sampalok"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "carob",
+   "name": "Carob",
+   "aliases": [
+    "Ceratonia siliqua",
+    "St John's bread",
+    "caroube",
+    "Johannisbrot",
+    "carrube",
+    "alfarroba"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fenugreek",
+   "name": "Fenugreek",
+   "aliases": [
+    "methi",
+    "Trigonella foenum-graecum",
+    "fenogreco",
+    "fenugrec",
+    "Bockshornklee"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "alfalfa",
+   "name": "Alfalfa",
+   "aliases": [
+    "lucerne",
+    "Medicago sativa",
+    "alfalfa sprouts"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "wax_bean",
+   "name": "Wax bean",
+   "aliases": [
+    "yellow wax bean"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "romano_bean",
+   "name": "Romano bean",
+   "aliases": [
+    "Italian flat bean"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "flageolet_bean",
+   "name": "Flageolet bean",
+   "aliases": [
+    "flageolet",
+    "flageolets"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "marrowfat_pea",
+   "name": "Marrowfat pea",
+   "aliases": [
+    "marrowfat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "yellow_pea",
+   "name": "Yellow pea",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "moth_bean",
+   "name": "Moth bean",
+   "aliases": [
+    "matki",
+    "mat bean",
+    "Turkish gram",
+    "Vigna aconitifolia",
+    "moth dal"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "horse_gram",
+   "name": "Horse gram",
+   "aliases": [
+    "kulthi",
+    "kulith",
+    "huruli",
+    "kollu",
+    "Macrotyloma uniflorum",
+    "Madras gram"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rice_bean",
+   "name": "Rice bean",
+   "aliases": [
+    "Vigna umbellata",
+    "climbing mountain bean"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tepary_bean",
+   "name": "Tepary bean",
+   "aliases": [
+    "tepary",
+    "Phaseolus acutifolius",
+    "escomite"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "winged_bean",
+   "name": "Winged bean",
+   "aliases": [
+    "Goa bean",
+    "Psophocarpus tetragonolobus",
+    "four-angled bean",
+    "kecipir",
+    "sigarilyas"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bambara_groundnut",
+   "name": "Bambara groundnut",
+   "aliases": [
+    "Bambara bean",
+    "Bambara nut",
+    "Vigna subterranea",
+    "jugo bean",
+    "voandzou"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "grass_pea",
+   "name": "Grass pea",
+   "aliases": [
+    "khesari",
+    "khesari dal",
+    "Lathyrus sativus",
+    "chickling pea",
+    "chickling vetch",
+    "almorta",
+    "cicerchia",
+    "teora"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cluster_bean",
+   "name": "Cluster bean",
+   "aliases": [
+    "guar",
+    "guar bean",
+    "gavar",
+    "gawar",
+    "Cyamopsis tetragonoloba",
+    "guwar"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pink_bean",
+   "name": "Pink bean",
+   "aliases": [
+    "habichuela rosada"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "small_red_bean",
+   "name": "Small red bean",
+   "aliases": [
+    "Mexican red bean",
+    "red Mexican bean",
+    "habichuela roja"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mayocoba_bean",
+   "name": "Mayocoba bean",
+   "aliases": [
+    "Mayocoba",
+    "canary bean",
+    "Peruvian bean",
+    "Peruano bean",
+    "frijol peruano",
+    "frijol canario",
+    "frijol azufrado",
+    "azufrado bean",
+    "yellow Peruvian bean"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "butterfly_pea",
+   "name": "Butterfly pea",
+   "aliases": [
+    "Clitoria ternatea",
+    "blue pea",
+    "Asian pigeonwings",
+    "bunga telang",
+    "blue butterfly pea"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "black_soybean",
+   "name": "Black soybean",
+   "aliases": [
+    "kuromame",
+    "black soya bean"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dragon_tongue_bean",
+   "name": "Dragon tongue bean",
+   "aliases": [
+    "dragon tongue",
+    "Dragon Langerie"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kentucky_wonder_bean",
+   "name": "Kentucky Wonder bean",
+   "aliases": [
+    "Kentucky Wonder"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "blue_lake_bean",
+   "name": "Blue Lake bean",
+   "aliases": [
+    "Blue Lake"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cherokee_trail_of_tears_bean",
+   "name": "Cherokee Trail of Tears bean",
+   "aliases": [
+    "Trail of Tears bean"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pole_bean",
+   "name": "Pole bean",
+   "aliases": [
+    "pole beans"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bush_bean",
+   "name": "Bush bean",
+   "aliases": [
+    "bush beans"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "judion",
+   "name": "Judión",
+   "aliases": [
+    "judión de La Granja",
+    "judiones"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "faba_asturiana",
+   "name": "Faba asturiana",
+   "aliases": [
+    "fabes",
+    "fabes de la granja"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "garrofo",
+   "name": "Garrofó",
+   "aliases": [
+    "garrofón",
+    "garrofo bean"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tolosa_bean",
+   "name": "Tolosa bean",
+   "aliases": [
+    "alubia de Tolosa",
+    "babarruna"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cargamanto_bean",
+   "name": "Cargamanto bean",
+   "aliases": [
+    "cargamanto"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bayo_bean",
+   "name": "Bayo bean",
+   "aliases": [
+    "frijol bayo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "flor_de_mayo_bean",
+   "name": "Flor de mayo bean",
+   "aliases": [
+    "flor de mayo",
+    "frijol flor de mayo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "soldier_bean",
+   "name": "Soldier bean",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "yellow_eye_bean",
+   "name": "Yellow eye bean",
+   "aliases": [
+    "Steuben yellow eye",
+    "yellow-eyed bean"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pink_eyed_pea",
+   "name": "Pink-eyed pea",
+   "aliases": [
+    "pinkeye pea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "anasazi_bean",
+   "name": "Anasazi bean",
+   "aliases": [
+    "Anasazi",
+    "Aztec bean"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "appaloosa_bean",
+   "name": "Appaloosa bean",
+   "aliases": [
+    "appaloosa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jacob_s_cattle_bean",
+   "name": "Jacob's cattle bean",
+   "aliases": [
+    "Jacob's cattle",
+    "trout bean",
+    "Dalmatian bean"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "calypso_bean",
+   "name": "Calypso bean",
+   "aliases": [
+    "orca bean",
+    "yin yang bean"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "christmas_lima_bean",
+   "name": "Christmas lima bean",
+   "aliases": [
+    "Christmas lima",
+    "speckled butter bean"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gigante_bean",
+   "name": "Gigante bean",
+   "aliases": [
+    "gigantes",
+    "gigandes",
+    "Greek giant bean",
+    "fasolia gigantes",
+    "giant white bean"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "corona_bean",
+   "name": "Corona bean",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "marrow_bean",
+   "name": "Marrow bean",
+   "aliases": [
+    "white marrow bean"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rattlesnake_bean",
+   "name": "Rattlesnake bean",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tongues_of_fire_bean",
+   "name": "Tongues of fire bean",
+   "aliases": [
+    "tongues of fire",
+    "Tierra del Fuego bean"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "brown_bean",
+   "name": "Brown bean",
+   "aliases": [
+    "bruna bönor",
+    "Swedish brown bean"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rosecoco_bean",
+   "name": "Rosecoco bean",
+   "aliases": [
+    "rosecoco",
+    "nyayo bean"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lingot_bean",
+   "name": "Lingot bean",
+   "aliases": [
+    "lingot",
+    "haricot lingot",
+    "mogette"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "coco_de_paimpol",
+   "name": "Coco de Paimpol",
+   "aliases": [
+    "Paimpol bean"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tarbais_bean",
+   "name": "Tarbais bean",
+   "aliases": [
+    "haricot tarbais"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jack_bean",
+   "name": "Jack bean",
+   "aliases": [
+    "Canavalia ensiformis",
+    "feijão-de-porco",
+    "Brazilian broad bean",
+    "overlook bean"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sword_bean",
+   "name": "Sword bean",
+   "aliases": [
+    "Canavalia gladiata",
+    "nata mame"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "velvet_bean",
+   "name": "Velvet bean",
+   "aliases": [
+    "Mucuna pruriens",
+    "mucuna",
+    "cowitch",
+    "kapikacchu",
+    "bengal velvet bean"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "marama_bean",
+   "name": "Marama bean",
+   "aliases": [
+    "Tylosema esculentum",
+    "gemsbok bean",
+    "morama bean",
+    "tsi",
+    "elandsboontjie",
+    "marama"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "african_yam_bean",
+   "name": "African yam bean",
+   "aliases": [
+    "Sphenostylis stenocarpa",
+    "okpodudu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kersting_s_groundnut",
+   "name": "Kersting's groundnut",
+   "aliases": [
+    "Macrotyloma geocarpum",
+    "Hausa groundnut",
+    "geocarpa groundnut",
+    "kandela"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "african_locust_bean",
+   "name": "African locust bean",
+   "aliases": [
+    "Parkia biglobosa",
+    "néré",
+    "dawadawa",
+    "iru",
+    "soumbala",
+    "sumbala"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "petai",
+   "name": "Petai",
+   "aliases": [
+    "stink bean",
+    "twisted cluster bean",
+    "bitter bean",
+    "Parkia speciosa",
+    "sataw",
+    "sator bean",
+    "peteh",
+    "pete"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "djenkol_bean",
+   "name": "Djenkol bean",
+   "aliases": [
+    "jengkol",
+    "jering",
+    "Archidendron pauciflorum",
+    "Archidendron jiringa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ice_cream_bean",
+   "name": "Ice cream bean",
+   "aliases": [
+    "Inga edulis",
+    "guaba",
+    "inga",
+    "pacay",
+    "inga bean"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mesquite",
+   "name": "Mesquite",
+   "aliases": [
+    "Prosopis",
+    "mesquite pod",
+    "mesquite bean",
+    "mezquite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wattleseed",
+   "name": "Wattleseed",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bitter_vetch",
+   "name": "Bitter vetch",
+   "aliases": [
+    "Vicia ervilia",
+    "ervil"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sieva_bean",
+   "name": "Sieva bean",
+   "aliases": [
+    "Carolina bean",
+    "sewee bean",
+    "Carolina lima"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "purple_hull_pea",
+   "name": "Purple hull pea",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "zipper_pea",
+   "name": "Zipper pea",
+   "aliases": [
+    "zipper cream pea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "crowder_pea",
+   "name": "Crowder pea",
+   "aliases": [
+    "crowder"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cream_pea",
+   "name": "Cream pea",
+   "aliases": [
+    "white acre pea",
+    "lady pea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fagiolo_zolfino",
+   "name": "Fagiolo zolfino",
+   "aliases": [
+    "zolfino bean",
+    "zolfino"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pardina_lentil",
+   "name": "Pardina lentil",
+   "aliases": [
+    "Spanish brown lentil",
+    "pardina"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "castelluccio_lentil",
+   "name": "Castelluccio lentil",
+   "aliases": [
+    "lenticchia di Castelluccio",
+    "Castelluccio di Norcia lentil"
+   ],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Coffee bean",
+   "note": "a seed of the coffee plant, not a legume"
+  },
+  {
+   "name": "Cocoa bean",
+   "note": "seed of the cacao tree, not a legume"
+  },
+  {
+   "name": "Cacao bean",
+   "note": "seed of the cacao tree, not a legume"
+  },
+  {
+   "name": "Vanilla bean",
+   "note": "an orchid pod, not a legume"
+  },
+  {
+   "name": "Jelly bean",
+   "note": "a sweet, not a legume"
+  },
+  {
+   "name": "Castor bean",
+   "note": "a toxic spurge seed, not a legume"
+  },
+  {
+   "name": "Mexican jumping bean",
+   "note": "a spurge seed with a moth larva, not a legume"
+  },
+  {
+   "name": "Jumping bean",
+   "note": "a spurge seed with a moth larva, not a legume"
+  },
+  {
+   "name": "Mr. Bean",
+   "note": "a TV character"
+  },
+  {
+   "name": "Bean bag",
+   "note": "not food"
+  },
+  {
+   "name": "Beanie",
+   "note": "a hat"
+  },
+  {
+   "name": "Beanstalk",
+   "note": "not a specific legume"
+  },
+  {
+   "name": "Magic bean",
+   "note": "fictional"
+  },
+  {
+   "name": "Sweet pea",
+   "note": "ornamental Lathyrus odoratus; seeds are toxic (the vegetable is green pea)"
+  },
+  {
+   "name": "Rosary pea",
+   "note": "legume family but deadly toxic, not edible"
+  },
+  {
+   "name": "Jequirity bean",
+   "note": "deadly toxic, not edible"
+  },
+  {
+   "name": "Wisteria",
+   "note": "legume family but toxic, not eaten"
+  },
+  {
+   "name": "Laburnum",
+   "note": "legume family but toxic"
+  },
+  {
+   "name": "Locoweed",
+   "note": "toxic legume, not eaten"
+  },
+  {
+   "name": "Lupinus polyphyllus",
+   "note": "ornamental lupin, not a food crop"
+  },
+  {
+   "name": "Calabar bean",
+   "note": "toxic, not edible"
+  },
+  {
+   "name": "Senna",
+   "note": "legume-family laxative herb, not eaten as food"
+  },
+  {
+   "name": "Indigo",
+   "note": "legume-family dye plant, not food"
+  },
+  {
+   "name": "Mimosa",
+   "note": "ornamental, not a food legume"
+  },
+  {
+   "name": "Acacia",
+   "note": "tree genus, not specific food"
+  },
+  {
+   "name": "Clover leaf",
+   "note": "not a legume food"
+  },
+  {
+   "name": "Tofu",
+   "note": "a soybean product, not a legume itself"
+  },
+  {
+   "name": "Bean curd",
+   "note": "a soybean product"
+  },
+  {
+   "name": "Tempeh",
+   "note": "a fermented soybean product"
+  },
+  {
+   "name": "Miso",
+   "note": "a fermented soybean paste"
+  },
+  {
+   "name": "Soy sauce",
+   "note": "a soybean product"
+  },
+  {
+   "name": "Soy milk",
+   "note": "a soybean product"
+  },
+  {
+   "name": "Hummus",
+   "note": "a chickpea dish"
+  },
+  {
+   "name": "Falafel",
+   "note": "a chickpea or fava dish"
+  },
+  {
+   "name": "Peanut butter",
+   "note": "a peanut product"
+  },
+  {
+   "name": "Chili",
+   "note": "a dish"
+  },
+  {
+   "name": "Chili con carne",
+   "note": "a dish"
+  },
+  {
+   "name": "Cassoulet",
+   "note": "a bean dish"
+  },
+  {
+   "name": "Feijoada",
+   "note": "a bean dish"
+  },
+  {
+   "name": "Succotash",
+   "note": "a dish"
+  },
+  {
+   "name": "Pease pudding",
+   "note": "a pea dish"
+  },
+  {
+   "name": "Gram flour",
+   "note": "a chickpea flour"
+  },
+  {
+   "name": "Besan",
+   "note": "a chickpea flour"
+  },
+  {
+   "name": "Bean paste",
+   "note": "a product"
+  },
+  {
+   "name": "Red bean paste",
+   "note": "a product"
+  },
+  {
+   "name": "Anko",
+   "note": "sweet bean paste"
+  },
+  {
+   "name": "Guar gum",
+   "note": "a product"
+  },
+  {
+   "name": "Locust bean gum",
+   "note": "a product"
+  },
+  {
+   "name": "Corn",
+   "note": "a grain, not a legume"
+  },
+  {
+   "name": "Maize",
+   "note": "a grain, not a legume"
+  },
+  {
+   "name": "Rice",
+   "note": "a grain, not a legume"
+  },
+  {
+   "name": "Wheat",
+   "note": "a grain, not a legume"
+  },
+  {
+   "name": "Barley",
+   "note": "a grain, not a legume"
+  },
+  {
+   "name": "Oats",
+   "note": "a grain, not a legume"
+  },
+  {
+   "name": "Rye",
+   "note": "a grain"
+  },
+  {
+   "name": "Millet",
+   "note": "a grain"
+  },
+  {
+   "name": "Sorghum",
+   "note": "a grain"
+  },
+  {
+   "name": "Quinoa",
+   "note": "a pseudo-cereal, not a legume"
+  },
+  {
+   "name": "Buckwheat",
+   "note": "a pseudo-cereal, not a legume"
+  },
+  {
+   "name": "Amaranth",
+   "note": "a pseudo-cereal, not a legume"
+  },
+  {
+   "name": "Chia",
+   "note": "a mint-family seed"
+  },
+  {
+   "name": "Chia seed",
+   "note": "a mint-family seed"
+  },
+  {
+   "name": "Flax",
+   "note": "not a legume"
+  },
+  {
+   "name": "Flaxseed",
+   "note": "not a legume"
+  },
+  {
+   "name": "Linseed",
+   "note": "not a legume"
+  },
+  {
+   "name": "Sesame",
+   "note": "not a legume"
+  },
+  {
+   "name": "Sesame seed",
+   "note": "not a legume"
+  },
+  {
+   "name": "Sunflower seed",
+   "note": "not a legume"
+  },
+  {
+   "name": "Pumpkin seed",
+   "note": "not a legume"
+  },
+  {
+   "name": "Poppy seed",
+   "note": "not a legume"
+  },
+  {
+   "name": "Hemp seed",
+   "note": "not a legume"
+  },
+  {
+   "name": "Pine nut",
+   "note": "a conifer seed, not a legume"
+  },
+  {
+   "name": "Almond",
+   "note": "a drupe seed, not a legume"
+  },
+  {
+   "name": "Cashew",
+   "note": "a drupe seed, not a legume"
+  },
+  {
+   "name": "Walnut",
+   "note": "a tree nut, not a legume"
+  },
+  {
+   "name": "Pecan",
+   "note": "a tree nut, not a legume"
+  },
+  {
+   "name": "Hazelnut",
+   "note": "a tree nut, not a legume"
+  },
+  {
+   "name": "Pistachio",
+   "note": "a drupe seed, not a legume"
+  },
+  {
+   "name": "Macadamia",
+   "note": "a tree nut, not a legume"
+  },
+  {
+   "name": "Brazil nut",
+   "note": "a tree nut, not a legume"
+  },
+  {
+   "name": "Chestnut",
+   "note": "a tree nut, not a legume"
+  },
+  {
+   "name": "Water chestnut",
+   "note": "a sedge corm, not a legume"
+  },
+  {
+   "name": "Coconut",
+   "note": "a palm fruit, not a legume"
+  },
+  {
+   "name": "Acorn",
+   "note": "an oak nut"
+  },
+  {
+   "name": "Kola nut",
+   "note": "not a legume"
+  },
+  {
+   "name": "Betel nut",
+   "note": "areca palm seed"
+  },
+  {
+   "name": "Nutmeg",
+   "note": "a spice, not a legume"
+  },
+  {
+   "name": "Cardamom",
+   "note": "a ginger-family spice"
+  },
+  {
+   "name": "Peppercorn",
+   "note": "a spice, not a legume"
+  },
+  {
+   "name": "Coriander",
+   "note": "a carrot-family seed"
+  },
+  {
+   "name": "Cumin",
+   "note": "a carrot-family seed"
+  },
+  {
+   "name": "Okra",
+   "note": "a mallow-family pod, not a legume"
+  },
+  {
+   "name": "Drumstick",
+   "note": "moringa pod, not a legume"
+  },
+  {
+   "name": "Moringa",
+   "note": "not a legume"
+  },
+  {
+   "name": "Snake gourd",
+   "note": "a cucurbit"
+  },
+  {
+   "name": "Bitter melon",
+   "note": "a cucurbit"
+  },
+  {
+   "name": "Cucumber",
+   "note": "a cucurbit"
+  },
+  {
+   "name": "Zucchini",
+   "note": "a cucurbit"
+  },
+  {
+   "name": "Green pepper",
+   "note": "a nightshade"
+  },
+  {
+   "name": "Pepper",
+   "note": "a nightshade"
+  },
+  {
+   "name": "Potato",
+   "note": "a nightshade tuber"
+  },
+  {
+   "name": "Sweet potato",
+   "note": "a morning glory tuber"
+  },
+  {
+   "name": "Yam",
+   "note": "a tuber, not a legume"
+  },
+  {
+   "name": "Cassava",
+   "note": "a spurge-family root"
+  },
+  {
+   "name": "Taro",
+   "note": "an aroid corm"
+  },
+  {
+   "name": "Broccoli",
+   "note": "a brassica"
+  },
+  {
+   "name": "Cabbage",
+   "note": "a brassica"
+  },
+  {
+   "name": "Brussels sprout",
+   "note": "a brassica"
+  },
+  {
+   "name": "Asparagus",
+   "note": "not a legume"
+  },
+  {
+   "name": "Artichoke",
+   "note": "not a legume"
+  },
+  {
+   "name": "Ackee",
+   "note": "a soapberry fruit"
+  },
+  {
+   "name": "Lychee",
+   "note": "a fruit"
+  },
+  {
+   "name": "Pea pod",
+   "note": "part of a pea, not a separate legume"
+  },
+  {
+   "name": "Peacock",
+   "note": "not a legume"
+  },
+  {
+   "name": "Pear",
+   "note": "a fruit, one letter from pea"
+  },
+  {
+   "name": "Peat",
+   "note": "not food"
+  },
+  {
+   "name": "Pecan pie",
+   "note": "a dessert"
+  },
+  {
+   "name": "Lintel",
+   "note": "a building beam, not lentil"
+  },
+  {
+   "name": "Bead",
+   "note": "not a bean"
+  },
+  {
+   "name": "Been",
+   "note": "not a bean"
+  },
+  {
+   "name": "Bran",
+   "note": "grain husk"
+  },
+  {
+   "name": "Mean bean",
+   "note": "not a legume name"
+  },
+  {
+   "name": "Lima",
+   "note": "a city"
+  },
+  {
+   "name": "Navy",
+   "note": "not a legume"
+  },
+  {
+   "name": "Fava (Santorini)",
+   "note": "a dish of yellow split peas"
+  },
+  {
+   "name": "Legume",
+   "note": "the category itself"
+  },
+  {
+   "name": "Pulse",
+   "note": "the category itself"
+  },
+  {
+   "name": "Vegetable",
+   "note": "too general"
+  },
+  {
+   "name": "Sprouts",
+   "note": "too general"
+  },
+  {
+   "name": "Brussels",
+   "note": "not a legume"
+  },
+  {
+   "name": "Mustard seed",
+   "note": "a brassica seed"
+  },
+  {
+   "name": "Caraway",
+   "note": "a carrot-family seed"
+  },
+  {
+   "name": "Fennel seed",
+   "note": "a carrot-family seed"
+  },
+  {
+   "name": "Star anise",
+   "note": "a spice"
+  },
+  {
+   "name": "Cinnamon",
+   "note": "a spice"
+  },
+  {
+   "name": "Black-eyed Susan",
+   "note": "a flower"
+  },
+  {
+   "name": "Garbanzo flour",
+   "note": "a product"
+  },
+  {
+   "name": "Lentil soup",
+   "note": "a dish"
+  },
+  {
+   "name": "Dal makhani",
+   "note": "a dish"
+  },
+  {
+   "name": "Refried bean dip",
+   "note": "a dish"
+  },
+  {
+   "name": "Coffee",
+   "note": "not a legume"
+  },
+  {
+   "name": "Chocolate",
+   "note": "not a legume"
+  },
+  {
+   "name": "Carob chips",
+   "note": "a product"
+  },
+  {
+   "name": "Groundnut oil",
+   "note": "a product"
+  },
+  {
+   "name": "Soybean oil",
+   "note": "a product"
+  }
+ ],
+ "unsure": [
+  "Bean (the generic word)",
+  "Dal / dhal (generic term for split pulses)",
+  "Baked beans (a dish of navy beans)",
+  "Refried beans (a dish)",
+  "Natto (fermented whole soybeans)",
+  "Bean sprouts (usually mung, sometimes soy)",
+  "Locust bean (carob or African locust bean)",
+  "Tonka bean (legume, but coumarin-restricted)",
+  "Jicama (legume-family root vegetable)",
+  "Kudzu (legume with edible starchy root)",
+  "Licorice (legume-family root)",
+  "Clover (legume, leaves and flowers sometimes eaten)",
+  "Rooibos (legume used for tea)",
+  "Asparagus pea (Lotus tetragonolobus or winged bean)",
+  "Hopniss / Apios americana (groundnut tuber)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Legume",
+  "https://en.wikipedia.org/wiki/List_of_legume_dishes",
+  "https://en.wikipedia.org/wiki/Phaseolus_vulgaris",
+  "https://en.wikipedia.org/wiki/Vigna",
+  "https://en.wikipedia.org/wiki/Pulse_(legume)"
+ ]
+}

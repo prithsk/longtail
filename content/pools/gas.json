@@ -1,0 +1,1779 @@
+{
+ "promptId": "gas",
+ "entries": [
+  {
+   "id": "oxygen",
+   "name": "Oxygen",
+   "aliases": [
+    "O2",
+    "dioxygen",
+    "oxígeno",
+    "oxygène",
+    "Sauerstoff",
+    "ossigeno",
+    "oxigênio",
+    "oxegen",
+    "oxigen"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "hydrogen",
+   "name": "Hydrogen",
+   "aliases": [
+    "H2",
+    "dihydrogen",
+    "hidrógeno",
+    "hydrogène",
+    "Wasserstoff",
+    "idrogeno",
+    "hidrogênio",
+    "hydrogin",
+    "hidrogen"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "nitrogen",
+   "name": "Nitrogen",
+   "aliases": [
+    "N2",
+    "dinitrogen",
+    "nitrógeno",
+    "azote",
+    "Stickstoff",
+    "azoto",
+    "nitrogênio",
+    "nitrogin"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "carbon_dioxide",
+   "name": "Carbon dioxide",
+   "aliases": [
+    "CO2",
+    "carbonic anhydride",
+    "dióxido de carbono",
+    "dioxyde de carbone",
+    "Kohlendioxid",
+    "anidride carbonica",
+    "carbon dioxid"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "helium",
+   "name": "Helium",
+   "aliases": [
+    "He",
+    "helio",
+    "elio",
+    "heliem"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "methane",
+   "name": "Methane",
+   "aliases": [
+    "CH4",
+    "marsh gas",
+    "swamp gas",
+    "metano",
+    "Methan"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "neon",
+   "name": "Neon",
+   "aliases": [
+    "Ne"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "argon",
+   "name": "Argon",
+   "aliases": [
+    "Ar"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "carbon_monoxide",
+   "name": "Carbon monoxide",
+   "aliases": [
+    "CO",
+    "monóxido de carbono",
+    "monoxyde de carbone",
+    "Kohlenmonoxid",
+    "carbon monoxid"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "chlorine",
+   "name": "Chlorine",
+   "aliases": [
+    "Cl2",
+    "dichlorine",
+    "cloro",
+    "chlore",
+    "Chlor",
+    "chlorine gas",
+    "clorine"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "propane",
+   "name": "Propane",
+   "aliases": [
+    "C3H8",
+    "propano",
+    "Propan"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "butane",
+   "name": "Butane",
+   "aliases": [
+    "n-butane",
+    "normal butane",
+    "butano",
+    "Butan"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ammonia",
+   "name": "Ammonia",
+   "aliases": [
+    "NH3",
+    "amoníaco",
+    "ammoniac",
+    "Ammoniak",
+    "ammoniaca",
+    "amônia"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ozone",
+   "name": "Ozone",
+   "aliases": [
+    "O3",
+    "trioxygen",
+    "ozono",
+    "Ozon",
+    "ozônio"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "fluorine",
+   "name": "Fluorine",
+   "aliases": [
+    "F2",
+    "difluorine",
+    "flúor",
+    "fluoro"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "krypton",
+   "name": "Krypton",
+   "aliases": [
+    "Kr",
+    "kriptón",
+    "criptón"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "xenon",
+   "name": "Xenon",
+   "aliases": [
+    "Xe"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "radon",
+   "name": "Radon",
+   "aliases": [
+    "Rn"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "nitrous_oxide",
+   "name": "Nitrous oxide",
+   "aliases": [
+    "N2O",
+    "laughing gas",
+    "dinitrogen monoxide",
+    "nitrous",
+    "óxido nitroso",
+    "protoxyde d'azote",
+    "Lachgas",
+    "dinitrogen oxide"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "hydrogen_sulfide",
+   "name": "Hydrogen sulfide",
+   "aliases": [
+    "H2S",
+    "hydrogen sulphide",
+    "sulfuretted hydrogen",
+    "sulfane",
+    "ácido sulfhídrico",
+    "sulfure d'hydrogène",
+    "Schwefelwasserstoff",
+    "rotten egg gas"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sulfur_dioxide",
+   "name": "Sulfur dioxide",
+   "aliases": [
+    "SO2",
+    "sulphur dioxide",
+    "sulfurous anhydride",
+    "dióxido de azufre",
+    "dioxyde de soufre",
+    "Schwefeldioxid",
+    "sulfur dioxid"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ethylene",
+   "name": "Ethylene",
+   "aliases": [
+    "ethene",
+    "C2H4",
+    "etileno",
+    "Ethen"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "acetylene",
+   "name": "Acetylene",
+   "aliases": [
+    "ethyne",
+    "C2H2",
+    "acetileno",
+    "Ethin",
+    "acetilene"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ethane",
+   "name": "Ethane",
+   "aliases": [
+    "C2H6",
+    "etano",
+    "Ethan"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nitric_oxide",
+   "name": "Nitric oxide",
+   "aliases": [
+    "nitrogen monoxide",
+    "mononitrogen monoxide",
+    "óxido nítrico",
+    "monoxyde d'azote"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hydrogen_chloride",
+   "name": "Hydrogen chloride",
+   "aliases": [
+    "HCl",
+    "hydrogen chloride gas",
+    "chlorure d'hydrogène",
+    "Chlorwasserstoff"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "propylene",
+   "name": "Propylene",
+   "aliases": [
+    "propene"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sulfur_hexafluoride",
+   "name": "Sulfur hexafluoride",
+   "aliases": [
+    "SF6",
+    "sulphur hexafluoride",
+    "hexafluorure de soufre"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "formaldehyde",
+   "name": "Formaldehyde",
+   "aliases": [
+    "methanal",
+    "HCHO",
+    "CH2O",
+    "formaldeído"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "phosgene",
+   "name": "Phosgene",
+   "aliases": [
+    "carbonyl chloride",
+    "COCl2",
+    "fosgeno",
+    "Phosgen"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "isobutane",
+   "name": "Isobutane",
+   "aliases": [
+    "2-methylpropane",
+    "i-butane",
+    "methylpropane",
+    "R-600a"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "phosphine",
+   "name": "Phosphine",
+   "aliases": [
+    "PH3",
+    "phosphane",
+    "fosfina"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "arsine",
+   "name": "Arsine",
+   "aliases": [
+    "AsH3",
+    "arsane",
+    "arsenic trihydride"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hydrogen_bromide",
+   "name": "Hydrogen bromide",
+   "aliases": [
+    "HBr"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hydrogen_iodide",
+   "name": "Hydrogen iodide",
+   "aliases": [
+    "HI"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "silane",
+   "name": "Silane",
+   "aliases": [
+    "SiH4",
+    "monosilane",
+    "silicon tetrahydride"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chloromethane",
+   "name": "Chloromethane",
+   "aliases": [
+    "methyl chloride",
+    "CH3Cl",
+    "R-40",
+    "monochloromethane"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dimethyl_ether",
+   "name": "Dimethyl ether",
+   "aliases": [
+    "DME",
+    "methoxymethane",
+    "CH3OCH3"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "vinyl_chloride",
+   "name": "Vinyl chloride",
+   "aliases": [
+    "chloroethene",
+    "chloroethylene",
+    "VCM",
+    "vinyl chloride monomer"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "1_3_butadiene",
+   "name": "1,3-Butadiene",
+   "aliases": [
+    "butadiene",
+    "buta-1,3-diene",
+    "divinyl"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nitrogen_trifluoride",
+   "name": "Nitrogen trifluoride",
+   "aliases": [
+    "NF3"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tetrafluoromethane",
+   "name": "Tetrafluoromethane",
+   "aliases": [
+    "carbon tetrafluoride",
+    "CF4",
+    "R-14",
+    "perfluoromethane"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cyclopropane",
+   "name": "Cyclopropane",
+   "aliases": [
+    "trimethylene"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chlorodifluoromethane",
+   "name": "Chlorodifluoromethane",
+   "aliases": [
+    "R-22",
+    "HCFC-22",
+    "Freon 22"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dichlorodifluoromethane",
+   "name": "Dichlorodifluoromethane",
+   "aliases": [
+    "R-12",
+    "CFC-12",
+    "Freon 12"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "1_1_1_2_tetrafluoroethane",
+   "name": "1,1,1,2-Tetrafluoroethane",
+   "aliases": [
+    "R-134a",
+    "HFC-134a",
+    "norflurane"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "diborane",
+   "name": "Diborane",
+   "aliases": [
+    "B2H6"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "boron_trifluoride",
+   "name": "Boron trifluoride",
+   "aliases": [
+    "BF3"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cyanogen_chloride",
+   "name": "Cyanogen chloride",
+   "aliases": [
+    "CNCl",
+    "ClCN"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "methylamine",
+   "name": "Methylamine",
+   "aliases": [
+    "methanamine",
+    "monomethylamine",
+    "CH3NH2"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "germane",
+   "name": "Germane",
+   "aliases": [
+    "GeH4",
+    "germanium tetrahydride"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "deuterium",
+   "name": "Deuterium",
+   "aliases": [
+    "D2",
+    "deuterium gas",
+    "heavy hydrogen"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tritium",
+   "name": "Tritium",
+   "aliases": [
+    "T2",
+    "tritium gas"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "carbonyl_sulfide",
+   "name": "Carbonyl sulfide",
+   "aliases": [
+    "COS",
+    "OCS",
+    "carbon oxysulfide",
+    "carbonyl sulphide"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hydrogen_selenide",
+   "name": "Hydrogen selenide",
+   "aliases": [
+    "H2Se"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hydrogen_telluride",
+   "name": "Hydrogen telluride",
+   "aliases": [
+    "H2Te"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "stibine",
+   "name": "Stibine",
+   "aliases": [
+    "SbH3",
+    "antimony trihydride"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cyanogen",
+   "name": "Cyanogen",
+   "aliases": [
+    "(CN)2",
+    "ethanedinitrile",
+    "oxalonitrile",
+    "NCCN"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ketene",
+   "name": "Ketene",
+   "aliases": [
+    "ethenone"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "diazomethane",
+   "name": "Diazomethane",
+   "aliases": [
+    "CH2N2"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "propyne",
+   "name": "Propyne",
+   "aliases": [
+    "methylacetylene"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "propadiene",
+   "name": "Propadiene",
+   "aliases": [
+    "allene"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "1_butene",
+   "name": "1-Butene",
+   "aliases": [
+    "but-1-ene",
+    "1-butylene",
+    "alpha-butylene"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cis_2_butene",
+   "name": "cis-2-Butene",
+   "aliases": [
+    "(Z)-but-2-ene",
+    "cis-butene"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "trans_2_butene",
+   "name": "trans-2-Butene",
+   "aliases": [
+    "(E)-but-2-ene",
+    "trans-butene"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "isobutylene",
+   "name": "Isobutylene",
+   "aliases": [
+    "isobutene",
+    "2-methylpropene",
+    "methylpropene"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "1_butyne",
+   "name": "1-Butyne",
+   "aliases": [
+    "ethylacetylene",
+    "but-1-yne"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vinylacetylene",
+   "name": "Vinylacetylene",
+   "aliases": [
+    "but-1-en-3-yne",
+    "butenyne"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cyclobutane",
+   "name": "Cyclobutane",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "neopentane",
+   "name": "Neopentane",
+   "aliases": [
+    "2,2-dimethylpropane",
+    "dimethylpropane",
+    "tetramethylmethane"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dimethylamine",
+   "name": "Dimethylamine",
+   "aliases": [
+    "N-methylmethanamine"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "trimethylamine",
+   "name": "Trimethylamine",
+   "aliases": [
+    "N,N-dimethylmethanamine"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ethylamine",
+   "name": "Ethylamine",
+   "aliases": [
+    "ethanamine",
+    "monoethylamine"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "methanethiol",
+   "name": "Methanethiol",
+   "aliases": [
+    "methyl mercaptan",
+    "CH3SH",
+    "mercaptomethane"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ethylene_oxide",
+   "name": "Ethylene oxide",
+   "aliases": [
+    "oxirane",
+    "epoxyethane",
+    "EtO",
+    "EO gas"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chloroethane",
+   "name": "Chloroethane",
+   "aliases": [
+    "ethyl chloride",
+    "C2H5Cl",
+    "monochloroethane"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bromomethane",
+   "name": "Bromomethane",
+   "aliases": [
+    "methyl bromide",
+    "CH3Br"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fluoromethane",
+   "name": "Fluoromethane",
+   "aliases": [
+    "methyl fluoride",
+    "CH3F",
+    "R-41"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fluoroethane",
+   "name": "Fluoroethane",
+   "aliases": [
+    "ethyl fluoride",
+    "HFC-161"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "difluoromethane",
+   "name": "Difluoromethane",
+   "aliases": [
+    "R-32",
+    "HFC-32",
+    "CH2F2"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fluoroform",
+   "name": "Fluoroform",
+   "aliases": [
+    "trifluoromethane",
+    "CHF3",
+    "R-23",
+    "HFC-23"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hexafluoroethane",
+   "name": "Hexafluoroethane",
+   "aliases": [
+    "perfluoroethane",
+    "C2F6",
+    "R-116"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "octafluoropropane",
+   "name": "Octafluoropropane",
+   "aliases": [
+    "perfluoropropane",
+    "C3F8",
+    "R-218"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "octafluorocyclobutane",
+   "name": "Octafluorocyclobutane",
+   "aliases": [
+    "perfluorocyclobutane",
+    "RC318"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tetrafluoroethylene",
+   "name": "Tetrafluoroethylene",
+   "aliases": [
+    "perfluoroethylene",
+    "C2F4"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pentafluoroethane",
+   "name": "Pentafluoroethane",
+   "aliases": [
+    "R-125",
+    "HFC-125"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "1_1_difluoroethane",
+   "name": "1,1-Difluoroethane",
+   "aliases": [
+    "R-152a",
+    "HFC-152a",
+    "ethylidene difluoride"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "1_1_1_trifluoroethane",
+   "name": "1,1,1-Trifluoroethane",
+   "aliases": [
+    "R-143a",
+    "HFC-143a"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chlorotrifluoromethane",
+   "name": "Chlorotrifluoromethane",
+   "aliases": [
+    "R-13",
+    "CFC-13"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bromotrifluoromethane",
+   "name": "Bromotrifluoromethane",
+   "aliases": [
+    "Halon 1301",
+    "R-13B1",
+    "Freon 13B1"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bromochlorodifluoromethane",
+   "name": "Bromochlorodifluoromethane",
+   "aliases": [
+    "Halon 1211",
+    "BCF"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chloropentafluoroethane",
+   "name": "Chloropentafluoroethane",
+   "aliases": [
+    "R-115",
+    "CFC-115"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "1_chloro_1_1_difluoroethane",
+   "name": "1-Chloro-1,1-difluoroethane",
+   "aliases": [
+    "R-142b",
+    "HCFC-142b"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "2_3_3_3_tetrafluoropropene",
+   "name": "2,3,3,3-Tetrafluoropropene",
+   "aliases": [
+    "HFO-1234yf",
+    "R-1234yf"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "trifluoroiodomethane",
+   "name": "Trifluoroiodomethane",
+   "aliases": [
+    "CF3I",
+    "trifluoromethyl iodide"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vinyl_fluoride",
+   "name": "Vinyl fluoride",
+   "aliases": [
+    "fluoroethene",
+    "fluoroethylene"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vinylidene_fluoride",
+   "name": "Vinylidene fluoride",
+   "aliases": [
+    "1,1-difluoroethylene",
+    "VDF"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vinyl_bromide",
+   "name": "Vinyl bromide",
+   "aliases": [
+    "bromoethene",
+    "bromoethylene"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hexafluoropropylene",
+   "name": "Hexafluoropropylene",
+   "aliases": [
+    "hexafluoropropene"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chlorine_dioxide",
+   "name": "Chlorine dioxide",
+   "aliases": [
+    "ClO2"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dichlorine_monoxide",
+   "name": "Dichlorine monoxide",
+   "aliases": [
+    "Cl2O",
+    "chlorine monoxide",
+    "dichlorine oxide"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chlorine_monofluoride",
+   "name": "Chlorine monofluoride",
+   "aliases": [
+    "ClF"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chlorine_trifluoride",
+   "name": "Chlorine trifluoride",
+   "aliases": [
+    "ClF3"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chlorine_pentafluoride",
+   "name": "Chlorine pentafluoride",
+   "aliases": [
+    "ClF5"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "oxygen_difluoride",
+   "name": "Oxygen difluoride",
+   "aliases": [
+    "OF2",
+    "fluorine monoxide"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nitrosyl_chloride",
+   "name": "Nitrosyl chloride",
+   "aliases": [
+    "NOCl",
+    "Tilden's reagent"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nitrosyl_fluoride",
+   "name": "Nitrosyl fluoride",
+   "aliases": [
+    "NOF"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nitryl_fluoride",
+   "name": "Nitryl fluoride",
+   "aliases": [
+    "NO2F"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nitryl_chloride",
+   "name": "Nitryl chloride",
+   "aliases": [
+    "NO2Cl"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dinitrogen_difluoride",
+   "name": "Dinitrogen difluoride",
+   "aliases": [
+    "N2F2"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tetrafluorohydrazine",
+   "name": "Tetrafluorohydrazine",
+   "aliases": [
+    "N2F4"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "perchloryl_fluoride",
+   "name": "Perchloryl fluoride",
+   "aliases": [
+    "FClO3"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sulfur_tetrafluoride",
+   "name": "Sulfur tetrafluoride",
+   "aliases": [
+    "SF4"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sulfuryl_fluoride",
+   "name": "Sulfuryl fluoride",
+   "aliases": [
+    "SO2F2",
+    "Vikane"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "thionyl_fluoride",
+   "name": "Thionyl fluoride",
+   "aliases": [
+    "SOF2"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "selenium_hexafluoride",
+   "name": "Selenium hexafluoride",
+   "aliases": [
+    "SeF6"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tellurium_hexafluoride",
+   "name": "Tellurium hexafluoride",
+   "aliases": [
+    "TeF6"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tungsten_hexafluoride",
+   "name": "Tungsten hexafluoride",
+   "aliases": [
+    "WF6"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "silicon_tetrafluoride",
+   "name": "Silicon tetrafluoride",
+   "aliases": [
+    "SiF4",
+    "tetrafluorosilane"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "germanium_tetrafluoride",
+   "name": "Germanium tetrafluoride",
+   "aliases": [
+    "GeF4"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "phosphorus_trifluoride",
+   "name": "Phosphorus trifluoride",
+   "aliases": [
+    "PF3"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "phosphorus_pentafluoride",
+   "name": "Phosphorus pentafluoride",
+   "aliases": [
+    "PF5"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arsenic_pentafluoride",
+   "name": "Arsenic pentafluoride",
+   "aliases": [
+    "AsF5"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "boron_trichloride",
+   "name": "Boron trichloride",
+   "aliases": [
+    "BCl3"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "carbonyl_fluoride",
+   "name": "Carbonyl fluoride",
+   "aliases": [
+    "COF2"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "disilane",
+   "name": "Disilane",
+   "aliases": [
+    "Si2H6"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dichlorosilane",
+   "name": "Dichlorosilane",
+   "aliases": [
+    "SiH2Cl2"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chlorosilane",
+   "name": "Chlorosilane",
+   "aliases": [
+    "SiH3Cl",
+    "monochlorosilane"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "stannane",
+   "name": "Stannane",
+   "aliases": [
+    "SnH4",
+    "tin hydride"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "trimethylborane",
+   "name": "Trimethylborane",
+   "aliases": [
+    "B(CH3)3"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "methylsilane",
+   "name": "Methylsilane",
+   "aliases": [
+    "CH3SiH3"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "iodine_heptafluoride",
+   "name": "Iodine heptafluoride",
+   "aliases": [
+    "IF7"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dichlorofluoromethane",
+   "name": "Dichlorofluoromethane",
+   "aliases": [
+    "R-21",
+    "HCFC-21",
+    "Freon 21"
+   ],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Water",
+   "note": "liquid at 20 °C"
+  },
+  {
+   "name": "Water vapor",
+   "note": "water is a liquid at room temperature"
+  },
+  {
+   "name": "Water vapour",
+   "note": "water is a liquid at room temperature"
+  },
+  {
+   "name": "Steam",
+   "note": "water is a liquid at room temperature"
+  },
+  {
+   "name": "H2O",
+   "note": "water is a liquid at 20 °C"
+  },
+  {
+   "name": "Air",
+   "note": "a mixture, not a single element or compound"
+  },
+  {
+   "name": "Natural gas",
+   "note": "a mixture (mostly methane), not a single compound"
+  },
+  {
+   "name": "Biogas",
+   "note": "a mixture, not a single compound"
+  },
+  {
+   "name": "LPG",
+   "note": "a mixture of propane and butane"
+  },
+  {
+   "name": "Liquefied petroleum gas",
+   "note": "a mixture of propane and butane"
+  },
+  {
+   "name": "Coal gas",
+   "note": "a mixture"
+  },
+  {
+   "name": "Town gas",
+   "note": "a mixture"
+  },
+  {
+   "name": "Syngas",
+   "note": "a mixture of hydrogen and carbon monoxide"
+  },
+  {
+   "name": "Water gas",
+   "note": "a mixture of hydrogen and carbon monoxide"
+  },
+  {
+   "name": "Producer gas",
+   "note": "a mixture"
+  },
+  {
+   "name": "Smoke",
+   "note": "particles in air, not a gas"
+  },
+  {
+   "name": "Fog",
+   "note": "water droplets"
+  },
+  {
+   "name": "Plasma",
+   "note": "a state of matter"
+  },
+  {
+   "name": "Exhaust",
+   "note": "a mixture"
+  },
+  {
+   "name": "Fart",
+   "note": "a mixture"
+  },
+  {
+   "name": "Flatulence",
+   "note": "a mixture"
+  },
+  {
+   "name": "Tear gas",
+   "note": "CS and CN agents are solids dispersed as aerosols"
+  },
+  {
+   "name": "CS gas",
+   "note": "solid at room temperature"
+  },
+  {
+   "name": "Pepper spray",
+   "note": "liquid/aerosol"
+  },
+  {
+   "name": "Mustard gas",
+   "note": "liquid at room temperature (bp 217 °C)"
+  },
+  {
+   "name": "Sarin",
+   "note": "liquid at room temperature"
+  },
+  {
+   "name": "VX",
+   "note": "liquid at room temperature"
+  },
+  {
+   "name": "Tabun",
+   "note": "liquid at room temperature"
+  },
+  {
+   "name": "Soman",
+   "note": "liquid at room temperature"
+  },
+  {
+   "name": "Nerve gas",
+   "note": "nerve agents are liquids at room temperature"
+  },
+  {
+   "name": "Chloropicrin",
+   "note": "liquid at room temperature"
+  },
+  {
+   "name": "Zyklon B",
+   "note": "hydrogen cyanide absorbed in a solid carrier"
+  },
+  {
+   "name": "Hydrogen cyanide",
+   "note": "boils at 26 °C, a liquid at 20 °C"
+  },
+  {
+   "name": "Prussic acid",
+   "note": "hydrogen cyanide, boils at 26 °C"
+  },
+  {
+   "name": "HCN",
+   "note": "boils at 26 °C, liquid at 20 °C"
+  },
+  {
+   "name": "Bromine",
+   "note": "liquid at room temperature"
+  },
+  {
+   "name": "Mercury",
+   "note": "liquid at room temperature"
+  },
+  {
+   "name": "Mercury vapor",
+   "note": "mercury is a liquid at room temperature"
+  },
+  {
+   "name": "Iodine",
+   "note": "solid at room temperature"
+  },
+  {
+   "name": "Sulfur",
+   "note": "solid at room temperature"
+  },
+  {
+   "name": "Sulphur",
+   "note": "solid at room temperature"
+  },
+  {
+   "name": "Phosphorus",
+   "note": "solid at room temperature"
+  },
+  {
+   "name": "Carbon",
+   "note": "solid at room temperature"
+  },
+  {
+   "name": "Gallium",
+   "note": "solid at 20 °C (melts at 30 °C)"
+  },
+  {
+   "name": "Caesium",
+   "note": "solid at 20 °C"
+  },
+  {
+   "name": "Cesium",
+   "note": "solid at 20 °C"
+  },
+  {
+   "name": "Francium",
+   "note": "metal, not a gas"
+  },
+  {
+   "name": "Oganesson",
+   "note": "predicted to be a solid at room temperature"
+  },
+  {
+   "name": "Astatine",
+   "note": "solid"
+  },
+  {
+   "name": "Dry ice",
+   "note": "solid carbon dioxide"
+  },
+  {
+   "name": "Liquid nitrogen",
+   "note": "a liquid form"
+  },
+  {
+   "name": "Chloroform",
+   "note": "liquid at room temperature"
+  },
+  {
+   "name": "Carbon tetrachloride",
+   "note": "liquid at room temperature"
+  },
+  {
+   "name": "Dichloromethane",
+   "note": "liquid at room temperature (bp 40 °C)"
+  },
+  {
+   "name": "Methylene chloride",
+   "note": "liquid at room temperature (bp 40 °C)"
+  },
+  {
+   "name": "Diethyl ether",
+   "note": "liquid at room temperature (bp 35 °C)"
+  },
+  {
+   "name": "Ether",
+   "note": "diethyl ether is a liquid (bp 35 °C)"
+  },
+  {
+   "name": "Ethanol",
+   "note": "liquid at room temperature"
+  },
+  {
+   "name": "Alcohol",
+   "note": "liquid at room temperature"
+  },
+  {
+   "name": "Methanol",
+   "note": "liquid at room temperature"
+  },
+  {
+   "name": "Acetone",
+   "note": "liquid at room temperature"
+  },
+  {
+   "name": "Benzene",
+   "note": "liquid at room temperature"
+  },
+  {
+   "name": "Toluene",
+   "note": "liquid at room temperature"
+  },
+  {
+   "name": "Pentane",
+   "note": "liquid at room temperature (bp 36 °C)"
+  },
+  {
+   "name": "Hexane",
+   "note": "liquid at room temperature"
+  },
+  {
+   "name": "Heptane",
+   "note": "liquid at room temperature"
+  },
+  {
+   "name": "Octane",
+   "note": "liquid at room temperature"
+  },
+  {
+   "name": "Isopentane",
+   "note": "liquid at room temperature (bp 28 °C)"
+  },
+  {
+   "name": "Cyclopentane",
+   "note": "liquid at room temperature"
+  },
+  {
+   "name": "Gasoline",
+   "note": "liquid fuel mixture"
+  },
+  {
+   "name": "Petrol",
+   "note": "liquid fuel mixture"
+  },
+  {
+   "name": "Kerosene",
+   "note": "liquid fuel mixture"
+  },
+  {
+   "name": "Diesel",
+   "note": "liquid fuel mixture"
+  },
+  {
+   "name": "Hydrogen peroxide",
+   "note": "liquid at room temperature"
+  },
+  {
+   "name": "Hydrochloric acid",
+   "note": "aqueous solution of hydrogen chloride, a liquid"
+  },
+  {
+   "name": "Muriatic acid",
+   "note": "aqueous solution, a liquid"
+  },
+  {
+   "name": "Hydrofluoric acid",
+   "note": "aqueous solution, a liquid"
+  },
+  {
+   "name": "Nitric acid",
+   "note": "liquid at room temperature"
+  },
+  {
+   "name": "Sulfuric acid",
+   "note": "liquid at room temperature"
+  },
+  {
+   "name": "Sulfur trioxide",
+   "note": "liquid/solid at room temperature (bp 45 °C)"
+  },
+  {
+   "name": "Carbon disulfide",
+   "note": "liquid at room temperature (bp 46 °C)"
+  },
+  {
+   "name": "Uranium hexafluoride",
+   "note": "solid at room temperature (sublimes at 56 °C)"
+  },
+  {
+   "name": "Xenon tetrafluoride",
+   "note": "solid at room temperature"
+  },
+  {
+   "name": "Xenon difluoride",
+   "note": "solid at room temperature"
+  },
+  {
+   "name": "Osmium tetroxide",
+   "note": "solid at room temperature"
+  },
+  {
+   "name": "Ammonium chloride",
+   "note": "solid at room temperature"
+  },
+  {
+   "name": "Sodium chloride",
+   "note": "solid"
+  },
+  {
+   "name": "Titanium tetrachloride",
+   "note": "liquid at room temperature"
+  },
+  {
+   "name": "Silicon tetrachloride",
+   "note": "liquid at room temperature"
+  },
+  {
+   "name": "Phosphorus trichloride",
+   "note": "liquid at room temperature"
+  },
+  {
+   "name": "Bromine trifluoride",
+   "note": "liquid at room temperature"
+  },
+  {
+   "name": "Iodine pentafluoride",
+   "note": "liquid at room temperature"
+  },
+  {
+   "name": "Freon 113",
+   "note": "liquid at room temperature (bp 48 °C)"
+  },
+  {
+   "name": "Trichlorofluoromethane",
+   "note": "liquid at 20 °C (bp 23.8 °C)"
+  },
+  {
+   "name": "CFC-11",
+   "note": "liquid at 20 °C (bp 23.8 °C)"
+  },
+  {
+   "name": "Methyl isocyanate",
+   "note": "liquid at room temperature (bp 39 °C)"
+  },
+  {
+   "name": "Acrolein",
+   "note": "liquid at room temperature"
+  },
+  {
+   "name": "Hydrazine",
+   "note": "liquid at room temperature"
+  },
+  {
+   "name": "Nitromethane",
+   "note": "liquid at room temperature"
+  },
+  {
+   "name": "Formic acid",
+   "note": "liquid at room temperature"
+  },
+  {
+   "name": "Acetic acid",
+   "note": "liquid at room temperature"
+  },
+  {
+   "name": "Ozone layer",
+   "note": "a region of the atmosphere"
+  },
+  {
+   "name": "Noble gas",
+   "note": "a category, not a specific gas"
+  },
+  {
+   "name": "Greenhouse gas",
+   "note": "a category, not a specific gas"
+  },
+  {
+   "name": "Gas",
+   "note": "not a specific substance"
+  },
+  {
+   "name": "Vapor",
+   "note": "not a specific substance"
+  },
+  {
+   "name": "Aerosol",
+   "note": "not a gas"
+  },
+  {
+   "name": "Oxide",
+   "note": "a class of compounds"
+  },
+  {
+   "name": "Hydrocarbon",
+   "note": "a class of compounds"
+  },
+  {
+   "name": "Halon",
+   "note": "a family of compounds"
+  },
+  {
+   "name": "Nitrogen oxides",
+   "note": "a family of compounds"
+  },
+  {
+   "name": "NOx",
+   "note": "a family of compounds"
+  },
+  {
+   "name": "Hydroxide",
+   "note": "an ion, not a gas"
+  },
+  {
+   "name": "Nitrogen tetroxide",
+   "note": "dinitrogen tetroxide is a liquid at 20 °C (bp 21 °C)"
+  },
+  {
+   "name": "Dinitrogen tetroxide",
+   "note": "liquid at 20 °C (bp 21 °C)"
+  },
+  {
+   "name": "Sulfur monoxide",
+   "note": "unstable, not an isolable room-temperature gas"
+  },
+  {
+   "name": "Neptunium",
+   "note": "metal"
+  },
+  {
+   "name": "Neodymium",
+   "note": "metal, near-miss for neon"
+  },
+  {
+   "name": "Nitrate",
+   "note": "an ion"
+  },
+  {
+   "name": "Nitrite",
+   "note": "an ion"
+  },
+  {
+   "name": "Chlorofluorocarbon",
+   "note": "a family of compounds, some liquid"
+  },
+  {
+   "name": "CFC",
+   "note": "a family of compounds, some liquid"
+  },
+  {
+   "name": "Neon light",
+   "note": "a lamp, not a substance"
+  }
+ ],
+ "unsure": [
+  "Hydrogen fluoride (boils at 19.5 °C, so borderline at 20 °C)",
+  "Nitrogen dioxide (boils at 21 °C; exists as an NO2/N2O4 equilibrium)",
+  "Acetaldehyde (boils at 20.2 °C)",
+  "Freon (brand name covering both gaseous and liquid refrigerants)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_gases",
+  "https://en.wikipedia.org/wiki/Gas#Elemental_gases"
+ ]
+}

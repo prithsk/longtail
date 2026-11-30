@@ -1,0 +1,1030 @@
+{
+ "promptId": "european_capital",
+ "entries": [
+  {
+   "id": "london",
+   "name": "London",
+   "aliases": [
+    "Londres",
+    "Londra",
+    "Londen",
+    "Lundun"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "paris",
+   "name": "Paris",
+   "aliases": [
+    "Parigi",
+    "Parijs"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "rome",
+   "name": "Rome",
+   "aliases": [
+    "Roma",
+    "Rzym"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "berlin",
+   "name": "Berlin",
+   "aliases": [
+    "Berlino",
+    "Berlim"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "madrid",
+   "name": "Madrid",
+   "aliases": [
+    "Madri"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "moscow",
+   "name": "Moscow",
+   "aliases": [
+    "Moskva",
+    "Moscou",
+    "Moskau",
+    "Mosca",
+    "Moscú",
+    "Moscovo"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "athens",
+   "name": "Athens",
+   "aliases": [
+    "Athina",
+    "Athènes",
+    "Atenas",
+    "Atene",
+    "Athen"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "vienna",
+   "name": "Vienna",
+   "aliases": [
+    "Wien",
+    "Viena",
+    "Wenen",
+    "Bécs"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "lisbon",
+   "name": "Lisbon",
+   "aliases": [
+    "Lisboa",
+    "Lisbonne",
+    "Lissabon",
+    "Lisbona"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "amsterdam",
+   "name": "Amsterdam",
+   "aliases": [
+    "Amesterdão"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "brussels",
+   "name": "Brussels",
+   "aliases": [
+    "Bruxelles",
+    "Brussel",
+    "Bruselas",
+    "Bruxelas"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "dublin",
+   "name": "Dublin",
+   "aliases": [
+    "Baile Átha Cliath",
+    "Dublino"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "prague",
+   "name": "Prague",
+   "aliases": [
+    "Praha",
+    "Prag",
+    "Praga"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "warsaw",
+   "name": "Warsaw",
+   "aliases": [
+    "Warszawa",
+    "Varsovie",
+    "Warschau",
+    "Varsovia"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "stockholm",
+   "name": "Stockholm",
+   "aliases": [
+    "Estocolmo",
+    "Stoccolma"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "oslo",
+   "name": "Oslo",
+   "aliases": [
+    "Kristiania"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "copenhagen",
+   "name": "Copenhagen",
+   "aliases": [
+    "København",
+    "Kobenhavn",
+    "Copenhague",
+    "Kopenhagen",
+    "Copenaghen",
+    "Copenhaga"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "budapest",
+   "name": "Budapest",
+   "aliases": [
+    "Budapeste"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "helsinki",
+   "name": "Helsinki",
+   "aliases": [
+    "Helsingfors"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "kyiv",
+   "name": "Kyiv",
+   "aliases": [
+    "Kiev",
+    "Kiew",
+    "Kiyv",
+    "Kyyiv",
+    "Kijów",
+    "Kiyev"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "bern",
+   "name": "Bern",
+   "aliases": [
+    "Berne",
+    "Berna"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "reykjavik",
+   "name": "Reykjavík",
+   "aliases": [
+    "Reikiavik",
+    "Reykiavik"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bucharest",
+   "name": "Bucharest",
+   "aliases": [
+    "București",
+    "Bucarest",
+    "Bukarest",
+    "Bucareste"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sofia",
+   "name": "Sofia",
+   "aliases": [
+    "Sofiya",
+    "Sofija"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "belgrade",
+   "name": "Belgrade",
+   "aliases": [
+    "Beograd",
+    "Belgrado",
+    "Belgrad"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "zagreb",
+   "name": "Zagreb",
+   "aliases": [
+    "Agram"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "valletta",
+   "name": "Valletta",
+   "aliases": [
+    "Valetta",
+    "La Valette",
+    "La Valletta",
+    "Il-Belt Valletta"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "luxembourg_city",
+   "name": "Luxembourg City",
+   "aliases": [
+    "Luxembourg",
+    "Luxemburg",
+    "Lëtzebuerg",
+    "Luxemburgo",
+    "Lussemburgo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "monaco",
+   "name": "Monaco",
+   "aliases": [
+    "Monaco-Ville",
+    "Monaco City"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "vatican_city",
+   "name": "Vatican City",
+   "aliases": [
+    "Vatican",
+    "Città del Vaticano",
+    "Ciudad del Vaticano",
+    "Vatikanstadt",
+    "Vaticano"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "san_marino",
+   "name": "San Marino",
+   "aliases": [
+    "City of San Marino",
+    "Città di San Marino"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "andorra_la_vella",
+   "name": "Andorra la Vella",
+   "aliases": [
+    "Andorra la Vieja",
+    "Andorre-la-Vieille"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "vaduz",
+   "name": "Vaduz",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ljubljana",
+   "name": "Ljubljana",
+   "aliases": [
+    "Laibach",
+    "Liubliana",
+    "Lubiana"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bratislava",
+   "name": "Bratislava",
+   "aliases": [
+    "Pressburg",
+    "Pozsony",
+    "Presburgo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tallinn",
+   "name": "Tallinn",
+   "aliases": [
+    "Tallin",
+    "Reval"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "riga",
+   "name": "Riga",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "vilnius",
+   "name": "Vilnius",
+   "aliases": [
+    "Vilna",
+    "Wilno",
+    "Vilnus",
+    "Vilnyus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "minsk",
+   "name": "Minsk",
+   "aliases": [
+    "Mensk"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tirana",
+   "name": "Tirana",
+   "aliases": [
+    "Tiranë"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sarajevo",
+   "name": "Sarajevo",
+   "aliases": [
+    "Saraievo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "skopje",
+   "name": "Skopje",
+   "aliases": [
+    "Skopie",
+    "Skoplje",
+    "Üsküp"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "podgorica",
+   "name": "Podgorica",
+   "aliases": [
+    "Titograd",
+    "Podgoritsa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chisinau",
+   "name": "Chișinău",
+   "aliases": [
+    "Kishinev",
+    "Kishinyov",
+    "Chisinao"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nicosia",
+   "name": "Nicosia",
+   "aliases": [
+    "Lefkosia",
+    "Lefkoşa",
+    "Nikosia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pristina",
+   "name": "Pristina",
+   "aliases": [
+    "Prishtina",
+    "Prishtinë"
+   ],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Barcelona",
+   "note": "not a national capital (capital of Catalonia)"
+  },
+  {
+   "name": "Milan",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Munich",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Hamburg",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Frankfurt",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Zurich",
+   "note": "not a national capital; Bern is Switzerland's capital"
+  },
+  {
+   "name": "Geneva",
+   "note": "not a national capital; Bern is Switzerland's capital"
+  },
+  {
+   "name": "Basel",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Lausanne",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Istanbul",
+   "note": "not Turkey's capital (Ankara)"
+  },
+  {
+   "name": "Constantinople",
+   "note": "former name of Istanbul, a former capital"
+  },
+  {
+   "name": "Byzantium",
+   "note": "ancient city, not a current capital"
+  },
+  {
+   "name": "Saint Petersburg",
+   "note": "former capital of Russia"
+  },
+  {
+   "name": "St Petersburg",
+   "note": "former capital of Russia"
+  },
+  {
+   "name": "Leningrad",
+   "note": "former name of Saint Petersburg"
+  },
+  {
+   "name": "Petrograd",
+   "note": "former name of Saint Petersburg"
+  },
+  {
+   "name": "Krakow",
+   "note": "former capital of Poland"
+  },
+  {
+   "name": "Venice",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Florence",
+   "note": "former capital of Italy"
+  },
+  {
+   "name": "Turin",
+   "note": "former capital of Italy"
+  },
+  {
+   "name": "Naples",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Lyon",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Marseille",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Nice",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Strasbourg",
+   "note": "seat of European Parliament, not a national capital"
+  },
+  {
+   "name": "Manchester",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Birmingham",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Liverpool",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Glasgow",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Edinburgh",
+   "note": "capital of Scotland, which is not a sovereign country"
+  },
+  {
+   "name": "Cardiff",
+   "note": "capital of Wales, which is not a sovereign country"
+  },
+  {
+   "name": "Belfast",
+   "note": "capital of Northern Ireland, which is not a sovereign country"
+  },
+  {
+   "name": "Rotterdam",
+   "note": "not a national capital"
+  },
+  {
+   "name": "The Hague",
+   "note": "seat of the Dutch government; Amsterdam is the capital"
+  },
+  {
+   "name": "Den Haag",
+   "note": "seat of the Dutch government; Amsterdam is the capital"
+  },
+  {
+   "name": "Antwerp",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Bruges",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Ghent",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Porto",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Seville",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Valencia",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Bonn",
+   "note": "former capital of West Germany"
+  },
+  {
+   "name": "Gdańsk",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Thessaloniki",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Odesa",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Odessa",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Lviv",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Kharkiv",
+   "note": "former capital of Soviet Ukraine"
+  },
+  {
+   "name": "Salzburg",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Brno",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Cork",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Gothenburg",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Bergen",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Aarhus",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Turku",
+   "note": "former capital of Finland"
+  },
+  {
+   "name": "Tartu",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Kaunas",
+   "note": "former temporary capital of Lithuania"
+  },
+  {
+   "name": "Novi Sad",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Split",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Dubrovnik",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Cluj-Napoca",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Plovdiv",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Tórshavn",
+   "note": "capital of the Faroe Islands, not a sovereign country"
+  },
+  {
+   "name": "Nuuk",
+   "note": "capital of Greenland, not a sovereign country (and not in Europe)"
+  },
+  {
+   "name": "Gibraltar",
+   "note": "British overseas territory"
+  },
+  {
+   "name": "Douglas",
+   "note": "capital of the Isle of Man, a Crown dependency"
+  },
+  {
+   "name": "Saint Helier",
+   "note": "capital of Jersey, a Crown dependency"
+  },
+  {
+   "name": "St Helier",
+   "note": "capital of Jersey, a Crown dependency"
+  },
+  {
+   "name": "Saint Peter Port",
+   "note": "capital of Guernsey, a Crown dependency"
+  },
+  {
+   "name": "St Peter Port",
+   "note": "capital of Guernsey, a Crown dependency"
+  },
+  {
+   "name": "Mariehamn",
+   "note": "capital of Åland, an autonomous region of Finland"
+  },
+  {
+   "name": "Longyearbyen",
+   "note": "main town of Svalbard, not a sovereign country"
+  },
+  {
+   "name": "Tiraspol",
+   "note": "capital of unrecognized Transnistria"
+  },
+  {
+   "name": "Sukhumi",
+   "note": "capital of breakaway Abkhazia"
+  },
+  {
+   "name": "Tskhinvali",
+   "note": "capital of breakaway South Ossetia"
+  },
+  {
+   "name": "North Nicosia",
+   "note": "capital of unrecognized Northern Cyprus"
+  },
+  {
+   "name": "Monte Carlo",
+   "note": "a district of Monaco; the capital is Monaco"
+  },
+  {
+   "name": "Andorra",
+   "note": "the country; its capital is Andorra la Vella"
+  },
+  {
+   "name": "Liechtenstein",
+   "note": "the country; its capital is Vaduz"
+  },
+  {
+   "name": "Mdina",
+   "note": "former capital of Malta"
+  },
+  {
+   "name": "Cetinje",
+   "note": "former royal capital of Montenegro"
+  },
+  {
+   "name": "Nafplio",
+   "note": "former capital of Greece"
+  },
+  {
+   "name": "Toledo",
+   "note": "former capital of Spain"
+  },
+  {
+   "name": "Valladolid",
+   "note": "former capital of Spain"
+  },
+  {
+   "name": "Coimbra",
+   "note": "former capital of Portugal"
+  },
+  {
+   "name": "Trondheim",
+   "note": "former capital of Norway"
+  },
+  {
+   "name": "Roskilde",
+   "note": "former capital of Denmark"
+  },
+  {
+   "name": "Uppsala",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Aachen",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Vichy",
+   "note": "former seat of the French state"
+  },
+  {
+   "name": "Versailles",
+   "note": "former seat of the French court"
+  },
+  {
+   "name": "Winchester",
+   "note": "former English capital"
+  },
+  {
+   "name": "Ravenna",
+   "note": "former capital of the Western Roman Empire"
+  },
+  {
+   "name": "Kragujevac",
+   "note": "former capital of Serbia"
+  },
+  {
+   "name": "Plzeň",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Košice",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Debrecen",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Graz",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Innsbruck",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Cologne",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Düsseldorf",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Stuttgart",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Dresden",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Bilbao",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Malaga",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Palermo",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Bologna",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Genoa",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Sevastopol",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Simferopol",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Novosibirsk",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Kazan",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Minsk Mazowiecki",
+   "note": "not a national capital"
+  },
+  {
+   "name": "Washington",
+   "note": "not in Europe"
+  },
+  {
+   "name": "Ottawa",
+   "note": "not in Europe"
+  },
+  {
+   "name": "Canberra",
+   "note": "not in Europe"
+  },
+  {
+   "name": "Tokyo",
+   "note": "not in Europe"
+  },
+  {
+   "name": "Beijing",
+   "note": "not in Europe"
+  },
+  {
+   "name": "Cairo",
+   "note": "not in Europe"
+  },
+  {
+   "name": "Tehran",
+   "note": "not in Europe"
+  },
+  {
+   "name": "Jerusalem",
+   "note": "not in Europe"
+  },
+  {
+   "name": "Tel Aviv",
+   "note": "not in Europe"
+  },
+  {
+   "name": "Beirut",
+   "note": "not in Europe"
+  },
+  {
+   "name": "Damascus",
+   "note": "not in Europe"
+  },
+  {
+   "name": "Rabat",
+   "note": "not in Europe"
+  },
+  {
+   "name": "Tunis",
+   "note": "not in Europe"
+  },
+  {
+   "name": "Algiers",
+   "note": "not in Europe"
+  },
+  {
+   "name": "Tripoli",
+   "note": "not in Europe"
+  },
+  {
+   "name": "New York",
+   "note": "not in Europe"
+  },
+  {
+   "name": "Brasília",
+   "note": "not in Europe"
+  },
+  {
+   "name": "Buenos Aires",
+   "note": "not in Europe"
+  },
+  {
+   "name": "Mexico City",
+   "note": "not in Europe"
+  },
+  {
+   "name": "New Delhi",
+   "note": "not in Europe"
+  },
+  {
+   "name": "Kabul",
+   "note": "not in Europe"
+  },
+  {
+   "name": "Tashkent",
+   "note": "not in Europe"
+  },
+  {
+   "name": "Bishkek",
+   "note": "not in Europe"
+  },
+  {
+   "name": "Ashgabat",
+   "note": "not in Europe"
+  },
+  {
+   "name": "Dushanbe",
+   "note": "not in Europe"
+  },
+  {
+   "name": "Baghdad",
+   "note": "not in Europe"
+  },
+  {
+   "name": "Amman",
+   "note": "not in Europe"
+  },
+  {
+   "name": "Europe",
+   "note": "not a city"
+  },
+  {
+   "name": "Westminster",
+   "note": "part of London, not a separate capital"
+  }
+ ],
+ "unsure": [
+  "Ankara",
+  "Tbilisi",
+  "Yerevan",
+  "Baku",
+  "Astana"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_sovereign_states_and_dependent_territories_in_Europe",
+  "https://en.wikipedia.org/wiki/List_of_national_capitals",
+  "https://unstats.un.org/unsd/methodology/m49/"
+ ]
+}

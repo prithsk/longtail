@@ -1,0 +1,2525 @@
+{
+ "promptId": "pastry",
+ "entries": [
+  {
+   "id": "croissant",
+   "name": "Croissant",
+   "aliases": [
+    "croissants",
+    "cruasán",
+    "kruasan"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "danish_pastry",
+   "name": "Danish pastry",
+   "aliases": [
+    "Danish",
+    "cheese danish",
+    "wienerbrød",
+    "Wienerbrod",
+    "Kopenhagener",
+    "danish roll"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "eclair",
+   "name": "Éclair",
+   "aliases": [
+    "chocolate eclair",
+    "éclair au chocolat",
+    "eclaire"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "baklava",
+   "name": "Baklava",
+   "aliases": [
+    "baklawa",
+    "paklava",
+    "baclava"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "puff_pastry",
+   "name": "Puff pastry",
+   "aliases": [
+    "pâte feuilletée",
+    "hojaldre",
+    "Blätterteig",
+    "pasta sfoglia",
+    "massa folhada",
+    "flaky puff pastry"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "strudel",
+   "name": "Strudel",
+   "aliases": [
+    "apple strudel",
+    "Apfelstrudel",
+    "Topfenstrudel",
+    "Milchrahmstrudel",
+    "strudl"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "pain_au_chocolat",
+   "name": "Pain au chocolat",
+   "aliases": [
+    "chocolatine",
+    "chocolate croissant",
+    "pain chocolat",
+    "couque au chocolat"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "cannoli",
+   "name": "Cannoli",
+   "aliases": [
+    "cannolo",
+    "canoli",
+    "cannolis"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "profiterole",
+   "name": "Profiterole",
+   "aliases": [
+    "profiteroles",
+    "profiterol"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "cream_puff",
+   "name": "Cream puff",
+   "aliases": [
+    "chou à la crème",
+    "choux bun",
+    "choux à la crème",
+    "Windbeutel",
+    "bignè",
+    "choux puff"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "mille_feuille",
+   "name": "Mille-feuille",
+   "aliases": [
+    "Napoleonbakelse",
+    "Napoleon",
+    "Napoleon pastry",
+    "milhojas",
+    "millefoglie",
+    "mil-folhas"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "choux_pastry",
+   "name": "Choux pastry",
+   "aliases": [
+    "pâte à choux",
+    "choux",
+    "chou pastry",
+    "choux paste",
+    "Brandteig"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "filo",
+   "name": "Filo",
+   "aliases": [
+    "phyllo",
+    "fillo",
+    "filo pastry",
+    "phyllo dough",
+    "fyllo"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "shortcrust_pastry",
+   "name": "Shortcrust pastry",
+   "aliases": [
+    "shortcrust",
+    "short pastry"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pastel_de_nata",
+   "name": "Pastel de nata",
+   "aliases": [
+    "pastéis de nata",
+    "Portuguese custard tart",
+    "Portuguese egg tart",
+    "pastel de Belém",
+    "pastéis de Belém"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "churro",
+   "name": "Churro",
+   "aliases": [
+    "churros",
+    "xurro"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "tart",
+   "name": "Tart",
+   "aliases": [
+    "tarte"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "pie",
+   "name": "Pie",
+   "aliases": [
+    "pies"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "apple_pie",
+   "name": "Apple pie",
+   "aliases": [
+    "American apple pie"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "turnover",
+   "name": "Turnover",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "chausson_aux_pommes",
+   "name": "Chausson aux pommes",
+   "aliases": [
+    "apple turnover",
+    "chausson"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "empanada",
+   "name": "Empanada",
+   "aliases": [
+    "empanadas",
+    "empanadilla"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "samosa",
+   "name": "Samosa",
+   "aliases": [
+    "samosas",
+    "samoosa",
+    "sambusa",
+    "singara",
+    "shingara"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cinnamon_roll",
+   "name": "Cinnamon roll",
+   "aliases": [
+    "cinnamon bun",
+    "cinnamon swirl"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cronut",
+   "name": "Cronut",
+   "aliases": [
+    "croissant-doughnut"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "beignet",
+   "name": "Beignet",
+   "aliases": [
+    "beignets",
+    "New Orleans beignet"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "kouign_amann",
+   "name": "Kouign-amann",
+   "aliases": [
+    "kouign aman"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pain_aux_raisins",
+   "name": "Pain aux raisins",
+   "aliases": [
+    "raisin swirl",
+    "snail pastry"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "palmier",
+   "name": "Palmier",
+   "aliases": [
+    "palmiers",
+    "oreja",
+    "orejas",
+    "palm leaf pastry",
+    "palmera",
+    "Schweineohr",
+    "palmeras"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bear_claw",
+   "name": "Bear claw",
+   "aliases": [
+    "bear claws",
+    "bärentatze"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kringle",
+   "name": "Kringle",
+   "aliases": [
+    "Danish kringle",
+    "Racine kringle"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "vol_au_vent",
+   "name": "Vol-au-vent",
+   "aliases": [
+    "bouchée à la reine"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pithivier",
+   "name": "Pithivier",
+   "aliases": [
+    "pithiviers",
+    "Pithiviers pastry"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "galette_des_rois",
+   "name": "Galette des rois",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "jalousie",
+   "name": "Jalousie",
+   "aliases": [
+    "jalousie pastry"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "paris_brest",
+   "name": "Paris-Brest",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "saint_honore",
+   "name": "Saint-Honoré",
+   "aliases": [
+    "gâteau Saint-Honoré",
+    "St Honore cake"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "religieuse",
+   "name": "Religieuse",
+   "aliases": [
+    "religieuse au chocolat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "croquembouche",
+   "name": "Croquembouche",
+   "aliases": [
+    "croque-en-bouche",
+    "croquenbouche"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gougere",
+   "name": "Gougère",
+   "aliases": [
+    "gougères"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chouquette",
+   "name": "Chouquette",
+   "aliases": [
+    "chouquettes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "canele",
+   "name": "Canelé",
+   "aliases": [
+    "cannelé",
+    "canelé de Bordeaux"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tarte_tatin",
+   "name": "Tarte Tatin",
+   "aliases": [
+    "tatin",
+    "upside-down apple tart"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fruit_tart",
+   "name": "Fruit tart",
+   "aliases": [
+    "tarte aux fruits",
+    "fruit tartlet",
+    "crostata di frutta"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lemon_tart",
+   "name": "Lemon tart",
+   "aliases": [
+    "tarte au citron",
+    "lemon tartlet"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tartlet",
+   "name": "Tartlet",
+   "aliases": [
+    "tartelette",
+    "tartlets"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "quiche",
+   "name": "Quiche",
+   "aliases": [
+    "quiche Lorraine",
+    "quiches"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sacristain",
+   "name": "Sacristain",
+   "aliases": [
+    "sacristains"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "allumette",
+   "name": "Allumette",
+   "aliases": [
+    "allumettes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "conversation_tart",
+   "name": "Conversation tart",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dartois",
+   "name": "Dartois",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "salambo",
+   "name": "Salambo",
+   "aliases": [
+    "salammbô"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "puits_d_amour",
+   "name": "Puits d'amour",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pain_suisse",
+   "name": "Pain suisse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "croustade",
+   "name": "Croustade",
+   "aliases": [
+    "croustade aux pommes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "feuillete",
+   "name": "Feuilleté",
+   "aliases": [
+    "feuilletés"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mazarin",
+   "name": "Mazarin",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pate_sucree",
+   "name": "Pâte sucrée",
+   "aliases": [
+    "sweet shortcrust",
+    "sweet pastry"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pate_brisee",
+   "name": "Pâte brisée",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pate_sablee",
+   "name": "Pâte sablée",
+   "aliases": [
+    "sablé pastry"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rough_puff_pastry",
+   "name": "Rough puff pastry",
+   "aliases": [
+    "rough puff",
+    "blitz puff pastry",
+    "quick puff pastry"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "flaky_pastry",
+   "name": "Flaky pastry",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hot_water_crust_pastry",
+   "name": "Hot water crust pastry",
+   "aliases": [
+    "hot water crust",
+    "hot-water pastry"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "suet_pastry",
+   "name": "Suet pastry",
+   "aliases": [
+    "suet crust"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "laminated_dough",
+   "name": "Laminated dough",
+   "aliases": [
+    "laminated pastry"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "viennoiserie",
+   "name": "Viennoiserie",
+   "aliases": [
+    "viennoiseries"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sfogliatella",
+   "name": "Sfogliatella",
+   "aliases": [
+    "sfogliatelle",
+    "sfogliatella riccia",
+    "sfogliatella frolla",
+    "sfogliatelle ricce"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lobster_tail",
+   "name": "Lobster tail",
+   "aliases": [
+    "coda d'aragosta",
+    "lobster tail pastry"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cornetto",
+   "name": "Cornetto",
+   "aliases": [
+    "cornetti"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "zeppola",
+   "name": "Zeppola",
+   "aliases": [
+    "zeppole",
+    "zeppoli"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pasticciotto",
+   "name": "Pasticciotto",
+   "aliases": [
+    "pasticciotti",
+    "pasticciotto leccese"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "crostata",
+   "name": "Crostata",
+   "aliases": [
+    "crostate"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pastiera",
+   "name": "Pastiera",
+   "aliases": [
+    "pastiera napoletana"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cannoncini",
+   "name": "Cannoncini",
+   "aliases": [
+    "cannoncino"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sfogliatine",
+   "name": "Sfogliatine",
+   "aliases": [
+    "sfogliatina"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cream_horn",
+   "name": "Cream horn",
+   "aliases": [
+    "cream horns",
+    "cream roll",
+    "Schaumrolle",
+    "Schaumrollen"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "eccles_cake",
+   "name": "Eccles cake",
+   "aliases": [
+    "Eccles cakes",
+    "squashed fly cake"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "banbury_cake",
+   "name": "Banbury cake",
+   "aliases": [
+    "Banbury cakes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chorley_cake",
+   "name": "Chorley cake",
+   "aliases": [
+    "Chorley cakes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bakewell_tart",
+   "name": "Bakewell tart",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "custard_tart",
+   "name": "Custard tart",
+   "aliases": [
+    "egg custard tart",
+    "custard tarts"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "treacle_tart",
+   "name": "Treacle tart",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "manchester_tart",
+   "name": "Manchester tart",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mince_pie",
+   "name": "Mince pie",
+   "aliases": [
+    "mincemeat pie",
+    "mince pies",
+    "fruit mince pie"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pork_pie",
+   "name": "Pork pie",
+   "aliases": [
+    "Melton Mowbray pork pie"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cornish_pasty",
+   "name": "Cornish pasty",
+   "aliases": [
+    "pasty",
+    "pasties",
+    "Cornish pasties",
+    "oggy",
+    "tiddy oggy",
+    "pastie"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sausage_roll",
+   "name": "Sausage roll",
+   "aliases": [
+    "sausage rolls"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "steak_and_kidney_pie",
+   "name": "Steak and kidney pie",
+   "aliases": [
+    "steak & kidney pie"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "scotch_pie",
+   "name": "Scotch pie",
+   "aliases": [
+    "mutton pie",
+    "Scottish meat pie"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bridie",
+   "name": "Bridie",
+   "aliases": [
+    "Forfar bridie"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "meat_pie",
+   "name": "Meat pie",
+   "aliases": [
+    "meat pies",
+    "Australian meat pie"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pot_pie",
+   "name": "Pot pie",
+   "aliases": [
+    "chicken pot pie"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pecan_pie",
+   "name": "Pecan pie",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "pumpkin_pie",
+   "name": "Pumpkin pie",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "cherry_pie",
+   "name": "Cherry pie",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "key_lime_pie",
+   "name": "Key lime pie",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tourtiere",
+   "name": "Tourtière",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "toaster_pastry",
+   "name": "Toaster pastry",
+   "aliases": [
+    "Pop-Tart",
+    "Pop-Tarts"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hand_pie",
+   "name": "Hand pie",
+   "aliases": [
+    "hand pies",
+    "fried pie"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kolache",
+   "name": "Kolache",
+   "aliases": [
+    "kolach",
+    "kolaches",
+    "koláč",
+    "kolacky"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "klobasnek",
+   "name": "Klobasnek",
+   "aliases": [
+    "klobasniky",
+    "sausage kolache"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sopapilla",
+   "name": "Sopapilla",
+   "aliases": [
+    "sopaipilla",
+    "sopapillas",
+    "sopaipillas"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pastelito",
+   "name": "Pastelito",
+   "aliases": [
+    "pastelitos",
+    "pastelito de guayaba",
+    "guava pastry",
+    "pastelito de guayaba y queso"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "quesito",
+   "name": "Quesito",
+   "aliases": [
+    "quesitos"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pastel_brazilian",
+   "name": "Pastel (Brazilian)",
+   "aliases": [
+    "pastel",
+    "pastéis",
+    "pastel de feira"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "medialuna",
+   "name": "Medialuna",
+   "aliases": [
+    "medialunas"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "factura",
+   "name": "Factura",
+   "aliases": [
+    "facturas"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ensaimada",
+   "name": "Ensaïmada",
+   "aliases": [
+    "ensaymada",
+    "ensaïmada de Mallorca"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bartolillo",
+   "name": "Bartolillo",
+   "aliases": [
+    "bartolillos"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pestino",
+   "name": "Pestiño",
+   "aliases": [
+    "pestiños"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "travesseiro",
+   "name": "Travesseiro",
+   "aliases": [
+    "travesseiros de Sintra"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pastel_de_tentugal",
+   "name": "Pastel de Tentúgal",
+   "aliases": [
+    "pastéis de Tentúgal"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "egg_tart",
+   "name": "Egg tart",
+   "aliases": [
+    "dan tat",
+    "daan taat",
+    "Hong Kong egg tart",
+    "Chinese egg tart",
+    "dan ta",
+    "Macanese egg tart"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "char_siu_sou",
+   "name": "Char siu sou",
+   "aliases": [
+    "char siu puff",
+    "barbecue pork puff",
+    "cha siu sou",
+    "BBQ pork pastry"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hopia",
+   "name": "Hopia",
+   "aliases": [
+    "hopiang",
+    "bakpia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "curry_puff",
+   "name": "Curry puff",
+   "aliases": [
+    "karipap",
+    "epok-epok",
+    "karipok"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jamaican_patty",
+   "name": "Jamaican patty",
+   "aliases": [
+    "Jamaican beef patty"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kachori",
+   "name": "Kachori",
+   "aliases": [
+    "kachoris",
+    "kachauri",
+    "kochuri"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gujiya",
+   "name": "Gujiya",
+   "aliases": [
+    "gujia",
+    "karanji",
+    "kajjikaya",
+    "ghughra",
+    "pedakiya"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "khaja",
+   "name": "Khaja",
+   "aliases": [
+    "khaja sweet"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chiroti",
+   "name": "Chiroti",
+   "aliases": [
+    "chirote",
+    "chirotti"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "indian_puff",
+   "name": "Indian puff",
+   "aliases": [
+    "veg puff",
+    "egg puff",
+    "chicken puff"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "borek",
+   "name": "Börek",
+   "aliases": [
+    "burek",
+    "bourekas",
+    "burekas",
+    "byrek",
+    "boureki",
+    "bureka"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "su_boregi",
+   "name": "Su böreği",
+   "aliases": [
+    "water börek"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sigara_boregi",
+   "name": "Sigara böreği",
+   "aliases": [
+    "cigar börek"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spanakopita",
+   "name": "Spanakopita",
+   "aliases": [
+    "spinach pie",
+    "spanakopitta"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tiropita",
+   "name": "Tiropita",
+   "aliases": [
+    "tyropita",
+    "tiropitakia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bougatsa",
+   "name": "Bougatsa",
+   "aliases": [
+    "bougatsa pastry"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "galaktoboureko",
+   "name": "Galaktoboureko",
+   "aliases": [
+    "galaktobouriko",
+    "galaktoboureka"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kataifi",
+   "name": "Kataifi",
+   "aliases": [
+    "kadaif",
+    "kadayıf",
+    "kataif",
+    "tel kadayıf"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "knafeh",
+   "name": "Knafeh",
+   "aliases": [
+    "kunafa",
+    "kunefe",
+    "kanafeh",
+    "knafe",
+    "kenafeh"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "warbat",
+   "name": "Warbat",
+   "aliases": [
+    "warbat bil ashta"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fatayer",
+   "name": "Fatayer",
+   "aliases": [
+    "fatayer pastry",
+    "fatayer sabanekh"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "brik",
+   "name": "Brik",
+   "aliases": [
+    "brik à l'oeuf",
+    "bourek tunisien"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pastilla",
+   "name": "Pastilla",
+   "aliases": [
+    "bastilla",
+    "b'stilla",
+    "bisteeya",
+    "pastela"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "briouat",
+   "name": "Briouat",
+   "aliases": [
+    "briouats",
+    "briwat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mhencha",
+   "name": "Mhencha",
+   "aliases": [
+    "snake pastry"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "melktert",
+   "name": "Melktert",
+   "aliases": [
+    "milk tart"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gibanica",
+   "name": "Gibanica",
+   "aliases": [
+    "prekmurska gibanica"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "banitsa",
+   "name": "Banitsa",
+   "aliases": [
+    "banitza",
+    "banica"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zelnik",
+   "name": "Zelnik",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tulumba",
+   "name": "Tulumba",
+   "aliases": [
+    "bamiyeh",
+    "tulumba tatlısı"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kremowka",
+   "name": "Kremówka",
+   "aliases": [
+    "papal cream cake",
+    "kremówka papieska"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kremsnita",
+   "name": "Kremšnita",
+   "aliases": [
+    "krempita",
+    "kremna rezina",
+    "Cremeschnitte",
+    "Bled cream cake"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "faworki",
+   "name": "Faworki",
+   "aliases": [
+    "chruściki",
+    "angel wings",
+    "angel wing pastry",
+    "kruschiki",
+    "crostoli",
+    "chiacchiere",
+    "bugnes",
+    "Raderkuchen"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vatrushka",
+   "name": "Vatrushka",
+   "aliases": [
+    "vatrushki",
+    "vatrushka pastry"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pirozhki",
+   "name": "Pirozhki",
+   "aliases": [
+    "pirozhok",
+    "piroshki",
+    "pirojki",
+    "pyrizhky"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "karelian_pasty",
+   "name": "Karelian pasty",
+   "aliases": [
+    "karjalanpiirakka",
+    "Karelian pie"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rugelach",
+   "name": "Rugelach",
+   "aliases": [
+    "rugelah",
+    "rugala",
+    "rugalach"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "flodni",
+   "name": "Flódni",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tompouce",
+   "name": "Tompouce",
+   "aliases": [
+    "tompoes",
+    "tompouse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "banketstaaf",
+   "name": "Banketstaaf",
+   "aliases": [
+    "banket",
+    "letterbanket",
+    "boterletter",
+    "banketletter"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bossche_bol",
+   "name": "Bossche bol",
+   "aliases": [
+    "Bossche bollen",
+    "chocoladebol"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "appelflap",
+   "name": "Appelflap",
+   "aliases": [
+    "appelflappen"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "franzbrotchen",
+   "name": "Franzbrötchen",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "schneeball",
+   "name": "Schneeball",
+   "aliases": [
+    "Schneeballen",
+    "snowball pastry"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "plundergeback",
+   "name": "Plundergebäck",
+   "aliases": [
+    "plunder",
+    "Plunderteig"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kipferl",
+   "name": "Kipferl",
+   "aliases": [
+    "Kipferln",
+    "kifli"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nussschnecke",
+   "name": "Nussschnecke",
+   "aliases": [
+    "nut snail",
+    "Nussschnecken"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spandauer",
+   "name": "Spandauer",
+   "aliases": [
+    "spandauer pastry"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tebirkes",
+   "name": "Tebirkes",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cinnamon_snail",
+   "name": "Cinnamon snail",
+   "aliases": [
+    "kanelsnegl",
+    "snegl",
+    "Zimtschnecke"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pastizz",
+   "name": "Pastizz",
+   "aliases": [
+    "pastizzi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "samsa",
+   "name": "Samsa",
+   "aliases": [
+    "somsa",
+    "samsy"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "almond_croissant",
+   "name": "Almond croissant",
+   "aliases": [
+    "croissant aux amandes"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cheese_straw",
+   "name": "Cheese straw",
+   "aliases": [
+    "cheese straws",
+    "cheese twist",
+    "puff pastry cheese stick"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vanilla_slice",
+   "name": "Vanilla slice",
+   "aliases": [
+    "custard slice",
+    "snot block",
+    "custard square"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jesuite",
+   "name": "Jésuite",
+   "aliases": [
+    "jésuites"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "flan_patissier",
+   "name": "Flan pâtissier",
+   "aliases": [
+    "flan parisien",
+    "Parisian flan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "butter_tart",
+   "name": "Butter tart",
+   "aliases": [
+    "butter tarts"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bocconotto",
+   "name": "Bocconotto",
+   "aliases": [
+    "bocconotti"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cartellate",
+   "name": "Cartellate",
+   "aliases": [
+    "cartellata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "torta_della_nonna",
+   "name": "Torta della nonna",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "seadas",
+   "name": "Seadas",
+   "aliases": [
+    "sebadas",
+    "seada"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pets_de_nonne",
+   "name": "Pets de nonne",
+   "aliases": [
+    "pet-de-nonne",
+    "nun's farts"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tarte_bourdaloue",
+   "name": "Tarte Bourdaloue",
+   "aliases": [
+    "Bourdaloue tart"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chocolate_tart",
+   "name": "Chocolate tart",
+   "aliases": [
+    "tarte au chocolat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "napolitana",
+   "name": "Napolitana",
+   "aliases": [
+    "napolitana de chocolate",
+    "napolitana de crema"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "queijada",
+   "name": "Queijada",
+   "aliases": [
+    "queijadas",
+    "queijadas de Sintra"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "saltena",
+   "name": "Salteña",
+   "aliases": [
+    "salteñas"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pastelillo",
+   "name": "Pastelillo",
+   "aliases": [
+    "pastelillos",
+    "pastelillos de carne"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "banderilla",
+   "name": "Banderilla",
+   "aliases": [
+    "banderillas"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "topfengolatsche",
+   "name": "Topfengolatsche",
+   "aliases": [
+    "Golatsche",
+    "Topfengolatschen"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pirog",
+   "name": "Pirog",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kulebyaka",
+   "name": "Kulebyaka",
+   "aliases": [
+    "coulibiac",
+    "koulibiac",
+    "kulebiaka"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chebureki",
+   "name": "Chebureki",
+   "aliases": [
+    "cheburek",
+    "chiburekki"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "belyash",
+   "name": "Belyash",
+   "aliases": [
+    "belyashi",
+    "belyashi pies"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "murtabak",
+   "name": "Murtabak",
+   "aliases": [
+    "mutabbaq",
+    "mutabbak"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "khari",
+   "name": "Khari",
+   "aliases": [
+    "khari biscuit",
+    "khaari"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pie_tee",
+   "name": "Pie tee",
+   "aliases": [
+    "kuih pie tee"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "banh_pia",
+   "name": "Bánh pía",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pate_chaud",
+   "name": "Pâté chaud",
+   "aliases": [
+    "bánh patê sô"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ox_tongue_pastry",
+   "name": "Ox tongue pastry",
+   "aliases": [
+    "ngau lei sou",
+    "ox tongue biscuit"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jam_tart",
+   "name": "Jam tart",
+   "aliases": [
+    "jam tarts"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "steak_bake",
+   "name": "Steak bake",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "fly_cemetery",
+   "name": "Fly cemetery",
+   "aliases": [
+    "flies' graveyard",
+    "fly pie"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "maids_of_honour",
+   "name": "Maids of Honour",
+   "aliases": [
+    "maid of honour tart"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yorkshire_curd_tart",
+   "name": "Yorkshire curd tart",
+   "aliases": [
+    "curd tart"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gypsy_tart",
+   "name": "Gypsy tart",
+   "aliases": [
+    "gipsy tart"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bedfordshire_clanger",
+   "name": "Bedfordshire clanger",
+   "aliases": [],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Cake",
+   "note": "cakes do not count"
+  },
+  {
+   "name": "Cupcake",
+   "note": "a cake"
+  },
+  {
+   "name": "Cheesecake",
+   "note": "a cake"
+  },
+  {
+   "name": "Sponge cake",
+   "note": "a cake"
+  },
+  {
+   "name": "Victoria sponge",
+   "note": "a cake"
+  },
+  {
+   "name": "Black Forest cake",
+   "note": "a cake"
+  },
+  {
+   "name": "Black Forest gateau",
+   "note": "a cake"
+  },
+  {
+   "name": "Carrot cake",
+   "note": "a cake"
+  },
+  {
+   "name": "Red velvet cake",
+   "note": "a cake"
+  },
+  {
+   "name": "Pound cake",
+   "note": "a cake"
+  },
+  {
+   "name": "Angel food cake",
+   "note": "a cake"
+  },
+  {
+   "name": "Chiffon cake",
+   "note": "a cake"
+  },
+  {
+   "name": "Fruitcake",
+   "note": "a cake"
+  },
+  {
+   "name": "Battenberg",
+   "note": "a cake"
+  },
+  {
+   "name": "Bundt cake",
+   "note": "a cake"
+  },
+  {
+   "name": "Swiss roll",
+   "note": "a sponge cake"
+  },
+  {
+   "name": "Jelly roll",
+   "note": "a sponge cake"
+  },
+  {
+   "name": "Lamington",
+   "note": "a cake"
+  },
+  {
+   "name": "Sachertorte",
+   "note": "a cake"
+  },
+  {
+   "name": "Opera cake",
+   "note": "a cake"
+  },
+  {
+   "name": "Tres leches",
+   "note": "a cake"
+  },
+  {
+   "name": "Madeleine",
+   "note": "a small sponge cake"
+  },
+  {
+   "name": "Financier",
+   "note": "a small almond cake"
+  },
+  {
+   "name": "Friand",
+   "note": "a small almond cake"
+  },
+  {
+   "name": "Muffin",
+   "note": "a quick bread or cake"
+  },
+  {
+   "name": "Brownie",
+   "note": "a baked bar, not a pastry"
+  },
+  {
+   "name": "Blondie",
+   "note": "a baked bar"
+  },
+  {
+   "name": "Twinkie",
+   "note": "a snack cake"
+  },
+  {
+   "name": "Whoopie pie",
+   "note": "a cake sandwich, not a pie"
+  },
+  {
+   "name": "Boston cream pie",
+   "note": "actually a cake"
+  },
+  {
+   "name": "Moon pie",
+   "note": "a cookie and marshmallow snack"
+  },
+  {
+   "name": "Funnel cake",
+   "note": "fried batter, not a pastry"
+  },
+  {
+   "name": "Baba au rhum",
+   "note": "a yeast cake"
+  },
+  {
+   "name": "Rum baba",
+   "note": "a yeast cake"
+  },
+  {
+   "name": "Savarin",
+   "note": "a yeast cake"
+  },
+  {
+   "name": "Kugelhopf",
+   "note": "a yeast cake"
+  },
+  {
+   "name": "Gugelhupf",
+   "note": "a yeast cake"
+  },
+  {
+   "name": "Bienenstich",
+   "note": "a cake"
+  },
+  {
+   "name": "Dobos torte",
+   "note": "a cake"
+  },
+  {
+   "name": "Esterházy torte",
+   "note": "a cake"
+  },
+  {
+   "name": "Genoise",
+   "note": "a sponge cake"
+  },
+  {
+   "name": "Dacquoise",
+   "note": "a meringue cake"
+  },
+  {
+   "name": "Pavlova",
+   "note": "a meringue dessert"
+  },
+  {
+   "name": "Basbousa",
+   "note": "a semolina cake"
+  },
+  {
+   "name": "Bibingka",
+   "note": "a rice cake"
+  },
+  {
+   "name": "Mochi",
+   "note": "a rice cake"
+  },
+  {
+   "name": "Castella",
+   "note": "a sponge cake"
+  },
+  {
+   "name": "Lava cake",
+   "note": "a cake"
+  },
+  {
+   "name": "Coffee cake",
+   "note": "a cake"
+  },
+  {
+   "name": "Panettone",
+   "note": "a sweet bread"
+  },
+  {
+   "name": "Pandoro",
+   "note": "a sweet bread"
+  },
+  {
+   "name": "Stollen",
+   "note": "a fruit bread"
+  },
+  {
+   "name": "Christmas pudding",
+   "note": "a pudding"
+  },
+  {
+   "name": "Cookie",
+   "note": "cookies do not count"
+  },
+  {
+   "name": "Biscuit",
+   "note": "a cookie"
+  },
+  {
+   "name": "Chocolate chip cookie",
+   "note": "a cookie"
+  },
+  {
+   "name": "Shortbread",
+   "note": "a biscuit"
+  },
+  {
+   "name": "Biscotti",
+   "note": "a cookie"
+  },
+  {
+   "name": "Amaretti",
+   "note": "a cookie"
+  },
+  {
+   "name": "Alfajor",
+   "note": "a sandwich cookie"
+  },
+  {
+   "name": "Snickerdoodle",
+   "note": "a cookie"
+  },
+  {
+   "name": "Oreo",
+   "note": "a cookie"
+  },
+  {
+   "name": "Fortune cookie",
+   "note": "a cookie"
+  },
+  {
+   "name": "Ladyfinger",
+   "note": "a sponge biscuit"
+  },
+  {
+   "name": "Wafer",
+   "note": "a biscuit"
+  },
+  {
+   "name": "Florentine",
+   "note": "a biscuit"
+  },
+  {
+   "name": "Speculoos",
+   "note": "a biscuit"
+  },
+  {
+   "name": "Lebkuchen",
+   "note": "a gingerbread cookie"
+  },
+  {
+   "name": "Gingerbread",
+   "note": "a cake or cookie"
+  },
+  {
+   "name": "Stroopwafel",
+   "note": "a waffle cookie"
+  },
+  {
+   "name": "Pizzelle",
+   "note": "a waffle cookie"
+  },
+  {
+   "name": "Maamoul",
+   "note": "a filled cookie"
+  },
+  {
+   "name": "Ghraybeh",
+   "note": "a shortbread cookie"
+  },
+  {
+   "name": "Nankhatai",
+   "note": "a shortbread cookie"
+  },
+  {
+   "name": "Polvorón",
+   "note": "a shortbread cookie"
+  },
+  {
+   "name": "Vanillekipferl",
+   "note": "a cookie"
+  },
+  {
+   "name": "Linzer cookie",
+   "note": "a cookie"
+  },
+  {
+   "name": "Thumbprint cookie",
+   "note": "a cookie"
+  },
+  {
+   "name": "Fig Newton",
+   "note": "a cookie"
+  },
+  {
+   "name": "Anzac biscuit",
+   "note": "a biscuit"
+  },
+  {
+   "name": "Graham cracker",
+   "note": "a cracker"
+  },
+  {
+   "name": "Cracker",
+   "note": "a cracker"
+  },
+  {
+   "name": "Bread",
+   "note": "a bread"
+  },
+  {
+   "name": "Brioche",
+   "note": "an enriched bread"
+  },
+  {
+   "name": "Challah",
+   "note": "a bread"
+  },
+  {
+   "name": "Baguette",
+   "note": "a bread"
+  },
+  {
+   "name": "Bagel",
+   "note": "a bread"
+  },
+  {
+   "name": "Pretzel",
+   "note": "a bread"
+  },
+  {
+   "name": "Focaccia",
+   "note": "a bread"
+  },
+  {
+   "name": "Ciabatta",
+   "note": "a bread"
+  },
+  {
+   "name": "Sourdough",
+   "note": "a bread"
+  },
+  {
+   "name": "Naan",
+   "note": "a flatbread"
+  },
+  {
+   "name": "Pita",
+   "note": "a flatbread"
+  },
+  {
+   "name": "Tortilla",
+   "note": "a flatbread"
+  },
+  {
+   "name": "Babka",
+   "note": "a sweet bread"
+  },
+  {
+   "name": "Concha",
+   "note": "a sweet bread roll"
+  },
+  {
+   "name": "Pan dulce",
+   "note": "Mexican sweet bread"
+  },
+  {
+   "name": "Melon pan",
+   "note": "a sweet bread"
+  },
+  {
+   "name": "Pineapple bun",
+   "note": "a sweet bread bun"
+  },
+  {
+   "name": "Hot cross bun",
+   "note": "a sweet bread bun"
+  },
+  {
+   "name": "Bun",
+   "note": "a bread roll"
+  },
+  {
+   "name": "Crumpet",
+   "note": "a griddle bread"
+  },
+  {
+   "name": "English muffin",
+   "note": "a bread"
+  },
+  {
+   "name": "Scone",
+   "note": "a quick bread"
+  },
+  {
+   "name": "Pão de queijo",
+   "note": "a cheese bread"
+  },
+  {
+   "name": "Khachapuri",
+   "note": "a cheese bread"
+  },
+  {
+   "name": "Lángos",
+   "note": "fried flatbread"
+  },
+  {
+   "name": "Gözleme",
+   "note": "a flatbread"
+  },
+  {
+   "name": "Pogača",
+   "note": "a bread"
+  },
+  {
+   "name": "Bao",
+   "note": "a steamed bun"
+  },
+  {
+   "name": "Tsoureki",
+   "note": "a sweet bread"
+  },
+  {
+   "name": "Kalach",
+   "note": "a bread"
+  },
+  {
+   "name": "Arepa",
+   "note": "a corn cake"
+  },
+  {
+   "name": "Cornbread",
+   "note": "a bread"
+  },
+  {
+   "name": "Garlic bread",
+   "note": "a bread"
+  },
+  {
+   "name": "Pizza",
+   "note": "a flatbread dish"
+  },
+  {
+   "name": "Calzone",
+   "note": "folded pizza dough"
+  },
+  {
+   "name": "Stromboli",
+   "note": "rolled pizza dough"
+  },
+  {
+   "name": "Macaron",
+   "note": "a meringue sandwich cookie"
+  },
+  {
+   "name": "Macaroon",
+   "note": "a coconut cookie"
+  },
+  {
+   "name": "Meringue",
+   "note": "not a pastry"
+  },
+  {
+   "name": "Tiramisu",
+   "note": "a layered dessert"
+  },
+  {
+   "name": "Crème brûlée",
+   "note": "a custard dessert"
+  },
+  {
+   "name": "Custard",
+   "note": "a filling, not a pastry"
+  },
+  {
+   "name": "Pastry cream",
+   "note": "a filling, not a pastry"
+  },
+  {
+   "name": "Crème pâtissière",
+   "note": "a filling, not a pastry"
+  },
+  {
+   "name": "Flan",
+   "note": "a custard (caramel flan)"
+  },
+  {
+   "name": "Panna cotta",
+   "note": "a set cream dessert"
+  },
+  {
+   "name": "Pudding",
+   "note": "a dessert, not a pastry"
+  },
+  {
+   "name": "Trifle",
+   "note": "a layered dessert"
+  },
+  {
+   "name": "Mousse",
+   "note": "a dessert"
+  },
+  {
+   "name": "Soufflé",
+   "note": "a dessert"
+  },
+  {
+   "name": "Ice cream",
+   "note": "frozen dessert"
+  },
+  {
+   "name": "Gelato",
+   "note": "frozen dessert"
+  },
+  {
+   "name": "Crêpe",
+   "note": "a thin pancake"
+  },
+  {
+   "name": "Pancake",
+   "note": "not a pastry"
+  },
+  {
+   "name": "Waffle",
+   "note": "not a pastry"
+  },
+  {
+   "name": "French toast",
+   "note": "not a pastry"
+  },
+  {
+   "name": "Clafoutis",
+   "note": "a baked custard dessert"
+  },
+  {
+   "name": "Cobbler",
+   "note": "a fruit dessert with biscuit topping"
+  },
+  {
+   "name": "Crumble",
+   "note": "a fruit dessert"
+  },
+  {
+   "name": "Crisp",
+   "note": "a fruit dessert"
+  },
+  {
+   "name": "Shepherd's pie",
+   "note": "topped with mashed potato, no pastry"
+  },
+  {
+   "name": "Cottage pie",
+   "note": "topped with mashed potato, no pastry"
+  },
+  {
+   "name": "Fish pie",
+   "note": "usually topped with mashed potato"
+  },
+  {
+   "name": "Banoffee pie",
+   "note": "biscuit base, no pastry"
+  },
+  {
+   "name": "Gulab jamun",
+   "note": "fried milk dumpling"
+  },
+  {
+   "name": "Jalebi",
+   "note": "fried batter sweet"
+  },
+  {
+   "name": "Halva",
+   "note": "a confection"
+  },
+  {
+   "name": "Turkish delight",
+   "note": "a confection"
+  },
+  {
+   "name": "Nougat",
+   "note": "a confection"
+  },
+  {
+   "name": "Marzipan",
+   "note": "a confection"
+  },
+  {
+   "name": "Fudge",
+   "note": "a confection"
+  },
+  {
+   "name": "Brigadeiro",
+   "note": "a confection"
+  },
+  {
+   "name": "Mochi ice cream",
+   "note": "frozen dessert"
+  },
+  {
+   "name": "Taiyaki",
+   "note": "a filled cake"
+  },
+  {
+   "name": "Dorayaki",
+   "note": "a pancake sandwich"
+  },
+  {
+   "name": "Dango",
+   "note": "a rice dumpling"
+  },
+  {
+   "name": "Dumpling",
+   "note": "not a pastry"
+  },
+  {
+   "name": "Pierogi",
+   "note": "a boiled dumpling"
+  },
+  {
+   "name": "Ravioli",
+   "note": "pasta"
+  },
+  {
+   "name": "Gyoza",
+   "note": "a dumpling"
+  },
+  {
+   "name": "Momo",
+   "note": "a dumpling"
+  },
+  {
+   "name": "Wonton",
+   "note": "a dumpling"
+  },
+  {
+   "name": "Spring roll",
+   "note": "a wrapper roll, not a pastry"
+  },
+  {
+   "name": "Egg roll",
+   "note": "a fried roll"
+  },
+  {
+   "name": "Coxinha",
+   "note": "a fried croquette"
+  },
+  {
+   "name": "Croquette",
+   "note": "not a pastry"
+  },
+  {
+   "name": "Arancini",
+   "note": "fried rice balls"
+  },
+  {
+   "name": "Pasta",
+   "note": "not a pastry"
+  },
+  {
+   "name": "Lasagna",
+   "note": "pasta dish"
+  },
+  {
+   "name": "Granola bar",
+   "note": "a snack bar"
+  },
+  {
+   "name": "Nanaimo bar",
+   "note": "a no-bake bar"
+  },
+  {
+   "name": "Rice Krispie treat",
+   "note": "a confection"
+  },
+  {
+   "name": "Pastry",
+   "note": "too generic; name a pastry"
+  },
+  {
+   "name": "Pastries",
+   "note": "too generic; name a pastry"
+  },
+  {
+   "name": "Patisserie",
+   "note": "a bakery, not a pastry"
+  },
+  {
+   "name": "Bakery",
+   "note": "a shop"
+  },
+  {
+   "name": "Dough",
+   "note": "too generic"
+  },
+  {
+   "name": "Crust",
+   "note": "too generic"
+  },
+  {
+   "name": "Shortening",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Butter",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Croissanwich",
+   "note": "a sandwich"
+  },
+  {
+   "name": "Sandwich",
+   "note": "not a pastry"
+  },
+  {
+   "name": "Toast",
+   "note": "not a pastry"
+  },
+  {
+   "name": "Toaster Strudel",
+   "note": "brand name"
+  }
+ ],
+ "unsure": [
+  "Doughnut (fried dough; sometimes counted as a pastry)",
+  "Berliner (jam doughnut)",
+  "Pączki (Polish doughnut)",
+  "Sticky bun",
+  "Semla (cream bun)",
+  "Chimney cake (kürtőskalács, trdelník)",
+  "Mooncake (pastry crust, called a cake)",
+  "Wife cake (Chinese flaky pastry called a cake)",
+  "Pineapple cake (Taiwanese pastry called a cake)",
+  "King cake",
+  "Hamantash (filled cookie or pastry)",
+  "Elephant ear (palmier or fried dough)",
+  "Beef Wellington (beef baked in puff pastry)",
+  "Kanelbulle (enriched yeast bun, not a true pastry)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_pastries",
+  "https://en.wikipedia.org/wiki/Pastry",
+  "https://en.wikipedia.org/wiki/Viennoiserie"
+ ]
+}

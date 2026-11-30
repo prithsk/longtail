@@ -1,0 +1,1723 @@
+{
+ "promptId": "wild_cat",
+ "entries": [
+  {
+   "id": "lion",
+   "name": "Lion",
+   "aliases": [
+    "Panthera leo",
+    "león",
+    "Löwe",
+    "leão",
+    "leone",
+    "African lion"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "tiger",
+   "name": "Tiger",
+   "aliases": [
+    "Panthera tigris",
+    "tigre",
+    "bagh",
+    "laohu"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "leopard",
+   "name": "Leopard",
+   "aliases": [
+    "Panthera pardus",
+    "leopardo"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "jaguar",
+   "name": "Jaguar",
+   "aliases": [
+    "Panthera onca",
+    "yaguar",
+    "onça-pintada"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "cheetah",
+   "name": "Cheetah",
+   "aliases": [
+    "Acinonyx jubatus",
+    "guepardo",
+    "guépard",
+    "Gepard"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "cougar",
+   "name": "Cougar",
+   "aliases": [
+    "Puma concolor",
+    "puma",
+    "mountain lion",
+    "catamount",
+    "león de montaña"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "snow_leopard",
+   "name": "Snow leopard",
+   "aliases": [
+    "Panthera uncia",
+    "irbis",
+    "leopardo de las nieves",
+    "léopard des neiges",
+    "Schneeleopard"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "eurasian_lynx",
+   "name": "Eurasian lynx",
+   "aliases": [
+    "Lynx lynx",
+    "lynx",
+    "lince",
+    "Luchs",
+    "European lynx",
+    "common lynx"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "bobcat",
+   "name": "Bobcat",
+   "aliases": [
+    "Lynx rufus",
+    "bay lynx",
+    "red lynx",
+    "gato montés americano"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "ocelot",
+   "name": "Ocelot",
+   "aliases": [
+    "Leopardus pardalis",
+    "ocelote",
+    "ocelotl"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "caracal",
+   "name": "Caracal",
+   "aliases": [
+    "Caracal caracal",
+    "Persian lynx",
+    "African lynx",
+    "caracal lynx"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "serval",
+   "name": "Serval",
+   "aliases": [
+    "Leptailurus serval"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "clouded_leopard",
+   "name": "Clouded leopard",
+   "aliases": [
+    "Neofelis nebulosa",
+    "mainland clouded leopard"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sunda_clouded_leopard",
+   "name": "Sunda clouded leopard",
+   "aliases": [
+    "Neofelis diardi",
+    "Bornean clouded leopard",
+    "Diard's cat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "canada_lynx",
+   "name": "Canada lynx",
+   "aliases": [
+    "Lynx canadensis",
+    "Canadian lynx",
+    "North American lynx"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "iberian_lynx",
+   "name": "Iberian lynx",
+   "aliases": [
+    "Lynx pardinus",
+    "Spanish lynx",
+    "lince ibérico"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "european_wildcat",
+   "name": "European wildcat",
+   "aliases": [
+    "Felis silvestris",
+    "wildcat",
+    "Wildkatze",
+    "gato montés",
+    "chat sauvage",
+    "forest wildcat"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "african_wildcat",
+   "name": "African wildcat",
+   "aliases": [
+    "Felis lybica",
+    "Near Eastern wildcat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jaguarundi",
+   "name": "Jaguarundi",
+   "aliases": [
+    "Herpailurus yagouaroundi",
+    "Puma yagouaroundi",
+    "eyra",
+    "otter cat",
+    "jaguarondi"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "margay",
+   "name": "Margay",
+   "aliases": [
+    "Leopardus wiedii",
+    "tree ocelot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "oncilla",
+   "name": "Oncilla",
+   "aliases": [
+    "Leopardus tigrinus",
+    "northern tiger cat",
+    "little spotted cat",
+    "northern tigrina"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "southern_tiger_cat",
+   "name": "Southern tiger cat",
+   "aliases": [
+    "Leopardus guttulus",
+    "southern tigrina",
+    "southern oncilla"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "geoffroy_s_cat",
+   "name": "Geoffroy's cat",
+   "aliases": [
+    "Leopardus geoffroyi",
+    "Geoffroy cat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kodkod",
+   "name": "Kodkod",
+   "aliases": [
+    "Leopardus guigna",
+    "guigna",
+    "güiña",
+    "huiña"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pampas_cat",
+   "name": "Pampas cat",
+   "aliases": [
+    "Leopardus colocola",
+    "colocolo",
+    "Leopardus colocolo",
+    "gato pajero"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "andean_mountain_cat",
+   "name": "Andean mountain cat",
+   "aliases": [
+    "Leopardus jacobita",
+    "Andean cat",
+    "gato andino"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pallas_s_cat",
+   "name": "Pallas's cat",
+   "aliases": [
+    "Otocolobus manul",
+    "manul",
+    "Pallas cat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fishing_cat",
+   "name": "Fishing cat",
+   "aliases": [
+    "Prionailurus viverrinus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "flat_headed_cat",
+   "name": "Flat-headed cat",
+   "aliases": [
+    "Prionailurus planiceps"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "leopard_cat",
+   "name": "Leopard cat",
+   "aliases": [
+    "Prionailurus bengalensis",
+    "Asian leopard cat",
+    "mainland leopard cat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sunda_leopard_cat",
+   "name": "Sunda leopard cat",
+   "aliases": [
+    "Prionailurus javanensis",
+    "Javan leopard cat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rusty_spotted_cat",
+   "name": "Rusty-spotted cat",
+   "aliases": [
+    "Prionailurus rubiginosus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sand_cat",
+   "name": "Sand cat",
+   "aliases": [
+    "Felis margarita",
+    "sand dune cat",
+    "desert sand cat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "black_footed_cat",
+   "name": "Black-footed cat",
+   "aliases": [
+    "Felis nigripes",
+    "small-spotted cat",
+    "anthill tiger"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jungle_cat",
+   "name": "Jungle cat",
+   "aliases": [
+    "Felis chaus",
+    "swamp cat",
+    "reed cat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chinese_mountain_cat",
+   "name": "Chinese mountain cat",
+   "aliases": [
+    "Felis bieti",
+    "Chinese desert cat",
+    "Chinese steppe cat",
+    "Felis silvestris bieti"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "asian_golden_cat",
+   "name": "Asian golden cat",
+   "aliases": [
+    "Catopuma temminckii",
+    "Temminck's cat",
+    "Asiatic golden cat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "african_golden_cat",
+   "name": "African golden cat",
+   "aliases": [
+    "Caracal aurata",
+    "Profelis aurata"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bay_cat",
+   "name": "Bay cat",
+   "aliases": [
+    "Catopuma badia",
+    "Bornean bay cat",
+    "Bornean cat",
+    "Bornean red cat",
+    "Bornean marbled cat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "marbled_cat",
+   "name": "Marbled cat",
+   "aliases": [
+    "Pardofelis marmorata"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "panther",
+   "name": "Panther",
+   "aliases": [
+    "black panther",
+    "pantera",
+    "panthère",
+    "black leopard",
+    "black jaguar"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "white_tiger",
+   "name": "White tiger",
+   "aliases": [
+    "white Bengal tiger"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "white_lion",
+   "name": "White lion",
+   "aliases": [
+    "white lion of Timbavati"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "king_cheetah",
+   "name": "King cheetah",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "golden_tiger",
+   "name": "Golden tiger",
+   "aliases": [
+    "golden tabby tiger",
+    "strawberry tiger"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bengal_tiger",
+   "name": "Bengal tiger",
+   "aliases": [
+    "Indian tiger",
+    "Royal Bengal tiger",
+    "Panthera tigris tigris"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "siberian_tiger",
+   "name": "Siberian tiger",
+   "aliases": [
+    "Amur tiger",
+    "Manchurian tiger",
+    "Korean tiger",
+    "Ussuri tiger",
+    "Panthera tigris altaica"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sumatran_tiger",
+   "name": "Sumatran tiger",
+   "aliases": [
+    "Panthera tigris sumatrae"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "malayan_tiger",
+   "name": "Malayan tiger",
+   "aliases": [
+    "Panthera tigris jacksoni"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "indochinese_tiger",
+   "name": "Indochinese tiger",
+   "aliases": [
+    "Corbett's tiger",
+    "Panthera tigris corbetti"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "south_china_tiger",
+   "name": "South China tiger",
+   "aliases": [
+    "Amoy tiger",
+    "Chinese tiger",
+    "Xiamen tiger",
+    "Panthera tigris amoyensis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "javan_tiger",
+   "name": "Javan tiger",
+   "aliases": [
+    "Panthera tigris sondaica"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bali_tiger",
+   "name": "Bali tiger",
+   "aliases": [
+    "Panthera tigris balica"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "caspian_tiger",
+   "name": "Caspian tiger",
+   "aliases": [
+    "Persian tiger",
+    "Turanian tiger",
+    "Hyrcanian tiger",
+    "Panthera tigris virgata"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "trinil_tiger",
+   "name": "Trinil tiger",
+   "aliases": [
+    "Panthera tigris trinilensis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ngandong_tiger",
+   "name": "Ngandong tiger",
+   "aliases": [
+    "Panthera tigris soloensis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wanhsien_tiger",
+   "name": "Wanhsien tiger",
+   "aliases": [
+    "Panthera tigris acutidens"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "asiatic_lion",
+   "name": "Asiatic lion",
+   "aliases": [
+    "Asian lion",
+    "Indian lion",
+    "Persian lion",
+    "Gir lion"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "barbary_lion",
+   "name": "Barbary lion",
+   "aliases": [
+    "Atlas lion",
+    "North African lion"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cape_lion",
+   "name": "Cape lion",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "west_african_lion",
+   "name": "West African lion",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "masai_lion",
+   "name": "Masai lion",
+   "aliases": [
+    "East African lion",
+    "Maasai lion"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "katanga_lion",
+   "name": "Katanga lion",
+   "aliases": [
+    "Southwest African lion",
+    "Angolan lion"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "transvaal_lion",
+   "name": "Transvaal lion",
+   "aliases": [
+    "Southeast African lion"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "northeast_congo_lion",
+   "name": "Northeast Congo lion",
+   "aliases": [
+    "Panthera leo azandica"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ethiopian_lion",
+   "name": "Ethiopian lion",
+   "aliases": [
+    "Addis Ababa lion"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sri_lanka_lion",
+   "name": "Sri Lanka lion",
+   "aliases": [
+    "Panthera leo sinhaleyus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "amur_leopard",
+   "name": "Amur leopard",
+   "aliases": [
+    "Far Eastern leopard",
+    "Manchurian leopard",
+    "Korean leopard",
+    "Panthera pardus orientalis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "arabian_leopard",
+   "name": "Arabian leopard",
+   "aliases": [
+    "Panthera pardus nimr"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "persian_leopard",
+   "name": "Persian leopard",
+   "aliases": [
+    "Caucasian leopard",
+    "Anatolian leopard",
+    "Panthera pardus tulliana"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "indian_leopard",
+   "name": "Indian leopard",
+   "aliases": [
+    "Panthera pardus fusca"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sri_lankan_leopard",
+   "name": "Sri Lankan leopard",
+   "aliases": [
+    "Ceylon leopard",
+    "Panthera pardus kotiya"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "javan_leopard",
+   "name": "Javan leopard",
+   "aliases": [
+    "Panthera pardus melas"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "indochinese_leopard",
+   "name": "Indochinese leopard",
+   "aliases": [
+    "Panthera pardus delacouri"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "north_chinese_leopard",
+   "name": "North Chinese leopard",
+   "aliases": [
+    "North China leopard",
+    "Panthera pardus japonensis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "african_leopard",
+   "name": "African leopard",
+   "aliases": [
+    "Panthera pardus pardus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zanzibar_leopard",
+   "name": "Zanzibar leopard",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "european_ice_age_leopard",
+   "name": "European Ice Age leopard",
+   "aliases": [
+    "Panthera pardus spelaea",
+    "Pleistocene European leopard"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "asiatic_cheetah",
+   "name": "Asiatic cheetah",
+   "aliases": [
+    "Iranian cheetah",
+    "Asian cheetah",
+    "Indian cheetah",
+    "Acinonyx jubatus venaticus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "northeast_african_cheetah",
+   "name": "Northeast African cheetah",
+   "aliases": [
+    "Sudan cheetah",
+    "Acinonyx jubatus soemmeringii"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "northwest_african_cheetah",
+   "name": "Northwest African cheetah",
+   "aliases": [
+    "Saharan cheetah",
+    "Acinonyx jubatus hecki"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "southeast_african_cheetah",
+   "name": "Southeast African cheetah",
+   "aliases": [
+    "South African cheetah"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "florida_panther",
+   "name": "Florida panther",
+   "aliases": [
+    "Puma concolor coryi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "eastern_cougar",
+   "name": "Eastern cougar",
+   "aliases": [
+    "eastern puma",
+    "eastern panther"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "scottish_wildcat",
+   "name": "Scottish wildcat",
+   "aliases": [
+    "Highland tiger"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "asiatic_wildcat",
+   "name": "Asiatic wildcat",
+   "aliases": [
+    "Asian wildcat",
+    "Indian desert cat",
+    "Asiatic steppe wildcat",
+    "Felis lybica ornata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "southern_african_wildcat",
+   "name": "Southern African wildcat",
+   "aliases": [
+    "Felis lybica cafra"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "caucasian_wildcat",
+   "name": "Caucasian wildcat",
+   "aliases": [
+    "Felis silvestris caucasica"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "balkan_lynx",
+   "name": "Balkan lynx",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "carpathian_lynx",
+   "name": "Carpathian lynx",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "iriomote_cat",
+   "name": "Iriomote cat",
+   "aliases": [
+    "Iriomote wildcat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tsushima_leopard_cat",
+   "name": "Tsushima leopard cat",
+   "aliases": [
+    "Tsushima cat",
+    "tsushima yamaneko"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "amur_leopard_cat",
+   "name": "Amur leopard cat",
+   "aliases": [
+    "Manchurian leopard cat",
+    "Far Eastern forest cat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pantanal_cat",
+   "name": "Pantanal cat",
+   "aliases": [
+    "Leopardus braccatus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "formosan_clouded_leopard",
+   "name": "Formosan clouded leopard",
+   "aliases": [
+    "Taiwan clouded leopard"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mexican_bobcat",
+   "name": "Mexican bobcat",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "newfoundland_lynx",
+   "name": "Newfoundland lynx",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "smilodon",
+   "name": "Smilodon",
+   "aliases": [
+    "saber-toothed tiger",
+    "sabre-toothed tiger",
+    "sabertooth tiger",
+    "sabretooth tiger",
+    "saber-toothed cat",
+    "sabre-toothed cat",
+    "sabertooth",
+    "sabretooth",
+    "Smilodon fatalis",
+    "Smilodon populator"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "american_lion",
+   "name": "American lion",
+   "aliases": [
+    "Panthera atrox",
+    "North American lion",
+    "American cave lion"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cave_lion",
+   "name": "Cave lion",
+   "aliases": [
+    "Panthera spelaea",
+    "Eurasian cave lion",
+    "European cave lion",
+    "steppe lion"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "panthera_fossilis",
+   "name": "Panthera fossilis",
+   "aliases": [
+    "Middle Pleistocene lion"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "european_jaguar",
+   "name": "European jaguar",
+   "aliases": [
+    "Panthera gombaszoegensis",
+    "Panthera gombaszogensis",
+    "Eurasian jaguar"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "north_american_jaguar",
+   "name": "North American jaguar",
+   "aliases": [
+    "Panthera onca augusta"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "panthera_palaeosinensis",
+   "name": "Panthera palaeosinensis",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "panthera_zdanskyi",
+   "name": "Panthera zdanskyi",
+   "aliases": [
+    "Longdan tiger"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "panthera_youngi",
+   "name": "Panthera youngi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "panthera_shawi",
+   "name": "Panthera shawi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "panthera_principialis",
+   "name": "Panthera principialis",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "american_cheetah",
+   "name": "American cheetah",
+   "aliases": [
+    "Miracinonyx",
+    "Miracinonyx trumani",
+    "Miracinonyx inexpectatus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "giant_cheetah",
+   "name": "Giant cheetah",
+   "aliases": [
+    "Acinonyx pardinensis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "owen_s_panther",
+   "name": "Owen's panther",
+   "aliases": [
+    "Puma pardoides"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "issoire_lynx",
+   "name": "Issoire lynx",
+   "aliases": [
+    "Lynx issiodorensis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "martelli_s_cat",
+   "name": "Martelli's cat",
+   "aliases": [
+    "Felis lunensis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "felis_attica",
+   "name": "Felis attica",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "homotherium",
+   "name": "Homotherium",
+   "aliases": [
+    "scimitar cat",
+    "scimitar-toothed cat",
+    "scimitar-toothed tiger",
+    "Homotherium serum",
+    "Homotherium latidens"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "xenosmilus",
+   "name": "Xenosmilus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "megantereon",
+   "name": "Megantereon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "machairodus",
+   "name": "Machairodus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "amphimachairodus",
+   "name": "Amphimachairodus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dinofelis",
+   "name": "Dinofelis",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "metailurus",
+   "name": "Metailurus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "adelphailurus",
+   "name": "Adelphailurus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "stenailurus",
+   "name": "Stenailurus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "paramachairodus",
+   "name": "Paramachairodus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "promegantereon",
+   "name": "Promegantereon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rhizosmilodon",
+   "name": "Rhizosmilodon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lokotunjailurus",
+   "name": "Lokotunjailurus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nimravides",
+   "name": "Nimravides",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hemimachairodus",
+   "name": "Hemimachairodus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "miomachairodus",
+   "name": "Miomachairodus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "adeilosmilus",
+   "name": "Adeilosmilus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "longchuansmilus",
+   "name": "Longchuansmilus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tchadailurus",
+   "name": "Tchadailurus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "yoshi",
+   "name": "Yoshi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "taowu",
+   "name": "Taowu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "fortunictis",
+   "name": "Fortunictis",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "proailurus",
+   "name": "Proailurus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pseudaelurus",
+   "name": "Pseudaelurus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hyperailurictis",
+   "name": "Hyperailurictis",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "styriofelis",
+   "name": "Styriofelis",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "palaeopanthera",
+   "name": "Palaeopanthera",
+   "aliases": [
+    "Panthera blytheae",
+    "Palaeopanthera blytheae"
+   ],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Domestic cat",
+   "note": "domestic, not wild"
+  },
+  {
+   "name": "House cat",
+   "note": "domestic, not wild"
+  },
+  {
+   "name": "Feral cat",
+   "note": "a domestic cat living wild, not a wild species"
+  },
+  {
+   "name": "Alley cat",
+   "note": "domestic cat"
+  },
+  {
+   "name": "Tabby",
+   "note": "domestic cat coat pattern"
+  },
+  {
+   "name": "Bengal cat",
+   "note": "domestic breed (Bengal tiger counts)"
+  },
+  {
+   "name": "Savannah cat",
+   "note": "domestic hybrid breed"
+  },
+  {
+   "name": "Toyger",
+   "note": "domestic breed"
+  },
+  {
+   "name": "Chausie",
+   "note": "domestic hybrid breed"
+  },
+  {
+   "name": "Ocicat",
+   "note": "domestic breed, not the ocelot"
+  },
+  {
+   "name": "Bombay cat",
+   "note": "domestic breed"
+  },
+  {
+   "name": "Egyptian Mau",
+   "note": "domestic breed"
+  },
+  {
+   "name": "Abyssinian",
+   "note": "domestic breed"
+  },
+  {
+   "name": "Siamese",
+   "note": "domestic breed"
+  },
+  {
+   "name": "Persian cat",
+   "note": "domestic breed"
+  },
+  {
+   "name": "Maine Coon",
+   "note": "domestic breed"
+  },
+  {
+   "name": "Sphynx",
+   "note": "domestic breed"
+  },
+  {
+   "name": "Ragdoll",
+   "note": "domestic breed"
+  },
+  {
+   "name": "Norwegian Forest Cat",
+   "note": "domestic breed"
+  },
+  {
+   "name": "Siberian cat",
+   "note": "domestic breed (Siberian tiger counts)"
+  },
+  {
+   "name": "Pixie-bob",
+   "note": "domestic breed"
+  },
+  {
+   "name": "Highlander cat",
+   "note": "domestic breed"
+  },
+  {
+   "name": "Serengeti cat",
+   "note": "domestic breed"
+  },
+  {
+   "name": "Cheetoh",
+   "note": "domestic breed"
+  },
+  {
+   "name": "Desert Lynx cat",
+   "note": "domestic breed"
+  },
+  {
+   "name": "American Bobtail",
+   "note": "domestic breed"
+  },
+  {
+   "name": "Manx",
+   "note": "domestic breed"
+  },
+  {
+   "name": "Scottish Fold",
+   "note": "domestic breed (Scottish wildcat counts)"
+  },
+  {
+   "name": "British Shorthair",
+   "note": "domestic breed"
+  },
+  {
+   "name": "Russian Blue",
+   "note": "domestic breed"
+  },
+  {
+   "name": "Kellas cat",
+   "note": "hybrid of wildcat and domestic cat"
+  },
+  {
+   "name": "Liger",
+   "note": "captive hybrid, not a wild species"
+  },
+  {
+   "name": "Tigon",
+   "note": "captive hybrid, not a wild species"
+  },
+  {
+   "name": "Tiglon",
+   "note": "captive hybrid, not a wild species"
+  },
+  {
+   "name": "Leopon",
+   "note": "captive hybrid, not a wild species"
+  },
+  {
+   "name": "Jaglion",
+   "note": "captive hybrid, not a wild species"
+  },
+  {
+   "name": "Pumapard",
+   "note": "captive hybrid, not a wild species"
+  },
+  {
+   "name": "Litigon",
+   "note": "captive hybrid, not a wild species"
+  },
+  {
+   "name": "Fossa",
+   "note": "euplerid of Madagascar, not a cat"
+  },
+  {
+   "name": "Civet",
+   "note": "viverrid, not a cat"
+  },
+  {
+   "name": "Civet cat",
+   "note": "viverrid, not a cat"
+  },
+  {
+   "name": "Genet",
+   "note": "viverrid, not a cat"
+  },
+  {
+   "name": "Binturong",
+   "note": "viverrid, not a cat"
+  },
+  {
+   "name": "Bearcat",
+   "note": "binturong, a viverrid"
+  },
+  {
+   "name": "Linsang",
+   "note": "Asian linsang, a close relative but not a felid"
+  },
+  {
+   "name": "Spotted linsang",
+   "note": "Asian linsang, not a felid"
+  },
+  {
+   "name": "Mongoose",
+   "note": "herpestid, not a cat"
+  },
+  {
+   "name": "Meerkat",
+   "note": "herpestid, not a cat"
+  },
+  {
+   "name": "Hyena",
+   "note": "hyaenid, not a cat"
+  },
+  {
+   "name": "Aardwolf",
+   "note": "hyaenid, not a cat"
+  },
+  {
+   "name": "Red panda",
+   "note": "ailurid, not a cat"
+  },
+  {
+   "name": "Raccoon",
+   "note": "procyonid, not a cat"
+  },
+  {
+   "name": "Ringtail",
+   "note": "procyonid, not a cat"
+  },
+  {
+   "name": "Ringtail cat",
+   "note": "procyonid, not a cat"
+  },
+  {
+   "name": "Cacomistle",
+   "note": "procyonid, not a cat"
+  },
+  {
+   "name": "Coati",
+   "note": "procyonid, not a cat"
+  },
+  {
+   "name": "Polecat",
+   "note": "mustelid, not a cat"
+  },
+  {
+   "name": "Marten",
+   "note": "mustelid, not a cat"
+  },
+  {
+   "name": "Wolverine",
+   "note": "mustelid, not a cat"
+  },
+  {
+   "name": "Tayra",
+   "note": "mustelid, not a cat"
+  },
+  {
+   "name": "Quoll",
+   "note": "marsupial, not a cat"
+  },
+  {
+   "name": "Tiger quoll",
+   "note": "marsupial, not a cat"
+  },
+  {
+   "name": "Native cat",
+   "note": "marsupial quoll, not a cat"
+  },
+  {
+   "name": "Tasmanian tiger",
+   "note": "thylacine, a marsupial"
+  },
+  {
+   "name": "Thylacine",
+   "note": "marsupial, not a cat"
+  },
+  {
+   "name": "Tasmanian devil",
+   "note": "marsupial, not a cat"
+  },
+  {
+   "name": "Marsupial lion",
+   "note": "Thylacoleo, a marsupial"
+  },
+  {
+   "name": "Thylacoleo",
+   "note": "marsupial, not a cat"
+  },
+  {
+   "name": "Thylacosmilus",
+   "note": "marsupial sabertooth, not a cat"
+  },
+  {
+   "name": "Barbourofelis",
+   "note": "barbourofelid, not a true cat"
+  },
+  {
+   "name": "Barbourofelid",
+   "note": "not a true cat"
+  },
+  {
+   "name": "Nimravus",
+   "note": "nimravid false sabertooth, not a true cat"
+  },
+  {
+   "name": "Hoplophoneus",
+   "note": "nimravid false sabertooth, not a true cat"
+  },
+  {
+   "name": "Eusmilus",
+   "note": "nimravid false sabertooth, not a true cat"
+  },
+  {
+   "name": "Dinictis",
+   "note": "nimravid false sabertooth, not a true cat"
+  },
+  {
+   "name": "Nimravid",
+   "note": "false sabertooth family, not a true cat"
+  },
+  {
+   "name": "Sea lion",
+   "note": "pinniped, not a cat"
+  },
+  {
+   "name": "Ant lion",
+   "note": "insect"
+  },
+  {
+   "name": "Mountain goat",
+   "note": "not a cat"
+  },
+  {
+   "name": "Tiger shark",
+   "note": "a shark"
+  },
+  {
+   "name": "Catfish",
+   "note": "a fish"
+  },
+  {
+   "name": "Tiger moth",
+   "note": "an insect"
+  },
+  {
+   "name": "Wolf",
+   "note": "canid, not a cat"
+  },
+  {
+   "name": "Coyote",
+   "note": "canid, not a cat"
+  },
+  {
+   "name": "Fox",
+   "note": "canid, not a cat"
+  },
+  {
+   "name": "Lynx point",
+   "note": "domestic cat coat colour"
+  },
+  {
+   "name": "Wampus cat",
+   "note": "folklore creature"
+  },
+  {
+   "name": "Onza",
+   "note": "legendary cat, not a recognized species"
+  },
+  {
+   "name": "Beast of Bodmin",
+   "note": "cryptid"
+  },
+  {
+   "name": "Beast of Exmoor",
+   "note": "cryptid"
+  },
+  {
+   "name": "Queensland tiger",
+   "note": "cryptid"
+  },
+  {
+   "name": "Chupacabra",
+   "note": "cryptid"
+  },
+  {
+   "name": "Mngwa",
+   "note": "cryptid"
+  },
+  {
+   "name": "Aslan",
+   "note": "fictional lion"
+  },
+  {
+   "name": "Simba",
+   "note": "fictional lion"
+  },
+  {
+   "name": "Mufasa",
+   "note": "fictional lion"
+  },
+  {
+   "name": "Scar",
+   "note": "fictional lion"
+  },
+  {
+   "name": "Shere Khan",
+   "note": "fictional tiger"
+  },
+  {
+   "name": "Bagheera",
+   "note": "fictional panther"
+  },
+  {
+   "name": "Tigger",
+   "note": "fictional tiger"
+  },
+  {
+   "name": "Tony the Tiger",
+   "note": "mascot"
+  },
+  {
+   "name": "Garfield",
+   "note": "fictional cat"
+  },
+  {
+   "name": "Hobbes",
+   "note": "fictional tiger"
+  },
+  {
+   "name": "Pink Panther",
+   "note": "fictional character"
+  },
+  {
+   "name": "Thundercats",
+   "note": "fictional"
+  },
+  {
+   "name": "Sphinx",
+   "note": "mythical creature"
+  },
+  {
+   "name": "Manticore",
+   "note": "mythical creature"
+  },
+  {
+   "name": "Nemean lion",
+   "note": "mythical creature"
+  },
+  {
+   "name": "Chimera",
+   "note": "mythical creature"
+  },
+  {
+   "name": "Griffin",
+   "note": "mythical creature"
+  },
+  {
+   "name": "Bastet",
+   "note": "Egyptian goddess"
+  },
+  {
+   "name": "Pumi",
+   "note": "dog breed, not the puma"
+  },
+  {
+   "name": "Cub",
+   "note": "young animal"
+  },
+  {
+   "name": "Kitten",
+   "note": "young cat"
+  },
+  {
+   "name": "Cat",
+   "note": "too general"
+  },
+  {
+   "name": "Big cat",
+   "note": "too general"
+  },
+  {
+   "name": "Small cat",
+   "note": "too general"
+  },
+  {
+   "name": "Snow lion",
+   "note": "mythical creature of Tibet"
+  },
+  {
+   "name": "Cat shark",
+   "note": "a shark"
+  },
+  {
+   "name": "Lion fish",
+   "note": "a fish"
+  },
+  {
+   "name": "Leopard seal",
+   "note": "a seal"
+  },
+  {
+   "name": "Leopard gecko",
+   "note": "a lizard"
+  },
+  {
+   "name": "Leopard shark",
+   "note": "a shark"
+  },
+  {
+   "name": "Jaguar car",
+   "note": "car brand"
+  },
+  {
+   "name": "Puma brand",
+   "note": "sportswear brand"
+  }
+ ],
+ "unsure": [
+  "Mountain cat (used loosely for bobcat, Andean or Chinese mountain cat)",
+  "Tiger cat (also a common name for quolls and tabbies)",
+  "Kellas cat (wild-living wildcat x domestic hybrid)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_felids",
+  "https://en.wikipedia.org/wiki/Machairodontinae",
+  "https://en.wikipedia.org/wiki/Panthera"
+ ]
+}

@@ -1,0 +1,540 @@
+{
+ "promptId": "canadian_province",
+ "entries": [
+  {
+   "id": "ontario",
+   "name": "Ontario",
+   "aliases": [
+    "ON",
+    "Ont.",
+    "Ontaria"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "quebec",
+   "name": "Quebec",
+   "aliases": [
+    "QC",
+    "Que.",
+    "PQ",
+    "Province of Quebec",
+    "Quebeck",
+    "Kebec"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "british_columbia",
+   "name": "British Columbia",
+   "aliases": [
+    "BC",
+    "Colombie-Britannique",
+    "Columbia Britanica",
+    "Colombia Británica",
+    "Brit Columbia"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "alberta",
+   "name": "Alberta",
+   "aliases": [
+    "AB",
+    "Alta.",
+    "Alberta Province"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "manitoba",
+   "name": "Manitoba",
+   "aliases": [
+    "MB",
+    "Man."
+   ],
+   "fam": 4
+  },
+  {
+   "id": "saskatchewan",
+   "name": "Saskatchewan",
+   "aliases": [
+    "SK",
+    "Sask.",
+    "Saskatchwan",
+    "Saskatchawan",
+    "Sasketchewan",
+    "Saskachewan",
+    "Saskatchewen"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "nova_scotia",
+   "name": "Nova Scotia",
+   "aliases": [
+    "NS",
+    "Nouvelle-Écosse",
+    "Nueva Escocia",
+    "Neuschottland"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "new_brunswick",
+   "name": "New Brunswick",
+   "aliases": [
+    "NB",
+    "Nouveau-Brunswick",
+    "Nuevo Brunswick",
+    "Neubraunschweig"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "newfoundland_and_labrador",
+   "name": "Newfoundland and Labrador",
+   "aliases": [
+    "NL",
+    "Newfoundland",
+    "Nfld",
+    "Newfoundland & Labrador",
+    "Terre-Neuve-et-Labrador",
+    "Terre-Neuve",
+    "Terranova",
+    "Newfoundland and Labador"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "prince_edward_island",
+   "name": "Prince Edward Island",
+   "aliases": [
+    "PE",
+    "PEI",
+    "Île-du-Prince-Édouard",
+    "Isla del Príncipe Eduardo",
+    "Prince Edward Isle",
+    "PE Island"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "yukon",
+   "name": "Yukon",
+   "aliases": [
+    "YT",
+    "Yukon Territory",
+    "Yukon Territories",
+    "the Yukon"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "northwest_territories",
+   "name": "Northwest Territories",
+   "aliases": [
+    "NT",
+    "NWT",
+    "Northwest Territory",
+    "Territoires du Nord-Ouest",
+    "NW Territories"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "nunavut",
+   "name": "Nunavut",
+   "aliases": [
+    "NU",
+    "Nunavit",
+    "Nunavat",
+    "Nunuvut",
+    "Nunavut Territory"
+   ],
+   "fam": 3
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Labrador",
+   "note": "mainland region of Newfoundland and Labrador, not itself a province"
+  },
+  {
+   "name": "Cape Breton",
+   "note": "island in Nova Scotia"
+  },
+  {
+   "name": "Cape Breton Island",
+   "note": "island in Nova Scotia"
+  },
+  {
+   "name": "Vancouver Island",
+   "note": "island in British Columbia"
+  },
+  {
+   "name": "Baffin Island",
+   "note": "island in Nunavut"
+  },
+  {
+   "name": "Ellesmere Island",
+   "note": "island in Nunavut"
+  },
+  {
+   "name": "Victoria Island",
+   "note": "island split between Nunavut and NWT"
+  },
+  {
+   "name": "Anticosti Island",
+   "note": "island in Quebec"
+  },
+  {
+   "name": "Haida Gwaii",
+   "note": "archipelago in British Columbia"
+  },
+  {
+   "name": "Queen Charlotte Islands",
+   "note": "archipelago in British Columbia"
+  },
+  {
+   "name": "Magdalen Islands",
+   "note": "islands in Quebec"
+  },
+  {
+   "name": "Sable Island",
+   "note": "island in Nova Scotia"
+  },
+  {
+   "name": "Greenland",
+   "note": "Danish autonomous territory, not Canadian"
+  },
+  {
+   "name": "Alaska",
+   "note": "US state"
+  },
+  {
+   "name": "Saint Pierre and Miquelon",
+   "note": "French overseas collectivity off Newfoundland"
+  },
+  {
+   "name": "St. Pierre and Miquelon",
+   "note": "French overseas collectivity off Newfoundland"
+  },
+  {
+   "name": "Toronto",
+   "note": "city, capital of Ontario"
+  },
+  {
+   "name": "Montreal",
+   "note": "city in Quebec"
+  },
+  {
+   "name": "Vancouver",
+   "note": "city in British Columbia"
+  },
+  {
+   "name": "Ottawa",
+   "note": "national capital, a city in Ontario"
+  },
+  {
+   "name": "Calgary",
+   "note": "city in Alberta"
+  },
+  {
+   "name": "Edmonton",
+   "note": "city, capital of Alberta"
+  },
+  {
+   "name": "Winnipeg",
+   "note": "city, capital of Manitoba"
+  },
+  {
+   "name": "Regina",
+   "note": "city, capital of Saskatchewan"
+  },
+  {
+   "name": "Saskatoon",
+   "note": "city in Saskatchewan"
+  },
+  {
+   "name": "Halifax",
+   "note": "city, capital of Nova Scotia"
+  },
+  {
+   "name": "Fredericton",
+   "note": "city, capital of New Brunswick"
+  },
+  {
+   "name": "Moncton",
+   "note": "city in New Brunswick"
+  },
+  {
+   "name": "Saint John",
+   "note": "city in New Brunswick"
+  },
+  {
+   "name": "St. John's",
+   "note": "city, capital of Newfoundland and Labrador"
+  },
+  {
+   "name": "Charlottetown",
+   "note": "city, capital of Prince Edward Island"
+  },
+  {
+   "name": "Victoria",
+   "note": "city, capital of British Columbia"
+  },
+  {
+   "name": "Quebec City",
+   "note": "city, capital of Quebec"
+  },
+  {
+   "name": "Whitehorse",
+   "note": "city, capital of Yukon"
+  },
+  {
+   "name": "Yellowknife",
+   "note": "city, capital of the Northwest Territories"
+  },
+  {
+   "name": "Iqaluit",
+   "note": "city, capital of Nunavut"
+  },
+  {
+   "name": "Hamilton",
+   "note": "city in Ontario"
+  },
+  {
+   "name": "Kelowna",
+   "note": "city in British Columbia"
+  },
+  {
+   "name": "Inuvik",
+   "note": "town in the Northwest Territories"
+  },
+  {
+   "name": "Dawson City",
+   "note": "town in Yukon"
+  },
+  {
+   "name": "Churchill",
+   "note": "town in Manitoba"
+  },
+  {
+   "name": "Banff",
+   "note": "town in Alberta"
+  },
+  {
+   "name": "Niagara Falls",
+   "note": "city and falls in Ontario"
+  },
+  {
+   "name": "Klondike",
+   "note": "region of Yukon"
+  },
+  {
+   "name": "Muskoka",
+   "note": "region of Ontario"
+  },
+  {
+   "name": "Gaspé",
+   "note": "peninsula in Quebec"
+  },
+  {
+   "name": "Gaspe Peninsula",
+   "note": "peninsula in Quebec"
+  },
+  {
+   "name": "Nunavik",
+   "note": "Inuit region of northern Quebec"
+  },
+  {
+   "name": "Nunatsiavut",
+   "note": "Inuit region of Labrador"
+  },
+  {
+   "name": "Ungava",
+   "note": "peninsula in Quebec"
+  },
+  {
+   "name": "Acadia",
+   "note": "historic French colony, not a current province"
+  },
+  {
+   "name": "Rupert's Land",
+   "note": "historic Hudson's Bay Company territory"
+  },
+  {
+   "name": "Upper Canada",
+   "note": "historic colony, became Ontario"
+  },
+  {
+   "name": "Lower Canada",
+   "note": "historic colony, became Quebec"
+  },
+  {
+   "name": "Canada West",
+   "note": "historic name for what became Ontario"
+  },
+  {
+   "name": "Canada East",
+   "note": "historic name for what became Quebec"
+  },
+  {
+   "name": "Province of Canada",
+   "note": "historic united colony (1841-1867)"
+  },
+  {
+   "name": "New France",
+   "note": "historic French colony"
+  },
+  {
+   "name": "New Caledonia",
+   "note": "historic fur-trade district of BC, or a French territory in the Pacific"
+  },
+  {
+   "name": "Assiniboia",
+   "note": "historic district, not a current province"
+  },
+  {
+   "name": "District of Keewatin",
+   "note": "historic district of the NWT"
+  },
+  {
+   "name": "Keewatin",
+   "note": "historic district of the NWT"
+  },
+  {
+   "name": "Mackenzie",
+   "note": "historic district of the NWT"
+  },
+  {
+   "name": "Franklin",
+   "note": "historic district of the NWT"
+  },
+  {
+   "name": "Cascadia",
+   "note": "proposed bioregion, not a province"
+  },
+  {
+   "name": "Maritimes",
+   "note": "regional grouping of NS, NB and PEI"
+  },
+  {
+   "name": "Atlantic Canada",
+   "note": "regional grouping of four provinces"
+  },
+  {
+   "name": "Prairies",
+   "note": "regional grouping of AB, SK and MB"
+  },
+  {
+   "name": "Central Canada",
+   "note": "regional grouping of Ontario and Quebec"
+  },
+  {
+   "name": "Western Canada",
+   "note": "region, not a province"
+  },
+  {
+   "name": "Northern Canada",
+   "note": "region, not a territory"
+  },
+  {
+   "name": "Hudson Bay",
+   "note": "bay, not a province"
+  },
+  {
+   "name": "Great Lakes",
+   "note": "lakes on the US border"
+  },
+  {
+   "name": "Lake Ontario",
+   "note": "lake, not the province"
+  },
+  {
+   "name": "Canada",
+   "note": "the country itself"
+  },
+  {
+   "name": "Dominion of Canada",
+   "note": "the country's old formal name"
+  },
+  {
+   "name": "Montana",
+   "note": "US state"
+  },
+  {
+   "name": "Maine",
+   "note": "US state"
+  },
+  {
+   "name": "Michigan",
+   "note": "US state"
+  },
+  {
+   "name": "Minnesota",
+   "note": "US state"
+  },
+  {
+   "name": "North Dakota",
+   "note": "US state"
+  },
+  {
+   "name": "Vermont",
+   "note": "US state"
+  },
+  {
+   "name": "New York",
+   "note": "US state"
+  },
+  {
+   "name": "Washington",
+   "note": "US state"
+  },
+  {
+   "name": "Idaho",
+   "note": "US state"
+  },
+  {
+   "name": "New Hampshire",
+   "note": "US state"
+  },
+  {
+   "name": "New England",
+   "note": "US region"
+  },
+  {
+   "name": "Scotland",
+   "note": "country of the UK; Nova Scotia is the province"
+  },
+  {
+   "name": "New Scotland",
+   "note": "translation, not the province name"
+  },
+  {
+   "name": "Brunswick",
+   "note": "German city; New Brunswick is the province"
+  },
+  {
+   "name": "Columbia",
+   "note": "not the province; British Columbia is"
+  },
+  {
+   "name": "Territories",
+   "note": "not a specific territory"
+  },
+  {
+   "name": "Arctic",
+   "note": "region, not a territory"
+  },
+  {
+   "name": "Yukon River",
+   "note": "river, not the territory"
+  }
+ ],
+ "unsure": [],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Provinces_and_territories_of_Canada"
+ ]
+}

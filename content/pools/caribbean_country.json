@@ -1,0 +1,804 @@
+{
+ "promptId": "caribbean_country",
+ "entries": [
+  {
+   "id": "jamaica",
+   "name": "Jamaica",
+   "aliases": [
+    "Jamaïque",
+    "Jamaika",
+    "Jamaca",
+    "Jamacia"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "cuba",
+   "name": "Cuba",
+   "aliases": [
+    "Republic of Cuba",
+    "Kuba"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "bahamas",
+   "name": "Bahamas",
+   "aliases": [
+    "The Bahamas",
+    "Commonwealth of the Bahamas",
+    "Bahamas Islands",
+    "Bahamy"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "puerto_rico",
+   "name": "Puerto Rico",
+   "aliases": [
+    "Porto Rico",
+    "Commonwealth of Puerto Rico",
+    "Borinquen"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "dominican_republic",
+   "name": "Dominican Republic",
+   "aliases": [
+    "República Dominicana",
+    "République dominicaine",
+    "Dominikanische Republik",
+    "Dominican Rep",
+    "Dom Rep",
+    "DR"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "haiti",
+   "name": "Haiti",
+   "aliases": [
+    "Hayti",
+    "Republic of Haiti",
+    "Ayiti"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "barbados",
+   "name": "Barbados",
+   "aliases": [
+    "Barbade",
+    "Barbadoes",
+    "Bimshire"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "trinidad_and_tobago",
+   "name": "Trinidad and Tobago",
+   "aliases": [
+    "Trinidad & Tobago",
+    "Trinidad y Tobago",
+    "Trinité-et-Tobago",
+    "Trinidad"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "aruba",
+   "name": "Aruba",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "curacao",
+   "name": "Curaçao",
+   "aliases": [
+    "Curazao",
+    "Kòrsou"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "saint_lucia",
+   "name": "Saint Lucia",
+   "aliases": [
+    "St Lucia",
+    "Santa Lucía",
+    "Sainte-Lucie"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "grenada",
+   "name": "Grenada",
+   "aliases": [
+    "Grenade"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "antigua_and_barbuda",
+   "name": "Antigua and Barbuda",
+   "aliases": [
+    "Antigua & Barbuda",
+    "Antigua y Barbuda",
+    "Antigua-et-Barbuda",
+    "Antigua"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cayman_islands",
+   "name": "Cayman Islands",
+   "aliases": [
+    "Caymans",
+    "Cayman",
+    "Islas Caimán",
+    "Caiman Islands",
+    "Îles Caïmans"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "dominica",
+   "name": "Dominica",
+   "aliases": [
+    "Commonwealth of Dominica",
+    "Dominique"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "british_virgin_islands",
+   "name": "British Virgin Islands",
+   "aliases": [
+    "BVI",
+    "Virgin Islands (UK)",
+    "UK Virgin Islands",
+    "Islas Vírgenes Británicas",
+    "British VI"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "united_states_virgin_islands",
+   "name": "United States Virgin Islands",
+   "aliases": [
+    "US Virgin Islands",
+    "USVI",
+    "American Virgin Islands",
+    "Virgin Islands of the United States",
+    "Islas Vírgenes de los Estados Unidos",
+    "Virgin Islands (US)"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "turks_and_caicos_islands",
+   "name": "Turks and Caicos Islands",
+   "aliases": [
+    "Turks and Caicos",
+    "Turks & Caicos",
+    "TCI",
+    "Islas Turcas y Caicos",
+    "Turks and Caicos Island"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "saint_kitts_and_nevis",
+   "name": "Saint Kitts and Nevis",
+   "aliases": [
+    "St Kitts and Nevis",
+    "St Kitts",
+    "Saint Kitts",
+    "St Kitts & Nevis",
+    "Saint Christopher and Nevis",
+    "San Cristóbal y Nieves",
+    "Saint-Christophe-et-Niévès",
+    "Federation of Saint Christopher and Nevis"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "saint_vincent_and_the_grenadines",
+   "name": "Saint Vincent and the Grenadines",
+   "aliases": [
+    "St Vincent and the Grenadines",
+    "St Vincent",
+    "Saint Vincent",
+    "SVG",
+    "San Vicente y las Granadinas",
+    "Saint-Vincent-et-les-Grenadines",
+    "St Vincent & the Grenadines"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "martinique",
+   "name": "Martinique",
+   "aliases": [
+    "Martinica",
+    "Madinina"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "guadeloupe",
+   "name": "Guadeloupe",
+   "aliases": [
+    "Guadaloupe",
+    "Gwadloup"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bonaire",
+   "name": "Bonaire",
+   "aliases": [
+    "Boneiru",
+    "Bonaire island"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sint_maarten",
+   "name": "Sint Maarten",
+   "aliases": [
+    "St Maarten",
+    "Saint Maarten",
+    "Dutch Saint Martin",
+    "Dutch St Martin",
+    "Sint Maarten (Dutch part)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "saint_martin",
+   "name": "Saint Martin",
+   "aliases": [
+    "St Martin",
+    "French Saint Martin",
+    "Collectivity of Saint Martin",
+    "San Martín",
+    "French St Martin"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "saint_barthelemy",
+   "name": "Saint Barthélemy",
+   "aliases": [
+    "St Barts",
+    "St Barths",
+    "St Barth",
+    "Saint Barth",
+    "Saint Barts",
+    "St Barthelemy",
+    "San Bartolomé"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "anguilla",
+   "name": "Anguilla",
+   "aliases": [
+    "Anguila"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "montserrat",
+   "name": "Montserrat",
+   "aliases": [
+    "Emerald Isle of the Caribbean"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "saba",
+   "name": "Saba",
+   "aliases": [
+    "Saba island"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sint_eustatius",
+   "name": "Sint Eustatius",
+   "aliases": [
+    "Statia",
+    "St Eustatius",
+    "Saint Eustatius"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "navassa_island",
+   "name": "Navassa Island",
+   "aliases": [
+    "Navassa",
+    "Navase",
+    "Île de la Navase"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "caribbean_netherlands",
+   "name": "Caribbean Netherlands",
+   "aliases": [
+    "BES islands",
+    "Dutch Caribbean special municipalities",
+    "Bonaire, Sint Eustatius and Saba"
+   ],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Belize",
+   "note": "mainland Central America, not an island"
+  },
+  {
+   "name": "Guyana",
+   "note": "mainland South America, not an island"
+  },
+  {
+   "name": "Suriname",
+   "note": "mainland South America, not an island"
+  },
+  {
+   "name": "French Guiana",
+   "note": "mainland South America, not an island"
+  },
+  {
+   "name": "Guiana",
+   "note": "a region of mainland South America"
+  },
+  {
+   "name": "Venezuela",
+   "note": "mainland country bordering the Caribbean Sea"
+  },
+  {
+   "name": "Colombia",
+   "note": "mainland country bordering the Caribbean Sea"
+  },
+  {
+   "name": "Mexico",
+   "note": "mainland country bordering the Caribbean Sea"
+  },
+  {
+   "name": "Honduras",
+   "note": "mainland Central America"
+  },
+  {
+   "name": "Nicaragua",
+   "note": "mainland Central America"
+  },
+  {
+   "name": "Costa Rica",
+   "note": "mainland Central America"
+  },
+  {
+   "name": "Panama",
+   "note": "mainland Central America"
+  },
+  {
+   "name": "Guatemala",
+   "note": "mainland Central America"
+  },
+  {
+   "name": "El Salvador",
+   "note": "Central America, Pacific coast only"
+  },
+  {
+   "name": "Florida",
+   "note": "US state, not a Caribbean island territory"
+  },
+  {
+   "name": "Florida Keys",
+   "note": "part of Florida"
+  },
+  {
+   "name": "Key West",
+   "note": "city in Florida"
+  },
+  {
+   "name": "Cancun",
+   "note": "resort city in Mexico"
+  },
+  {
+   "name": "Cozumel",
+   "note": "Mexican island, not a country or territory"
+  },
+  {
+   "name": "Roatan",
+   "note": "Honduran island, part of a department"
+  },
+  {
+   "name": "Isla Mujeres",
+   "note": "Mexican island"
+  },
+  {
+   "name": "Hispaniola",
+   "note": "an island shared by Haiti and the Dominican Republic, not a country"
+  },
+  {
+   "name": "Tobago",
+   "note": "island that is part of Trinidad and Tobago"
+  },
+  {
+   "name": "Barbuda",
+   "note": "island that is part of Antigua and Barbuda"
+  },
+  {
+   "name": "Nevis",
+   "note": "island that is part of Saint Kitts and Nevis"
+  },
+  {
+   "name": "Grenadines",
+   "note": "island chain split between St Vincent and Grenada"
+  },
+  {
+   "name": "Carriacou",
+   "note": "island that is part of Grenada"
+  },
+  {
+   "name": "Bequia",
+   "note": "island that is part of St Vincent and the Grenadines"
+  },
+  {
+   "name": "Mustique",
+   "note": "island that is part of St Vincent and the Grenadines"
+  },
+  {
+   "name": "Netherlands Antilles",
+   "note": "dissolved in 2010"
+  },
+  {
+   "name": "West Indies Federation",
+   "note": "defunct federation (1958-1962)"
+  },
+  {
+   "name": "Danish West Indies",
+   "note": "former name of the US Virgin Islands (sold 1917)"
+  },
+  {
+   "name": "Saint Croix",
+   "note": "island that is part of the US Virgin Islands"
+  },
+  {
+   "name": "Saint Thomas",
+   "note": "island that is part of the US Virgin Islands"
+  },
+  {
+   "name": "Saint John",
+   "note": "island that is part of the US Virgin Islands"
+  },
+  {
+   "name": "Tortola",
+   "note": "island that is part of the British Virgin Islands"
+  },
+  {
+   "name": "Virgin Gorda",
+   "note": "island that is part of the British Virgin Islands"
+  },
+  {
+   "name": "Anegada",
+   "note": "island that is part of the British Virgin Islands"
+  },
+  {
+   "name": "Grand Cayman",
+   "note": "island that is part of the Cayman Islands"
+  },
+  {
+   "name": "Cayman Brac",
+   "note": "island that is part of the Cayman Islands"
+  },
+  {
+   "name": "Isle of Youth",
+   "note": "island that is part of Cuba"
+  },
+  {
+   "name": "Vieques",
+   "note": "island that is part of Puerto Rico"
+  },
+  {
+   "name": "Culebra",
+   "note": "island that is part of Puerto Rico"
+  },
+  {
+   "name": "Providenciales",
+   "note": "island that is part of the Turks and Caicos"
+  },
+  {
+   "name": "Grand Bahama",
+   "note": "island that is part of the Bahamas"
+  },
+  {
+   "name": "Andros",
+   "note": "island that is part of the Bahamas"
+  },
+  {
+   "name": "Eleuthera",
+   "note": "island that is part of the Bahamas"
+  },
+  {
+   "name": "New Providence",
+   "note": "island that is part of the Bahamas"
+  },
+  {
+   "name": "Greater Antilles",
+   "note": "island group, not a country"
+  },
+  {
+   "name": "Lesser Antilles",
+   "note": "island group, not a country"
+  },
+  {
+   "name": "Antilles",
+   "note": "island group, not a country"
+  },
+  {
+   "name": "Leeward Islands",
+   "note": "island group, not a country"
+  },
+  {
+   "name": "Windward Islands",
+   "note": "island group, not a country"
+  },
+  {
+   "name": "West Indies",
+   "note": "the region, not a country"
+  },
+  {
+   "name": "Lucayan Archipelago",
+   "note": "island group, not a country"
+  },
+  {
+   "name": "ABC islands",
+   "note": "island group (Aruba, Bonaire, Curaçao)"
+  },
+  {
+   "name": "Caribbean",
+   "note": "the region itself"
+  },
+  {
+   "name": "Bermuda Triangle",
+   "note": "a region of ocean, not a territory"
+  },
+  {
+   "name": "Canary Islands",
+   "note": "Spanish islands off Africa"
+  },
+  {
+   "name": "Azores",
+   "note": "Portuguese islands in the Atlantic"
+  },
+  {
+   "name": "Madeira",
+   "note": "Portuguese islands in the Atlantic"
+  },
+  {
+   "name": "Cape Verde",
+   "note": "African Atlantic island country"
+  },
+  {
+   "name": "Hawaii",
+   "note": "Pacific US state"
+  },
+  {
+   "name": "Fiji",
+   "note": "Pacific island country"
+  },
+  {
+   "name": "Tahiti",
+   "note": "Pacific (French Polynesia)"
+  },
+  {
+   "name": "Bali",
+   "note": "Indonesian island"
+  },
+  {
+   "name": "Maldives",
+   "note": "Indian Ocean country"
+  },
+  {
+   "name": "Seychelles",
+   "note": "Indian Ocean country"
+  },
+  {
+   "name": "Mauritius",
+   "note": "Indian Ocean country"
+  },
+  {
+   "name": "Madagascar",
+   "note": "Indian Ocean country"
+  },
+  {
+   "name": "Galapagos Islands",
+   "note": "Pacific (Ecuador)"
+  },
+  {
+   "name": "Easter Island",
+   "note": "Pacific (Chile)"
+  },
+  {
+   "name": "Falkland Islands",
+   "note": "South Atlantic British territory"
+  },
+  {
+   "name": "Saint Helena",
+   "note": "South Atlantic British territory"
+  },
+  {
+   "name": "Ascension Island",
+   "note": "South Atlantic British territory"
+  },
+  {
+   "name": "South Georgia",
+   "note": "South Atlantic British territory"
+  },
+  {
+   "name": "Clipperton Island",
+   "note": "French Pacific island"
+  },
+  {
+   "name": "Malta",
+   "note": "Mediterranean country"
+  },
+  {
+   "name": "Cyprus",
+   "note": "Mediterranean country"
+  },
+  {
+   "name": "Sicily",
+   "note": "Mediterranean island"
+  },
+  {
+   "name": "Bahrain",
+   "note": "Persian Gulf country, not the Bahamas"
+  },
+  {
+   "name": "Granada",
+   "note": "a city in Spain and Nicaragua, not Grenada"
+  },
+  {
+   "name": "Dominican",
+   "note": "demonym, not the country name"
+  },
+  {
+   "name": "Havana",
+   "note": "capital of Cuba, a city"
+  },
+  {
+   "name": "Kingston",
+   "note": "capital of Jamaica, a city"
+  },
+  {
+   "name": "Nassau",
+   "note": "capital of the Bahamas, a city"
+  },
+  {
+   "name": "Port-au-Prince",
+   "note": "capital of Haiti, a city"
+  },
+  {
+   "name": "Santo Domingo",
+   "note": "capital of the Dominican Republic, a city"
+  },
+  {
+   "name": "San Juan",
+   "note": "capital of Puerto Rico, a city"
+  },
+  {
+   "name": "Bridgetown",
+   "note": "capital of Barbados, a city"
+  },
+  {
+   "name": "Port of Spain",
+   "note": "capital of Trinidad and Tobago, a city"
+  },
+  {
+   "name": "Castries",
+   "note": "capital of Saint Lucia, a city"
+  },
+  {
+   "name": "Willemstad",
+   "note": "capital of Curaçao, a city"
+  },
+  {
+   "name": "Oranjestad",
+   "note": "capital of Aruba, a city"
+  },
+  {
+   "name": "Philipsburg",
+   "note": "capital of Sint Maarten, a city"
+  },
+  {
+   "name": "Basseterre",
+   "note": "capital of Saint Kitts and Nevis, a city"
+  },
+  {
+   "name": "Roseau",
+   "note": "capital of Dominica, a city"
+  },
+  {
+   "name": "Kingstown",
+   "note": "capital of St Vincent, a city"
+  },
+  {
+   "name": "Montego Bay",
+   "note": "city in Jamaica"
+  },
+  {
+   "name": "Punta Cana",
+   "note": "resort area in the Dominican Republic"
+  },
+  {
+   "name": "Varadero",
+   "note": "resort town in Cuba"
+  },
+  {
+   "name": "Georgetown",
+   "note": "capital of Guyana, a city"
+  },
+  {
+   "name": "Paramaribo",
+   "note": "capital of Suriname, a city"
+  },
+  {
+   "name": "Cayenne",
+   "note": "capital of French Guiana, a city"
+  },
+  {
+   "name": "Belmopan",
+   "note": "capital of Belize, a city"
+  },
+  {
+   "name": "Saint Pierre and Miquelon",
+   "note": "French North Atlantic islands near Canada"
+  },
+  {
+   "name": "Greenland",
+   "note": "Arctic territory"
+  },
+  {
+   "name": "Iceland",
+   "note": "North Atlantic country"
+  },
+  {
+   "name": "Brazil",
+   "note": "South American country"
+  },
+  {
+   "name": "Peru",
+   "note": "South American country"
+  },
+  {
+   "name": "Ecuador",
+   "note": "South American country"
+  },
+  {
+   "name": "Argentina",
+   "note": "South American country"
+  }
+ ],
+ "unsure": [
+  "Bermuda (North Atlantic, but often grouped with the Caribbean)",
+  "Federal Dependencies of Venezuela",
+  "Nueva Esparta (Margarita Island, Venezuela)",
+  "Margarita Island",
+  "San Andrés y Providencia (Colombia)",
+  "Bay Islands (Honduras)",
+  "Virgin Islands (ambiguous: British or US)",
+  "Bajo Nuevo Bank / Serranilla Bank (disputed)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Caribbean",
+  "https://en.wikipedia.org/wiki/List_of_Caribbean_island_countries_by_population"
+ ]
+}

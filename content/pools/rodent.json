@@ -1,0 +1,3965 @@
+{
+ "promptId": "rodent",
+ "entries": [
+  {
+   "id": "mouse",
+   "name": "Mouse",
+   "aliases": [
+    "ratón",
+    "souris",
+    "Maus"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "rat",
+   "name": "Rat",
+   "aliases": [
+    "rata",
+    "Ratte",
+    "ratto"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "squirrel",
+   "name": "Squirrel",
+   "aliases": [
+    "ardilla",
+    "écureuil",
+    "ecureuil",
+    "Eichhörnchen",
+    "esquilo",
+    "scoiattolo",
+    "gilhari",
+    "risu",
+    "squirrell"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "hamster",
+   "name": "Hamster",
+   "aliases": [
+    "hámster",
+    "criceto",
+    "hamstar"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "beaver",
+   "name": "Beaver",
+   "aliases": [
+    "castor",
+    "Biber",
+    "castoro",
+    "bever"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "guinea_pig",
+   "name": "Guinea pig",
+   "aliases": [
+    "cavia porcellus",
+    "cuy",
+    "cobaya",
+    "cochon d'Inde",
+    "Meerschweinchen",
+    "porquinho-da-índia",
+    "porcellino d'India",
+    "cavie",
+    "guinea-pig"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "gerbil",
+   "name": "Gerbil",
+   "aliases": [
+    "gerbille",
+    "Rennmaus",
+    "gerbilo",
+    "gerbille"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "chipmunk",
+   "name": "Chipmunk",
+   "aliases": [
+    "chipmonk",
+    "ardilla listada",
+    "tamia",
+    "Streifenhörnchen",
+    "tâmia"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "porcupine",
+   "name": "Porcupine",
+   "aliases": [
+    "puercoespín",
+    "porc-épic",
+    "Stachelschwein",
+    "porco-espinho",
+    "istrice",
+    "porcupin"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "capybara",
+   "name": "Capybara",
+   "aliases": [
+    "capibara",
+    "carpincho",
+    "chigüire",
+    "chiguire",
+    "capivara",
+    "Hydrochoerus hydrochaeris",
+    "capybera"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "chinchilla",
+   "name": "Chinchilla",
+   "aliases": [
+    "chinchila"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "groundhog",
+   "name": "Groundhog",
+   "aliases": [
+    "woodchuck",
+    "Marmota monax",
+    "ground hog",
+    "whistle-pig",
+    "whistlepig"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "marmot",
+   "name": "Marmot",
+   "aliases": [
+    "marmota",
+    "marmotte",
+    "Murmeltier"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "prairie_dog",
+   "name": "Prairie dog",
+   "aliases": [
+    "perrito de las praderas",
+    "chien de prairie",
+    "Präriehund",
+    "cão-da-pradaria",
+    "prairie-dog"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "vole",
+   "name": "Vole",
+   "aliases": [
+    "campañol",
+    "campagnol",
+    "Wühlmaus"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lemming",
+   "name": "Lemming",
+   "aliases": [
+    "lemming",
+    "Lemming"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "gopher",
+   "name": "Gopher",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "muskrat",
+   "name": "Muskrat",
+   "aliases": [
+    "Ondatra zibethicus",
+    "musquash",
+    "rata almizclera",
+    "rat musqué",
+    "Bisamratte"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "dormouse",
+   "name": "Dormouse",
+   "aliases": [
+    "lirón",
+    "loir",
+    "Bilch",
+    "ghiro"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "flying_squirrel",
+   "name": "Flying squirrel",
+   "aliases": [
+    "ardilla voladora",
+    "écureuil volant",
+    "Gleithörnchen"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "naked_mole_rat",
+   "name": "Naked mole-rat",
+   "aliases": [
+    "naked mole rat",
+    "Heterocephalus glaber",
+    "sand puppy",
+    "desert mole rat"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "nutria",
+   "name": "Nutria",
+   "aliases": [
+    "coypu",
+    "Myocastor coypus",
+    "coipo",
+    "ragondin",
+    "Biberratte",
+    "nutria rat"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "jerboa",
+   "name": "Jerboa",
+   "aliases": [
+    "gerboise",
+    "Springmaus",
+    "Wüstenspringmaus"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "kangaroo_rat",
+   "name": "Kangaroo rat",
+   "aliases": [
+    "Dipodomys",
+    "kangaroo-rat"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "mole_rat",
+   "name": "Mole rat",
+   "aliases": [
+    "mole-rat",
+    "blesmol",
+    "rata topo"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "degu",
+   "name": "Degu",
+   "aliases": [
+    "Octodon degus",
+    "common degu",
+    "brush-tailed rat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "agouti",
+   "name": "Agouti",
+   "aliases": [
+    "agutí",
+    "aguti"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "paca",
+   "name": "Paca",
+   "aliases": [
+    "lowland paca",
+    "spotted paca",
+    "Cuniculus paca",
+    "tepezcuintle",
+    "tepescuintle",
+    "gibnut"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pacarana",
+   "name": "Pacarana",
+   "aliases": [
+    "Dinomys branickii",
+    "false paca"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mara",
+   "name": "Mara",
+   "aliases": [
+    "Patagonian mara",
+    "Patagonian cavy",
+    "Patagonian hare",
+    "Dolichotis patagonum",
+    "dillaby"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cavy",
+   "name": "Cavy",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "viscacha",
+   "name": "Viscacha",
+   "aliases": [
+    "vizcacha",
+    "viscache"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hutia",
+   "name": "Hutia",
+   "aliases": [
+    "jutía",
+    "utia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tuco_tuco",
+   "name": "Tuco-tuco",
+   "aliases": [
+    "tucotuco",
+    "tuco tuco",
+    "Ctenomys"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gundi",
+   "name": "Gundi",
+   "aliases": [
+    "Ctenodactylus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "springhare",
+   "name": "Springhare",
+   "aliases": [
+    "springhaas",
+    "spring hare",
+    "Pedetes"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jird",
+   "name": "Jird",
+   "aliases": [
+    "Meriones"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pocket_gopher",
+   "name": "Pocket gopher",
+   "aliases": [
+    "Geomyidae",
+    "true gopher"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pocket_mouse",
+   "name": "Pocket mouse",
+   "aliases": [
+    "Perognathus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ground_squirrel",
+   "name": "Ground squirrel",
+   "aliases": [
+    "suslik",
+    "souslik"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "woodrat",
+   "name": "Woodrat",
+   "aliases": [
+    "pack rat",
+    "packrat",
+    "trade rat",
+    "Neotoma",
+    "wood rat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cotton_rat",
+   "name": "Cotton rat",
+   "aliases": [
+    "Sigmodon"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rice_rat",
+   "name": "Rice rat",
+   "aliases": [
+    "Oryzomys"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "spiny_mouse",
+   "name": "Spiny mouse",
+   "aliases": [
+    "Acomys"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "spiny_rat",
+   "name": "Spiny rat",
+   "aliases": [
+    "Echimyidae"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bamboo_rat",
+   "name": "Bamboo rat",
+   "aliases": [
+    "Rhizomys"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cane_rat",
+   "name": "Cane rat",
+   "aliases": [
+    "grasscutter",
+    "greater cane rat",
+    "Thryonomys swinderianus",
+    "cutting grass"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "zokor",
+   "name": "Zokor",
+   "aliases": [
+    "Myospalax"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "blind_mole_rat",
+   "name": "Blind mole-rat",
+   "aliases": [
+    "blind mole rat",
+    "Spalax",
+    "Nannospalax"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mountain_beaver",
+   "name": "Mountain beaver",
+   "aliases": [
+    "Aplodontia rufa",
+    "sewellel"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jumping_mouse",
+   "name": "Jumping mouse",
+   "aliases": [
+    "Zapus",
+    "jumping mice"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "birch_mouse",
+   "name": "Birch mouse",
+   "aliases": [
+    "Sicista"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "harvest_mouse",
+   "name": "Harvest mouse",
+   "aliases": [
+    "Micromys minutus",
+    "Eurasian harvest mouse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "deer_mouse",
+   "name": "Deer mouse",
+   "aliases": [
+    "Peromyscus maniculatus",
+    "North American deermouse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "house_mouse",
+   "name": "House mouse",
+   "aliases": [
+    "Mus musculus",
+    "common mouse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "field_mouse",
+   "name": "Field mouse",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "wood_mouse",
+   "name": "Wood mouse",
+   "aliases": [
+    "Apodemus sylvaticus",
+    "long-tailed field mouse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "brown_rat",
+   "name": "Brown rat",
+   "aliases": [
+    "Norway rat",
+    "Rattus norvegicus",
+    "common rat",
+    "sewer rat",
+    "street rat",
+    "wharf rat",
+    "Hanover rat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "black_rat",
+   "name": "Black rat",
+   "aliases": [
+    "ship rat",
+    "roof rat",
+    "Rattus rattus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fancy_rat",
+   "name": "Fancy rat",
+   "aliases": [
+    "pet rat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fancy_mouse",
+   "name": "Fancy mouse",
+   "aliases": [
+    "pet mouse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lab_rat",
+   "name": "Lab rat",
+   "aliases": [
+    "laboratory rat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lab_mouse",
+   "name": "Lab mouse",
+   "aliases": [
+    "laboratory mouse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "water_vole",
+   "name": "Water vole",
+   "aliases": [
+    "Arvicola amphibius",
+    "European water vole",
+    "northern water vole"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "water_rat",
+   "name": "Water rat",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bank_vole",
+   "name": "Bank vole",
+   "aliases": [
+    "Myodes glareolus",
+    "Clethrionomys glareolus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "field_vole",
+   "name": "Field vole",
+   "aliases": [
+    "short-tailed vole",
+    "Microtus agrestis",
+    "short-tailed field vole"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "meadow_vole",
+   "name": "Meadow vole",
+   "aliases": [
+    "meadow mouse",
+    "Microtus pennsylvanicus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "prairie_vole",
+   "name": "Prairie vole",
+   "aliases": [
+    "Microtus ochrogaster"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pine_vole",
+   "name": "Pine vole",
+   "aliases": [
+    "woodland vole",
+    "Microtus pinetorum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "red_squirrel",
+   "name": "Red squirrel",
+   "aliases": [
+    "Eurasian red squirrel",
+    "Sciurus vulgaris"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gray_squirrel",
+   "name": "Gray squirrel",
+   "aliases": [
+    "grey squirrel",
+    "eastern gray squirrel",
+    "eastern grey squirrel",
+    "Sciurus carolinensis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fox_squirrel",
+   "name": "Fox squirrel",
+   "aliases": [
+    "eastern fox squirrel",
+    "Sciurus niger"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "syrian_hamster",
+   "name": "Syrian hamster",
+   "aliases": [
+    "golden hamster",
+    "teddy bear hamster",
+    "Mesocricetus auratus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dwarf_hamster",
+   "name": "Dwarf hamster",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "roborovski_hamster",
+   "name": "Roborovski hamster",
+   "aliases": [
+    "Roborovski dwarf hamster",
+    "robo hamster",
+    "desert hamster"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mongolian_gerbil",
+   "name": "Mongolian gerbil",
+   "aliases": [
+    "Meriones unguiculatus",
+    "clawed jird"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "giant_pouched_rat",
+   "name": "Giant pouched rat",
+   "aliases": [
+    "African giant pouched rat",
+    "Gambian pouched rat",
+    "Cricetomys"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "north_american_beaver",
+   "name": "North American beaver",
+   "aliases": [
+    "American beaver",
+    "Canadian beaver",
+    "Castor canadensis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "eurasian_beaver",
+   "name": "Eurasian beaver",
+   "aliases": [
+    "European beaver",
+    "Castor fiber"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "north_american_porcupine",
+   "name": "North American porcupine",
+   "aliases": [
+    "Canadian porcupine",
+    "Erethizon dorsatum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "crested_porcupine",
+   "name": "Crested porcupine",
+   "aliases": [
+    "African crested porcupine",
+    "Hystrix cristata"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "giant_beaver",
+   "name": "Giant beaver",
+   "aliases": [
+    "Castoroides"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hispid_cotton_rat",
+   "name": "Hispid cotton rat",
+   "aliases": [
+    "Sigmodon hispidus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bandicoot_rat",
+   "name": "Bandicoot rat",
+   "aliases": [
+    "Bandicota"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kangaroo_mouse",
+   "name": "Kangaroo mouse",
+   "aliases": [
+    "Microdipodops"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "grasshopper_mouse",
+   "name": "Grasshopper mouse",
+   "aliases": [
+    "Onychomys"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "white_footed_mouse",
+   "name": "White-footed mouse",
+   "aliases": [
+    "Peromyscus leucopus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hazel_dormouse",
+   "name": "Hazel dormouse",
+   "aliases": [
+    "common dormouse",
+    "Muscardinus avellanarius"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "edible_dormouse",
+   "name": "Edible dormouse",
+   "aliases": [
+    "fat dormouse",
+    "Glis glis",
+    "edible dormouse",
+    "squirrel-tailed dormouse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "giant_squirrel",
+   "name": "Giant squirrel",
+   "aliases": [
+    "Ratufa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "indian_giant_squirrel",
+   "name": "Indian giant squirrel",
+   "aliases": [
+    "Malabar giant squirrel",
+    "Ratufa indica"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pygmy_jerboa",
+   "name": "Pygmy jerboa",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "long_eared_jerboa",
+   "name": "Long-eared jerboa",
+   "aliases": [
+    "Euchoreutes naso"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chinchilla_rat",
+   "name": "Chinchilla rat",
+   "aliases": [
+    "Abrocoma",
+    "chinchilla-rat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rock_cavy",
+   "name": "Rock cavy",
+   "aliases": [
+    "Kerodon rupestris"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "acouchi",
+   "name": "Acouchi",
+   "aliases": [
+    "Myoprocta"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "coruro",
+   "name": "Coruro",
+   "aliases": [
+    "Spalacopus cyanus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dassie_rat",
+   "name": "Dassie rat",
+   "aliases": [
+    "Petromus typicus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pouched_rat",
+   "name": "Pouched rat",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "multimammate_mouse",
+   "name": "Multimammate mouse",
+   "aliases": [
+    "Mastomys",
+    "Natal multimammate mouse",
+    "multimammate rat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hopping_mouse",
+   "name": "Hopping mouse",
+   "aliases": [
+    "Notomys"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "laotian_rock_rat",
+   "name": "Laotian rock rat",
+   "aliases": [
+    "kha-nyou",
+    "Laonastes aenigmamus",
+    "rat-squirrel"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cloud_rat",
+   "name": "Cloud rat",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "josephoartigasia",
+   "name": "Josephoartigasia",
+   "aliases": [
+    "Josephoartigasia monesi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "phoberomys",
+   "name": "Phoberomys",
+   "aliases": [
+    "Phoberomys pattersoni"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bramble_cay_melomys",
+   "name": "Bramble Cay melomys",
+   "aliases": [
+    "Melomys rubicola",
+    "mosaic-tailed rat of Bramble Cay"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "anomalure",
+   "name": "Anomalure",
+   "aliases": [
+    "scaly-tailed squirrel",
+    "Anomalurus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "arctic_ground_squirrel",
+   "name": "Arctic ground squirrel",
+   "aliases": [
+    "Urocitellus parryii",
+    "parka squirrel",
+    "siksik"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "thirteen_lined_ground_squirrel",
+   "name": "Thirteen-lined ground squirrel",
+   "aliases": [
+    "thirteen-lined gopher",
+    "Ictidomys tridecemlineatus",
+    "striped gopher"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "alpine_marmot",
+   "name": "Alpine marmot",
+   "aliases": [
+    "Marmota marmota"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "yellow_bellied_marmot",
+   "name": "Yellow-bellied marmot",
+   "aliases": [
+    "rockchuck",
+    "Marmota flaviventris"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hoary_marmot",
+   "name": "Hoary marmot",
+   "aliases": [
+    "Marmota caligata"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "black_tailed_prairie_dog",
+   "name": "Black-tailed prairie dog",
+   "aliases": [
+    "Cynomys ludovicianus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "eastern_chipmunk",
+   "name": "Eastern chipmunk",
+   "aliases": [
+    "Tamias striatus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "siberian_chipmunk",
+   "name": "Siberian chipmunk",
+   "aliases": [
+    "common chipmunk",
+    "Eutamias sibiricus",
+    "Tamias sibiricus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "southern_flying_squirrel",
+   "name": "Southern flying squirrel",
+   "aliases": [
+    "Glaucomys volans"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "northern_flying_squirrel",
+   "name": "Northern flying squirrel",
+   "aliases": [
+    "Glaucomys sabrinus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "brazilian_porcupine",
+   "name": "Brazilian porcupine",
+   "aliases": [
+    "Coendou prehensilis",
+    "prehensile-tailed porcupine"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cape_porcupine",
+   "name": "Cape porcupine",
+   "aliases": [
+    "South African porcupine",
+    "Hystrix africaeaustralis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "indian_crested_porcupine",
+   "name": "Indian crested porcupine",
+   "aliases": [
+    "Hystrix indica"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "norway_lemming",
+   "name": "Norway lemming",
+   "aliases": [
+    "Lemmus lemmus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "collared_lemming",
+   "name": "Collared lemming",
+   "aliases": [
+    "Dicrostonyx"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "long_tailed_chinchilla",
+   "name": "Long-tailed chinchilla",
+   "aliases": [
+    "Chinchilla lanigera"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "short_tailed_chinchilla",
+   "name": "Short-tailed chinchilla",
+   "aliases": [
+    "Chinchilla chinchilla"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "plains_viscacha",
+   "name": "Plains viscacha",
+   "aliases": [
+    "Lagostomus maximus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mountain_viscacha",
+   "name": "Mountain viscacha",
+   "aliases": [
+    "Lagidium"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lesser_capybara",
+   "name": "Lesser capybara",
+   "aliases": [
+    "Hydrochoerus isthmius"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "desmarest_s_hutia",
+   "name": "Desmarest's hutia",
+   "aliases": [
+    "Cuban hutia",
+    "Capromys pilorides"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "damaraland_mole_rat",
+   "name": "Damaraland mole-rat",
+   "aliases": [
+    "Damaraland mole rat",
+    "Fukomys damarensis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "campbell_s_dwarf_hamster",
+   "name": "Campbell's dwarf hamster",
+   "aliases": [
+    "Campbell's hamster",
+    "Phodopus campbelli"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "winter_white_dwarf_hamster",
+   "name": "Winter white dwarf hamster",
+   "aliases": [
+    "Djungarian hamster",
+    "Siberian hamster",
+    "winter white hamster",
+    "Phodopus sungorus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chinese_hamster",
+   "name": "Chinese hamster",
+   "aliases": [
+    "Chinese striped hamster",
+    "Cricetulus griseus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "european_hamster",
+   "name": "European hamster",
+   "aliases": [
+    "common hamster",
+    "black-bellied hamster",
+    "Cricetus cricetus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gray_dwarf_hamster",
+   "name": "Gray dwarf hamster",
+   "aliases": [
+    "grey dwarf hamster",
+    "Cricetulus migratorius",
+    "migratory hamster"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "turkish_hamster",
+   "name": "Turkish hamster",
+   "aliases": [
+    "Mesocricetus brandti",
+    "Brandt's hamster"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mouse_like_hamster",
+   "name": "Mouse-like hamster",
+   "aliases": [
+    "Calomyscus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fat_tailed_gerbil",
+   "name": "Fat-tailed gerbil",
+   "aliases": [
+    "duprasi",
+    "Pachyuromys duprasi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "great_gerbil",
+   "name": "Great gerbil",
+   "aliases": [
+    "Rhombomys opimus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pallid_gerbil",
+   "name": "Pallid gerbil",
+   "aliases": [
+    "Gerbillus perpallidus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fat_sand_rat",
+   "name": "Fat sand rat",
+   "aliases": [
+    "Psammomys obesus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "libyan_jird",
+   "name": "Libyan jird",
+   "aliases": [
+    "Meriones libycus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shaw_s_jird",
+   "name": "Shaw's jird",
+   "aliases": [
+    "Meriones shawi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "crested_rat",
+   "name": "Crested rat",
+   "aliases": [
+    "maned rat",
+    "Lophiomys imhausi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "polynesian_rat",
+   "name": "Polynesian rat",
+   "aliases": [
+    "Pacific rat",
+    "kiore",
+    "Rattus exulans"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "asian_house_rat",
+   "name": "Asian house rat",
+   "aliases": [
+    "Rattus tanezumi",
+    "oriental house rat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rice_field_rat",
+   "name": "Rice-field rat",
+   "aliases": [
+    "ricefield rat",
+    "Rattus argentiventer"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "himalayan_field_rat",
+   "name": "Himalayan field rat",
+   "aliases": [
+    "Rattus nitidus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lesser_bandicoot_rat",
+   "name": "Lesser bandicoot rat",
+   "aliases": [
+    "Bandicota bengalensis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "greater_bandicoot_rat",
+   "name": "Greater bandicoot rat",
+   "aliases": [
+    "Bandicota indica"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "malayan_wood_rat",
+   "name": "Malayan wood rat",
+   "aliases": [
+    "Malaysian wood rat",
+    "Rattus tiomanicus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bush_rat",
+   "name": "Bush rat",
+   "aliases": [
+    "Rattus fuscipes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "swamp_rat",
+   "name": "Swamp rat",
+   "aliases": [
+    "Rattus lutreolus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "long_haired_rat",
+   "name": "Long-haired rat",
+   "aliases": [
+    "plague rat",
+    "Rattus villosissimus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rakali",
+   "name": "Rakali",
+   "aliases": [
+    "Australian water rat",
+    "Hydromys chrysogaster",
+    "golden-bellied water rat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "giant_white_tailed_rat",
+   "name": "Giant white-tailed rat",
+   "aliases": [
+    "Uromys caudimaculatus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vangunu_giant_rat",
+   "name": "Vangunu giant rat",
+   "aliases": [
+    "Uromys vika"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bosavi_woolly_rat",
+   "name": "Bosavi woolly rat",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "subalpine_woolly_rat",
+   "name": "Subalpine woolly rat",
+   "aliases": [
+    "Mallomys istapantap"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "flores_giant_rat",
+   "name": "Flores giant rat",
+   "aliases": [
+    "Papagomys armandvillei"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "northern_luzon_giant_cloud_rat",
+   "name": "Northern Luzon giant cloud rat",
+   "aliases": [
+    "Phloeomys pallidus",
+    "slender-tailed cloud rat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "southern_luzon_giant_cloud_rat",
+   "name": "Southern Luzon giant cloud rat",
+   "aliases": [
+    "Phloeomys cumingi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dinagat_bushy_tailed_cloud_rat",
+   "name": "Dinagat bushy-tailed cloud rat",
+   "aliases": [
+    "Crateromys australis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "malagasy_giant_rat",
+   "name": "Malagasy giant rat",
+   "aliases": [
+    "votsotsa",
+    "giant jumping rat",
+    "Hypogeomys antimena",
+    "Malagasy giant jumping rat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tufted_tailed_rat",
+   "name": "Tufted-tailed rat",
+   "aliases": [
+    "Eliurus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "white_tailed_rat",
+   "name": "White-tailed rat",
+   "aliases": [
+    "Mystromys albicaudatus",
+    "white-tailed mouse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pouched_mouse",
+   "name": "Pouched mouse",
+   "aliases": [
+    "Saccostomus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "climbing_mouse",
+   "name": "Climbing mouse",
+   "aliases": [
+    "Dendromus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fat_mouse",
+   "name": "Fat mouse",
+   "aliases": [
+    "Steatomys"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vlei_rat",
+   "name": "Vlei rat",
+   "aliases": [
+    "Otomys"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nile_grass_rat",
+   "name": "Nile grass rat",
+   "aliases": [
+    "African grass rat",
+    "Arvicanthis niloticus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "striped_grass_mouse",
+   "name": "Striped grass mouse",
+   "aliases": [
+    "Lemniscomys"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "four_striped_grass_mouse",
+   "name": "Four-striped grass mouse",
+   "aliases": [
+    "Rhabdomys"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "african_pygmy_mouse",
+   "name": "African pygmy mouse",
+   "aliases": [
+    "Mus minutoides"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cairo_spiny_mouse",
+   "name": "Cairo spiny mouse",
+   "aliases": [
+    "Acomys cahirinus",
+    "Egyptian spiny mouse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yellow_necked_mouse",
+   "name": "Yellow-necked mouse",
+   "aliases": [
+    "Apodemus flavicollis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "striped_field_mouse",
+   "name": "Striped field mouse",
+   "aliases": [
+    "Apodemus agrarius"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "algerian_mouse",
+   "name": "Algerian mouse",
+   "aliases": [
+    "western Mediterranean mouse",
+    "Mus spretus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "steppe_mouse",
+   "name": "Steppe mouse",
+   "aliases": [
+    "mound-building mouse",
+    "Mus spicilegus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ryukyu_mouse",
+   "name": "Ryukyu mouse",
+   "aliases": [
+    "Mus caroli"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "american_harvest_mouse",
+   "name": "American harvest mouse",
+   "aliases": [
+    "western harvest mouse",
+    "Reithrodontomys megalotis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eastern_harvest_mouse",
+   "name": "Eastern harvest mouse",
+   "aliases": [
+    "Reithrodontomys humulis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "golden_mouse",
+   "name": "Golden mouse",
+   "aliases": [
+    "Ochrotomys nuttalli"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cotton_mouse",
+   "name": "Cotton mouse",
+   "aliases": [
+    "Peromyscus gossypinus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "oldfield_mouse",
+   "name": "Oldfield mouse",
+   "aliases": [
+    "beach mouse",
+    "Peromyscus polionotus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cactus_mouse",
+   "name": "Cactus mouse",
+   "aliases": [
+    "Peromyscus eremicus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "canyon_mouse",
+   "name": "Canyon mouse",
+   "aliases": [
+    "Peromyscus crinitus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "brush_mouse",
+   "name": "Brush mouse",
+   "aliases": [
+    "Peromyscus boylii"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pinon_mouse",
+   "name": "Piñon mouse",
+   "aliases": [
+    "pinyon mouse",
+    "Peromyscus truei"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "florida_mouse",
+   "name": "Florida mouse",
+   "aliases": [
+    "Podomys floridanus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "northern_grasshopper_mouse",
+   "name": "Northern grasshopper mouse",
+   "aliases": [
+    "Onychomys leucogaster"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "marsh_rice_rat",
+   "name": "Marsh rice rat",
+   "aliases": [
+    "Oryzomys palustris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eastern_woodrat",
+   "name": "Eastern woodrat",
+   "aliases": [
+    "Florida woodrat",
+    "Neotoma floridana"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "allegheny_woodrat",
+   "name": "Allegheny woodrat",
+   "aliases": [
+    "Neotoma magister"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bushy_tailed_woodrat",
+   "name": "Bushy-tailed woodrat",
+   "aliases": [
+    "Neotoma cinerea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "desert_woodrat",
+   "name": "Desert woodrat",
+   "aliases": [
+    "Neotoma lepida"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "key_largo_woodrat",
+   "name": "Key Largo woodrat",
+   "aliases": [
+    "Neotoma floridana smalli"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dusky_footed_woodrat",
+   "name": "Dusky-footed woodrat",
+   "aliases": [
+    "Neotoma fuscipes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "montane_vole",
+   "name": "Montane vole",
+   "aliases": [
+    "Microtus montanus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "common_vole",
+   "name": "Common vole",
+   "aliases": [
+    "Microtus arvalis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tundra_vole",
+   "name": "Tundra vole",
+   "aliases": [
+    "root vole",
+    "Microtus oeconomus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "snow_vole",
+   "name": "Snow vole",
+   "aliases": [
+    "European snow vole",
+    "Chionomys nivalis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sagebrush_vole",
+   "name": "Sagebrush vole",
+   "aliases": [
+    "Lemmiscus curtatus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "red_tree_vole",
+   "name": "Red tree vole",
+   "aliases": [
+    "Arborimus longicaudus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "southern_red_backed_vole",
+   "name": "Southern red-backed vole",
+   "aliases": [
+    "Myodes gapperi",
+    "Clethrionomys gapperi",
+    "Gapper's red-backed vole"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mexican_vole",
+   "name": "Mexican vole",
+   "aliases": [
+    "Microtus mexicanus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mole_vole",
+   "name": "Mole vole",
+   "aliases": [
+    "Ellobius"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "steppe_lemming",
+   "name": "Steppe lemming",
+   "aliases": [
+    "Lagurus lagurus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bog_lemming",
+   "name": "Bog lemming",
+   "aliases": [
+    "Synaptomys"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "brown_lemming",
+   "name": "Brown lemming",
+   "aliases": [
+    "Lemmus trimucronatus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wood_lemming",
+   "name": "Wood lemming",
+   "aliases": [
+    "Myopus schisticolor"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "round_tailed_muskrat",
+   "name": "Round-tailed muskrat",
+   "aliases": [
+    "Florida water rat",
+    "Neofiber alleni"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "botta_s_pocket_gopher",
+   "name": "Botta's pocket gopher",
+   "aliases": [
+    "valley pocket gopher",
+    "Thomomys bottae"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "northern_pocket_gopher",
+   "name": "Northern pocket gopher",
+   "aliases": [
+    "Thomomys talpoides"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "plains_pocket_gopher",
+   "name": "Plains pocket gopher",
+   "aliases": [
+    "Geomys bursarius"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "southeastern_pocket_gopher",
+   "name": "Southeastern pocket gopher",
+   "aliases": [
+    "Geomys pinetis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yellow_faced_pocket_gopher",
+   "name": "Yellow-faced pocket gopher",
+   "aliases": [
+    "Cratogeomys castanops"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "giant_kangaroo_rat",
+   "name": "Giant kangaroo rat",
+   "aliases": [
+    "Dipodomys ingens"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "merriam_s_kangaroo_rat",
+   "name": "Merriam's kangaroo rat",
+   "aliases": [
+    "Dipodomys merriami"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ord_s_kangaroo_rat",
+   "name": "Ord's kangaroo rat",
+   "aliases": [
+    "Dipodomys ordii"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "banner_tailed_kangaroo_rat",
+   "name": "Banner-tailed kangaroo rat",
+   "aliases": [
+    "Dipodomys spectabilis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "stephens_kangaroo_rat",
+   "name": "Stephens' kangaroo rat",
+   "aliases": [
+    "Dipodomys stephensi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "little_pocket_mouse",
+   "name": "Little pocket mouse",
+   "aliases": [
+    "Perognathus longimembris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rock_pocket_mouse",
+   "name": "Rock pocket mouse",
+   "aliases": [
+    "Chaetodipus intermedius"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "desert_pocket_mouse",
+   "name": "Desert pocket mouse",
+   "aliases": [
+    "Chaetodipus penicillatus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spiny_pocket_mouse",
+   "name": "Spiny pocket mouse",
+   "aliases": [
+    "Heteromys",
+    "Liomys"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "meadow_jumping_mouse",
+   "name": "Meadow jumping mouse",
+   "aliases": [
+    "Zapus hudsonius"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "woodland_jumping_mouse",
+   "name": "Woodland jumping mouse",
+   "aliases": [
+    "Napaeozapus insignis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "greater_egyptian_jerboa",
+   "name": "Greater Egyptian jerboa",
+   "aliases": [
+    "Jaculus orientalis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lesser_egyptian_jerboa",
+   "name": "Lesser Egyptian jerboa",
+   "aliases": [
+    "Jaculus jaculus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "five_toed_jerboa",
+   "name": "Five-toed jerboa",
+   "aliases": [
+    "Allactaga"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fat_tailed_jerboa",
+   "name": "Fat-tailed jerboa",
+   "aliases": [
+    "Pygeretmus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "baluchistan_pygmy_jerboa",
+   "name": "Baluchistan pygmy jerboa",
+   "aliases": [
+    "Salpingotulus michaelis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "garden_dormouse",
+   "name": "Garden dormouse",
+   "aliases": [
+    "Eliomys quercinus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "forest_dormouse",
+   "name": "Forest dormouse",
+   "aliases": [
+    "Dryomys nitedula"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "japanese_dormouse",
+   "name": "Japanese dormouse",
+   "aliases": [
+    "Glirulus japonicus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "african_dormouse",
+   "name": "African dormouse",
+   "aliases": [
+    "Graphiurus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "desert_dormouse",
+   "name": "Desert dormouse",
+   "aliases": [
+    "Selevinia betpakdalaensis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spiny_dormouse",
+   "name": "Spiny dormouse",
+   "aliases": [
+    "Platacanthomys lasiurus",
+    "Malabar spiny dormouse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mouse_tailed_dormouse",
+   "name": "Mouse-tailed dormouse",
+   "aliases": [
+    "Myomimus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "western_gray_squirrel",
+   "name": "Western gray squirrel",
+   "aliases": [
+    "Sciurus griseus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "abert_s_squirrel",
+   "name": "Abert's squirrel",
+   "aliases": [
+    "tassel-eared squirrel",
+    "Sciurus aberti"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kaibab_squirrel",
+   "name": "Kaibab squirrel",
+   "aliases": [
+    "Sciurus aberti kaibabensis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "douglas_squirrel",
+   "name": "Douglas squirrel",
+   "aliases": [
+    "Tamiasciurus douglasii"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "american_red_squirrel",
+   "name": "American red squirrel",
+   "aliases": [
+    "Tamiasciurus hudsonicus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "japanese_squirrel",
+   "name": "Japanese squirrel",
+   "aliases": [
+    "Sciurus lis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "persian_squirrel",
+   "name": "Persian squirrel",
+   "aliases": [
+    "Caucasian squirrel",
+    "Sciurus anomalus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mexican_gray_squirrel",
+   "name": "Mexican gray squirrel",
+   "aliases": [
+    "Sciurus aureogaster"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arizona_gray_squirrel",
+   "name": "Arizona gray squirrel",
+   "aliases": [
+    "Sciurus arizonensis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rock_squirrel",
+   "name": "Rock squirrel",
+   "aliases": [
+    "Otospermophilus variegatus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "california_ground_squirrel",
+   "name": "California ground squirrel",
+   "aliases": [
+    "Otospermophilus beecheyi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "richardson_s_ground_squirrel",
+   "name": "Richardson's ground squirrel",
+   "aliases": [
+    "flickertail",
+    "Urocitellus richardsonii"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "franklin_s_ground_squirrel",
+   "name": "Franklin's ground squirrel",
+   "aliases": [
+    "Poliocitellus franklinii"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "golden_mantled_ground_squirrel",
+   "name": "Golden-mantled ground squirrel",
+   "aliases": [
+    "Callospermophilus lateralis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "belding_s_ground_squirrel",
+   "name": "Belding's ground squirrel",
+   "aliases": [
+    "Urocitellus beldingi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "european_ground_squirrel",
+   "name": "European ground squirrel",
+   "aliases": [
+    "European souslik",
+    "Spermophilus citellus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cape_ground_squirrel",
+   "name": "Cape ground squirrel",
+   "aliases": [
+    "Xerus inauris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "barbary_ground_squirrel",
+   "name": "Barbary ground squirrel",
+   "aliases": [
+    "Atlantoxerus getulus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "antelope_squirrel",
+   "name": "Antelope squirrel",
+   "aliases": [
+    "antelope ground squirrel",
+    "Ammospermophilus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "indian_palm_squirrel",
+   "name": "Indian palm squirrel",
+   "aliases": [
+    "three-striped palm squirrel",
+    "Funambulus palmarum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "northern_palm_squirrel",
+   "name": "Northern palm squirrel",
+   "aliases": [
+    "five-striped palm squirrel",
+    "Funambulus pennantii"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pallas_s_squirrel",
+   "name": "Pallas's squirrel",
+   "aliases": [
+    "red-bellied tree squirrel",
+    "Callosciurus erythraeus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "prevost_s_squirrel",
+   "name": "Prevost's squirrel",
+   "aliases": [
+    "Asian tri-colored squirrel",
+    "Callosciurus prevostii"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "finlayson_s_squirrel",
+   "name": "Finlayson's squirrel",
+   "aliases": [
+    "variable squirrel",
+    "Callosciurus finlaysonii"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "plantain_squirrel",
+   "name": "Plantain squirrel",
+   "aliases": [
+    "oriental squirrel",
+    "Callosciurus notatus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "black_giant_squirrel",
+   "name": "Black giant squirrel",
+   "aliases": [
+    "Ratufa bicolor"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cream_coloured_giant_squirrel",
+   "name": "Cream-coloured giant squirrel",
+   "aliases": [
+    "cream giant squirrel",
+    "Ratufa affinis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "grizzled_giant_squirrel",
+   "name": "Grizzled giant squirrel",
+   "aliases": [
+    "Ratufa macroura"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "african_pygmy_squirrel",
+   "name": "African pygmy squirrel",
+   "aliases": [
+    "Myosciurus pumilio"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "least_pygmy_squirrel",
+   "name": "Least pygmy squirrel",
+   "aliases": [
+    "Exilisciurus exilis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sun_squirrel",
+   "name": "Sun squirrel",
+   "aliases": [
+    "Heliosciurus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bush_squirrel",
+   "name": "Bush squirrel",
+   "aliases": [
+    "Paraxerus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rope_squirrel",
+   "name": "Rope squirrel",
+   "aliases": [
+    "Funisciurus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "african_palm_squirrel",
+   "name": "African palm squirrel",
+   "aliases": [
+    "oil palm squirrel",
+    "Protoxerus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "siberian_flying_squirrel",
+   "name": "Siberian flying squirrel",
+   "aliases": [
+    "Pteromys volans"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "japanese_giant_flying_squirrel",
+   "name": "Japanese giant flying squirrel",
+   "aliases": [
+    "Petaurista leucogenys"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "red_giant_flying_squirrel",
+   "name": "Red giant flying squirrel",
+   "aliases": [
+    "Petaurista petaurista"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "woolly_flying_squirrel",
+   "name": "Woolly flying squirrel",
+   "aliases": [
+    "Eupetaurus cinereus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "indian_giant_flying_squirrel",
+   "name": "Indian giant flying squirrel",
+   "aliases": [
+    "Petaurista philippensis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "white_tailed_prairie_dog",
+   "name": "White-tailed prairie dog",
+   "aliases": [
+    "Cynomys leucurus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gunnison_s_prairie_dog",
+   "name": "Gunnison's prairie dog",
+   "aliases": [
+    "Cynomys gunnisoni"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "utah_prairie_dog",
+   "name": "Utah prairie dog",
+   "aliases": [
+    "Cynomys parvidens"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mexican_prairie_dog",
+   "name": "Mexican prairie dog",
+   "aliases": [
+    "Cynomys mexicanus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "olympic_marmot",
+   "name": "Olympic marmot",
+   "aliases": [
+    "Marmota olympus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vancouver_island_marmot",
+   "name": "Vancouver Island marmot",
+   "aliases": [
+    "Marmota vancouverensis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bobak_marmot",
+   "name": "Bobak marmot",
+   "aliases": [
+    "steppe marmot",
+    "Marmota bobak"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "himalayan_marmot",
+   "name": "Himalayan marmot",
+   "aliases": [
+    "Marmota himalayana"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tarbagan_marmot",
+   "name": "Tarbagan marmot",
+   "aliases": [
+    "Mongolian marmot",
+    "tarbagan",
+    "Marmota sibirica"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "long_tailed_marmot",
+   "name": "Long-tailed marmot",
+   "aliases": [
+    "golden marmot",
+    "Marmota caudata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "menzbier_s_marmot",
+   "name": "Menzbier's marmot",
+   "aliases": [
+    "Marmota menzbieri"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "black_capped_marmot",
+   "name": "Black-capped marmot",
+   "aliases": [
+    "Marmota camtschatica"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "least_chipmunk",
+   "name": "Least chipmunk",
+   "aliases": [
+    "Neotamias minimus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yellow_pine_chipmunk",
+   "name": "Yellow-pine chipmunk",
+   "aliases": [
+    "Neotamias amoenus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "townsend_s_chipmunk",
+   "name": "Townsend's chipmunk",
+   "aliases": [
+    "Neotamias townsendii"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "uinta_chipmunk",
+   "name": "Uinta chipmunk",
+   "aliases": [
+    "Neotamias umbrinus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cliff_chipmunk",
+   "name": "Cliff chipmunk",
+   "aliases": [
+    "Neotamias dorsalis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "alpine_chipmunk",
+   "name": "Alpine chipmunk",
+   "aliases": [
+    "Neotamias alpinus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lodgepole_chipmunk",
+   "name": "Lodgepole chipmunk",
+   "aliases": [
+    "Neotamias speciosus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "malayan_porcupine",
+   "name": "Malayan porcupine",
+   "aliases": [
+    "Himalayan porcupine",
+    "Hystrix brachyura"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sunda_porcupine",
+   "name": "Sunda porcupine",
+   "aliases": [
+    "Javan porcupine",
+    "Hystrix javanica"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "philippine_porcupine",
+   "name": "Philippine porcupine",
+   "aliases": [
+    "Palawan porcupine",
+    "Hystrix pumila"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "brush_tailed_porcupine",
+   "name": "Brush-tailed porcupine",
+   "aliases": [
+    "Atherurus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "long_tailed_porcupine",
+   "name": "Long-tailed porcupine",
+   "aliases": [
+    "Trichys fasciculata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mexican_hairy_dwarf_porcupine",
+   "name": "Mexican hairy dwarf porcupine",
+   "aliases": [
+    "Mexican tree porcupine",
+    "Sphiggurus mexicanus",
+    "Coendou mexicanus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bristle_spined_rat",
+   "name": "Bristle-spined rat",
+   "aliases": [
+    "thin-spined porcupine",
+    "Chaetomys subspinosus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mountain_paca",
+   "name": "Mountain paca",
+   "aliases": [
+    "Cuniculus taczanowskii"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "central_american_agouti",
+   "name": "Central American agouti",
+   "aliases": [
+    "Dasyprocta punctata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "red_rumped_agouti",
+   "name": "Red-rumped agouti",
+   "aliases": [
+    "Dasyprocta leporina"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chacoan_mara",
+   "name": "Chacoan mara",
+   "aliases": [
+    "Pediolagus salinicola",
+    "Dolichotis salinicola"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "brazilian_guinea_pig",
+   "name": "Brazilian guinea pig",
+   "aliases": [
+    "Cavia aperea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "montane_guinea_pig",
+   "name": "Montane guinea pig",
+   "aliases": [
+    "Cavia tschudii"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yellow_toothed_cavy",
+   "name": "Yellow-toothed cavy",
+   "aliases": [
+    "Galea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "southern_mountain_cavy",
+   "name": "Southern mountain cavy",
+   "aliases": [
+    "Microcavia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hispaniolan_hutia",
+   "name": "Hispaniolan hutia",
+   "aliases": [
+    "Plagiodontia aedium"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jamaican_hutia",
+   "name": "Jamaican hutia",
+   "aliases": [
+    "Jamaican coney",
+    "Geocapromys brownii"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bahamian_hutia",
+   "name": "Bahamian hutia",
+   "aliases": [
+    "Geocapromys ingrahami"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dwarf_hutia",
+   "name": "Dwarf hutia",
+   "aliases": [
+    "Mesocapromys"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "giant_hutia",
+   "name": "Giant hutia",
+   "aliases": [
+    "Amblyrhiza",
+    "Amblyrhiza inundata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "little_swan_island_hutia",
+   "name": "Little Swan Island hutia",
+   "aliases": [
+    "Geocapromys thoracatus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "common_gundi",
+   "name": "Common gundi",
+   "aliases": [
+    "Ctenodactylus gundi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "speke_s_pectinator",
+   "name": "Speke's pectinator",
+   "aliases": [
+    "Speke's gundi",
+    "Pectinator spekei"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lesser_cane_rat",
+   "name": "Lesser cane rat",
+   "aliases": [
+    "Thryonomys gregorianus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cape_dune_mole_rat",
+   "name": "Cape dune mole-rat",
+   "aliases": [
+    "Bathyergus suillus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "silvery_mole_rat",
+   "name": "Silvery mole-rat",
+   "aliases": [
+    "Heliophobius argenteocinereus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "common_mole_rat",
+   "name": "Common mole-rat",
+   "aliases": [
+    "Cryptomys hottentotus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cape_mole_rat",
+   "name": "Cape mole-rat",
+   "aliases": [
+    "Georychus capensis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "east_african_mole_rat",
+   "name": "East African mole-rat",
+   "aliases": [
+    "Tachyoryctes splendens",
+    "root rat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chinese_bamboo_rat",
+   "name": "Chinese bamboo rat",
+   "aliases": [
+    "Rhizomys sinensis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hoary_bamboo_rat",
+   "name": "Hoary bamboo rat",
+   "aliases": [
+    "Rhizomys pruinosus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lesser_bamboo_rat",
+   "name": "Lesser bamboo rat",
+   "aliases": [
+    "Cannomys badius"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lord_derby_s_anomalure",
+   "name": "Lord Derby's anomalure",
+   "aliases": [
+    "Lord Derby's scaly-tailed squirrel",
+    "Anomalurus derbianus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "flightless_scaly_tailed_squirrel",
+   "name": "Flightless scaly-tailed squirrel",
+   "aliases": [
+    "Zenkerella insignis",
+    "Cameroon scaly-tail"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "south_african_springhare",
+   "name": "South African springhare",
+   "aliases": [
+    "Pedetes capensis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "east_african_springhare",
+   "name": "East African springhare",
+   "aliases": [
+    "Pedetes surdaster"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spinifex_hopping_mouse",
+   "name": "Spinifex hopping mouse",
+   "aliases": [
+    "Notomys alexis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fawn_hopping_mouse",
+   "name": "Fawn hopping mouse",
+   "aliases": [
+    "Notomys cervinus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dusky_hopping_mouse",
+   "name": "Dusky hopping mouse",
+   "aliases": [
+    "Notomys fuscus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mitchell_s_hopping_mouse",
+   "name": "Mitchell's hopping mouse",
+   "aliases": [
+    "Notomys mitchellii"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "big_eared_hopping_mouse",
+   "name": "Big-eared hopping mouse",
+   "aliases": [
+    "Notomys macrotis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "short_tailed_hopping_mouse",
+   "name": "Short-tailed hopping mouse",
+   "aliases": [
+    "Notomys amplus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "long_tailed_hopping_mouse",
+   "name": "Long-tailed hopping mouse",
+   "aliases": [
+    "Notomys longicaudatus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "darling_downs_hopping_mouse",
+   "name": "Darling Downs hopping mouse",
+   "aliases": [
+    "Notomys mordax"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "greater_stick_nest_rat",
+   "name": "Greater stick-nest rat",
+   "aliases": [
+    "Leporillus conditor",
+    "wopilkara"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lesser_stick_nest_rat",
+   "name": "Lesser stick-nest rat",
+   "aliases": [
+    "Leporillus apicalis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shark_bay_mouse",
+   "name": "Shark Bay mouse",
+   "aliases": [
+    "djoongari",
+    "Pseudomys fieldi",
+    "Gould's mouse",
+    "Pseudomys gouldii"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "plains_mouse",
+   "name": "Plains mouse",
+   "aliases": [
+    "plains rat",
+    "Pseudomys australis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ash_grey_mouse",
+   "name": "Ash-grey mouse",
+   "aliases": [
+    "Pseudomys albocinereus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "smoky_mouse",
+   "name": "Smoky mouse",
+   "aliases": [
+    "Pseudomys fumeus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pebble_mound_mouse",
+   "name": "Pebble-mound mouse",
+   "aliases": [
+    "Pseudomys chapmani"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "delicate_mouse",
+   "name": "Delicate mouse",
+   "aliases": [
+    "Pseudomys delicatulus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "maclear_s_rat",
+   "name": "Maclear's rat",
+   "aliases": [
+    "Christmas Island rat",
+    "Rattus macleari"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bulldog_rat",
+   "name": "Bulldog rat",
+   "aliases": [
+    "Rattus nativitatis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "emperor_rat",
+   "name": "Emperor rat",
+   "aliases": [
+    "Uromys imperator"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "galapagos_rice_rat",
+   "name": "Galápagos rice rat",
+   "aliases": [
+    "Aegialomys galapagoensis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "santiago_galapagos_mouse",
+   "name": "Santiago Galápagos mouse",
+   "aliases": [
+    "Nesoryzomys swarthi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "galapagos_giant_rat",
+   "name": "Galápagos giant rat",
+   "aliases": [
+    "Megaoryzomys curioi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "darwin_s_galapagos_mouse",
+   "name": "Darwin's Galápagos mouse",
+   "aliases": [
+    "Nesoryzomys darwini"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jamaican_rice_rat",
+   "name": "Jamaican rice rat",
+   "aliases": [
+    "Oryzomys antillarum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hispaniolan_edible_rat",
+   "name": "Hispaniolan edible rat",
+   "aliases": [
+    "Brotomys voratus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "telicomys",
+   "name": "Telicomys",
+   "aliases": [
+    "Telicomys gigantissimus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "neochoerus",
+   "name": "Neochoerus",
+   "aliases": [
+    "giant capybara"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "trogontherium",
+   "name": "Trogontherium",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "palaeocastor",
+   "name": "Palaeocastor",
+   "aliases": [
+    "Palaeocastor fossor"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ceratogaulus",
+   "name": "Ceratogaulus",
+   "aliases": [
+    "horned gopher"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "paramys",
+   "name": "Paramys",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ischyromys",
+   "name": "Ischyromys",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "steneofiber",
+   "name": "Steneofiber",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "clidomys",
+   "name": "Clidomys",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "elasmodontomys",
+   "name": "Elasmodontomys",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "heptaxodon",
+   "name": "Heptaxodon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mongolian_five_toed_jerboa",
+   "name": "Mongolian five-toed jerboa",
+   "aliases": [
+    "Orientallactaga sibirica"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "water_mouse",
+   "name": "Water mouse",
+   "aliases": [
+    "Xeromys myoides",
+    "false water rat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shrew_rat",
+   "name": "Shrew rat",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "shrew_mouse",
+   "name": "Shrew mouse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ethiopian_amphibious_rat",
+   "name": "Ethiopian amphibious rat",
+   "aliases": [
+    "Nilopegamys plumbeus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "marsh_rat",
+   "name": "Marsh rat",
+   "aliases": [
+    "Holochilus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fish_eating_rat",
+   "name": "Fish-eating rat",
+   "aliases": [
+    "Ichthyomys"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "leaf_eared_mouse",
+   "name": "Leaf-eared mouse",
+   "aliases": [
+    "Phyllotis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vesper_mouse",
+   "name": "Vesper mouse",
+   "aliases": [
+    "Calomys"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "grass_mouse",
+   "name": "Grass mouse",
+   "aliases": [
+    "Akodon"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "viscacha_rat",
+   "name": "Viscacha rat",
+   "aliases": [
+    "plains viscacha rat",
+    "Tympanoctomys barrerae",
+    "red viscacha rat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "golden_viscacha_rat",
+   "name": "Golden viscacha rat",
+   "aliases": [
+    "Pipanacoctomys aureus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rock_rat",
+   "name": "Rock rat",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "broad_toothed_rat",
+   "name": "Broad-toothed rat",
+   "aliases": [
+    "Mastacomys fuscus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tree_rat",
+   "name": "Tree rat",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "armored_rat",
+   "name": "Armored rat",
+   "aliases": [
+    "Hoplomys gymnurus",
+    "armoured rat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bristly_mouse",
+   "name": "Bristly mouse",
+   "aliases": [
+    "Neacomys"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pygmy_rice_rat",
+   "name": "Pygmy rice rat",
+   "aliases": [
+    "Oligoryzomys"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "climbing_rat",
+   "name": "Climbing rat",
+   "aliases": [
+    "Tylomys"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "volcano_mouse",
+   "name": "Volcano mouse",
+   "aliases": [
+    "Neotomodon alstoni"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "big_eared_climbing_rat",
+   "name": "Big-eared climbing rat",
+   "aliases": [
+    "Ototylomys phyllotis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tree_squirrel",
+   "name": "Tree squirrel",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "flying_mouse",
+   "name": "Flying mouse",
+   "aliases": [
+    "Idiurus",
+    "pygmy scaly-tailed flying squirrel"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pygmy_dormouse",
+   "name": "Pygmy dormouse",
+   "aliases": [
+    "Typhlomys",
+    "Chinese pygmy dormouse",
+    "soft-furred tree mouse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gerbil_mouse",
+   "name": "Gerbil mouse",
+   "aliases": [
+    "Malacothrix",
+    "large-eared mouse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rock_mouse",
+   "name": "Rock mouse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tamarisk_gerbil",
+   "name": "Tamarisk gerbil",
+   "aliases": [
+    "tamarisk jird",
+    "Meriones tamariscinus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sundevall_s_jird",
+   "name": "Sundevall's jird",
+   "aliases": [
+    "Meriones crassus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bushy_tailed_jird",
+   "name": "Bushy-tailed jird",
+   "aliases": [
+    "Sekeetamys calurus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "midday_gerbil",
+   "name": "Midday gerbil",
+   "aliases": [
+    "midday jird",
+    "Meriones meridianus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hairy_footed_gerbil",
+   "name": "Hairy-footed gerbil",
+   "aliases": [
+    "Gerbillurus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "naked_soled_gerbil",
+   "name": "Naked-soled gerbil",
+   "aliases": [
+    "Gerbilliscus"
+   ],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Rabbit",
+   "note": "a lagomorph, not a rodent"
+  },
+  {
+   "name": "Bunny",
+   "note": "a rabbit, which is a lagomorph"
+  },
+  {
+   "name": "Hare",
+   "note": "a lagomorph, not a rodent"
+  },
+  {
+   "name": "Jackrabbit",
+   "note": "a hare, a lagomorph"
+  },
+  {
+   "name": "Cottontail",
+   "note": "a rabbit, a lagomorph"
+  },
+  {
+   "name": "Snowshoe hare",
+   "note": "a lagomorph"
+  },
+  {
+   "name": "Arctic hare",
+   "note": "a lagomorph"
+  },
+  {
+   "name": "Pika",
+   "note": "a lagomorph, not a rodent"
+  },
+  {
+   "name": "Volcano rabbit",
+   "note": "a lagomorph, not a rodent"
+  },
+  {
+   "name": "Shrew",
+   "note": "a eulipotyphlan, not a rodent"
+  },
+  {
+   "name": "Water shrew",
+   "note": "a shrew, not a rodent"
+  },
+  {
+   "name": "Pygmy shrew",
+   "note": "a shrew, not a rodent"
+  },
+  {
+   "name": "Tree shrew",
+   "note": "a scandentian, not a rodent"
+  },
+  {
+   "name": "Elephant shrew",
+   "note": "a sengi, not a rodent"
+  },
+  {
+   "name": "Sengi",
+   "note": "an elephant shrew, not a rodent"
+  },
+  {
+   "name": "Mole",
+   "note": "a eulipotyphlan, not a rodent"
+  },
+  {
+   "name": "Star-nosed mole",
+   "note": "a mole, not a rodent"
+  },
+  {
+   "name": "Golden mole",
+   "note": "an afrothere, not a rodent"
+  },
+  {
+   "name": "Marsupial mole",
+   "note": "a marsupial, not a rodent"
+  },
+  {
+   "name": "Shrew mole",
+   "note": "a mole, not a rodent"
+  },
+  {
+   "name": "Desman",
+   "note": "a mole relative, not a rodent"
+  },
+  {
+   "name": "Hedgehog",
+   "note": "a eulipotyphlan, not a rodent"
+  },
+  {
+   "name": "Moonrat",
+   "note": "a gymnure, a hedgehog relative"
+  },
+  {
+   "name": "Gymnure",
+   "note": "a hedgehog relative"
+  },
+  {
+   "name": "Solenodon",
+   "note": "a eulipotyphlan, not a rodent"
+  },
+  {
+   "name": "Tenrec",
+   "note": "an afrothere, not a rodent"
+  },
+  {
+   "name": "Hyrax",
+   "note": "a hyracoid, not a rodent"
+  },
+  {
+   "name": "Rock hyrax",
+   "note": "a hyracoid, not a rodent"
+  },
+  {
+   "name": "Dassie",
+   "note": "the rock hyrax, not a rodent"
+  },
+  {
+   "name": "Aardvark",
+   "note": "not a rodent"
+  },
+  {
+   "name": "Armadillo",
+   "note": "a xenarthran, not a rodent"
+  },
+  {
+   "name": "Anteater",
+   "note": "a xenarthran, not a rodent"
+  },
+  {
+   "name": "Sloth",
+   "note": "a xenarthran, not a rodent"
+  },
+  {
+   "name": "Pangolin",
+   "note": "not a rodent"
+  },
+  {
+   "name": "Bat",
+   "note": "a chiropteran, not a rodent"
+  },
+  {
+   "name": "Fruit bat",
+   "note": "a bat, not a rodent"
+  },
+  {
+   "name": "Flying fox",
+   "note": "a bat, not a rodent"
+  },
+  {
+   "name": "Colugo",
+   "note": "not a rodent"
+  },
+  {
+   "name": "Flying lemur",
+   "note": "a colugo, not a rodent"
+  },
+  {
+   "name": "Sugar glider",
+   "note": "a marsupial, not a rodent"
+  },
+  {
+   "name": "Flying phalanger",
+   "note": "a marsupial glider"
+  },
+  {
+   "name": "Possum",
+   "note": "a marsupial, not a rodent"
+  },
+  {
+   "name": "Opossum",
+   "note": "a marsupial, not a rodent"
+  },
+  {
+   "name": "Mouse opossum",
+   "note": "a marsupial, not a rodent"
+  },
+  {
+   "name": "Shrew opossum",
+   "note": "a marsupial, not a rodent"
+  },
+  {
+   "name": "Rat opossum",
+   "note": "a marsupial, not a rodent"
+  },
+  {
+   "name": "Bandicoot",
+   "note": "a marsupial, not a rodent"
+  },
+  {
+   "name": "Bilby",
+   "note": "a marsupial, not a rodent"
+  },
+  {
+   "name": "Rat-kangaroo",
+   "note": "a marsupial, not a rodent"
+  },
+  {
+   "name": "Potoroo",
+   "note": "a marsupial, not a rodent"
+  },
+  {
+   "name": "Bettong",
+   "note": "a marsupial, not a rodent"
+  },
+  {
+   "name": "Quokka",
+   "note": "a marsupial, not a rodent"
+  },
+  {
+   "name": "Kangaroo",
+   "note": "a marsupial, not a rodent"
+  },
+  {
+   "name": "Wallaby",
+   "note": "a marsupial, not a rodent"
+  },
+  {
+   "name": "Wombat",
+   "note": "a marsupial, not a rodent"
+  },
+  {
+   "name": "Koala",
+   "note": "a marsupial, not a rodent"
+  },
+  {
+   "name": "Numbat",
+   "note": "a marsupial, not a rodent"
+  },
+  {
+   "name": "Antechinus",
+   "note": "a marsupial, not a rodent"
+  },
+  {
+   "name": "Dunnart",
+   "note": "a marsupial, not a rodent"
+  },
+  {
+   "name": "Marsupial mouse",
+   "note": "a marsupial, not a rodent"
+  },
+  {
+   "name": "Tasmanian devil",
+   "note": "a marsupial, not a rodent"
+  },
+  {
+   "name": "Quoll",
+   "note": "a marsupial, not a rodent"
+  },
+  {
+   "name": "Platypus",
+   "note": "a monotreme, not a rodent"
+  },
+  {
+   "name": "Echidna",
+   "note": "a monotreme, not a rodent"
+  },
+  {
+   "name": "Spiny anteater",
+   "note": "an echidna, not a rodent"
+  },
+  {
+   "name": "Mouse deer",
+   "note": "a chevrotain, not a rodent"
+  },
+  {
+   "name": "Chevrotain",
+   "note": "a ruminant, not a rodent"
+  },
+  {
+   "name": "Musk deer",
+   "note": "a ruminant, not a rodent"
+  },
+  {
+   "name": "Ferret",
+   "note": "a carnivore, not a rodent"
+  },
+  {
+   "name": "Weasel",
+   "note": "a carnivore, not a rodent"
+  },
+  {
+   "name": "Stoat",
+   "note": "a carnivore, not a rodent"
+  },
+  {
+   "name": "Ermine",
+   "note": "a carnivore, not a rodent"
+  },
+  {
+   "name": "Mink",
+   "note": "a carnivore, not a rodent"
+  },
+  {
+   "name": "Marten",
+   "note": "a carnivore, not a rodent"
+  },
+  {
+   "name": "Sable",
+   "note": "a carnivore, not a rodent"
+  },
+  {
+   "name": "Polecat",
+   "note": "a carnivore, not a rodent"
+  },
+  {
+   "name": "Otter",
+   "note": "a carnivore, not a rodent"
+  },
+  {
+   "name": "Badger",
+   "note": "a carnivore, not a rodent"
+  },
+  {
+   "name": "Skunk",
+   "note": "a carnivore, not a rodent"
+  },
+  {
+   "name": "Raccoon",
+   "note": "a carnivore, not a rodent"
+  },
+  {
+   "name": "Coati",
+   "note": "a carnivore, not a rodent"
+  },
+  {
+   "name": "Kinkajou",
+   "note": "a carnivore, not a rodent"
+  },
+  {
+   "name": "Mongoose",
+   "note": "a carnivore, not a rodent"
+  },
+  {
+   "name": "Meerkat",
+   "note": "a carnivore, not a rodent"
+  },
+  {
+   "name": "Fennec fox",
+   "note": "a carnivore, not a rodent"
+  },
+  {
+   "name": "Civet",
+   "note": "a carnivore, not a rodent"
+  },
+  {
+   "name": "Genet",
+   "note": "a carnivore, not a rodent"
+  },
+  {
+   "name": "Lemur",
+   "note": "a primate, not a rodent"
+  },
+  {
+   "name": "Mouse lemur",
+   "note": "a primate, not a rodent"
+  },
+  {
+   "name": "Aye-aye",
+   "note": "a primate, once mistaken for a rodent"
+  },
+  {
+   "name": "Bushbaby",
+   "note": "a primate, not a rodent"
+  },
+  {
+   "name": "Galago",
+   "note": "a primate, not a rodent"
+  },
+  {
+   "name": "Tarsier",
+   "note": "a primate, not a rodent"
+  },
+  {
+   "name": "Marmoset",
+   "note": "a primate, not a rodent"
+  },
+  {
+   "name": "Tamarin",
+   "note": "a primate, not a rodent"
+  },
+  {
+   "name": "Loris",
+   "note": "a primate, not a rodent"
+  },
+  {
+   "name": "Squirrel monkey",
+   "note": "a primate, not a rodent"
+  },
+  {
+   "name": "Mole cricket",
+   "note": "an insect"
+  },
+  {
+   "name": "Sea mouse",
+   "note": "a marine worm"
+  },
+  {
+   "name": "Mousebird",
+   "note": "a bird"
+  },
+  {
+   "name": "Rat snake",
+   "note": "a snake"
+  },
+  {
+   "name": "Gopher snake",
+   "note": "a snake"
+  },
+  {
+   "name": "Gopher tortoise",
+   "note": "a tortoise"
+  },
+  {
+   "name": "Ratfish",
+   "note": "a fish"
+  },
+  {
+   "name": "Rat terrier",
+   "note": "a dog breed"
+  },
+  {
+   "name": "Mole salamander",
+   "note": "an amphibian"
+  },
+  {
+   "name": "Mickey Mouse",
+   "note": "a cartoon character"
+  },
+  {
+   "name": "Jerry",
+   "note": "a cartoon character"
+  },
+  {
+   "name": "Pikachu",
+   "note": "a fictional creature"
+  },
+  {
+   "name": "Remy",
+   "note": "a cartoon character"
+  },
+  {
+   "name": "Stuart Little",
+   "note": "a fictional character"
+  },
+  {
+   "name": "Splinter",
+   "note": "a fictional character"
+  },
+  {
+   "name": "Chip 'n' Dale",
+   "note": "cartoon characters"
+  },
+  {
+   "name": "Alvin",
+   "note": "a cartoon chipmunk"
+  },
+  {
+   "name": "Rocky",
+   "note": "a cartoon squirrel"
+  },
+  {
+   "name": "Templeton",
+   "note": "a fictional rat"
+  },
+  {
+   "name": "Ratatouille",
+   "note": "a film"
+  },
+  {
+   "name": "Pinky",
+   "note": "a cartoon character"
+  },
+  {
+   "name": "Speedy Gonzales",
+   "note": "a cartoon character"
+  },
+  {
+   "name": "Sonic",
+   "note": "a hedgehog character"
+  },
+  {
+   "name": "Rodent",
+   "note": "the category itself"
+  },
+  {
+   "name": "Rodentia",
+   "note": "the order itself"
+  },
+  {
+   "name": "Lagomorph",
+   "note": "rabbits and hares, not rodents"
+  },
+  {
+   "name": "Marsupial",
+   "note": "not a rodent group"
+  },
+  {
+   "name": "Musk ox",
+   "note": "not a rodent"
+  },
+  {
+   "name": "Woodpecker",
+   "note": "a bird"
+  },
+  {
+   "name": "Hamster wheel",
+   "note": "an object"
+  },
+  {
+   "name": "Rat king",
+   "note": "a phenomenon, not a species"
+  },
+  {
+   "name": "Moose",
+   "note": "not a rodent"
+  },
+  {
+   "name": "Muskox",
+   "note": "not a rodent"
+  },
+  {
+   "name": "Capuchin",
+   "note": "a primate"
+  }
+ ],
+ "unsure": [],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_rodents",
+  "https://en.wikipedia.org/wiki/Rodent",
+  "https://en.wikipedia.org/wiki/List_of_recently_extinct_mammals"
+ ]
+}

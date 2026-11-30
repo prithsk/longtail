@@ -1,0 +1,2841 @@
+{
+ "promptId": "salad",
+ "entries": [
+  {
+   "id": "caesar_salad",
+   "name": "Caesar salad",
+   "aliases": [
+    "Chicken Caesar salad",
+    "Chicken Caesar",
+    "Kale Caesar",
+    "Ensalada César",
+    "salade César",
+    "Cesar salad",
+    "Ceasar salad",
+    "Caeser salad"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "greek_salad",
+   "name": "Greek salad",
+   "aliases": [
+    "Horiatiki",
+    "Horiatiki salata",
+    "Village salad",
+    "Choriatiki",
+    "Ensalada griega",
+    "salade grecque",
+    "griechischer Salat"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "potato_salad",
+   "name": "Potato salad",
+   "aliases": [
+    "Kartoffelsalat",
+    "Ensalada de papa",
+    "Ensalada de patata",
+    "salade de pommes de terre",
+    "Patatesalade",
+    "Aloo salad",
+    "Potatoe salad",
+    "Bramborový salát",
+    "Erdäpfelsalat"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "fruit_salad",
+   "name": "Fruit salad",
+   "aliases": [
+    "Macédoine de fruits",
+    "Macedonia di frutta",
+    "Ensalada de frutas",
+    "Fruchtsalat",
+    "Salada de frutas"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "garden_salad",
+   "name": "Garden salad",
+   "aliases": [
+    "Mixed garden salad",
+    "Garden green salad"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "cobb_salad",
+   "name": "Cobb salad",
+   "aliases": [
+    "Brown Derby salad",
+    "Cob salad"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "coleslaw",
+   "name": "Coleslaw",
+   "aliases": [
+    "Slaw",
+    "Coleslaw salad",
+    "Krautsalat",
+    "Cabbage slaw",
+    "Koolsla"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "pasta_salad",
+   "name": "Pasta salad",
+   "aliases": [
+    "Ensalada de pasta",
+    "Insalata di pasta",
+    "Nudelsalat"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "waldorf_salad",
+   "name": "Waldorf salad",
+   "aliases": [
+    "Salade Waldorf"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "caprese_salad",
+   "name": "Caprese salad",
+   "aliases": [
+    "Insalata caprese",
+    "Caprese",
+    "Tomato mozzarella salad",
+    "Ensalada caprese"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "chicken_salad",
+   "name": "Chicken salad",
+   "aliases": [
+    "Ensalada de pollo",
+    "Poulet salad",
+    "Hühnersalat",
+    "Hønsesalat"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "egg_salad",
+   "name": "Egg salad",
+   "aliases": [
+    "Egg mayonnaise",
+    "Eiersalat",
+    "Ensalada de huevo",
+    "Egg mayo"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "tuna_salad",
+   "name": "Tuna salad",
+   "aliases": [
+    "Tuna fish salad",
+    "Ensalada de atún",
+    "Thunfischsalat",
+    "Tuna mayo"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "taco_salad",
+   "name": "Taco salad",
+   "aliases": [
+    "Taco bowl salad",
+    "Tostada salad"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "salade_nicoise",
+   "name": "Salade niçoise",
+   "aliases": [
+    "Niçoise salad",
+    "Nicoise",
+    "Salad Nicoise",
+    "Ensalada nizarda"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "chef_salad",
+   "name": "Chef salad",
+   "aliases": [
+    "Chef's salad"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "macaroni_salad",
+   "name": "Macaroni salad",
+   "aliases": [
+    "Mac salad",
+    "Macaroni pasta salad",
+    "Ensalada de coditos",
+    "Ensalada de macarrones"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "green_salad",
+   "name": "Green salad",
+   "aliases": [
+    "Tossed salad",
+    "Leaf salad",
+    "Mixed green salad",
+    "Mixed greens",
+    "Lettuce salad",
+    "Ensalada verde",
+    "Salade verte",
+    "Grüner Salat",
+    "Insalata verde"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "house_salad",
+   "name": "House salad",
+   "aliases": [
+    "House side salad"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "wedge_salad",
+   "name": "Wedge salad",
+   "aliases": [
+    "Iceberg wedge",
+    "Iceberg wedge salad",
+    "Blue cheese wedge"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tabbouleh",
+   "name": "Tabbouleh",
+   "aliases": [
+    "Tabouli",
+    "Tabouleh",
+    "Tabbouli",
+    "Taboulé",
+    "Tabbule",
+    "Tabule"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "fattoush",
+   "name": "Fattoush",
+   "aliases": [
+    "Fattush",
+    "Fatoush",
+    "Fattoush salad"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "olivier_salad",
+   "name": "Olivier salad",
+   "aliases": [
+    "Russian salad",
+    "Salat Olivye",
+    "Olivye",
+    "Ensaladilla rusa",
+    "Ensalada rusa",
+    "Insalata russa",
+    "Salade russe",
+    "Salada russa",
+    "Salad Olivieh",
+    "Olivieh",
+    "Oliviersalat"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "panzanella",
+   "name": "Panzanella",
+   "aliases": [
+    "Panzanella salad",
+    "Panmolle"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "som_tam",
+   "name": "Som tam",
+   "aliases": [
+    "Green papaya salad",
+    "Papaya salad",
+    "Som tum",
+    "Tam mak hung",
+    "Tam som",
+    "Thai papaya salad",
+    "Gỏi đu đủ",
+    "Bok l'hong",
+    "Tam mak hoong"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "spinach_salad",
+   "name": "Spinach salad",
+   "aliases": [
+    "Wilted spinach salad",
+    "Ensalada de espinacas"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "three_bean_salad",
+   "name": "Three-bean salad",
+   "aliases": [
+    "3 bean salad"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bean_salad",
+   "name": "Bean salad",
+   "aliases": [
+    "Ensalada de frijoles",
+    "Ensalada de judías",
+    "Mixed bean salad"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "kale_salad",
+   "name": "Kale salad",
+   "aliases": [
+    "Massaged kale salad"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "broccoli_salad",
+   "name": "Broccoli salad",
+   "aliases": [
+    "Broccoli crunch salad"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cucumber_salad",
+   "name": "Cucumber salad",
+   "aliases": [
+    "Gurkensalat",
+    "Ensalada de pepino",
+    "Salade de concombre",
+    "Cucumber and onion salad",
+    "Uborkasaláta"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tomato_salad",
+   "name": "Tomato salad",
+   "aliases": [
+    "Ensalada de tomate",
+    "Salade de tomates",
+    "Tomatensalat",
+    "Insalata di pomodori"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "shrimp_salad",
+   "name": "Shrimp salad",
+   "aliases": [
+    "Prawn salad",
+    "Ensalada de camarones",
+    "Ensalada de gambas"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "crab_salad",
+   "name": "Crab salad",
+   "aliases": [
+    "Krab salad",
+    "Crab stick salad",
+    "Kani salad",
+    "Imitation crab salad",
+    "Krabovy salat",
+    "Crabmeat salad"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "seafood_salad",
+   "name": "Seafood salad",
+   "aliases": [
+    "Insalata di mare",
+    "Ensalada de mariscos",
+    "Salade de fruits de mer",
+    "Frutti di mare salad"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "chopped_salad",
+   "name": "Chopped salad",
+   "aliases": [
+    "Italian chopped salad",
+    "La Scala chopped salad",
+    "Chop salad"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ambrosia_salad",
+   "name": "Ambrosia salad",
+   "aliases": [
+    "Ambrosia fruit salad"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "watergate_salad",
+   "name": "Watergate salad",
+   "aliases": [
+    "Pistachio delight",
+    "Pistachio fluff",
+    "Pistachio salad"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "jell_o_salad",
+   "name": "Jell-O salad",
+   "aliases": [
+    "Congealed salad",
+    "Gelatin salad",
+    "Jelly salad",
+    "Molded salad",
+    "Aspic salad"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "arugula_salad",
+   "name": "Arugula salad",
+   "aliases": [
+    "Rocket salad",
+    "Rucola salad",
+    "Insalata di rucola",
+    "Ensalada de rúcula"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "beet_salad",
+   "name": "Beet salad",
+   "aliases": [
+    "Beetroot salad",
+    "Beetroot and goat cheese salad",
+    "Ensalada de remolacha",
+    "Rote-Bete-Salat"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "larb",
+   "name": "Larb",
+   "aliases": [
+    "Laab",
+    "Laap",
+    "Minced meat salad",
+    "Larb gai",
+    "Laab moo"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "gado_gado",
+   "name": "Gado-gado",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "shopska_salad",
+   "name": "Shopska salad",
+   "aliases": [
+    "Shopska",
+    "Šopska salata",
+    "Shopska salata",
+    "Sopska salad",
+    "Bulgarian salad"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "israeli_salad",
+   "name": "Israeli salad",
+   "aliases": [
+    "Salat katzutz",
+    "Israeli chopped salad",
+    "Salat yerakot"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "quinoa_salad",
+   "name": "Quinoa salad",
+   "aliases": [
+    "Ensalada de quinoa"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "rice_salad",
+   "name": "Rice salad",
+   "aliases": [
+    "Insalata di riso",
+    "Ensalada de arroz",
+    "Reissalat",
+    "Salade de riz"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lentil_salad",
+   "name": "Lentil salad",
+   "aliases": [
+    "Salade de lentilles",
+    "Ensalada de lentejas",
+    "Lentil and feta salad"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "seaweed_salad",
+   "name": "Seaweed salad",
+   "aliases": [
+    "Wakame salad",
+    "Kaiso salad",
+    "Goma wakame",
+    "Hiyashi wakame"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "chinese_chicken_salad",
+   "name": "Chinese chicken salad",
+   "aliases": [
+    "Asian chicken salad",
+    "Oriental chicken salad"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "mandarin_orange_salad",
+   "name": "Mandarin orange salad",
+   "aliases": [
+    "Mandarin salad"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "herring_under_a_fur_coat",
+   "name": "Herring under a fur coat",
+   "aliases": [
+    "Shuba",
+    "Dressed herring",
+    "Selyodka pod shuboy",
+    "Herring in a fur coat",
+    "Herring under fur coat",
+    "Silkė pataluose"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "vinegret",
+   "name": "Vinegret",
+   "aliases": [
+    "Vinaigrette salad",
+    "Russian beet salad",
+    "Vinegret salad",
+    "Vinigret"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "salade_lyonnaise",
+   "name": "Salade lyonnaise",
+   "aliases": [
+    "Lyonnaise salad",
+    "Frisée aux lardons",
+    "Frisée salad"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "steak_salad",
+   "name": "Steak salad",
+   "aliases": [
+    "Beef salad"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ham_salad",
+   "name": "Ham salad",
+   "aliases": [
+    "Ham spread salad"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "seven_layer_salad",
+   "name": "Seven-layer salad",
+   "aliases": [
+    "7 layer salad",
+    "Layered salad"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pea_salad",
+   "name": "Pea salad",
+   "aliases": [
+    "Green pea salad",
+    "Southern pea salad"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "carrot_salad",
+   "name": "Carrot salad",
+   "aliases": [
+    "Carottes râpées",
+    "Grated carrot salad",
+    "Carrot raisin salad",
+    "Carrot and raisin salad",
+    "Morkovcha",
+    "Korean carrot salad",
+    "Morkovka po-koreyski"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "grape_salad",
+   "name": "Grape salad",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "strawberry_pretzel_salad",
+   "name": "Strawberry pretzel salad",
+   "aliases": [
+    "Pretzel salad",
+    "Strawberry pretzel dessert"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "snickers_salad",
+   "name": "Snickers salad",
+   "aliases": [
+    "Snickers apple salad",
+    "Candy bar salad"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "frog_eye_salad",
+   "name": "Frog eye salad",
+   "aliases": [
+    "Acini di pepe salad"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "kachumber",
+   "name": "Kachumber",
+   "aliases": [
+    "Kachumbar",
+    "Cachumber",
+    "Kachumber salad"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "shirazi_salad",
+   "name": "Shirazi salad",
+   "aliases": [
+    "Salad Shirazi",
+    "Salad-e Shirazi",
+    "Persian cucumber tomato salad"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "watermelon_salad",
+   "name": "Watermelon salad",
+   "aliases": [
+    "Watermelon feta salad",
+    "Watermelon and feta salad"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "avocado_salad",
+   "name": "Avocado salad",
+   "aliases": [
+    "Ensalada de aguacate",
+    "Ensalada de palta"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "mango_salad",
+   "name": "Mango salad",
+   "aliases": [
+    "Green mango salad",
+    "Yam mamuang",
+    "Thai mango salad",
+    "Gỏi xoài",
+    "Ensaladang mangga"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "glass_noodle_salad",
+   "name": "Glass noodle salad",
+   "aliases": [
+    "Yam woon sen",
+    "Yum woon sen",
+    "Spicy glass noodle salad",
+    "Woon sen salad",
+    "Harusame salad"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "thai_beef_salad",
+   "name": "Thai beef salad",
+   "aliases": [
+    "Yam nuea",
+    "Yum nua",
+    "Yam neua"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "couscous_salad",
+   "name": "Couscous salad",
+   "aliases": [
+    "Pearl couscous salad",
+    "Israeli couscous salad"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "chickpea_salad",
+   "name": "Chickpea salad",
+   "aliases": [
+    "Balela",
+    "Chickpea and tomato salad",
+    "Ensalada de garbanzos"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "antipasto_salad",
+   "name": "Antipasto salad",
+   "aliases": [
+    "Italian antipasto salad",
+    "Antipasti salad"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "crab_louie",
+   "name": "Crab Louie",
+   "aliases": [
+    "Crab Louis",
+    "Louie salad",
+    "Shrimp Louie"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lobster_salad",
+   "name": "Lobster salad",
+   "aliases": [
+    "Insalata di aragosta"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "octopus_salad",
+   "name": "Octopus salad",
+   "aliases": [
+    "Salada de polvo",
+    "Insalata di polpo",
+    "Ensalada de pulpo",
+    "Octopus and potato salad",
+    "Pulpo salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "smashed_cucumber_salad",
+   "name": "Smashed cucumber salad",
+   "aliases": [
+    "Pai huang gua",
+    "Chinese cucumber salad",
+    "Smacked cucumber salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "wilted_lettuce_salad",
+   "name": "Wilted lettuce salad",
+   "aliases": [
+    "Killed lettuce",
+    "Kilt lettuce",
+    "Wilted lettuce",
+    "Kilt salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "salmagundi",
+   "name": "Salmagundi",
+   "aliases": [
+    "Salmagundy",
+    "Salamagundi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "southwest_salad",
+   "name": "Southwest salad",
+   "aliases": [
+    "Southwestern salad",
+    "Santa Fe salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "green_goddess_salad",
+   "name": "Green goddess salad",
+   "aliases": [
+    "Green goddess chopped salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pear_salad",
+   "name": "Pear salad",
+   "aliases": [
+    "Pear and blue cheese salad",
+    "Pear walnut salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fennel_salad",
+   "name": "Fennel salad",
+   "aliases": [
+    "Shaved fennel salad",
+    "Orange and fennel salad",
+    "Insalata di finocchi",
+    "Fennel and orange salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "orange_salad",
+   "name": "Orange salad",
+   "aliases": [
+    "Insalata di arance",
+    "Sicilian orange salad",
+    "Ensalada de naranja",
+    "Remojón",
+    "Moroccan orange salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "watercress_salad",
+   "name": "Watercress salad",
+   "aliases": [
+    "Cresson salad",
+    "Ensalada de berros"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "endive_salad",
+   "name": "Endive salad",
+   "aliases": [
+    "Belgian endive salad",
+    "Witlof salad",
+    "Chicory salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "radicchio_salad",
+   "name": "Radicchio salad",
+   "aliases": [
+    "Insalata di radicchio"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mesclun",
+   "name": "Mesclun",
+   "aliases": [
+    "Mesclun salad",
+    "Spring mix",
+    "Mesclun mix",
+    "Mixed baby greens"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "salade_composee",
+   "name": "Salade composée",
+   "aliases": [
+    "Composed salad",
+    "Composee salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "warm_goat_cheese_salad",
+   "name": "Warm goat cheese salad",
+   "aliases": [
+    "Salade de chèvre chaud",
+    "Chèvre chaud salad",
+    "Goat cheese salad",
+    "Salade chèvre chaud"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "celeri_remoulade",
+   "name": "Céleri rémoulade",
+   "aliases": [
+    "Celeriac remoulade",
+    "Celery root remoulade"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "salade_piemontaise",
+   "name": "Salade piémontaise",
+   "aliases": [
+    "Piedmontese salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "salade_landaise",
+   "name": "Salade landaise",
+   "aliases": [
+    "Landes salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "salade_perigourdine",
+   "name": "Salade périgourdine",
+   "aliases": [
+    "Périgord salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pipirrana",
+   "name": "Pipirrana",
+   "aliases": [
+    "Pipirrana jaenera",
+    "Pipirrana salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "esqueixada",
+   "name": "Esqueixada",
+   "aliases": [
+    "Esqueixada de bacallà"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "xato",
+   "name": "Xató",
+   "aliases": [
+    "Xató salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "empedrat",
+   "name": "Empedrat",
+   "aliases": [
+    "Empedrat de bacallà"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "trampo",
+   "name": "Trampó",
+   "aliases": [
+    "Mallorcan salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "salpicon",
+   "name": "Salpicón",
+   "aliases": [
+    "Salpicón de mariscos",
+    "Salpicón de res",
+    "Salpicón de pollo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ensalada_mixta",
+   "name": "Ensalada mixta",
+   "aliases": [
+    "Mixed salad",
+    "Ensalada mixta española",
+    "Salade mixte",
+    "Gemischter Salat",
+    "Insalata mista"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "escalivada",
+   "name": "Escalivada",
+   "aliases": [
+    "Escalibada"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dakos",
+   "name": "Dakos",
+   "aliases": [
+    "Koukouvagia",
+    "Cretan dakos",
+    "Ntakos",
+    "Cretan salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "horta",
+   "name": "Horta",
+   "aliases": [
+    "Horta vrasta",
+    "Greek boiled greens"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lahanosalata",
+   "name": "Lahanosalata",
+   "aliases": [
+    "Greek cabbage salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "maroulosalata",
+   "name": "Maroulosalata",
+   "aliases": [
+    "Greek lettuce salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "politiki_salata",
+   "name": "Politiki salata",
+   "aliases": [
+    "Politiki salad",
+    "Constantinople salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "coban_salatas",
+   "name": "Çoban salatası",
+   "aliases": [
+    "Coban salatasi",
+    "Shepherd's salad",
+    "Turkish shepherd salad",
+    "Choban salad",
+    "Coban salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "k_s_r",
+   "name": "Kısır",
+   "aliases": [
+    "Kisir",
+    "Turkish bulgur salad",
+    "Bulgur salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "piyaz",
+   "name": "Piyaz",
+   "aliases": [
+    "Turkish bean salad",
+    "Piyaz salatası"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ezme",
+   "name": "Ezme",
+   "aliases": [
+    "Acılı ezme",
+    "Acili ezme",
+    "Ezme salatası",
+    "Ezme salad",
+    "Turkish spicy tomato salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gavurdag_salatas",
+   "name": "Gavurdağı salatası",
+   "aliases": [
+    "Gavurdagi salad",
+    "Gavurdag salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arab_salad",
+   "name": "Arab salad",
+   "aliases": [
+    "Salata Arabieh",
+    "Jerusalem salad",
+    "Salata arabiya",
+    "Arabic salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "salata_baladi",
+   "name": "Salata baladi",
+   "aliases": [
+    "Egyptian salad",
+    "Salata baladi salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "matbucha",
+   "name": "Matbucha",
+   "aliases": [
+    "Matbukha",
+    "Matboucha",
+    "Salade cuite"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mechouia",
+   "name": "Mechouia",
+   "aliases": [
+    "Slata mechouia",
+    "Salade mechouia",
+    "Mechouia salad",
+    "Tunisian grilled salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "salade_tunisienne",
+   "name": "Salade tunisienne",
+   "aliases": [
+    "Tunisian salad",
+    "Slata tounsia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "moroccan_salad",
+   "name": "Moroccan salad",
+   "aliases": [
+    "Salade marocaine",
+    "Moroccan tomato salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "moroccan_carrot_salad",
+   "name": "Moroccan carrot salad",
+   "aliases": [
+    "Shlada khizou"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zaalouk",
+   "name": "Zaalouk",
+   "aliases": [
+    "Zalouk",
+    "Zaalouk salad",
+    "Moroccan eggplant salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "taktouka",
+   "name": "Taktouka",
+   "aliases": [
+    "Tektouka",
+    "Moroccan pepper salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eggplant_salad",
+   "name": "Eggplant salad",
+   "aliases": [
+    "Aubergine salad",
+    "Salată de vinete",
+    "Melitzanosalata",
+    "Patlıcan salatası",
+    "Ensaladang talong"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mimosa_salad",
+   "name": "Mimosa salad",
+   "aliases": [
+    "Mimoza salad",
+    "Salat mimoza"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "stolichny_salad",
+   "name": "Stolichny salad",
+   "aliases": [
+    "Salat Stolichny",
+    "Capital salad",
+    "Stolichniy salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "snezhanka",
+   "name": "Snezhanka",
+   "aliases": [
+    "Snow White salad",
+    "Snezhanka salad",
+    "Milk salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "srpska_salata",
+   "name": "Srpska salata",
+   "aliases": [
+    "Serbian salad",
+    "Srpska salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mizeria",
+   "name": "Mizeria",
+   "aliases": [
+    "Polish cucumber salad",
+    "Mizerja"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sa_atka_jarzynowa",
+   "name": "Sałatka jarzynowa",
+   "aliases": [
+    "Polish vegetable salad",
+    "Salatka jarzynowa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "surowka",
+   "name": "Surówka",
+   "aliases": [
+    "Polish slaw"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wurstsalat",
+   "name": "Wurstsalat",
+   "aliases": [
+    "Sausage salad",
+    "Swiss wurstsalat",
+    "Bavarian sausage salad",
+    "Straßburger Wurstsalat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fleischsalat",
+   "name": "Fleischsalat",
+   "aliases": [
+    "German meat salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "heringssalat",
+   "name": "Heringssalat",
+   "aliases": [
+    "Herring salad",
+    "Sillsallad",
+    "Heringsalat",
+    "Rote Heringssalat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rosolli",
+   "name": "Rosolli",
+   "aliases": [
+    "Finnish beet salad",
+    "Rosolje"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "huzarensalade",
+   "name": "Huzarensalade",
+   "aliases": [
+    "Hussar salad",
+    "Huzarensla"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "salata_de_boeuf",
+   "name": "Salată de boeuf",
+   "aliases": [
+    "Boeuf salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "achichuk",
+   "name": "Achichuk",
+   "aliases": [
+    "Achik-chuchuk",
+    "Achichuk salad",
+    "Shakarob"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tashkent_salad",
+   "name": "Tashkent salad",
+   "aliases": [
+    "Salat Tashkent",
+    "Tashkentskiy salat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lahpet_thoke",
+   "name": "Lahpet thoke",
+   "aliases": [
+    "Tea leaf salad",
+    "Laphet thoke",
+    "Lephet thoke",
+    "Burmese tea leaf salad",
+    "Lahpet thohk"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gyin_thoke",
+   "name": "Gyin thoke",
+   "aliases": [
+    "Burmese ginger salad",
+    "Ginger salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yam_pla_duk_fu",
+   "name": "Yam pla duk fu",
+   "aliases": [
+    "Crispy catfish salad",
+    "Fluffy catfish salad",
+    "Yum pla duk foo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yam_talay",
+   "name": "Yam talay",
+   "aliases": [
+    "Yum talay",
+    "Thai seafood salad",
+    "Yam thale"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pomelo_salad",
+   "name": "Pomelo salad",
+   "aliases": [
+    "Yam som-o",
+    "Yum som o",
+    "Gỏi bưởi",
+    "Pomelo and shrimp salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "phla",
+   "name": "Phla",
+   "aliases": [
+    "Phla kung",
+    "Thai shrimp salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "goi_ga",
+   "name": "Gỏi gà",
+   "aliases": [
+    "Vietnamese chicken salad",
+    "Gỏi gà bắp cải",
+    "Chicken cabbage salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "goi_ngo_sen",
+   "name": "Gỏi ngó sen",
+   "aliases": [
+    "Lotus stem salad",
+    "Lotus root salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nom",
+   "name": "Nộm",
+   "aliases": [
+    "Vietnamese salad",
+    "Goi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "karedok",
+   "name": "Karedok",
+   "aliases": [
+    "Karedok salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pecel",
+   "name": "Pecel",
+   "aliases": [
+    "Pecel salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "urap",
+   "name": "Urap",
+   "aliases": [
+    "Urap sayur",
+    "Urap-urap"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rujak",
+   "name": "Rujak",
+   "aliases": [
+    "Rojak",
+    "Rujak buah",
+    "Indonesian fruit salad",
+    "Malaysian fruit salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "asinan",
+   "name": "Asinan",
+   "aliases": [
+    "Asinan Betawi",
+    "Asinan Bogor"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lawar",
+   "name": "Lawar",
+   "aliases": [
+    "Balinese lawar"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kerabu",
+   "name": "Kerabu",
+   "aliases": [
+    "Kerabu salad",
+    "Malay kerabu",
+    "Kerabu mangga"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ulam",
+   "name": "Ulam",
+   "aliases": [
+    "Malay ulam"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pasembur",
+   "name": "Pasembur",
+   "aliases": [
+    "Mamak rojak",
+    "Indian rojak",
+    "Rojak mamak"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "buko_salad",
+   "name": "Buko salad",
+   "aliases": [
+    "Buko pandan salad",
+    "Filipino fruit salad",
+    "Buko pandan"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sunomono",
+   "name": "Sunomono",
+   "aliases": [
+    "Kyuri no sunomono",
+    "Japanese cucumber salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "namasu",
+   "name": "Namasu",
+   "aliases": [
+    "Kohaku namasu",
+    "Daikon namasu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shira_ae",
+   "name": "Shira-ae",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "japanese_potato_salad",
+   "name": "Japanese potato salad",
+   "aliases": [
+    "Potesara",
+    "Potato sarada"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "oi_muchim",
+   "name": "Oi muchim",
+   "aliases": [
+    "Korean cucumber salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pa_muchim",
+   "name": "Pa muchim",
+   "aliases": [
+    "Pajeori",
+    "Korean scallion salad",
+    "Green onion salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yusheng",
+   "name": "Yusheng",
+   "aliases": [
+    "Lo hei",
+    "Yee sang",
+    "Prosperity toss",
+    "Raw fish salad",
+    "Yusang"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kosambari",
+   "name": "Kosambari",
+   "aliases": [
+    "Koshambari",
+    "Kosumalli",
+    "Kosambari salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kachumbari",
+   "name": "Kachumbari",
+   "aliases": [
+    "Kachumbari salad",
+    "East African kachumbari"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "salata_dakwa",
+   "name": "Salata dakwa",
+   "aliases": [
+    "Sudanese peanut salad",
+    "Salatat dakwa",
+    "Dakwa salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "timatim",
+   "name": "Timatim",
+   "aliases": [
+    "Timatim salata",
+    "Ethiopian tomato salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "azifa",
+   "name": "Azifa",
+   "aliases": [
+    "Ethiopian lentil salad",
+    "Azifa salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nigerian_salad",
+   "name": "Nigerian salad",
+   "aliases": [
+    "Nigerian vegetable salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "curtido",
+   "name": "Curtido",
+   "aliases": [
+    "Curtido salvadoreño",
+    "Salvadoran cabbage slaw",
+    "Curtido slaw"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ensalada_de_nopales",
+   "name": "Ensalada de nopales",
+   "aliases": [
+    "Nopal salad",
+    "Nopales salad",
+    "Cactus salad",
+    "Ensalada de nopalitos"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ensalada_de_noche_buena",
+   "name": "Ensalada de Noche Buena",
+   "aliases": [
+    "Christmas Eve salad",
+    "Noche Buena salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ensalada_chilena",
+   "name": "Ensalada chilena",
+   "aliases": [
+    "Chilean salad",
+    "Chilena salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "solterito",
+   "name": "Solterito",
+   "aliases": [
+    "Solterito arequipeño",
+    "Ensalada solterito"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ensalada_de_palmito",
+   "name": "Ensalada de palmito",
+   "aliases": [
+    "Hearts of palm salad",
+    "Palmito salad",
+    "Palm heart salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "salpicao",
+   "name": "Salpicão",
+   "aliases": [
+    "Brazilian chicken salad",
+    "Salpicão de frango"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "poke_sallet",
+   "name": "Poke sallet",
+   "aliases": [
+    "Poke salad",
+    "Polk salad",
+    "Poke salat",
+    "Poke sallat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lomi_salmon",
+   "name": "Lomi salmon",
+   "aliases": [
+    "Lomi-lomi salmon"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hawaiian_macaroni_salad",
+   "name": "Hawaiian macaroni salad",
+   "aliases": [
+    "Hawaiian mac salad",
+    "Plate lunch mac salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "german_potato_salad",
+   "name": "German potato salad",
+   "aliases": [
+    "Hot German potato salad",
+    "Schwäbischer Kartoffelsalat",
+    "Warm potato salad",
+    "Swabian potato salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cookie_salad",
+   "name": "Cookie salad",
+   "aliases": [
+    "Fudge stripe cookie salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "glorified_rice",
+   "name": "Glorified rice",
+   "aliases": [
+    "Glorified rice salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cranberry_salad",
+   "name": "Cranberry salad",
+   "aliases": [
+    "Cranberry Jell-O salad",
+    "Cranberry relish salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cauliflower_salad",
+   "name": "Cauliflower salad",
+   "aliases": [
+    "Cauliflower potato salad",
+    "Faux potato salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sweet_corn_salad",
+   "name": "Sweet corn salad",
+   "aliases": [
+    "Grilled corn salad",
+    "Esquites salad",
+    "Mexican street corn salad",
+    "Elote salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "black_bean_salad",
+   "name": "Black bean salad",
+   "aliases": [
+    "Black bean and corn salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "farro_salad",
+   "name": "Farro salad",
+   "aliases": [
+    "Insalata di farro",
+    "Spelt salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "noodle_salad",
+   "name": "Noodle salad",
+   "aliases": [
+    "Cold noodle salad",
+    "Soba noodle salad",
+    "Soba salad",
+    "Sesame noodle salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ensalada_de_chayote",
+   "name": "Ensalada de chayote",
+   "aliases": [
+    "Chayote salad",
+    "Mirliton salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "puntarelle_salad",
+   "name": "Puntarelle salad",
+   "aliases": [
+    "Puntarelle alla romana"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "celery_salad",
+   "name": "Celery salad",
+   "aliases": [
+    "Celery and apple salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "apple_salad",
+   "name": "Apple salad",
+   "aliases": [
+    "Apple walnut salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "michigan_salad",
+   "name": "Michigan salad",
+   "aliases": [
+    "Michigan cherry salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "blt_salad",
+   "name": "BLT salad",
+   "aliases": [
+    "Bacon lettuce tomato salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cabbage_salad",
+   "name": "Cabbage salad",
+   "aliases": [
+    "Ensalada de repollo",
+    "Cabbage and carrot salad",
+    "Kapustny salat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "radish_salad",
+   "name": "Radish salad",
+   "aliases": [
+    "Mu saengchae",
+    "Korean radish salad",
+    "Ensalada de rábano"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mushroom_salad",
+   "name": "Mushroom salad",
+   "aliases": [
+    "Marinated mushroom salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tortellini_salad",
+   "name": "Tortellini salad",
+   "aliases": [
+    "Tortellini pasta salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "orzo_salad",
+   "name": "Orzo salad",
+   "aliases": [
+    "Orzo pasta salad",
+    "Greek orzo salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "broccoli_slaw",
+   "name": "Broccoli slaw",
+   "aliases": [
+    "Broccoli coleslaw"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "asian_slaw",
+   "name": "Asian slaw",
+   "aliases": [
+    "Asian coleslaw",
+    "Sesame slaw"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sushi_salad",
+   "name": "Sushi salad",
+   "aliases": [
+    "Deconstructed sushi salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "calamari_salad",
+   "name": "Calamari salad",
+   "aliases": [
+    "Squid salad",
+    "Insalata di calamari"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "smoked_salmon_salad",
+   "name": "Smoked salmon salad",
+   "aliases": [
+    "Salmon salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "duck_salad",
+   "name": "Duck salad",
+   "aliases": [
+    "Warm duck salad",
+    "Salade de magret",
+    "Crispy duck salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chicken_liver_salad",
+   "name": "Chicken liver salad",
+   "aliases": [
+    "Salade de foies de volaille",
+    "Warm chicken liver salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tofu_salad",
+   "name": "Tofu salad",
+   "aliases": [
+    "Korean tofu salad",
+    "Dubu salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jellyfish_salad",
+   "name": "Jellyfish salad",
+   "aliases": [
+    "Liangban haizhe",
+    "Chinese jellyfish salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "wood_ear_salad",
+   "name": "Wood ear salad",
+   "aliases": [
+    "Wood ear mushroom salad",
+    "Liangban mu'er",
+    "Black fungus salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tofu_skin_salad",
+   "name": "Tofu skin salad",
+   "aliases": [
+    "Liang ban fu zhu",
+    "Bean curd skin salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nam_tok",
+   "name": "Nam tok",
+   "aliases": [
+    "Nam tok neua",
+    "Waterfall beef salad",
+    "Nam tok moo",
+    "Waterfall pork salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "texas_caviar",
+   "name": "Texas caviar",
+   "aliases": [
+    "Cowboy caviar",
+    "Black-eyed pea salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "burrata_salad",
+   "name": "Burrata salad",
+   "aliases": [
+    "Burrata and tomato salad"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "insalata_tricolore",
+   "name": "Insalata tricolore",
+   "aliases": [
+    "Tricolore salad",
+    "Insalata tricolore italiana"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "insalata_di_rinforzo",
+   "name": "Insalata di rinforzo",
+   "aliases": [
+    "Rinforzo salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "insalata_pantesca",
+   "name": "Insalata pantesca",
+   "aliases": [
+    "Pantelleria salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "insalata_di_nervetti",
+   "name": "Insalata di nervetti",
+   "aliases": [
+    "Nervetti salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cappon_magro",
+   "name": "Cappon magro",
+   "aliases": [
+    "Capon magro"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ensalada_valenciana",
+   "name": "Ensalada valenciana",
+   "aliases": [
+    "Valencian salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ensalada_campera",
+   "name": "Ensalada campera",
+   "aliases": [
+    "Patatas camperas salad",
+    "Spanish potato salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zorongollo",
+   "name": "Zorongollo",
+   "aliases": [
+    "Zorongollo extremeño"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "salade_cauchoise",
+   "name": "Salade cauchoise",
+   "aliases": [
+    "Cauchoise salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "salade_de_museau",
+   "name": "Salade de museau",
+   "aliases": [
+    "Museau de porc vinaigrette",
+    "Muzzle salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "salade_de_gesiers",
+   "name": "Salade de gésiers",
+   "aliases": [
+    "Gizzard salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dandelion_salad",
+   "name": "Dandelion salad",
+   "aliases": [
+    "Salade de pissenlit",
+    "Pissenlit salad",
+    "Löwenzahnsalat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kongnamul_muchim",
+   "name": "Kongnamul muchim",
+   "aliases": [
+    "Bean sprout salad",
+    "Soybean sprout salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sprout_salad",
+   "name": "Sprout salad",
+   "aliases": [
+    "Moong sprout salad",
+    "Mung bean sprout salad",
+    "Sprouts salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yam_khai_dao",
+   "name": "Yam khai dao",
+   "aliases": [
+    "Fried egg salad",
+    "Yum kai dao"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nam_khao",
+   "name": "Nam khao",
+   "aliases": [
+    "Crispy rice salad",
+    "Naem khao",
+    "Yam naem khao thot",
+    "Nam khao tod"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tam_taeng",
+   "name": "Tam taeng",
+   "aliases": [
+    "Cucumber som tam",
+    "Tam taeng kwa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spaghetti_salad",
+   "name": "Spaghetti salad",
+   "aliases": [
+    "Spaghetti pasta salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "perfection_salad",
+   "name": "Perfection salad",
+   "aliases": [
+    "Perfection gelatin salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pomegranate_bracelet_salad",
+   "name": "Pomegranate bracelet salad",
+   "aliases": [
+    "Garnet bracelet salad",
+    "Granatovy braslet"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tbilisi_salad",
+   "name": "Tbilisi salad",
+   "aliases": [
+    "Salat Tbilisi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "italiensk_salat",
+   "name": "Italiensk salat",
+   "aliases": [
+    "Norwegian Italian salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ensalada_de_manzana",
+   "name": "Ensalada de manzana",
+   "aliases": [
+    "Mexican apple salad",
+    "Ensalada de manzana navideña"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ensalada_de_gallina",
+   "name": "Ensalada de gallina",
+   "aliases": [
+    "Venezuelan chicken salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ghanaian_salad",
+   "name": "Ghanaian salad",
+   "aliases": [
+    "Ghana salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "daikon_salad",
+   "name": "Daikon salad",
+   "aliases": [
+    "Daikon radish salad"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "turkey_salad",
+   "name": "Turkey salad",
+   "aliases": [
+    "Leftover turkey salad"
+   ],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Shrimp cocktail",
+   "note": "an appetizer, not a salad"
+  },
+  {
+   "name": "Prawn cocktail",
+   "note": "an appetizer, not a salad"
+  },
+  {
+   "name": "Dandelion",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Salad",
+   "note": "generic; name a kind"
+  },
+  {
+   "name": "Ensalada",
+   "note": "generic Spanish word for salad"
+  },
+  {
+   "name": "Salade",
+   "note": "generic French word for salad"
+  },
+  {
+   "name": "Vinaigrette",
+   "note": "a dressing (the beet salad is Vinegret)"
+  },
+  {
+   "name": "Ranch",
+   "note": "a dressing"
+  },
+  {
+   "name": "Ranch dressing",
+   "note": "a dressing"
+  },
+  {
+   "name": "Thousand Island",
+   "note": "a dressing"
+  },
+  {
+   "name": "Thousand Island dressing",
+   "note": "a dressing"
+  },
+  {
+   "name": "Italian dressing",
+   "note": "a dressing"
+  },
+  {
+   "name": "French dressing",
+   "note": "a dressing"
+  },
+  {
+   "name": "Blue cheese dressing",
+   "note": "a dressing"
+  },
+  {
+   "name": "Caesar dressing",
+   "note": "a dressing"
+  },
+  {
+   "name": "Green goddess dressing",
+   "note": "a dressing"
+  },
+  {
+   "name": "Honey mustard",
+   "note": "a dressing"
+  },
+  {
+   "name": "Balsamic vinegar",
+   "note": "a condiment"
+  },
+  {
+   "name": "Balsamic vinaigrette",
+   "note": "a dressing"
+  },
+  {
+   "name": "Mayonnaise",
+   "note": "a condiment"
+  },
+  {
+   "name": "Croutons",
+   "note": "a topping"
+  },
+  {
+   "name": "Lettuce",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Iceberg lettuce",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Romaine",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Romaine lettuce",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Arugula",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Rocket",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Spinach",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Kale",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Cabbage",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Tomato",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Cucumber",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Carrot",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Avocado",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Feta",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Mozzarella",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Lamb's lettuce",
+   "note": "a salad green (corn salad plant), not a dish"
+  },
+  {
+   "name": "Mache",
+   "note": "a salad green, not a dish"
+  },
+  {
+   "name": "Salsa",
+   "note": "a sauce"
+  },
+  {
+   "name": "Salsa verde",
+   "note": "a sauce"
+  },
+  {
+   "name": "Chimichurri",
+   "note": "a sauce"
+  },
+  {
+   "name": "Guacamole",
+   "note": "a dip"
+  },
+  {
+   "name": "Hummus",
+   "note": "a dip"
+  },
+  {
+   "name": "Tzatziki",
+   "note": "a yogurt sauce or dip"
+  },
+  {
+   "name": "Taramasalata",
+   "note": "a fish roe dip"
+  },
+  {
+   "name": "Pesto",
+   "note": "a sauce"
+  },
+  {
+   "name": "Ceviche",
+   "note": "a raw seafood dish, not a salad"
+  },
+  {
+   "name": "Poke",
+   "note": "a raw fish dish, not a salad"
+  },
+  {
+   "name": "Poke bowl",
+   "note": "a rice bowl dish"
+  },
+  {
+   "name": "Buddha bowl",
+   "note": "a bowl meal"
+  },
+  {
+   "name": "Grain bowl",
+   "note": "a bowl meal"
+  },
+  {
+   "name": "Burrito bowl",
+   "note": "a bowl meal"
+  },
+  {
+   "name": "Sushi",
+   "note": "not a salad"
+  },
+  {
+   "name": "Sashimi",
+   "note": "not a salad"
+  },
+  {
+   "name": "Carpaccio",
+   "note": "not a salad"
+  },
+  {
+   "name": "Tartare",
+   "note": "not a salad"
+  },
+  {
+   "name": "Gazpacho",
+   "note": "a cold soup, not a salad"
+  },
+  {
+   "name": "Salmorejo",
+   "note": "a cold soup"
+  },
+  {
+   "name": "Vichyssoise",
+   "note": "a cold soup"
+  },
+  {
+   "name": "Kimchi",
+   "note": "a fermented side dish"
+  },
+  {
+   "name": "Sauerkraut",
+   "note": "a fermented side dish"
+  },
+  {
+   "name": "Pickles",
+   "note": "a preserved side"
+  },
+  {
+   "name": "Atchara",
+   "note": "a pickle"
+  },
+  {
+   "name": "Chutney",
+   "note": "a condiment"
+  },
+  {
+   "name": "Relish",
+   "note": "a condiment"
+  },
+  {
+   "name": "Sandwich",
+   "note": "not a salad"
+  },
+  {
+   "name": "Wrap",
+   "note": "not a salad"
+  },
+  {
+   "name": "Lettuce wrap",
+   "note": "not a salad"
+  },
+  {
+   "name": "Spring roll",
+   "note": "not a salad"
+  },
+  {
+   "name": "Summer roll",
+   "note": "not a salad"
+  },
+  {
+   "name": "Gỏi cuốn",
+   "note": "fresh spring rolls, not a salad"
+  },
+  {
+   "name": "Soup",
+   "note": "not a salad"
+  },
+  {
+   "name": "Stew",
+   "note": "not a salad"
+  },
+  {
+   "name": "Smoothie",
+   "note": "not a salad"
+  },
+  {
+   "name": "Salami",
+   "note": "a cured sausage, not a salad"
+  },
+  {
+   "name": "Salad bar",
+   "note": "a buffet, not a salad"
+  },
+  {
+   "name": "Salad fork",
+   "note": "a utensil"
+  },
+  {
+   "name": "Salad spinner",
+   "note": "a utensil"
+  },
+  {
+   "name": "Salad days",
+   "note": "an idiom"
+  },
+  {
+   "name": "Salad tongs",
+   "note": "a utensil"
+  },
+  {
+   "name": "Bruschetta",
+   "note": "an appetizer, not a salad"
+  },
+  {
+   "name": "Antipasto",
+   "note": "a platter (Antipasto salad counts)"
+  },
+  {
+   "name": "Mezze",
+   "note": "a selection of small dishes"
+  },
+  {
+   "name": "Crudités",
+   "note": "a raw vegetable platter"
+  },
+  {
+   "name": "Shepherd's pie",
+   "note": "a pie (Shepherd's salad counts)"
+  },
+  {
+   "name": "Cobbler",
+   "note": "a dessert"
+  },
+  {
+   "name": "Trifle",
+   "note": "a dessert"
+  },
+  {
+   "name": "Parfait",
+   "note": "a dessert"
+  },
+  {
+   "name": "Pudding",
+   "note": "a dessert"
+  },
+  {
+   "name": "Seven-layer dip",
+   "note": "a dip (Seven-layer salad counts)"
+  },
+  {
+   "name": "Bean dip",
+   "note": "a dip"
+  },
+  {
+   "name": "Falafel",
+   "note": "not a salad"
+  },
+  {
+   "name": "Shawarma",
+   "note": "not a salad"
+  },
+  {
+   "name": "Moussaka",
+   "note": "not a salad"
+  },
+  {
+   "name": "Spanakopita",
+   "note": "not a salad"
+  },
+  {
+   "name": "Taco",
+   "note": "not a salad (Taco salad counts)"
+  },
+  {
+   "name": "Nachos",
+   "note": "not a salad"
+  },
+  {
+   "name": "Quesadilla",
+   "note": "not a salad"
+  },
+  {
+   "name": "Pasta primavera",
+   "note": "a hot pasta dish"
+  },
+  {
+   "name": "Mashed potatoes",
+   "note": "a side, not a salad"
+  },
+  {
+   "name": "Baked potato",
+   "note": "not a salad"
+  },
+  {
+   "name": "French fries",
+   "note": "not a salad"
+  },
+  {
+   "name": "Fruit",
+   "note": "generic"
+  },
+  {
+   "name": "Fruit cup",
+   "note": "a snack"
+  },
+  {
+   "name": "Fruit platter",
+   "note": "a platter"
+  },
+  {
+   "name": "Papaya",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Mango",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Greek yogurt",
+   "note": "a dairy product"
+  },
+  {
+   "name": "Waldorf Astoria",
+   "note": "a hotel (Waldorf salad counts)"
+  },
+  {
+   "name": "Julius Caesar",
+   "note": "a person"
+  },
+  {
+   "name": "Tabasco",
+   "note": "a sauce"
+  },
+  {
+   "name": "Coleslaw dressing",
+   "note": "a dressing"
+  },
+  {
+   "name": "Chaat",
+   "note": "a snack category"
+  },
+  {
+   "name": "Pakora",
+   "note": "a fritter"
+  },
+  {
+   "name": "Samosa",
+   "note": "a pastry"
+  },
+  {
+   "name": "Tuna melt",
+   "note": "a sandwich"
+  },
+  {
+   "name": "Egg sandwich",
+   "note": "a sandwich"
+  },
+  {
+   "name": "Deviled eggs",
+   "note": "an appetizer"
+  },
+  {
+   "name": "Chicken nuggets",
+   "note": "not a salad"
+  },
+  {
+   "name": "Steak",
+   "note": "not a salad"
+  },
+  {
+   "name": "Lasagna",
+   "note": "not a salad"
+  },
+  {
+   "name": "Dal",
+   "note": "a lentil dish"
+  },
+  {
+   "name": "Gumbo",
+   "note": "a stew"
+  },
+  {
+   "name": "Coleslaw sandwich",
+   "note": "a sandwich"
+  },
+  {
+   "name": "Zoodles",
+   "note": "vegetable noodles, not a salad"
+  },
+  {
+   "name": "Spiralized zucchini",
+   "note": "not a salad"
+  },
+  {
+   "name": "Edamame",
+   "note": "a snack"
+  },
+  {
+   "name": "Bean sprouts",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Nori",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Microgreens",
+   "note": "an ingredient"
+  }
+ ],
+ "unsure": [
+  "Raita",
+  "Pico de gallo (salsa or salad)",
+  "Baba ghanoush (dip)",
+  "Caponata (relish or salad)",
+  "Fruit cocktail",
+  "Side salad (generic)",
+  "Corn salad (also the plant lamb's lettuce)",
+  "Kinilaw (raw fish dish)",
+  "Chakalaka (relish)",
+  "Coronation chicken",
+  "Fruit chaat",
+  "Goma-ae (dressed vegetable side)",
+  "Vinagrete (Brazilian salsa)",
+  "Mast-o-khiar"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_salads",
+  "https://en.wikipedia.org/wiki/Salad"
+ ]
+}

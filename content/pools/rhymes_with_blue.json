@@ -1,0 +1,1679 @@
+{
+ "promptId": "rhymes_with_blue",
+ "entries": [
+  {
+   "id": "true",
+   "name": "True",
+   "aliases": [],
+   "fam": 5
+  },
+  {
+   "id": "new",
+   "name": "New",
+   "aliases": [],
+   "fam": 5
+  },
+  {
+   "id": "you",
+   "name": "You",
+   "aliases": [],
+   "fam": 5
+  },
+  {
+   "id": "shoe",
+   "name": "Shoe",
+   "aliases": [],
+   "fam": 5
+  },
+  {
+   "id": "glue",
+   "name": "Glue",
+   "aliases": [],
+   "fam": 5
+  },
+  {
+   "id": "two",
+   "name": "Two",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "too",
+   "name": "Too",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "to",
+   "name": "To",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "do",
+   "name": "Do",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "zoo",
+   "name": "Zoo",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "clue",
+   "name": "Clue",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "crew",
+   "name": "Crew",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "flew",
+   "name": "Flew",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "grew",
+   "name": "Grew",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "knew",
+   "name": "Knew",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "who",
+   "name": "Who",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "through",
+   "name": "Through",
+   "aliases": [
+    "thru"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "threw",
+   "name": "Threw",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "view",
+   "name": "View",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "few",
+   "name": "Few",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "chew",
+   "name": "Chew",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "boo",
+   "name": "Boo",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "moo",
+   "name": "Moo",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "drew",
+   "name": "Drew",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "stew",
+   "name": "Stew",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "due",
+   "name": "Due",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "sue",
+   "name": "Sue",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "flu",
+   "name": "Flu",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "dew",
+   "name": "Dew",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "goo",
+   "name": "Goo",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "brew",
+   "name": "Brew",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "screw",
+   "name": "Screw",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "shoo",
+   "name": "Shoo",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "woo",
+   "name": "Woo",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "coo",
+   "name": "Coo",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "queue",
+   "name": "Queue",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "cue",
+   "name": "Cue",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "hue",
+   "name": "Hue",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "canoe",
+   "name": "Canoe",
+   "aliases": [
+    "cannoe"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tattoo",
+   "name": "Tattoo",
+   "aliases": [
+    "tatoo",
+    "tattoe"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "kangaroo",
+   "name": "Kangaroo",
+   "aliases": [
+    "kangeroo",
+    "kangaru"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "shampoo",
+   "name": "Shampoo",
+   "aliases": [
+    "shampo"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bamboo",
+   "name": "Bamboo",
+   "aliases": [
+    "bambo"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "taboo",
+   "name": "Taboo",
+   "aliases": [
+    "tabu"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "review",
+   "name": "Review",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "pursue",
+   "name": "Pursue",
+   "aliases": [
+    "persue"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "avenue",
+   "name": "Avenue",
+   "aliases": [
+    "avenu"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "barbecue",
+   "name": "Barbecue",
+   "aliases": [
+    "barbeque",
+    "barbaque"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "interview",
+   "name": "Interview",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "ewe",
+   "name": "Ewe",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "yew",
+   "name": "Yew",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "gnu",
+   "name": "Gnu",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "loo",
+   "name": "Loo",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "pew",
+   "name": "Pew",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "undo",
+   "name": "Undo",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "renew",
+   "name": "Renew",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "debut",
+   "name": "Debut",
+   "aliases": [
+    "début"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "adieu",
+   "name": "Adieu",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "kazoo",
+   "name": "Kazoo",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "cockatoo",
+   "name": "Cockatoo",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "rendezvous",
+   "name": "Rendezvous",
+   "aliases": [
+    "rendevous",
+    "rendezvouz"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "overdue",
+   "name": "Overdue",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "construe",
+   "name": "Construe",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "subdue",
+   "name": "Subdue",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "accrue",
+   "name": "Accrue",
+   "aliases": [
+    "acrue"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ensue",
+   "name": "Ensue",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "untrue",
+   "name": "Untrue",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "outdo",
+   "name": "Outdo",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "redo",
+   "name": "Redo",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "spew",
+   "name": "Spew",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "skew",
+   "name": "Skew",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "slew",
+   "name": "Slew",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "shrew",
+   "name": "Shrew",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "strew",
+   "name": "Strew",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "phew",
+   "name": "Phew",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "whew",
+   "name": "Whew",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "caribou",
+   "name": "Caribou",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "honeydew",
+   "name": "Honeydew",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "revenue",
+   "name": "Revenue",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "preview",
+   "name": "Preview",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "hew",
+   "name": "Hew",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "mew",
+   "name": "Mew",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "rue",
+   "name": "Rue",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "roux",
+   "name": "Roux",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "lieu",
+   "name": "Lieu",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "coup",
+   "name": "Coup",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "poo",
+   "name": "Poo",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "pooh",
+   "name": "Pooh",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ooh",
+   "name": "Ooh",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "nu",
+   "name": "Nu",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "mu",
+   "name": "Mu",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "flue",
+   "name": "Flue",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "imbue",
+   "name": "Imbue",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "eschew",
+   "name": "Eschew",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "askew",
+   "name": "Askew",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "anew",
+   "name": "Anew",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ado",
+   "name": "Ado",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "undue",
+   "name": "Undue",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "withdrew",
+   "name": "Withdrew",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "outgrew",
+   "name": "Outgrew",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "unglue",
+   "name": "Unglue",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "unscrew",
+   "name": "Unscrew",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "misconstrue",
+   "name": "Misconstrue",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "residue",
+   "name": "Residue",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "hullabaloo",
+   "name": "Hullabaloo",
+   "aliases": [
+    "hullaballoo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "peekaboo",
+   "name": "Peekaboo",
+   "aliases": [
+    "peek-a-boo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bugaboo",
+   "name": "Bugaboo",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ballyhoo",
+   "name": "Ballyhoo",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "buckaroo",
+   "name": "Buckaroo",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "didgeridoo",
+   "name": "Didgeridoo",
+   "aliases": [
+    "didjeridoo",
+    "didgeridu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tiramisu",
+   "name": "Tiramisu",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "vindaloo",
+   "name": "Vindaloo",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "fondue",
+   "name": "Fondue",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ragout",
+   "name": "Ragout",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "boohoo",
+   "name": "Boohoo",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "yahoo",
+   "name": "Yahoo",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "achoo",
+   "name": "Achoo",
+   "aliases": [
+    "ahchoo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "snafu",
+   "name": "Snafu",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "horseshoe",
+   "name": "Horseshoe",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "snowshoe",
+   "name": "Snowshoe",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "corkscrew",
+   "name": "Corkscrew",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "breakthrough",
+   "name": "Breakthrough",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "walkthrough",
+   "name": "Walkthrough",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "overview",
+   "name": "Overview",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "worldview",
+   "name": "Worldview",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "hairdo",
+   "name": "Hairdo",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "hitherto",
+   "name": "Hitherto",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ingenue",
+   "name": "Ingenue",
+   "aliases": [
+    "ingénue"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "overthrew",
+   "name": "Overthrew",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "overdo",
+   "name": "Overdo",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "superglue",
+   "name": "Superglue",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "revue",
+   "name": "Revue",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "skidoo",
+   "name": "Skidoo",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "wahoo",
+   "name": "Wahoo",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "kinkajou",
+   "name": "Kinkajou",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "callaloo",
+   "name": "Callaloo",
+   "aliases": [
+    "calalloo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "boogaloo",
+   "name": "Boogaloo",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "switcheroo",
+   "name": "Switcheroo",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "aircrew",
+   "name": "Aircrew",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "gumshoe",
+   "name": "Gumshoe",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "thumbscrew",
+   "name": "Thumbscrew",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "retinue",
+   "name": "Retinue",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "thew",
+   "name": "Thew",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "smew",
+   "name": "Smew",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sprue",
+   "name": "Sprue",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "krewe",
+   "name": "Krewe",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "moue",
+   "name": "Moue",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sou",
+   "name": "Sou",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "choux",
+   "name": "Choux",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "halloo",
+   "name": "Halloo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "wazoo",
+   "name": "Wazoo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bedew",
+   "name": "Bedew",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bestrew",
+   "name": "Bestrew",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "beshrew",
+   "name": "Beshrew",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "endue",
+   "name": "Endue",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "miscue",
+   "name": "Miscue",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "airscrew",
+   "name": "Airscrew",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jackscrew",
+   "name": "Jackscrew",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "setscrew",
+   "name": "Setscrew",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sundew",
+   "name": "Sundew",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mildew",
+   "name": "Mildew",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "overshoe",
+   "name": "Overshoe",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "overflew",
+   "name": "Overflew",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "overgrew",
+   "name": "Overgrew",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "overdrew",
+   "name": "Overdrew",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "parvenu",
+   "name": "Parvenu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ormolu",
+   "name": "Ormolu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "marabou",
+   "name": "Marabou",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tinamou",
+   "name": "Tinamou",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "feverfew",
+   "name": "Feverfew",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "amadou",
+   "name": "Amadou",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "babassu",
+   "name": "Babassu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "wallaroo",
+   "name": "Wallaroo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "wanderoo",
+   "name": "Wanderoo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jackaroo",
+   "name": "Jackaroo",
+   "aliases": [
+    "jackeroo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jillaroo",
+   "name": "Jillaroo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gentoo",
+   "name": "Gentoo",
+   "aliases": [],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Blue",
+   "note": "the prompt word itself"
+  },
+  {
+   "name": "Blues",
+   "note": "not a rhyme (extra s sound)"
+  },
+  {
+   "name": "Bloo",
+   "note": "not a word"
+  },
+  {
+   "name": "Blu",
+   "note": "not a word"
+  },
+  {
+   "name": "Bleu",
+   "note": "French spelling, not an English word"
+  },
+  {
+   "name": "Food",
+   "note": "ends in a d sound, not a full rhyme"
+  },
+  {
+   "name": "Mood",
+   "note": "ends in a d sound, not a full rhyme"
+  },
+  {
+   "name": "Rude",
+   "note": "ends in a d sound, not a full rhyme"
+  },
+  {
+   "name": "Boot",
+   "note": "ends in a t sound, not a full rhyme"
+  },
+  {
+   "name": "Root",
+   "note": "ends in a t sound, not a full rhyme"
+  },
+  {
+   "name": "Fruit",
+   "note": "ends in a t sound, not a full rhyme"
+  },
+  {
+   "name": "Suit",
+   "note": "ends in a t sound, not a full rhyme"
+  },
+  {
+   "name": "Shoot",
+   "note": "ends in a t sound, not a full rhyme"
+  },
+  {
+   "name": "Soup",
+   "note": "ends in a p sound, not a full rhyme"
+  },
+  {
+   "name": "Group",
+   "note": "ends in a p sound, not a full rhyme"
+  },
+  {
+   "name": "Loop",
+   "note": "ends in a p sound, not a full rhyme"
+  },
+  {
+   "name": "Cool",
+   "note": "ends in an l sound, not a full rhyme"
+  },
+  {
+   "name": "Tool",
+   "note": "ends in an l sound, not a full rhyme"
+  },
+  {
+   "name": "School",
+   "note": "ends in an l sound, not a full rhyme"
+  },
+  {
+   "name": "Pool",
+   "note": "ends in an l sound, not a full rhyme"
+  },
+  {
+   "name": "Rule",
+   "note": "ends in an l sound, not a full rhyme"
+  },
+  {
+   "name": "Fool",
+   "note": "ends in an l sound, not a full rhyme"
+  },
+  {
+   "name": "Moon",
+   "note": "ends in an n sound, not a full rhyme"
+  },
+  {
+   "name": "Soon",
+   "note": "ends in an n sound, not a full rhyme"
+  },
+  {
+   "name": "Spoon",
+   "note": "ends in an n sound, not a full rhyme"
+  },
+  {
+   "name": "Noon",
+   "note": "ends in an n sound, not a full rhyme"
+  },
+  {
+   "name": "Tune",
+   "note": "ends in an n sound, not a full rhyme"
+  },
+  {
+   "name": "Dune",
+   "note": "ends in an n sound, not a full rhyme"
+  },
+  {
+   "name": "Room",
+   "note": "ends in an m sound, not a full rhyme"
+  },
+  {
+   "name": "Doom",
+   "note": "ends in an m sound, not a full rhyme"
+  },
+  {
+   "name": "Bloom",
+   "note": "ends in an m sound, not a full rhyme"
+  },
+  {
+   "name": "Boom",
+   "note": "ends in an m sound, not a full rhyme"
+  },
+  {
+   "name": "Zoom",
+   "note": "ends in an m sound, not a full rhyme"
+  },
+  {
+   "name": "Move",
+   "note": "ends in a v sound, not a full rhyme"
+  },
+  {
+   "name": "Groove",
+   "note": "ends in a v sound, not a full rhyme"
+  },
+  {
+   "name": "Prove",
+   "note": "ends in a v sound, not a full rhyme"
+  },
+  {
+   "name": "Lose",
+   "note": "ends in a z sound, not a full rhyme"
+  },
+  {
+   "name": "Choose",
+   "note": "ends in a z sound, not a full rhyme"
+  },
+  {
+   "name": "News",
+   "note": "ends in a z sound, not a full rhyme"
+  },
+  {
+   "name": "Use",
+   "note": "ends in a z sound, not a full rhyme"
+  },
+  {
+   "name": "Book",
+   "note": "different vowel"
+  },
+  {
+   "name": "Look",
+   "note": "different vowel"
+  },
+  {
+   "name": "Good",
+   "note": "different vowel"
+  },
+  {
+   "name": "Wood",
+   "note": "different vowel"
+  },
+  {
+   "name": "Could",
+   "note": "different vowel"
+  },
+  {
+   "name": "Should",
+   "note": "different vowel"
+  },
+  {
+   "name": "Would",
+   "note": "different vowel"
+  },
+  {
+   "name": "Hood",
+   "note": "different vowel"
+  },
+  {
+   "name": "Foot",
+   "note": "different vowel"
+  },
+  {
+   "name": "Put",
+   "note": "different vowel"
+  },
+  {
+   "name": "Go",
+   "note": "different vowel (oh)"
+  },
+  {
+   "name": "No",
+   "note": "different vowel (oh)"
+  },
+  {
+   "name": "So",
+   "note": "different vowel (oh)"
+  },
+  {
+   "name": "Though",
+   "note": "different vowel (oh), not through"
+  },
+  {
+   "name": "Dough",
+   "note": "different vowel (oh)"
+  },
+  {
+   "name": "Tough",
+   "note": "different vowel"
+  },
+  {
+   "name": "Rough",
+   "note": "different vowel"
+  },
+  {
+   "name": "Cough",
+   "note": "different vowel"
+  },
+  {
+   "name": "Bough",
+   "note": "different vowel (ow)"
+  },
+  {
+   "name": "Sew",
+   "note": "rhymes with so, not sue"
+  },
+  {
+   "name": "Shew",
+   "note": "archaic spelling of show, said like show"
+  },
+  {
+   "name": "Sow",
+   "note": "different vowel"
+  },
+  {
+   "name": "Toe",
+   "note": "different vowel"
+  },
+  {
+   "name": "Tow",
+   "note": "different vowel"
+  },
+  {
+   "name": "Hoe",
+   "note": "different vowel"
+  },
+  {
+   "name": "Foe",
+   "note": "different vowel"
+  },
+  {
+   "name": "Low",
+   "note": "different vowel"
+  },
+  {
+   "name": "Show",
+   "note": "different vowel"
+  },
+  {
+   "name": "Snow",
+   "note": "different vowel"
+  },
+  {
+   "name": "Throw",
+   "note": "different vowel; threw rhymes"
+  },
+  {
+   "name": "Know",
+   "note": "different vowel; knew rhymes"
+  },
+  {
+   "name": "Row",
+   "note": "different vowel"
+  },
+  {
+   "name": "Crow",
+   "note": "different vowel; crew rhymes"
+  },
+  {
+   "name": "Grow",
+   "note": "different vowel; grew rhymes"
+  },
+  {
+   "name": "Flow",
+   "note": "different vowel; flew rhymes"
+  },
+  {
+   "name": "Blow",
+   "note": "different vowel"
+  },
+  {
+   "name": "Owe",
+   "note": "different vowel"
+  },
+  {
+   "name": "Oh",
+   "note": "different vowel"
+  },
+  {
+   "name": "Doe",
+   "note": "different vowel"
+  },
+  {
+   "name": "Bow",
+   "note": "different vowel"
+  },
+  {
+   "name": "Cow",
+   "note": "different vowel"
+  },
+  {
+   "name": "Now",
+   "note": "different vowel"
+  },
+  {
+   "name": "How",
+   "note": "different vowel"
+  },
+  {
+   "name": "Wow",
+   "note": "different vowel"
+  },
+  {
+   "name": "Boy",
+   "note": "different vowel"
+  },
+  {
+   "name": "Toy",
+   "note": "different vowel"
+  },
+  {
+   "name": "Joy",
+   "note": "different vowel"
+  },
+  {
+   "name": "Buy",
+   "note": "different vowel"
+  },
+  {
+   "name": "Bye",
+   "note": "different vowel"
+  },
+  {
+   "name": "High",
+   "note": "different vowel"
+  },
+  {
+   "name": "Sky",
+   "note": "different vowel"
+  },
+  {
+   "name": "Tie",
+   "note": "different vowel"
+  },
+  {
+   "name": "My",
+   "note": "different vowel"
+  },
+  {
+   "name": "Sea",
+   "note": "different vowel"
+  },
+  {
+   "name": "Bee",
+   "note": "different vowel"
+  },
+  {
+   "name": "Me",
+   "note": "different vowel"
+  },
+  {
+   "name": "Free",
+   "note": "different vowel"
+  },
+  {
+   "name": "Tree",
+   "note": "different vowel"
+  },
+  {
+   "name": "Day",
+   "note": "different vowel"
+  },
+  {
+   "name": "Say",
+   "note": "different vowel"
+  },
+  {
+   "name": "Way",
+   "note": "different vowel"
+  },
+  {
+   "name": "Grey",
+   "note": "different vowel"
+  },
+  {
+   "name": "Gray",
+   "note": "different vowel"
+  },
+  {
+   "name": "Red",
+   "note": "a color, not a rhyme"
+  },
+  {
+   "name": "Green",
+   "note": "a color, not a rhyme"
+  },
+  {
+   "name": "Yellow",
+   "note": "a color, not a rhyme"
+  },
+  {
+   "name": "Purple",
+   "note": "a color, not a rhyme"
+  },
+  {
+   "name": "Navy",
+   "note": "a color, not a rhyme"
+  },
+  {
+   "name": "Azure",
+   "note": "a color, not a rhyme"
+  },
+  {
+   "name": "Cyan",
+   "note": "a color, not a rhyme"
+  },
+  {
+   "name": "Teal",
+   "note": "a color, not a rhyme"
+  },
+  {
+   "name": "Indigo",
+   "note": "ends in oh, not oo"
+  },
+  {
+   "name": "Sapphire",
+   "note": "not a rhyme"
+  },
+  {
+   "name": "Hugh",
+   "note": "a name"
+  },
+  {
+   "name": "Lou",
+   "note": "a name"
+  },
+  {
+   "name": "Stu",
+   "note": "a name"
+  },
+  {
+   "name": "Andrew",
+   "note": "a name"
+  },
+  {
+   "name": "Prue",
+   "note": "a name"
+  },
+  {
+   "name": "Peru",
+   "note": "a place name"
+  },
+  {
+   "name": "Timbuktu",
+   "note": "a place name"
+  },
+  {
+   "name": "Kalamazoo",
+   "note": "a place name"
+  },
+  {
+   "name": "Honolulu",
+   "note": "a place name"
+  },
+  {
+   "name": "Kathmandu",
+   "note": "a place name"
+  },
+  {
+   "name": "Katmandu",
+   "note": "a place name"
+  },
+  {
+   "name": "Xanadu",
+   "note": "a place name"
+  },
+  {
+   "name": "Corfu",
+   "note": "a place name"
+  },
+  {
+   "name": "Sioux",
+   "note": "a name of a people"
+  },
+  {
+   "name": "Zulu",
+   "note": "a name of a people"
+  },
+  {
+   "name": "Hindu",
+   "note": "a proper noun"
+  },
+  {
+   "name": "Pikachu",
+   "note": "a made-up name"
+  },
+  {
+   "name": "Winnie the Pooh",
+   "note": "a name"
+  },
+  {
+   "name": "Scooby-Doo",
+   "note": "a name"
+  },
+  {
+   "name": "Yoo-hoo",
+   "note": "a brand name"
+  },
+  {
+   "name": "Mountain Dew",
+   "note": "a brand name"
+  }
+ ],
+ "unsure": [
+  "Blew (homophone of blue; an identical rhyme)",
+  "Menu",
+  "Issue",
+  "Tissue",
+  "Value",
+  "Statue",
+  "Virtue",
+  "Venue",
+  "Rescue",
+  "Nephew",
+  "Argue",
+  "Curfew",
+  "Guru",
+  "Tofu",
+  "Emu",
+  "Haiku",
+  "Igloo",
+  "Voodoo",
+  "Tutu",
+  "Cuckoo",
+  "Cashew",
+  "Into",
+  "Continue",
+  "Milieu"
+ ],
+ "sources": [
+  "https://www.rhymezone.com/r/rhyme.cgi?Word=blue&typeofrhyme=perfect"
+ ]
+}

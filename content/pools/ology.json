@@ -1,0 +1,2063 @@
+{
+ "promptId": "ology",
+ "entries": [
+  {
+   "id": "biology",
+   "name": "Biology",
+   "aliases": [],
+   "fam": 5
+  },
+  {
+   "id": "psychology",
+   "name": "Psychology",
+   "aliases": [],
+   "fam": 5
+  },
+  {
+   "id": "geology",
+   "name": "Geology",
+   "aliases": [],
+   "fam": 5
+  },
+  {
+   "id": "sociology",
+   "name": "Sociology",
+   "aliases": [],
+   "fam": 5
+  },
+  {
+   "id": "archaeology",
+   "name": "Archaeology",
+   "aliases": [
+    "archeology"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "zoology",
+   "name": "Zoology",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "anthropology",
+   "name": "Anthropology",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "theology",
+   "name": "Theology",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "ecology",
+   "name": "Ecology",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "astrology",
+   "name": "Astrology",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "technology",
+   "name": "Technology",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "mythology",
+   "name": "Mythology",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "criminology",
+   "name": "Criminology",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "meteorology",
+   "name": "Meteorology",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "cardiology",
+   "name": "Cardiology",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "neurology",
+   "name": "Neurology",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "radiology",
+   "name": "Radiology",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "oncology",
+   "name": "Oncology",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "dermatology",
+   "name": "Dermatology",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "paleontology",
+   "name": "Paleontology",
+   "aliases": [
+    "palaeontology"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "entomology",
+   "name": "Entomology",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "ornithology",
+   "name": "Ornithology",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "physiology",
+   "name": "Physiology",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "pathology",
+   "name": "Pathology",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "microbiology",
+   "name": "Microbiology",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "etymology",
+   "name": "Etymology",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "cosmology",
+   "name": "Cosmology",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "gynecology",
+   "name": "Gynecology",
+   "aliases": [
+    "gynaecology"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "immunology",
+   "name": "Immunology",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "pharmacology",
+   "name": "Pharmacology",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "toxicology",
+   "name": "Toxicology",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "seismology",
+   "name": "Seismology",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "volcanology",
+   "name": "Volcanology",
+   "aliases": [
+    "vulcanology"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "urology",
+   "name": "Urology",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "gerontology",
+   "name": "Gerontology",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "virology",
+   "name": "Virology",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "hematology",
+   "name": "Hematology",
+   "aliases": [
+    "haematology"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "endocrinology",
+   "name": "Endocrinology",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "epidemiology",
+   "name": "Epidemiology",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "ophthalmology",
+   "name": "Ophthalmology",
+   "aliases": [
+    "opthalmology"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "gastroenterology",
+   "name": "Gastroenterology",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "egyptology",
+   "name": "Egyptology",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "musicology",
+   "name": "Musicology",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "ichthyology",
+   "name": "Ichthyology",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "herpetology",
+   "name": "Herpetology",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "mycology",
+   "name": "Mycology",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "bacteriology",
+   "name": "Bacteriology",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "kinesiology",
+   "name": "Kinesiology",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "methodology",
+   "name": "Methodology",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "chronology",
+   "name": "Chronology",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "terminology",
+   "name": "Terminology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ufology",
+   "name": "Ufology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "cryptozoology",
+   "name": "Cryptozoology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "parapsychology",
+   "name": "Parapsychology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "numerology",
+   "name": "Numerology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "graphology",
+   "name": "Graphology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "phrenology",
+   "name": "Phrenology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "astrobiology",
+   "name": "Astrobiology",
+   "aliases": [
+    "exobiology"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hydrology",
+   "name": "Hydrology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "climatology",
+   "name": "Climatology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "oceanology",
+   "name": "Oceanology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "glaciology",
+   "name": "Glaciology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "limnology",
+   "name": "Limnology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "speleology",
+   "name": "Speleology",
+   "aliases": [
+    "spelaeology"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "petrology",
+   "name": "Petrology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "gemology",
+   "name": "Gemology",
+   "aliases": [
+    "gemmology"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "horology",
+   "name": "Horology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "campanology",
+   "name": "Campanology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "vexillology",
+   "name": "Vexillology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "cytology",
+   "name": "Cytology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "histology",
+   "name": "Histology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "embryology",
+   "name": "Embryology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "osteology",
+   "name": "Osteology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "anesthesiology",
+   "name": "Anesthesiology",
+   "aliases": [
+    "anaesthesiology"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "audiology",
+   "name": "Audiology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "nephrology",
+   "name": "Nephrology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "rheumatology",
+   "name": "Rheumatology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "pulmonology",
+   "name": "Pulmonology",
+   "aliases": [
+    "pneumology"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "otolaryngology",
+   "name": "Otolaryngology",
+   "aliases": [
+    "otorhinolaryngology"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "proctology",
+   "name": "Proctology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "andrology",
+   "name": "Andrology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "neonatology",
+   "name": "Neonatology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "traumatology",
+   "name": "Traumatology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "odontology",
+   "name": "Odontology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "periodontology",
+   "name": "Periodontology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "endodontology",
+   "name": "Endodontology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "serology",
+   "name": "Serology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "parasitology",
+   "name": "Parasitology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "primatology",
+   "name": "Primatology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "cetology",
+   "name": "Cetology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "malacology",
+   "name": "Malacology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "conchology",
+   "name": "Conchology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "arachnology",
+   "name": "Arachnology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "myrmecology",
+   "name": "Myrmecology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "lepidopterology",
+   "name": "Lepidopterology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "dendrology",
+   "name": "Dendrology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "phycology",
+   "name": "Phycology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bryology",
+   "name": "Bryology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pteridology",
+   "name": "Pteridology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lichenology",
+   "name": "Lichenology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "palynology",
+   "name": "Palynology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pomology",
+   "name": "Pomology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "oenology",
+   "name": "Oenology",
+   "aliases": [
+    "enology"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ethology",
+   "name": "Ethology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "phenology",
+   "name": "Phenology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "paleoanthropology",
+   "name": "Paleoanthropology",
+   "aliases": [
+    "palaeoanthropology"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "paleoclimatology",
+   "name": "Paleoclimatology",
+   "aliases": [
+    "palaeoclimatology"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "paleobiology",
+   "name": "Paleobiology",
+   "aliases": [
+    "palaeobiology"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "paleoecology",
+   "name": "Paleoecology",
+   "aliases": [
+    "palaeoecology"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "micropaleontology",
+   "name": "Micropaleontology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ichnology",
+   "name": "Ichnology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "geomorphology",
+   "name": "Geomorphology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "sedimentology",
+   "name": "Sedimentology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hydrogeology",
+   "name": "Hydrogeology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "astrogeology",
+   "name": "Astrogeology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "geochronology",
+   "name": "Geochronology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dendrochronology",
+   "name": "Dendrochronology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "selenology",
+   "name": "Selenology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "planetology",
+   "name": "Planetology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "areology",
+   "name": "Areology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "metrology",
+   "name": "Metrology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tribology",
+   "name": "Tribology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rheology",
+   "name": "Rheology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "topology",
+   "name": "Topology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "cryptology",
+   "name": "Cryptology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "biotechnology",
+   "name": "Biotechnology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "nanotechnology",
+   "name": "Nanotechnology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "deltiology",
+   "name": "Deltiology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "oology",
+   "name": "Oology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cynology",
+   "name": "Cynology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hippology",
+   "name": "Hippology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tegestology",
+   "name": "Tegestology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "assyriology",
+   "name": "Assyriology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sinology",
+   "name": "Sinology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "indology",
+   "name": "Indology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "japanology",
+   "name": "Japanology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tibetology",
+   "name": "Tibetology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kremlinology",
+   "name": "Kremlinology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ethnomusicology",
+   "name": "Ethnomusicology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "organology",
+   "name": "Organology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "iconology",
+   "name": "Iconology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "museology",
+   "name": "Museology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "codicology",
+   "name": "Codicology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "papyrology",
+   "name": "Papyrology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "philology",
+   "name": "Philology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "lexicology",
+   "name": "Lexicology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "phonology",
+   "name": "Phonology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "morphology",
+   "name": "Morphology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "dialectology",
+   "name": "Dialectology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "semiology",
+   "name": "Semiology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "typology",
+   "name": "Typology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "christology",
+   "name": "Christology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "eschatology",
+   "name": "Eschatology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ecclesiology",
+   "name": "Ecclesiology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "soteriology",
+   "name": "Soteriology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pneumatology",
+   "name": "Pneumatology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "missiology",
+   "name": "Missiology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mariology",
+   "name": "Mariology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "angelology",
+   "name": "Angelology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "demonology",
+   "name": "Demonology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "hagiology",
+   "name": "Hagiology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "thanatology",
+   "name": "Thanatology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "penology",
+   "name": "Penology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "victimology",
+   "name": "Victimology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ethnology",
+   "name": "Ethnology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "futurology",
+   "name": "Futurology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "garbology",
+   "name": "Garbology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "phenomenology",
+   "name": "Phenomenology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ontology",
+   "name": "Ontology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "epistemology",
+   "name": "Epistemology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "axiology",
+   "name": "Axiology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "deontology",
+   "name": "Deontology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "teleology",
+   "name": "Teleology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sexology",
+   "name": "Sexology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "somnology",
+   "name": "Somnology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "oneirology",
+   "name": "Oneirology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nosology",
+   "name": "Nosology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "etiology",
+   "name": "Etiology",
+   "aliases": [
+    "aetiology"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "symptomatology",
+   "name": "Symptomatology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "psychopathology",
+   "name": "Psychopathology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "neuropathology",
+   "name": "Neuropathology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "histopathology",
+   "name": "Histopathology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cytopathology",
+   "name": "Cytopathology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dermatopathology",
+   "name": "Dermatopathology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "immunopathology",
+   "name": "Immunopathology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pathophysiology",
+   "name": "Pathophysiology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "electrophysiology",
+   "name": "Electrophysiology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "psychophysiology",
+   "name": "Psychophysiology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "neurobiology",
+   "name": "Neurobiology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "radiobiology",
+   "name": "Radiobiology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sociobiology",
+   "name": "Sociobiology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "psychobiology",
+   "name": "Psychobiology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cryobiology",
+   "name": "Cryobiology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chronobiology",
+   "name": "Chronobiology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "xenobiology",
+   "name": "Xenobiology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "geobiology",
+   "name": "Geobiology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ethnobiology",
+   "name": "Ethnobiology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "neuropsychology",
+   "name": "Neuropsychology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "psychopharmacology",
+   "name": "Psychopharmacology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "neuroendocrinology",
+   "name": "Neuroendocrinology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "neuroradiology",
+   "name": "Neuroradiology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "neurotoxicology",
+   "name": "Neurotoxicology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "phytopathology",
+   "name": "Phytopathology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "agrostology",
+   "name": "Agrostology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "potamology",
+   "name": "Potamology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "thalassology",
+   "name": "Thalassology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nephology",
+   "name": "Nephology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "orology",
+   "name": "Orology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ophiology",
+   "name": "Ophiology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "batrachology",
+   "name": "Batrachology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "carcinology",
+   "name": "Carcinology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "acarology",
+   "name": "Acarology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dipterology",
+   "name": "Dipterology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "coleopterology",
+   "name": "Coleopterology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hymenopterology",
+   "name": "Hymenopterology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "melittology",
+   "name": "Melittology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "apiology",
+   "name": "Apiology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "protozoology",
+   "name": "Protozoology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "protistology",
+   "name": "Protistology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "helminthology",
+   "name": "Helminthology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nematology",
+   "name": "Nematology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "zymology",
+   "name": "Zymology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "edaphology",
+   "name": "Edaphology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pedology",
+   "name": "Pedology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "agrology",
+   "name": "Agrology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cosmetology",
+   "name": "Cosmetology",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "scatology",
+   "name": "Scatology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "trichology",
+   "name": "Trichology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "allergology",
+   "name": "Allergology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "diabetology",
+   "name": "Diabetology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "venereology",
+   "name": "Venereology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "angiology",
+   "name": "Angiology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "phlebology",
+   "name": "Phlebology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "myology",
+   "name": "Myology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "arthrology",
+   "name": "Arthrology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "stomatology",
+   "name": "Stomatology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "perinatology",
+   "name": "Perinatology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "otology",
+   "name": "Otology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rhinology",
+   "name": "Rhinology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "laryngology",
+   "name": "Laryngology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hepatology",
+   "name": "Hepatology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "enzymology",
+   "name": "Enzymology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "karyology",
+   "name": "Karyology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "anthrozoology",
+   "name": "Anthrozoology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "zooarchaeology",
+   "name": "Zooarchaeology",
+   "aliases": [
+    "archaeozoology"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ethnomethodology",
+   "name": "Ethnomethodology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bioclimatology",
+   "name": "Bioclimatology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "biometeorology",
+   "name": "Biometeorology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hydrometeorology",
+   "name": "Hydrometeorology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "paleopathology",
+   "name": "Paleopathology",
+   "aliases": [
+    "palaeopathology"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "algology",
+   "name": "Algology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nidology",
+   "name": "Nidology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "felinology",
+   "name": "Felinology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bibliology",
+   "name": "Bibliology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "liturgiology",
+   "name": "Liturgiology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "patrology",
+   "name": "Patrology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hamartiology",
+   "name": "Hamartiology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "theriology",
+   "name": "Theriology",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "paleozoology",
+   "name": "Paleozoology",
+   "aliases": [
+    "palaeozoology"
+   ],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Apology",
+   "note": "an expression of regret, not a field of study"
+  },
+  {
+   "name": "Anthology",
+   "note": "a collection of writings"
+  },
+  {
+   "name": "Doxology",
+   "note": "a hymn of praise"
+  },
+  {
+   "name": "Tautology",
+   "note": "needless repetition"
+  },
+  {
+   "name": "Neology",
+   "note": "a newly coined word"
+  },
+  {
+   "name": "Necrology",
+   "note": "an obituary list"
+  },
+  {
+   "name": "Martyrology",
+   "note": "a list of martyrs"
+  },
+  {
+   "name": "Battology",
+   "note": "needless repetition in speech"
+  },
+  {
+   "name": "Brachylogy",
+   "note": "condensed expression"
+  },
+  {
+   "name": "Haplology",
+   "note": "a sound change, not a field"
+  },
+  {
+   "name": "Homology",
+   "note": "a similarity, not a field"
+  },
+  {
+   "name": "Antilogy",
+   "note": "a contradiction"
+  },
+  {
+   "name": "Cacology",
+   "note": "bad speech or pronunciation"
+  },
+  {
+   "name": "Dilogy",
+   "note": "an ambiguous expression"
+  },
+  {
+   "name": "Duology",
+   "note": "a pair of related works"
+  },
+  {
+   "name": "Scientology",
+   "note": "a religion"
+  },
+  {
+   "name": "Ology",
+   "note": "informal word for any science, not a specific field"
+  },
+  {
+   "name": "Ologies",
+   "note": "informal plural, not a specific field"
+  },
+  {
+   "name": "Trilogy",
+   "note": "ends in -ilogy; a set of three works"
+  },
+  {
+   "name": "Tetralogy",
+   "note": "ends in -alogy; a set of four works"
+  },
+  {
+   "name": "Analogy",
+   "note": "ends in -alogy; a comparison"
+  },
+  {
+   "name": "Eulogy",
+   "note": "ends in -ulogy; a funeral speech"
+  },
+  {
+   "name": "Elegy",
+   "note": "a poem, not -ology"
+  },
+  {
+   "name": "Genealogy",
+   "note": "ends in -alogy, not -ology"
+  },
+  {
+   "name": "Mineralogy",
+   "note": "ends in -alogy, not -ology"
+  },
+  {
+   "name": "Mammalogy",
+   "note": "ends in -alogy, not -ology"
+  },
+  {
+   "name": "Pentalogy",
+   "note": "ends in -alogy"
+  },
+  {
+   "name": "Philosophy",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Astronomy",
+   "note": "ends in -nomy"
+  },
+  {
+   "name": "Gastronomy",
+   "note": "ends in -nomy"
+  },
+  {
+   "name": "Taxonomy",
+   "note": "ends in -nomy"
+  },
+  {
+   "name": "Agronomy",
+   "note": "ends in -nomy"
+  },
+  {
+   "name": "Economics",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Economy",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Mathematics",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Physics",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Chemistry",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Biochemistry",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Geography",
+   "note": "ends in -graphy"
+  },
+  {
+   "name": "Oceanography",
+   "note": "ends in -graphy (oceanology is valid)"
+  },
+  {
+   "name": "Cartography",
+   "note": "ends in -graphy"
+  },
+  {
+   "name": "Photography",
+   "note": "ends in -graphy"
+  },
+  {
+   "name": "Topography",
+   "note": "ends in -graphy"
+  },
+  {
+   "name": "Demography",
+   "note": "ends in -graphy"
+  },
+  {
+   "name": "Ethnography",
+   "note": "ends in -graphy"
+  },
+  {
+   "name": "Historiography",
+   "note": "ends in -graphy"
+  },
+  {
+   "name": "Lexicography",
+   "note": "ends in -graphy"
+  },
+  {
+   "name": "Paleography",
+   "note": "ends in -graphy"
+  },
+  {
+   "name": "Choreography",
+   "note": "ends in -graphy"
+  },
+  {
+   "name": "Calligraphy",
+   "note": "ends in -graphy"
+  },
+  {
+   "name": "Biography",
+   "note": "ends in -graphy"
+  },
+  {
+   "name": "Radiography",
+   "note": "ends in -graphy"
+  },
+  {
+   "name": "Botany",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Anatomy",
+   "note": "ends in -tomy"
+  },
+  {
+   "name": "Genetics",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Linguistics",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Statistics",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Engineering",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Medicine",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Psychiatry",
+   "note": "ends in -iatry"
+  },
+  {
+   "name": "Pediatrics",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Podiatry",
+   "note": "ends in -iatry"
+  },
+  {
+   "name": "Geriatrics",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Orthodontics",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Obstetrics",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Dentistry",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Optometry",
+   "note": "ends in -metry"
+  },
+  {
+   "name": "Neuroscience",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Astrophysics",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Pedagogy",
+   "note": "ends in -agogy"
+  },
+  {
+   "name": "Metallurgy",
+   "note": "ends in -urgy"
+  },
+  {
+   "name": "Liturgy",
+   "note": "ends in -urgy"
+  },
+  {
+   "name": "Ergonomics",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Numismatics",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Philately",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Heraldry",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Logistics",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Cybernetics",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Logic",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Logos",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Biologist",
+   "note": "a person, not the field"
+  },
+  {
+   "name": "Psychologist",
+   "note": "a person, not the field"
+  },
+  {
+   "name": "Archaeologist",
+   "note": "a person, not the field"
+  },
+  {
+   "name": "Geologist",
+   "note": "a person, not the field"
+  },
+  {
+   "name": "Zoologist",
+   "note": "a person, not the field"
+  },
+  {
+   "name": "Biological",
+   "note": "an adjective"
+  },
+  {
+   "name": "Psychological",
+   "note": "an adjective"
+  },
+  {
+   "name": "Technological",
+   "note": "an adjective"
+  },
+  {
+   "name": "Ecological",
+   "note": "an adjective"
+  },
+  {
+   "name": "Anthropologie",
+   "note": "a store; the field is anthropology"
+  },
+  {
+   "name": "Theory",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Theosophy",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Astrologer",
+   "note": "a person"
+  },
+  {
+   "name": "Dogology",
+   "note": "not a real word"
+  },
+  {
+   "name": "Catology",
+   "note": "not a real word"
+  },
+  {
+   "name": "Beerology",
+   "note": "not a real word"
+  },
+  {
+   "name": "Musicalogy",
+   "note": "misspelling of musicology"
+  },
+  {
+   "name": "Archeaology",
+   "note": "misspelling"
+  },
+  {
+   "name": "Biolgy",
+   "note": "misspelling"
+  },
+  {
+   "name": "Psychoanalysis",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Homeopathy",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Osteopathy",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Naturopathy",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Chiropractic",
+   "note": "not an -ology word"
+  },
+  {
+   "name": "Pathologist",
+   "note": "a person"
+  },
+  {
+   "name": "Oncologist",
+   "note": "a person"
+  },
+  {
+   "name": "Cardiologist",
+   "note": "a person"
+  },
+  {
+   "name": "Methodological",
+   "note": "an adjective"
+  },
+  {
+   "name": "Eschatological",
+   "note": "an adjective"
+  },
+  {
+   "name": "Ontological",
+   "note": "an adjective"
+  },
+  {
+   "name": "Morphological",
+   "note": "an adjective"
+  },
+  {
+   "name": "Chronological",
+   "note": "an adjective"
+  }
+ ],
+ "unsure": [
+  "Phraseology (manner of phrasing; also a linguistics subfield)",
+  "Ideology (originally the science of ideas)",
+  "Mixology",
+  "Reflexology",
+  "Iridology"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_words_ending_in_ology",
+  "https://en.wiktionary.org/wiki/Category:English_words_suffixed_with_-ology",
+  "https://www.merriam-webster.com/"
+ ]
+}

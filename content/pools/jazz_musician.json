@@ -1,0 +1,4928 @@
+{
+ "promptId": "jazz_musician",
+ "entries": [
+  {
+   "id": "louis_armstrong",
+   "name": "Louis Armstrong",
+   "aliases": [
+    "Satchmo",
+    "Louie Armstrong",
+    "Lewis Armstrong",
+    "Pops Armstrong",
+    "Louis Satchmo Armstrong"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "miles_davis",
+   "name": "Miles Davis",
+   "aliases": [
+    "Miles Dewey Davis",
+    "Miles Davis III"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "john_coltrane",
+   "name": "John Coltrane",
+   "aliases": [
+    "Jon Coltrane",
+    "John William Coltrane"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "duke_ellington",
+   "name": "Duke Ellington",
+   "aliases": [
+    "Edward Kennedy Ellington",
+    "Duke Elington",
+    "Edward Ellington"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "ella_fitzgerald",
+   "name": "Ella Fitzgerald",
+   "aliases": [
+    "Ella Fitzgerlad",
+    "Ella Fitzgeral"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "charlie_parker",
+   "name": "Charlie Parker",
+   "aliases": [
+    "Bird Parker",
+    "Yardbird Parker",
+    "Charlie Bird Parker",
+    "Charles Parker Jr",
+    "Charley Parker"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "billie_holiday",
+   "name": "Billie Holiday",
+   "aliases": [
+    "Lady Day",
+    "Billy Holiday",
+    "Billie Holliday",
+    "Eleanora Fagan",
+    "Billy Holliday"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "thelonious_monk",
+   "name": "Thelonious Monk",
+   "aliases": [
+    "Thelonius Monk",
+    "Thelonious Sphere Monk",
+    "Theolonious Monk"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "dizzy_gillespie",
+   "name": "Dizzy Gillespie",
+   "aliases": [
+    "John Birks Gillespie",
+    "Dizzy Gilespie",
+    "Dizzie Gillespie"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "count_basie",
+   "name": "Count Basie",
+   "aliases": [
+    "William Basie",
+    "Bill Basie",
+    "Basie",
+    "Count Basey"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "herbie_hancock",
+   "name": "Herbie Hancock",
+   "aliases": [
+    "Herbert Hancock"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "dave_brubeck",
+   "name": "Dave Brubeck",
+   "aliases": [
+    "David Brubeck"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "chet_baker",
+   "name": "Chet Baker",
+   "aliases": [
+    "Chesney Baker"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "benny_goodman",
+   "name": "Benny Goodman",
+   "aliases": [
+    "Benjamin Goodman",
+    "King of Swing"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "sarah_vaughan",
+   "name": "Sarah Vaughan",
+   "aliases": [
+    "Sarah Vaughn",
+    "Sassy Vaughan"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "charles_mingus",
+   "name": "Charles Mingus",
+   "aliases": [
+    "Charlie Mingus",
+    "Mingus",
+    "Charles Mingus Jr"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "glenn_miller",
+   "name": "Glenn Miller",
+   "aliases": [
+    "Glen Miller"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "wynton_marsalis",
+   "name": "Wynton Marsalis",
+   "aliases": [
+    "Winton Marsalis"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "bill_evans",
+   "name": "Bill Evans",
+   "aliases": [
+    "William John Evans"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "art_blakey",
+   "name": "Art Blakey",
+   "aliases": [
+    "Abdullah Ibn Buhaina"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sonny_rollins",
+   "name": "Sonny Rollins",
+   "aliases": [
+    "Theodore Walter Rollins",
+    "Sonny Rollings"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "stan_getz",
+   "name": "Stan Getz",
+   "aliases": [
+    "Stanley Getz"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "oscar_peterson",
+   "name": "Oscar Peterson",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "jelly_roll_morton",
+   "name": "Jelly Roll Morton",
+   "aliases": [
+    "Ferdinand Joseph LaMothe",
+    "Ferdinand Morton"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "fats_waller",
+   "name": "Fats Waller",
+   "aliases": [
+    "Thomas Wright Waller",
+    "Thomas Fats Waller"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cab_calloway",
+   "name": "Cab Calloway",
+   "aliases": [
+    "Cabell Calloway"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "nat_adderley",
+   "name": "Nat Adderley",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "cannonball_adderley",
+   "name": "Cannonball Adderley",
+   "aliases": [
+    "Julian Adderley",
+    "Julian Cannonball Adderley"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "art_tatum",
+   "name": "Art Tatum",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "bix_beiderbecke",
+   "name": "Bix Beiderbecke",
+   "aliases": [
+    "Bix",
+    "Leon Bix Beiderbecke",
+    "Bix Biederbecke"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sidney_bechet",
+   "name": "Sidney Bechet",
+   "aliases": [
+    "Sydney Bechet"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "django_reinhardt",
+   "name": "Django Reinhardt",
+   "aliases": [
+    "Jean Reinhardt",
+    "Django Reinhart"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "stephane_grappelli",
+   "name": "Stéphane Grappelli",
+   "aliases": [
+    "Stephane Grappelly"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lester_young",
+   "name": "Lester Young",
+   "aliases": [
+    "Prez Young",
+    "Pres Young"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "coleman_hawkins",
+   "name": "Coleman Hawkins",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "gene_krupa",
+   "name": "Gene Krupa",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "buddy_rich",
+   "name": "Buddy Rich",
+   "aliases": [
+    "Bernard Rich"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lionel_hampton",
+   "name": "Lionel Hampton",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "chick_corea",
+   "name": "Chick Corea",
+   "aliases": [
+    "Armando Corea"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "keith_jarrett",
+   "name": "Keith Jarrett",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "pat_metheny",
+   "name": "Pat Metheny",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "wes_montgomery",
+   "name": "Wes Montgomery",
+   "aliases": [
+    "John Leslie Montgomery"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ornette_coleman",
+   "name": "Ornette Coleman",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "max_roach",
+   "name": "Max Roach",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "bud_powell",
+   "name": "Bud Powell",
+   "aliases": [
+    "Earl Bud Powell"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "clifford_brown",
+   "name": "Clifford Brown",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "lee_morgan",
+   "name": "Lee Morgan",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "freddie_hubbard",
+   "name": "Freddie Hubbard",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "wayne_shorter",
+   "name": "Wayne Shorter",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "horace_silver",
+   "name": "Horace Silver",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "dexter_gordon",
+   "name": "Dexter Gordon",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "artie_shaw",
+   "name": "Artie Shaw",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "tommy_dorsey",
+   "name": "Tommy Dorsey",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "jimmy_dorsey",
+   "name": "Jimmy Dorsey",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "woody_herman",
+   "name": "Woody Herman",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "stan_kenton",
+   "name": "Stan Kenton",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "harry_james",
+   "name": "Harry James",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "earl_hines",
+   "name": "Earl Hines",
+   "aliases": [
+    "Fatha Hines",
+    "Earl Fatha Hines"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "king_oliver",
+   "name": "King Oliver",
+   "aliases": [
+    "Joe King Oliver"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "kid_ory",
+   "name": "Kid Ory",
+   "aliases": [
+    "Edward Ory"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "buddy_bolden",
+   "name": "Buddy Bolden",
+   "aliases": [
+    "Charles Bolden",
+    "Charles Buddy Bolden"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "james_p_johnson",
+   "name": "James P. Johnson",
+   "aliases": [
+    "James Price Johnson"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fletcher_henderson",
+   "name": "Fletcher Henderson",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "eric_dolphy",
+   "name": "Eric Dolphy",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "charlie_haden",
+   "name": "Charlie Haden",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ron_carter",
+   "name": "Ron Carter",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "paul_desmond",
+   "name": "Paul Desmond",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "gerry_mulligan",
+   "name": "Gerry Mulligan",
+   "aliases": [
+    "Jerry Mulligan"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cecil_taylor",
+   "name": "Cecil Taylor",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "sun_ra",
+   "name": "Sun Ra",
+   "aliases": [
+    "Herman Blount",
+    "Le Sony'r Ra",
+    "Sonny Blount"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "alice_coltrane",
+   "name": "Alice Coltrane",
+   "aliases": [
+    "Turiyasangitananda",
+    "Alice McLeod"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "diana_krall",
+   "name": "Diana Krall",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "esperanza_spalding",
+   "name": "Esperanza Spalding",
+   "aliases": [
+    "Esperanza Spaulding"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "kamasi_washington",
+   "name": "Kamasi Washington",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "gregory_porter",
+   "name": "Gregory Porter",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "jaco_pastorius",
+   "name": "Jaco Pastorius",
+   "aliases": [
+    "John Francis Pastorius"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "stanley_clarke",
+   "name": "Stanley Clarke",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "joe_pass",
+   "name": "Joe Pass",
+   "aliases": [
+    "Joseph Passalaqua"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "jimmy_smith",
+   "name": "Jimmy Smith",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "grover_washington_jr",
+   "name": "Grover Washington Jr.",
+   "aliases": [
+    "Grover Washington",
+    "Grover Washington Junior"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "george_benson",
+   "name": "George Benson",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "al_jarreau",
+   "name": "Al Jarreau",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "betty_carter",
+   "name": "Betty Carter",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "dinah_washington",
+   "name": "Dinah Washington",
+   "aliases": [
+    "Ruth Lee Jones"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "anita_o_day",
+   "name": "Anita O'Day",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "carmen_mcrae",
+   "name": "Carmen McRae",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "abbey_lincoln",
+   "name": "Abbey Lincoln",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "mel_torme",
+   "name": "Mel Tormé",
+   "aliases": [
+    "Velvet Fog"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cleo_laine",
+   "name": "Cleo Laine",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ahmad_jamal",
+   "name": "Ahmad Jamal",
+   "aliases": [
+    "Frederick Russell Jones"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "erroll_garner",
+   "name": "Erroll Garner",
+   "aliases": [
+    "Errol Garner"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "dave_holland",
+   "name": "Dave Holland",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "jack_dejohnette",
+   "name": "Jack DeJohnette",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "elvin_jones",
+   "name": "Elvin Jones",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "tony_williams",
+   "name": "Tony Williams",
+   "aliases": [
+    "Anthony Tillmon Williams"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mccoy_tyner",
+   "name": "McCoy Tyner",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "philly_joe_jones",
+   "name": "Philly Joe Jones",
+   "aliases": [
+    "Joseph Rudolph Jones"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jimmy_cobb",
+   "name": "Jimmy Cobb",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "paul_chambers",
+   "name": "Paul Chambers",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "red_garland",
+   "name": "Red Garland",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "wynton_kelly",
+   "name": "Wynton Kelly",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "hank_mobley",
+   "name": "Hank Mobley",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "joe_henderson",
+   "name": "Joe Henderson",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "jackie_mclean",
+   "name": "Jackie McLean",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "lou_donaldson",
+   "name": "Lou Donaldson",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "horace_parlan",
+   "name": "Horace Parlan",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "kenny_dorham",
+   "name": "Kenny Dorham",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "donald_byrd",
+   "name": "Donald Byrd",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "blue_mitchell",
+   "name": "Blue Mitchell",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bobby_timmons",
+   "name": "Bobby Timmons",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "benny_golson",
+   "name": "Benny Golson",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "art_farmer",
+   "name": "Art Farmer",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "clark_terry",
+   "name": "Clark Terry",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "roy_eldridge",
+   "name": "Roy Eldridge",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ben_webster",
+   "name": "Ben Webster",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "johnny_hodges",
+   "name": "Johnny Hodges",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "harry_carney",
+   "name": "Harry Carney",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "billy_strayhorn",
+   "name": "Billy Strayhorn",
+   "aliases": [
+    "Billy Strayhorne"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "mary_lou_williams",
+   "name": "Mary Lou Williams",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "teddy_wilson",
+   "name": "Teddy Wilson",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "jimmie_lunceford",
+   "name": "Jimmie Lunceford",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "chick_webb",
+   "name": "Chick Webb",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "jo_jones",
+   "name": "Jo Jones",
+   "aliases": [
+    "Papa Jo Jones"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "charlie_christian",
+   "name": "Charlie Christian",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "jimmy_blanton",
+   "name": "Jimmy Blanton",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ray_brown",
+   "name": "Ray Brown",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "milt_jackson",
+   "name": "Milt Jackson",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "john_lewis",
+   "name": "John Lewis",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "kenny_clarke",
+   "name": "Kenny Clarke",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "fats_navarro",
+   "name": "Fats Navarro",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "tadd_dameron",
+   "name": "Tadd Dameron",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "sonny_stitt",
+   "name": "Sonny Stitt",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "gene_ammons",
+   "name": "Gene Ammons",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "illinois_jacquet",
+   "name": "Illinois Jacquet",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "zoot_sims",
+   "name": "Zoot Sims",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "al_cohn",
+   "name": "Al Cohn",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lee_konitz",
+   "name": "Lee Konitz",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "lennie_tristano",
+   "name": "Lennie Tristano",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "warne_marsh",
+   "name": "Warne Marsh",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "shorty_rogers",
+   "name": "Shorty Rogers",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "shelly_manne",
+   "name": "Shelly Manne",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "art_pepper",
+   "name": "Art Pepper",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bud_shank",
+   "name": "Bud Shank",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chico_hamilton",
+   "name": "Chico Hamilton",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "jimmy_giuffre",
+   "name": "Jimmy Giuffre",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cal_tjader",
+   "name": "Cal Tjader",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "vince_guaraldi",
+   "name": "Vince Guaraldi",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "george_shearing",
+   "name": "George Shearing",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "dave_grusin",
+   "name": "Dave Grusin",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bob_james",
+   "name": "Bob James",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "joe_sample",
+   "name": "Joe Sample",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ramsey_lewis",
+   "name": "Ramsey Lewis",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "les_mccann",
+   "name": "Les McCann",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "eddie_harris",
+   "name": "Eddie Harris",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "yusef_lateef",
+   "name": "Yusef Lateef",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "rahsaan_roland_kirk",
+   "name": "Rahsaan Roland Kirk",
+   "aliases": [
+    "Roland Kirk"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pharoah_sanders",
+   "name": "Pharoah Sanders",
+   "aliases": [
+    "Pharaoh Sanders"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "albert_ayler",
+   "name": "Albert Ayler",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "archie_shepp",
+   "name": "Archie Shepp",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "don_cherry",
+   "name": "Don Cherry",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "anthony_braxton",
+   "name": "Anthony Braxton",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "roscoe_mitchell",
+   "name": "Roscoe Mitchell",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lester_bowie",
+   "name": "Lester Bowie",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "andrew_hill",
+   "name": "Andrew Hill",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "paul_bley",
+   "name": "Paul Bley",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "carla_bley",
+   "name": "Carla Bley",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "mal_waldron",
+   "name": "Mal Waldron",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "herbie_nichols",
+   "name": "Herbie Nichols",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "elmo_hope",
+   "name": "Elmo Hope",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sonny_clark",
+   "name": "Sonny Clark",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "tommy_flanagan",
+   "name": "Tommy Flanagan",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "hank_jones",
+   "name": "Hank Jones",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "thad_jones",
+   "name": "Thad Jones",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "mel_lewis",
+   "name": "Mel Lewis",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "barry_harris",
+   "name": "Barry Harris",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "cedar_walton",
+   "name": "Cedar Walton",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "kenny_barron",
+   "name": "Kenny Barron",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "mulgrew_miller",
+   "name": "Mulgrew Miller",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kenny_drew",
+   "name": "Kenny Drew",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "duke_pearson",
+   "name": "Duke Pearson",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "horace_tapscott",
+   "name": "Horace Tapscott",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "abdullah_ibrahim",
+   "name": "Abdullah Ibrahim",
+   "aliases": [
+    "Dollar Brand"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hugh_masekela",
+   "name": "Hugh Masekela",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "mulatu_astatke",
+   "name": "Mulatu Astatke",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "manu_dibango",
+   "name": "Manu Dibango",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "dudu_pukwana",
+   "name": "Dudu Pukwana",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chris_mcgregor",
+   "name": "Chris McGregor",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "moses_molelekwa",
+   "name": "Moses Molelekwa",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tony_allen",
+   "name": "Tony Allen",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "freddie_green",
+   "name": "Freddie Green",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "grant_green",
+   "name": "Grant Green",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "kenny_burrell",
+   "name": "Kenny Burrell",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "jim_hall",
+   "name": "Jim Hall",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "barney_kessel",
+   "name": "Barney Kessel",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "herb_ellis",
+   "name": "Herb Ellis",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "tal_farlow",
+   "name": "Tal Farlow",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "john_mclaughlin",
+   "name": "John McLaughlin",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "john_scofield",
+   "name": "John Scofield",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bill_frisell",
+   "name": "Bill Frisell",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "mike_stern",
+   "name": "Mike Stern",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lee_ritenour",
+   "name": "Lee Ritenour",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "larry_carlton",
+   "name": "Larry Carlton",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "al_di_meola",
+   "name": "Al Di Meola",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "allan_holdsworth",
+   "name": "Allan Holdsworth",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "pat_martino",
+   "name": "Pat Martino",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "george_van_eps",
+   "name": "George Van Eps",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "charlie_byrd",
+   "name": "Charlie Byrd",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "laurindo_almeida",
+   "name": "Laurindo Almeida",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bucky_pizzarelli",
+   "name": "Bucky Pizzarelli",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "john_pizzarelli",
+   "name": "John Pizzarelli",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kurt_rosenwinkel",
+   "name": "Kurt Rosenwinkel",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "julian_lage",
+   "name": "Julian Lage",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gilad_hekselman",
+   "name": "Gilad Hekselman",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mary_halvorson",
+   "name": "Mary Halvorson",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "stanley_turrentine",
+   "name": "Stanley Turrentine",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ike_quebec",
+   "name": "Ike Quebec",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "johnny_griffin",
+   "name": "Johnny Griffin",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "benny_carter",
+   "name": "Benny Carter",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "phil_woods",
+   "name": "Phil Woods",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "michael_brecker",
+   "name": "Michael Brecker",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "randy_brecker",
+   "name": "Randy Brecker",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "david_sanborn",
+   "name": "David Sanborn",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "branford_marsalis",
+   "name": "Branford Marsalis",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ellis_marsalis",
+   "name": "Ellis Marsalis",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "delfeayo_marsalis",
+   "name": "Delfeayo Marsalis",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jason_marsalis",
+   "name": "Jason Marsalis",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "joshua_redman",
+   "name": "Joshua Redman",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "dewey_redman",
+   "name": "Dewey Redman",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chris_potter",
+   "name": "Chris Potter",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "joe_lovano",
+   "name": "Joe Lovano",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "kenny_garrett",
+   "name": "Kenny Garrett",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "charles_lloyd",
+   "name": "Charles Lloyd",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "sam_rivers",
+   "name": "Sam Rivers",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "david_murray",
+   "name": "David Murray",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jan_garbarek",
+   "name": "Jan Garbarek",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "courtney_pine",
+   "name": "Courtney Pine",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "shabaka_hutchings",
+   "name": "Shabaka Hutchings",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "nubya_garcia",
+   "name": "Nubya Garcia",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ravi_coltrane",
+   "name": "Ravi Coltrane",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "steve_coleman",
+   "name": "Steve Coleman",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "greg_osby",
+   "name": "Greg Osby",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rudresh_mahanthappa",
+   "name": "Rudresh Mahanthappa",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "immanuel_wilkins",
+   "name": "Immanuel Wilkins",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chris_botti",
+   "name": "Chris Botti",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "arturo_sandoval",
+   "name": "Arturo Sandoval",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "roy_hargrove",
+   "name": "Roy Hargrove",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "nicholas_payton",
+   "name": "Nicholas Payton",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "terence_blanchard",
+   "name": "Terence Blanchard",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "christian_scott",
+   "name": "Christian Scott",
+   "aliases": [
+    "Christian aTunde Adjuah",
+    "Chief Xian aTunde Adjuah"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ambrose_akinmusire",
+   "name": "Ambrose Akinmusire",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tom_harrell",
+   "name": "Tom Harrell",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "woody_shaw",
+   "name": "Woody Shaw",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "booker_little",
+   "name": "Booker Little",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "maynard_ferguson",
+   "name": "Maynard Ferguson",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "doc_severinsen",
+   "name": "Doc Severinsen",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "chuck_mangione",
+   "name": "Chuck Mangione",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bobby_hackett",
+   "name": "Bobby Hackett",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bunny_berigan",
+   "name": "Bunny Berigan",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "red_nichols",
+   "name": "Red Nichols",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "wild_bill_davison",
+   "name": "Wild Bill Davison",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "muggsy_spanier",
+   "name": "Muggsy Spanier",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "henry_red_allen",
+   "name": "Henry Red Allen",
+   "aliases": [
+    "Red Allen"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cootie_williams",
+   "name": "Cootie Williams",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "rex_stewart",
+   "name": "Rex Stewart",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bubber_miley",
+   "name": "Bubber Miley",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cat_anderson",
+   "name": "Cat Anderson",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ray_nance",
+   "name": "Ray Nance",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "harry_sweets_edison",
+   "name": "Harry Sweets Edison",
+   "aliases": [
+    "Sweets Edison",
+    "Harry Edison"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "buck_clayton",
+   "name": "Buck Clayton",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "freddie_keppard",
+   "name": "Freddie Keppard",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bunk_johnson",
+   "name": "Bunk Johnson",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "nick_larocca",
+   "name": "Nick LaRocca",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jack_teagarden",
+   "name": "Jack Teagarden",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "j_j_johnson",
+   "name": "J. J. Johnson",
+   "aliases": [
+    "Jay Jay Johnson"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kai_winding",
+   "name": "Kai Winding",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "curtis_fuller",
+   "name": "Curtis Fuller",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "slide_hampton",
+   "name": "Slide Hampton",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bob_brookmeyer",
+   "name": "Bob Brookmeyer",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "frank_rosolino",
+   "name": "Frank Rosolino",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "trombone_shorty",
+   "name": "Trombone Shorty",
+   "aliases": [
+    "Troy Andrews"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "grachan_moncur_iii",
+   "name": "Grachan Moncur III",
+   "aliases": [
+    "Grachan Moncur"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "juan_tizol",
+   "name": "Juan Tizol",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tricky_sam_nanton",
+   "name": "Tricky Sam Nanton",
+   "aliases": [
+    "Joe Nanton"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vic_dickenson",
+   "name": "Vic Dickenson",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bennie_green",
+   "name": "Bennie Green",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "steve_turre",
+   "name": "Steve Turre",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "wycliffe_gordon",
+   "name": "Wycliffe Gordon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "paul_whiteman",
+   "name": "Paul Whiteman",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "jimmy_rushing",
+   "name": "Jimmy Rushing",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "joe_williams",
+   "name": "Joe Williams",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "mildred_bailey",
+   "name": "Mildred Bailey",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lee_wiley",
+   "name": "Lee Wiley",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "helen_merrill",
+   "name": "Helen Merrill",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "june_christy",
+   "name": "June Christy",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chris_connor",
+   "name": "Chris Connor",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "blossom_dearie",
+   "name": "Blossom Dearie",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "shirley_horn",
+   "name": "Shirley Horn",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "nancy_wilson",
+   "name": "Nancy Wilson",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "etta_jones",
+   "name": "Etta Jones",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dakota_staton",
+   "name": "Dakota Staton",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ernestine_anderson",
+   "name": "Ernestine Anderson",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sheila_jordan",
+   "name": "Sheila Jordan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jon_hendricks",
+   "name": "Jon Hendricks",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "dave_lambert",
+   "name": "Dave Lambert",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "annie_ross",
+   "name": "Annie Ross",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "eddie_jefferson",
+   "name": "Eddie Jefferson",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "king_pleasure",
+   "name": "King Pleasure",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kurt_elling",
+   "name": "Kurt Elling",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bobby_mcferrin",
+   "name": "Bobby McFerrin",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "dianne_reeves",
+   "name": "Dianne Reeves",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "cassandra_wilson",
+   "name": "Cassandra Wilson",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "dee_dee_bridgewater",
+   "name": "Dee Dee Bridgewater",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "jane_monheit",
+   "name": "Jane Monheit",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "stacey_kent",
+   "name": "Stacey Kent",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "madeleine_peyroux",
+   "name": "Madeleine Peyroux",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "melody_gardot",
+   "name": "Melody Gardot",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "cecile_mclorin_salvant",
+   "name": "Cécile McLorin Salvant",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "samara_joy",
+   "name": "Samara Joy",
+   "aliases": [
+    "Samara Joy McLendon"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jazzmeia_horn",
+   "name": "Jazzmeia Horn",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jose_james",
+   "name": "Jose James",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lizz_wright",
+   "name": "Lizz Wright",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rene_marie",
+   "name": "René Marie",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "flora_purim",
+   "name": "Flora Purim",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "airto_moreira",
+   "name": "Airto Moreira",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hermeto_pascoal",
+   "name": "Hermeto Pascoal",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "egberto_gismonti",
+   "name": "Egberto Gismonti",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "eliane_elias",
+   "name": "Eliane Elias",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tania_maria",
+   "name": "Tania Maria",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dom_um_romao",
+   "name": "Dom Um Romão",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "paquito_d_rivera",
+   "name": "Paquito D'Rivera",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "chucho_valdes",
+   "name": "Chucho Valdés",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bebo_valdes",
+   "name": "Bebo Valdés",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gonzalo_rubalcaba",
+   "name": "Gonzalo Rubalcaba",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "michel_camilo",
+   "name": "Michel Camilo",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "danilo_perez",
+   "name": "Danilo Pérez",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mongo_santamaria",
+   "name": "Mongo Santamaría",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "machito",
+   "name": "Machito",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "mario_bauza",
+   "name": "Mario Bauzá",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chano_pozo",
+   "name": "Chano Pozo",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "poncho_sanchez",
+   "name": "Poncho Sanchez",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gato_barbieri",
+   "name": "Gato Barbieri",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "dave_valentin",
+   "name": "Dave Valentin",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "herbie_mann",
+   "name": "Herbie Mann",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "hubert_laws",
+   "name": "Hubert Laws",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "frank_wess",
+   "name": "Frank Wess",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "james_moody",
+   "name": "James Moody",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "eric_alexander",
+   "name": "Eric Alexander",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rufus_reid",
+   "name": "Rufus Reid",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "christian_mcbride",
+   "name": "Christian McBride",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "john_patitucci",
+   "name": "John Patitucci",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "marcus_miller",
+   "name": "Marcus Miller",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "victor_wooten",
+   "name": "Victor Wooten",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "avishai_cohen",
+   "name": "Avishai Cohen",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "scott_lafaro",
+   "name": "Scott LaFaro",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "oscar_pettiford",
+   "name": "Oscar Pettiford",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "milt_hinton",
+   "name": "Milt Hinton",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "slam_stewart",
+   "name": "Slam Stewart",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "walter_page",
+   "name": "Walter Page",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pops_foster",
+   "name": "Pops Foster",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jimmy_garrison",
+   "name": "Jimmy Garrison",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "reggie_workman",
+   "name": "Reggie Workman",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "eddie_gomez",
+   "name": "Eddie Gomez",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "niels_henning_rsted_pedersen",
+   "name": "Niels-Henning Ørsted Pedersen",
+   "aliases": [
+    "NHOP",
+    "Niels Henning Orsted Pedersen"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gary_peacock",
+   "name": "Gary Peacock",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "steve_swallow",
+   "name": "Steve Swallow",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dave_weckl",
+   "name": "Dave Weckl",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "steve_gadd",
+   "name": "Steve Gadd",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "billy_cobham",
+   "name": "Billy Cobham",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "brian_blade",
+   "name": "Brian Blade",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "jeff_watts",
+   "name": "Jeff Watts",
+   "aliases": [
+    "Jeff Tain Watts"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "roy_haynes",
+   "name": "Roy Haynes",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "billy_higgins",
+   "name": "Billy Higgins",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ed_blackwell",
+   "name": "Ed Blackwell",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "paul_motian",
+   "name": "Paul Motian",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "joe_morello",
+   "name": "Joe Morello",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "louie_bellson",
+   "name": "Louie Bellson",
+   "aliases": [
+    "Louis Bellson"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sonny_greer",
+   "name": "Sonny Greer",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "baby_dodds",
+   "name": "Baby Dodds",
+   "aliases": [
+    "Warren Baby Dodds"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "zutty_singleton",
+   "name": "Zutty Singleton",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sid_catlett",
+   "name": "Sid Catlett",
+   "aliases": [
+    "Big Sid Catlett"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dave_tough",
+   "name": "Dave Tough",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "art_taylor",
+   "name": "Art Taylor",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "louis_hayes",
+   "name": "Louis Hayes",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "al_foster",
+   "name": "Al Foster",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lenny_white",
+   "name": "Lenny White",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "terri_lyne_carrington",
+   "name": "Terri Lyne Carrington",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cindy_blackman",
+   "name": "Cindy Blackman",
+   "aliases": [
+    "Cindy Blackman Santana"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "antonio_sanchez",
+   "name": "Antonio Sánchez",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "makaya_mccraven",
+   "name": "Makaya McCraven",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "red_norvo",
+   "name": "Red Norvo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gary_burton",
+   "name": "Gary Burton",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bobby_hutcherson",
+   "name": "Bobby Hutcherson",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "roy_ayers",
+   "name": "Roy Ayers",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "stefon_harris",
+   "name": "Stefon Harris",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "joel_ross",
+   "name": "Joel Ross",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "adrian_rollini",
+   "name": "Adrian Rollini",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "toots_thielemans",
+   "name": "Toots Thielemans",
+   "aliases": [
+    "Jean-Baptiste Thielemans"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jean_luc_ponty",
+   "name": "Jean-Luc Ponty",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "joe_venuti",
+   "name": "Joe Venuti",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "stuff_smith",
+   "name": "Stuff Smith",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "regina_carter",
+   "name": "Regina Carter",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "jimmy_mcgriff",
+   "name": "Jimmy McGriff",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "jack_mcduff",
+   "name": "Jack McDuff",
+   "aliases": [
+    "Brother Jack McDuff"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "larry_young",
+   "name": "Larry Young",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "shirley_scott",
+   "name": "Shirley Scott",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "joey_defrancesco",
+   "name": "Joey DeFrancesco",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "dr_lonnie_smith",
+   "name": "Dr. Lonnie Smith",
+   "aliases": [
+    "Doctor Lonnie Smith"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wild_bill_davis",
+   "name": "Wild Bill Davis",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "brad_mehldau",
+   "name": "Brad Mehldau",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "jason_moran",
+   "name": "Jason Moran",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "vijay_iyer",
+   "name": "Vijay Iyer",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "robert_glasper",
+   "name": "Robert Glasper",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "hiromi",
+   "name": "Hiromi",
+   "aliases": [
+    "Hiromi Uehara"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fred_hersch",
+   "name": "Fred Hersch",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kenny_kirkland",
+   "name": "Kenny Kirkland",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "geri_allen",
+   "name": "Geri Allen",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "marian_mcpartland",
+   "name": "Marian McPartland",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "joe_zawinul",
+   "name": "Joe Zawinul",
+   "aliases": [
+    "Josef Zawinul"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "george_duke",
+   "name": "George Duke",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "jan_hammer",
+   "name": "Jan Hammer",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lyle_mays",
+   "name": "Lyle Mays",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bob_dorough",
+   "name": "Bob Dorough",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "mose_allison",
+   "name": "Mose Allison",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "dave_frishberg",
+   "name": "Dave Frishberg",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ben_sidran",
+   "name": "Ben Sidran",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jamie_cullum",
+   "name": "Jamie Cullum",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "tigran_hamasyan",
+   "name": "Tigran Hamasyan",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "esbjorn_svensson",
+   "name": "Esbjörn Svensson",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "michel_petrucciani",
+   "name": "Michel Petrucciani",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "martial_solal",
+   "name": "Martial Solal",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "stan_tracey",
+   "name": "Stan Tracey",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "john_dankworth",
+   "name": "John Dankworth",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ronnie_scott",
+   "name": "Ronnie Scott",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "tubby_hayes",
+   "name": "Tubby Hayes",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "humphrey_lyttelton",
+   "name": "Humphrey Lyttelton",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "acker_bilk",
+   "name": "Acker Bilk",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "chris_barber",
+   "name": "Chris Barber",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "kenny_ball",
+   "name": "Kenny Ball",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ted_heath",
+   "name": "Ted Heath",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "django_bates",
+   "name": "Django Bates",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kenny_wheeler",
+   "name": "Kenny Wheeler",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "evan_parker",
+   "name": "Evan Parker",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "barbara_thompson",
+   "name": "Barbara Thompson",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gwilym_simcock",
+   "name": "Gwilym Simcock",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "peter_brotzmann",
+   "name": "Peter Brötzmann",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "albert_mangelsdorff",
+   "name": "Albert Mangelsdorff",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "joachim_kuhn",
+   "name": "Joachim Kühn",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "eberhard_weber",
+   "name": "Eberhard Weber",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tomasz_stanko",
+   "name": "Tomasz Stańko",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "krzysztof_komeda",
+   "name": "Krzysztof Komeda",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "micha_urbaniak",
+   "name": "Michał Urbaniak",
+   "aliases": [
+    "Michal Urbaniak"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zbigniew_seifert",
+   "name": "Zbigniew Seifert",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "enrico_rava",
+   "name": "Enrico Rava",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "paolo_fresu",
+   "name": "Paolo Fresu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "stefano_bollani",
+   "name": "Stefano Bollani",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "enrico_pieranunzi",
+   "name": "Enrico Pieranunzi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bireli_lagrene",
+   "name": "Bireli Lagrene",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "barney_wilen",
+   "name": "Barney Wilen",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jacques_loussier",
+   "name": "Jacques Loussier",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "didier_lockwood",
+   "name": "Didier Lockwood",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "richard_galliano",
+   "name": "Richard Galliano",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ibrahim_maalouf",
+   "name": "Ibrahim Maalouf",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "anouar_brahem",
+   "name": "Anouar Brahem",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dhafer_youssef",
+   "name": "Dhafer Youssef",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rabih_abou_khalil",
+   "name": "Rabih Abou-Khalil",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "toshiko_akiyoshi",
+   "name": "Toshiko Akiyoshi",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "sadao_watanabe",
+   "name": "Sadao Watanabe",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ryo_fukui",
+   "name": "Ryo Fukui",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "makoto_ozone",
+   "name": "Makoto Ozone",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "isao_suzuki",
+   "name": "Isao Suzuki",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "terumasa_hino",
+   "name": "Terumasa Hino",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "masabumi_kikuchi",
+   "name": "Masabumi Kikuchi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "yosuke_yamashita",
+   "name": "Yosuke Yamashita",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "louis_moholo",
+   "name": "Louis Moholo",
+   "aliases": [
+    "Louis Moholo-Moholo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bheki_mseleku",
+   "name": "Bheki Mseleku",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "trilok_gurtu",
+   "name": "Trilok Gurtu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "louiz_banks",
+   "name": "Louiz Banks",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "joe_harriott",
+   "name": "Joe Harriott",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "monty_alexander",
+   "name": "Monty Alexander",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dizzy_reece",
+   "name": "Dizzy Reece",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "wilton_gaynair",
+   "name": "Wilton Gaynair",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "moe_koffman",
+   "name": "Moe Koffman",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "oliver_jones",
+   "name": "Oliver Jones",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "renee_rosnes",
+   "name": "Renee Rosnes",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ingrid_jensen",
+   "name": "Ingrid Jensen",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "maria_schneider",
+   "name": "Maria Schneider",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "gil_evans",
+   "name": "Gil Evans",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "oliver_nelson",
+   "name": "Oliver Nelson",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "sy_oliver",
+   "name": "Sy Oliver",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "don_redman",
+   "name": "Don Redman",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "benny_moten",
+   "name": "Benny Moten",
+   "aliases": [
+    "Bennie Moten"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "andy_kirk",
+   "name": "Andy Kirk",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jay_mcshann",
+   "name": "Jay McShann",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "claude_thornhill",
+   "name": "Claude Thornhill",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "les_brown",
+   "name": "Les Brown",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "charlie_barnet",
+   "name": "Charlie Barnet",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bob_crosby",
+   "name": "Bob Crosby",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ray_anthony",
+   "name": "Ray Anthony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "billy_eckstine",
+   "name": "Billy Eckstine",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "erskine_hawkins",
+   "name": "Erskine Hawkins",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lucky_millinder",
+   "name": "Lucky Millinder",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "louis_jordan",
+   "name": "Louis Jordan",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "slim_gaillard",
+   "name": "Slim Gaillard",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "willie_the_lion_smith",
+   "name": "Willie The Lion Smith",
+   "aliases": [
+    "Willie Smith the Lion"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "luckey_roberts",
+   "name": "Luckey Roberts",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "meade_lux_lewis",
+   "name": "Meade Lux Lewis",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "albert_ammons",
+   "name": "Albert Ammons",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pete_johnson",
+   "name": "Pete Johnson",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pinetop_smith",
+   "name": "Pinetop Smith",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jimmy_yancey",
+   "name": "Jimmy Yancey",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "johnny_dodds",
+   "name": "Johnny Dodds",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "jimmie_noone",
+   "name": "Jimmie Noone",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "barney_bigard",
+   "name": "Barney Bigard",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "edmond_hall",
+   "name": "Edmond Hall",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pee_wee_russell",
+   "name": "Pee Wee Russell",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "frankie_trumbauer",
+   "name": "Frankie Trumbauer",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "eddie_lang",
+   "name": "Eddie Lang",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "eddie_condon",
+   "name": "Eddie Condon",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bud_freeman",
+   "name": "Bud Freeman",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "max_kaminsky",
+   "name": "Max Kaminsky",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "wingy_manone",
+   "name": "Wingy Manone",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lil_hardin_armstrong",
+   "name": "Lil Hardin Armstrong",
+   "aliases": [
+    "Lil Armstrong",
+    "Lil Hardin"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lovie_austin",
+   "name": "Lovie Austin",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "adelaide_hall",
+   "name": "Adelaide Hall",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ivie_anderson",
+   "name": "Ivie Anderson",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "valaida_snow",
+   "name": "Valaida Snow",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hazel_scott",
+   "name": "Hazel Scott",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "dorothy_donegan",
+   "name": "Dorothy Donegan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "melba_liston",
+   "name": "Melba Liston",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "vi_redd",
+   "name": "Vi Redd",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "clora_bryant",
+   "name": "Clora Bryant",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "emily_remler",
+   "name": "Emily Remler",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jutta_hipp",
+   "name": "Jutta Hipp",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dorothy_ashby",
+   "name": "Dorothy Ashby",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "norma_winstone",
+   "name": "Norma Winstone",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "carol_sloane",
+   "name": "Carol Sloane",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "irene_kral",
+   "name": "Irene Kral",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sathima_bea_benjamin",
+   "name": "Sathima Bea Benjamin",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jimmy_heath",
+   "name": "Jimmy Heath",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "percy_heath",
+   "name": "Percy Heath",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "albert_heath",
+   "name": "Albert Heath",
+   "aliases": [
+    "Tootie Heath"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "connie_kay",
+   "name": "Connie Kay",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "charlie_rouse",
+   "name": "Charlie Rouse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "frank_foster",
+   "name": "Frank Foster",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "eddie_lockjaw_davis",
+   "name": "Eddie Lockjaw Davis",
+   "aliases": [
+    "Lockjaw Davis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "paul_gonsalves",
+   "name": "Paul Gonsalves",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "don_byas",
+   "name": "Don Byas",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "chu_berry",
+   "name": "Chu Berry",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "herschel_evans",
+   "name": "Herschel Evans",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "budd_johnson",
+   "name": "Budd Johnson",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lucky_thompson",
+   "name": "Lucky Thompson",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "wardell_gray",
+   "name": "Wardell Gray",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "teddy_edwards",
+   "name": "Teddy Edwards",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "harold_land",
+   "name": "Harold Land",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "booker_ervin",
+   "name": "Booker Ervin",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "george_coleman",
+   "name": "George Coleman",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "joe_farrell",
+   "name": "Joe Farrell",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bennie_maupin",
+   "name": "Bennie Maupin",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gary_bartz",
+   "name": "Gary Bartz",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sonny_fortune",
+   "name": "Sonny Fortune",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "arthur_blythe",
+   "name": "Arthur Blythe",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "oliver_lake",
+   "name": "Oliver Lake",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "julius_hemphill",
+   "name": "Julius Hemphill",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hamiet_bluiett",
+   "name": "Hamiet Bluiett",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "john_surman",
+   "name": "John Surman",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pepper_adams",
+   "name": "Pepper Adams",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "serge_chaloff",
+   "name": "Serge Chaloff",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ronnie_cuber",
+   "name": "Ronnie Cuber",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gary_smulyan",
+   "name": "Gary Smulyan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cecil_payne",
+   "name": "Cecil Payne",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "steve_lacy",
+   "name": "Steve Lacy",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "jane_ira_bloom",
+   "name": "Jane Ira Bloom",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bob_wilber",
+   "name": "Bob Wilber",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kenny_davern",
+   "name": "Kenny Davern",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "buddy_defranco",
+   "name": "Buddy DeFranco",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "eddie_daniels",
+   "name": "Eddie Daniels",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "don_byron",
+   "name": "Don Byron",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "anat_cohen",
+   "name": "Anat Cohen",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pete_fountain",
+   "name": "Pete Fountain",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "al_hirt",
+   "name": "Al Hirt",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "danny_barker",
+   "name": "Danny Barker",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jon_batiste",
+   "name": "Jon Batiste",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "cyrus_chestnut",
+   "name": "Cyrus Chestnut",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "benny_green",
+   "name": "Benny Green",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "eric_reed",
+   "name": "Eric Reed",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gerald_clayton",
+   "name": "Gerald Clayton",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "aaron_diehl",
+   "name": "Aaron Diehl",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "emmet_cohen",
+   "name": "Emmet Cohen",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sullivan_fortner",
+   "name": "Sullivan Fortner",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "joey_alexander",
+   "name": "Joey Alexander",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kris_davis",
+   "name": "Kris Davis",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "craig_taborn",
+   "name": "Craig Taborn",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "matthew_shipp",
+   "name": "Matthew Shipp",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ethan_iverson",
+   "name": "Ethan Iverson",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "marcus_roberts",
+   "name": "Marcus Roberts",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bill_charlap",
+   "name": "Bill Charlap",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dick_hyman",
+   "name": "Dick Hyman",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ralph_sutton",
+   "name": "Ralph Sutton",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dave_mckenna",
+   "name": "Dave McKenna",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jess_stacy",
+   "name": "Jess Stacy",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "joe_sullivan",
+   "name": "Joe Sullivan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nat_pierce",
+   "name": "Nat Pierce",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jaki_byard",
+   "name": "Jaki Byard",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "don_pullen",
+   "name": "Don Pullen",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "muhal_richard_abrams",
+   "name": "Muhal Richard Abrams",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "henry_threadgill",
+   "name": "Henry Threadgill",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "wadada_leo_smith",
+   "name": "Wadada Leo Smith",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bill_dixon",
+   "name": "Bill Dixon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "william_parker",
+   "name": "William Parker",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "charlie_hunter",
+   "name": "Charlie Hunter",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "john_abercrombie",
+   "name": "John Abercrombie",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ralph_towner",
+   "name": "Ralph Towner",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "terje_rypdal",
+   "name": "Terje Rypdal",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nils_petter_molv_r",
+   "name": "Nils Petter Molvær",
+   "aliases": [
+    "Nils Petter Molvaer"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arve_henriksen",
+   "name": "Arve Henriksen",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bugge_wesseltoft",
+   "name": "Bugge Wesseltoft",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "wolfgang_muthspiel",
+   "name": "Wolfgang Muthspiel",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hans_koller",
+   "name": "Hans Koller",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mezz_mezzrow",
+   "name": "Mezz Mezzrow",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "boyd_raeburn",
+   "name": "Boyd Raeburn",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "buddy_tate",
+   "name": "Buddy Tate",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "earl_bostic",
+   "name": "Earl Bostic",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tab_smith",
+   "name": "Tab Smith",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hank_crawford",
+   "name": "Hank Crawford",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "david_fathead_newman",
+   "name": "David Fathead Newman",
+   "aliases": [
+    "Fathead Newman"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "houston_person",
+   "name": "Houston Person",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "scott_hamilton",
+   "name": "Scott Hamilton",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "harry_allen",
+   "name": "Harry Allen",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ken_peplowski",
+   "name": "Ken Peplowski",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "warren_vache",
+   "name": "Warren Vaché",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jon_faddis",
+   "name": "Jon Faddis",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "wallace_roney",
+   "name": "Wallace Roney",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "eddie_henderson",
+   "name": "Eddie Henderson",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "valery_ponomarev",
+   "name": "Valery Ponomarev",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "brian_lynch",
+   "name": "Brian Lynch",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "randy_weston",
+   "name": "Randy Weston",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cecil_mcbee",
+   "name": "Cecil McBee",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "buster_williams",
+   "name": "Buster Williams",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "george_mraz",
+   "name": "George Mraz",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rob_mcconnell",
+   "name": "Rob McConnell",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bill_holman",
+   "name": "Bill Holman",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gerald_wilson",
+   "name": "Gerald Wilson",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bob_mintzer",
+   "name": "Bob Mintzer",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gordon_goodwin",
+   "name": "Gordon Goodwin",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "michael_league",
+   "name": "Michael League",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kenny_werner",
+   "name": "Kenny Werner",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jim_snidero",
+   "name": "Jim Snidero",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "donny_mccaslin",
+   "name": "Donny McCaslin",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mark_turner",
+   "name": "Mark Turner",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "melissa_aldana",
+   "name": "Melissa Aldana",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lakecia_benjamin",
+   "name": "Lakecia Benjamin",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tia_fuller",
+   "name": "Tia Fuller",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "camille_thurman",
+   "name": "Camille Thurman",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "yussef_dayes",
+   "name": "Yussef Dayes",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "moses_boyd",
+   "name": "Moses Boyd",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "femi_koleoso",
+   "name": "Femi Koleoso",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "theon_cross",
+   "name": "Theon Cross",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "alfa_mist",
+   "name": "Alfa Mist",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "louis_prima",
+   "name": "Louis Prima",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "johnny_hartman",
+   "name": "Johnny Hartman",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "mark_murphy",
+   "name": "Mark Murphy",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tierney_sutton",
+   "name": "Tierney Sutton",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "karrin_allyson",
+   "name": "Karrin Allyson",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "roberta_gambarini",
+   "name": "Roberta Gambarini",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "helen_humes",
+   "name": "Helen Humes",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "maxine_sullivan",
+   "name": "Maxine Sullivan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jimmy_scott",
+   "name": "Jimmy Scott",
+   "aliases": [
+    "Little Jimmy Scott"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "leon_thomas",
+   "name": "Leon Thomas",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "carmen_lundy",
+   "name": "Carmen Lundy",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gene_harris",
+   "name": "Gene Harris",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "hampton_hawes",
+   "name": "Hampton Hawes",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "phineas_newborn_jr",
+   "name": "Phineas Newborn Jr.",
+   "aliases": [
+    "Phineas Newborn"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "junior_mance",
+   "name": "Junior Mance",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ray_bryant",
+   "name": "Ray Bryant",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "walter_davis_jr",
+   "name": "Walter Davis Jr.",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "duke_jordan",
+   "name": "Duke Jordan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "al_haig",
+   "name": "Al Haig",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dodo_marmarosa",
+   "name": "Dodo Marmarosa",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "clifford_jordan",
+   "name": "Clifford Jordan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "charles_mcpherson",
+   "name": "Charles McPherson",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sonny_criss",
+   "name": "Sonny Criss",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "frank_morgan",
+   "name": "Frank Morgan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tina_brooks",
+   "name": "Tina Brooks",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "teddy_charles",
+   "name": "Teddy Charles",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "eugene_wright",
+   "name": "Eugene Wright",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "miff_mole",
+   "name": "Miff Mole",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "clarence_williams",
+   "name": "Clarence Williams",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ziggy_elman",
+   "name": "Ziggy Elman",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nduduzo_makhathini",
+   "name": "Nduduzo Makhathini",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "brandee_younger",
+   "name": "Brandee Younger",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "james_morrison",
+   "name": "James Morrison",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "don_burrows",
+   "name": "Don Burrows",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bernie_mcgann",
+   "name": "Bernie McGann",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "omer_avital",
+   "name": "Omer Avital",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "shai_maestro",
+   "name": "Shai Maestro",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lonnie_liston_smith",
+   "name": "Lonnie Liston Smith",
+   "aliases": [],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Frank Sinatra",
+   "note": "traditional pop singer"
+  },
+  {
+   "name": "Ray Charles",
+   "note": "soul and R&B musician"
+  },
+  {
+   "name": "Bing Crosby",
+   "note": "pop crooner"
+  },
+  {
+   "name": "Dean Martin",
+   "note": "pop crooner"
+  },
+  {
+   "name": "Perry Como",
+   "note": "pop crooner"
+  },
+  {
+   "name": "Michael Bublé",
+   "note": "pop crooner"
+  },
+  {
+   "name": "Stevie Wonder",
+   "note": "soul and R&B musician"
+  },
+  {
+   "name": "Prince",
+   "note": "pop, funk and rock musician"
+  },
+  {
+   "name": "Amy Winehouse",
+   "note": "soul and R&B singer"
+  },
+  {
+   "name": "Lady Gaga",
+   "note": "pop singer"
+  },
+  {
+   "name": "Elvis Presley",
+   "note": "rock and roll singer"
+  },
+  {
+   "name": "B.B. King",
+   "note": "blues musician"
+  },
+  {
+   "name": "Muddy Waters",
+   "note": "blues musician"
+  },
+  {
+   "name": "Robert Johnson",
+   "note": "blues musician"
+  },
+  {
+   "name": "John Lee Hooker",
+   "note": "blues musician"
+  },
+  {
+   "name": "Howlin' Wolf",
+   "note": "blues musician"
+  },
+  {
+   "name": "Bessie Smith",
+   "note": "blues singer"
+  },
+  {
+   "name": "Ma Rainey",
+   "note": "blues singer"
+  },
+  {
+   "name": "Lead Belly",
+   "note": "blues and folk musician"
+  },
+  {
+   "name": "Scott Joplin",
+   "note": "ragtime composer"
+  },
+  {
+   "name": "Fats Domino",
+   "note": "rock and roll and R&B musician"
+  },
+  {
+   "name": "Little Richard",
+   "note": "rock and roll musician"
+  },
+  {
+   "name": "Chuck Berry",
+   "note": "rock and roll musician"
+  },
+  {
+   "name": "James Brown",
+   "note": "funk and soul musician"
+  },
+  {
+   "name": "Aretha Franklin",
+   "note": "soul singer"
+  },
+  {
+   "name": "Etta James",
+   "note": "R&B and blues singer"
+  },
+  {
+   "name": "Miriam Makeba",
+   "note": "South African singer, not mainly jazz"
+  },
+  {
+   "name": "Fela Kuti",
+   "note": "Afrobeat musician"
+  },
+  {
+   "name": "George Gershwin",
+   "note": "composer, not mainly a jazz performer"
+  },
+  {
+   "name": "Cole Porter",
+   "note": "songwriter"
+  },
+  {
+   "name": "Irving Berlin",
+   "note": "songwriter"
+  },
+  {
+   "name": "Hoagy Carmichael",
+   "note": "songwriter"
+  },
+  {
+   "name": "Burt Bacharach",
+   "note": "songwriter"
+  },
+  {
+   "name": "Henry Mancini",
+   "note": "film composer"
+  },
+  {
+   "name": "Leonard Bernstein",
+   "note": "classical and Broadway composer"
+  },
+  {
+   "name": "Billy Joel",
+   "note": "pop rock musician"
+  },
+  {
+   "name": "Elton John",
+   "note": "pop rock musician"
+  },
+  {
+   "name": "Sting",
+   "note": "rock and pop musician"
+  },
+  {
+   "name": "Sade",
+   "note": "soul and pop singer"
+  },
+  {
+   "name": "Erykah Badu",
+   "note": "neo-soul singer"
+  },
+  {
+   "name": "Lauryn Hill",
+   "note": "hip hop and soul musician"
+  },
+  {
+   "name": "Kendrick Lamar",
+   "note": "rapper"
+  },
+  {
+   "name": "Herb Alpert",
+   "note": "pop trumpeter"
+  },
+  {
+   "name": "Kenny Rogers",
+   "note": "country singer"
+  },
+  {
+   "name": "Kenny Loggins",
+   "note": "pop rock singer"
+  },
+  {
+   "name": "Wolfgang Amadeus Mozart",
+   "note": "classical composer"
+  },
+  {
+   "name": "Mozart",
+   "note": "classical composer"
+  },
+  {
+   "name": "Beethoven",
+   "note": "classical composer"
+  },
+  {
+   "name": "Bach",
+   "note": "classical composer"
+  },
+  {
+   "name": "Chopin",
+   "note": "classical composer"
+  },
+  {
+   "name": "Debussy",
+   "note": "classical composer"
+  },
+  {
+   "name": "Tchaikovsky",
+   "note": "classical composer"
+  },
+  {
+   "name": "Yo-Yo Ma",
+   "note": "classical cellist"
+  },
+  {
+   "name": "Lang Lang",
+   "note": "classical pianist"
+  },
+  {
+   "name": "Itzhak Perlman",
+   "note": "classical violinist"
+  },
+  {
+   "name": "Bob Dylan",
+   "note": "folk rock musician"
+  },
+  {
+   "name": "Paul McCartney",
+   "note": "rock musician"
+  },
+  {
+   "name": "John Lennon",
+   "note": "rock musician"
+  },
+  {
+   "name": "Sam Cooke",
+   "note": "soul singer"
+  },
+  {
+   "name": "Marvin Gaye",
+   "note": "soul singer"
+  },
+  {
+   "name": "Otis Redding",
+   "note": "soul singer"
+  },
+  {
+   "name": "Barry White",
+   "note": "soul singer"
+  },
+  {
+   "name": "Lionel Richie",
+   "note": "pop and R&B singer"
+  },
+  {
+   "name": "Neil Armstrong",
+   "note": "astronaut"
+  },
+  {
+   "name": "Lance Armstrong",
+   "note": "cyclist"
+  },
+  {
+   "name": "Billie Eilish",
+   "note": "pop singer"
+  },
+  {
+   "name": "Billy Ocean",
+   "note": "pop singer"
+  },
+  {
+   "name": "Doc Holliday",
+   "note": "gunfighter"
+  },
+  {
+   "name": "Ella Mai",
+   "note": "R&B singer"
+  },
+  {
+   "name": "Ella Henderson",
+   "note": "pop singer"
+  },
+  {
+   "name": "Robbie Coltrane",
+   "note": "actor"
+  },
+  {
+   "name": "Adrian Monk",
+   "note": "fictional detective"
+  },
+  {
+   "name": "Dizzy Wright",
+   "note": "rapper"
+  },
+  {
+   "name": "Dizzee Rascal",
+   "note": "rapper"
+  },
+  {
+   "name": "Chet Atkins",
+   "note": "country guitarist"
+  },
+  {
+   "name": "Wes Anderson",
+   "note": "film director"
+  },
+  {
+   "name": "Miles Teller",
+   "note": "actor in Whiplash"
+  },
+  {
+   "name": "Miles Morales",
+   "note": "fictional character"
+  },
+  {
+   "name": "J. K. Simmons",
+   "note": "actor in Whiplash"
+  },
+  {
+   "name": "Terence Fletcher",
+   "note": "fictional character in Whiplash"
+  },
+  {
+   "name": "Andrew Neiman",
+   "note": "fictional character in Whiplash"
+  },
+  {
+   "name": "Sebastian Wilder",
+   "note": "fictional character in La La Land"
+  },
+  {
+   "name": "Ryan Gosling",
+   "note": "actor in La La Land"
+  },
+  {
+   "name": "Joe Gardner",
+   "note": "fictional character in Soul"
+  },
+  {
+   "name": "Bleeding Gums Murphy",
+   "note": "fictional character in The Simpsons"
+  },
+  {
+   "name": "Lisa Simpson",
+   "note": "fictional character"
+  },
+  {
+   "name": "Duke Silver",
+   "note": "fictional character in Parks and Recreation"
+  },
+  {
+   "name": "Zoot",
+   "note": "fictional Muppet"
+  },
+  {
+   "name": "Charlie Watts",
+   "note": "rock drummer of the Rolling Stones"
+  },
+  {
+   "name": "Chaka Khan",
+   "note": "funk and R&B singer"
+  },
+  {
+   "name": "Snarky Puppy",
+   "note": "a band, not a single musician"
+  },
+  {
+   "name": "Weather Report",
+   "note": "a band, not a single musician"
+  },
+  {
+   "name": "Return to Forever",
+   "note": "a band, not a single musician"
+  },
+  {
+   "name": "Mahavishnu Orchestra",
+   "note": "a band, not a single musician"
+  },
+  {
+   "name": "Modern Jazz Quartet",
+   "note": "a band, not a single musician"
+  },
+  {
+   "name": "Dave Brubeck Quartet",
+   "note": "a band, not a single musician"
+  },
+  {
+   "name": "Spyro Gyra",
+   "note": "a band, not a single musician"
+  },
+  {
+   "name": "Yellowjackets",
+   "note": "a band, not a single musician"
+  },
+  {
+   "name": "The Bad Plus",
+   "note": "a band, not a single musician"
+  },
+  {
+   "name": "GoGo Penguin",
+   "note": "a band, not a single musician"
+  },
+  {
+   "name": "BadBadNotGood",
+   "note": "a band, not a single musician"
+  },
+  {
+   "name": "Sons of Kemet",
+   "note": "a band, not a single musician"
+  },
+  {
+   "name": "Ezra Collective",
+   "note": "a band, not a single musician"
+  },
+  {
+   "name": "Kokoroko",
+   "note": "a band, not a single musician"
+  },
+  {
+   "name": "Original Dixieland Jass Band",
+   "note": "a band, not a single musician"
+  },
+  {
+   "name": "Hot Five",
+   "note": "a band, not a single musician"
+  },
+  {
+   "name": "Preservation Hall Jazz Band",
+   "note": "a band, not a single musician"
+  },
+  {
+   "name": "Astor Piazzolla",
+   "note": "tango musician"
+  },
+  {
+   "name": "Dr. John",
+   "note": "New Orleans R&B musician"
+  },
+  {
+   "name": "Professor Longhair",
+   "note": "New Orleans R&B musician"
+  },
+  {
+   "name": "Allen Toussaint",
+   "note": "R&B songwriter and producer"
+  },
+  {
+   "name": "Thundercat",
+   "note": "funk and R&B bassist"
+  },
+  {
+   "name": "Michael Jackson",
+   "note": "pop singer"
+  },
+  {
+   "name": "Whitney Houston",
+   "note": "pop singer"
+  },
+  {
+   "name": "Mariah Carey",
+   "note": "pop singer"
+  },
+  {
+   "name": "Adele",
+   "note": "pop singer"
+  },
+  {
+   "name": "Taylor Swift",
+   "note": "pop singer"
+  },
+  {
+   "name": "Beyoncé",
+   "note": "pop and R&B singer"
+  },
+  {
+   "name": "Rudy Van Gelder",
+   "note": "recording engineer"
+  },
+  {
+   "name": "Alfred Lion",
+   "note": "record producer"
+  },
+  {
+   "name": "Norman Granz",
+   "note": "producer and impresario"
+  },
+  {
+   "name": "Teo Macero",
+   "note": "record producer"
+  },
+  {
+   "name": "Rick Rubin",
+   "note": "record producer"
+  },
+  {
+   "name": "Kenny Chesney",
+   "note": "country singer"
+  },
+  {
+   "name": "Benny Hill",
+   "note": "comedian"
+  },
+  {
+   "name": "Glenn Close",
+   "note": "actress"
+  }
+ ],
+ "unsure": [
+  "Nina Simone",
+  "Nat King Cole",
+  "Tony Bennett",
+  "Kenny G",
+  "Norah Jones",
+  "Harry Connick Jr.",
+  "Quincy Jones",
+  "Astrud Gilberto",
+  "João Gilberto",
+  "Antônio Carlos Jobim",
+  "Tito Puente",
+  "Jacob Collier",
+  "Laufey"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_jazz_musicians",
+  "https://en.wikipedia.org/wiki/NEA_Jazz_Masters"
+ ]
+}

@@ -1,0 +1,3999 @@
+{
+ "promptId": "boat",
+ "entries": [
+  {
+   "id": "canoe",
+   "name": "Canoe",
+   "aliases": [
+    "canoa",
+    "kanu",
+    "Kanu",
+    "canot"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "kayak",
+   "name": "Kayak",
+   "aliases": [
+    "kajak",
+    "kayac",
+    "kyak",
+    "qajaq"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "sailboat",
+   "name": "Sailboat",
+   "aliases": [
+    "sailing boat",
+    "sail boat",
+    "velero",
+    "voilier",
+    "Segelboot",
+    "veleiro"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "yacht",
+   "name": "Yacht",
+   "aliases": [
+    "yate",
+    "Jacht",
+    "iate",
+    "yatch",
+    "yaht"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "submarine",
+   "name": "Submarine",
+   "aliases": [
+    "submarino",
+    "sous-marin",
+    "sottomarino"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "tanker",
+   "name": "Tanker",
+   "aliases": [
+    "tanker ship"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "ferry",
+   "name": "Ferry",
+   "aliases": [
+    "ferryboat",
+    "ferry boat",
+    "ferri",
+    "transbordador"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "cruise_ship",
+   "name": "Cruise ship",
+   "aliases": [
+    "cruise liner",
+    "cruiseship",
+    "crucero"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "tugboat",
+   "name": "Tugboat",
+   "aliases": [
+    "tug boat",
+    "remolcador"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "rowboat",
+   "name": "Rowboat",
+   "aliases": [
+    "rowing boat",
+    "row boat"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "raft",
+   "name": "Raft",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "speedboat",
+   "name": "Speedboat",
+   "aliases": [
+    "speed boat",
+    "lancha rápida"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "catamaran",
+   "name": "Catamaran",
+   "aliases": [
+    "catamarán"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "gondola",
+   "name": "Gondola",
+   "aliases": [
+    "góndola",
+    "gondole"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "aircraft_carrier",
+   "name": "Aircraft carrier",
+   "aliases": [
+    "portaaviones",
+    "porte-avions",
+    "Flugzeugträger"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "battleship",
+   "name": "Battleship",
+   "aliases": [
+    "battle ship",
+    "acorazado"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "container_ship",
+   "name": "Container ship",
+   "aliases": [
+    "containership",
+    "box ship",
+    "portacontenedores"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "cargo_ship",
+   "name": "Cargo ship",
+   "aliases": [
+    "freighter",
+    "cargo vessel",
+    "carguero"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "barge",
+   "name": "Barge",
+   "aliases": [
+    "barcaza"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "pirate_ship",
+   "name": "Pirate ship",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "dinghy",
+   "name": "Dinghy",
+   "aliases": [
+    "dinghie"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "destroyer",
+   "name": "Destroyer",
+   "aliases": [
+    "destructor"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "frigate",
+   "name": "Frigate",
+   "aliases": [
+    "fragata",
+    "frégate",
+    "Fregatte"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "lifeboat",
+   "name": "Lifeboat",
+   "aliases": [
+    "life boat"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "motorboat",
+   "name": "Motorboat",
+   "aliases": [
+    "motor boat"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "fishing_boat",
+   "name": "Fishing boat",
+   "aliases": [
+    "barco pesquero",
+    "bateau de pêche"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "houseboat",
+   "name": "Houseboat",
+   "aliases": [
+    "house boat"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "galleon",
+   "name": "Galleon",
+   "aliases": [
+    "galeón",
+    "galion",
+    "Galeone"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "steamboat",
+   "name": "Steamboat",
+   "aliases": [
+    "steam boat"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "oil_tanker",
+   "name": "Oil tanker",
+   "aliases": [
+    "petroleum tanker",
+    "crude oil tanker",
+    "crude carrier"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "trawler",
+   "name": "Trawler",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "schooner",
+   "name": "Schooner",
+   "aliases": [
+    "goleta",
+    "schooner ship"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "junk",
+   "name": "Junk",
+   "aliases": [
+    "Chinese junk",
+    "junco"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sampan",
+   "name": "Sampan",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "dhow",
+   "name": "Dhow",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "viking_ship",
+   "name": "Viking ship",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "longship",
+   "name": "Longship",
+   "aliases": [
+    "long ship",
+    "drakkar"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "galley",
+   "name": "Galley",
+   "aliases": [
+    "galera"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "trireme",
+   "name": "Trireme",
+   "aliases": [
+    "trirreme"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "clipper",
+   "name": "Clipper",
+   "aliases": [
+    "clipper ship"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "steamship",
+   "name": "Steamship",
+   "aliases": [
+    "steam ship"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ocean_liner",
+   "name": "Ocean liner",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "paddle_steamer",
+   "name": "Paddle steamer",
+   "aliases": [
+    "paddle-steamer",
+    "paddlewheeler",
+    "paddle wheeler",
+    "paddle wheel boat",
+    "sidewheeler",
+    "side-wheeler"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "riverboat",
+   "name": "Riverboat",
+   "aliases": [
+    "river boat"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sternwheeler",
+   "name": "Sternwheeler",
+   "aliases": [
+    "stern-wheeler",
+    "sternwheel boat"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "paddle_boat",
+   "name": "Paddle boat",
+   "aliases": [
+    "paddleboat"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pedal_boat",
+   "name": "Pedal boat",
+   "aliases": [
+    "pedalo",
+    "pedalo boat",
+    "pedal-boat",
+    "hydrocycle"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pontoon_boat",
+   "name": "Pontoon boat",
+   "aliases": [
+    "party barge"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "narrowboat",
+   "name": "Narrowboat",
+   "aliases": [
+    "narrow boat"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "canal_boat",
+   "name": "Canal boat",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "punt",
+   "name": "Punt",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "coracle",
+   "name": "Coracle",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "dugout_canoe",
+   "name": "Dugout canoe",
+   "aliases": [
+    "dug-out canoe"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "outrigger_canoe",
+   "name": "Outrigger canoe",
+   "aliases": [
+    "va'a",
+    "vaka"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "hovercraft",
+   "name": "Hovercraft",
+   "aliases": [
+    "air-cushion vehicle",
+    "ACV"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "hydrofoil",
+   "name": "Hydrofoil",
+   "aliases": [
+    "hydrofoil boat"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "airboat",
+   "name": "Airboat",
+   "aliases": [
+    "air boat",
+    "fanboat",
+    "swamp boat"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "jet_boat",
+   "name": "Jet boat",
+   "aliases": [
+    "jetboat"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "personal_watercraft",
+   "name": "Personal watercraft",
+   "aliases": [
+    "PWC"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "inflatable_boat",
+   "name": "Inflatable boat",
+   "aliases": [
+    "rubber dinghy",
+    "rubber boat",
+    "inflatable dinghy"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "rigid_inflatable_boat",
+   "name": "Rigid inflatable boat",
+   "aliases": [
+    "rigid-hulled inflatable boat",
+    "RHIB"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "skiff",
+   "name": "Skiff",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "cutter",
+   "name": "Cutter",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "sloop",
+   "name": "Sloop",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "ketch",
+   "name": "Ketch",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "yawl",
+   "name": "Yawl",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "brig",
+   "name": "Brig",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "brigantine",
+   "name": "Brigantine",
+   "aliases": [
+    "bergantín"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "barque",
+   "name": "Barque",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "caravel",
+   "name": "Caravel",
+   "aliases": [
+    "carabela",
+    "caravelle",
+    "caravela"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "carrack",
+   "name": "Carrack",
+   "aliases": [
+    "carraca",
+    "nao"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "man_of_war",
+   "name": "Man-of-war",
+   "aliases": [
+    "man o' war",
+    "man of war",
+    "man-o'-war"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ship_of_the_line",
+   "name": "Ship of the line",
+   "aliases": [
+    "line-of-battle ship"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "warship",
+   "name": "Warship",
+   "aliases": [
+    "war ship",
+    "naval vessel"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cruiser",
+   "name": "Cruiser",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "battlecruiser",
+   "name": "Battlecruiser",
+   "aliases": [
+    "battle cruiser"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "corvette",
+   "name": "Corvette",
+   "aliases": [
+    "corbeta"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "minesweeper",
+   "name": "Minesweeper",
+   "aliases": [
+    "mine sweeper"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "minehunter",
+   "name": "Minehunter",
+   "aliases": [
+    "mine hunter"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "patrol_boat",
+   "name": "Patrol boat",
+   "aliases": [
+    "patrol vessel",
+    "patrol craft"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pt_boat",
+   "name": "PT boat",
+   "aliases": [
+    "patrol torpedo boat"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "torpedo_boat",
+   "name": "Torpedo boat",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "gunboat",
+   "name": "Gunboat",
+   "aliases": [
+    "gun boat"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ironclad",
+   "name": "Ironclad",
+   "aliases": [
+    "ironclad warship"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "dreadnought",
+   "name": "Dreadnought",
+   "aliases": [
+    "dreadnaught"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "u_boat",
+   "name": "U-boat",
+   "aliases": [
+    "Unterseeboot",
+    "U boat",
+    "Uboat"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "nuclear_submarine",
+   "name": "Nuclear submarine",
+   "aliases": [
+    "nuclear sub"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "icebreaker",
+   "name": "Icebreaker",
+   "aliases": [
+    "ice breaker",
+    "rompehielos",
+    "brise-glace"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "fireboat",
+   "name": "Fireboat",
+   "aliases": [
+    "fire boat"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lobster_boat",
+   "name": "Lobster boat",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "shrimp_boat",
+   "name": "Shrimp boat",
+   "aliases": [
+    "shrimp trawler"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "whaling_ship",
+   "name": "Whaling ship",
+   "aliases": [
+    "whale ship",
+    "whaleship"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bulk_carrier",
+   "name": "Bulk carrier",
+   "aliases": [
+    "bulker",
+    "bulk freighter",
+    "bulk ship"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cabin_cruiser",
+   "name": "Cabin cruiser",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "cigarette_boat",
+   "name": "Cigarette boat",
+   "aliases": [
+    "go-fast boat",
+    "go fast boat",
+    "offshore powerboat"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "superyacht",
+   "name": "Superyacht",
+   "aliases": [
+    "megayacht",
+    "mega yacht",
+    "super yacht"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "dragon_boat",
+   "name": "Dragon boat",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "rowing_shell",
+   "name": "Rowing shell",
+   "aliases": [
+    "racing shell",
+    "sculling boat"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "longboat",
+   "name": "Longboat",
+   "aliases": [
+    "long boat"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "jolly_boat",
+   "name": "Jolly boat",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "hospital_ship",
+   "name": "Hospital ship",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "research_vessel",
+   "name": "Research vessel",
+   "aliases": [
+    "research ship"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "landing_craft",
+   "name": "Landing craft",
+   "aliases": [
+    "landing ship"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "amphibious_assault_ship",
+   "name": "Amphibious assault ship",
+   "aliases": [
+    "amphibious ship",
+    "assault ship"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "helicopter_carrier",
+   "name": "Helicopter carrier",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "bass_boat",
+   "name": "Bass boat",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "jon_boat",
+   "name": "Jon boat",
+   "aliases": [
+    "johnboat",
+    "jonboat",
+    "john boat"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "dory",
+   "name": "Dory",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "wherry",
+   "name": "Wherry",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "felucca",
+   "name": "Felucca",
+   "aliases": [
+    "feluca",
+    "felouque"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "umiak",
+   "name": "Umiak",
+   "aliases": [
+    "umiaq",
+    "oomiak"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pirogue",
+   "name": "Pirogue",
+   "aliases": [
+    "piragua",
+    "pirogue canoe"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "duck_boat",
+   "name": "Duck boat",
+   "aliases": [
+    "DUKW"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "swan_boat",
+   "name": "Swan boat",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "bumper_boat",
+   "name": "Bumper boat",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "water_taxi",
+   "name": "Water taxi",
+   "aliases": [
+    "water bus",
+    "waterbus"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "vaporetto",
+   "name": "Vaporetto",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "car_ferry",
+   "name": "Car ferry",
+   "aliases": [
+    "auto ferry",
+    "vehicle ferry"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ro_ro",
+   "name": "Ro-ro",
+   "aliases": [
+    "roll-on/roll-off",
+    "ro-ro ship",
+    "RORO",
+    "roll on roll off ship"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "car_carrier",
+   "name": "Car carrier",
+   "aliases": [
+    "PCTC",
+    "pure car carrier",
+    "vehicle carrier"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lng_carrier",
+   "name": "LNG carrier",
+   "aliases": [
+    "LNG tanker",
+    "gas carrier"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "chemical_tanker",
+   "name": "Chemical tanker",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "supertanker",
+   "name": "Supertanker",
+   "aliases": [
+    "VLCC",
+    "ULCC",
+    "very large crude carrier",
+    "ultra large crude carrier"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "reefer_ship",
+   "name": "Reefer ship",
+   "aliases": [
+    "refrigerated ship"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "dredger",
+   "name": "Dredger",
+   "aliases": [
+    "dredging vessel"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tender",
+   "name": "Tender",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "launch",
+   "name": "Launch",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "pinnace",
+   "name": "Pinnace",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "gig",
+   "name": "Gig",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "cog",
+   "name": "Cog",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "knarr",
+   "name": "Knarr",
+   "aliases": [
+    "knorr"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "hulk",
+   "name": "Hulk",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "prison_ship",
+   "name": "Prison ship",
+   "aliases": [
+    "prison hulk"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "slave_ship",
+   "name": "Slave ship",
+   "aliases": [
+    "slaving ship"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "troopship",
+   "name": "Troopship",
+   "aliases": [
+    "troop ship",
+    "troop transport"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "q_ship",
+   "name": "Q-ship",
+   "aliases": [
+    "Q ship",
+    "mystery ship"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "fire_ship",
+   "name": "Fire ship",
+   "aliases": [
+    "fireship"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bomb_vessel",
+   "name": "Bomb vessel",
+   "aliases": [
+    "bomb ketch"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "monitor",
+   "name": "Monitor",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "tall_ship",
+   "name": "Tall ship",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "windjammer",
+   "name": "Windjammer",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "full_rigged_ship",
+   "name": "Full-rigged ship",
+   "aliases": [
+    "full rigger",
+    "ship-rigged"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "barquentine",
+   "name": "Barquentine",
+   "aliases": [
+    "barkentine"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "xebec",
+   "name": "Xebec",
+   "aliases": [
+    "zebec",
+    "chebec",
+    "jabeque"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lugger",
+   "name": "Lugger",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "cat_boat",
+   "name": "Cat boat",
+   "aliases": [
+    "catboat"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sharpie",
+   "name": "Sharpie",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "skipjack",
+   "name": "Skipjack",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "bugeye",
+   "name": "Bugeye",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "log_canoe",
+   "name": "Log canoe",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "keelboat",
+   "name": "Keelboat",
+   "aliases": [
+    "keel boat"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "flatboat",
+   "name": "Flatboat",
+   "aliases": [
+    "flat boat"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "showboat",
+   "name": "Showboat",
+   "aliases": [
+    "show boat"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "packet_boat",
+   "name": "Packet boat",
+   "aliases": [
+    "packet ship"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lightship",
+   "name": "Lightship",
+   "aliases": [
+    "light vessel",
+    "lightvessel"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pilot_boat",
+   "name": "Pilot boat",
+   "aliases": [
+    "pilot cutter"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "mail_boat",
+   "name": "Mail boat",
+   "aliases": [
+    "mailboat",
+    "mail ship"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "scow",
+   "name": "Scow",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "lighter_barge",
+   "name": "Lighter barge",
+   "aliases": [
+    "lighterage barge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hopper_barge",
+   "name": "Hopper barge",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "drillship",
+   "name": "Drillship",
+   "aliases": [
+    "drill ship"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fpso",
+   "name": "FPSO",
+   "aliases": [
+    "floating production storage and offloading"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "platform_supply_vessel",
+   "name": "Platform supply vessel",
+   "aliases": [
+    "offshore supply vessel",
+    "supply ship",
+    "supply vessel",
+    "PSV",
+    "OSV"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "anchor_handling_tug",
+   "name": "Anchor handling tug",
+   "aliases": [
+    "AHTS"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cable_layer",
+   "name": "Cable layer",
+   "aliases": [
+    "cable ship",
+    "cable-laying ship",
+    "cable layer ship"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "crane_vessel",
+   "name": "Crane vessel",
+   "aliases": [
+    "crane ship",
+    "floating crane"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "heavy_lift_ship",
+   "name": "Heavy-lift ship",
+   "aliases": [
+    "heavy lift vessel",
+    "semi-submersible heavy-lift ship"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "push_boat",
+   "name": "Push boat",
+   "aliases": [
+    "pushboat",
+    "towboat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "factory_ship",
+   "name": "Factory ship",
+   "aliases": [
+    "fish factory ship",
+    "factory trawler",
+    "fish processing vessel"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "purse_seiner",
+   "name": "Purse seiner",
+   "aliases": [
+    "seiner",
+    "seine boat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "longliner",
+   "name": "Longliner",
+   "aliases": [
+    "long-liner"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "drift_netter",
+   "name": "Drift netter",
+   "aliases": [
+    "drifter boat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "crabber",
+   "name": "Crabber",
+   "aliases": [
+    "crab boat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gillnetter",
+   "name": "Gillnetter",
+   "aliases": [
+    "gill netter"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sport_fishing_boat",
+   "name": "Sport fishing boat",
+   "aliases": [
+    "sportfisher",
+    "sportfishing yacht"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "center_console",
+   "name": "Center console",
+   "aliases": [
+    "center console boat",
+    "centre console"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bowrider",
+   "name": "Bowrider",
+   "aliases": [
+    "bow rider"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "runabout",
+   "name": "Runabout",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "deck_boat",
+   "name": "Deck boat",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "day_sailer",
+   "name": "Day sailer",
+   "aliases": [
+    "daysailer",
+    "day sailor"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "trimaran",
+   "name": "Trimaran",
+   "aliases": [
+    "trimarán"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "proa",
+   "name": "Proa",
+   "aliases": [
+    "prau"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "motor_yacht",
+   "name": "Motor yacht",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "sailing_yacht",
+   "name": "Sailing yacht",
+   "aliases": [
+    "sail yacht"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gulet",
+   "name": "Gulet",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "caique",
+   "name": "Caique",
+   "aliases": [
+    "kaiki",
+    "kayık"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "trabaccolo",
+   "name": "Trabaccolo",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bragozzo",
+   "name": "Bragozzo",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "sandolo",
+   "name": "Sandolo",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "traghetto",
+   "name": "Traghetto",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "topo",
+   "name": "Topo",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "dahabeah",
+   "name": "Dahabeah",
+   "aliases": [
+    "dahabiya",
+    "dahabiyya",
+    "dahabieh"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "baghlah",
+   "name": "Baghlah",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "sambuk",
+   "name": "Sambuk",
+   "aliases": [
+    "sambuq",
+    "sambouk"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ghanjah",
+   "name": "Ghanjah",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "jalibut",
+   "name": "Jalibut",
+   "aliases": [
+    "jalboot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "battil",
+   "name": "Battil",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "mashoof",
+   "name": "Mashoof",
+   "aliases": [
+    "mashhoof",
+    "mashuf"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tarada",
+   "name": "Tarada",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "quffa",
+   "name": "Quffa",
+   "aliases": [
+    "gufa",
+    "guffa",
+    "kuffa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kettuvallam",
+   "name": "Kettuvallam",
+   "aliases": [
+    "kettuvalloms",
+    "Kerala houseboat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "shikara",
+   "name": "Shikara",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "snake_boat",
+   "name": "Snake boat",
+   "aliases": [
+    "chundan vallam",
+    "chundan"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "vallam",
+   "name": "Vallam",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "dhoni",
+   "name": "Dhoni",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "masula_boat",
+   "name": "Masula boat",
+   "aliases": [
+    "masula"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "padav",
+   "name": "Padav",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "pattamar",
+   "name": "Pattamar",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "kotia",
+   "name": "Kotia",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "thoni",
+   "name": "Thoni",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "uru",
+   "name": "Uru",
+   "aliases": [
+    "uru boat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lorcha",
+   "name": "Lorcha",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "fuchuan",
+   "name": "Fuchuan",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "wupeng_boat",
+   "name": "Wupeng boat",
+   "aliases": [
+    "wupeng chuan"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "shachuan",
+   "name": "Shachuan",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "louchuan",
+   "name": "Louchuan",
+   "aliases": [
+    "tower ship"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mengchong",
+   "name": "Mengchong",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "treasure_ship",
+   "name": "Treasure ship",
+   "aliases": [
+    "baochuan"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "turtle_ship",
+   "name": "Turtle ship",
+   "aliases": [
+    "geobukseon",
+    "kobukson"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "panokseon",
+   "name": "Panokseon",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "atakebune",
+   "name": "Atakebune",
+   "aliases": [
+    "atake bune"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sekibune",
+   "name": "Sekibune",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "kobaya",
+   "name": "Kobaya",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "kitamaebune",
+   "name": "Kitamaebune",
+   "aliases": [
+    "bezaisen"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "yakatabune",
+   "name": "Yakatabune",
+   "aliases": [
+    "yakata-bune"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "taraibune",
+   "name": "Taraibune",
+   "aliases": [
+    "tub boat",
+    "tarai bune"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "red_seal_ship",
+   "name": "Red seal ship",
+   "aliases": [
+    "shuinsen"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "thung_chai",
+   "name": "Thúng chai",
+   "aliases": [
+    "thung chai"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "basket_boat",
+   "name": "Basket boat",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "jong",
+   "name": "Jong",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "pinisi",
+   "name": "Pinisi",
+   "aliases": [
+    "phinisi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "padewakang",
+   "name": "Padewakang",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "lepa",
+   "name": "Lepa",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "vinta",
+   "name": "Vinta",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "balangay",
+   "name": "Balangay",
+   "aliases": [
+    "balanghai",
+    "barangay boat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "karakoa",
+   "name": "Karakoa",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "paraw",
+   "name": "Paraw",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bangka",
+   "name": "Bangka",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "jukung",
+   "name": "Jukung",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "kora_kora",
+   "name": "Kora kora",
+   "aliases": [
+    "korakora"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lancang",
+   "name": "Lancang",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "perahu",
+   "name": "Perahu",
+   "aliases": [
+    "prahu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jongkong",
+   "name": "Jongkong",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "drua",
+   "name": "Drua",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "waka",
+   "name": "Waka",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "waka_taua",
+   "name": "Waka taua",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "war_canoe",
+   "name": "War canoe",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "lakatoi",
+   "name": "Lakatoi",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "camakau",
+   "name": "Camakau",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "tepukei",
+   "name": "Tepukei",
+   "aliases": [
+    "te puke"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "baidarka",
+   "name": "Baidarka",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "birchbark_canoe",
+   "name": "Birchbark canoe",
+   "aliases": [
+    "birch bark canoe",
+    "birch-bark canoe"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "reed_boat",
+   "name": "Reed boat",
+   "aliases": [
+    "totora boat",
+    "caballito de totora",
+    "reed raft"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "balsa_raft",
+   "name": "Balsa raft",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "jangada",
+   "name": "Jangada",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "saveiro",
+   "name": "Saveiro",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "trajinera",
+   "name": "Trajinera",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "chalupa",
+   "name": "Chalupa",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "cayuco",
+   "name": "Cayuco",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bateau",
+   "name": "Bateau",
+   "aliases": [
+    "batteau"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "peniche",
+   "name": "Péniche",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "thames_sailing_barge",
+   "name": "Thames sailing barge",
+   "aliases": [
+    "Thames barge",
+    "spritsail barge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "norfolk_wherry",
+   "name": "Norfolk wherry",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "tyne_keel",
+   "name": "Tyne keel",
+   "aliases": [
+    "Humber keel"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "coble",
+   "name": "Coble",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "currach",
+   "name": "Currach",
+   "aliases": [
+    "curragh",
+    "curach",
+    "naomhóg"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "galway_hooker",
+   "name": "Galway hooker",
+   "aliases": [
+    "púcán"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fishing_smack",
+   "name": "Fishing smack",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bawley",
+   "name": "Bawley",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "shallop",
+   "name": "Shallop",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "galleass",
+   "name": "Galleass",
+   "aliases": [
+    "galeazza"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "galiot",
+   "name": "Galiot",
+   "aliases": [
+    "galliot",
+    "galeota"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fluyt",
+   "name": "Fluyt",
+   "aliases": [
+    "fluit",
+    "flute ship"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "east_indiaman",
+   "name": "East Indiaman",
+   "aliases": [
+    "Indiaman"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "merchantman",
+   "name": "Merchantman",
+   "aliases": [
+    "merchant ship",
+    "merchant vessel",
+    "trading ship"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sloop_of_war",
+   "name": "Sloop-of-war",
+   "aliases": [
+    "sloop of war"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bireme",
+   "name": "Bireme",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "quinquereme",
+   "name": "Quinquereme",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "penteconter",
+   "name": "Penteconter",
+   "aliases": [
+    "pentekonter"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dromon",
+   "name": "Dromon",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "liburna",
+   "name": "Liburna",
+   "aliases": [
+    "liburnian",
+    "liburnian galley"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hemiolia",
+   "name": "Hemiolia",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "snekkja",
+   "name": "Snekkja",
+   "aliases": [
+    "snekke"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "karve",
+   "name": "Karve",
+   "aliases": [
+    "karvi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "byrding",
+   "name": "Byrding",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "holk",
+   "name": "Holk",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "nef",
+   "name": "Nef",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "balinger",
+   "name": "Balinger",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "hoy",
+   "name": "Hoy",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "polacca",
+   "name": "Polacca",
+   "aliases": [
+    "polacre"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tartane",
+   "name": "Tartane",
+   "aliases": [
+    "tartana"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pinco",
+   "name": "Pinco",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "snow_brig",
+   "name": "Snow brig",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "hermaphrodite_brig",
+   "name": "Hermaphrodite brig",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "baltimore_clipper",
+   "name": "Baltimore clipper",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "tea_clipper",
+   "name": "Tea clipper",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "opium_clipper",
+   "name": "Opium clipper",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "extreme_clipper",
+   "name": "Extreme clipper",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "steam_frigate",
+   "name": "Steam frigate",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "paddle_frigate",
+   "name": "Paddle frigate",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "pre_dreadnought",
+   "name": "Pre-dreadnought",
+   "aliases": [
+    "predreadnought"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "protected_cruiser",
+   "name": "Protected cruiser",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "armored_cruiser",
+   "name": "Armored cruiser",
+   "aliases": [
+    "armoured cruiser"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "heavy_cruiser",
+   "name": "Heavy cruiser",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "light_cruiser",
+   "name": "Light cruiser",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "guided_missile_cruiser",
+   "name": "Guided-missile cruiser",
+   "aliases": [
+    "missile cruiser"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "guided_missile_destroyer",
+   "name": "Guided-missile destroyer",
+   "aliases": [
+    "missile destroyer"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "destroyer_escort",
+   "name": "Destroyer escort",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "escort_carrier",
+   "name": "Escort carrier",
+   "aliases": [
+    "jeep carrier",
+    "baby flattop"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "light_aircraft_carrier",
+   "name": "Light aircraft carrier",
+   "aliases": [
+    "light carrier"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "supercarrier",
+   "name": "Supercarrier",
+   "aliases": [
+    "super carrier"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "seaplane_tender",
+   "name": "Seaplane tender",
+   "aliases": [
+    "seaplane carrier"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "submarine_tender",
+   "name": "Submarine tender",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ballistic_missile_submarine",
+   "name": "Ballistic missile submarine",
+   "aliases": [
+    "SSBN"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "attack_submarine",
+   "name": "Attack submarine",
+   "aliases": [
+    "hunter-killer submarine",
+    "SSN"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "midget_submarine",
+   "name": "Midget submarine",
+   "aliases": [
+    "mini submarine",
+    "minisub"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "diesel_electric_submarine",
+   "name": "Diesel-electric submarine",
+   "aliases": [
+    "diesel submarine",
+    "SSK"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "submersible",
+   "name": "Submersible",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bathyscaphe",
+   "name": "Bathyscaphe",
+   "aliases": [
+    "bathyscaph"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "missile_boat",
+   "name": "Missile boat",
+   "aliases": [
+    "missile boat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fast_attack_craft",
+   "name": "Fast attack craft",
+   "aliases": [
+    "FAC"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "littoral_combat_ship",
+   "name": "Littoral combat ship",
+   "aliases": [
+    "LCS"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "river_gunboat",
+   "name": "River gunboat",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "riverine_patrol_boat",
+   "name": "Riverine patrol boat",
+   "aliases": [
+    "PBR",
+    "patrol boat river"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "swift_boat",
+   "name": "Swift boat",
+   "aliases": [
+    "patrol craft fast",
+    "PCF"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "torpedo_boat_destroyer",
+   "name": "Torpedo boat destroyer",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "motor_torpedo_boat",
+   "name": "Motor torpedo boat",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "e_boat",
+   "name": "E-boat",
+   "aliases": [
+    "Schnellboot",
+    "S-boot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "landing_ship_tank",
+   "name": "Landing ship tank",
+   "aliases": [
+    "LST",
+    "tank landing ship"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "higgins_boat",
+   "name": "Higgins boat",
+   "aliases": [
+    "LCVP"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dock_landing_ship",
+   "name": "Dock landing ship",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "amphibious_transport_dock",
+   "name": "Amphibious transport dock",
+   "aliases": [
+    "LPD"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "command_ship",
+   "name": "Command ship",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "replenishment_oiler",
+   "name": "Replenishment oiler",
+   "aliases": [
+    "fleet oiler"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ammunition_ship",
+   "name": "Ammunition ship",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "coast_guard_cutter",
+   "name": "Coast guard cutter",
+   "aliases": [
+    "revenue cutter"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "naval_trawler",
+   "name": "Naval trawler",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "survey_ship",
+   "name": "Survey ship",
+   "aliases": [
+    "survey vessel",
+    "hydrographic survey ship"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "weather_ship",
+   "name": "Weather ship",
+   "aliases": [
+    "ocean station vessel"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "training_ship",
+   "name": "Training ship",
+   "aliases": [
+    "school ship",
+    "sail training ship"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tour_boat",
+   "name": "Tour boat",
+   "aliases": [
+    "sightseeing boat",
+    "excursion boat",
+    "tour vessel"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "glass_bottom_boat",
+   "name": "Glass-bottom boat",
+   "aliases": [
+    "glass bottom boat",
+    "glass-bottomed boat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "party_boat",
+   "name": "Party boat",
+   "aliases": [
+    "head boat",
+    "headboat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dive_boat",
+   "name": "Dive boat",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bateau_mouche",
+   "name": "Bateau mouche",
+   "aliases": [
+    "bateau-mouche"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hotel_barge",
+   "name": "Hotel barge",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "river_cruise_ship",
+   "name": "River cruise ship",
+   "aliases": [
+    "river cruiser"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "expedition_ship",
+   "name": "Expedition ship",
+   "aliases": [
+    "expedition cruise ship"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "wakeboard_boat",
+   "name": "Wakeboard boat",
+   "aliases": [
+    "wake boat",
+    "ski boat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "drift_boat",
+   "name": "Drift boat",
+   "aliases": [
+    "McKenzie river drift boat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pram_dinghy",
+   "name": "Pram dinghy",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "sabot_dinghy",
+   "name": "Sabot dinghy",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "racing_yacht",
+   "name": "Racing yacht",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "tjalk",
+   "name": "Tjalk",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "botter",
+   "name": "Botter",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "schokker",
+   "name": "Schokker",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "boeier",
+   "name": "Boeier",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "zeeschouw",
+   "name": "Zeeschouw",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "hoogaars",
+   "name": "Hoogaars",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "kof",
+   "name": "Kof",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "faering",
+   "name": "Faering",
+   "aliases": [
+    "færing"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nordland_boat",
+   "name": "Nordland boat",
+   "aliases": [
+    "nordlandsbåt"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "oselvar",
+   "name": "Oselvar",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "gaff_cutter",
+   "name": "Gaff cutter",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bristol_channel_pilot_cutter",
+   "name": "Bristol Channel pilot cutter",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "zulu_boat",
+   "name": "Zulu boat",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "fifie",
+   "name": "Fifie",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "nobby",
+   "name": "Nobby",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "yole",
+   "name": "Yole",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "chasse_maree",
+   "name": "Chasse-marée",
+   "aliases": [
+    "chasse maree"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "thonier",
+   "name": "Thonier",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "pinasse",
+   "name": "Pinasse",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "gabare",
+   "name": "Gabare",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "toue",
+   "name": "Toue",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "sinagot",
+   "name": "Sinagot",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "gozzo",
+   "name": "Gozzo",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "leudo",
+   "name": "Leudo",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "llaut",
+   "name": "Llaut",
+   "aliases": [
+    "llagut",
+    "llaüt"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "xavega",
+   "name": "Xàvega",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "moliceiro",
+   "name": "Moliceiro",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "rabelo",
+   "name": "Rabelo",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "varino",
+   "name": "Varino",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "kotter",
+   "name": "Kotter",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "kaag",
+   "name": "Kaag",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "lodya",
+   "name": "Lodya",
+   "aliases": [
+    "lodia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "koch_boat",
+   "name": "Koch boat",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ushkuy",
+   "name": "Ushkuy",
+   "aliases": [
+    "ushkuy"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "strug",
+   "name": "Strug",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "kayuk",
+   "name": "Kayuk",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "dubas",
+   "name": "Dubas",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "rasshiva",
+   "name": "Rasshiva",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "mtepe",
+   "name": "Mtepe",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ngalawa",
+   "name": "Ngalawa",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "mokoro",
+   "name": "Mokoro",
+   "aliases": [
+    "mekoro"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tankwa",
+   "name": "Tankwa",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "lakana",
+   "name": "Lakana",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ghe",
+   "name": "Ghe",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ghe_bau",
+   "name": "Ghe bau",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "kolae",
+   "name": "Kolae",
+   "aliases": [
+    "korlae"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rua_chang",
+   "name": "Rua chang",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "long_tail_boat",
+   "name": "Long-tail boat",
+   "aliases": [
+    "longtail boat",
+    "long tail boat",
+    "ruea hang yao"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sea_kayak",
+   "name": "Sea kayak",
+   "aliases": [
+    "touring kayak",
+    "sea-kayak"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "whitewater_kayak",
+   "name": "Whitewater kayak",
+   "aliases": [
+    "white water kayak",
+    "river kayak"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sit_on_top_kayak",
+   "name": "Sit-on-top kayak",
+   "aliases": [
+    "sit on top kayak"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "folding_kayak",
+   "name": "Folding kayak",
+   "aliases": [
+    "foldboat",
+    "faltboot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "inflatable_kayak",
+   "name": "Inflatable kayak",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "packraft",
+   "name": "Packraft",
+   "aliases": [
+    "pack raft"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "life_raft",
+   "name": "Life raft",
+   "aliases": [
+    "liferaft"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "whitewater_raft",
+   "name": "Whitewater raft",
+   "aliases": [
+    "river raft"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "racing_canoe",
+   "name": "Racing canoe",
+   "aliases": [
+    "sprint canoe"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "voyageur_canoe",
+   "name": "Voyageur canoe",
+   "aliases": [
+    "canot du maître",
+    "canot du nord",
+    "Montreal canoe",
+    "north canoe"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cedar_strip_canoe",
+   "name": "Cedar-strip canoe",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "freighter_canoe",
+   "name": "Freighter canoe",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "square_stern_canoe",
+   "name": "Square-stern canoe",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "peterborough_canoe",
+   "name": "Peterborough canoe",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bullboat",
+   "name": "Bullboat",
+   "aliases": [
+    "bull boat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tule_boat",
+   "name": "Tule boat",
+   "aliases": [
+    "tule balsa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tomol",
+   "name": "Tomol",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dalca",
+   "name": "Dalca",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ice_canoe",
+   "name": "Ice canoe",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "durham_boat",
+   "name": "Durham boat",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "york_boat",
+   "name": "York boat",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gundalow",
+   "name": "Gundalow",
+   "aliases": [
+    "gondelo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pinky_schooner",
+   "name": "Pinky schooner",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chebacco_boat",
+   "name": "Chebacco boat",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pungy",
+   "name": "Pungy",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "deadrise",
+   "name": "Deadrise",
+   "aliases": [
+    "Chesapeake deadrise"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sneakbox",
+   "name": "Sneakbox",
+   "aliases": [
+    "Barnegat Bay sneakbox"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "garvey",
+   "name": "Garvey",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sea_skiff",
+   "name": "Sea skiff",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "whaleboat",
+   "name": "Whaleboat",
+   "aliases": [
+    "whale boat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "peapod_boat",
+   "name": "Peapod boat",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "friendship_sloop",
+   "name": "Friendship sloop",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "block_island_boat",
+   "name": "Block Island boat",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "melonseed",
+   "name": "Melonseed",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hampton_boat",
+   "name": "Hampton boat",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kolek",
+   "name": "Kolek",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kakap",
+   "name": "Kakap",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "patorani",
+   "name": "Patorani",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ghurab",
+   "name": "Ghurab",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gallivat",
+   "name": "Gallivat",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "machwa",
+   "name": "Machwa",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "odam",
+   "name": "Odam",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pahi",
+   "name": "Pahi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "va_a_tele",
+   "name": "Va'a tele",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tongiaki",
+   "name": "Tongiaki",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kalia",
+   "name": "Kalia",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "wa_a_kaulua",
+   "name": "Wa'a kaulua",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tipairua",
+   "name": "Tipairua",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "takia",
+   "name": "Takia",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "flying_proa",
+   "name": "Flying proa",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "walap",
+   "name": "Walap",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kaep",
+   "name": "Kaep",
+   "aliases": [],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Titanic",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "RMS Titanic",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Mayflower",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Santa Maria",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Niña",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Pinta",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Bounty",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "HMS Bounty",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Queen Mary",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Queen Elizabeth",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Lusitania",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Endurance",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Cutty Sark",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "HMS Victory",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Victory",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Bismarck",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Yamato",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Enterprise",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "USS Enterprise",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Nautilus",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Black Pearl",
+   "note": "a fictional named ship"
+  },
+  {
+   "name": "Flying Dutchman",
+   "note": "a legendary named ship"
+  },
+  {
+   "name": "Argo",
+   "note": "a mythical named ship"
+  },
+  {
+   "name": "Noah's Ark",
+   "note": "a named individual vessel"
+  },
+  {
+   "name": "Kon-Tiki",
+   "note": "a named individual raft"
+  },
+  {
+   "name": "Hokule'a",
+   "note": "a named individual canoe"
+  },
+  {
+   "name": "Mary Rose",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Vasa",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "USS Constitution",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Old Ironsides",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Golden Hind",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "HMS Beagle",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Beagle",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Queen Anne's Revenge",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Edmund Fitzgerald",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Andrea Doria",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Bluenose",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Calypso",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Rainbow Warrior",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Exxon Valdez",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Ever Given",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Costa Concordia",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Arizona",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Missouri",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Potemkin",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Aurora",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Mikasa",
+   "note": "a named individual ship"
+  },
+  {
+   "name": "Bucentaur",
+   "note": "a named state barge"
+  },
+  {
+   "name": "Love Boat",
+   "note": "a TV show"
+  },
+  {
+   "name": "Yellow Submarine",
+   "note": "a song"
+  },
+  {
+   "name": "SS Minnow",
+   "note": "a fictional named boat"
+  },
+  {
+   "name": "Orca",
+   "note": "a fictional named boat and an animal"
+  },
+  {
+   "name": "Jet Ski",
+   "note": "a brand name (personal watercraft)"
+  },
+  {
+   "name": "JetSki",
+   "note": "a brand name (personal watercraft)"
+  },
+  {
+   "name": "Sea-Doo",
+   "note": "a brand name"
+  },
+  {
+   "name": "WaveRunner",
+   "note": "a brand name"
+  },
+  {
+   "name": "Boston Whaler",
+   "note": "a brand name"
+  },
+  {
+   "name": "Zodiac",
+   "note": "a brand name (inflatable boat)"
+  },
+  {
+   "name": "Hobie Cat",
+   "note": "a brand name"
+  },
+  {
+   "name": "Sunfish",
+   "note": "a brand and class, also a fish"
+  },
+  {
+   "name": "Laser",
+   "note": "a brand and class"
+  },
+  {
+   "name": "Chris-Craft",
+   "note": "a brand name"
+  },
+  {
+   "name": "Bayliner",
+   "note": "a brand name"
+  },
+  {
+   "name": "Sea Ray",
+   "note": "a brand name"
+  },
+  {
+   "name": "Riva",
+   "note": "a brand name"
+  },
+  {
+   "name": "Sunseeker",
+   "note": "a brand name"
+  },
+  {
+   "name": "Ferretti",
+   "note": "a brand name"
+  },
+  {
+   "name": "Azimut",
+   "note": "a brand name"
+  },
+  {
+   "name": "Feadship",
+   "note": "a brand name"
+  },
+  {
+   "name": "Lürssen",
+   "note": "a shipbuilder"
+  },
+  {
+   "name": "Grady-White",
+   "note": "a brand name"
+  },
+  {
+   "name": "Hinckley",
+   "note": "a brand name"
+  },
+  {
+   "name": "Old Town",
+   "note": "a canoe brand"
+  },
+  {
+   "name": "Carnival",
+   "note": "a cruise line"
+  },
+  {
+   "name": "Royal Caribbean",
+   "note": "a cruise line"
+  },
+  {
+   "name": "Maersk",
+   "note": "a shipping company"
+  },
+  {
+   "name": "Airship",
+   "note": "an aircraft"
+  },
+  {
+   "name": "Blimp",
+   "note": "an aircraft"
+  },
+  {
+   "name": "Zeppelin",
+   "note": "an aircraft"
+  },
+  {
+   "name": "Seaplane",
+   "note": "an aircraft"
+  },
+  {
+   "name": "Flying boat",
+   "note": "an aircraft, not a boat"
+  },
+  {
+   "name": "Floatplane",
+   "note": "an aircraft"
+  },
+  {
+   "name": "Spaceship",
+   "note": "a spacecraft, not a vessel on water"
+  },
+  {
+   "name": "Starship",
+   "note": "a spacecraft"
+  },
+  {
+   "name": "Spacecraft",
+   "note": "a spacecraft"
+  },
+  {
+   "name": "Rocket",
+   "note": "a spacecraft"
+  },
+  {
+   "name": "Space shuttle",
+   "note": "a spacecraft"
+  },
+  {
+   "name": "Mothership",
+   "note": "not a kind of watercraft"
+  },
+  {
+   "name": "Amphibious car",
+   "note": "a car"
+  },
+  {
+   "name": "Amphicar",
+   "note": "a car brand"
+  },
+  {
+   "name": "Surfboard",
+   "note": "a board, not a boat"
+  },
+  {
+   "name": "Paddleboard",
+   "note": "a board, not a boat"
+  },
+  {
+   "name": "Stand-up paddleboard",
+   "note": "a board, not a boat"
+  },
+  {
+   "name": "SUP",
+   "note": "a board, not a boat"
+  },
+  {
+   "name": "Bodyboard",
+   "note": "a board, not a boat"
+  },
+  {
+   "name": "Boogie board",
+   "note": "a board, not a boat"
+  },
+  {
+   "name": "Kiteboard",
+   "note": "a board, not a boat"
+  },
+  {
+   "name": "Windsurfer",
+   "note": "a sailboard, not a boat"
+  },
+  {
+   "name": "Sailboard",
+   "note": "a board, not a boat"
+  },
+  {
+   "name": "Wakeboard",
+   "note": "a board, not a boat"
+  },
+  {
+   "name": "Water skis",
+   "note": "not a boat"
+  },
+  {
+   "name": "Inner tube",
+   "note": "a float, not a boat"
+  },
+  {
+   "name": "Pool float",
+   "note": "a float, not a boat"
+  },
+  {
+   "name": "Buoy",
+   "note": "a float, not a vessel"
+  },
+  {
+   "name": "Torpedo",
+   "note": "a weapon"
+  },
+  {
+   "name": "Mine",
+   "note": "a weapon"
+  },
+  {
+   "name": "ROV",
+   "note": "a remotely operated robot"
+  },
+  {
+   "name": "Drone",
+   "note": "not a vessel"
+  },
+  {
+   "name": "Dock",
+   "note": "a structure"
+  },
+  {
+   "name": "Pier",
+   "note": "a structure"
+  },
+  {
+   "name": "Wharf",
+   "note": "a structure"
+  },
+  {
+   "name": "Jetty",
+   "note": "a structure"
+  },
+  {
+   "name": "Harbor",
+   "note": "a place"
+  },
+  {
+   "name": "Harbour",
+   "note": "a place"
+  },
+  {
+   "name": "Marina",
+   "note": "a place"
+  },
+  {
+   "name": "Port",
+   "note": "a place"
+  },
+  {
+   "name": "Shipyard",
+   "note": "a place"
+  },
+  {
+   "name": "Lighthouse",
+   "note": "a structure"
+  },
+  {
+   "name": "Oil rig",
+   "note": "a platform, not a vessel"
+  },
+  {
+   "name": "Oil platform",
+   "note": "a platform, not a vessel"
+  },
+  {
+   "name": "Bathysphere",
+   "note": "a tethered sphere, not a vessel"
+  },
+  {
+   "name": "Diving bell",
+   "note": "not a vessel"
+  },
+  {
+   "name": "Oar",
+   "note": "a part"
+  },
+  {
+   "name": "Paddle",
+   "note": "a tool"
+  },
+  {
+   "name": "Anchor",
+   "note": "a part"
+  },
+  {
+   "name": "Mast",
+   "note": "a part"
+  },
+  {
+   "name": "Sail",
+   "note": "a part"
+  },
+  {
+   "name": "Rudder",
+   "note": "a part"
+  },
+  {
+   "name": "Hull",
+   "note": "a part"
+  },
+  {
+   "name": "Bow",
+   "note": "a part"
+  },
+  {
+   "name": "Stern",
+   "note": "a part"
+  },
+  {
+   "name": "Deck",
+   "note": "a part"
+  },
+  {
+   "name": "Propeller",
+   "note": "a part"
+  },
+  {
+   "name": "Helm",
+   "note": "a part"
+  },
+  {
+   "name": "Tiller",
+   "note": "a part"
+  },
+  {
+   "name": "Captain",
+   "note": "a person"
+  },
+  {
+   "name": "Sailor",
+   "note": "a person"
+  },
+  {
+   "name": "Pirate",
+   "note": "a person"
+  },
+  {
+   "name": "Navy",
+   "note": "an organization"
+  },
+  {
+   "name": "Fleet",
+   "note": "a group of ships"
+  },
+  {
+   "name": "Armada",
+   "note": "a group of ships"
+  },
+  {
+   "name": "Flotilla",
+   "note": "a group of ships"
+  },
+  {
+   "name": "Convoy",
+   "note": "a group of ships"
+  },
+  {
+   "name": "Regatta",
+   "note": "a race"
+  },
+  {
+   "name": "Ghost ship",
+   "note": "not a kind of vessel"
+  },
+  {
+   "name": "Shipwreck",
+   "note": "not a kind of vessel"
+  },
+  {
+   "name": "Wreck",
+   "note": "not a kind of vessel"
+  },
+  {
+   "name": "Ship in a bottle",
+   "note": "a model"
+  },
+  {
+   "name": "Model ship",
+   "note": "a model"
+  },
+  {
+   "name": "Toy boat",
+   "note": "a toy"
+  },
+  {
+   "name": "Paper boat",
+   "note": "a toy"
+  },
+  {
+   "name": "Rubber duck",
+   "note": "a toy"
+  },
+  {
+   "name": "Gravy boat",
+   "note": "a dish"
+  },
+  {
+   "name": "Banana split",
+   "note": "a dessert"
+  },
+  {
+   "name": "Boat shoe",
+   "note": "footwear"
+  },
+  {
+   "name": "Boater",
+   "note": "a hat"
+  }
+ ],
+ "unsure": [
+  "Ark (historically also a river flatboat)",
+  "Privateer (the ship or the person)",
+  "Banana boat (a fruit freighter or a towable inflatable)",
+  "Flagship",
+  "Float tube (a fishing flotation seat)",
+  "Ice yacht (sails on ice, not water)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_boat_types",
+  "https://en.wikipedia.org/wiki/List_of_types_of_naval_vessels",
+  "https://en.wikipedia.org/wiki/List_of_historical_ship_types",
+  "https://en.wikipedia.org/wiki/List_of_sailing_boat_types"
+ ]
+}

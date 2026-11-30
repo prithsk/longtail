@@ -1,0 +1,1536 @@
+{
+ "promptId": "stick_sport",
+ "entries": [
+  {
+   "id": "tennis",
+   "name": "Tennis",
+   "aliases": [
+    "lawn tennis",
+    "tenis",
+    "tenis de campo"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "baseball",
+   "name": "Baseball",
+   "aliases": [
+    "béisbol",
+    "yakyu",
+    "basebol",
+    "beisebol"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "golf",
+   "name": "Golf",
+   "aliases": [
+    "golfe"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "cricket",
+   "name": "Cricket",
+   "aliases": [
+    "criquet",
+    "kriket"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "hockey",
+   "name": "Hockey",
+   "aliases": [
+    "hocky",
+    "hokey",
+    "hockee"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "ice_hockey",
+   "name": "Ice hockey",
+   "aliases": [
+    "hockey sur glace",
+    "hockey sobre hielo",
+    "Eishockey",
+    "hockey su ghiaccio",
+    "hóquei no gelo"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "field_hockey",
+   "name": "Field hockey",
+   "aliases": [
+    "hockey sur gazon",
+    "hockey sobre césped",
+    "hockey sobre hierba",
+    "Feldhockey",
+    "hockey su prato",
+    "hóquei sobre a grama",
+    "grass hockey"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "badminton",
+   "name": "Badminton",
+   "aliases": [
+    "badmington",
+    "badmitton"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "table_tennis",
+   "name": "Table tennis",
+   "aliases": [
+    "ping pong",
+    "tenis de mesa",
+    "tennis de table",
+    "Tischtennis",
+    "tennis tavolo",
+    "whiff-whaff",
+    "wiff waff"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "squash",
+   "name": "Squash",
+   "aliases": [
+    "squash rackets",
+    "squash racquets"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "lacrosse",
+   "name": "Lacrosse",
+   "aliases": [
+    "lax",
+    "field lacrosse"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "softball",
+   "name": "Softball",
+   "aliases": [
+    "fastpitch softball",
+    "slowpitch softball",
+    "sóftbol"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "pickleball",
+   "name": "Pickleball",
+   "aliases": [
+    "pickelball"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "pool",
+   "name": "Pool",
+   "aliases": [
+    "pocket billiards",
+    "billard américain",
+    "pool billiards"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "billiards",
+   "name": "Billiards",
+   "aliases": [
+    "billiard",
+    "billar",
+    "billard",
+    "biliardo",
+    "bilhar"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "snooker",
+   "name": "Snooker",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "polo",
+   "name": "Polo",
+   "aliases": [
+    "horse polo"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "croquet_croket",
+   "name": "Croquet;croket",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "racquetball",
+   "name": "Racquetball",
+   "aliases": [
+    "racketball"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "padel",
+   "name": "Padel",
+   "aliases": [
+    "padel tennis",
+    "paddel",
+    "padel tenis"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "hurling",
+   "name": "Hurling",
+   "aliases": [
+    "iománaíocht",
+    "hurley"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "rounders",
+   "name": "Rounders",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "floorball",
+   "name": "Floorball",
+   "aliases": [
+    "unihockey",
+    "innebandy",
+    "salibandy"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bandy",
+   "name": "Bandy",
+   "aliases": [
+    "Russian hockey"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "shinty",
+   "name": "Shinty",
+   "aliases": [
+    "camanachd"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "camogie",
+   "name": "Camogie",
+   "aliases": [
+    "camógaíocht"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "roller_hockey",
+   "name": "Roller hockey",
+   "aliases": [
+    "rink hockey",
+    "quad hockey",
+    "roller hockey (quad)",
+    "hockey sobre patines"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "inline_hockey",
+   "name": "Inline hockey",
+   "aliases": [
+    "roller inline hockey"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "street_hockey",
+   "name": "Street hockey",
+   "aliases": [
+    "ball hockey",
+    "road hockey",
+    "dek hockey",
+    "deck hockey"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "stickball",
+   "name": "Stickball",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "wiffle_ball",
+   "name": "Wiffle ball",
+   "aliases": [
+    "whiffle ball"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tee_ball",
+   "name": "Tee-ball",
+   "aliases": [
+    "T-ball"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mini_golf",
+   "name": "Mini golf",
+   "aliases": [
+    "miniature golf",
+    "crazy golf",
+    "putt-putt",
+    "adventure golf"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "real_tennis",
+   "name": "Real tennis",
+   "aliases": [
+    "court tennis",
+    "royal tennis",
+    "jeu de paume"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "eight_ball",
+   "name": "Eight-ball",
+   "aliases": [
+    "8-ball",
+    "solids and stripes",
+    "stripes and solids"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nine_ball",
+   "name": "Nine-ball",
+   "aliases": [
+    "9-ball"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "carom_billiards",
+   "name": "Carom billiards",
+   "aliases": [
+    "carom",
+    "carambole",
+    "French billiards",
+    "carrom billiards",
+    "carambola"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "english_billiards",
+   "name": "English billiards",
+   "aliases": [
+    "billiards (English)"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "paddle_tennis",
+   "name": "Paddle tennis",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "platform_tennis",
+   "name": "Platform tennis",
+   "aliases": [
+    "paddle (platform tennis)",
+    "platform paddle tennis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "beach_tennis",
+   "name": "Beach tennis",
+   "aliases": [
+    "tennis de plage"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sledge_hockey",
+   "name": "Sledge hockey",
+   "aliases": [
+    "para ice hockey",
+    "sled hockey",
+    "para-hockey sur glace"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "underwater_hockey",
+   "name": "Underwater hockey",
+   "aliases": [
+    "octopush"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "box_lacrosse",
+   "name": "Box lacrosse",
+   "aliases": [
+    "indoor lacrosse",
+    "boxla"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bicycle_polo",
+   "name": "Bicycle polo",
+   "aliases": [
+    "bike polo",
+    "cycle polo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "elephant_polo",
+   "name": "Elephant polo",
+   "aliases": [
+    "polo on elephants"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "speedminton",
+   "name": "Speedminton",
+   "aliases": [
+    "crossminton"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ringette",
+   "name": "Ringette",
+   "aliases": [
+    "ringuette"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "broomball",
+   "name": "Broomball",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "pitch_and_putt",
+   "name": "Pitch and putt",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "indoor_hockey",
+   "name": "Indoor hockey",
+   "aliases": [
+    "hallenhockey",
+    "indoor field hockey"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "indoor_cricket",
+   "name": "Indoor cricket",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "beach_cricket",
+   "name": "Beach cricket",
+   "aliases": [
+    "backyard cricket"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gully_cricket",
+   "name": "Gully cricket",
+   "aliases": [
+    "galli cricket",
+    "street cricket"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tape_ball_cricket",
+   "name": "Tape ball cricket",
+   "aliases": [
+    "tapeball"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "frontenis",
+   "name": "Frontenis",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "gilli_danda",
+   "name": "Gilli-danda",
+   "aliases": [
+    "guli danda",
+    "dandi biyo",
+    "chinni-dandu",
+    "kitti-pullu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "polocrosse",
+   "name": "Polocrosse",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "squash_tennis",
+   "name": "Squash tennis",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "floor_hockey",
+   "name": "Floor hockey",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "wheelchair_tennis",
+   "name": "Wheelchair tennis",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "blind_cricket",
+   "name": "Blind cricket",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "beep_baseball",
+   "name": "Beep baseball",
+   "aliases": [
+    "beepball"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "racketlon",
+   "name": "Racketlon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "stoolball",
+   "name": "Stoolball",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "vigoro",
+   "name": "Vigoro",
+   "aliases": [
+    "vigoro cricket"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "brannboll",
+   "name": "Brännboll",
+   "aliases": [
+    "burnball",
+    "slåball"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lapta",
+   "name": "Lapta",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pesapallo",
+   "name": "Pesäpallo",
+   "aliases": [
+    "Finnish baseball",
+    "pesis",
+    "Finnish baseball (pesäpallo)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "oina",
+   "name": "Oină",
+   "aliases": [
+    "Romanian bat-and-ball"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "palant",
+   "name": "Palant",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "schlagball",
+   "name": "Schlagball",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "welsh_baseball",
+   "name": "Welsh baseball",
+   "aliases": [
+    "British baseball"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "longball",
+   "name": "Longball",
+   "aliases": [
+    "Danish longball",
+    "langbold"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "town_ball",
+   "name": "Town ball",
+   "aliases": [
+    "base ball (town ball)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kilikiti",
+   "name": "Kilikiti",
+   "aliases": [
+    "Samoan cricket",
+    "kirikiti",
+    "kilikiti cricket"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "trobriand_cricket",
+   "name": "Trobriand cricket",
+   "aliases": [
+    "Trobriand Islands cricket"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "french_cricket",
+   "name": "French cricket",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "plaquita",
+   "name": "Plaquita",
+   "aliases": [
+    "la plaquita",
+    "plaquitas"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vitilla",
+   "name": "Vitilla",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tipcat",
+   "name": "Tipcat",
+   "aliases": [
+    "cat and dog"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "knurr_and_spell",
+   "name": "Knurr and spell",
+   "aliases": [
+    "knur and spell",
+    "nipsy",
+    "northern spell",
+    "knur spell and kibble"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "trap_ball",
+   "name": "Trap ball",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bat_and_trap",
+   "name": "Bat and trap",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "one_old_cat",
+   "name": "One-old-cat",
+   "aliases": [
+    "one o' cat",
+    "old cat",
+    "one ol' cat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chuiwan",
+   "name": "Chuiwan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jeu_de_mail",
+   "name": "Jeu de mail",
+   "aliases": [
+    "pall-mall",
+    "paille-maille",
+    "palle-malle"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kolf",
+   "name": "Kolf",
+   "aliases": [
+    "kolven"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "park_golf",
+   "name": "Park golf",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ground_golf",
+   "name": "Ground golf",
+   "aliases": [
+    "gurando gorufu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "speedgolf",
+   "name": "Speedgolf",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gateball",
+   "name": "Gateball",
+   "aliases": [
+    "gētobōru"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "roque",
+   "name": "Roque",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bar_billiards",
+   "name": "Bar billiards",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "russian_pyramid",
+   "name": "Russian pyramid",
+   "aliases": [
+    "pyramid billiards",
+    "Russian billiards",
+    "piramida"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "three_cushion_billiards",
+   "name": "Three-cushion billiards",
+   "aliases": [
+    "three cushion",
+    "3-cushion billiards",
+    "3 cushion"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "straight_pool",
+   "name": "Straight pool",
+   "aliases": [
+    "14.1 continuous",
+    "fourteen-one",
+    "14.1 straight pool"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "one_pocket",
+   "name": "One-pocket",
+   "aliases": [
+    "one pocket pool"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bank_pool",
+   "name": "Bank pool",
+   "aliases": [
+    "bank pool billiards"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bagatelle",
+   "name": "Bagatelle",
+   "aliases": [
+    "bagatelle billiards"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cutthroat_pool",
+   "name": "Cutthroat pool",
+   "aliases": [
+    "cutthroat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "balkline",
+   "name": "Balkline",
+   "aliases": [
+    "balkline billiards"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "artistic_billiards",
+   "name": "Artistic billiards",
+   "aliases": [
+    "trick shot billiards",
+    "artistic pool"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rackets",
+   "name": "Rackets",
+   "aliases": [
+    "racquets",
+    "hard rackets",
+    "rackets (sport)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "soft_tennis",
+   "name": "Soft tennis",
+   "aliases": [
+    "sofuto tenisu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "battledore_and_shuttlecock",
+   "name": "Battledore and shuttlecock",
+   "aliases": [
+    "battledore",
+    "battledore & shuttlecock"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "matkot",
+   "name": "Matkot",
+   "aliases": [
+    "Israeli beach paddleball",
+    "Kadima"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "frescobol",
+   "name": "Frescobol",
+   "aliases": [
+    "frescoball"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "paddleball",
+   "name": "Paddleball",
+   "aliases": [
+    "one-wall paddleball"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "touchtennis",
+   "name": "Touchtennis",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "xare",
+   "name": "Xare",
+   "aliases": [
+    "xare pelota"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "paleta_fronton",
+   "name": "Paleta frontón",
+   "aliases": [
+    "paleta goma",
+    "paleta cuero",
+    "paleta pelota"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pala_basque_pelota",
+   "name": "Pala (Basque pelota)",
+   "aliases": [
+    "pala corta",
+    "pala larga",
+    "pala vasca"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tamburello",
+   "name": "Tamburello",
+   "aliases": [
+    "tambeau"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shinny",
+   "name": "Shinny",
+   "aliases": [
+    "pond hockey",
+    "shinney"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cammag",
+   "name": "Cammag",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bando",
+   "name": "Bando",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "knattleikr",
+   "name": "Knattleikr",
+   "aliases": [
+    "knattleik"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "palin",
+   "name": "Palín",
+   "aliases": [
+    "chueca",
+    "Mapuche hockey"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "unicycle_hockey",
+   "name": "Unicycle hockey",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "segway_polo",
+   "name": "Segway polo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "intercrosse",
+   "name": "Intercrosse",
+   "aliases": [
+    "soft lacrosse",
+    "soft-stick lacrosse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rink_bandy",
+   "name": "Rink bandy",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hornussen",
+   "name": "Hornussen",
+   "aliases": [
+    "hornuss"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pelota_purepecha",
+   "name": "Pelota purépecha",
+   "aliases": [
+    "uaru chanakua",
+    "pelota purepecha encendida",
+    "purépecha hockey"
+   ],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Football",
+   "note": "played with feet"
+  },
+  {
+   "name": "Soccer",
+   "note": "played with feet"
+  },
+  {
+   "name": "American football",
+   "note": "ball carried and thrown"
+  },
+  {
+   "name": "Rugby",
+   "note": "ball carried and kicked"
+  },
+  {
+   "name": "Rugby union",
+   "note": "ball carried and kicked"
+  },
+  {
+   "name": "Rugby league",
+   "note": "ball carried and kicked"
+  },
+  {
+   "name": "Australian rules football",
+   "note": "ball kicked and handballed"
+  },
+  {
+   "name": "Gaelic football",
+   "note": "played with hands and feet; hurling is the stick game"
+  },
+  {
+   "name": "Basketball",
+   "note": "ball thrown by hand"
+  },
+  {
+   "name": "Volleyball",
+   "note": "ball hit with hands"
+  },
+  {
+   "name": "Beach volleyball",
+   "note": "ball hit with hands"
+  },
+  {
+   "name": "Handball",
+   "note": "ball thrown by hand"
+  },
+  {
+   "name": "Team handball",
+   "note": "ball thrown by hand"
+  },
+  {
+   "name": "American handball",
+   "note": "ball struck with the hand"
+  },
+  {
+   "name": "Netball",
+   "note": "ball thrown by hand"
+  },
+  {
+   "name": "Korfball",
+   "note": "ball thrown by hand"
+  },
+  {
+   "name": "Water polo",
+   "note": "ball thrown by hand"
+  },
+  {
+   "name": "Canoe polo",
+   "note": "ball thrown by hand; paddles are for the boat"
+  },
+  {
+   "name": "Kayak polo",
+   "note": "ball thrown by hand"
+  },
+  {
+   "name": "Horseball",
+   "note": "ball carried and thrown on horseback"
+  },
+  {
+   "name": "Buzkashi",
+   "note": "carcass carried on horseback"
+  },
+  {
+   "name": "Quidditch",
+   "note": "no hitting implement (quadball balls are thrown)"
+  },
+  {
+   "name": "Quadball",
+   "note": "balls are thrown, brooms are not used to hit"
+  },
+  {
+   "name": "Ultimate",
+   "note": "disc thrown by hand"
+  },
+  {
+   "name": "Ultimate frisbee",
+   "note": "disc thrown by hand"
+  },
+  {
+   "name": "Disc golf",
+   "note": "disc thrown, no club"
+  },
+  {
+   "name": "Frisbee golf",
+   "note": "disc thrown, no club"
+  },
+  {
+   "name": "Footgolf",
+   "note": "ball kicked"
+  },
+  {
+   "name": "Kickball",
+   "note": "ball kicked, no bat"
+  },
+  {
+   "name": "Baseball5",
+   "note": "ball struck with the hand, no bat"
+  },
+  {
+   "name": "Punchball",
+   "note": "ball struck with the fist"
+  },
+  {
+   "name": "Sepak takraw",
+   "note": "ball kicked"
+  },
+  {
+   "name": "Footvolley",
+   "note": "ball played with feet"
+  },
+  {
+   "name": "Teqball",
+   "note": "played with feet and body, no racket"
+  },
+  {
+   "name": "Padbol",
+   "note": "played with feet, no racket"
+  },
+  {
+   "name": "Fives",
+   "note": "ball struck with gloved hand"
+  },
+  {
+   "name": "Eton fives",
+   "note": "ball struck with gloved hand"
+  },
+  {
+   "name": "Rugby fives",
+   "note": "ball struck with gloved hand"
+  },
+  {
+   "name": "Pelota mixteca",
+   "note": "ball struck with a heavy glove"
+  },
+  {
+   "name": "Jianzi",
+   "note": "shuttlecock kicked"
+  },
+  {
+   "name": "Dodgeball",
+   "note": "ball thrown"
+  },
+  {
+   "name": "Tchoukball",
+   "note": "ball thrown"
+  },
+  {
+   "name": "Bowling",
+   "note": "ball rolled by hand"
+  },
+  {
+   "name": "Ten-pin bowling",
+   "note": "ball rolled by hand"
+  },
+  {
+   "name": "Bowls",
+   "note": "bowls rolled by hand"
+  },
+  {
+   "name": "Lawn bowls",
+   "note": "bowls rolled by hand"
+  },
+  {
+   "name": "Bocce",
+   "note": "balls thrown"
+  },
+  {
+   "name": "Pétanque",
+   "note": "balls thrown"
+  },
+  {
+   "name": "Boules",
+   "note": "balls thrown"
+  },
+  {
+   "name": "Skittles",
+   "note": "ball or cheese thrown"
+  },
+  {
+   "name": "Curling",
+   "note": "stones slid by hand; brooms only sweep"
+  },
+  {
+   "name": "Cornhole",
+   "note": "bags thrown"
+  },
+  {
+   "name": "Horseshoes",
+   "note": "shoes thrown"
+  },
+  {
+   "name": "Darts",
+   "note": "darts thrown"
+  },
+  {
+   "name": "Archery",
+   "note": "arrows shot from a bow, nothing hit with it"
+  },
+  {
+   "name": "Shooting",
+   "note": "no hitting"
+  },
+  {
+   "name": "Javelin",
+   "note": "thrown"
+  },
+  {
+   "name": "Pole vault",
+   "note": "pole used to vault, not to hit"
+  },
+  {
+   "name": "Hammer throw",
+   "note": "thrown"
+  },
+  {
+   "name": "Shot put",
+   "note": "thrown"
+  },
+  {
+   "name": "Discus",
+   "note": "thrown"
+  },
+  {
+   "name": "Rowing",
+   "note": "oars propel a boat"
+  },
+  {
+   "name": "Canoeing",
+   "note": "paddles propel a boat"
+  },
+  {
+   "name": "Kayaking",
+   "note": "paddles propel a boat"
+  },
+  {
+   "name": "Dragon boat racing",
+   "note": "paddles propel a boat"
+  },
+  {
+   "name": "Stand-up paddleboarding",
+   "note": "paddle propels the board"
+  },
+  {
+   "name": "Skiing",
+   "note": "poles are for balance"
+  },
+  {
+   "name": "Cross-country skiing",
+   "note": "poles are for balance"
+  },
+  {
+   "name": "Nordic walking",
+   "note": "poles are for balance"
+  },
+  {
+   "name": "Fencing",
+   "note": "swords, not a racket, bat or stick"
+  },
+  {
+   "name": "Boxing",
+   "note": "fists"
+  },
+  {
+   "name": "Wrestling",
+   "note": "no implement"
+  },
+  {
+   "name": "Gymnastics",
+   "note": "no hitting implement"
+  },
+  {
+   "name": "Rhythmic gymnastics",
+   "note": "clubs are swung, not used to hit a ball"
+  },
+  {
+   "name": "Baton twirling",
+   "note": "no hitting"
+  },
+  {
+   "name": "Juggling",
+   "note": "no hitting"
+  },
+  {
+   "name": "Foosball",
+   "note": "rods turn figures; a table game"
+  },
+  {
+   "name": "Table football",
+   "note": "rods turn figures"
+  },
+  {
+   "name": "Pinball",
+   "note": "flippers, an arcade game"
+  },
+  {
+   "name": "Carrom",
+   "note": "striker flicked with a finger"
+  },
+  {
+   "name": "Marbles",
+   "note": "flicked by hand"
+  },
+  {
+   "name": "Fistball",
+   "note": "ball struck with the fist or arm"
+  },
+  {
+   "name": "Cycle ball",
+   "note": "ball struck with the bicycle"
+  },
+  {
+   "name": "Kabaddi",
+   "note": "no implement"
+  },
+  {
+   "name": "Kho kho",
+   "note": "no implement"
+  },
+  {
+   "name": "Table hockey",
+   "note": "rod-operated table game"
+  },
+  {
+   "name": "Golf cart",
+   "note": "vehicle"
+  },
+  {
+   "name": "Tennis ball",
+   "note": "equipment"
+  },
+  {
+   "name": "Racket",
+   "note": "equipment, not a sport"
+  },
+  {
+   "name": "Racquet",
+   "note": "equipment, not a sport"
+  },
+  {
+   "name": "Bat",
+   "note": "equipment, not a sport"
+  },
+  {
+   "name": "Club",
+   "note": "equipment, not a sport"
+  },
+  {
+   "name": "Cue",
+   "note": "equipment, not a sport"
+  },
+  {
+   "name": "Puck",
+   "note": "equipment"
+  },
+  {
+   "name": "Shuttlecock",
+   "note": "equipment"
+  },
+  {
+   "name": "Hockey stick",
+   "note": "equipment"
+  },
+  {
+   "name": "Gulf",
+   "note": "not a sport; golf is"
+  },
+  {
+   "name": "Pole",
+   "note": "not a sport"
+  },
+  {
+   "name": "Wolf",
+   "note": "not a sport"
+  },
+  {
+   "name": "Hurdles",
+   "note": "track event, no hitting"
+  },
+  {
+   "name": "Polo shirt",
+   "note": "clothing"
+  },
+  {
+   "name": "Paintball",
+   "note": "guns, not hitting"
+  },
+  {
+   "name": "Laser tag",
+   "note": "no hitting"
+  },
+  {
+   "name": "Roller derby",
+   "note": "no stick"
+  },
+  {
+   "name": "Roller skating",
+   "note": "no stick"
+  },
+  {
+   "name": "Figure skating",
+   "note": "no stick"
+  },
+  {
+   "name": "Speed skating",
+   "note": "no stick"
+  },
+  {
+   "name": "Skateboarding",
+   "note": "no stick"
+  },
+  {
+   "name": "BMX",
+   "note": "no stick"
+  },
+  {
+   "name": "Snowboarding",
+   "note": "no stick"
+  },
+  {
+   "name": "Surfing",
+   "note": "no stick"
+  },
+  {
+   "name": "Sumo",
+   "note": "no implement"
+  },
+  {
+   "name": "Karate",
+   "note": "no implement"
+  },
+  {
+   "name": "Judo",
+   "note": "no implement"
+  },
+  {
+   "name": "Taekwondo",
+   "note": "no implement"
+  },
+  {
+   "name": "Jousting",
+   "note": "lance used to strike an opponent, not a ball sport"
+  },
+  {
+   "name": "Bullfighting",
+   "note": "not a sport with a racket, bat or stick"
+  },
+  {
+   "name": "Water skiing",
+   "note": "no stick"
+  },
+  {
+   "name": "Ice skating",
+   "note": "no stick"
+  },
+  {
+   "name": "Synchronized swimming",
+   "note": "no stick"
+  }
+ ],
+ "unsure": [
+  "Basque pelota (some variants use bats or rackets, others the bare hand)",
+  "Jai alai (ball caught and thrown with a wicker cesta)",
+  "Kendo (bamboo sword strikes)",
+  "Eskrima / Arnis (stick fighting)",
+  "Canne de combat (cane fighting)",
+  "Shuffleboard (deck version pushes discs with a cue)",
+  "Air hockey (table game with hand-held mallets)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bat-and-ball_games",
+  "https://en.wikipedia.org/wiki/Racket_sport",
+  "https://en.wikipedia.org/wiki/Hockey",
+  "https://en.wikipedia.org/wiki/Cue_sports",
+  "https://en.wikipedia.org/wiki/Stick-and-ball_games"
+ ]
+}

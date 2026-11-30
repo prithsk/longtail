@@ -1,0 +1,3905 @@
+{
+ "promptId": "horse_breed",
+ "entries": [
+  {
+   "id": "arabian",
+   "name": "Arabian",
+   "aliases": [
+    "Arab",
+    "Arabian horse",
+    "Arab horse",
+    "Pura Raza Árabe",
+    "Arabe"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "thoroughbred",
+   "name": "Thoroughbred",
+   "aliases": [
+    "English Thoroughbred",
+    "Pur-sang",
+    "Thorobred",
+    "Thoroughbred horse"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "clydesdale",
+   "name": "Clydesdale",
+   "aliases": [
+    "Clydesdale horse",
+    "Clydsdale",
+    "Clydesdail"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "american_quarter_horse",
+   "name": "American Quarter Horse",
+   "aliases": [
+    "Quarter Horse",
+    "QH"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "mustang",
+   "name": "Mustang",
+   "aliases": [
+    "Mustang horse",
+    "American Mustang"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "shetland_pony",
+   "name": "Shetland pony",
+   "aliases": [
+    "Shetland",
+    "Shetland horse"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "appaloosa",
+   "name": "Appaloosa",
+   "aliases": [
+    "Appaloosa horse",
+    "Appy",
+    "Apaloosa",
+    "Appalossa"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "friesian",
+   "name": "Friesian",
+   "aliases": [
+    "Friesian horse",
+    "Frisian horse",
+    "Fries paard",
+    "Frisian"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lipizzaner",
+   "name": "Lipizzaner",
+   "aliases": [
+    "Lipizzan",
+    "Lipizzaner horse",
+    "Lippizaner",
+    "Lipizaner",
+    "Lipicai",
+    "Lipica horse",
+    "Lippizan"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "shire",
+   "name": "Shire",
+   "aliases": [
+    "Shire horse",
+    "English Shire"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "percheron",
+   "name": "Percheron",
+   "aliases": [
+    "Percheron horse"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "andalusian",
+   "name": "Andalusian",
+   "aliases": [
+    "Andalusian horse",
+    "Pura Raza Española",
+    "PRE",
+    "Andalucian",
+    "Caballo andaluz"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "morgan",
+   "name": "Morgan",
+   "aliases": [
+    "Morgan horse"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "belgian_draught",
+   "name": "Belgian Draught",
+   "aliases": [
+    "Belgian",
+    "Belgian draft",
+    "Belgian horse",
+    "Brabant",
+    "Brabançon",
+    "Belgian heavy horse",
+    "Belgian Draught horse"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "american_paint_horse",
+   "name": "American Paint Horse",
+   "aliases": [
+    "Paint horse",
+    "Paint",
+    "American Paint"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tennessee_walking_horse",
+   "name": "Tennessee Walking Horse",
+   "aliases": [
+    "Tennessee Walker",
+    "Walking horse",
+    "Tennessee walker horse"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "icelandic_horse",
+   "name": "Icelandic horse",
+   "aliases": [
+    "Icelandic",
+    "Icelandic pony",
+    "Íslenski hesturinn"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "miniature_horse",
+   "name": "Miniature horse",
+   "aliases": [
+    "Mini horse",
+    "Miniature pony",
+    "American Miniature Horse"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "welsh_pony",
+   "name": "Welsh pony",
+   "aliases": [
+    "Welsh Pony and Cob",
+    "Welsh mountain pony"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "akhal_teke",
+   "name": "Akhal-Teke",
+   "aliases": [
+    "Akhal-Teke horse",
+    "Ahal-Teke"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hanoverian",
+   "name": "Hanoverian",
+   "aliases": [
+    "Hanoverian horse",
+    "Hannoveraner",
+    "Hanovarian"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "haflinger",
+   "name": "Haflinger",
+   "aliases": [
+    "Haflinger horse",
+    "Avelignese"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "connemara_pony",
+   "name": "Connemara pony",
+   "aliases": [
+    "Connemara"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "falabella",
+   "name": "Falabella",
+   "aliases": [
+    "Falabella horse",
+    "Falabella miniature"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "standardbred",
+   "name": "Standardbred",
+   "aliases": [
+    "Standardbred horse",
+    "American Standardbred"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "american_saddlebred",
+   "name": "American Saddlebred",
+   "aliases": [
+    "Saddlebred",
+    "American Saddle Horse",
+    "Kentucky Saddler",
+    "American Saddlebred horse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "paso_fino",
+   "name": "Paso Fino",
+   "aliases": [
+    "Paso Fino horse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "peruvian_paso",
+   "name": "Peruvian Paso",
+   "aliases": [
+    "Peruvian horse",
+    "Peruvian Paso Horse",
+    "Caballo de Paso Peruano"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lusitano",
+   "name": "Lusitano",
+   "aliases": [
+    "Lusitano horse",
+    "Puro Sangue Lusitano"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fjord_horse",
+   "name": "Fjord horse",
+   "aliases": [
+    "Norwegian Fjord",
+    "Fjord",
+    "Fjordhest",
+    "Fjord pony",
+    "Norwegian Fjord Horse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "trakehner",
+   "name": "Trakehner",
+   "aliases": [
+    "Trakehner horse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "holsteiner",
+   "name": "Holsteiner",
+   "aliases": [
+    "Holsteiner horse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "oldenburg",
+   "name": "Oldenburg",
+   "aliases": [
+    "Oldenburger",
+    "Oldenburg horse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dutch_warmblood",
+   "name": "Dutch Warmblood",
+   "aliases": [
+    "KWPN",
+    "Dutch Warmblood horse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "selle_francais",
+   "name": "Selle Français",
+   "aliases": [
+    "French Saddle Horse",
+    "Selle Français horse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "exmoor_pony",
+   "name": "Exmoor pony",
+   "aliases": [
+    "Exmoor"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dartmoor_pony",
+   "name": "Dartmoor pony",
+   "aliases": [
+    "Dartmoor pony breed"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "new_forest_pony",
+   "name": "New Forest pony",
+   "aliases": [
+    "New Forest"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "highland_pony",
+   "name": "Highland pony",
+   "aliases": [
+    "Scottish Highland pony"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fell_pony",
+   "name": "Fell pony",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "dales_pony",
+   "name": "Dales pony",
+   "aliases": [
+    "Dales"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cleveland_bay",
+   "name": "Cleveland Bay",
+   "aliases": [
+    "Cleveland Bay horse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "suffolk_punch",
+   "name": "Suffolk Punch",
+   "aliases": [
+    "Suffolk horse",
+    "Suffolk Sorrel",
+    "Suffolk Punch horse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "marwari",
+   "name": "Marwari",
+   "aliases": [
+    "Marwari horse",
+    "Malani"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "criollo",
+   "name": "Criollo",
+   "aliases": [
+    "Criollo horse",
+    "Crioulo",
+    "Argentine Criollo",
+    "Caballo criollo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mangalarga_marchador",
+   "name": "Mangalarga Marchador",
+   "aliases": [
+    "Mangalarga Marchador horse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "brumby",
+   "name": "Brumby",
+   "aliases": [
+    "Brumbies",
+    "Australian brumby",
+    "Brumby horse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "waler",
+   "name": "Waler",
+   "aliases": [
+    "Waler horse",
+    "New South Waler"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "camargue_horse",
+   "name": "Camargue horse",
+   "aliases": [
+    "Camargue",
+    "Camarguais"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "knabstrupper",
+   "name": "Knabstrupper",
+   "aliases": [
+    "Knabstrup",
+    "Knabstrup horse",
+    "Knabstrupper horse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "missouri_fox_trotter",
+   "name": "Missouri Fox Trotter",
+   "aliases": [
+    "Fox Trotter",
+    "Missouri Fox Trotter horse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rocky_mountain_horse",
+   "name": "Rocky Mountain Horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chincoteague_pony",
+   "name": "Chincoteague pony",
+   "aliases": [
+    "Chincoteague",
+    "Assateague horse",
+    "Assateague pony"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gypsy_vanner",
+   "name": "Gypsy Vanner",
+   "aliases": [
+    "Gypsy Cob",
+    "Irish Cob",
+    "Tinker",
+    "Gypsy horse",
+    "Coloured Cob",
+    "Vanner",
+    "Tinker horse",
+    "Gypsy Vanner Horse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hackney",
+   "name": "Hackney",
+   "aliases": [
+    "Hackney horse",
+    "Hackney pony"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "barb",
+   "name": "Barb",
+   "aliases": [
+    "Barb horse",
+    "Berber horse",
+    "North African Barb"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "orlov_trotter",
+   "name": "Orlov Trotter",
+   "aliases": [
+    "Orloff",
+    "Orlov",
+    "Orlov horse",
+    "Orlov Trotter horse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "caspian_horse",
+   "name": "Caspian horse",
+   "aliases": [
+    "Caspian",
+    "Caspian pony",
+    "Caspian miniature horse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mongolian_horse",
+   "name": "Mongolian horse",
+   "aliases": [
+    "Mongolian",
+    "Mongol horse",
+    "Mongolian pony"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "australian_stock_horse",
+   "name": "Australian Stock Horse",
+   "aliases": [
+    "ASH"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "irish_draught",
+   "name": "Irish Draught",
+   "aliases": [
+    "Irish Draft",
+    "Irish draught horse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "irish_sport_horse",
+   "name": "Irish Sport Horse",
+   "aliases": [
+    "Irish Hunter"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ardennais",
+   "name": "Ardennais",
+   "aliases": [
+    "Ardennes",
+    "Ardennes horse",
+    "Ardennais horse",
+    "Ardenner"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "boulonnais",
+   "name": "Boulonnais",
+   "aliases": [
+    "Boulonnais horse",
+    "White Marble Horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "breton",
+   "name": "Breton",
+   "aliases": [
+    "Breton horse",
+    "Trait Breton"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "comtois",
+   "name": "Comtois",
+   "aliases": [
+    "Comtois horse",
+    "Trait Comtois"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "noriker",
+   "name": "Noriker",
+   "aliases": [
+    "Noriker horse",
+    "Norik",
+    "Pinzgauer horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "freiberger",
+   "name": "Freiberger",
+   "aliases": [
+    "Franches-Montagnes",
+    "Freiberger horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "konik",
+   "name": "Konik",
+   "aliases": [
+    "Konik polski",
+    "Polish Konik",
+    "Konik horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hucul",
+   "name": "Hucul",
+   "aliases": [
+    "Hucul pony",
+    "Hutsul",
+    "Huzule",
+    "Carpathian pony",
+    "Hucul horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kathiawari",
+   "name": "Kathiawari",
+   "aliases": [
+    "Kathiawari horse",
+    "Kathiawadi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "american_bashkir_curly",
+   "name": "American Bashkir Curly",
+   "aliases": [
+    "Bashkir Curly",
+    "Curly horse",
+    "North American Curly",
+    "American Bashkir Curly horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bashkir_horse",
+   "name": "Bashkir horse",
+   "aliases": [
+    "Bashkir",
+    "Bashkirian"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "budyonny",
+   "name": "Budyonny",
+   "aliases": [
+    "Budyonny horse",
+    "Budenny",
+    "Budennovsky"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "don",
+   "name": "Don",
+   "aliases": [
+    "Russian Don",
+    "Don horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kabarda",
+   "name": "Kabarda",
+   "aliases": [
+    "Kabarda horse",
+    "Kabardian",
+    "Kabardin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "karabakh",
+   "name": "Karabakh",
+   "aliases": [
+    "Karabakh horse",
+    "Karabagh"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "karabair",
+   "name": "Karabair",
+   "aliases": [
+    "Karabair horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lokai",
+   "name": "Lokai",
+   "aliases": [
+    "Lokai horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kustanair",
+   "name": "Kustanair",
+   "aliases": [
+    "Kustanair horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tersk",
+   "name": "Tersk",
+   "aliases": [
+    "Tersk horse",
+    "Tersky"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yakutian_horse",
+   "name": "Yakutian horse",
+   "aliases": [
+    "Yakut horse",
+    "Yakut pony",
+    "Yakutian",
+    "Yakutskaya"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vyatka",
+   "name": "Vyatka",
+   "aliases": [
+    "Vyatka horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "russian_heavy_draft",
+   "name": "Russian Heavy Draft",
+   "aliases": [
+    "Russian Heavy Draught",
+    "Russian Heavy Draft horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "soviet_heavy_draft",
+   "name": "Soviet Heavy Draft",
+   "aliases": [
+    "Soviet Heavy Draught",
+    "Soviet Draft",
+    "Soviet Heavy Draft horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vladimir_heavy_draft",
+   "name": "Vladimir Heavy Draft",
+   "aliases": [
+    "Vladimir Draft",
+    "Vladimir horse",
+    "Vladimir Heavy Draft horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "russian_trotter",
+   "name": "Russian Trotter",
+   "aliases": [
+    "Russian Trotter horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ukrainian_riding_horse",
+   "name": "Ukrainian Riding Horse",
+   "aliases": [
+    "Ukrainian Saddle Horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "adaev",
+   "name": "Adaev",
+   "aliases": [
+    "Adaev horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kazakh_horse",
+   "name": "Kazakh horse",
+   "aliases": [
+    "Kazakh"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kyrgyz_horse",
+   "name": "Kyrgyz horse",
+   "aliases": [
+    "Kyrgyz",
+    "Kirghiz horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "novokirghiz",
+   "name": "Novokirghiz",
+   "aliases": [
+    "New Kirgiz",
+    "Novokirghiz horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "altai_horse",
+   "name": "Altai horse",
+   "aliases": [
+    "Altai"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "new_altai",
+   "name": "New Altai",
+   "aliases": [
+    "New Altai horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tuva_horse",
+   "name": "Tuva horse",
+   "aliases": [
+    "Tuvan horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "priob",
+   "name": "Priob",
+   "aliases": [
+    "Priob horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "narym_pony",
+   "name": "Narym pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "iomud",
+   "name": "Iomud",
+   "aliases": [
+    "Yomud",
+    "Iomud horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "turkoman_horse",
+   "name": "Turkoman horse",
+   "aliases": [
+    "Turkmene",
+    "Turkmen horse",
+    "Turkoman"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "karachai",
+   "name": "Karachai",
+   "aliases": [
+    "Karachai horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chernomor",
+   "name": "Chernomor",
+   "aliases": [
+    "Chernomor horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "abaga",
+   "name": "Abaga",
+   "aliases": [
+    "Abaga horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "abyssinian",
+   "name": "Abyssinian",
+   "aliases": [
+    "Abyssinian horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "aegidienberger",
+   "name": "Aegidienberger",
+   "aliases": [
+    "Aegidienberger horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "albanian_horse",
+   "name": "Albanian horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "alter_real",
+   "name": "Alter Real",
+   "aliases": [
+    "Alter Real horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "american_cream_draft",
+   "name": "American Cream Draft",
+   "aliases": [
+    "American Cream",
+    "American Cream Draft horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "american_belgian_draft",
+   "name": "American Belgian Draft",
+   "aliases": [
+    "American Belgian Draft horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "american_indian_horse",
+   "name": "American Indian Horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "american_warmblood",
+   "name": "American Warmblood",
+   "aliases": [
+    "American Warmblood horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "andravida",
+   "name": "Andravida",
+   "aliases": [
+    "Eleia horse",
+    "Andravida horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "anglo_arab",
+   "name": "Anglo-Arab",
+   "aliases": [
+    "Anglo-Arabian",
+    "Anglo-arabe",
+    "Anglo-Arab horse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "anglo_kabarda",
+   "name": "Anglo-Kabarda",
+   "aliases": [
+    "Anglo-Kabarda horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arenberg_nordkirchen",
+   "name": "Arenberg-Nordkirchen",
+   "aliases": [
+    "Arenberg-Nordkirchen horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "asturcon",
+   "name": "Asturcón",
+   "aliases": [
+    "Asturcón horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "australian_draught",
+   "name": "Australian Draught",
+   "aliases": [
+    "Australian Draught Horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "austrian_warmblood",
+   "name": "Austrian Warmblood",
+   "aliases": [
+    "Austrian Warmblood horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "auvergne_horse",
+   "name": "Auvergne horse",
+   "aliases": [
+    "Auvergne"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "auxois",
+   "name": "Auxois",
+   "aliases": [
+    "Auxois horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "axios_horse",
+   "name": "Axios horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "azerbaijan_horse",
+   "name": "Azerbaijan horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "azteca",
+   "name": "Azteca",
+   "aliases": [
+    "Azteca horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "baise_horse",
+   "name": "Baise horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bale_horse",
+   "name": "Bale horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "balearic_horse",
+   "name": "Balearic horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "balikun_horse",
+   "name": "Balikun horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "baluchi_horse",
+   "name": "Baluchi horse",
+   "aliases": [
+    "Baluchi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "banker_horse",
+   "name": "Banker horse",
+   "aliases": [
+    "Outer Banks horse",
+    "Shackleford horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bardigiano",
+   "name": "Bardigiano",
+   "aliases": [
+    "Bardigiano horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "basque_mountain_horse",
+   "name": "Basque Mountain Horse",
+   "aliases": [
+    "Euskal Herriko Mendiko Zaldia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bavarian_warmblood",
+   "name": "Bavarian Warmblood",
+   "aliases": [
+    "Bavarian Warmblood horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "belgian_sport_horse",
+   "name": "Belgian Sport Horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "belgian_trotter",
+   "name": "Belgian Trotter",
+   "aliases": [
+    "Belgian Trotter horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "belgian_warmblood",
+   "name": "Belgian Warmblood",
+   "aliases": [
+    "BWP",
+    "Belgian Warmblood horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bhutia_horse",
+   "name": "Bhutia horse",
+   "aliases": [
+    "Bhutia",
+    "Bhotia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "black_forest_horse",
+   "name": "Black Forest Horse",
+   "aliases": [
+    "Black Forest Chestnut",
+    "Schwarzwälder Kaltblut",
+    "Schwarzwälder Fuchs"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "blazer_horse",
+   "name": "Blazer horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "boerperd",
+   "name": "Boerperd",
+   "aliases": [
+    "Boer horse",
+    "Boerperd horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "borana_horse",
+   "name": "Borana horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bosnian_mountain_horse",
+   "name": "Bosnian Mountain Horse",
+   "aliases": [
+    "Bosnian pony"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "brandenburger",
+   "name": "Brandenburger",
+   "aliases": [
+    "Brandenburger horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "brazilian_sport_horse",
+   "name": "Brazilian Sport Horse",
+   "aliases": [
+    "Brasileiro de Hipismo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "british_warmblood",
+   "name": "British Warmblood",
+   "aliases": [
+    "British Warmblood horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "burguete_horse",
+   "name": "Burguete horse",
+   "aliases": [
+    "Burguete"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "burmese_horse",
+   "name": "Burmese horse",
+   "aliases": [
+    "Burmese pony"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shan_horse",
+   "name": "Shan horse",
+   "aliases": [
+    "Shan pony"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "byelorussian_harness_horse",
+   "name": "Byelorussian Harness Horse",
+   "aliases": [
+    "Belarus Harness Horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "calabrese_horse",
+   "name": "Calabrese horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "camarillo_white_horse",
+   "name": "Camarillo White Horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "campeiro",
+   "name": "Campeiro",
+   "aliases": [
+    "Campeiro horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "campolina",
+   "name": "Campolina",
+   "aliases": [
+    "Campolina horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "canadian_horse",
+   "name": "Canadian horse",
+   "aliases": [
+    "Canadian",
+    "Cheval Canadien"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "carolina_marsh_tacky",
+   "name": "Carolina Marsh Tacky",
+   "aliases": [
+    "Marsh Tacky",
+    "Carolina Marsh Tacky horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "carthusian_horse",
+   "name": "Carthusian horse",
+   "aliases": [
+    "Carthusian",
+    "Cartujano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "castillonnais",
+   "name": "Castillonnais",
+   "aliases": [
+    "Castillonnais horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "catria_horse",
+   "name": "Catria horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cavallo_romano_della_maremma_laziale",
+   "name": "Cavallo Romano della Maremma Laziale",
+   "aliases": [
+    "Cavallo Romano della Maremma Laziale horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cerbat_mustang",
+   "name": "Cerbat Mustang",
+   "aliases": [
+    "Cerbat Mustang horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chaidamu_horse",
+   "name": "Chaidamu horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chakouyi",
+   "name": "Chakouyi",
+   "aliases": [
+    "Chakouyi horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chilean_horse",
+   "name": "Chilean horse",
+   "aliases": [
+    "Chilean Corralero",
+    "Caballo chileno",
+    "Chilean"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "choctaw_horse",
+   "name": "Choctaw horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "colorado_ranger",
+   "name": "Colorado Ranger",
+   "aliases": [
+    "Colorado Rangerbred",
+    "Colorado Ranger horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "coldblood_trotter",
+   "name": "Coldblood trotter",
+   "aliases": [
+    "Scandinavian coldblood trotter",
+    "Coldblood trotter horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "corsican_horse",
+   "name": "Corsican horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "costa_rican_saddle_horse",
+   "name": "Costa Rican Saddle Horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "croatian_coldblood",
+   "name": "Croatian Coldblood",
+   "aliases": [
+    "Croatian Coldblood horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "croatian_warmblood",
+   "name": "Croatian Warmblood",
+   "aliases": [
+    "Croatian Warmblood horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cuban_criollo",
+   "name": "Cuban Criollo",
+   "aliases": [
+    "Cuban Criollo horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cumberland_island_horse",
+   "name": "Cumberland Island horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "czech_warmblood",
+   "name": "Czech Warmblood",
+   "aliases": [
+    "Czech Warmblood horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "danish_warmblood",
+   "name": "Danish Warmblood",
+   "aliases": [
+    "Danish Warmblood horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "danube_delta_horse",
+   "name": "Danube Delta horse",
+   "aliases": [
+    "Letea horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dareshuri",
+   "name": "Dareshuri",
+   "aliases": [
+    "Dareshuri horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "datong_horse",
+   "name": "Datong horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "d_le_horse",
+   "name": "Døle horse",
+   "aliases": [
+    "Dølehest",
+    "Dole Gudbrandsdal",
+    "Dole horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dongola_horse",
+   "name": "Dongola horse",
+   "aliases": [
+    "Dongola"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dutch_harness_horse",
+   "name": "Dutch Harness Horse",
+   "aliases": [
+    "Tuigpaard"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dutch_draft",
+   "name": "Dutch Draft",
+   "aliases": [
+    "Dutch Draught",
+    "Nederlands Trekpaard",
+    "Dutch Draft horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "east_bulgarian",
+   "name": "East Bulgarian",
+   "aliases": [
+    "East Bulgarian horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "estonian_draft",
+   "name": "Estonian Draft",
+   "aliases": [
+    "Estonian Draft horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "estonian_native",
+   "name": "Estonian Native",
+   "aliases": [
+    "Estonian horse",
+    "Eesti hobune",
+    "Estonian Native horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "finnhorse",
+   "name": "Finnhorse",
+   "aliases": [
+    "Finnish horse",
+    "Suomenhevonen"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "flemish_horse",
+   "name": "Flemish Horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "florida_cracker_horse",
+   "name": "Florida Cracker Horse",
+   "aliases": [
+    "Cracker horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "foutanke",
+   "name": "Foutanké",
+   "aliases": [
+    "Fouta",
+    "Foutanké horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "frederiksborger",
+   "name": "Frederiksborger",
+   "aliases": [
+    "Frederiksborg",
+    "Frederiksborger horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "french_trotter",
+   "name": "French Trotter",
+   "aliases": [
+    "Trotteur Français",
+    "French Trotter horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "furioso_north_star",
+   "name": "Furioso-North Star",
+   "aliases": [
+    "Furioso",
+    "Furioso-North Star horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "galiceno",
+   "name": "Galiceno",
+   "aliases": [
+    "Galiceno horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gelderlander",
+   "name": "Gelderlander",
+   "aliases": [
+    "Gelderland horse",
+    "Gelderlander horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "giara_horse",
+   "name": "Giara horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gidran",
+   "name": "Gidran",
+   "aliases": [
+    "Gidran horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "groningen_horse",
+   "name": "Groningen horse",
+   "aliases": [
+    "Groninger"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "heck_horse",
+   "name": "Heck horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "heihe_horse",
+   "name": "Heihe horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "henson_horse",
+   "name": "Henson horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hequ_horse",
+   "name": "Hequ horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hirzai",
+   "name": "Hirzai",
+   "aliases": [
+    "Hirzai horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hispano_breton",
+   "name": "Hispano-Bretón",
+   "aliases": [
+    "Hispano-Bretón horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hispano_arabe",
+   "name": "Hispano-Árabe",
+   "aliases": [
+    "Hispano-Arab",
+    "Hispano-Árabe horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "horro_horse",
+   "name": "Horro horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hungarian_warmblood",
+   "name": "Hungarian Warmblood",
+   "aliases": [
+    "Hungarian Warmblood horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "indian_country_bred",
+   "name": "Indian Country-bred",
+   "aliases": [
+    "Indian Country-bred horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "italian_heavy_draft",
+   "name": "Italian Heavy Draft",
+   "aliases": [
+    "TPR",
+    "Italian draught",
+    "Italian Heavy Draft horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "italian_trotter",
+   "name": "Italian Trotter",
+   "aliases": [
+    "Italian Trotter horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jaca_navarra",
+   "name": "Jaca Navarra",
+   "aliases": [
+    "Jaca Navarra horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jeju_horse",
+   "name": "Jeju horse",
+   "aliases": [
+    "Jeju pony",
+    "Jorangmal"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jutland_horse",
+   "name": "Jutland horse",
+   "aliases": [
+    "Jutland",
+    "Jydsk hest"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kafa_horse",
+   "name": "Kafa horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kaimanawa_horse",
+   "name": "Kaimanawa horse",
+   "aliases": [
+    "Kaimanawa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kalmyk_horse",
+   "name": "Kalmyk horse",
+   "aliases": [
+    "Kalmyk"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kentucky_mountain_saddle_horse",
+   "name": "Kentucky Mountain Saddle Horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kiger_mustang",
+   "name": "Kiger Mustang",
+   "aliases": [
+    "Kiger",
+    "Kiger Mustang horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kinsky_horse",
+   "name": "Kinsky horse",
+   "aliases": [
+    "Kinsky"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kisber_felver",
+   "name": "Kisber Felver",
+   "aliases": [
+    "Kisber Felver horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kiso_horse",
+   "name": "Kiso horse",
+   "aliases": [
+    "Kiso"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kladruber",
+   "name": "Kladruber",
+   "aliases": [
+    "Old Kladruber",
+    "Kladrub horse",
+    "Kladruber horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kundudo_horse",
+   "name": "Kundudo horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kurdish_horse",
+   "name": "Kurdish horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "latvian_horse",
+   "name": "Latvian horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lithuanian_heavy_draught",
+   "name": "Lithuanian Heavy Draught",
+   "aliases": [
+    "Lithuanian Heavy Draught horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ljutomer_trotter",
+   "name": "Ljutomer Trotter",
+   "aliases": [
+    "Ljutomer Trotter horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "losino_horse",
+   "name": "Losino horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "luxembourg_warmblood",
+   "name": "Luxembourg Warmblood",
+   "aliases": [
+    "Luxembourg Warmblood horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "m_bayar",
+   "name": "M'Bayar",
+   "aliases": [
+    "M'Bayar horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "m_par",
+   "name": "M'Par",
+   "aliases": [
+    "M'Par horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "malopolski",
+   "name": "Malopolski",
+   "aliases": [
+    "Malopolski horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mallorquin",
+   "name": "Mallorquín",
+   "aliases": [
+    "Mallorquín horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mangalarga",
+   "name": "Mangalarga",
+   "aliases": [
+    "Mangalarga horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "maremmano",
+   "name": "Maremmano",
+   "aliases": [
+    "Maremmano horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "marismeno",
+   "name": "Marismeño",
+   "aliases": [
+    "Marismeño horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mecklenburger",
+   "name": "Mecklenburger",
+   "aliases": [
+    "Mecklenburger horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "me_imurje_horse",
+   "name": "Međimurje horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "menorquin_horse",
+   "name": "Menorquín horse",
+   "aliases": [
+    "Menorquin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "merens_horse",
+   "name": "Mérens horse",
+   "aliases": [
+    "Merens",
+    "Ariegeois"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "messara_horse",
+   "name": "Messara horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "miquelon_horse",
+   "name": "Miquelon horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "misaki_horse",
+   "name": "Misaki horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "monchino",
+   "name": "Monchino",
+   "aliases": [
+    "Monchino horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "monterufolino",
+   "name": "Monterufolino",
+   "aliases": [
+    "Monterufolino horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "morab",
+   "name": "Morab",
+   "aliases": [
+    "Morab horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mountain_pleasure_horse",
+   "name": "Mountain Pleasure Horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "moyle_horse",
+   "name": "Moyle horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "murgese",
+   "name": "Murgese",
+   "aliases": [
+    "Murgese horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "namib_desert_horse",
+   "name": "Namib Desert Horse",
+   "aliases": [
+    "Namib horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nangchen_horse",
+   "name": "Nangchen horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "national_show_horse",
+   "name": "National Show Horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nez_perce_horse",
+   "name": "Nez Perce Horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nivernais_horse",
+   "name": "Nivernais horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nokota_horse",
+   "name": "Nokota horse",
+   "aliases": [
+    "Nokota"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "noma_horse",
+   "name": "Noma horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nonius",
+   "name": "Nonius",
+   "aliases": [
+    "Nonius horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nooitgedachter",
+   "name": "Nooitgedachter",
+   "aliases": [
+    "Nooitgedachter horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nordland_horse",
+   "name": "Nordland horse",
+   "aliases": [
+    "Nordlandshest",
+    "Lyngshest",
+    "Lyngen horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "norman_cob",
+   "name": "Norman Cob",
+   "aliases": [
+    "Norman Cob horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "north_american_single_footing_horse",
+   "name": "North American Single-Footing Horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "north_swedish_horse",
+   "name": "North Swedish horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "novoalexandrovsk_draught",
+   "name": "Novoalexandrovsk Draught",
+   "aliases": [
+    "Novoolexandrian Draught",
+    "Novoalexandrovsk Draught horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "oberlander_horse",
+   "name": "Oberlander horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ogaden_horse",
+   "name": "Ogaden horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "alt_oldenburger",
+   "name": "Alt-Oldenburger",
+   "aliases": [
+    "Ostfriesen",
+    "East Friesian horse",
+    "Alt-Oldenburger horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pampa_horse",
+   "name": "Pampa horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pentro_horse",
+   "name": "Pentro horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "persano_horse",
+   "name": "Persano horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pfalz_ardenner",
+   "name": "Pfalz-Ardenner",
+   "aliases": [
+    "Pfalz-Ardenner horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pintabian",
+   "name": "Pintabian",
+   "aliases": [
+    "Pintabian horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pleven_horse",
+   "name": "Pleven horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "poitevin_horse",
+   "name": "Poitevin horse",
+   "aliases": [
+    "Poitevin mulassier"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "posavac",
+   "name": "Posavac",
+   "aliases": [
+    "Posavina horse",
+    "Posavac horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pottok",
+   "name": "Pottok",
+   "aliases": [
+    "Pottoka",
+    "Pottok horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pryor_mountain_mustang",
+   "name": "Pryor Mountain Mustang",
+   "aliases": [
+    "Pryor Mountain Mustang horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "purosangue_orientale",
+   "name": "Purosangue Orientale",
+   "aliases": [
+    "Purosangue Orientale horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "qatgani",
+   "name": "Qatgani",
+   "aliases": [
+    "Qatgani horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "quarab",
+   "name": "Quarab",
+   "aliases": [
+    "Quarab horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "racking_horse",
+   "name": "Racking horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "retuerta_horse",
+   "name": "Retuerta horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rhenish_german_coldblood",
+   "name": "Rhenish German Coldblood",
+   "aliases": [
+    "Rhenish draught",
+    "Rhenish German Coldblood horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rhinelander",
+   "name": "Rhinelander",
+   "aliases": [
+    "Rhinelander horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "riwoche_horse",
+   "name": "Riwoche horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "romanian_sporthorse",
+   "name": "Romanian Sporthorse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "salernitano",
+   "name": "Salernitano",
+   "aliases": [
+    "Salernitano horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "samolaco_horse",
+   "name": "Samolaco horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "san_fratello_horse",
+   "name": "San Fratello horse",
+   "aliases": [
+    "Sanfratellano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "santa_cruz_island_horse",
+   "name": "Santa Cruz Island horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sarcidano_horse",
+   "name": "Sarcidano horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sardinian_anglo_arab",
+   "name": "Sardinian Anglo-Arab",
+   "aliases": [
+    "Sardinian Anglo-Arab horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "schleswig_coldblood",
+   "name": "Schleswig Coldblood",
+   "aliases": [
+    "Schleswig Coldblood horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "selale_horse",
+   "name": "Selale horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sella_italiano",
+   "name": "Sella Italiano",
+   "aliases": [
+    "Sella Italiano horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "senner",
+   "name": "Senner",
+   "aliases": [
+    "Senner horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shagya_arabian",
+   "name": "Shagya Arabian",
+   "aliases": [
+    "Shagya",
+    "Shagya Arab",
+    "Shagya Arabian horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "siciliano_indigeno",
+   "name": "Siciliano indigeno",
+   "aliases": [
+    "Siciliano indigeno horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "silesian_horse",
+   "name": "Silesian horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sindhi_horse",
+   "name": "Sindhi horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "slovenian_coldblood",
+   "name": "Slovenian Coldblood",
+   "aliases": [
+    "Slovenian Coldblood horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sorraia",
+   "name": "Sorraia",
+   "aliases": [
+    "Sorraia horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sokolski_horse",
+   "name": "Sokólski horse",
+   "aliases": [
+    "Sokolski"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "south_german_coldblood",
+   "name": "South German Coldblood",
+   "aliases": [
+    "Süddeutsches Kaltblut",
+    "South German Coldblood horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spanish_barb",
+   "name": "Spanish Barb",
+   "aliases": [
+    "Spanish Barb horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spanish_jennet_horse",
+   "name": "Spanish Jennet Horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "spanish_mustang",
+   "name": "Spanish Mustang",
+   "aliases": [
+    "Spanish Mustang horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spanish_trotter",
+   "name": "Spanish Trotter",
+   "aliases": [
+    "Spanish Trotter horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spiti_horse",
+   "name": "Spiti horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "spotted_saddle_horse",
+   "name": "Spotted Saddle Horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sudanese_country_bred",
+   "name": "Sudanese Country-Bred",
+   "aliases": [
+    "Sudanese Country-Bred horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "swedish_ardennes",
+   "name": "Swedish Ardennes",
+   "aliases": [
+    "Swedish Ardennes horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "swedish_warmblood",
+   "name": "Swedish Warmblood",
+   "aliases": [
+    "Swedish Warmblood horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "swiss_warmblood",
+   "name": "Swiss Warmblood",
+   "aliases": [
+    "Swiss Warmblood horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "taishu_horse",
+   "name": "Taishū horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tawleed",
+   "name": "Tawleed",
+   "aliases": [
+    "Tawleed horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tiger_horse",
+   "name": "Tiger Horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tokara_horse",
+   "name": "Tokara horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tolfetano",
+   "name": "Tolfetano",
+   "aliases": [
+    "Tolfetano horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tori_horse",
+   "name": "Tori horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "trait_du_nord",
+   "name": "Trait du Nord",
+   "aliases": [
+    "Trait du Nord horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tushetian_horse",
+   "name": "Tushetian horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "unmol_horse",
+   "name": "Unmol horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uzunyayla",
+   "name": "Uzunyayla",
+   "aliases": [
+    "Uzunyayla horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ventasso_horse",
+   "name": "Ventasso horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "virginia_highlander",
+   "name": "Virginia Highlander",
+   "aliases": [
+    "Virginia Highlander horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vlaamperd",
+   "name": "Vlaamperd",
+   "aliases": [
+    "Vlaamperd horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "walkaloosa",
+   "name": "Walkaloosa",
+   "aliases": [
+    "Walkaloosa horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "warlander",
+   "name": "Warlander",
+   "aliases": [
+    "Warlander horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "welsh_cob",
+   "name": "Welsh Cob",
+   "aliases": [
+    "Welsh Section D",
+    "Welsh Cob horse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "westphalian",
+   "name": "Westphalian",
+   "aliases": [
+    "Westphalian horse",
+    "Westfalen"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wielkopolski",
+   "name": "Wielkopolski",
+   "aliases": [
+    "Wielkopolski horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wurttemberger",
+   "name": "Württemberger",
+   "aliases": [
+    "Württemberger horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "xilingol_horse",
+   "name": "Xilingol horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "yili_horse",
+   "name": "Yili horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "yonaguni_horse",
+   "name": "Yonaguni horse",
+   "aliases": [
+    "Yonaguni"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zangersheide",
+   "name": "Zangersheide",
+   "aliases": [
+    "Zangersheide horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zaniskari",
+   "name": "Zaniskari",
+   "aliases": [
+    "Zanskari",
+    "Zaniskari horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zakynthos_horse",
+   "name": "Zakynthos horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "zweibrucker",
+   "name": "Zweibrücker",
+   "aliases": [
+    "Zweibrücker horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zemaitukas",
+   "name": "Žemaitukas",
+   "aliases": [
+    "Žemaitukas horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "american_shetland_pony",
+   "name": "American Shetland Pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "american_walking_pony",
+   "name": "American Walking Pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "anadolu_pony",
+   "name": "Anadolu pony",
+   "aliases": [
+    "Anatolian pony"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "australian_pony",
+   "name": "Australian Pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "australian_riding_pony",
+   "name": "Australian Riding Pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bali_pony",
+   "name": "Bali pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "basuto_pony",
+   "name": "Basuto pony",
+   "aliases": [
+    "Basotho pony"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "batak_pony",
+   "name": "Batak pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bhirum_pony",
+   "name": "Bhirum pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "british_spotted_pony",
+   "name": "British Spotted Pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "canadian_rustic_pony",
+   "name": "Canadian Rustic Pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "canadian_pacer",
+   "name": "Canadian Pacer",
+   "aliases": [
+    "Canadian Pacer horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chinese_guoxia",
+   "name": "Chinese Guoxia",
+   "aliases": [
+    "Guoxia",
+    "Chinese Guoxia horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "coffin_bay_pony",
+   "name": "Coffin Bay pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "czechoslovakian_small_riding_pony",
+   "name": "Czechoslovakian Small Riding Pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "danish_sport_pony",
+   "name": "Danish Sport Pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "deli_pony",
+   "name": "Deli pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dulmen_pony",
+   "name": "Dülmen pony",
+   "aliases": [
+    "Dülmener"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eriskay_pony",
+   "name": "Eriskay pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "esperia_pony",
+   "name": "Esperia pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "faroese_pony",
+   "name": "Faroese pony",
+   "aliases": [
+    "Faroe pony",
+    "Faroese horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "french_saddle_pony",
+   "name": "French Saddle Pony",
+   "aliases": [
+    "Poney Français de Selle"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "galician_pony",
+   "name": "Galician pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "garrano",
+   "name": "Garrano",
+   "aliases": [
+    "Garrano horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gayoe_pony",
+   "name": "Gayoe pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "german_riding_pony",
+   "name": "German Riding Pony",
+   "aliases": [
+    "Deutsches Reitpony"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "german_classic_pony",
+   "name": "German Classic Pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gotland_pony",
+   "name": "Gotland pony",
+   "aliases": [
+    "Gotland Russ",
+    "Gotlandsruss"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "guizhou_pony",
+   "name": "Guizhou pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hokkaido_pony",
+   "name": "Hokkaido pony",
+   "aliases": [
+    "Dosanko"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "java_pony",
+   "name": "Java pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "karelian_pony",
+   "name": "Karelian pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kerry_bog_pony",
+   "name": "Kerry Bog Pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lac_la_croix_indian_pony",
+   "name": "Lac La Croix Indian Pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "landais_pony",
+   "name": "Landais pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lijiang_pony",
+   "name": "Lijiang pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lundy_pony",
+   "name": "Lundy pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "manipuri_pony",
+   "name": "Manipuri pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "miyako_pony",
+   "name": "Miyako pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "newfoundland_pony",
+   "name": "Newfoundland pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "peneia_pony",
+   "name": "Peneia pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "petiso_argentino",
+   "name": "Petiso Argentino",
+   "aliases": [
+    "Petiso Argentino horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pindos_pony",
+   "name": "Pindos pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "poney_du_logone",
+   "name": "Poney du Logone",
+   "aliases": [
+    "Poney du Logone horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pony_of_the_americas",
+   "name": "Pony of the Americas",
+   "aliases": [
+    "POA"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "quarter_pony",
+   "name": "Quarter pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sable_island_horse",
+   "name": "Sable Island horse",
+   "aliases": [
+    "Sable Island pony"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sandalwood_pony",
+   "name": "Sandalwood pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "skyros_pony",
+   "name": "Skyros pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sumba_and_sumbawa_pony",
+   "name": "Sumba and Sumbawa pony",
+   "aliases": [
+    "Sumba pony",
+    "Sumbawa pony"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tibetan_pony",
+   "name": "Tibetan pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "timor_pony",
+   "name": "Timor pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "welara",
+   "name": "Welara",
+   "aliases": [
+    "Welara horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "western_sudan_pony",
+   "name": "Western Sudan pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "arabo_friesian",
+   "name": "Arabo-Friesian",
+   "aliases": [
+    "Arabo-Friesian horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "friesian_sporthorse",
+   "name": "Friesian Sporthorse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "german_warmblood",
+   "name": "German Warmblood",
+   "aliases": [
+    "German Warmblood horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "indian_half_bred",
+   "name": "Indian Half-bred",
+   "aliases": [
+    "Indian Half-bred horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "part_arabian",
+   "name": "Part-Arabian",
+   "aliases": [
+    "Half-Arabian",
+    "Part-Arabian horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spanish_norman",
+   "name": "Spanish-Norman",
+   "aliases": [
+    "Spanish-Norman horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "abaco_barb",
+   "name": "Abaco Barb",
+   "aliases": [
+    "Abaco Barb horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "abtenauer",
+   "name": "Abtenauer",
+   "aliases": [
+    "Abtenauer horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "anglo_norman",
+   "name": "Anglo-Norman",
+   "aliases": [
+    "Anglo-Norman horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "augeron",
+   "name": "Augeron",
+   "aliases": [
+    "Augeron horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "galloway_pony",
+   "name": "Galloway pony",
+   "aliases": [
+    "Galloway horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "irish_hobby",
+   "name": "Irish Hobby",
+   "aliases": [
+    "Irish Hobby horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "narragansett_pacer",
+   "name": "Narragansett Pacer",
+   "aliases": [
+    "Narragansett Pacer horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "neapolitan_horse",
+   "name": "Neapolitan horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nisean_horse",
+   "name": "Nisean horse",
+   "aliases": [
+    "Nisaean horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "norfolk_trotter",
+   "name": "Norfolk Trotter",
+   "aliases": [
+    "Norfolk Roadster",
+    "Norfolk Trotter horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "old_english_black",
+   "name": "Old English Black",
+   "aliases": [
+    "Old English Black horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "strelets_arab",
+   "name": "Strelets Arab",
+   "aliases": [
+    "Strelets horse",
+    "Strelets Arab horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "trait_du_maine",
+   "name": "Trait du Maine",
+   "aliases": [
+    "Trait du Maine horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yorkshire_coach_horse",
+   "name": "Yorkshire Coach Horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ferghana_horse",
+   "name": "Ferghana horse",
+   "aliases": [
+    "Heavenly horse",
+    "Ferghana"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "drum_horse",
+   "name": "Drum Horse",
+   "aliases": [
+    "Gypsy Drum Horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spotted_draft",
+   "name": "Spotted Draft",
+   "aliases": [
+    "Spotted Draft horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "murakoz_horse",
+   "name": "Murakoz horse",
+   "aliases": [
+    "Muraközi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kirdi_pony",
+   "name": "Kirdi pony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sachsen_anhaltiner",
+   "name": "Sachsen-Anhaltiner",
+   "aliases": [
+    "Saxony-Anhaltiner",
+    "Sachsen-Anhaltiner horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ban_ei",
+   "name": "Ban-ei",
+   "aliases": [
+    "Ban'ei horse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jinzhou_horse",
+   "name": "Jinzhou horse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "malakan_horse",
+   "name": "Malakan horse",
+   "aliases": [],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Palomino",
+   "note": "a colour, not a breed"
+  },
+  {
+   "name": "Pinto",
+   "note": "a colour pattern, not a breed"
+  },
+  {
+   "name": "Piebald",
+   "note": "a colour pattern, not a breed"
+  },
+  {
+   "name": "Skewbald",
+   "note": "a colour pattern, not a breed"
+  },
+  {
+   "name": "Buckskin",
+   "note": "a colour, not a breed"
+  },
+  {
+   "name": "Dun",
+   "note": "a colour, not a breed"
+  },
+  {
+   "name": "Grullo",
+   "note": "a colour, not a breed"
+  },
+  {
+   "name": "Grulla",
+   "note": "a colour, not a breed"
+  },
+  {
+   "name": "Roan",
+   "note": "a colour, not a breed"
+  },
+  {
+   "name": "Strawberry roan",
+   "note": "a colour, not a breed"
+  },
+  {
+   "name": "Blue roan",
+   "note": "a colour, not a breed"
+  },
+  {
+   "name": "Bay",
+   "note": "a colour, not a breed"
+  },
+  {
+   "name": "Chestnut",
+   "note": "a colour, not a breed"
+  },
+  {
+   "name": "Sorrel",
+   "note": "a colour, not a breed"
+  },
+  {
+   "name": "Grey",
+   "note": "a colour, not a breed"
+  },
+  {
+   "name": "Gray",
+   "note": "a colour, not a breed"
+  },
+  {
+   "name": "Dapple grey",
+   "note": "a colour, not a breed"
+  },
+  {
+   "name": "Dapple",
+   "note": "a coat marking, not a breed"
+  },
+  {
+   "name": "Black",
+   "note": "a colour, not a breed"
+  },
+  {
+   "name": "White",
+   "note": "a colour, not a breed"
+  },
+  {
+   "name": "Cremello",
+   "note": "a colour, not a breed"
+  },
+  {
+   "name": "Perlino",
+   "note": "a colour, not a breed"
+  },
+  {
+   "name": "Champagne",
+   "note": "a colour, not a breed"
+  },
+  {
+   "name": "Brindle",
+   "note": "a colour pattern, not a breed"
+  },
+  {
+   "name": "Tobiano",
+   "note": "a colour pattern, not a breed"
+  },
+  {
+   "name": "Overo",
+   "note": "a colour pattern, not a breed"
+  },
+  {
+   "name": "Sabino",
+   "note": "a colour pattern, not a breed"
+  },
+  {
+   "name": "Leopard",
+   "note": "a coat pattern, not a breed"
+  },
+  {
+   "name": "Leopard spotted",
+   "note": "a coat pattern, not a breed"
+  },
+  {
+   "name": "Blaze",
+   "note": "a face marking"
+  },
+  {
+   "name": "Star",
+   "note": "a face marking"
+  },
+  {
+   "name": "Snip",
+   "note": "a face marking"
+  },
+  {
+   "name": "Stocking",
+   "note": "a leg marking"
+  },
+  {
+   "name": "Sock",
+   "note": "a leg marking"
+  },
+  {
+   "name": "Pony",
+   "note": "a size type, not a named breed"
+  },
+  {
+   "name": "Horse",
+   "note": "not a breed"
+  },
+  {
+   "name": "Cob",
+   "note": "a body type, not a breed"
+  },
+  {
+   "name": "Hack",
+   "note": "a type of riding horse, not a breed"
+  },
+  {
+   "name": "Hunter",
+   "note": "a type of riding horse, not a breed"
+  },
+  {
+   "name": "Draft horse",
+   "note": "a type, not a named breed"
+  },
+  {
+   "name": "Draught horse",
+   "note": "a type, not a named breed"
+  },
+  {
+   "name": "Heavy horse",
+   "note": "a type, not a named breed"
+  },
+  {
+   "name": "Warmblood",
+   "note": "a group of breeds, not one breed"
+  },
+  {
+   "name": "Coldblood",
+   "note": "a group of breeds, not one breed"
+  },
+  {
+   "name": "Hotblood",
+   "note": "a group of breeds, not one breed"
+  },
+  {
+   "name": "Racehorse",
+   "note": "a use, not a breed"
+  },
+  {
+   "name": "Polo pony",
+   "note": "a use, not a breed"
+  },
+  {
+   "name": "Show jumper",
+   "note": "a use, not a breed"
+  },
+  {
+   "name": "Dressage horse",
+   "note": "a use, not a breed"
+  },
+  {
+   "name": "Cart horse",
+   "note": "a use, not a breed"
+  },
+  {
+   "name": "Workhorse",
+   "note": "a use, not a breed"
+  },
+  {
+   "name": "Warhorse",
+   "note": "a use, not a breed"
+  },
+  {
+   "name": "Destrier",
+   "note": "a medieval type of warhorse"
+  },
+  {
+   "name": "Palfrey",
+   "note": "a medieval type of riding horse"
+  },
+  {
+   "name": "Courser",
+   "note": "a medieval type of horse"
+  },
+  {
+   "name": "Rouncey",
+   "note": "a medieval type of horse"
+  },
+  {
+   "name": "Charger",
+   "note": "a type of warhorse"
+  },
+  {
+   "name": "Steed",
+   "note": "a word for a horse"
+  },
+  {
+   "name": "Stock horse",
+   "note": "a type; the breed is Australian Stock Horse"
+  },
+  {
+   "name": "Bronco",
+   "note": "an untrained horse"
+  },
+  {
+   "name": "Wild horse",
+   "note": "not a breed"
+  },
+  {
+   "name": "Stallion",
+   "note": "a male horse"
+  },
+  {
+   "name": "Mare",
+   "note": "a female horse"
+  },
+  {
+   "name": "Colt",
+   "note": "a young male horse"
+  },
+  {
+   "name": "Filly",
+   "note": "a young female horse"
+  },
+  {
+   "name": "Foal",
+   "note": "a baby horse"
+  },
+  {
+   "name": "Gelding",
+   "note": "a castrated male horse"
+  },
+  {
+   "name": "Yearling",
+   "note": "a one-year-old horse"
+  },
+  {
+   "name": "Mule",
+   "note": "a donkey-horse hybrid"
+  },
+  {
+   "name": "Donkey",
+   "note": "a different species"
+  },
+  {
+   "name": "Burro",
+   "note": "a donkey"
+  },
+  {
+   "name": "Hinny",
+   "note": "a horse-donkey hybrid"
+  },
+  {
+   "name": "Zebra",
+   "note": "a different species"
+  },
+  {
+   "name": "Zorse",
+   "note": "a zebra hybrid"
+  },
+  {
+   "name": "Zonkey",
+   "note": "a zebra hybrid"
+  },
+  {
+   "name": "Onager",
+   "note": "a wild ass"
+  },
+  {
+   "name": "Kiang",
+   "note": "a wild ass"
+  },
+  {
+   "name": "Quagga",
+   "note": "an extinct zebra"
+  },
+  {
+   "name": "Eohippus",
+   "note": "a prehistoric ancestor"
+  },
+  {
+   "name": "Equus",
+   "note": "the genus"
+  },
+  {
+   "name": "Pegasus",
+   "note": "a mythical horse"
+  },
+  {
+   "name": "Unicorn",
+   "note": "a mythical creature"
+  },
+  {
+   "name": "Sleipnir",
+   "note": "a mythical horse"
+  },
+  {
+   "name": "Centaur",
+   "note": "a mythical creature"
+  },
+  {
+   "name": "Kelpie",
+   "note": "a mythical water horse (and a dog breed)"
+  },
+  {
+   "name": "Hippocampus",
+   "note": "a mythical sea-horse"
+  },
+  {
+   "name": "Seahorse",
+   "note": "a fish"
+  },
+  {
+   "name": "Trojan horse",
+   "note": "a myth"
+  },
+  {
+   "name": "Hobby horse",
+   "note": "a toy"
+  },
+  {
+   "name": "Rocking horse",
+   "note": "a toy"
+  },
+  {
+   "name": "Pommel horse",
+   "note": "gymnastics apparatus"
+  },
+  {
+   "name": "Horse chestnut",
+   "note": "a tree"
+  },
+  {
+   "name": "Charley horse",
+   "note": "a muscle cramp"
+  },
+  {
+   "name": "Secretariat",
+   "note": "a famous racehorse"
+  },
+  {
+   "name": "Seabiscuit",
+   "note": "a famous racehorse"
+  },
+  {
+   "name": "Black Beauty",
+   "note": "a fictional horse"
+  },
+  {
+   "name": "Bucephalus",
+   "note": "Alexander the Great's horse"
+  },
+  {
+   "name": "Trigger",
+   "note": "Roy Rogers' horse"
+  },
+  {
+   "name": "Mister Ed",
+   "note": "a TV horse"
+  },
+  {
+   "name": "Shadowfax",
+   "note": "a fictional horse"
+  },
+  {
+   "name": "Spirit",
+   "note": "an animated film horse"
+  },
+  {
+   "name": "Silver",
+   "note": "the Lone Ranger's horse"
+  },
+  {
+   "name": "Red Rum",
+   "note": "a famous racehorse"
+  },
+  {
+   "name": "Phar Lap",
+   "note": "a famous racehorse"
+  },
+  {
+   "name": "Frankel",
+   "note": "a famous racehorse"
+  },
+  {
+   "name": "American Pharoah",
+   "note": "a famous racehorse"
+  },
+  {
+   "name": "Black Stallion",
+   "note": "a fictional horse"
+  },
+  {
+   "name": "Angus",
+   "note": "a cattle breed"
+  },
+  {
+   "name": "Aberdeen Angus",
+   "note": "a cattle breed"
+  },
+  {
+   "name": "Hereford",
+   "note": "a cattle breed"
+  },
+  {
+   "name": "Jersey",
+   "note": "a cattle breed"
+  },
+  {
+   "name": "Guernsey",
+   "note": "a cattle breed"
+  },
+  {
+   "name": "Brahman",
+   "note": "a cattle breed"
+  },
+  {
+   "name": "Longhorn",
+   "note": "a cattle breed"
+  },
+  {
+   "name": "Texas Longhorn",
+   "note": "a cattle breed"
+  },
+  {
+   "name": "Highland cattle",
+   "note": "a cattle breed"
+  },
+  {
+   "name": "Simmental",
+   "note": "a cattle breed"
+  },
+  {
+   "name": "Merino",
+   "note": "a sheep breed"
+  },
+  {
+   "name": "Suffolk",
+   "note": "a sheep breed (the horse is the Suffolk Punch)"
+  },
+  {
+   "name": "Dalmatian",
+   "note": "a dog breed"
+  },
+  {
+   "name": "Great Dane",
+   "note": "a dog breed"
+  },
+  {
+   "name": "Labrador",
+   "note": "a dog breed"
+  },
+  {
+   "name": "Australian Shepherd",
+   "note": "a dog breed"
+  },
+  {
+   "name": "Bernese",
+   "note": "a dog breed"
+  },
+  {
+   "name": "Greyhound",
+   "note": "a dog breed"
+  },
+  {
+   "name": "Whippet",
+   "note": "a dog breed"
+  },
+  {
+   "name": "Saluki",
+   "note": "a dog breed"
+  },
+  {
+   "name": "Afghan",
+   "note": "a dog breed"
+  },
+  {
+   "name": "Mastiff",
+   "note": "a dog breed"
+  },
+  {
+   "name": "Siamese",
+   "note": "a cat breed"
+  },
+  {
+   "name": "Gaited horse",
+   "note": "a type, not a breed"
+  },
+  {
+   "name": "Spotted horse",
+   "note": "not a breed"
+  },
+  {
+   "name": "Moorland pony",
+   "note": "a group of breeds"
+  },
+  {
+   "name": "Mountain and moorland pony",
+   "note": "a group of breeds"
+  },
+  {
+   "name": "Riding pony",
+   "note": "a type, not a breed"
+  },
+  {
+   "name": "Sport horse",
+   "note": "a type, not a breed"
+  },
+  {
+   "name": "Saddle horse",
+   "note": "a type, not a breed"
+  },
+  {
+   "name": "Coach horse",
+   "note": "a type, not a breed"
+  },
+  {
+   "name": "Trotter",
+   "note": "a type, not a named breed"
+  },
+  {
+   "name": "Pacer",
+   "note": "a gait type"
+  },
+  {
+   "name": "Ambler",
+   "note": "a gait type"
+  },
+  {
+   "name": "Clydesdale cross",
+   "note": "a cross, not a breed"
+  },
+  {
+   "name": "Arabica",
+   "note": "a coffee species"
+  },
+  {
+   "name": "Andalusia",
+   "note": "a region of Spain"
+  },
+  {
+   "name": "Friesland",
+   "note": "a Dutch province"
+  }
+ ],
+ "unsure": [
+  "Przewalski's horse",
+  "Tarpan",
+  "Holstein",
+  "Spanish Jennet",
+  "Pinto Horse"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_horse_breeds",
+  "https://en.wikipedia.org/wiki/Equine_coat_color"
+ ]
+}

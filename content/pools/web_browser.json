@@ -1,0 +1,1828 @@
+{
+ "promptId": "web_browser",
+ "entries": [
+  {
+   "id": "google_chrome",
+   "name": "Google Chrome",
+   "aliases": [
+    "Chrome",
+    "Chrome browser",
+    "Google Chrome browser"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "mozilla_firefox",
+   "name": "Mozilla Firefox",
+   "aliases": [
+    "Firefox",
+    "FF",
+    "Firefox Quantum",
+    "Mozilla Firebird",
+    "Firefox Browser"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "safari",
+   "name": "Safari",
+   "aliases": [
+    "Apple Safari",
+    "Mobile Safari",
+    "Safari browser"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "microsoft_edge",
+   "name": "Microsoft Edge",
+   "aliases": [
+    "Edge",
+    "MS Edge",
+    "Edge Chromium",
+    "Edge Legacy",
+    "Project Spartan"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "internet_explorer",
+   "name": "Internet Explorer",
+   "aliases": [
+    "IE",
+    "MSIE",
+    "Microsoft Internet Explorer",
+    "Windows Internet Explorer",
+    "Internet Exploder"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "opera",
+   "name": "Opera",
+   "aliases": [
+    "Opera browser",
+    "Opera Software browser",
+    "Opera One"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "brave",
+   "name": "Brave",
+   "aliases": [
+    "Brave browser"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "netscape_navigator",
+   "name": "Netscape Navigator",
+   "aliases": [
+    "Netscape",
+    "Netscape Browser",
+    "Netscape Communicator",
+    "Mosaic Netscape",
+    "Navigator"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tor_browser",
+   "name": "Tor Browser",
+   "aliases": [
+    "Tor",
+    "Tor Browser Bundle"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "opera_gx",
+   "name": "Opera GX",
+   "aliases": [
+    "Opera gaming browser"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "vivaldi",
+   "name": "Vivaldi",
+   "aliases": [
+    "Vivaldi browser"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "arc",
+   "name": "Arc",
+   "aliases": [
+    "Arc browser"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chromium",
+   "name": "Chromium",
+   "aliases": [
+    "Chromium browser"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "samsung_internet",
+   "name": "Samsung Internet",
+   "aliases": [
+    "Samsung Internet Browser",
+    "Samsung browser",
+    "Samsung Internet for Android"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "uc_browser",
+   "name": "UC Browser",
+   "aliases": [
+    "UCWeb"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "opera_mini",
+   "name": "Opera Mini",
+   "aliases": [
+    "Opera mini browser"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "yandex_browser",
+   "name": "Yandex Browser",
+   "aliases": [
+    "Yandex Brauzer"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ncsa_mosaic",
+   "name": "NCSA Mosaic",
+   "aliases": [
+    "Mosaic",
+    "Mosaic browser"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lynx",
+   "name": "Lynx",
+   "aliases": [
+    "Lynx browser"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chatgpt_atlas",
+   "name": "ChatGPT Atlas",
+   "aliases": [
+    "Atlas",
+    "OpenAI Atlas",
+    "Atlas browser"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "comet",
+   "name": "Comet",
+   "aliases": [
+    "Perplexity Comet",
+    "Comet browser"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "duckduckgo_browser",
+   "name": "DuckDuckGo Browser",
+   "aliases": [
+    "DuckDuckGo Privacy Browser",
+    "DuckDuckGo browser app",
+    "DDG browser"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "microsoft_edge_mobile",
+   "name": "Microsoft Edge Mobile",
+   "aliases": [
+    "Edge Mobile"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "internet_explorer_mobile",
+   "name": "Internet Explorer Mobile",
+   "aliases": [
+    "Pocket Internet Explorer",
+    "IE Mobile",
+    "Pocket IE"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "opera_mobile",
+   "name": "Opera Mobile",
+   "aliases": [
+    "Opera Mobile browser"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "opera_touch",
+   "name": "Opera Touch",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "opera_neon",
+   "name": "Opera Neon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "opera_coast",
+   "name": "Opera Coast",
+   "aliases": [
+    "Coast by Opera"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "opera_air",
+   "name": "Opera Air",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "opera_crypto_browser",
+   "name": "Opera Crypto Browser",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "firefox_focus",
+   "name": "Firefox Focus",
+   "aliases": [
+    "Firefox Klar"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "firefox_for_android",
+   "name": "Firefox for Android",
+   "aliases": [
+    "Fenix",
+    "Firefox Mobile",
+    "Fennec",
+    "Firefox Daylight"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "firefox_lite",
+   "name": "Firefox Lite",
+   "aliases": [
+    "Firefox Rocket"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "firefox_reality",
+   "name": "Firefox Reality",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "wolvic",
+   "name": "Wolvic",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chrome_for_android",
+   "name": "Chrome for Android",
+   "aliases": [
+    "Chrome Mobile"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dia",
+   "name": "Dia",
+   "aliases": [
+    "Dia browser"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zen_browser",
+   "name": "Zen Browser",
+   "aliases": [
+    "Zen"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "floorp",
+   "name": "Floorp",
+   "aliases": [
+    "Floorp browser"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "librewolf",
+   "name": "LibreWolf",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "waterfox",
+   "name": "Waterfox",
+   "aliases": [
+    "Waterfox browser"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pale_moon",
+   "name": "Pale Moon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "basilisk",
+   "name": "Basilisk",
+   "aliases": [
+    "Basilisk browser"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "seamonkey",
+   "name": "SeaMonkey",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mozilla_application_suite",
+   "name": "Mozilla Application Suite",
+   "aliases": [
+    "Mozilla Suite",
+    "Mozilla Browser"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "iceweasel",
+   "name": "Iceweasel",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gnu_icecat",
+   "name": "GNU IceCat",
+   "aliases": [
+    "IceCat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mullvad_browser",
+   "name": "Mullvad Browser",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tenfourfox",
+   "name": "TenFourFox",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "camino",
+   "name": "Camino",
+   "aliases": [
+    "Chimera browser"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "flock",
+   "name": "Flock",
+   "aliases": [
+    "Flock browser"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "k_meleon",
+   "name": "K-Meleon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "galeon",
+   "name": "Galeon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "epiphany",
+   "name": "Epiphany",
+   "aliases": [
+    "GNOME Web"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "konqueror",
+   "name": "Konqueror",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "falkon",
+   "name": "Falkon",
+   "aliases": [
+    "QupZilla"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "midori",
+   "name": "Midori",
+   "aliases": [
+    "Midori browser"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "qutebrowser",
+   "name": "qutebrowser",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "otter_browser",
+   "name": "Otter Browser",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dillo",
+   "name": "Dillo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "netsurf",
+   "name": "NetSurf",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ladybird",
+   "name": "Ladybird",
+   "aliases": [
+    "Ladybird browser"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "links",
+   "name": "Links",
+   "aliases": [
+    "Links browser"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "elinks",
+   "name": "ELinks",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "w3m",
+   "name": "w3m",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "line_mode_browser",
+   "name": "Line Mode Browser",
+   "aliases": [
+    "LMB",
+    "CERN Line Mode Browser"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "worldwideweb",
+   "name": "WorldWideWeb",
+   "aliases": [
+    "Nexus",
+    "Nexus browser"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "violawww",
+   "name": "ViolaWWW",
+   "aliases": [
+    "Viola"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "erwise",
+   "name": "Erwise",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cello",
+   "name": "Cello",
+   "aliases": [
+    "Cello browser"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "midaswww",
+   "name": "MidasWWW",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "arena",
+   "name": "Arena",
+   "aliases": [
+    "Arena browser"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "amaya",
+   "name": "Amaya",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hotjava",
+   "name": "HotJava",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "spyglass_mosaic",
+   "name": "Spyglass Mosaic",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "aol_explorer",
+   "name": "AOL Explorer",
+   "aliases": [
+    "AOL Browser"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "msn_explorer",
+   "name": "MSN Explorer",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cyberdog",
+   "name": "Cyberdog",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "omniweb",
+   "name": "OmniWeb",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "icab",
+   "name": "iCab",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "shiira",
+   "name": "Shiira",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sleipnir",
+   "name": "Sleipnir",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lunascape",
+   "name": "Lunascape",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "avant_browser",
+   "name": "Avant Browser",
+   "aliases": [
+    "Avant"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "maxthon",
+   "name": "Maxthon",
+   "aliases": [
+    "MyIE2",
+    "Maxthon browser"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "puffin_browser",
+   "name": "Puffin Browser",
+   "aliases": [
+    "Puffin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dolphin_browser",
+   "name": "Dolphin Browser",
+   "aliases": [
+    "Dolphin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rockmelt",
+   "name": "RockMelt",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "epic_privacy_browser",
+   "name": "Epic Privacy Browser",
+   "aliases": [
+    "Epic Browser",
+    "Epic"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "comodo_dragon",
+   "name": "Comodo Dragon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "comodo_icedragon",
+   "name": "Comodo IceDragon",
+   "aliases": [
+    "IceDragon"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "srware_iron",
+   "name": "SRWare Iron",
+   "aliases": [
+    "Iron browser"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "coc_coc",
+   "name": "Cốc Cốc",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "360_secure_browser",
+   "name": "360 Secure Browser",
+   "aliases": [
+    "360 Browser",
+    "Qihoo 360 Browser",
+    "360 Safe Browser"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "qq_browser",
+   "name": "QQ Browser",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sogou_explorer",
+   "name": "Sogou Explorer",
+   "aliases": [
+    "Sogou Browser"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "baidu_browser",
+   "name": "Baidu Browser",
+   "aliases": [
+    "Baidu Spark Browser"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "naver_whale",
+   "name": "Naver Whale",
+   "aliases": [
+    "Whale browser",
+    "Whale"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "amazon_silk",
+   "name": "Amazon Silk",
+   "aliases": [
+    "Silk browser"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nintendo_ds_browser",
+   "name": "Nintendo DS Browser",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "internet_channel",
+   "name": "Internet Channel",
+   "aliases": [
+    "Wii Internet Channel"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "blackberry_browser",
+   "name": "BlackBerry Browser",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nokia_browser",
+   "name": "Nokia Browser",
+   "aliases": [
+    "Nokia Browser for Symbian",
+    "Web Browser for S60"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "netfront",
+   "name": "NetFront",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "skyfire",
+   "name": "Skyfire",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kiwi_browser",
+   "name": "Kiwi Browser",
+   "aliases": [
+    "Kiwi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bromite",
+   "name": "Bromite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cromite",
+   "name": "Cromite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ungoogled_chromium",
+   "name": "Ungoogled Chromium",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "thorium",
+   "name": "Thorium",
+   "aliases": [
+    "Thorium browser"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "orion",
+   "name": "Orion",
+   "aliases": [
+    "Orion browser",
+    "Kagi Orion"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sigmaos",
+   "name": "SigmaOS",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sidekick",
+   "name": "Sidekick",
+   "aliases": [
+    "Sidekick browser"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "min",
+   "name": "Min",
+   "aliases": [
+    "Min browser"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "beaker_browser",
+   "name": "Beaker Browser",
+   "aliases": [
+    "Beaker"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ghost_browser",
+   "name": "Ghost Browser",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "avast_secure_browser",
+   "name": "Avast Secure Browser",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "avg_secure_browser",
+   "name": "AVG Secure Browser",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "aloha_browser",
+   "name": "Aloha Browser",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "via_browser",
+   "name": "Via Browser",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mi_browser",
+   "name": "Mi Browser",
+   "aliases": [
+    "Xiaomi Browser"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "huawei_browser",
+   "name": "Huawei Browser",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "phoenix_browser",
+   "name": "Phoenix Browser",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jiopages",
+   "name": "JioPages",
+   "aliases": [
+    "JioSphere"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "torch_browser",
+   "name": "Torch Browser",
+   "aliases": [
+    "Torch"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "slimjet",
+   "name": "Slimjet",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "slimbrowser",
+   "name": "SlimBrowser",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "greenbrowser",
+   "name": "GreenBrowser",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "deepnet_explorer",
+   "name": "Deepnet Explorer",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "neoplanet",
+   "name": "NeoPlanet",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "netcaptor",
+   "name": "NetCaptor",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ghostzilla",
+   "name": "Ghostzilla",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kirix_strata",
+   "name": "Kirix Strata",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "xb_browser",
+   "name": "xB Browser",
+   "aliases": [
+    "XeroBank Browser",
+    "Torpark"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "swiftfox",
+   "name": "Swiftfox",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "timberwolf",
+   "name": "Timberwolf",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "arora",
+   "name": "Arora",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uzbl",
+   "name": "Uzbl",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "surf",
+   "name": "surf",
+   "aliases": [
+    "suckless surf"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "steel",
+   "name": "Steel",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "iris_browser",
+   "name": "Iris Browser",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "origyn_web_browser",
+   "name": "Origyn Web Browser",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "qtweb",
+   "name": "QtWeb",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "webpositive",
+   "name": "WebPositive",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "netpositive",
+   "name": "NetPositive",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gazelle",
+   "name": "Gazelle",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ibrowse",
+   "name": "IBrowse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "aweb",
+   "name": "AWeb",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "voyager",
+   "name": "Voyager",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "arachne",
+   "name": "Arachne",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mothra",
+   "name": "Mothra",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tkwww",
+   "name": "tkWWW",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "minimo",
+   "name": "Minimo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "microb",
+   "name": "MicroB",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "conkeror",
+   "name": "Conkeror",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "xombrero",
+   "name": "Xombrero",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gollum",
+   "name": "Gollum",
+   "aliases": [
+    "Gollum browser"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zac_browser",
+   "name": "ZAC Browser",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ariadna",
+   "name": "Ariadna",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "embrowser",
+   "name": "Embrowser",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "flow",
+   "name": "Flow",
+   "aliases": [
+    "Flow browser",
+    "Ekioh Flow"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dr_webspyder",
+   "name": "DR-WebSpyder",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "abaco",
+   "name": "Abaco",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "redcore",
+   "name": "Redcore",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "salamweb",
+   "name": "SalamWeb",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cliqz",
+   "name": "Cliqz",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pogo",
+   "name": "Pogo",
+   "aliases": [
+    "AT&T Pogo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "prodigy_classic",
+   "name": "Prodigy Classic",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "blisk",
+   "name": "Blisk",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "polypane",
+   "name": "Polypane",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "yahoo_browser",
+   "name": "Yahoo! Browser",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mercury_browser",
+   "name": "Mercury Browser",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "thunderhawk",
+   "name": "ThunderHawk",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bolt_browser",
+   "name": "Bolt Browser",
+   "aliases": [
+    "BOLT"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chrome_canary",
+   "name": "Chrome Canary",
+   "aliases": [
+    "Canary"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "firefox_nightly",
+   "name": "Firefox Nightly",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "firefox_developer_edition",
+   "name": "Firefox Developer Edition",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "safari_technology_preview",
+   "name": "Safari Technology Preview",
+   "aliases": [],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Google",
+   "note": "search engine; Google's browser is Chrome"
+  },
+  {
+   "name": "Google Search",
+   "note": "search engine"
+  },
+  {
+   "name": "Bing",
+   "note": "search engine"
+  },
+  {
+   "name": "Microsoft Bing",
+   "note": "search engine"
+  },
+  {
+   "name": "Ask Jeeves",
+   "note": "search engine"
+  },
+  {
+   "name": "Ask.com",
+   "note": "search engine"
+  },
+  {
+   "name": "AltaVista",
+   "note": "search engine"
+  },
+  {
+   "name": "Lycos",
+   "note": "search engine"
+  },
+  {
+   "name": "Excite",
+   "note": "search engine"
+  },
+  {
+   "name": "HotBot",
+   "note": "search engine"
+  },
+  {
+   "name": "WebCrawler",
+   "note": "search engine"
+  },
+  {
+   "name": "Dogpile",
+   "note": "search engine"
+  },
+  {
+   "name": "Archie",
+   "note": "early search engine"
+  },
+  {
+   "name": "Startpage",
+   "note": "search engine"
+  },
+  {
+   "name": "Qwant",
+   "note": "search engine"
+  },
+  {
+   "name": "Kagi",
+   "note": "search engine; Kagi's browser is Orion"
+  },
+  {
+   "name": "Perplexity",
+   "note": "AI search engine; its browser is Comet"
+  },
+  {
+   "name": "Wolfram Alpha",
+   "note": "answer engine"
+  },
+  {
+   "name": "Ixquick",
+   "note": "search engine"
+  },
+  {
+   "name": "Mojeek",
+   "note": "search engine"
+  },
+  {
+   "name": "Brave Search",
+   "note": "search engine"
+  },
+  {
+   "name": "Yahoo Search",
+   "note": "search engine"
+  },
+  {
+   "name": "Infoseek",
+   "note": "search engine"
+  },
+  {
+   "name": "Jeeves",
+   "note": "search engine mascot"
+  },
+  {
+   "name": "ChatGPT",
+   "note": "chatbot; OpenAI's browser is ChatGPT Atlas"
+  },
+  {
+   "name": "Claude",
+   "note": "AI assistant"
+  },
+  {
+   "name": "Gemini",
+   "note": "AI assistant"
+  },
+  {
+   "name": "Bard",
+   "note": "AI assistant"
+  },
+  {
+   "name": "Copilot",
+   "note": "AI assistant"
+  },
+  {
+   "name": "Cortana",
+   "note": "voice assistant"
+  },
+  {
+   "name": "Siri",
+   "note": "voice assistant"
+  },
+  {
+   "name": "Alexa",
+   "note": "voice assistant"
+  },
+  {
+   "name": "Windows",
+   "note": "operating system"
+  },
+  {
+   "name": "Windows Explorer",
+   "note": "file manager"
+  },
+  {
+   "name": "File Explorer",
+   "note": "file manager"
+  },
+  {
+   "name": "Finder",
+   "note": "file manager"
+  },
+  {
+   "name": "ChromeOS",
+   "note": "operating system"
+  },
+  {
+   "name": "Chromebook",
+   "note": "laptop"
+  },
+  {
+   "name": "Firefox OS",
+   "note": "operating system"
+  },
+  {
+   "name": "Android",
+   "note": "operating system"
+  },
+  {
+   "name": "iOS",
+   "note": "operating system"
+  },
+  {
+   "name": "macOS",
+   "note": "operating system"
+  },
+  {
+   "name": "Linux",
+   "note": "operating system"
+  },
+  {
+   "name": "Ubuntu",
+   "note": "operating system"
+  },
+  {
+   "name": "WebKit",
+   "note": "browser engine, not a browser"
+  },
+  {
+   "name": "Blink",
+   "note": "browser engine, not a browser"
+  },
+  {
+   "name": "Gecko",
+   "note": "browser engine, not a browser"
+  },
+  {
+   "name": "Trident",
+   "note": "browser engine, not a browser"
+  },
+  {
+   "name": "EdgeHTML",
+   "note": "browser engine, not a browser"
+  },
+  {
+   "name": "Presto",
+   "note": "browser engine, not a browser"
+  },
+  {
+   "name": "Goanna",
+   "note": "browser engine, not a browser"
+  },
+  {
+   "name": "KHTML",
+   "note": "browser engine, not a browser"
+  },
+  {
+   "name": "Electron",
+   "note": "app framework"
+  },
+  {
+   "name": "Node.js",
+   "note": "runtime"
+  },
+  {
+   "name": "Deno",
+   "note": "runtime"
+  },
+  {
+   "name": "Thunderbird",
+   "note": "email client"
+  },
+  {
+   "name": "Mozilla Thunderbird",
+   "note": "email client"
+  },
+  {
+   "name": "Outlook",
+   "note": "email client"
+  },
+  {
+   "name": "Gmail",
+   "note": "email service"
+  },
+  {
+   "name": "Hotmail",
+   "note": "email service"
+  },
+  {
+   "name": "Skype",
+   "note": "messaging app"
+  },
+  {
+   "name": "Zoom",
+   "note": "video app"
+  },
+  {
+   "name": "Slack",
+   "note": "messaging app"
+  },
+  {
+   "name": "Discord",
+   "note": "messaging app"
+  },
+  {
+   "name": "WhatsApp",
+   "note": "messaging app"
+  },
+  {
+   "name": "Telegram",
+   "note": "messaging app"
+  },
+  {
+   "name": "Facebook",
+   "note": "website"
+  },
+  {
+   "name": "YouTube",
+   "note": "website"
+  },
+  {
+   "name": "Wikipedia",
+   "note": "website"
+  },
+  {
+   "name": "Reddit",
+   "note": "website"
+  },
+  {
+   "name": "Twitter",
+   "note": "website"
+  },
+  {
+   "name": "Amazon",
+   "note": "online store; Amazon's browser is Silk"
+  },
+  {
+   "name": "Netflix",
+   "note": "streaming service"
+  },
+  {
+   "name": "Spotify",
+   "note": "streaming service"
+  },
+  {
+   "name": "Steam",
+   "note": "game store"
+  },
+  {
+   "name": "Java",
+   "note": "programming language"
+  },
+  {
+   "name": "JavaScript",
+   "note": "programming language"
+  },
+  {
+   "name": "HTML",
+   "note": "markup language"
+  },
+  {
+   "name": "HTTP",
+   "note": "protocol"
+  },
+  {
+   "name": "HTTPS",
+   "note": "protocol"
+  },
+  {
+   "name": "URL",
+   "note": "address"
+  },
+  {
+   "name": "Gopher",
+   "note": "protocol"
+  },
+  {
+   "name": "FTP",
+   "note": "protocol"
+  },
+  {
+   "name": "Internet",
+   "note": "network"
+  },
+  {
+   "name": "World Wide Web Consortium",
+   "note": "standards body"
+  },
+  {
+   "name": "W3C",
+   "note": "standards body"
+  },
+  {
+   "name": "Mozilla Foundation",
+   "note": "organization"
+  },
+  {
+   "name": "Mozilla Corporation",
+   "note": "organization"
+  },
+  {
+   "name": "Microsoft",
+   "note": "company"
+  },
+  {
+   "name": "Apple",
+   "note": "company"
+  },
+  {
+   "name": "Opera Software",
+   "note": "company"
+  },
+  {
+   "name": "The Browser Company",
+   "note": "company"
+  },
+  {
+   "name": "Netscape Communications",
+   "note": "company"
+  },
+  {
+   "name": "curl",
+   "note": "command-line transfer tool"
+  },
+  {
+   "name": "wget",
+   "note": "command-line downloader"
+  },
+  {
+   "name": "Postman",
+   "note": "API tool"
+  },
+  {
+   "name": "Selenium",
+   "note": "browser automation tool"
+  },
+  {
+   "name": "Puppeteer",
+   "note": "browser automation library"
+  },
+  {
+   "name": "Playwright",
+   "note": "browser automation library"
+  },
+  {
+   "name": "PhantomJS",
+   "note": "headless scripting engine"
+  },
+  {
+   "name": "Napster",
+   "note": "file-sharing app"
+  },
+  {
+   "name": "LimeWire",
+   "note": "file-sharing app"
+  },
+  {
+   "name": "Kazaa",
+   "note": "file-sharing app"
+  },
+  {
+   "name": "BitTorrent",
+   "note": "file-sharing protocol"
+  },
+  {
+   "name": "uTorrent",
+   "note": "torrent client"
+  },
+  {
+   "name": "VLC",
+   "note": "media player"
+  },
+  {
+   "name": "Winamp",
+   "note": "media player"
+  },
+  {
+   "name": "iTunes",
+   "note": "media player"
+  },
+  {
+   "name": "Windows Media Player",
+   "note": "media player"
+  },
+  {
+   "name": "AOL Instant Messenger",
+   "note": "messenger"
+  },
+  {
+   "name": "ICQ",
+   "note": "messenger"
+  },
+  {
+   "name": "Norton",
+   "note": "antivirus"
+  },
+  {
+   "name": "McAfee",
+   "note": "antivirus"
+  },
+  {
+   "name": "VPN",
+   "note": "network tool"
+  },
+  {
+   "name": "NordVPN",
+   "note": "VPN service"
+  },
+  {
+   "name": "Proton",
+   "note": "email and VPN company"
+  },
+  {
+   "name": "Chrome Web Store",
+   "note": "extension store"
+  },
+  {
+   "name": "AdBlock",
+   "note": "browser extension"
+  },
+  {
+   "name": "uBlock Origin",
+   "note": "browser extension"
+  },
+  {
+   "name": "Grammarly",
+   "note": "browser extension"
+  },
+  {
+   "name": "Google Drive",
+   "note": "cloud storage"
+  },
+  {
+   "name": "Dropbox",
+   "note": "cloud storage"
+  },
+  {
+   "name": "Internet Archive",
+   "note": "website"
+  },
+  {
+   "name": "Wayback Machine",
+   "note": "web archive"
+  },
+  {
+   "name": "Mosaic Communications",
+   "note": "company"
+  },
+  {
+   "name": "Webex",
+   "note": "video app"
+  },
+  {
+   "name": "Ecosia Search",
+   "note": "search engine"
+  },
+  {
+   "name": "Baidu Search",
+   "note": "search engine"
+  },
+  {
+   "name": "Yandex Search",
+   "note": "search engine"
+  },
+  {
+   "name": "Naver Search",
+   "note": "search engine"
+  },
+  {
+   "name": "Sogou Search",
+   "note": "search engine"
+  },
+  {
+   "name": "Seznam",
+   "note": "search engine"
+  }
+ ],
+ "unsure": [
+  "DuckDuckGo",
+  "Yandex",
+  "Baidu",
+  "Ecosia",
+  "Yahoo",
+  "AOL",
+  "Mozilla",
+  "Explorer",
+  "Servo",
+  "Naver"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_web_browsers",
+  "https://en.wikipedia.org/wiki/Comparison_of_web_browsers",
+  "https://en.wikipedia.org/wiki/History_of_the_web_browser"
+ ]
+}

@@ -1,0 +1,5466 @@
+{
+ "promptId": "french_loanword",
+ "entries": [
+  {
+   "id": "ballet",
+   "name": "Ballet",
+   "aliases": [
+    "balet"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "menu",
+   "name": "Menu",
+   "aliases": [],
+   "fam": 5
+  },
+  {
+   "id": "croissant",
+   "name": "Croissant",
+   "aliases": [
+    "crossiant",
+    "croisant",
+    "croissan"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "deja_vu",
+   "name": "Déjà vu",
+   "aliases": [
+    "deja vous"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "cafe",
+   "name": "Café",
+   "aliases": [],
+   "fam": 5
+  },
+  {
+   "id": "rendezvous",
+   "name": "Rendezvous",
+   "aliases": [
+    "rendevous",
+    "rondevu",
+    "rendezvouz",
+    "rendevu"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "cliche",
+   "name": "Cliché",
+   "aliases": [
+    "clichee"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "chef",
+   "name": "Chef",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "restaurant",
+   "name": "Restaurant",
+   "aliases": [
+    "restaraunt",
+    "resturant",
+    "restaurent"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "entrepreneur",
+   "name": "Entrepreneur",
+   "aliases": [
+    "entreprenuer",
+    "entrepeneur",
+    "entrepreneure"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "bouquet",
+   "name": "Bouquet",
+   "aliases": [
+    "boquet",
+    "bouqet"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "boutique",
+   "name": "Boutique",
+   "aliases": [
+    "botique",
+    "boutque"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "genre",
+   "name": "Genre",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "souvenir",
+   "name": "Souvenir",
+   "aliases": [
+    "souviner",
+    "souvenier"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "resume",
+   "name": "Résumé",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "fiance",
+   "name": "Fiancé",
+   "aliases": [
+    "fiancee"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "faux_pas",
+   "name": "Faux pas",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "cuisine",
+   "name": "Cuisine",
+   "aliases": [
+    "cusine",
+    "quisine"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "baguette",
+   "name": "Baguette",
+   "aliases": [
+    "bagette"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "bourgeois",
+   "name": "Bourgeois",
+   "aliases": [
+    "bourgeoise",
+    "bourgois",
+    "burgeois"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "etiquette",
+   "name": "Etiquette",
+   "aliases": [
+    "etiquete",
+    "ettiquette"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "lingerie",
+   "name": "Lingerie",
+   "aliases": [
+    "lingere",
+    "lingeree"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "chauffeur",
+   "name": "Chauffeur",
+   "aliases": [
+    "chauffer",
+    "chaufeur"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "hors_d_oeuvre",
+   "name": "Hors d'oeuvre",
+   "aliases": [
+    "hors d'œuvre",
+    "hors d'oeuvres",
+    "hors d'œuvres",
+    "horderve",
+    "orderve",
+    "hor d'oeuvre",
+    "hors d'ouvre",
+    "orderves"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "bon_appetit",
+   "name": "Bon appétit",
+   "aliases": [
+    "bon apetit",
+    "bon appetite"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "encore",
+   "name": "Encore",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "silhouette",
+   "name": "Silhouette",
+   "aliases": [
+    "silouette",
+    "silhouete",
+    "silhuette"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "garage",
+   "name": "Garage",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "omelette",
+   "name": "Omelette",
+   "aliases": [
+    "omelet"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "crepe",
+   "name": "Crêpe",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "souffle",
+   "name": "Soufflé",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "entree",
+   "name": "Entrée",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "gourmet",
+   "name": "Gourmet",
+   "aliases": [
+    "gourmay"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "petite",
+   "name": "Petite",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "chic",
+   "name": "Chic",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "bureau",
+   "name": "Bureau",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "debut",
+   "name": "Debut",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "elite",
+   "name": "Elite",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "matinee",
+   "name": "Matinee",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "mousse",
+   "name": "Mousse",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "eclair",
+   "name": "Éclair",
+   "aliases": [
+    "eclaire"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "quiche",
+   "name": "Quiche",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "fondue",
+   "name": "Fondue",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "saute",
+   "name": "Sauté",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "puree",
+   "name": "Purée",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "mayonnaise",
+   "name": "Mayonnaise",
+   "aliases": [
+    "mayo",
+    "mayonaise"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "champagne",
+   "name": "Champagne",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "cognac",
+   "name": "Cognac",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "liqueur",
+   "name": "Liqueur",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "sommelier",
+   "name": "Sommelier",
+   "aliases": [
+    "somalier"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bistro",
+   "name": "Bistro",
+   "aliases": [
+    "bistrot"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "brasserie",
+   "name": "Brasserie",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "buffet",
+   "name": "Buffet",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "dessert",
+   "name": "Dessert",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "creme_brulee",
+   "name": "Crème brûlée",
+   "aliases": [
+    "creme brule"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pate",
+   "name": "Pâté",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "gateau",
+   "name": "Gâteau",
+   "aliases": [
+    "gateaux"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "macaron",
+   "name": "Macaron",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "meringue",
+   "name": "Meringue",
+   "aliases": [
+    "meringe"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "brioche",
+   "name": "Brioche",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "ratatouille",
+   "name": "Ratatouille",
+   "aliases": [
+    "ratatouile"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "escargot",
+   "name": "Escargot",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "foie_gras",
+   "name": "Foie gras",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "filet_mignon",
+   "name": "Filet mignon",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "vinaigrette",
+   "name": "Vinaigrette",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "a_la_carte",
+   "name": "À la carte",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "a_la_mode",
+   "name": "À la mode",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "au_pair",
+   "name": "Au pair",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "au_revoir",
+   "name": "Au revoir",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "avant_garde",
+   "name": "Avant-garde",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "bon_voyage",
+   "name": "Bon voyage",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "carte_blanche",
+   "name": "Carte blanche",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "c_est_la_vie",
+   "name": "C'est la vie",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "coup_d_etat",
+   "name": "Coup d'état",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "coup",
+   "name": "Coup",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "creme_de_la_creme",
+   "name": "Crème de la crème",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "cul_de_sac",
+   "name": "Cul-de-sac",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "double_entendre",
+   "name": "Double entendre",
+   "aliases": [
+    "double entendres"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "femme_fatale",
+   "name": "Femme fatale",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "je_ne_sais_quoi",
+   "name": "Je ne sais quoi",
+   "aliases": [
+    "je ne sais qua"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "joie_de_vivre",
+   "name": "Joie de vivre",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "laissez_faire",
+   "name": "Laissez-faire",
+   "aliases": [
+    "laisser-faire",
+    "laisse faire"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "nouveau_riche",
+   "name": "Nouveau riche",
+   "aliases": [
+    "nouveau riches"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "raison_d_etre",
+   "name": "Raison d'être",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "savoir_faire",
+   "name": "Savoir-faire",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "tete_a_tete",
+   "name": "Tête-à-tête",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "touche",
+   "name": "Touché",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "vis_a_vis",
+   "name": "Vis-à-vis",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "voila",
+   "name": "Voilà",
+   "aliases": [
+    "wala",
+    "walla"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "rsvp",
+   "name": "RSVP",
+   "aliases": [
+    "répondez s'il vous plaît"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "film_noir",
+   "name": "Film noir",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "art_deco",
+   "name": "Art deco",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "art_nouveau",
+   "name": "Art nouveau",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "renaissance",
+   "name": "Renaissance",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "ensemble",
+   "name": "Ensemble",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "collage",
+   "name": "Collage",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "montage",
+   "name": "Montage",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "decor",
+   "name": "Décor",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "premiere",
+   "name": "Premiere",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "protege",
+   "name": "Protégé",
+   "aliases": [
+    "protégée"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "repertoire",
+   "name": "Repertoire",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "cabaret",
+   "name": "Cabaret",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "vaudeville",
+   "name": "Vaudeville",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "pirouette",
+   "name": "Pirouette",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "plie",
+   "name": "Plié",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "tutu",
+   "name": "Tutu",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "connoisseur",
+   "name": "Connoisseur",
+   "aliases": [
+    "connoiseur",
+    "conoisseur",
+    "connaisseur"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "amateur",
+   "name": "Amateur",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "concierge",
+   "name": "Concierge",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "valet",
+   "name": "Valet",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "chaise_longue",
+   "name": "Chaise longue",
+   "aliases": [
+    "chaise lounge"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "papier_mache",
+   "name": "Papier-mâché",
+   "aliases": [
+    "paper mache"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bric_a_brac",
+   "name": "Bric-à-brac",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "sabotage",
+   "name": "Sabotage",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "espionage",
+   "name": "Espionage",
+   "aliases": [
+    "espionnage"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "reconnaissance",
+   "name": "Reconnaissance",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "camouflage",
+   "name": "Camouflage",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "regime",
+   "name": "Régime",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "liaison",
+   "name": "Liaison",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "dossier",
+   "name": "Dossier",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "bourgeoisie",
+   "name": "Bourgeoisie",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "fiasco",
+   "name": "Fiasco",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "facade",
+   "name": "Façade",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "naive",
+   "name": "Naïve",
+   "aliases": [
+    "naif"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bizarre",
+   "name": "Bizarre",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "blase",
+   "name": "Blasé",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "risque",
+   "name": "Risqué",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "ennui",
+   "name": "Ennui",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "malaise",
+   "name": "Malaise",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "nuance",
+   "name": "Nuance",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "finesse",
+   "name": "Finesse",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "panache",
+   "name": "Panache",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "flair",
+   "name": "Flair",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "elan",
+   "name": "Élan",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "gaffe",
+   "name": "Gaffe",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "debris",
+   "name": "Debris",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "detour",
+   "name": "Detour",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "brochure",
+   "name": "Brochure",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "coupon",
+   "name": "Coupon",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "plateau",
+   "name": "Plateau",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "chalet",
+   "name": "Chalet",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "chateau",
+   "name": "Château",
+   "aliases": [
+    "chateaux"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "salon",
+   "name": "Salon",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "boudoir",
+   "name": "Boudoir",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "foyer",
+   "name": "Foyer",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "armoire",
+   "name": "Armoire",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "chandelier",
+   "name": "Chandelier",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "beige",
+   "name": "Beige",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "mauve",
+   "name": "Mauve",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "maroon",
+   "name": "Maroon",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "turquoise",
+   "name": "Turquoise",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "blonde",
+   "name": "Blonde",
+   "aliases": [
+    "blond"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "brunette",
+   "name": "Brunette",
+   "aliases": [
+    "brunet"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "moustache",
+   "name": "Moustache",
+   "aliases": [
+    "mustache"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "beret",
+   "name": "Beret",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "couture",
+   "name": "Couture",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "haute_couture",
+   "name": "Haute couture",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "toupee",
+   "name": "Toupee",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "negligee",
+   "name": "Negligee",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "corsage",
+   "name": "Corsage",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "perfume",
+   "name": "Perfume",
+   "aliases": [
+    "parfum"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "eau_de_toilette",
+   "name": "Eau de toilette",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "cologne",
+   "name": "Cologne",
+   "aliases": [
+    "eau de cologne"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "limousine",
+   "name": "Limousine",
+   "aliases": [
+    "limo"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "parachute",
+   "name": "Parachute",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "chassis",
+   "name": "Chassis",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "hangar",
+   "name": "Hangar",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "avalanche",
+   "name": "Avalanche",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "glacier",
+   "name": "Glacier",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "crevasse",
+   "name": "Crevasse",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ravine",
+   "name": "Ravine",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "picnic",
+   "name": "Picnic",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "hotel",
+   "name": "Hotel",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "queue",
+   "name": "Queue",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "unique",
+   "name": "Unique",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "antique",
+   "name": "Antique",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "critique",
+   "name": "Critique",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "physique",
+   "name": "Physique",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "technique",
+   "name": "Technique",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "clique",
+   "name": "Clique",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "mystique",
+   "name": "Mystique",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "grotesque",
+   "name": "Grotesque",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "macabre",
+   "name": "Macabre",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "nonchalant",
+   "name": "Nonchalant",
+   "aliases": [
+    "nonchalent"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chagrin",
+   "name": "Chagrin",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "camaraderie",
+   "name": "Camaraderie",
+   "aliases": [
+    "comraderie",
+    "camraderie"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "entourage",
+   "name": "Entourage",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "rapport",
+   "name": "Rapport",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "ricochet",
+   "name": "Ricochet",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "roulette",
+   "name": "Roulette",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "croupier",
+   "name": "Croupier",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "guillotine",
+   "name": "Guillotine",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "envelope",
+   "name": "Envelope",
+   "aliases": [
+    "enveloppe"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sachet",
+   "name": "Sachet",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "crayon",
+   "name": "Crayon",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "cassette",
+   "name": "Cassette",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "rouge",
+   "name": "Rouge",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "mademoiselle",
+   "name": "Mademoiselle",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "madame",
+   "name": "Madame",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "monsieur",
+   "name": "Monsieur",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "adieu",
+   "name": "Adieu",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "ooh_la_la",
+   "name": "Ooh la la",
+   "aliases": [
+    "oh la la",
+    "oo la la"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sacre_bleu",
+   "name": "Sacré bleu",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "bon_vivant",
+   "name": "Bon vivant",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "piece_de_resistance",
+   "name": "Pièce de résistance",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "coup_de_grace",
+   "name": "Coup de grâce",
+   "aliases": [
+    "coup de gras"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "esprit_de_corps",
+   "name": "Esprit de corps",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "fait_accompli",
+   "name": "Fait accompli",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "mise_en_place",
+   "name": "Mise en place",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "pas_de_deux",
+   "name": "Pas de deux",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "tour_de_force",
+   "name": "Tour de force",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "trompe_l_oeil",
+   "name": "Trompe-l'oeil",
+   "aliases": [
+    "trompe-l'œil"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "prix_fixe",
+   "name": "Prix fixe",
+   "aliases": [
+    "prix fix"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "soupe_du_jour",
+   "name": "Soupe du jour",
+   "aliases": [
+    "soup du jour"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "du_jour",
+   "name": "Du jour",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "hors_de_combat",
+   "name": "Hors de combat",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "menage_a_trois",
+   "name": "Ménage à trois",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "bete_noire",
+   "name": "Bête noire",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "bon_mot",
+   "name": "Bon mot",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "sorbet",
+   "name": "Sorbet",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "croquette",
+   "name": "Croquette",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "crouton",
+   "name": "Croûton",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "canape",
+   "name": "Canapé",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "consomme",
+   "name": "Consommé",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bouillabaisse",
+   "name": "Bouillabaisse",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bouillon",
+   "name": "Bouillon",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bechamel",
+   "name": "Béchamel",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "hollandaise",
+   "name": "Hollandaise",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bearnaise",
+   "name": "Béarnaise",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "praline",
+   "name": "Praline",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "nougat",
+   "name": "Nougat",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bonbon",
+   "name": "Bonbon",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "petit_four",
+   "name": "Petit four",
+   "aliases": [
+    "petits fours"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "profiterole",
+   "name": "Profiterole",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "mille_feuille",
+   "name": "Mille-feuille",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "madeleine",
+   "name": "Madeleine",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "beignet",
+   "name": "Beignet",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "charcuterie",
+   "name": "Charcuterie",
+   "aliases": [
+    "charcutery"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "crudites",
+   "name": "Crudités",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "amuse_bouche",
+   "name": "Amuse-bouche",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "aperitif",
+   "name": "Apéritif",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "digestif",
+   "name": "Digestif",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "coq_au_vin",
+   "name": "Coq au vin",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "boeuf_bourguignon",
+   "name": "Boeuf bourguignon",
+   "aliases": [
+    "beef bourguignon",
+    "bœuf bourguignon",
+    "boeuf bourguignonne"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cassoulet",
+   "name": "Cassoulet",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "confit",
+   "name": "Confit",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "terrine",
+   "name": "Terrine",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "tartare",
+   "name": "Tartare",
+   "aliases": [
+    "steak tartare"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "vol_au_vent",
+   "name": "Vol-au-vent",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "julienne",
+   "name": "Julienne",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "flambe",
+   "name": "Flambé",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "marinade",
+   "name": "Marinade",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "casserole",
+   "name": "Casserole",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "caramel",
+   "name": "Caramel",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "compote",
+   "name": "Compote",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "galette",
+   "name": "Galette",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "chantilly",
+   "name": "Chantilly",
+   "aliases": [
+    "crème chantilly"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cafe_au_lait",
+   "name": "Café au lait",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "cordon_bleu",
+   "name": "Cordon bleu",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "haute_cuisine",
+   "name": "Haute cuisine",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "maitre_d",
+   "name": "Maître d'",
+   "aliases": [
+    "maître d'hôtel"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sous_chef",
+   "name": "Sous-chef",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "restaurateur",
+   "name": "Restaurateur",
+   "aliases": [
+    "restauranteur"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gourmand",
+   "name": "Gourmand",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "carafe",
+   "name": "Carafe",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "fricassee",
+   "name": "Fricassee",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ragout",
+   "name": "Ragout",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "remoulade",
+   "name": "Rémoulade",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "roux",
+   "name": "Roux",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "aubergine",
+   "name": "Aubergine",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "courgette",
+   "name": "Courgette",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "mangetout",
+   "name": "Mangetout",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "adroit",
+   "name": "Adroit",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "aide_de_camp",
+   "name": "Aide-de-camp",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "aide_memoire",
+   "name": "Aide-mémoire",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "aplomb",
+   "name": "Aplomb",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "a_propos",
+   "name": "À propos",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "arriere_pensee",
+   "name": "Arrière-pensée",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "artisan",
+   "name": "Artisan",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "atelier",
+   "name": "Atelier",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "attache",
+   "name": "Attaché",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "au_contraire",
+   "name": "Au contraire",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "au_courant",
+   "name": "Au courant",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "au_fait",
+   "name": "Au fait",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "au_gratin",
+   "name": "Au gratin",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "au_jus",
+   "name": "Au jus",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "au_naturel",
+   "name": "Au naturel",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "auteur",
+   "name": "Auteur",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "banal",
+   "name": "Banal",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "barrage",
+   "name": "Barrage",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "beau",
+   "name": "Beau",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "belle",
+   "name": "Belle",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "belle_epoque",
+   "name": "Belle Époque",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "belles_lettres",
+   "name": "Belles-lettres",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "beau_geste",
+   "name": "Beau geste",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bonhomie",
+   "name": "Bonhomie",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "burlesque",
+   "name": "Burlesque",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "cachet",
+   "name": "Cachet",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "cache",
+   "name": "Cache",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "cadet",
+   "name": "Cadet",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "cadre",
+   "name": "Cadre",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "canard",
+   "name": "Canard",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "caricature",
+   "name": "Caricature",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "cartel",
+   "name": "Cartel",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "cause_celebre",
+   "name": "Cause célèbre",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "chaperone",
+   "name": "Chaperone",
+   "aliases": [
+    "chaperon"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "charade",
+   "name": "Charade",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "chanteuse",
+   "name": "Chanteuse",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "chanson",
+   "name": "Chanson",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "chauvinism",
+   "name": "Chauvinism",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "chemise",
+   "name": "Chemise",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "cherchez_la_femme",
+   "name": "Cherchez la femme",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "chiffon",
+   "name": "Chiffon",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "chignon",
+   "name": "Chignon",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "cinema_verite",
+   "name": "Cinéma vérité",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "coiffure",
+   "name": "Coiffure",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "comme_ci_comme_ca",
+   "name": "Comme ci comme ça",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "communique",
+   "name": "Communiqué",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "coquette",
+   "name": "Coquette",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "cordon_sanitaire",
+   "name": "Cordon sanitaire",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "cortege",
+   "name": "Cortège",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "coterie",
+   "name": "Coterie",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "coup_de_foudre",
+   "name": "Coup de foudre",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "coupe",
+   "name": "Coupé",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "creche",
+   "name": "Crèche",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "creme_fraiche",
+   "name": "Crème fraîche",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "crochet",
+   "name": "Crochet",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "dauphin",
+   "name": "Dauphin",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "debacle",
+   "name": "Debacle",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "debutante",
+   "name": "Debutante",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "decolletage",
+   "name": "Décolletage",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "decollete",
+   "name": "Décolleté",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "decoupage",
+   "name": "Découpage",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "denouement",
+   "name": "Dénouement",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "depot",
+   "name": "Depot",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "de_rigueur",
+   "name": "De rigueur",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "de_trop",
+   "name": "De trop",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "detente",
+   "name": "Détente",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "divorcee",
+   "name": "Divorcée",
+   "aliases": [
+    "divorcé"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "emigre",
+   "name": "Émigré",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "enfant_terrible",
+   "name": "Enfant terrible",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "en_masse",
+   "name": "En masse",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "en_route",
+   "name": "En route",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "en_suite",
+   "name": "En suite",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "en_passant",
+   "name": "En passant",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "entente",
+   "name": "Entente",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "epee",
+   "name": "Épée",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "esprit",
+   "name": "Esprit",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "etude",
+   "name": "Étude",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "fete",
+   "name": "Fête",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "fin_de_siecle",
+   "name": "Fin de siècle",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "flaneur",
+   "name": "Flâneur",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "fleur_de_lis",
+   "name": "Fleur-de-lis",
+   "aliases": [
+    "fleur-de-lys"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "force_majeure",
+   "name": "Force majeure",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "fuselage",
+   "name": "Fuselage",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "gauche",
+   "name": "Gauche",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "gendarme",
+   "name": "Gendarme",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "gouache",
+   "name": "Gouache",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "idee_fixe",
+   "name": "Idée fixe",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "impasse",
+   "name": "Impasse",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ingenue",
+   "name": "Ingénue",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "jargon",
+   "name": "Jargon",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "laissez_passer",
+   "name": "Laissez-passer",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "lame",
+   "name": "Lamé",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "lese_majeste",
+   "name": "Lèse-majesté",
+   "aliases": [
+    "lese-majesty"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lycee",
+   "name": "Lycée",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "macrame",
+   "name": "Macramé",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "marionette",
+   "name": "Marionette",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "melange",
+   "name": "Mélange",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "melee",
+   "name": "Mêlée",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "menage",
+   "name": "Ménage",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "menagerie",
+   "name": "Menagerie",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "milieu",
+   "name": "Milieu",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "mirage",
+   "name": "Mirage",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "morale",
+   "name": "Morale",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "mot_juste",
+   "name": "Mot juste",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "motif",
+   "name": "Motif",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "naivete",
+   "name": "Naïveté",
+   "aliases": [
+    "naivety"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nee",
+   "name": "Née",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "noblesse_oblige",
+   "name": "Noblesse oblige",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "nom_de_guerre",
+   "name": "Nom de guerre",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "nouvelle_vague",
+   "name": "Nouvelle vague",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "objet_d_art",
+   "name": "Objet d'art",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "oeuvre",
+   "name": "Oeuvre",
+   "aliases": [
+    "œuvre"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "oubliette",
+   "name": "Oubliette",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "parasol",
+   "name": "Parasol",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "parole",
+   "name": "Parole",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "parvenu",
+   "name": "Parvenu",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "pastel",
+   "name": "Pastel",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "pastiche",
+   "name": "Pastiche",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "penchant",
+   "name": "Penchant",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "peignoir",
+   "name": "Peignoir",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "pied_a_terre",
+   "name": "Pied-à-terre",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "pince_nez",
+   "name": "Pince-nez",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "piquant",
+   "name": "Piquant",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "pique",
+   "name": "Pique",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "plaque",
+   "name": "Plaque",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "poseur",
+   "name": "Poseur",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "potpourri",
+   "name": "Potpourri",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "precis",
+   "name": "Précis",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "pret_a_porter",
+   "name": "Prêt-à-porter",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "promenade",
+   "name": "Promenade",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "provocateur",
+   "name": "Provocateur",
+   "aliases": [
+    "agent provocateur"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "raconteur",
+   "name": "Raconteur",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "rapprochement",
+   "name": "Rapprochement",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "recherche",
+   "name": "Recherché",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "reservoir",
+   "name": "Reservoir",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "reveille",
+   "name": "Reveille",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "revue",
+   "name": "Revue",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "role",
+   "name": "Rôle",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "saboteur",
+   "name": "Saboteur",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "sang_froid",
+   "name": "Sang-froid",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "sans",
+   "name": "Sans",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "savant",
+   "name": "Savant",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "savoir_vivre",
+   "name": "Savoir-vivre",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "serviette",
+   "name": "Serviette",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "soiree",
+   "name": "Soirée",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "sortie",
+   "name": "Sortie",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "soupcon",
+   "name": "Soupçon",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "suede",
+   "name": "Suede",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "surveillance",
+   "name": "Surveillance",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "tableau",
+   "name": "Tableau",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "terrain",
+   "name": "Terrain",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "toilette",
+   "name": "Toilette",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "tourniquet",
+   "name": "Tourniquet",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "tout_de_suite",
+   "name": "Tout de suite",
+   "aliases": [
+    "toot sweet"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tranche",
+   "name": "Tranche",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "triage",
+   "name": "Triage",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "trousseau",
+   "name": "Trousseau",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "velour",
+   "name": "Velour",
+   "aliases": [
+    "velours"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "vignette",
+   "name": "Vignette",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "vogue",
+   "name": "Vogue",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "volte_face",
+   "name": "Volte-face",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "voyage",
+   "name": "Voyage",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "voyeur",
+   "name": "Voyeur",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "zest",
+   "name": "Zest",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ambiance",
+   "name": "Ambiance",
+   "aliases": [
+    "ambience"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ambulance",
+   "name": "Ambulance",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bayonet",
+   "name": "Bayonet",
+   "aliases": [
+    "bayonette"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "brassiere",
+   "name": "Brassiere",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "camisole",
+   "name": "Camisole",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "cravat",
+   "name": "Cravat",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "corset",
+   "name": "Corset",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bustier",
+   "name": "Bustier",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bouffant",
+   "name": "Bouffant",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "pompadour",
+   "name": "Pompadour",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "culottes",
+   "name": "Culottes",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "leotard",
+   "name": "Leotard",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "sequin",
+   "name": "Sequin",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "tulle",
+   "name": "Tulle",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "voile",
+   "name": "Voile",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "denim",
+   "name": "Denim",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "satin",
+   "name": "Satin",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "chartreuse",
+   "name": "Chartreuse",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ecru",
+   "name": "Ecru",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "taupe",
+   "name": "Taupe",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "cerise",
+   "name": "Cerise",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "puce",
+   "name": "Puce",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "vermilion",
+   "name": "Vermilion",
+   "aliases": [
+    "vermillion"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "auburn",
+   "name": "Auburn",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "automobile",
+   "name": "Automobile",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "cabriolet",
+   "name": "Cabriolet",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "aileron",
+   "name": "Aileron",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "nacelle",
+   "name": "Nacelle",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "garcon",
+   "name": "Garçon",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "masseuse",
+   "name": "Masseuse",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "masseur",
+   "name": "Masseur",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "coiffeur",
+   "name": "Coiffeur",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "couturier",
+   "name": "Couturier",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "danseuse",
+   "name": "Danseuse",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "chauvinist",
+   "name": "Chauvinist",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "nicotine",
+   "name": "Nicotine",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "sadism",
+   "name": "Sadism",
+   "aliases": [
+    "sadisme"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lieutenant",
+   "name": "Lieutenant",
+   "aliases": [
+    "leftenant"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sergeant",
+   "name": "Sergeant",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "colonel",
+   "name": "Colonel",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "platoon",
+   "name": "Platoon",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "battalion",
+   "name": "Battalion",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "brigade",
+   "name": "Brigade",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "corps",
+   "name": "Corps",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "cavalry",
+   "name": "Cavalry",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "infantry",
+   "name": "Infantry",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "artillery",
+   "name": "Artillery",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "regiment",
+   "name": "Regiment",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "troupe",
+   "name": "Troupe",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "discotheque",
+   "name": "Discotheque",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "magazine",
+   "name": "Magazine",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "journal",
+   "name": "Journal",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "machine",
+   "name": "Machine",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "marquee",
+   "name": "Marquee",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "massage",
+   "name": "Massage",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "arabesque",
+   "name": "Arabesque",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "jete",
+   "name": "Jeté",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "chasse",
+   "name": "Chassé",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "entrechat",
+   "name": "Entrechat",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "pas_de_trois",
+   "name": "Pas de trois",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "rondeau",
+   "name": "Rondeau",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "troubadour",
+   "name": "Troubadour",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "memoir",
+   "name": "Memoir",
+   "aliases": [
+    "mémoire"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ballade",
+   "name": "Ballade",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "mise_en_scene",
+   "name": "Mise en scène",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bricolage",
+   "name": "Bricolage",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "excusez_moi",
+   "name": "Excusez-moi",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "zut_alors",
+   "name": "Zut alors",
+   "aliases": [
+    "zut"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "beaux_arts",
+   "name": "Beaux-Arts",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bureaucracy",
+   "name": "Bureaucracy",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bureaucrat",
+   "name": "Bureaucrat",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "charge_d_affaires",
+   "name": "Chargé d'affaires",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ancien_regime",
+   "name": "Ancien régime",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "sans_culottes",
+   "name": "Sans-culottes",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "gendarmerie",
+   "name": "Gendarmerie",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "materiel",
+   "name": "Matériel",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "fleur_de_sel",
+   "name": "Fleur de sel",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "mirepoix",
+   "name": "Mirepoix",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "entremets",
+   "name": "Entremets",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "pot_au_feu",
+   "name": "Pot-au-feu",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "pain_au_chocolat",
+   "name": "Pain au chocolat",
+   "aliases": [
+    "pains au chocolat"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tarte_tatin",
+   "name": "Tarte Tatin",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "creperie",
+   "name": "Crêperie",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "plat_du_jour",
+   "name": "Plat du jour",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "demi_glace",
+   "name": "Demi-glace",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "croque_monsieur",
+   "name": "Croque monsieur",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "croque_madame",
+   "name": "Croque madame",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "quenelle",
+   "name": "Quenelle",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "rillettes",
+   "name": "Rillettes",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "patisserie",
+   "name": "Pâtisserie",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "patissier",
+   "name": "Pâtissier",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "boulangerie",
+   "name": "Boulangerie",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "fromage",
+   "name": "Fromage",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "creme_anglaise",
+   "name": "Crème anglaise",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "choux",
+   "name": "Choux",
+   "aliases": [
+    "choux pastry",
+    "choux bun"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "clafoutis",
+   "name": "Clafoutis",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "financier",
+   "name": "Financier",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "flan",
+   "name": "Flan",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bisque",
+   "name": "Bisque",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "blancmange",
+   "name": "Blancmange",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "veloute",
+   "name": "Velouté",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "chateaubriand",
+   "name": "Chateaubriand",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "entrecote",
+   "name": "Entrecôte",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "tournedos",
+   "name": "Tournedos",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bouchee",
+   "name": "Bouchée",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "gratin",
+   "name": "Gratin",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "gratin_dauphinois",
+   "name": "Gratin dauphinois",
+   "aliases": [
+    "dauphinoise",
+    "potatoes dauphinoise"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lyonnaise",
+   "name": "Lyonnaise",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "nicoise",
+   "name": "Niçoise",
+   "aliases": [
+    "salade niçoise"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "provencal",
+   "name": "Provençal",
+   "aliases": [
+    "provençale"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "meuniere",
+   "name": "Meunière",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "amandine",
+   "name": "Amandine",
+   "aliases": [
+    "almondine"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "brut",
+   "name": "Brut",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "rose",
+   "name": "Rosé",
+   "aliases": [
+    "rose wine"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cuvee",
+   "name": "Cuvée",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "terroir",
+   "name": "Terroir",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "sauvignon_blanc",
+   "name": "Sauvignon blanc",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "pinot_noir",
+   "name": "Pinot noir",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "chardonnay",
+   "name": "Chardonnay",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "merlot",
+   "name": "Merlot",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "cabernet",
+   "name": "Cabernet",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "beaujolais",
+   "name": "Beaujolais",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bordeaux",
+   "name": "Bordeaux",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "chablis",
+   "name": "Chablis",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "beef",
+   "name": "Beef",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pork",
+   "name": "Pork",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mutton",
+   "name": "Mutton",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "veal",
+   "name": "Veal",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "venison",
+   "name": "Venison",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "poultry",
+   "name": "Poultry",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bacon",
+   "name": "Bacon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sausage",
+   "name": "Sausage",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "salmon",
+   "name": "Salmon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dinner",
+   "name": "Dinner",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "supper",
+   "name": "Supper",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "banquet",
+   "name": "Banquet",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sauce",
+   "name": "Sauce",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "soup",
+   "name": "Soup",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "toast",
+   "name": "Toast",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jelly",
+   "name": "Jelly",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mustard",
+   "name": "Mustard",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "vinegar",
+   "name": "Vinegar",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "onion",
+   "name": "Onion",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cabbage",
+   "name": "Cabbage",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "carrot",
+   "name": "Carrot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lettuce",
+   "name": "Lettuce",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "spinach",
+   "name": "Spinach",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "celery",
+   "name": "Celery",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cherry",
+   "name": "Cherry",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "grape",
+   "name": "Grape",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "raisin",
+   "name": "Raisin",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "orange",
+   "name": "Orange",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lemon",
+   "name": "Lemon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sugar",
+   "name": "Sugar",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "fruit",
+   "name": "Fruit",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "government",
+   "name": "Government",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "parliament",
+   "name": "Parliament",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "justice",
+   "name": "Justice",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jury",
+   "name": "Jury",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "judge",
+   "name": "Judge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "court",
+   "name": "Court",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "crime",
+   "name": "Crime",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "prison",
+   "name": "Prison",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "verdict",
+   "name": "Verdict",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "attorney",
+   "name": "Attorney",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bailiff",
+   "name": "Bailiff",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "felony",
+   "name": "Felony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mortgage",
+   "name": "Mortgage",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rent",
+   "name": "Rent",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "debt",
+   "name": "Debt",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "budget",
+   "name": "Budget",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tax",
+   "name": "Tax",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "finance",
+   "name": "Finance",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "treasury",
+   "name": "Treasury",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "money",
+   "name": "Money",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mayor",
+   "name": "Mayor",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chancellor",
+   "name": "Chancellor",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sovereign",
+   "name": "Sovereign",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "royal",
+   "name": "Royal",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "prince",
+   "name": "Prince",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "duke",
+   "name": "Duke",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "baron",
+   "name": "Baron",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "army",
+   "name": "Army",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "navy",
+   "name": "Navy",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "soldier",
+   "name": "Soldier",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "captain",
+   "name": "Captain",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "battle",
+   "name": "Battle",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "marine",
+   "name": "Marine",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chair",
+   "name": "Chair",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "people",
+   "name": "People",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "very",
+   "name": "Very",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "beauty",
+   "name": "Beauty",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "colour",
+   "name": "Colour",
+   "aliases": [
+    "color"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "flower",
+   "name": "Flower",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "fashion",
+   "name": "Fashion",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dress",
+   "name": "Dress",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "button",
+   "name": "Button",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jacket",
+   "name": "Jacket",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "garter",
+   "name": "Garter",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "costume",
+   "name": "Costume",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hostel",
+   "name": "Hostel",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "route",
+   "name": "Route",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tour",
+   "name": "Tour",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "toilet",
+   "name": "Toilet",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chivalry",
+   "name": "Chivalry",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "embarrass",
+   "name": "Embarrass",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "suave",
+   "name": "Suave",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sofa",
+   "name": "Sofa",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mascot",
+   "name": "Mascot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bijou",
+   "name": "Bijou",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "brouhaha",
+   "name": "Brouhaha",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cachepot",
+   "name": "Cachepot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chiffonier",
+   "name": "Chiffonier",
+   "aliases": [
+    "chiffonnier"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cloisonne",
+   "name": "Cloisonné",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "confrere",
+   "name": "Confrère",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "contretemps",
+   "name": "Contretemps",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "corniche",
+   "name": "Corniche",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "couchette",
+   "name": "Couchette",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "declasse",
+   "name": "Déclassé",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "demode",
+   "name": "Démodé",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "derailleur",
+   "name": "Dérailleur",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "deshabille",
+   "name": "Déshabillé",
+   "aliases": [
+    "dishabille"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "divertissement",
+   "name": "Divertissement",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "doyen",
+   "name": "Doyen",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dressage",
+   "name": "Dressage",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "eclat",
+   "name": "Éclat",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "embonpoint",
+   "name": "Embonpoint",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "eminence_grise",
+   "name": "Éminence grise",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "faience",
+   "name": "Faïence",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "flambeau",
+   "name": "Flambeau",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "frisson",
+   "name": "Frisson",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gamine",
+   "name": "Gamine",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gaucherie",
+   "name": "Gaucherie",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gite",
+   "name": "Gîte",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "glissade",
+   "name": "Glissade",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "grenadier",
+   "name": "Grenadier",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "habitue",
+   "name": "Habitué",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hauteur",
+   "name": "Hauteur",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "litterateur",
+   "name": "Littérateur",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "louche",
+   "name": "Louche",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "manque",
+   "name": "Manqué",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "marque",
+   "name": "Marque",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "metier",
+   "name": "Métier",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "moue",
+   "name": "Moue",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "outre",
+   "name": "Outré",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "parkour",
+   "name": "Parkour",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "passe",
+   "name": "Passé",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "patois",
+   "name": "Patois",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "peloton",
+   "name": "Peloton",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "piste",
+   "name": "Piste",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "plongeur",
+   "name": "Plongeur",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "porte_cochere",
+   "name": "Porte-cochère",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "prie_dieu",
+   "name": "Prie-dieu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "roman_a_clef",
+   "name": "Roman à clef",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "roue",
+   "name": "Roué",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sobriquet",
+   "name": "Sobriquet",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "soi_disant",
+   "name": "Soi-disant",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "soigne",
+   "name": "Soigné",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tricoteuse",
+   "name": "Tricoteuse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "folie_a_deux",
+   "name": "Folie à deux",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "coup_de_main",
+   "name": "Coup de main",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "coup_de_theatre",
+   "name": "Coup de théâtre",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "amour_propre",
+   "name": "Amour propre",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bel_esprit",
+   "name": "Bel esprit",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "billet_doux",
+   "name": "Billet-doux",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cineaste",
+   "name": "Cinéaste",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "contre_jour",
+   "name": "Contre-jour",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dernier_cri",
+   "name": "Dernier cri",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "haut_monde",
+   "name": "Haut monde",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jardiniere",
+   "name": "Jardinière",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lorgnette",
+   "name": "Lorgnette",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nouveau",
+   "name": "Nouveau",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "parfait",
+   "name": "Parfait",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sabot",
+   "name": "Sabot",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tapis",
+   "name": "Tapis",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "esprit_de_l_escalier",
+   "name": "Esprit de l'escalier",
+   "aliases": [
+    "l'esprit de l'escalier"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "appellation_controlee",
+   "name": "Appellation contrôlée",
+   "aliases": [
+    "appellation d'origine contrôlée",
+    "AOC"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pied_noir",
+   "name": "Pied-noir",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "calque",
+   "name": "Calque",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "feuilleton",
+   "name": "Feuilleton",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mardi_gras",
+   "name": "Mardi Gras",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "grand_prix",
+   "name": "Grand Prix",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sashay",
+   "name": "Sashay",
+   "aliases": [
+    "sachay"
+   ],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Kindergarten",
+   "note": "from German"
+  },
+  {
+   "name": "Angst",
+   "note": "from German"
+  },
+  {
+   "name": "Wanderlust",
+   "note": "from German"
+  },
+  {
+   "name": "Zeitgeist",
+   "note": "from German"
+  },
+  {
+   "name": "Doppelganger",
+   "note": "from German"
+  },
+  {
+   "name": "Schadenfreude",
+   "note": "from German"
+  },
+  {
+   "name": "Kitsch",
+   "note": "from German"
+  },
+  {
+   "name": "Rucksack",
+   "note": "from German"
+  },
+  {
+   "name": "Poltergeist",
+   "note": "from German"
+  },
+  {
+   "name": "Blitz",
+   "note": "from German"
+  },
+  {
+   "name": "Hamburger",
+   "note": "from German place name"
+  },
+  {
+   "name": "Frankfurter",
+   "note": "from German"
+  },
+  {
+   "name": "Pretzel",
+   "note": "from German"
+  },
+  {
+   "name": "Noodle",
+   "note": "from German"
+  },
+  {
+   "name": "Sauerkraut",
+   "note": "from German"
+  },
+  {
+   "name": "Delicatessen",
+   "note": "borrowed via German"
+  },
+  {
+   "name": "Wunderkind",
+   "note": "from German"
+  },
+  {
+   "name": "Gesundheit",
+   "note": "from German"
+  },
+  {
+   "name": "Hinterland",
+   "note": "from German"
+  },
+  {
+   "name": "Ersatz",
+   "note": "from German"
+  },
+  {
+   "name": "Lager",
+   "note": "from German"
+  },
+  {
+   "name": "Waltz",
+   "note": "from German (Walzer)"
+  },
+  {
+   "name": "Piano",
+   "note": "from Italian"
+  },
+  {
+   "name": "Pizza",
+   "note": "from Italian"
+  },
+  {
+   "name": "Spaghetti",
+   "note": "from Italian"
+  },
+  {
+   "name": "Pasta",
+   "note": "from Italian"
+  },
+  {
+   "name": "Lasagna",
+   "note": "from Italian"
+  },
+  {
+   "name": "Cappuccino",
+   "note": "from Italian"
+  },
+  {
+   "name": "Espresso",
+   "note": "from Italian"
+  },
+  {
+   "name": "Latte",
+   "note": "from Italian"
+  },
+  {
+   "name": "Graffiti",
+   "note": "from Italian"
+  },
+  {
+   "name": "Paparazzi",
+   "note": "from Italian"
+  },
+  {
+   "name": "Ballerina",
+   "note": "from Italian, not French (ballet is French)"
+  },
+  {
+   "name": "Diva",
+   "note": "from Italian"
+  },
+  {
+   "name": "Prima donna",
+   "note": "from Italian"
+  },
+  {
+   "name": "Soprano",
+   "note": "from Italian"
+  },
+  {
+   "name": "Cello",
+   "note": "from Italian"
+  },
+  {
+   "name": "Violin",
+   "note": "from Italian"
+  },
+  {
+   "name": "Viola",
+   "note": "from Italian; not 'voilà'"
+  },
+  {
+   "name": "Umbrella",
+   "note": "from Italian"
+  },
+  {
+   "name": "Balcony",
+   "note": "from Italian"
+  },
+  {
+   "name": "Studio",
+   "note": "from Italian"
+  },
+  {
+   "name": "Ghetto",
+   "note": "from Italian"
+  },
+  {
+   "name": "Fresco",
+   "note": "from Italian"
+  },
+  {
+   "name": "Maestro",
+   "note": "from Italian"
+  },
+  {
+   "name": "Al dente",
+   "note": "from Italian"
+  },
+  {
+   "name": "Bravo",
+   "note": "from Italian"
+  },
+  {
+   "name": "Ciao",
+   "note": "from Italian"
+  },
+  {
+   "name": "Broccoli",
+   "note": "from Italian"
+  },
+  {
+   "name": "Salami",
+   "note": "from Italian"
+  },
+  {
+   "name": "Gelato",
+   "note": "from Italian"
+  },
+  {
+   "name": "Vendetta",
+   "note": "from Italian"
+  },
+  {
+   "name": "Mafia",
+   "note": "from Italian"
+  },
+  {
+   "name": "Piazza",
+   "note": "from Italian"
+  },
+  {
+   "name": "Volcano",
+   "note": "from Italian"
+  },
+  {
+   "name": "Influenza",
+   "note": "from Italian"
+  },
+  {
+   "name": "Stanza",
+   "note": "from Italian"
+  },
+  {
+   "name": "Sonata",
+   "note": "from Italian"
+  },
+  {
+   "name": "Casino",
+   "note": "from Italian"
+  },
+  {
+   "name": "Confetti",
+   "note": "from Italian"
+  },
+  {
+   "name": "Manifesto",
+   "note": "from Italian"
+  },
+  {
+   "name": "Incognito",
+   "note": "from Italian"
+  },
+  {
+   "name": "Bimbo",
+   "note": "from Italian"
+  },
+  {
+   "name": "Lingua franca",
+   "note": "from Italian"
+  },
+  {
+   "name": "Fiesta",
+   "note": "from Spanish"
+  },
+  {
+   "name": "Siesta",
+   "note": "from Spanish"
+  },
+  {
+   "name": "Macho",
+   "note": "from Spanish"
+  },
+  {
+   "name": "Patio",
+   "note": "from Spanish"
+  },
+  {
+   "name": "Plaza",
+   "note": "from Spanish"
+  },
+  {
+   "name": "Mosquito",
+   "note": "from Spanish"
+  },
+  {
+   "name": "Guerrilla",
+   "note": "from Spanish"
+  },
+  {
+   "name": "Embargo",
+   "note": "from Spanish"
+  },
+  {
+   "name": "Bonanza",
+   "note": "from Spanish"
+  },
+  {
+   "name": "Loco",
+   "note": "from Spanish"
+  },
+  {
+   "name": "Aficionado",
+   "note": "from Spanish"
+  },
+  {
+   "name": "Tornado",
+   "note": "from Spanish"
+  },
+  {
+   "name": "Canyon",
+   "note": "from Spanish"
+  },
+  {
+   "name": "Rodeo",
+   "note": "from Spanish"
+  },
+  {
+   "name": "Ranch",
+   "note": "from Spanish"
+  },
+  {
+   "name": "Lasso",
+   "note": "from Spanish"
+  },
+  {
+   "name": "Burrito",
+   "note": "from Spanish"
+  },
+  {
+   "name": "Taco",
+   "note": "from Spanish"
+  },
+  {
+   "name": "Salsa",
+   "note": "from Spanish"
+  },
+  {
+   "name": "Tortilla",
+   "note": "from Spanish"
+  },
+  {
+   "name": "Armada",
+   "note": "from Spanish"
+  },
+  {
+   "name": "Cargo",
+   "note": "from Spanish"
+  },
+  {
+   "name": "Junta",
+   "note": "from Spanish"
+  },
+  {
+   "name": "Adios",
+   "note": "from Spanish"
+  },
+  {
+   "name": "Amigo",
+   "note": "from Spanish"
+  },
+  {
+   "name": "Nada",
+   "note": "from Spanish"
+  },
+  {
+   "name": "Chocolate",
+   "note": "from Spanish (Nahuatl)"
+  },
+  {
+   "name": "Tomato",
+   "note": "from Spanish (Nahuatl)"
+  },
+  {
+   "name": "Potato",
+   "note": "from Spanish (Taino)"
+  },
+  {
+   "name": "Avocado",
+   "note": "from Spanish (Nahuatl)"
+  },
+  {
+   "name": "Cigar",
+   "note": "from Spanish"
+  },
+  {
+   "name": "Cafeteria",
+   "note": "from American Spanish"
+  },
+  {
+   "name": "Vanilla",
+   "note": "from Spanish"
+  },
+  {
+   "name": "Barbecue",
+   "note": "from Spanish (Taino)"
+  },
+  {
+   "name": "Hurricane",
+   "note": "from Spanish (Taino)"
+  },
+  {
+   "name": "Hammock",
+   "note": "from Spanish (Taino)"
+  },
+  {
+   "name": "Mesa",
+   "note": "from Spanish"
+  },
+  {
+   "name": "Banana",
+   "note": "from Portuguese/Spanish"
+  },
+  {
+   "name": "Tsunami",
+   "note": "from Japanese"
+  },
+  {
+   "name": "Karaoke",
+   "note": "from Japanese"
+  },
+  {
+   "name": "Emoji",
+   "note": "from Japanese"
+  },
+  {
+   "name": "Karate",
+   "note": "from Japanese"
+  },
+  {
+   "name": "Tycoon",
+   "note": "from Japanese"
+  },
+  {
+   "name": "Sushi",
+   "note": "from Japanese"
+  },
+  {
+   "name": "Origami",
+   "note": "from Japanese"
+  },
+  {
+   "name": "Anime",
+   "note": "from Japanese"
+  },
+  {
+   "name": "Haiku",
+   "note": "from Japanese"
+  },
+  {
+   "name": "Ninja",
+   "note": "from Japanese"
+  },
+  {
+   "name": "Samurai",
+   "note": "from Japanese"
+  },
+  {
+   "name": "Honcho",
+   "note": "from Japanese"
+  },
+  {
+   "name": "Shampoo",
+   "note": "from Hindi"
+  },
+  {
+   "name": "Pajamas",
+   "note": "from Hindi/Persian"
+  },
+  {
+   "name": "Pyjamas",
+   "note": "from Hindi/Persian"
+  },
+  {
+   "name": "Bungalow",
+   "note": "from Hindi"
+  },
+  {
+   "name": "Jungle",
+   "note": "from Hindi"
+  },
+  {
+   "name": "Thug",
+   "note": "from Hindi"
+  },
+  {
+   "name": "Avatar",
+   "note": "from Sanskrit"
+  },
+  {
+   "name": "Guru",
+   "note": "from Sanskrit/Hindi"
+  },
+  {
+   "name": "Karma",
+   "note": "from Sanskrit"
+  },
+  {
+   "name": "Yoga",
+   "note": "from Sanskrit"
+  },
+  {
+   "name": "Juggernaut",
+   "note": "from Hindi"
+  },
+  {
+   "name": "Loot",
+   "note": "from Hindi"
+  },
+  {
+   "name": "Bandana",
+   "note": "from Hindi"
+  },
+  {
+   "name": "Pundit",
+   "note": "from Hindi"
+  },
+  {
+   "name": "Khaki",
+   "note": "from Hindi/Urdu"
+  },
+  {
+   "name": "Algebra",
+   "note": "from Arabic via Latin"
+  },
+  {
+   "name": "Alcohol",
+   "note": "from Arabic via Latin"
+  },
+  {
+   "name": "Safari",
+   "note": "from Swahili"
+  },
+  {
+   "name": "Coffee",
+   "note": "via Dutch/Italian from Turkish"
+  },
+  {
+   "name": "Cookie",
+   "note": "from Dutch"
+  },
+  {
+   "name": "Yacht",
+   "note": "from Dutch"
+  },
+  {
+   "name": "Boss",
+   "note": "from Dutch"
+  },
+  {
+   "name": "Sketch",
+   "note": "from Dutch"
+  },
+  {
+   "name": "Landscape",
+   "note": "from Dutch"
+  },
+  {
+   "name": "Cruise",
+   "note": "from Dutch"
+  },
+  {
+   "name": "Skipper",
+   "note": "from Dutch"
+  },
+  {
+   "name": "Brandy",
+   "note": "from Dutch"
+  },
+  {
+   "name": "Wagon",
+   "note": "from Dutch"
+  },
+  {
+   "name": "Easel",
+   "note": "from Dutch"
+  },
+  {
+   "name": "Sky",
+   "note": "from Old Norse"
+  },
+  {
+   "name": "Egg",
+   "note": "from Old Norse"
+  },
+  {
+   "name": "Window",
+   "note": "from Old Norse"
+  },
+  {
+   "name": "Knife",
+   "note": "from Old Norse"
+  },
+  {
+   "name": "Berserk",
+   "note": "from Old Norse"
+  },
+  {
+   "name": "Ransack",
+   "note": "from Old Norse"
+  },
+  {
+   "name": "Saga",
+   "note": "from Old Norse"
+  },
+  {
+   "name": "Ski",
+   "note": "from Norwegian"
+  },
+  {
+   "name": "Slalom",
+   "note": "from Norwegian"
+  },
+  {
+   "name": "Fjord",
+   "note": "from Norwegian"
+  },
+  {
+   "name": "Smorgasbord",
+   "note": "from Swedish"
+  },
+  {
+   "name": "Ombudsman",
+   "note": "from Swedish"
+  },
+  {
+   "name": "Vodka",
+   "note": "from Russian"
+  },
+  {
+   "name": "Tundra",
+   "note": "from Russian"
+  },
+  {
+   "name": "Mammoth",
+   "note": "from Russian"
+  },
+  {
+   "name": "Sputnik",
+   "note": "from Russian"
+  },
+  {
+   "name": "Tsar",
+   "note": "from Russian"
+  },
+  {
+   "name": "Robot",
+   "note": "from Czech"
+  },
+  {
+   "name": "Igloo",
+   "note": "from Inuit"
+  },
+  {
+   "name": "Kayak",
+   "note": "from Inuit"
+  },
+  {
+   "name": "Anorak",
+   "note": "from Inuit"
+  },
+  {
+   "name": "Moose",
+   "note": "from Algonquian"
+  },
+  {
+   "name": "Raccoon",
+   "note": "from Algonquian"
+  },
+  {
+   "name": "Skunk",
+   "note": "from Algonquian"
+  },
+  {
+   "name": "Chipmunk",
+   "note": "from Ojibwe"
+  },
+  {
+   "name": "Ketchup",
+   "note": "from Chinese or Malay"
+  },
+  {
+   "name": "Tea",
+   "note": "from Chinese"
+  },
+  {
+   "name": "Kowtow",
+   "note": "from Chinese"
+  },
+  {
+   "name": "Kosher",
+   "note": "from Hebrew/Yiddish"
+  },
+  {
+   "name": "Chutzpah",
+   "note": "from Yiddish"
+  },
+  {
+   "name": "Schmooze",
+   "note": "from Yiddish"
+  },
+  {
+   "name": "Klutz",
+   "note": "from Yiddish"
+  },
+  {
+   "name": "Bagel",
+   "note": "from Yiddish"
+  },
+  {
+   "name": "Glitch",
+   "note": "probably from Yiddish"
+  },
+  {
+   "name": "Et cetera",
+   "note": "Latin"
+  },
+  {
+   "name": "Ad hoc",
+   "note": "Latin"
+  },
+  {
+   "name": "Status quo",
+   "note": "Latin"
+  },
+  {
+   "name": "Alibi",
+   "note": "Latin"
+  },
+  {
+   "name": "Agenda",
+   "note": "Latin"
+  },
+  {
+   "name": "Bona fide",
+   "note": "Latin"
+  },
+  {
+   "name": "Per se",
+   "note": "Latin"
+  },
+  {
+   "name": "Vice versa",
+   "note": "Latin"
+  },
+  {
+   "name": "Quid pro quo",
+   "note": "Latin"
+  },
+  {
+   "name": "Alma mater",
+   "note": "Latin"
+  },
+  {
+   "name": "Carpe diem",
+   "note": "Latin"
+  },
+  {
+   "name": "Magnum opus",
+   "note": "Latin"
+  },
+  {
+   "name": "Persona non grata",
+   "note": "Latin"
+  },
+  {
+   "name": "Kudos",
+   "note": "Greek"
+  },
+  {
+   "name": "French fries",
+   "note": "an English coinage, not a borrowing"
+  },
+  {
+   "name": "French toast",
+   "note": "an English coinage"
+  },
+  {
+   "name": "French kiss",
+   "note": "an English coinage"
+  },
+  {
+   "name": "French horn",
+   "note": "an English coinage"
+  },
+  {
+   "name": "French dressing",
+   "note": "an English coinage"
+  },
+  {
+   "name": "French braid",
+   "note": "an English coinage"
+  },
+  {
+   "name": "House",
+   "note": "native English"
+  },
+  {
+   "name": "Bread",
+   "note": "native English"
+  },
+  {
+   "name": "Water",
+   "note": "native English"
+  },
+  {
+   "name": "Mother",
+   "note": "native English"
+  },
+  {
+   "name": "Cow",
+   "note": "native English (beef is the French word)"
+  },
+  {
+   "name": "Pig",
+   "note": "native English (pork is the French word)"
+  },
+  {
+   "name": "Sheep",
+   "note": "native English (mutton is the French word)"
+  },
+  {
+   "name": "Deer",
+   "note": "native English (venison is the French word)"
+  },
+  {
+   "name": "Calf",
+   "note": "native English (veal is the French word)"
+  },
+  {
+   "name": "Chicken",
+   "note": "native English"
+  },
+  {
+   "name": "King",
+   "note": "native English"
+  },
+  {
+   "name": "Queen",
+   "note": "native English"
+  },
+  {
+   "name": "Love",
+   "note": "native English"
+  },
+  {
+   "name": "Ballon d'Or",
+   "note": "a football award name, not an English word"
+  },
+  {
+   "name": "Paris",
+   "note": "a place name"
+  },
+  {
+   "name": "France",
+   "note": "a country name"
+  },
+  {
+   "name": "Louvre",
+   "note": "a museum name"
+  },
+  {
+   "name": "Eiffel",
+   "note": "a name"
+  },
+  {
+   "name": "Napoleon",
+   "note": "a person"
+  },
+  {
+   "name": "Cronut",
+   "note": "a brand coinage"
+  },
+  {
+   "name": "Moulin Rouge",
+   "note": "a proper name"
+  },
+  {
+   "name": "Le Mans",
+   "note": "a place name"
+  },
+  {
+   "name": "Champs-Élysées",
+   "note": "a street name"
+  },
+  {
+   "name": "Notre-Dame",
+   "note": "a building name"
+  },
+  {
+   "name": "Parlez-vous",
+   "note": "not used as an English word"
+  },
+  {
+   "name": "Je t'aime",
+   "note": "not used as an English word"
+  },
+  {
+   "name": "Mon chéri",
+   "note": "not used as an English word"
+  },
+  {
+   "name": "Voulez-vous",
+   "note": "not used as an English word"
+  },
+  {
+   "name": "Quoi",
+   "note": "not used as an English word"
+  }
+ ],
+ "unsure": [
+  "Bonjour",
+  "Merci",
+  "Oui",
+  "Nom de plume (coined in English from French words)",
+  "Chowder (possibly from French chaudière)",
+  "Croquet (possibly from northern French dialect)",
+  "Mon Dieu"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Glossary_of_French_words_and_expressions_in_English",
+  "https://en.wikipedia.org/wiki/List_of_English_words_of_French_origin",
+  "https://en.wikipedia.org/wiki/Influence_of_French_on_English",
+  "https://www.etymonline.com/"
+ ]
+}

@@ -1,0 +1,2025 @@
+{
+ "promptId": "currency",
+ "entries": [
+  {
+   "id": "united_states_dollar",
+   "name": "United States dollar",
+   "aliases": [
+    "US dollar",
+    "American dollar",
+    "USD",
+    "dollar",
+    "greenback",
+    "dólar",
+    "dollaro",
+    "buck"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "euro",
+   "name": "Euro",
+   "aliases": [
+    "EUR"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "japanese_yen",
+   "name": "Japanese yen",
+   "aliases": [
+    "yen",
+    "JPY"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "pound_sterling",
+   "name": "Pound sterling",
+   "aliases": [
+    "British pound",
+    "pound",
+    "sterling",
+    "GBP",
+    "UK pound",
+    "English pound",
+    "quid"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "renminbi",
+   "name": "Renminbi",
+   "aliases": [
+    "Chinese yuan",
+    "yuan",
+    "CNY",
+    "RMB",
+    "Chinese renminbi",
+    "yuan renminbi"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "indian_rupee",
+   "name": "Indian rupee",
+   "aliases": [
+    "rupee",
+    "INR",
+    "rupaya",
+    "rupiya"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "russian_ruble",
+   "name": "Russian ruble",
+   "aliases": [
+    "ruble",
+    "rouble",
+    "Russian rouble",
+    "rubl",
+    "rublo"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "canadian_dollar",
+   "name": "Canadian dollar",
+   "aliases": [
+    "loonie"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "australian_dollar",
+   "name": "Australian dollar",
+   "aliases": [
+    "AUD",
+    "Aussie dollar"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "swiss_franc",
+   "name": "Swiss franc",
+   "aliases": [
+    "CHF",
+    "Franken",
+    "franco suizo"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "mexican_peso",
+   "name": "Mexican peso",
+   "aliases": [
+    "peso",
+    "MXN",
+    "peso mexicano"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "brazilian_real",
+   "name": "Brazilian real",
+   "aliases": [
+    "real",
+    "BRL",
+    "reais",
+    "real brasileiro"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "south_korean_won",
+   "name": "South Korean won",
+   "aliases": [
+    "won",
+    "Korean won",
+    "KRW"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "south_african_rand",
+   "name": "South African rand",
+   "aliases": [
+    "rand",
+    "ZAR"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "turkish_lira",
+   "name": "Turkish lira",
+   "aliases": [
+    "lira",
+    "Turkish lirasi",
+    "Türk lirası"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "swedish_krona",
+   "name": "Swedish krona",
+   "aliases": [
+    "krona",
+    "SEK",
+    "svensk krona",
+    "Swedish crown"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "norwegian_krone",
+   "name": "Norwegian krone",
+   "aliases": [
+    "NOK",
+    "norsk krone",
+    "Norwegian crown"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "danish_krone",
+   "name": "Danish krone",
+   "aliases": [
+    "DKK",
+    "dansk krone",
+    "Danish crown"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "new_zealand_dollar",
+   "name": "New Zealand dollar",
+   "aliases": [
+    "NZD",
+    "Kiwi dollar"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "hong_kong_dollar",
+   "name": "Hong Kong dollar",
+   "aliases": [
+    "HKD",
+    "HK dollar"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "singapore_dollar",
+   "name": "Singapore dollar",
+   "aliases": [
+    "SGD"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "polish_z_oty",
+   "name": "Polish złoty",
+   "aliases": [
+    "zloty",
+    "złoty",
+    "PLN",
+    "Polish zloty"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "saudi_riyal",
+   "name": "Saudi riyal",
+   "aliases": [
+    "riyal"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "uae_dirham",
+   "name": "UAE dirham",
+   "aliases": [
+    "Emirati dirham",
+    "dirham",
+    "AED",
+    "United Arab Emirates dirham"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "egyptian_pound",
+   "name": "Egyptian pound",
+   "aliases": [
+    "EGP",
+    "Egyptian geneih",
+    "gineih"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "israeli_new_shekel",
+   "name": "Israeli new shekel",
+   "aliases": [
+    "shekel",
+    "new shekel",
+    "Israeli shekel",
+    "sheqel",
+    "NIS"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "thai_baht",
+   "name": "Thai baht",
+   "aliases": [
+    "baht",
+    "THB"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "argentine_peso",
+   "name": "Argentine peso",
+   "aliases": [
+    "Argentinian peso",
+    "peso argentino"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "philippine_peso",
+   "name": "Philippine peso",
+   "aliases": [
+    "Filipino peso",
+    "piso",
+    "peso filipino"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "colombian_peso",
+   "name": "Colombian peso",
+   "aliases": [
+    "peso colombiano"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chilean_peso",
+   "name": "Chilean peso",
+   "aliases": [
+    "peso chileno"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cuban_peso",
+   "name": "Cuban peso",
+   "aliases": [
+    "peso cubano"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dominican_peso",
+   "name": "Dominican peso",
+   "aliases": [
+    "peso dominicano"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "uruguayan_peso",
+   "name": "Uruguayan peso",
+   "aliases": [
+    "peso uruguayo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "indonesian_rupiah",
+   "name": "Indonesian rupiah",
+   "aliases": [
+    "rupiah",
+    "IDR"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "malaysian_ringgit",
+   "name": "Malaysian ringgit",
+   "aliases": [
+    "ringgit",
+    "MYR"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "vietnamese_ong",
+   "name": "Vietnamese đồng",
+   "aliases": [
+    "dong",
+    "Vietnamese dong",
+    "VND",
+    "đồng"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pakistani_rupee",
+   "name": "Pakistani rupee",
+   "aliases": [
+    "PKR"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nepalese_rupee",
+   "name": "Nepalese rupee",
+   "aliases": [
+    "Nepali rupee"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sri_lankan_rupee",
+   "name": "Sri Lankan rupee",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "mauritian_rupee",
+   "name": "Mauritian rupee",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "seychellois_rupee",
+   "name": "Seychellois rupee",
+   "aliases": [
+    "Seychelles rupee"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bangladeshi_taka",
+   "name": "Bangladeshi taka",
+   "aliases": [
+    "taka",
+    "BDT"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "iranian_rial",
+   "name": "Iranian rial",
+   "aliases": [
+    "rial",
+    "IRR",
+    "Iran rial"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "omani_rial",
+   "name": "Omani rial",
+   "aliases": [
+    "Omani riyal"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yemeni_rial",
+   "name": "Yemeni rial",
+   "aliases": [
+    "Yemeni riyal"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "qatari_riyal",
+   "name": "Qatari riyal",
+   "aliases": [
+    "QAR",
+    "Qatari rial"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kuwaiti_dinar",
+   "name": "Kuwaiti dinar",
+   "aliases": [
+    "KWD"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bahraini_dinar",
+   "name": "Bahraini dinar",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jordanian_dinar",
+   "name": "Jordanian dinar",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "iraqi_dinar",
+   "name": "Iraqi dinar",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "algerian_dinar",
+   "name": "Algerian dinar",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tunisian_dinar",
+   "name": "Tunisian dinar",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "libyan_dinar",
+   "name": "Libyan dinar",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "serbian_dinar",
+   "name": "Serbian dinar",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "macedonian_denar",
+   "name": "Macedonian denar",
+   "aliases": [
+    "denar",
+    "North Macedonian denar"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "moroccan_dirham",
+   "name": "Moroccan dirham",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "hungarian_forint",
+   "name": "Hungarian forint",
+   "aliases": [
+    "forint",
+    "HUF"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "czech_koruna",
+   "name": "Czech koruna",
+   "aliases": [
+    "koruna",
+    "Czech crown",
+    "CZK"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "icelandic_krona",
+   "name": "Icelandic króna",
+   "aliases": [
+    "ISK",
+    "Icelandic crown"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "romanian_leu",
+   "name": "Romanian leu",
+   "aliases": [
+    "leu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "moldovan_leu",
+   "name": "Moldovan leu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ukrainian_hryvnia",
+   "name": "Ukrainian hryvnia",
+   "aliases": [
+    "hryvnia",
+    "hryvna",
+    "grivna",
+    "UAH",
+    "hryvnya"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "belarusian_ruble",
+   "name": "Belarusian ruble",
+   "aliases": [
+    "Belarusian rouble",
+    "Belarus ruble"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "albanian_lek",
+   "name": "Albanian lek",
+   "aliases": [
+    "lek"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bosnia_and_herzegovina_convertible_mark",
+   "name": "Bosnia and Herzegovina convertible mark",
+   "aliases": [
+    "convertible mark",
+    "Bosnian mark",
+    "konvertibilna marka"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "georgian_lari",
+   "name": "Georgian lari",
+   "aliases": [
+    "lari"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "armenian_dram",
+   "name": "Armenian dram",
+   "aliases": [
+    "dram"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "azerbaijani_manat",
+   "name": "Azerbaijani manat",
+   "aliases": [
+    "manat",
+    "Azeri manat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "turkmenistani_manat",
+   "name": "Turkmenistani manat",
+   "aliases": [
+    "Turkmen manat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kazakhstani_tenge",
+   "name": "Kazakhstani tenge",
+   "aliases": [
+    "tenge",
+    "Kazakh tenge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "uzbekistani_sum",
+   "name": "Uzbekistani sum",
+   "aliases": [
+    "Uzbek sum",
+    "soum",
+    "Uzbekistani som",
+    "Uzbek som"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kyrgyz_som",
+   "name": "Kyrgyz som",
+   "aliases": [
+    "Kyrgyzstani som",
+    "som"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tajikistani_somoni",
+   "name": "Tajikistani somoni",
+   "aliases": [
+    "somoni",
+    "Tajik somoni"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "afghan_afghani",
+   "name": "Afghan afghani",
+   "aliases": [
+    "afghani"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mongolian_togrog",
+   "name": "Mongolian tögrög",
+   "aliases": [
+    "tugrik",
+    "tögrög",
+    "tugrug",
+    "Mongolian tugrik"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "north_korean_won",
+   "name": "North Korean won",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "new_taiwan_dollar",
+   "name": "New Taiwan dollar",
+   "aliases": [
+    "Taiwan dollar",
+    "Taiwanese dollar",
+    "TWD",
+    "NT dollar"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "macanese_pataca",
+   "name": "Macanese pataca",
+   "aliases": [
+    "pataca",
+    "Macau pataca"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cambodian_riel",
+   "name": "Cambodian riel",
+   "aliases": [
+    "riel"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lao_kip",
+   "name": "Lao kip",
+   "aliases": [
+    "kip",
+    "Laotian kip"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "burmese_kyat",
+   "name": "Burmese kyat",
+   "aliases": [
+    "kyat",
+    "Myanmar kyat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "brunei_dollar",
+   "name": "Brunei dollar",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bhutanese_ngultrum",
+   "name": "Bhutanese ngultrum",
+   "aliases": [
+    "ngultrum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "maldivian_rufiyaa",
+   "name": "Maldivian rufiyaa",
+   "aliases": [
+    "rufiyaa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nigerian_naira",
+   "name": "Nigerian naira",
+   "aliases": [
+    "naira",
+    "NGN"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ghanaian_cedi",
+   "name": "Ghanaian cedi",
+   "aliases": [
+    "cedi",
+    "Ghana cedi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kenyan_shilling",
+   "name": "Kenyan shilling",
+   "aliases": [
+    "KES"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ugandan_shilling",
+   "name": "Ugandan shilling",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tanzanian_shilling",
+   "name": "Tanzanian shilling",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "somali_shilling",
+   "name": "Somali shilling",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ethiopian_birr",
+   "name": "Ethiopian birr",
+   "aliases": [
+    "birr"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eritrean_nakfa",
+   "name": "Eritrean nakfa",
+   "aliases": [
+    "nakfa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "djiboutian_franc",
+   "name": "Djiboutian franc",
+   "aliases": [
+    "Djibouti franc"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sudanese_pound",
+   "name": "Sudanese pound",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "south_sudanese_pound",
+   "name": "South Sudanese pound",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lebanese_pound",
+   "name": "Lebanese pound",
+   "aliases": [
+    "Lebanese lira"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "syrian_pound",
+   "name": "Syrian pound",
+   "aliases": [
+    "Syrian lira",
+    "new Syrian pound"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "west_african_cfa_franc",
+   "name": "West African CFA franc",
+   "aliases": [
+    "XOF",
+    "West African franc",
+    "franc CFA BCEAO"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "central_african_cfa_franc",
+   "name": "Central African CFA franc",
+   "aliases": [
+    "XAF",
+    "Central African franc",
+    "franc CFA BEAC"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cfa_franc",
+   "name": "CFA franc",
+   "aliases": [
+    "franc CFA",
+    "CFA"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cfp_franc",
+   "name": "CFP franc",
+   "aliases": [
+    "Pacific franc",
+    "franc Pacifique",
+    "XPF",
+    "French Pacific franc"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "comorian_franc",
+   "name": "Comorian franc",
+   "aliases": [
+    "Comoros franc"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "congolese_franc",
+   "name": "Congolese franc",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "burundian_franc",
+   "name": "Burundian franc",
+   "aliases": [
+    "Burundi franc"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rwandan_franc",
+   "name": "Rwandan franc",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "guinean_franc",
+   "name": "Guinean franc",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "angolan_kwanza",
+   "name": "Angolan kwanza",
+   "aliases": [
+    "kwanza"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zambian_kwacha",
+   "name": "Zambian kwacha",
+   "aliases": [
+    "Zambia kwacha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "malawian_kwacha",
+   "name": "Malawian kwacha",
+   "aliases": [
+    "Malawi kwacha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mozambican_metical",
+   "name": "Mozambican metical",
+   "aliases": [
+    "metical",
+    "meticais"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "botswana_pula",
+   "name": "Botswana pula",
+   "aliases": [
+    "pula"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "namibian_dollar",
+   "name": "Namibian dollar",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lesotho_loti",
+   "name": "Lesotho loti",
+   "aliases": [
+    "loti",
+    "maloti"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "swazi_lilangeni",
+   "name": "Swazi lilangeni",
+   "aliases": [
+    "lilangeni",
+    "emalangeni",
+    "Eswatini lilangeni"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "malagasy_ariary",
+   "name": "Malagasy ariary",
+   "aliases": [
+    "ariary"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mauritanian_ouguiya",
+   "name": "Mauritanian ouguiya",
+   "aliases": [
+    "ouguiya"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gambian_dalasi",
+   "name": "Gambian dalasi",
+   "aliases": [
+    "dalasi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sierra_leonean_leone",
+   "name": "Sierra Leonean leone",
+   "aliases": [
+    "leone"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "liberian_dollar",
+   "name": "Liberian dollar",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cape_verdean_escudo",
+   "name": "Cape Verdean escudo",
+   "aliases": [
+    "Cape Verde escudo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sao_tome_and_principe_dobra",
+   "name": "São Tomé and Príncipe dobra",
+   "aliases": [
+    "dobra"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zimbabwe_gold",
+   "name": "Zimbabwe Gold",
+   "aliases": [
+    "ZiG",
+    "Zimbabwe gold dollar",
+    "ZWG"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "peruvian_sol",
+   "name": "Peruvian sol",
+   "aliases": [
+    "sol",
+    "nuevo sol",
+    "Peruvian nuevo sol"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bolivian_boliviano",
+   "name": "Bolivian boliviano",
+   "aliases": [
+    "boliviano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "paraguayan_guarani",
+   "name": "Paraguayan guaraní",
+   "aliases": [
+    "guarani"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "venezuelan_bolivar",
+   "name": "Venezuelan bolívar",
+   "aliases": [
+    "bolívar",
+    "bolívar digital",
+    "bolívar soberano",
+    "sovereign bolívar",
+    "digital bolívar"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "guatemalan_quetzal",
+   "name": "Guatemalan quetzal",
+   "aliases": [
+    "quetzal"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "honduran_lempira",
+   "name": "Honduran lempira",
+   "aliases": [
+    "lempira"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nicaraguan_cordoba",
+   "name": "Nicaraguan córdoba",
+   "aliases": [
+    "córdoba"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "costa_rican_colon",
+   "name": "Costa Rican colón",
+   "aliases": [
+    "colón",
+    "Costa Rica colon"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "panamanian_balboa",
+   "name": "Panamanian balboa",
+   "aliases": [
+    "balboa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "haitian_gourde",
+   "name": "Haitian gourde",
+   "aliases": [
+    "gourde"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jamaican_dollar",
+   "name": "Jamaican dollar",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bahamian_dollar",
+   "name": "Bahamian dollar",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "barbadian_dollar",
+   "name": "Barbadian dollar",
+   "aliases": [
+    "Barbados dollar"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "belize_dollar",
+   "name": "Belize dollar",
+   "aliases": [
+    "Belizean dollar"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "trinidad_and_tobago_dollar",
+   "name": "Trinidad and Tobago dollar",
+   "aliases": [
+    "TT dollar",
+    "Trinidadian dollar"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "guyanese_dollar",
+   "name": "Guyanese dollar",
+   "aliases": [
+    "Guyana dollar"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "surinamese_dollar",
+   "name": "Surinamese dollar",
+   "aliases": [
+    "Suriname dollar"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eastern_caribbean_dollar",
+   "name": "Eastern Caribbean dollar",
+   "aliases": [
+    "EC dollar",
+    "East Caribbean dollar",
+    "XCD"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cayman_islands_dollar",
+   "name": "Cayman Islands dollar",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bermudian_dollar",
+   "name": "Bermudian dollar",
+   "aliases": [
+    "Bermuda dollar"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "aruban_florin",
+   "name": "Aruban florin",
+   "aliases": [
+    "Aruban guilder"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "caribbean_guilder",
+   "name": "Caribbean guilder",
+   "aliases": [
+    "Caribbean gulden",
+    "XCG"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fijian_dollar",
+   "name": "Fijian dollar",
+   "aliases": [
+    "Fiji dollar"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "papua_new_guinean_kina",
+   "name": "Papua New Guinean kina",
+   "aliases": [
+    "kina"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "solomon_islands_dollar",
+   "name": "Solomon Islands dollar",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "vanuatu_vatu",
+   "name": "Vanuatu vatu",
+   "aliases": [
+    "vatu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "samoan_tala",
+   "name": "Samoan tālā",
+   "aliases": [
+    "tala"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tongan_pa_anga",
+   "name": "Tongan paʻanga",
+   "aliases": [
+    "pa'anga"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kiribati_dollar",
+   "name": "Kiribati dollar",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tuvaluan_dollar",
+   "name": "Tuvaluan dollar",
+   "aliases": [
+    "Tuvalu dollar"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cook_islands_dollar",
+   "name": "Cook Islands dollar",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "faroese_krona",
+   "name": "Faroese króna",
+   "aliases": [
+    "Faroese krone"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gibraltar_pound",
+   "name": "Gibraltar pound",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "falkland_islands_pound",
+   "name": "Falkland Islands pound",
+   "aliases": [
+    "Falklands pound"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "saint_helena_pound",
+   "name": "Saint Helena pound",
+   "aliases": [
+    "St Helena pound"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "guernsey_pound",
+   "name": "Guernsey pound",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jersey_pound",
+   "name": "Jersey pound",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "manx_pound",
+   "name": "Manx pound",
+   "aliases": [
+    "Isle of Man pound"
+   ],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Bitcoin",
+   "note": "cryptocurrency"
+  },
+  {
+   "name": "Ethereum",
+   "note": "cryptocurrency"
+  },
+  {
+   "name": "Ether",
+   "note": "cryptocurrency"
+  },
+  {
+   "name": "Dogecoin",
+   "note": "cryptocurrency"
+  },
+  {
+   "name": "Litecoin",
+   "note": "cryptocurrency"
+  },
+  {
+   "name": "Tether",
+   "note": "cryptocurrency (stablecoin)"
+  },
+  {
+   "name": "USDT",
+   "note": "cryptocurrency (stablecoin)"
+  },
+  {
+   "name": "USDC",
+   "note": "cryptocurrency (stablecoin)"
+  },
+  {
+   "name": "Solana",
+   "note": "cryptocurrency"
+  },
+  {
+   "name": "XRP",
+   "note": "cryptocurrency"
+  },
+  {
+   "name": "Ripple",
+   "note": "cryptocurrency"
+  },
+  {
+   "name": "Cardano",
+   "note": "cryptocurrency"
+  },
+  {
+   "name": "Monero",
+   "note": "cryptocurrency"
+  },
+  {
+   "name": "Shiba Inu",
+   "note": "cryptocurrency"
+  },
+  {
+   "name": "Petro",
+   "note": "defunct Venezuelan cryptocurrency"
+  },
+  {
+   "name": "Bulgarian lev",
+   "note": "replaced by the euro in 2026"
+  },
+  {
+   "name": "Lev",
+   "note": "Bulgarian lev, replaced by the euro in 2026"
+  },
+  {
+   "name": "Croatian kuna",
+   "note": "replaced by the euro in 2023"
+  },
+  {
+   "name": "Kuna",
+   "note": "Croatian kuna, replaced by the euro in 2023"
+  },
+  {
+   "name": "Deutsche Mark",
+   "note": "replaced by the euro"
+  },
+  {
+   "name": "German mark",
+   "note": "replaced by the euro"
+  },
+  {
+   "name": "Reichsmark",
+   "note": "historic German currency"
+  },
+  {
+   "name": "East German mark",
+   "note": "historic currency"
+  },
+  {
+   "name": "French franc",
+   "note": "replaced by the euro"
+  },
+  {
+   "name": "Belgian franc",
+   "note": "replaced by the euro"
+  },
+  {
+   "name": "Luxembourg franc",
+   "note": "replaced by the euro"
+  },
+  {
+   "name": "Italian lira",
+   "note": "replaced by the euro"
+  },
+  {
+   "name": "Maltese lira",
+   "note": "replaced by the euro"
+  },
+  {
+   "name": "Spanish peseta",
+   "note": "replaced by the euro"
+  },
+  {
+   "name": "Peseta",
+   "note": "Spanish peseta, replaced by the euro"
+  },
+  {
+   "name": "Portuguese escudo",
+   "note": "replaced by the euro"
+  },
+  {
+   "name": "Dutch guilder",
+   "note": "replaced by the euro"
+  },
+  {
+   "name": "Austrian schilling",
+   "note": "replaced by the euro"
+  },
+  {
+   "name": "Schilling",
+   "note": "Austrian schilling, replaced by the euro"
+  },
+  {
+   "name": "Greek drachma",
+   "note": "replaced by the euro"
+  },
+  {
+   "name": "Drachma",
+   "note": "Greek drachma, replaced by the euro"
+  },
+  {
+   "name": "Finnish markka",
+   "note": "replaced by the euro"
+  },
+  {
+   "name": "Markka",
+   "note": "Finnish markka, replaced by the euro"
+  },
+  {
+   "name": "Irish pound",
+   "note": "replaced by the euro"
+  },
+  {
+   "name": "Punt",
+   "note": "Irish pound, replaced by the euro"
+  },
+  {
+   "name": "Slovenian tolar",
+   "note": "replaced by the euro"
+  },
+  {
+   "name": "Tolar",
+   "note": "Slovenian tolar, replaced by the euro"
+  },
+  {
+   "name": "Cypriot pound",
+   "note": "replaced by the euro"
+  },
+  {
+   "name": "Slovak koruna",
+   "note": "replaced by the euro"
+  },
+  {
+   "name": "Estonian kroon",
+   "note": "replaced by the euro"
+  },
+  {
+   "name": "Kroon",
+   "note": "Estonian kroon, replaced by the euro"
+  },
+  {
+   "name": "Latvian lats",
+   "note": "replaced by the euro"
+  },
+  {
+   "name": "Lats",
+   "note": "Latvian lats, replaced by the euro"
+  },
+  {
+   "name": "Lithuanian litas",
+   "note": "replaced by the euro"
+  },
+  {
+   "name": "Litas",
+   "note": "Lithuanian litas, replaced by the euro"
+  },
+  {
+   "name": "Soviet ruble",
+   "note": "historic currency"
+  },
+  {
+   "name": "Yugoslav dinar",
+   "note": "historic currency"
+  },
+  {
+   "name": "Czechoslovak koruna",
+   "note": "historic currency"
+  },
+  {
+   "name": "Zimbabwean dollar",
+   "note": "replaced by Zimbabwe Gold (ZiG) in 2024"
+  },
+  {
+   "name": "Zimbabwe dollar",
+   "note": "replaced by Zimbabwe Gold (ZiG) in 2024"
+  },
+  {
+   "name": "RTGS dollar",
+   "note": "former Zimbabwean currency"
+  },
+  {
+   "name": "Cuban convertible peso",
+   "note": "abolished in 2021"
+  },
+  {
+   "name": "CUC",
+   "note": "Cuban convertible peso, abolished in 2021"
+  },
+  {
+   "name": "Netherlands Antillean guilder",
+   "note": "replaced by the Caribbean guilder in 2025"
+  },
+  {
+   "name": "Antillean guilder",
+   "note": "replaced by the Caribbean guilder in 2025"
+  },
+  {
+   "name": "Bolívar fuerte",
+   "note": "former Venezuelan currency"
+  },
+  {
+   "name": "Ecuadorian sucre",
+   "note": "replaced by the US dollar in 2000"
+  },
+  {
+   "name": "Sucre",
+   "note": "Ecuadorian sucre, replaced by the US dollar"
+  },
+  {
+   "name": "Zaire",
+   "note": "former Zairean currency"
+  },
+  {
+   "name": "Zairean zaire",
+   "note": "former currency"
+  },
+  {
+   "name": "Rhodesian dollar",
+   "note": "historic currency"
+  },
+  {
+   "name": "Austral",
+   "note": "former Argentine currency"
+  },
+  {
+   "name": "Inti",
+   "note": "former Peruvian currency"
+  },
+  {
+   "name": "Cruzeiro",
+   "note": "former Brazilian currency"
+  },
+  {
+   "name": "Cruzado",
+   "note": "former Brazilian currency"
+  },
+  {
+   "name": "Chilean escudo",
+   "note": "former Chilean currency"
+  },
+  {
+   "name": "Ottoman lira",
+   "note": "historic currency"
+  },
+  {
+   "name": "Piastre",
+   "note": "historic or subunit"
+  },
+  {
+   "name": "Ducat",
+   "note": "historic coin"
+  },
+  {
+   "name": "Doubloon",
+   "note": "historic coin"
+  },
+  {
+   "name": "Denarius",
+   "note": "ancient Roman coin"
+  },
+  {
+   "name": "Sestertius",
+   "note": "ancient Roman coin"
+  },
+  {
+   "name": "Solidus",
+   "note": "ancient coin"
+  },
+  {
+   "name": "Groat",
+   "note": "historic English coin"
+  },
+  {
+   "name": "Guinea",
+   "note": "historic British coin"
+  },
+  {
+   "name": "Farthing",
+   "note": "historic British coin"
+  },
+  {
+   "name": "Sovereign",
+   "note": "gold bullion coin, not a currency"
+  },
+  {
+   "name": "Krugerrand",
+   "note": "gold bullion coin, not a currency"
+  },
+  {
+   "name": "Thaler",
+   "note": "historic currency"
+  },
+  {
+   "name": "Taler",
+   "note": "historic currency"
+  },
+  {
+   "name": "Scottish pound",
+   "note": "Scottish banknotes are pound sterling"
+  },
+  {
+   "name": "Northern Irish pound",
+   "note": "Ulster banknotes are pound sterling"
+  },
+  {
+   "name": "Welsh pound",
+   "note": "not a currency"
+  },
+  {
+   "name": "Kosovar euro",
+   "note": "Kosovo uses the euro"
+  },
+  {
+   "name": "Montenegrin euro",
+   "note": "Montenegro uses the euro"
+  },
+  {
+   "name": "Ecuadorian dollar",
+   "note": "Ecuador uses the US dollar"
+  },
+  {
+   "name": "Salvadoran dollar",
+   "note": "El Salvador uses the US dollar"
+  },
+  {
+   "name": "Panamanian dollar",
+   "note": "Panama uses the balboa and US dollar"
+  },
+  {
+   "name": "Greek euro",
+   "note": "Greece uses the euro"
+  },
+  {
+   "name": "Palestinian pound",
+   "note": "historic currency"
+  },
+  {
+   "name": "Palestinian dinar",
+   "note": "not issued"
+  },
+  {
+   "name": "Kurdish dinar",
+   "note": "not a current currency"
+  },
+  {
+   "name": "Biafran pound",
+   "note": "historic currency"
+  },
+  {
+   "name": "Confederate dollar",
+   "note": "historic currency"
+  },
+  {
+   "name": "Continental",
+   "note": "historic currency"
+  },
+  {
+   "name": "Wampum",
+   "note": "historic shell money"
+  },
+  {
+   "name": "Cowrie",
+   "note": "historic shell money"
+  },
+  {
+   "name": "Rai stones",
+   "note": "traditional stone money"
+  },
+  {
+   "name": "Tally stick",
+   "note": "not a currency"
+  },
+  {
+   "name": "Gold",
+   "note": "a commodity"
+  },
+  {
+   "name": "Silver",
+   "note": "a commodity"
+  },
+  {
+   "name": "SDR",
+   "note": "IMF unit of account, not a currency"
+  },
+  {
+   "name": "Special drawing rights",
+   "note": "IMF unit of account, not a currency"
+  },
+  {
+   "name": "ECU",
+   "note": "European Currency Unit, a basket unit, replaced by the euro"
+  },
+  {
+   "name": "Eco",
+   "note": "planned West African currency, not launched"
+  },
+  {
+   "name": "Afro",
+   "note": "proposed currency"
+  },
+  {
+   "name": "Amero",
+   "note": "hypothetical currency"
+  },
+  {
+   "name": "Gulf dinar",
+   "note": "proposed currency"
+  },
+  {
+   "name": "Khaleeji",
+   "note": "proposed currency"
+  },
+  {
+   "name": "Cent",
+   "note": "a subunit"
+  },
+  {
+   "name": "Penny",
+   "note": "a subunit"
+  },
+  {
+   "name": "Pence",
+   "note": "a subunit"
+  },
+  {
+   "name": "Nickel",
+   "note": "a coin"
+  },
+  {
+   "name": "Dime",
+   "note": "a coin"
+  },
+  {
+   "name": "Quarter",
+   "note": "a coin"
+  },
+  {
+   "name": "Kopek",
+   "note": "a subunit of the ruble"
+  },
+  {
+   "name": "Kopeck",
+   "note": "a subunit of the ruble"
+  },
+  {
+   "name": "Paisa",
+   "note": "a subunit of the rupee"
+  },
+  {
+   "name": "Centavo",
+   "note": "a subunit"
+  },
+  {
+   "name": "Centime",
+   "note": "a subunit"
+  },
+  {
+   "name": "Sen",
+   "note": "a subunit"
+  },
+  {
+   "name": "Fen",
+   "note": "a subunit of the yuan"
+  },
+  {
+   "name": "Jiao",
+   "note": "a subunit of the yuan"
+  },
+  {
+   "name": "Halala",
+   "note": "a subunit"
+  },
+  {
+   "name": "Fils",
+   "note": "a subunit"
+  },
+  {
+   "name": "Øre",
+   "note": "a subunit"
+  },
+  {
+   "name": "Ore",
+   "note": "a subunit"
+  },
+  {
+   "name": "Grosz",
+   "note": "a subunit of the złoty"
+  },
+  {
+   "name": "Groschen",
+   "note": "historic subunit"
+  },
+  {
+   "name": "Pfennig",
+   "note": "historic subunit"
+  },
+  {
+   "name": "Satang",
+   "note": "a subunit of the baht"
+  },
+  {
+   "name": "Kobo",
+   "note": "a subunit of the naira"
+  },
+  {
+   "name": "Pesewa",
+   "note": "a subunit of the cedi"
+  },
+  {
+   "name": "Tambala",
+   "note": "a subunit of the kwacha"
+  },
+  {
+   "name": "Tetri",
+   "note": "a subunit of the lari"
+  },
+  {
+   "name": "Luma",
+   "note": "a subunit of the dram"
+  },
+  {
+   "name": "Qəpik",
+   "note": "a subunit of the manat"
+  },
+  {
+   "name": "Tiyn",
+   "note": "a subunit"
+  },
+  {
+   "name": "Stotinka",
+   "note": "former subunit of the lev"
+  },
+  {
+   "name": "Bani",
+   "note": "a subunit of the leu"
+  },
+  {
+   "name": "Lipa",
+   "note": "former subunit of the kuna"
+  },
+  {
+   "name": "Agora",
+   "note": "a subunit of the shekel"
+  },
+  {
+   "name": "Euro cent",
+   "note": "a subunit"
+  },
+  {
+   "name": "Toonie",
+   "note": "a coin"
+  },
+  {
+   "name": "Money",
+   "note": "not a specific currency"
+  },
+  {
+   "name": "Cash",
+   "note": "not a specific currency"
+  },
+  {
+   "name": "Coin",
+   "note": "not a specific currency"
+  },
+  {
+   "name": "V-Bucks",
+   "note": "video game currency"
+  },
+  {
+   "name": "Robux",
+   "note": "video game currency"
+  },
+  {
+   "name": "Gil",
+   "note": "fictional currency"
+  },
+  {
+   "name": "Galleon",
+   "note": "fictional currency"
+  },
+  {
+   "name": "Credits",
+   "note": "fictional currency"
+  },
+  {
+   "name": "Monopoly money",
+   "note": "toy money"
+  },
+  {
+   "name": "Simoleon",
+   "note": "fictional currency"
+  },
+  {
+   "name": "Linden dollar",
+   "note": "virtual currency"
+  },
+  {
+   "name": "Air miles",
+   "note": "not a currency"
+  }
+ ],
+ "unsure": [
+  "Toman",
+  "Dinar",
+  "Franc",
+  "Krone",
+  "Shilling",
+  "Kwacha",
+  "Niue dollar",
+  "Pitcairn Islands dollar",
+  "Abkhazian apsar",
+  "Sahrawi peseta",
+  "Transnistrian ruble",
+  "Somaliland shilling",
+  "Salvadoran colón"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_circulating_currencies",
+  "https://en.wikipedia.org/wiki/ISO_4217",
+  "https://www.intellinews.com/iran-to-phase-out-old-rial-by-2030-in-four-zero-redenomination-427812/",
+  "https://www.aljazeera.com/economy/2026/1/5/syrias-new-currency-removes-al-assad-family-images-seeks-to-boost-economy"
+ ]
+}

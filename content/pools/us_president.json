@@ -1,0 +1,914 @@
+{
+ "promptId": "us_president",
+ "entries": [
+  {
+   "id": "george_washington",
+   "name": "George Washington",
+   "aliases": [
+    "Washington",
+    "G. Washington",
+    "Geo Washington",
+    "George Washinton"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "john_adams",
+   "name": "John Adams",
+   "aliases": [
+    "John Adams Sr.",
+    "Adams Sr",
+    "President John Adams"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "thomas_jefferson",
+   "name": "Thomas Jefferson",
+   "aliases": [
+    "Jefferson",
+    "Tom Jefferson",
+    "Thomas Jeffersen"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "james_madison",
+   "name": "James Madison",
+   "aliases": [
+    "Madison",
+    "Jimmy Madison"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "james_monroe",
+   "name": "James Monroe",
+   "aliases": [
+    "Monroe"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "john_quincy_adams",
+   "name": "John Quincy Adams",
+   "aliases": [
+    "JQA",
+    "J. Q. Adams",
+    "John Q. Adams",
+    "Adams Jr"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "andrew_jackson",
+   "name": "Andrew Jackson",
+   "aliases": [
+    "Jackson",
+    "Old Hickory",
+    "Andy Jackson"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "martin_van_buren",
+   "name": "Martin Van Buren",
+   "aliases": [
+    "Van Buren",
+    "Little Magician"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "william_henry_harrison",
+   "name": "William Henry Harrison",
+   "aliases": [
+    "W. H. Harrison",
+    "Tippecanoe",
+    "Old Tippecanoe",
+    "William H. Harrison"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "john_tyler",
+   "name": "John Tyler",
+   "aliases": [
+    "Tyler"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "james_k_polk",
+   "name": "James K. Polk",
+   "aliases": [
+    "Polk",
+    "James Polk",
+    "James Knox Polk"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "zachary_taylor",
+   "name": "Zachary Taylor",
+   "aliases": [
+    "Taylor",
+    "Zachery Taylor",
+    "Zack Taylor",
+    "Old Rough and Ready"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "millard_fillmore",
+   "name": "Millard Fillmore",
+   "aliases": [
+    "Fillmore",
+    "Milliard Fillmore"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "franklin_pierce",
+   "name": "Franklin Pierce",
+   "aliases": [
+    "Pierce",
+    "Frank Pierce"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "james_buchanan",
+   "name": "James Buchanan",
+   "aliases": [
+    "Buchanan"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "abraham_lincoln",
+   "name": "Abraham Lincoln",
+   "aliases": [
+    "Lincoln",
+    "Abe Lincoln",
+    "Honest Abe",
+    "Abraham Lincon"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "andrew_johnson",
+   "name": "Andrew Johnson",
+   "aliases": [
+    "Andy Johnson"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ulysses_s_grant",
+   "name": "Ulysses S. Grant",
+   "aliases": [
+    "Grant",
+    "Ulysses Grant",
+    "U. S. Grant",
+    "Hiram Ulysses Grant"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "rutherford_b_hayes",
+   "name": "Rutherford B. Hayes",
+   "aliases": [
+    "Hayes",
+    "Rutherford Hayes",
+    "Rutherford Birchard Hayes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "james_a_garfield",
+   "name": "James A. Garfield",
+   "aliases": [
+    "Garfield",
+    "James Garfield",
+    "James Abram Garfield"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chester_a_arthur",
+   "name": "Chester A. Arthur",
+   "aliases": [
+    "Arthur",
+    "Chester Arthur",
+    "Chester Alan Arthur"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "grover_cleveland",
+   "name": "Grover Cleveland",
+   "aliases": [
+    "Cleveland",
+    "Stephen Grover Cleveland"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "benjamin_harrison",
+   "name": "Benjamin Harrison",
+   "aliases": [
+    "Ben Harrison",
+    "Benjamin Harrisson"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "william_mckinley",
+   "name": "William McKinley",
+   "aliases": [
+    "McKinley",
+    "William Mckinly",
+    "Bill McKinley"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "theodore_roosevelt",
+   "name": "Theodore Roosevelt",
+   "aliases": [
+    "Teddy Roosevelt",
+    "TR",
+    "Theodore Roosevelt Jr.",
+    "Teddy Roosvelt",
+    "Theodore Rosevelt"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "william_howard_taft",
+   "name": "William Howard Taft",
+   "aliases": [
+    "Taft",
+    "William Taft",
+    "Bill Taft"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "woodrow_wilson",
+   "name": "Woodrow Wilson",
+   "aliases": [
+    "Wilson",
+    "Thomas Woodrow Wilson"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "warren_g_harding",
+   "name": "Warren G. Harding",
+   "aliases": [
+    "Harding",
+    "Warren Harding",
+    "Warren Gamaliel Harding"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "calvin_coolidge",
+   "name": "Calvin Coolidge",
+   "aliases": [
+    "Coolidge",
+    "Silent Cal",
+    "John Calvin Coolidge",
+    "Cal Coolidge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "herbert_hoover",
+   "name": "Herbert Hoover",
+   "aliases": [
+    "Hoover",
+    "Herbert Clark Hoover",
+    "Herb Hoover"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "franklin_d_roosevelt",
+   "name": "Franklin D. Roosevelt",
+   "aliases": [
+    "FDR",
+    "Franklin Roosevelt",
+    "Franklin Delano Roosevelt",
+    "F. D. Roosevelt",
+    "Franklin D Roosvelt"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "harry_s_truman",
+   "name": "Harry S. Truman",
+   "aliases": [
+    "Truman",
+    "Harry Truman"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "dwight_d_eisenhower",
+   "name": "Dwight D. Eisenhower",
+   "aliases": [
+    "Eisenhower",
+    "Ike",
+    "Dwight Eisenhower",
+    "Dwight David Eisenhower",
+    "Eisenhauer",
+    "Eisenhour"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "john_f_kennedy",
+   "name": "John F. Kennedy",
+   "aliases": [
+    "JFK",
+    "Kennedy",
+    "John Kennedy",
+    "John Fitzgerald Kennedy",
+    "Jack Kennedy"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "lyndon_b_johnson",
+   "name": "Lyndon B. Johnson",
+   "aliases": [
+    "LBJ",
+    "Lyndon Johnson",
+    "Lyndon Baines Johnson"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "richard_nixon",
+   "name": "Richard Nixon",
+   "aliases": [
+    "Nixon",
+    "Richard M. Nixon",
+    "Richard Milhous Nixon",
+    "Dick Nixon",
+    "Tricky Dick"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "gerald_ford",
+   "name": "Gerald Ford",
+   "aliases": [
+    "Ford",
+    "Gerald R. Ford",
+    "Gerry Ford",
+    "Gerald Rudolph Ford",
+    "Jerry Ford"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "jimmy_carter",
+   "name": "Jimmy Carter",
+   "aliases": [
+    "Carter",
+    "James Earl Carter",
+    "James Carter",
+    "James Earl Carter Jr."
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ronald_reagan",
+   "name": "Ronald Reagan",
+   "aliases": [
+    "Reagan",
+    "Ronnie Reagan",
+    "Ronald Wilson Reagan",
+    "The Gipper",
+    "Ronald Regan"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "george_h_w_bush",
+   "name": "George H. W. Bush",
+   "aliases": [
+    "Bush Sr",
+    "George Bush Sr",
+    "Bush 41",
+    "George Herbert Walker Bush",
+    "Bush Senior",
+    "Poppy Bush",
+    "H. W. Bush"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bill_clinton",
+   "name": "Bill Clinton",
+   "aliases": [
+    "Clinton",
+    "William Jefferson Clinton",
+    "William Clinton",
+    "Billy Clinton"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "george_w_bush",
+   "name": "George W. Bush",
+   "aliases": [
+    "Dubya",
+    "Bush Jr",
+    "George Bush Jr",
+    "Bush 43",
+    "GWB",
+    "W. Bush",
+    "George Walker Bush",
+    "Bush Junior"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "barack_obama",
+   "name": "Barack Obama",
+   "aliases": [
+    "Obama",
+    "Barack Hussein Obama",
+    "Barak Obama",
+    "Barrack Obama"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "donald_trump",
+   "name": "Donald Trump",
+   "aliases": [
+    "Trump",
+    "Donald J. Trump",
+    "Donald John Trump",
+    "DJT",
+    "Donald Trump Sr"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "joe_biden",
+   "name": "Joe Biden",
+   "aliases": [
+    "Biden",
+    "Joseph Biden",
+    "Joseph R. Biden",
+    "Joseph Robinette Biden",
+    "Joe Bidden"
+   ],
+   "fam": 4
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Alexander Hamilton",
+   "note": "Treasury Secretary, never president"
+  },
+  {
+   "name": "Benjamin Franklin",
+   "note": "Founding Father, never president"
+  },
+  {
+   "name": "Ben Franklin",
+   "note": "Founding Father, never president"
+  },
+  {
+   "name": "John Hancock",
+   "note": "President of the Continental Congress, not of the United States"
+  },
+  {
+   "name": "John Hanson",
+   "note": "President of the Congress under the Articles of Confederation, not US president"
+  },
+  {
+   "name": "Peyton Randolph",
+   "note": "President of the Continental Congress, not US president"
+  },
+  {
+   "name": "Jefferson Davis",
+   "note": "President of the Confederate States, not the United States"
+  },
+  {
+   "name": "Sam Houston",
+   "note": "President of the Republic of Texas, not the US"
+  },
+  {
+   "name": "David Rice Atchison",
+   "note": "the 'president for one day' story is a myth; he never served"
+  },
+  {
+   "name": "Hillary Clinton",
+   "note": "lost the 2016 election; never president"
+  },
+  {
+   "name": "Al Gore",
+   "note": "vice president; lost the 2000 election"
+  },
+  {
+   "name": "Dick Cheney",
+   "note": "vice president only"
+  },
+  {
+   "name": "Kamala Harris",
+   "note": "vice president; lost the 2024 election"
+  },
+  {
+   "name": "Mike Pence",
+   "note": "vice president only"
+  },
+  {
+   "name": "JD Vance",
+   "note": "vice president, not president"
+  },
+  {
+   "name": "Aaron Burr",
+   "note": "vice president only"
+  },
+  {
+   "name": "John C. Calhoun",
+   "note": "vice president only"
+  },
+  {
+   "name": "Hubert Humphrey",
+   "note": "vice president only"
+  },
+  {
+   "name": "Walter Mondale",
+   "note": "vice president only"
+  },
+  {
+   "name": "Nelson Rockefeller",
+   "note": "vice president only"
+  },
+  {
+   "name": "Dan Quayle",
+   "note": "vice president only"
+  },
+  {
+   "name": "Spiro Agnew",
+   "note": "vice president only"
+  },
+  {
+   "name": "Henry Wallace",
+   "note": "vice president only"
+  },
+  {
+   "name": "George Clinton",
+   "note": "vice president, not president"
+  },
+  {
+   "name": "Elbridge Gerry",
+   "note": "vice president only"
+  },
+  {
+   "name": "John Nance Garner",
+   "note": "vice president only"
+  },
+  {
+   "name": "Henry Clay",
+   "note": "Speaker and senator; never president"
+  },
+  {
+   "name": "Daniel Webster",
+   "note": "Secretary of State; never president"
+  },
+  {
+   "name": "Robert F. Kennedy",
+   "note": "Attorney General and senator; never president"
+  },
+  {
+   "name": "Bobby Kennedy",
+   "note": "Robert F. Kennedy, never president"
+  },
+  {
+   "name": "Ted Kennedy",
+   "note": "senator, never president"
+  },
+  {
+   "name": "Robert F. Kennedy Jr.",
+   "note": "never president"
+  },
+  {
+   "name": "John Jay",
+   "note": "Chief Justice, never president"
+  },
+  {
+   "name": "Patrick Henry",
+   "note": "Founding Father, never president"
+  },
+  {
+   "name": "Thomas Paine",
+   "note": "writer, never president"
+  },
+  {
+   "name": "Paul Revere",
+   "note": "patriot, never president"
+  },
+  {
+   "name": "Benedict Arnold",
+   "note": "general, never president"
+  },
+  {
+   "name": "Robert E. Lee",
+   "note": "Confederate general"
+  },
+  {
+   "name": "Bernie Sanders",
+   "note": "senator, never president"
+  },
+  {
+   "name": "Mitt Romney",
+   "note": "lost the 2012 election"
+  },
+  {
+   "name": "John McCain",
+   "note": "lost the 2008 election"
+  },
+  {
+   "name": "John Kerry",
+   "note": "lost the 2004 election"
+  },
+  {
+   "name": "Ross Perot",
+   "note": "independent candidate, never president"
+  },
+  {
+   "name": "Ralph Nader",
+   "note": "candidate, never president"
+  },
+  {
+   "name": "Barry Goldwater",
+   "note": "lost the 1964 election"
+  },
+  {
+   "name": "Adlai Stevenson",
+   "note": "lost the 1952 and 1956 elections"
+  },
+  {
+   "name": "Thomas Dewey",
+   "note": "lost the 1944 and 1948 elections"
+  },
+  {
+   "name": "Wendell Willkie",
+   "note": "lost the 1940 election"
+  },
+  {
+   "name": "Al Smith",
+   "note": "lost the 1928 election"
+  },
+  {
+   "name": "William Jennings Bryan",
+   "note": "lost three elections"
+  },
+  {
+   "name": "Michael Dukakis",
+   "note": "lost the 1988 election"
+  },
+  {
+   "name": "Bob Dole",
+   "note": "lost the 1996 election"
+  },
+  {
+   "name": "Eleanor Roosevelt",
+   "note": "First Lady"
+  },
+  {
+   "name": "Michelle Obama",
+   "note": "First Lady"
+  },
+  {
+   "name": "Jill Biden",
+   "note": "First Lady"
+  },
+  {
+   "name": "Melania Trump",
+   "note": "First Lady"
+  },
+  {
+   "name": "Martha Washington",
+   "note": "First Lady"
+  },
+  {
+   "name": "Laura Bush",
+   "note": "First Lady"
+  },
+  {
+   "name": "Barbara Bush",
+   "note": "First Lady"
+  },
+  {
+   "name": "Nancy Reagan",
+   "note": "First Lady"
+  },
+  {
+   "name": "Jackie Kennedy",
+   "note": "First Lady"
+  },
+  {
+   "name": "Abigail Adams",
+   "note": "First Lady"
+  },
+  {
+   "name": "Dolley Madison",
+   "note": "First Lady"
+  },
+  {
+   "name": "Hunter Biden",
+   "note": "president's son"
+  },
+  {
+   "name": "Ivanka Trump",
+   "note": "president's daughter"
+  },
+  {
+   "name": "Donald Trump Jr.",
+   "note": "president's son, never president"
+  },
+  {
+   "name": "Jeb Bush",
+   "note": "governor, never president"
+  },
+  {
+   "name": "Nancy Pelosi",
+   "note": "Speaker of the House"
+  },
+  {
+   "name": "Mike Johnson",
+   "note": "Speaker of the House, never president"
+  },
+  {
+   "name": "Ron DeSantis",
+   "note": "governor, never president"
+  },
+  {
+   "name": "Nikki Haley",
+   "note": "candidate, never president"
+  },
+  {
+   "name": "Tim Walz",
+   "note": "vice-presidential candidate"
+  },
+  {
+   "name": "Rudy Giuliani",
+   "note": "mayor, never president"
+  },
+  {
+   "name": "Colin Powell",
+   "note": "Secretary of State"
+  },
+  {
+   "name": "Condoleezza Rice",
+   "note": "Secretary of State"
+  },
+  {
+   "name": "Elon Musk",
+   "note": "businessman, never president"
+  },
+  {
+   "name": "Martin Luther King Jr.",
+   "note": "civil rights leader"
+  },
+  {
+   "name": "Winston Churchill",
+   "note": "British prime minister"
+  },
+  {
+   "name": "Justin Trudeau",
+   "note": "Canadian prime minister"
+  },
+  {
+   "name": "Josiah Bartlet",
+   "note": "fictional president (The West Wing)"
+  },
+  {
+   "name": "Frank Underwood",
+   "note": "fictional president (House of Cards)"
+  },
+  {
+   "name": "Selina Meyer",
+   "note": "fictional president (Veep)"
+  },
+  {
+   "name": "Dwayne Elizondo Mountain Dew Herbert Camacho",
+   "note": "fictional president (Idiocracy)"
+  },
+  {
+   "name": "Lisa Simpson",
+   "note": "fictional"
+  },
+  {
+   "name": "Tom Kirkman",
+   "note": "fictional president (Designated Survivor)"
+  },
+  {
+   "name": "Thomas Edison",
+   "note": "inventor"
+  },
+  {
+   "name": "Andrew Carnegie",
+   "note": "industrialist"
+  },
+  {
+   "name": "George Mason",
+   "note": "Founding Father"
+  },
+  {
+   "name": "James Wilson",
+   "note": "Founding Father, never president"
+  },
+  {
+   "name": "John Marshall",
+   "note": "Chief Justice"
+  },
+  {
+   "name": "William Rehnquist",
+   "note": "Chief Justice"
+  },
+  {
+   "name": "Gouverneur Morris",
+   "note": "Founding Father"
+  },
+  {
+   "name": "Samuel Adams",
+   "note": "Founding Father, never president"
+  },
+  {
+   "name": "Sam Adams",
+   "note": "Founding Father, never president"
+  },
+  {
+   "name": "Charles Adams",
+   "note": "not a president"
+  },
+  {
+   "name": "Andrew Cuomo",
+   "note": "governor"
+  },
+  {
+   "name": "Pete Buttigieg",
+   "note": "candidate"
+  },
+  {
+   "name": "Joe Lieberman",
+   "note": "vice-presidential candidate"
+  },
+  {
+   "name": "Sarah Palin",
+   "note": "vice-presidential candidate"
+  },
+  {
+   "name": "Paul Ryan",
+   "note": "vice-presidential candidate"
+  },
+  {
+   "name": "Tim Kaine",
+   "note": "vice-presidential candidate"
+  },
+  {
+   "name": "Mike Bloomberg",
+   "note": "mayor, never president"
+  },
+  {
+   "name": "Lincoln Chafee",
+   "note": "senator, never president"
+  },
+  {
+   "name": "Washington Irving",
+   "note": "writer"
+  },
+  {
+   "name": "Kennedy Jr",
+   "note": "not a president"
+  },
+  {
+   "name": "Jefferson Smith",
+   "note": "fictional"
+  }
+ ],
+ "unsure": [
+  "Adams",
+  "Johnson",
+  "Harrison",
+  "Roosevelt",
+  "Bush",
+  "George Bush"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_presidents_of_the_United_States"
+ ]
+}

@@ -1,0 +1,496 @@
+{
+ "promptId": "south_american_country",
+ "entries": [
+  {
+   "id": "brazil",
+   "name": "Brazil",
+   "aliases": [
+    "Brasil",
+    "Brésil",
+    "Brasilien",
+    "Brasile",
+    "Federative Republic of Brazil",
+    "República Federativa do Brasil",
+    "Brazill"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "argentina",
+   "name": "Argentina",
+   "aliases": [
+    "Argentine",
+    "Argentinien",
+    "Argentine Republic",
+    "República Argentina",
+    "Argentinia"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "colombia",
+   "name": "Colombia",
+   "aliases": [
+    "Colombie",
+    "Kolumbien",
+    "Republic of Colombia",
+    "República de Colombia",
+    "Kolumbia"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "chile",
+   "name": "Chile",
+   "aliases": [
+    "Republic of Chile",
+    "República de Chile",
+    "Chilie"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "peru",
+   "name": "Peru",
+   "aliases": [
+    "Pérou",
+    "Republic of Peru",
+    "República del Perú"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "venezuela",
+   "name": "Venezuela",
+   "aliases": [
+    "Bolivarian Republic of Venezuela",
+    "República Bolivariana de Venezuela",
+    "Venezula",
+    "Venezuala"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "ecuador",
+   "name": "Ecuador",
+   "aliases": [
+    "Équateur",
+    "Equador",
+    "Republic of Ecuador",
+    "República del Ecuador"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "bolivia",
+   "name": "Bolivia",
+   "aliases": [
+    "Bolivie",
+    "Bolivien",
+    "Plurinational State of Bolivia",
+    "Estado Plurinacional de Bolivia"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "uruguay",
+   "name": "Uruguay",
+   "aliases": [
+    "Uruguai",
+    "Oriental Republic of Uruguay",
+    "República Oriental del Uruguay",
+    "Uraguay",
+    "Urugay"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "paraguay",
+   "name": "Paraguay",
+   "aliases": [
+    "Paraguai",
+    "Republic of Paraguay",
+    "República del Paraguay",
+    "Paraguy",
+    "Paragay"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "guyana",
+   "name": "Guyana",
+   "aliases": [
+    "Co-operative Republic of Guyana",
+    "British Guiana",
+    "Guyane britannique"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "suriname",
+   "name": "Suriname",
+   "aliases": [
+    "Surinam",
+    "Republic of Suriname",
+    "Dutch Guiana",
+    "Netherlands Guiana",
+    "Surinome"
+   ],
+   "fam": 2
+  }
+ ],
+ "rejects": [
+  {
+   "name": "French Guiana",
+   "note": "French overseas region, not a sovereign country"
+  },
+  {
+   "name": "Guyane",
+   "note": "French Guiana, an overseas region of France"
+  },
+  {
+   "name": "Guiana",
+   "note": "a region name; the countries are Guyana and Suriname, and French Guiana is French"
+  },
+  {
+   "name": "Guinea",
+   "note": "West African country"
+  },
+  {
+   "name": "Guinea-Bissau",
+   "note": "West African country"
+  },
+  {
+   "name": "Equatorial Guinea",
+   "note": "Central African country"
+  },
+  {
+   "name": "Falkland Islands",
+   "note": "British Overseas Territory"
+  },
+  {
+   "name": "Falklands",
+   "note": "British Overseas Territory"
+  },
+  {
+   "name": "Malvinas",
+   "note": "the Falkland Islands, a British Overseas Territory"
+  },
+  {
+   "name": "Islas Malvinas",
+   "note": "the Falkland Islands, a British Overseas Territory"
+  },
+  {
+   "name": "South Georgia",
+   "note": "British Overseas Territory"
+  },
+  {
+   "name": "South Georgia and the South Sandwich Islands",
+   "note": "British Overseas Territory"
+  },
+  {
+   "name": "Galápagos Islands",
+   "note": "part of Ecuador"
+  },
+  {
+   "name": "Galapagos",
+   "note": "part of Ecuador"
+  },
+  {
+   "name": "Easter Island",
+   "note": "part of Chile"
+  },
+  {
+   "name": "Rapa Nui",
+   "note": "Easter Island, part of Chile"
+  },
+  {
+   "name": "Tierra del Fuego",
+   "note": "region split between Argentina and Chile"
+  },
+  {
+   "name": "Patagonia",
+   "note": "region of Argentina and Chile"
+  },
+  {
+   "name": "Amazon",
+   "note": "rainforest and river, not a country"
+  },
+  {
+   "name": "Amazonia",
+   "note": "region, not a country"
+  },
+  {
+   "name": "Andes",
+   "note": "mountain range"
+  },
+  {
+   "name": "Atacama",
+   "note": "desert in Chile"
+  },
+  {
+   "name": "Gran Chaco",
+   "note": "region, not a country"
+  },
+  {
+   "name": "Aruba",
+   "note": "Dutch Caribbean constituent country, not sovereign"
+  },
+  {
+   "name": "Curaçao",
+   "note": "Dutch Caribbean constituent country, not sovereign"
+  },
+  {
+   "name": "Bonaire",
+   "note": "Dutch Caribbean special municipality"
+  },
+  {
+   "name": "Netherlands Antilles",
+   "note": "dissolved Dutch territory"
+  },
+  {
+   "name": "Panama",
+   "note": "Central America"
+  },
+  {
+   "name": "Costa Rica",
+   "note": "Central America"
+  },
+  {
+   "name": "Nicaragua",
+   "note": "Central America"
+  },
+  {
+   "name": "Honduras",
+   "note": "Central America"
+  },
+  {
+   "name": "Guatemala",
+   "note": "Central America"
+  },
+  {
+   "name": "El Salvador",
+   "note": "Central America"
+  },
+  {
+   "name": "Belize",
+   "note": "Central America"
+  },
+  {
+   "name": "Mexico",
+   "note": "North America"
+  },
+  {
+   "name": "Cuba",
+   "note": "Caribbean"
+  },
+  {
+   "name": "Dominican Republic",
+   "note": "Caribbean"
+  },
+  {
+   "name": "Haiti",
+   "note": "Caribbean"
+  },
+  {
+   "name": "Jamaica",
+   "note": "Caribbean"
+  },
+  {
+   "name": "Puerto Rico",
+   "note": "US territory in the Caribbean"
+  },
+  {
+   "name": "Barbados",
+   "note": "Caribbean"
+  },
+  {
+   "name": "Grenada",
+   "note": "Caribbean"
+  },
+  {
+   "name": "Bahamas",
+   "note": "Caribbean"
+  },
+  {
+   "name": "Saint Lucia",
+   "note": "Caribbean"
+  },
+  {
+   "name": "Saint Vincent and the Grenadines",
+   "note": "Caribbean"
+  },
+  {
+   "name": "Dominica",
+   "note": "Caribbean"
+  },
+  {
+   "name": "Antigua and Barbuda",
+   "note": "Caribbean"
+  },
+  {
+   "name": "Saint Kitts and Nevis",
+   "note": "Caribbean"
+  },
+  {
+   "name": "Gran Colombia",
+   "note": "former state dissolved in 1831"
+  },
+  {
+   "name": "Inca Empire",
+   "note": "historical empire"
+  },
+  {
+   "name": "New Granada",
+   "note": "historical state"
+  },
+  {
+   "name": "Spain",
+   "note": "Europe"
+  },
+  {
+   "name": "Portugal",
+   "note": "Europe"
+  },
+  {
+   "name": "South Africa",
+   "note": "Africa"
+  },
+  {
+   "name": "Sudan",
+   "note": "Africa"
+  },
+  {
+   "name": "South Sudan",
+   "note": "Africa"
+  },
+  {
+   "name": "Antarctica",
+   "note": "a continent"
+  },
+  {
+   "name": "Latin America",
+   "note": "a region"
+  },
+  {
+   "name": "Caribbean",
+   "note": "a region"
+  },
+  {
+   "name": "Central America",
+   "note": "a region"
+  },
+  {
+   "name": "Bogotá",
+   "note": "capital of Colombia, a city"
+  },
+  {
+   "name": "Lima",
+   "note": "capital of Peru, a city"
+  },
+  {
+   "name": "Buenos Aires",
+   "note": "capital of Argentina, a city"
+  },
+  {
+   "name": "Rio de Janeiro",
+   "note": "city in Brazil"
+  },
+  {
+   "name": "São Paulo",
+   "note": "city in Brazil"
+  },
+  {
+   "name": "Brasília",
+   "note": "capital of Brazil, a city"
+  },
+  {
+   "name": "Montevideo",
+   "note": "capital of Uruguay, a city"
+  },
+  {
+   "name": "Santiago",
+   "note": "capital of Chile, a city"
+  },
+  {
+   "name": "Quito",
+   "note": "capital of Ecuador, a city"
+  },
+  {
+   "name": "Caracas",
+   "note": "capital of Venezuela, a city"
+  },
+  {
+   "name": "La Paz",
+   "note": "seat of government of Bolivia, a city"
+  },
+  {
+   "name": "Sucre",
+   "note": "constitutional capital of Bolivia, a city"
+  },
+  {
+   "name": "Asunción",
+   "note": "capital of Paraguay, a city"
+  },
+  {
+   "name": "Georgetown",
+   "note": "capital of Guyana, a city"
+  },
+  {
+   "name": "Paramaribo",
+   "note": "capital of Suriname, a city"
+  },
+  {
+   "name": "Cayenne",
+   "note": "capital of French Guiana, a city"
+  },
+  {
+   "name": "Medellín",
+   "note": "city in Colombia"
+  },
+  {
+   "name": "Cusco",
+   "note": "city in Peru"
+  },
+  {
+   "name": "Machu Picchu",
+   "note": "Inca site in Peru"
+  },
+  {
+   "name": "Bolívar",
+   "note": "person, and a Venezuelan state"
+  },
+  {
+   "name": "Paraná",
+   "note": "river and Brazilian state"
+  },
+  {
+   "name": "Uruguay River",
+   "note": "river"
+  },
+  {
+   "name": "Guadeloupe",
+   "note": "French Caribbean region"
+  },
+  {
+   "name": "Martinique",
+   "note": "French Caribbean region"
+  },
+  {
+   "name": "Uganda",
+   "note": "Africa"
+  },
+  {
+   "name": "Paraguay River",
+   "note": "river"
+  }
+ ],
+ "unsure": [
+  "Trinidad and Tobago",
+  "Columbia"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/South_America",
+  "https://en.wikipedia.org/wiki/List_of_South_American_countries_by_population"
+ ]
+}

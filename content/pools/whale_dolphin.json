@@ -1,0 +1,1830 @@
+{
+ "promptId": "whale_dolphin",
+ "entries": [
+  {
+   "id": "blue_whale",
+   "name": "Blue whale",
+   "aliases": [
+    "Balaenoptera musculus",
+    "ballena azul",
+    "baleine bleue",
+    "Blauwal",
+    "baleia-azul",
+    "balenottera azzurra",
+    "sulphur-bottom whale",
+    "sulfur-bottom"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "orca",
+   "name": "Orca",
+   "aliases": [
+    "killer whale",
+    "Orcinus orca",
+    "orque",
+    "Schwertwal",
+    "épaulard",
+    "orka",
+    "baleia-assassina"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "humpback_whale",
+   "name": "Humpback whale",
+   "aliases": [
+    "Megaptera novaeangliae",
+    "humpback",
+    "ballena jorobada",
+    "yubarta",
+    "baleine à bosse",
+    "Buckelwal",
+    "baleia-jubarte",
+    "jubarte",
+    "megattera"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "sperm_whale",
+   "name": "Sperm whale",
+   "aliases": [
+    "Physeter macrocephalus",
+    "cachalot",
+    "cachalote",
+    "Pottwal",
+    "capodoglio"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "bottlenose_dolphin",
+   "name": "Bottlenose dolphin",
+   "aliases": [
+    "Tursiops",
+    "delfín mularo",
+    "grand dauphin",
+    "Großer Tümmler",
+    "Tümmler",
+    "bottle-nosed dolphin",
+    "golfinho-nariz-de-garrafa",
+    "tursione"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "beluga",
+   "name": "Beluga",
+   "aliases": [
+    "beluga whale",
+    "white whale",
+    "Delphinapterus leucas",
+    "sea canary",
+    "belukha",
+    "ballena blanca",
+    "Weißwal"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "narwhal",
+   "name": "Narwhal",
+   "aliases": [
+    "Monodon monoceros",
+    "narwhale",
+    "narval",
+    "Narwal",
+    "narvalo"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "gray_whale",
+   "name": "Gray whale",
+   "aliases": [
+    "grey whale",
+    "Eschrichtius robustus",
+    "ballena gris",
+    "baleine grise",
+    "Grauwal"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "minke_whale",
+   "name": "Minke whale",
+   "aliases": [
+    "minke",
+    "lesser rorqual",
+    "piked whale",
+    "little piked whale",
+    "Zwergwal",
+    "petit rorqual"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "right_whale",
+   "name": "Right whale",
+   "aliases": [
+    "Eubalaena",
+    "ballena franca",
+    "baleine franche",
+    "Glattwal"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "fin_whale",
+   "name": "Fin whale",
+   "aliases": [
+    "Balaenoptera physalus",
+    "finback whale",
+    "finback",
+    "razorback whale",
+    "common rorqual",
+    "rorcual común",
+    "Finnwal"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "pilot_whale",
+   "name": "Pilot whale",
+   "aliases": [
+    "Globicephala",
+    "Grindwal",
+    "calderón",
+    "globicéphale",
+    "caaing whale"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "porpoise",
+   "name": "Porpoise",
+   "aliases": [
+    "marsopa",
+    "marsouin",
+    "Schweinswal",
+    "toninha"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "common_dolphin",
+   "name": "Common dolphin",
+   "aliases": [
+    "Delphinus delphis",
+    "short-beaked common dolphin",
+    "delfín común",
+    "dauphin commun",
+    "Gemeiner Delfin",
+    "saddleback dolphin"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "bowhead_whale",
+   "name": "Bowhead whale",
+   "aliases": [
+    "Balaena mysticetus",
+    "bowhead",
+    "Greenland right whale",
+    "Arctic whale",
+    "polar whale",
+    "Grönlandwal"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "spinner_dolphin",
+   "name": "Spinner dolphin",
+   "aliases": [
+    "Stenella longirostris",
+    "long-snouted spinner dolphin"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "river_dolphin",
+   "name": "River dolphin",
+   "aliases": [
+    "river dolphins"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "amazon_river_dolphin",
+   "name": "Amazon river dolphin",
+   "aliases": [
+    "Inia geoffrensis",
+    "boto",
+    "pink river dolphin",
+    "pink dolphin",
+    "boto-cor-de-rosa",
+    "delfín rosado",
+    "bufeo colorado"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "baleen_whale",
+   "name": "Baleen whale",
+   "aliases": [
+    "Mysticeti",
+    "mysticete",
+    "whalebone whale"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "toothed_whale",
+   "name": "Toothed whale",
+   "aliases": [
+    "Odontoceti",
+    "odontocete"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rorqual",
+   "name": "Rorqual",
+   "aliases": [
+    "Balaenopteridae",
+    "rorcual"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "beaked_whale",
+   "name": "Beaked whale",
+   "aliases": [
+    "Ziphiidae",
+    "ziphiid"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sei_whale",
+   "name": "Sei whale",
+   "aliases": [
+    "Balaenoptera borealis",
+    "pollock whale",
+    "coalfish whale",
+    "Rudolphi's rorqual",
+    "sei"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bryde_s_whale",
+   "name": "Bryde's whale",
+   "aliases": [
+    "Balaenoptera brydei",
+    "Bryde whale",
+    "tropical whale"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "eden_s_whale",
+   "name": "Eden's whale",
+   "aliases": [
+    "Balaenoptera edeni",
+    "Eden whale",
+    "small-type Bryde's whale"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rice_s_whale",
+   "name": "Rice's whale",
+   "aliases": [
+    "Balaenoptera ricei",
+    "Gulf of Mexico whale",
+    "Gulf of America whale"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "omura_s_whale",
+   "name": "Omura's whale",
+   "aliases": [
+    "Balaenoptera omurai",
+    "Omura whale",
+    "dwarf fin whale"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "common_minke_whale",
+   "name": "Common minke whale",
+   "aliases": [
+    "Balaenoptera acutorostrata",
+    "northern minke whale",
+    "dwarf minke whale"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "antarctic_minke_whale",
+   "name": "Antarctic minke whale",
+   "aliases": [
+    "Balaenoptera bonaerensis",
+    "southern minke whale"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "north_atlantic_right_whale",
+   "name": "North Atlantic right whale",
+   "aliases": [
+    "Eubalaena glacialis",
+    "northern right whale",
+    "black right whale"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "north_pacific_right_whale",
+   "name": "North Pacific right whale",
+   "aliases": [
+    "Eubalaena japonica"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "southern_right_whale",
+   "name": "Southern right whale",
+   "aliases": [
+    "Eubalaena australis",
+    "southern right"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pygmy_right_whale",
+   "name": "Pygmy right whale",
+   "aliases": [
+    "Caperea marginata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "long_finned_pilot_whale",
+   "name": "Long-finned pilot whale",
+   "aliases": [
+    "Globicephala melas",
+    "Globicephala melaena",
+    "Atlantic pilot whale"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "short_finned_pilot_whale",
+   "name": "Short-finned pilot whale",
+   "aliases": [
+    "Globicephala macrorhynchus",
+    "Pacific pilot whale"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "false_killer_whale",
+   "name": "False killer whale",
+   "aliases": [
+    "Pseudorca crassidens",
+    "Pseudorca"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pygmy_killer_whale",
+   "name": "Pygmy killer whale",
+   "aliases": [
+    "Feresa attenuata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "melon_headed_whale",
+   "name": "Melon-headed whale",
+   "aliases": [
+    "Peponocephala electra",
+    "melonhead whale",
+    "many-toothed blackfish",
+    "electra dolphin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "risso_s_dolphin",
+   "name": "Risso's dolphin",
+   "aliases": [
+    "Grampus griseus",
+    "Risso dolphin",
+    "gray grampus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fraser_s_dolphin",
+   "name": "Fraser's dolphin",
+   "aliases": [
+    "Lagenodelphis hosei",
+    "Sarawak dolphin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "atlantic_white_sided_dolphin",
+   "name": "Atlantic white-sided dolphin",
+   "aliases": [
+    "Leucopleurus acutus",
+    "Lagenorhynchus acutus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pacific_white_sided_dolphin",
+   "name": "Pacific white-sided dolphin",
+   "aliases": [
+    "Aethalodelphis obliquidens",
+    "Lagenorhynchus obliquidens"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "white_sided_dolphin",
+   "name": "White-sided dolphin",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "white_beaked_dolphin",
+   "name": "White-beaked dolphin",
+   "aliases": [
+    "Lagenorhynchus albirostris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dusky_dolphin",
+   "name": "Dusky dolphin",
+   "aliases": [
+    "Aethalodelphis obscurus",
+    "Lagenorhynchus obscurus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "peale_s_dolphin",
+   "name": "Peale's dolphin",
+   "aliases": [
+    "Cephalorhynchus australis",
+    "Lagenorhynchus australis",
+    "black-chinned dolphin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hourglass_dolphin",
+   "name": "Hourglass dolphin",
+   "aliases": [
+    "Cephalorhynchus cruciger",
+    "Lagenorhynchus cruciger"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chilean_dolphin",
+   "name": "Chilean dolphin",
+   "aliases": [
+    "Cephalorhynchus eutropia",
+    "black dolphin",
+    "tonina negra"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "commerson_s_dolphin",
+   "name": "Commerson's dolphin",
+   "aliases": [
+    "Cephalorhynchus commersonii",
+    "skunk dolphin",
+    "panda dolphin",
+    "jacobita"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "heaviside_s_dolphin",
+   "name": "Heaviside's dolphin",
+   "aliases": [
+    "Cephalorhynchus heavisidii",
+    "Haviside's dolphin",
+    "Benguela dolphin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hector_s_dolphin",
+   "name": "Hector's dolphin",
+   "aliases": [
+    "Cephalorhynchus hectori",
+    "upokohue"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "maui_dolphin",
+   "name": "Maui dolphin",
+   "aliases": [
+    "Maui's dolphin",
+    "popoto",
+    "Cephalorhynchus hectori maui"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "northern_right_whale_dolphin",
+   "name": "Northern right whale dolphin",
+   "aliases": [
+    "Lissodelphis borealis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "southern_right_whale_dolphin",
+   "name": "Southern right whale dolphin",
+   "aliases": [
+    "Lissodelphis peronii"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "right_whale_dolphin",
+   "name": "Right whale dolphin",
+   "aliases": [
+    "Lissodelphis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "irrawaddy_dolphin",
+   "name": "Irrawaddy dolphin",
+   "aliases": [
+    "Orcaella brevirostris",
+    "Mahakam river dolphin",
+    "pesut"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "australian_snubfin_dolphin",
+   "name": "Australian snubfin dolphin",
+   "aliases": [
+    "Orcaella heinsohni",
+    "snubfin dolphin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "humpback_dolphin",
+   "name": "Humpback dolphin",
+   "aliases": [
+    "Sousa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "atlantic_humpback_dolphin",
+   "name": "Atlantic humpback dolphin",
+   "aliases": [
+    "Sousa teuszii"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "australian_humpback_dolphin",
+   "name": "Australian humpback dolphin",
+   "aliases": [
+    "Sousa sahulensis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "indian_ocean_humpback_dolphin",
+   "name": "Indian Ocean humpback dolphin",
+   "aliases": [
+    "Sousa plumbea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "indo_pacific_humpback_dolphin",
+   "name": "Indo-Pacific humpback dolphin",
+   "aliases": [
+    "Sousa chinensis",
+    "Chinese white dolphin",
+    "pink dolphin of Hong Kong",
+    "Chinese pink dolphin"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "guiana_dolphin",
+   "name": "Guiana dolphin",
+   "aliases": [
+    "Sotalia guianensis",
+    "costero",
+    "estuarine dolphin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tucuxi",
+   "name": "Tucuxi",
+   "aliases": [
+    "Sotalia fluviatilis",
+    "grey river dolphin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spotted_dolphin",
+   "name": "Spotted dolphin",
+   "aliases": [
+    "spotted dolphins"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "atlantic_spotted_dolphin",
+   "name": "Atlantic spotted dolphin",
+   "aliases": [
+    "Stenella frontalis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pantropical_spotted_dolphin",
+   "name": "Pantropical spotted dolphin",
+   "aliases": [
+    "Stenella attenuata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "clymene_dolphin",
+   "name": "Clymene dolphin",
+   "aliases": [
+    "Stenella clymene",
+    "short-snouted spinner dolphin",
+    "helmet dolphin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "striped_dolphin",
+   "name": "Striped dolphin",
+   "aliases": [
+    "Stenella coeruleoalba",
+    "euphrosyne dolphin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rough_toothed_dolphin",
+   "name": "Rough-toothed dolphin",
+   "aliases": [
+    "Steno bredanensis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "common_bottlenose_dolphin",
+   "name": "Common bottlenose dolphin",
+   "aliases": [
+    "Tursiops truncatus",
+    "Atlantic bottlenose dolphin"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "indo_pacific_bottlenose_dolphin",
+   "name": "Indo-Pacific bottlenose dolphin",
+   "aliases": [
+    "Tursiops aduncus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tamanend_s_bottlenose_dolphin",
+   "name": "Tamanend's bottlenose dolphin",
+   "aliases": [
+    "Tursiops erebennus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "burrunan_dolphin",
+   "name": "Burrunan dolphin",
+   "aliases": [
+    "Tursiops australis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "long_beaked_common_dolphin",
+   "name": "Long-beaked common dolphin",
+   "aliases": [
+    "Delphinus capensis",
+    "Delphinus delphis bairdii"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "araguaian_river_dolphin",
+   "name": "Araguaian river dolphin",
+   "aliases": [
+    "Inia araguaiaensis",
+    "Araguaian boto"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bolivian_river_dolphin",
+   "name": "Bolivian river dolphin",
+   "aliases": [
+    "Inia boliviensis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "baiji",
+   "name": "Baiji",
+   "aliases": [
+    "Lipotes vexillifer",
+    "Yangtze river dolphin",
+    "Chinese river dolphin",
+    "whitefin dolphin",
+    "white-flag dolphin"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ganges_river_dolphin",
+   "name": "Ganges river dolphin",
+   "aliases": [
+    "Platanista gangetica",
+    "South Asian river dolphin",
+    "susu",
+    "shushuk",
+    "Gangetic dolphin",
+    "Indian river dolphin"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "indus_river_dolphin",
+   "name": "Indus river dolphin",
+   "aliases": [
+    "Platanista minor",
+    "bhulan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "la_plata_dolphin",
+   "name": "La Plata dolphin",
+   "aliases": [
+    "Pontoporia blainvillei",
+    "franciscana",
+    "toninha franciscana"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "harbour_porpoise",
+   "name": "Harbour porpoise",
+   "aliases": [
+    "harbor porpoise",
+    "Phocoena phocoena",
+    "common porpoise",
+    "marsopa común"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "vaquita",
+   "name": "Vaquita",
+   "aliases": [
+    "Phocoena sinus",
+    "cochito",
+    "Gulf of California porpoise",
+    "vaquita marina"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "dall_s_porpoise",
+   "name": "Dall's porpoise",
+   "aliases": [
+    "Phocoenoides dalli",
+    "Dall porpoise"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "burmeister_s_porpoise",
+   "name": "Burmeister's porpoise",
+   "aliases": [
+    "Phocoena spinipinnis",
+    "black porpoise"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spectacled_porpoise",
+   "name": "Spectacled porpoise",
+   "aliases": [
+    "Phocoena dioptrica"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "finless_porpoise",
+   "name": "Finless porpoise",
+   "aliases": [
+    "Neophocaena"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "indo_pacific_finless_porpoise",
+   "name": "Indo-Pacific finless porpoise",
+   "aliases": [
+    "Neophocaena phocaenoides"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yangtze_finless_porpoise",
+   "name": "Yangtze finless porpoise",
+   "aliases": [
+    "Neophocaena asiaeorientalis",
+    "narrow-ridged finless porpoise",
+    "jiangtun"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pygmy_sperm_whale",
+   "name": "Pygmy sperm whale",
+   "aliases": [
+    "Kogia breviceps"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dwarf_sperm_whale",
+   "name": "Dwarf sperm whale",
+   "aliases": [
+    "Kogia sima"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cuvier_s_beaked_whale",
+   "name": "Cuvier's beaked whale",
+   "aliases": [
+    "Ziphius cavirostris",
+    "goose-beaked whale"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bottlenose_whale",
+   "name": "Bottlenose whale",
+   "aliases": [
+    "Hyperoodon"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "northern_bottlenose_whale",
+   "name": "Northern bottlenose whale",
+   "aliases": [
+    "Hyperoodon ampullatus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "southern_bottlenose_whale",
+   "name": "Southern bottlenose whale",
+   "aliases": [
+    "Hyperoodon planifrons"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tropical_bottlenose_whale",
+   "name": "Tropical bottlenose whale",
+   "aliases": [
+    "Indopacetus pacificus",
+    "Longman's beaked whale",
+    "Indo-Pacific beaked whale"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arnoux_s_beaked_whale",
+   "name": "Arnoux's beaked whale",
+   "aliases": [
+    "Berardius arnuxii"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "baird_s_beaked_whale",
+   "name": "Baird's beaked whale",
+   "aliases": [
+    "Berardius bairdii",
+    "giant beaked whale",
+    "North Pacific bottlenose whale"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sato_s_beaked_whale",
+   "name": "Sato's beaked whale",
+   "aliases": [
+    "Berardius minimus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shepherd_s_beaked_whale",
+   "name": "Shepherd's beaked whale",
+   "aliases": [
+    "Tasmacetus shepherdi",
+    "Tasman beaked whale"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "andrews_beaked_whale",
+   "name": "Andrews' beaked whale",
+   "aliases": [
+    "Mesoplodon bowdoini"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "blainville_s_beaked_whale",
+   "name": "Blainville's beaked whale",
+   "aliases": [
+    "Mesoplodon densirostris",
+    "dense-beaked whale"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "deraniyagala_s_beaked_whale",
+   "name": "Deraniyagala's beaked whale",
+   "aliases": [
+    "Mesoplodon hotaula"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gervais_beaked_whale",
+   "name": "Gervais' beaked whale",
+   "aliases": [
+    "Mesoplodon europaeus",
+    "Antillean beaked whale",
+    "Gulf Stream beaked whale"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ginkgo_toothed_beaked_whale",
+   "name": "Ginkgo-toothed beaked whale",
+   "aliases": [
+    "Mesoplodon ginkgodens",
+    "ginkgo-toothed whale"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gray_s_beaked_whale",
+   "name": "Gray's beaked whale",
+   "aliases": [
+    "Mesoplodon grayi",
+    "scamperdown whale"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hector_s_beaked_whale",
+   "name": "Hector's beaked whale",
+   "aliases": [
+    "Mesoplodon hectori"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hubbs_beaked_whale",
+   "name": "Hubbs' beaked whale",
+   "aliases": [
+    "Mesoplodon carlhubbsi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "perrin_s_beaked_whale",
+   "name": "Perrin's beaked whale",
+   "aliases": [
+    "Mesoplodon perrini"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pygmy_beaked_whale",
+   "name": "Pygmy beaked whale",
+   "aliases": [
+    "Mesoplodon peruvianus",
+    "Peruvian beaked whale",
+    "bandolero beaked whale"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ramari_s_beaked_whale",
+   "name": "Ramari's beaked whale",
+   "aliases": [
+    "Mesoplodon eueu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sowerby_s_beaked_whale",
+   "name": "Sowerby's beaked whale",
+   "aliases": [
+    "Mesoplodon bidens",
+    "North Sea beaked whale"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spade_toothed_whale",
+   "name": "Spade-toothed whale",
+   "aliases": [
+    "Mesoplodon traversii",
+    "spade-toothed beaked whale",
+    "Travers' beaked whale"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "stejneger_s_beaked_whale",
+   "name": "Stejneger's beaked whale",
+   "aliases": [
+    "Mesoplodon stejnegeri",
+    "Bering Sea beaked whale",
+    "saber-toothed whale"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "strap_toothed_whale",
+   "name": "Strap-toothed whale",
+   "aliases": [
+    "Mesoplodon layardii",
+    "Layard's beaked whale",
+    "strap-toothed beaked whale"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "true_s_beaked_whale",
+   "name": "True's beaked whale",
+   "aliases": [
+    "Mesoplodon mirus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "basilosaurus",
+   "name": "Basilosaurus",
+   "aliases": [
+    "Basilosaurus cetoides",
+    "zeuglodon"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dorudon",
+   "name": "Dorudon",
+   "aliases": [
+    "Dorudon atrox"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pakicetus",
+   "name": "Pakicetus",
+   "aliases": [
+    "Pakicetus inachus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ambulocetus",
+   "name": "Ambulocetus",
+   "aliases": [
+    "Ambulocetus natans",
+    "walking whale"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rodhocetus",
+   "name": "Rodhocetus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "maiacetus",
+   "name": "Maiacetus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "protocetus",
+   "name": "Protocetus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kutchicetus",
+   "name": "Kutchicetus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "remingtonocetus",
+   "name": "Remingtonocetus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "indocetus",
+   "name": "Indocetus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "georgiacetus",
+   "name": "Georgiacetus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "peregocetus",
+   "name": "Peregocetus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "himalayacetus",
+   "name": "Himalayacetus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ichthyolestes",
+   "name": "Ichthyolestes",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nalacetus",
+   "name": "Nalacetus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cynthiacetus",
+   "name": "Cynthiacetus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "livyatan",
+   "name": "Livyatan",
+   "aliases": [
+    "Livyatan melvillei",
+    "Leviathan melvillei"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "perucetus",
+   "name": "Perucetus",
+   "aliases": [
+    "Perucetus colossus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "aetiocetus",
+   "name": "Aetiocetus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "janjucetus",
+   "name": "Janjucetus",
+   "aliases": [
+    "Janjucetus hunderi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mammalodon",
+   "name": "Mammalodon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "llanocetus",
+   "name": "Llanocetus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mystacodon",
+   "name": "Mystacodon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cetotherium",
+   "name": "Cetotherium",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "herpetocetus",
+   "name": "Herpetocetus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "eobalaenoptera",
+   "name": "Eobalaenoptera",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "piscobalaena",
+   "name": "Piscobalaena",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "squalodon",
+   "name": "Squalodon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kentriodon",
+   "name": "Kentriodon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "odobenocetops",
+   "name": "Odobenocetops",
+   "aliases": [
+    "walrus whale"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zygophyseter",
+   "name": "Zygophyseter",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "brygmophyseter",
+   "name": "Brygmophyseter",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "acrophyseter",
+   "name": "Acrophyseter",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "albicetus",
+   "name": "Albicetus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "scaldicetus",
+   "name": "Scaldicetus",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "eurhinodelphis",
+   "name": "Eurhinodelphis",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "parapontoporia",
+   "name": "Parapontoporia",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kekenodon",
+   "name": "Kekenodon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "atlantic_gray_whale",
+   "name": "Atlantic gray whale",
+   "aliases": [
+    "Atlantic grey whale"
+   ],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Whale",
+   "note": "names the category; give a kind of whale"
+  },
+  {
+   "name": "Dolphin",
+   "note": "names the category; give a kind of dolphin"
+  },
+  {
+   "name": "Cetacean",
+   "note": "names the whole group"
+  },
+  {
+   "name": "Cetacea",
+   "note": "names the whole group"
+  },
+  {
+   "name": "Whale shark",
+   "note": "a shark, not a whale"
+  },
+  {
+   "name": "Basking shark",
+   "note": "a shark"
+  },
+  {
+   "name": "Great white shark",
+   "note": "a shark"
+  },
+  {
+   "name": "Shark",
+   "note": "a fish"
+  },
+  {
+   "name": "Megalodon",
+   "note": "an extinct shark"
+  },
+  {
+   "name": "Manatee",
+   "note": "a sirenian, not a cetacean"
+  },
+  {
+   "name": "Dugong",
+   "note": "a sirenian, not a cetacean"
+  },
+  {
+   "name": "Sea cow",
+   "note": "a sirenian, not a cetacean"
+  },
+  {
+   "name": "Steller's sea cow",
+   "note": "an extinct sirenian"
+  },
+  {
+   "name": "Seal",
+   "note": "a pinniped"
+  },
+  {
+   "name": "Sea lion",
+   "note": "a pinniped"
+  },
+  {
+   "name": "Walrus",
+   "note": "a pinniped"
+  },
+  {
+   "name": "Elephant seal",
+   "note": "a pinniped"
+  },
+  {
+   "name": "Leopard seal",
+   "note": "a pinniped"
+  },
+  {
+   "name": "Fur seal",
+   "note": "a pinniped"
+  },
+  {
+   "name": "Sea otter",
+   "note": "a mustelid"
+  },
+  {
+   "name": "Otter",
+   "note": "a mustelid"
+  },
+  {
+   "name": "Penguin",
+   "note": "a bird"
+  },
+  {
+   "name": "Mahi-mahi",
+   "note": "a fish also called dolphinfish"
+  },
+  {
+   "name": "Dolphinfish",
+   "note": "a fish (mahi-mahi), not a dolphin"
+  },
+  {
+   "name": "Dorado",
+   "note": "a fish (mahi-mahi), not a dolphin"
+  },
+  {
+   "name": "Swordfish",
+   "note": "a fish"
+  },
+  {
+   "name": "Marlin",
+   "note": "a fish"
+  },
+  {
+   "name": "Sailfish",
+   "note": "a fish"
+  },
+  {
+   "name": "Tuna",
+   "note": "a fish"
+  },
+  {
+   "name": "Bluefin tuna",
+   "note": "a fish"
+  },
+  {
+   "name": "Ocean sunfish",
+   "note": "a fish"
+  },
+  {
+   "name": "Mola mola",
+   "note": "a fish"
+  },
+  {
+   "name": "Oarfish",
+   "note": "a fish"
+  },
+  {
+   "name": "Beluga sturgeon",
+   "note": "a fish, not the beluga whale"
+  },
+  {
+   "name": "Sturgeon",
+   "note": "a fish"
+  },
+  {
+   "name": "Wels catfish",
+   "note": "a fish"
+  },
+  {
+   "name": "Whale catfish",
+   "note": "a fish"
+  },
+  {
+   "name": "Wolf eel",
+   "note": "a fish"
+  },
+  {
+   "name": "Manta ray",
+   "note": "a ray"
+  },
+  {
+   "name": "Stingray",
+   "note": "a ray"
+  },
+  {
+   "name": "Sea turtle",
+   "note": "a reptile"
+  },
+  {
+   "name": "Leatherback turtle",
+   "note": "a reptile"
+  },
+  {
+   "name": "Octopus",
+   "note": "a mollusc"
+  },
+  {
+   "name": "Giant squid",
+   "note": "a mollusc"
+  },
+  {
+   "name": "Colossal squid",
+   "note": "a mollusc"
+  },
+  {
+   "name": "Squid",
+   "note": "a mollusc"
+  },
+  {
+   "name": "Jellyfish",
+   "note": "a cnidarian"
+  },
+  {
+   "name": "Krill",
+   "note": "a crustacean (whale food)"
+  },
+  {
+   "name": "Plankton",
+   "note": "not a cetacean"
+  },
+  {
+   "name": "Ichthyosaur",
+   "note": "an extinct marine reptile"
+  },
+  {
+   "name": "Ichthyosaurus",
+   "note": "an extinct marine reptile"
+  },
+  {
+   "name": "Shonisaurus",
+   "note": "an extinct marine reptile"
+  },
+  {
+   "name": "Plesiosaur",
+   "note": "an extinct marine reptile"
+  },
+  {
+   "name": "Mosasaurus",
+   "note": "an extinct marine reptile"
+  },
+  {
+   "name": "Mosasaur",
+   "note": "an extinct marine reptile"
+  },
+  {
+   "name": "Liopleurodon",
+   "note": "an extinct marine reptile"
+  },
+  {
+   "name": "Kronosaurus",
+   "note": "an extinct marine reptile"
+  },
+  {
+   "name": "Elasmosaurus",
+   "note": "an extinct marine reptile"
+  },
+  {
+   "name": "Indohyus",
+   "note": "an extinct relative of whales, not a cetacean"
+  },
+  {
+   "name": "Hippopotamus",
+   "note": "the closest living relative, not a cetacean"
+  },
+  {
+   "name": "Hippo",
+   "note": "the closest living relative, not a cetacean"
+  },
+  {
+   "name": "Moby Dick",
+   "note": "a fictional whale"
+  },
+  {
+   "name": "Shamu",
+   "note": "a show name for captive orcas"
+  },
+  {
+   "name": "Willy",
+   "note": "a fictional orca"
+  },
+  {
+   "name": "Free Willy",
+   "note": "a film"
+  },
+  {
+   "name": "Flipper",
+   "note": "a fictional dolphin"
+  },
+  {
+   "name": "Keiko",
+   "note": "an individual orca, not a kind"
+  },
+  {
+   "name": "Tilikum",
+   "note": "an individual orca, not a kind"
+  },
+  {
+   "name": "Monstro",
+   "note": "a fictional whale"
+  },
+  {
+   "name": "Ecco",
+   "note": "a video game dolphin"
+  },
+  {
+   "name": "Loch Ness Monster",
+   "note": "a legendary creature"
+  },
+  {
+   "name": "Kraken",
+   "note": "a legendary creature"
+  },
+  {
+   "name": "Leviathan",
+   "note": "a mythical sea monster"
+  },
+  {
+   "name": "Sea serpent",
+   "note": "a legendary creature"
+  },
+  {
+   "name": "Unicorn",
+   "note": "a legendary creature"
+  },
+  {
+   "name": "Mermaid",
+   "note": "a legendary creature"
+  },
+  {
+   "name": "Shoebill",
+   "note": "a bird (whale-headed stork)"
+  },
+  {
+   "name": "Whale-headed stork",
+   "note": "a bird (shoebill)"
+  },
+  {
+   "name": "Sea pig",
+   "note": "a sea cucumber"
+  },
+  {
+   "name": "Sea bunny",
+   "note": "a sea slug"
+  },
+  {
+   "name": "Sea cucumber",
+   "note": "an echinoderm"
+  },
+  {
+   "name": "Humboldt squid",
+   "note": "a mollusc"
+  },
+  {
+   "name": "Barracuda",
+   "note": "a fish"
+  },
+  {
+   "name": "Dolphin gull",
+   "note": "a bird"
+  },
+  {
+   "name": "Whale louse",
+   "note": "a crustacean"
+  },
+  {
+   "name": "Axolotl",
+   "note": "an amphibian"
+  },
+  {
+   "name": "Platypus",
+   "note": "a monotreme"
+  },
+  {
+   "name": "Pelican",
+   "note": "a bird"
+  },
+  {
+   "name": "Albatross",
+   "note": "a bird"
+  },
+  {
+   "name": "Spinner shark",
+   "note": "a shark"
+  },
+  {
+   "name": "Blue shark",
+   "note": "a shark"
+  },
+  {
+   "name": "Hammerhead shark",
+   "note": "a shark"
+  },
+  {
+   "name": "Tiger shark",
+   "note": "a shark"
+  },
+  {
+   "name": "Bull shark",
+   "note": "a shark"
+  },
+  {
+   "name": "Thresher shark",
+   "note": "a shark"
+  },
+  {
+   "name": "Gangetic shark",
+   "note": "a shark, not the Ganges river dolphin"
+  },
+  {
+   "name": "River shark",
+   "note": "a shark"
+  },
+  {
+   "name": "Seahorse",
+   "note": "a fish"
+  },
+  {
+   "name": "Pufferfish",
+   "note": "a fish"
+  },
+  {
+   "name": "Unicornfish",
+   "note": "a fish"
+  },
+  {
+   "name": "Pilot fish",
+   "note": "a fish, not a pilot whale"
+  },
+  {
+   "name": "Humpback salmon",
+   "note": "a fish (pink salmon)"
+  },
+  {
+   "name": "Arapaima",
+   "note": "a fish"
+  },
+  {
+   "name": "Coelacanth",
+   "note": "a fish"
+  },
+  {
+   "name": "Spermaceti",
+   "note": "a substance from sperm whales"
+  },
+  {
+   "name": "Ambergris",
+   "note": "a substance from sperm whales"
+  },
+  {
+   "name": "Blubber",
+   "note": "whale fat, not a kind of whale"
+  },
+  {
+   "name": "Baleen",
+   "note": "the filter plates, not a kind of whale"
+  },
+  {
+   "name": "Sea monkey",
+   "note": "brine shrimp"
+  },
+  {
+   "name": "Beluga caviar",
+   "note": "sturgeon roe"
+  },
+  {
+   "name": "Killifish",
+   "note": "a fish"
+  }
+ ],
+ "unsure": [
+  "Blackfish",
+  "Sea panda"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_cetaceans",
+  "https://en.wikipedia.org/wiki/List_of_extinct_cetaceans"
+ ]
+}

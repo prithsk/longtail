@@ -686,6 +686,349 @@
    "category": "everyday",
    "region": "global",
    "day": "2026-12-06"
+  },
+  {
+   "id": "rodent",
+   "prompt": "A rodent",
+   "category": "animals",
+   "region": "global",
+   "day": "2026-12-07"
+  },
+  {
+   "id": "asian_capital",
+   "prompt": "A capital city in Asia",
+   "category": "geography",
+   "region": "Asia",
+   "day": "2026-12-07"
+  },
+  {
+   "id": "cocktail",
+   "prompt": "A cocktail",
+   "category": "food",
+   "region": "global",
+   "day": "2026-12-07"
+  },
+  {
+   "id": "percussion",
+   "prompt": "A percussion instrument",
+   "category": "music",
+   "region": "global",
+   "day": "2026-12-07"
+  },
+  {
+   "id": "rhymes_with_blue",
+   "prompt": "A word that rhymes with \"blue\"",
+   "category": "words",
+   "region": "global",
+   "day": "2026-12-07"
+  },
+  {
+   "id": "eye_part",
+   "prompt": "A part of the eye",
+   "category": "body",
+   "region": "global",
+   "day": "2026-12-07"
+  },
+  {
+   "id": "boat",
+   "prompt": "A type of boat or ship",
+   "category": "transport",
+   "region": "global",
+   "day": "2026-12-07"
+  },
+  {
+   "id": "horse_breed",
+   "prompt": "A horse breed",
+   "category": "animals",
+   "region": "global",
+   "day": "2026-12-08"
+  },
+  {
+   "id": "south_american_country",
+   "prompt": "A country in South America",
+   "category": "geography",
+   "region": "Americas",
+   "day": "2026-12-08"
+  },
+  {
+   "id": "japanese_dish",
+   "prompt": "A Japanese dish",
+   "category": "food",
+   "region": "Asia",
+   "day": "2026-12-08"
+  },
+  {
+   "id": "ballet",
+   "prompt": "A ballet",
+   "category": "arts",
+   "region": "Europe",
+   "day": "2026-12-08"
+  },
+  {
+   "id": "rock_mineral",
+   "prompt": "A rock or mineral",
+   "category": "nature",
+   "region": "global",
+   "day": "2026-12-08"
+  },
+  {
+   "id": "us_president",
+   "prompt": "A US president",
+   "category": "history",
+   "region": "US",
+   "day": "2026-12-08"
+  },
+  {
+   "id": "web_browser",
+   "prompt": "A web browser",
+   "category": "tech",
+   "region": "global",
+   "day": "2026-12-08"
+  },
+  {
+   "id": "shark",
+   "prompt": "A shark",
+   "category": "animals",
+   "region": "global",
+   "day": "2026-12-09"
+  },
+  {
+   "id": "european_country",
+   "prompt": "A country in Europe",
+   "category": "geography",
+   "region": "Europe",
+   "day": "2026-12-09"
+  },
+  {
+   "id": "pastry",
+   "prompt": "A pastry",
+   "category": "food",
+   "region": "global",
+   "day": "2026-12-09"
+  },
+  {
+   "id": "keyboard_instrument",
+   "prompt": "A keyboard instrument",
+   "category": "music",
+   "region": "global",
+   "day": "2026-12-09"
+  },
+  {
+   "id": "sea_ocean",
+   "prompt": "A sea or ocean",
+   "category": "water",
+   "region": "global",
+   "day": "2026-12-09"
+  },
+  {
+   "id": "skyscraper",
+   "prompt": "A famous skyscraper",
+   "category": "places",
+   "region": "global",
+   "day": "2026-12-09"
+  },
+  {
+   "id": "ology",
+   "prompt": "A word ending in -ology",
+   "category": "words",
+   "region": "global",
+   "day": "2026-12-09"
+  },
+  {
+   "id": "whale_dolphin",
+   "prompt": "A whale or dolphin",
+   "category": "animals",
+   "region": "global",
+   "day": "2026-12-10"
+  },
+  {
+   "id": "european_capital",
+   "prompt": "A capital city in Europe",
+   "category": "geography",
+   "region": "Europe",
+   "day": "2026-12-10"
+  },
+  {
+   "id": "sausage",
+   "prompt": "A type of sausage",
+   "category": "food",
+   "region": "global",
+   "day": "2026-12-10"
+  },
+  {
+   "id": "poet",
+   "prompt": "A famous poet",
+   "category": "literature",
+   "region": "global",
+   "day": "2026-12-10"
+  },
+  {
+   "id": "cell_part",
+   "prompt": "A part of a cell",
+   "category": "science",
+   "region": "global",
+   "day": "2026-12-10"
+  },
+  {
+   "id": "garden_tool",
+   "prompt": "A garden tool",
+   "category": "objects",
+   "region": "global",
+   "day": "2026-12-10"
+  },
+  {
+   "id": "currency",
+   "prompt": "A currency in use today",
+   "category": "money",
+   "region": "global",
+   "day": "2026-12-10"
+  },
+  {
+   "id": "wild_cat",
+   "prompt": "A wild cat",
+   "category": "animals",
+   "region": "global",
+   "day": "2026-12-11"
+  },
+  {
+   "id": "asian_country",
+   "prompt": "A country in Asia",
+   "category": "geography",
+   "region": "Asia",
+   "day": "2026-12-11"
+  },
+  {
+   "id": "noodle",
+   "prompt": "A type of noodle or noodle dish",
+   "category": "food",
+   "region": "global",
+   "day": "2026-12-11"
+  },
+  {
+   "id": "jazz_musician",
+   "prompt": "A jazz musician",
+   "category": "music",
+   "region": "global",
+   "day": "2026-12-11"
+  },
+  {
+   "id": "famous_ship",
+   "prompt": "A famous ship",
+   "category": "history",
+   "region": "global",
+   "day": "2026-12-11"
+  },
+  {
+   "id": "car_part",
+   "prompt": "A part of a car",
+   "category": "objects",
+   "region": "global",
+   "day": "2026-12-11"
+  },
+  {
+   "id": "greek_letter",
+   "prompt": "A letter of the Greek alphabet",
+   "category": "words",
+   "region": "global",
+   "day": "2026-12-11"
+  },
+  {
+   "id": "snake",
+   "prompt": "A snake",
+   "category": "animals",
+   "region": "global",
+   "day": "2026-12-12"
+  },
+  {
+   "id": "canadian_province",
+   "prompt": "A Canadian province or territory",
+   "category": "geography",
+   "region": "Americas",
+   "day": "2026-12-12"
+  },
+  {
+   "id": "legume",
+   "prompt": "A bean or legume",
+   "category": "food",
+   "region": "global",
+   "day": "2026-12-12"
+  },
+  {
+   "id": "sculpture",
+   "prompt": "A famous sculpture",
+   "category": "art",
+   "region": "global",
+   "day": "2026-12-12"
+  },
+  {
+   "id": "gas",
+   "prompt": "A gas at room temperature",
+   "category": "science",
+   "region": "global",
+   "day": "2026-12-12"
+  },
+  {
+   "id": "stick_sport",
+   "prompt": "A sport played with a racket, bat or stick",
+   "category": "sport",
+   "region": "global",
+   "day": "2026-12-12"
+  },
+  {
+   "id": "french_loanword",
+   "prompt": "An English word borrowed from French",
+   "category": "words",
+   "region": "Europe",
+   "day": "2026-12-12"
+  },
+  {
+   "id": "butterfly_moth",
+   "prompt": "A butterfly or moth",
+   "category": "animals",
+   "region": "global",
+   "day": "2026-12-13"
+  },
+  {
+   "id": "caribbean_country",
+   "prompt": "A Caribbean country or territory",
+   "category": "geography",
+   "region": "Americas",
+   "day": "2026-12-13"
+  },
+  {
+   "id": "salad",
+   "prompt": "A type of salad",
+   "category": "food",
+   "region": "global",
+   "day": "2026-12-13"
+  },
+  {
+   "id": "philosopher",
+   "prompt": "A philosopher",
+   "category": "people",
+   "region": "global",
+   "day": "2026-12-13"
+  },
+  {
+   "id": "paris_landmark",
+   "prompt": "A landmark in Paris",
+   "category": "places",
+   "region": "Europe",
+   "day": "2026-12-13"
+  },
+  {
+   "id": "computer_part",
+   "prompt": "A part of a computer",
+   "category": "tech",
+   "region": "global",
+   "day": "2026-12-13"
+  },
+  {
+   "id": "knot",
+   "prompt": "A knot",
+   "category": "objects",
+   "region": "global",
+   "day": "2026-12-13"
   }
  ]
 }

@@ -1,0 +1,4072 @@
+{
+ "promptId": "snake",
+ "entries": [
+  {
+   "id": "cobra",
+   "name": "Cobra",
+   "aliases": [
+    "cobras",
+    "Naja"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "python",
+   "name": "Python",
+   "aliases": [
+    "pitón",
+    "pitone"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "rattlesnake",
+   "name": "Rattlesnake",
+   "aliases": [
+    "rattler",
+    "serpiente de cascabel",
+    "cascabel",
+    "crotale",
+    "serpent à sonnette",
+    "Klapperschlange",
+    "cascavel",
+    "serpente a sonagli",
+    "Crotalus"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "anaconda",
+   "name": "Anaconda",
+   "aliases": [
+    "sucuri",
+    "sucuriju",
+    "Eunectes",
+    "anakonda"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "black_mamba",
+   "name": "Black mamba",
+   "aliases": [
+    "mamba negra",
+    "mamba noir",
+    "Schwarze Mamba",
+    "Dendroaspis polylepis"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "king_cobra",
+   "name": "King cobra",
+   "aliases": [
+    "cobra real",
+    "cobra royal",
+    "Königskobra",
+    "cobra reale",
+    "Ophiophagus hannah",
+    "raja nag"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "boa_constrictor",
+   "name": "Boa constrictor",
+   "aliases": [
+    "boa constrictor snake",
+    "red-tailed boa",
+    "red tail boa",
+    "Boa constrictor imperator"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "boa",
+   "name": "Boa",
+   "aliases": [
+    "boas"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "viper",
+   "name": "Viper",
+   "aliases": [
+    "víbora",
+    "vipère",
+    "vipera",
+    "Viperidae",
+    "vipers"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "mamba",
+   "name": "Mamba",
+   "aliases": [
+    "mambas",
+    "Dendroaspis"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "garter_snake",
+   "name": "Garter snake",
+   "aliases": [
+    "garden snake",
+    "gardener snake",
+    "Thamnophis"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "copperhead",
+   "name": "Copperhead",
+   "aliases": [
+    "copperhead snake",
+    "Agkistrodon contortrix",
+    "eastern copperhead",
+    "highland moccasin"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "cottonmouth",
+   "name": "Cottonmouth",
+   "aliases": [
+    "water moccasin",
+    "Agkistrodon piscivorus",
+    "swamp moccasin"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "coral_snake",
+   "name": "Coral snake",
+   "aliases": [
+    "serpiente de coral",
+    "serpiente coralillo",
+    "coralillo",
+    "Micrurus"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "corn_snake",
+   "name": "Corn snake",
+   "aliases": [
+    "red rat snake",
+    "Pantherophis guttatus",
+    "Elaphe guttata"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "ball_python",
+   "name": "Ball python",
+   "aliases": [
+    "Python regius"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "adder",
+   "name": "Adder",
+   "aliases": [
+    "adders"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "taipan",
+   "name": "Taipan",
+   "aliases": [
+    "taipans",
+    "Oxyuranus"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "sidewinder",
+   "name": "Sidewinder",
+   "aliases": [
+    "Crotalus cerastes",
+    "sidewinder rattlesnake"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "reticulated_python",
+   "name": "Reticulated python",
+   "aliases": [
+    "retic",
+    "Malayopython reticulatus",
+    "Python reticulatus"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "burmese_python",
+   "name": "Burmese python",
+   "aliases": [
+    "Python bivittatus",
+    "Burmese rock python"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "green_anaconda",
+   "name": "Green anaconda",
+   "aliases": [
+    "common anaconda",
+    "Eunectes murinus",
+    "giant anaconda"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "kingsnake",
+   "name": "Kingsnake",
+   "aliases": [
+    "Lampropeltis",
+    "kingsnakes"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "rat_snake",
+   "name": "Rat snake",
+   "aliases": [
+    "rat snakes"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "sea_snake",
+   "name": "Sea snake",
+   "aliases": [
+    "sea snakes",
+    "Hydrophiinae"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "puff_adder",
+   "name": "Puff adder",
+   "aliases": [
+    "Bitis arietans"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "inland_taipan",
+   "name": "Inland taipan",
+   "aliases": [
+    "fierce snake",
+    "small-scaled snake",
+    "Oxyuranus microlepidotus",
+    "western taipan"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "asp",
+   "name": "Asp",
+   "aliases": [
+    "asps"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "krait",
+   "name": "Krait",
+   "aliases": [
+    "kraits",
+    "Bungarus"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "boomslang",
+   "name": "Boomslang",
+   "aliases": [
+    "Dispholidus typus"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bushmaster",
+   "name": "Bushmaster",
+   "aliases": [
+    "Lachesis muta",
+    "Lachesis",
+    "surucucu",
+    "matabuey",
+    "South American bushmaster"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "fer_de_lance",
+   "name": "Fer-de-lance",
+   "aliases": [
+    "Bothrops asper",
+    "terciopelo",
+    "barba amarilla"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "gaboon_viper",
+   "name": "Gaboon viper",
+   "aliases": [
+    "Bitis gabonica",
+    "gaboon adder"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "russell_s_viper",
+   "name": "Russell's viper",
+   "aliases": [
+    "Daboia russelii",
+    "chain viper"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "saw_scaled_viper",
+   "name": "Saw-scaled viper",
+   "aliases": [
+    "Echis carinatus"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "milk_snake",
+   "name": "Milk snake",
+   "aliases": [
+    "Lampropeltis triangulum",
+    "milk snakes"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "grass_snake",
+   "name": "Grass snake",
+   "aliases": [
+    "Natrix natrix",
+    "Ringelnatter",
+    "couleuvre à collier",
+    "biscia dal collare",
+    "culebra de collar"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "hognose_snake",
+   "name": "Hognose snake",
+   "aliases": [
+    "hog-nosed snake",
+    "hognose",
+    "Heterodon"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "eastern_diamondback_rattlesnake",
+   "name": "Eastern diamondback rattlesnake",
+   "aliases": [
+    "eastern diamondback",
+    "Crotalus adamanteus"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "western_diamondback_rattlesnake",
+   "name": "Western diamondback rattlesnake",
+   "aliases": [
+    "western diamondback",
+    "Crotalus atrox"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "timber_rattlesnake",
+   "name": "Timber rattlesnake",
+   "aliases": [
+    "Crotalus horridus",
+    "canebrake rattlesnake",
+    "banded rattlesnake"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pit_viper",
+   "name": "Pit viper",
+   "aliases": [
+    "pit vipers",
+    "Crotalinae"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "eastern_brown_snake",
+   "name": "Eastern brown snake",
+   "aliases": [
+    "common brown snake",
+    "Pseudonaja textilis"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tiger_snake",
+   "name": "Tiger snake",
+   "aliases": [
+    "Notechis scutatus",
+    "Notechis",
+    "mainland tiger snake"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "death_adder",
+   "name": "Death adder",
+   "aliases": [
+    "death adders",
+    "Acanthophis",
+    "common death adder",
+    "Acanthophis antarcticus"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "indian_cobra",
+   "name": "Indian cobra",
+   "aliases": [
+    "spectacled cobra",
+    "Naja naja",
+    "binocellate cobra"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "spitting_cobra",
+   "name": "Spitting cobra",
+   "aliases": [
+    "spitting cobras"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "green_mamba",
+   "name": "Green mamba",
+   "aliases": [
+    "green mambas"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "emerald_tree_boa",
+   "name": "Emerald tree boa",
+   "aliases": [
+    "Corallus caninus",
+    "emerald boa"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "green_tree_python",
+   "name": "Green tree python",
+   "aliases": [
+    "Morelia viridis",
+    "chondro"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "rainbow_boa",
+   "name": "Rainbow boa",
+   "aliases": [
+    "Epicrates cenchria",
+    "Brazilian rainbow boa"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "rosy_boa",
+   "name": "Rosy boa",
+   "aliases": [
+    "Lichanura trivirgata",
+    "Charina trivirgata"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "rubber_boa",
+   "name": "Rubber boa",
+   "aliases": [
+    "Charina bottae"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sand_boa",
+   "name": "Sand boa",
+   "aliases": [
+    "sand boas",
+    "Eryx"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "carpet_python",
+   "name": "Carpet python",
+   "aliases": [
+    "Morelia spilota",
+    "jungle carpet python"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "african_rock_python",
+   "name": "African rock python",
+   "aliases": [
+    "Python sebae",
+    "Central African rock python"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "indian_python",
+   "name": "Indian python",
+   "aliases": [
+    "Python molurus",
+    "Indian rock python",
+    "black-tailed python"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "titanoboa",
+   "name": "Titanoboa",
+   "aliases": [
+    "Titanoboa cerrejonensis"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "water_snake",
+   "name": "Water snake",
+   "aliases": [
+    "water snakes",
+    "Nerodia"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "racer",
+   "name": "Racer",
+   "aliases": [
+    "Coluber"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "whip_snake",
+   "name": "Whip snake",
+   "aliases": [
+    "whip snakes"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tree_snake",
+   "name": "Tree snake",
+   "aliases": [
+    "tree snakes"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "black_snake",
+   "name": "Black snake",
+   "aliases": [
+    "black snakes"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "brown_snake",
+   "name": "Brown snake",
+   "aliases": [
+    "brown snakes",
+    "Pseudonaja"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "gopher_snake",
+   "name": "Gopher snake",
+   "aliases": [
+    "Pituophis catenifer"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bull_snake",
+   "name": "Bull snake",
+   "aliases": [
+    "Pituophis catenifer sayi"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "coachwhip",
+   "name": "Coachwhip",
+   "aliases": [
+    "coachwhip snake",
+    "Masticophis flagellum"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "horned_viper",
+   "name": "Horned viper",
+   "aliases": [
+    "desert horned viper",
+    "Saharan horned viper",
+    "Cerastes cerastes"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "eyelash_viper",
+   "name": "Eyelash viper",
+   "aliases": [
+    "Bothriechis schlegelii",
+    "eyelash pit viper",
+    "eyelash palm pitviper",
+    "oropel"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "flying_snake",
+   "name": "Flying snake",
+   "aliases": [
+    "flying tree snake",
+    "Chrysopelea",
+    "gliding snake"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "brown_tree_snake",
+   "name": "Brown tree snake",
+   "aliases": [
+    "Boiga irregularis",
+    "brown catsnake"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "blind_snake",
+   "name": "Blind snake",
+   "aliases": [
+    "blind snakes",
+    "Typhlopidae"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "massasauga",
+   "name": "Massasauga",
+   "aliases": [
+    "massasauga rattlesnake",
+    "Sistrurus catenatus",
+    "swamp rattler",
+    "black massasauga"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "mojave_rattlesnake",
+   "name": "Mojave rattlesnake",
+   "aliases": [
+    "Mojave green",
+    "Crotalus scutulatus",
+    "Mojave rattler"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pygmy_rattlesnake",
+   "name": "Pygmy rattlesnake",
+   "aliases": [
+    "pigmy rattlesnake",
+    "Sistrurus miliarius",
+    "ground rattler"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "prairie_rattlesnake",
+   "name": "Prairie rattlesnake",
+   "aliases": [
+    "Crotalus viridis"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "european_adder",
+   "name": "European adder",
+   "aliases": [
+    "common European adder",
+    "Vipera berus",
+    "Kreuzotter",
+    "vipère péliade",
+    "víbora europea"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "rinkhals",
+   "name": "Rinkhals",
+   "aliases": [
+    "ringhals",
+    "Hemachatus haemachatus",
+    "ring-necked spitting cobra"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "egyptian_cobra",
+   "name": "Egyptian cobra",
+   "aliases": [
+    "Naja haje"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cape_cobra",
+   "name": "Cape cobra",
+   "aliases": [
+    "Naja nivea"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "coastal_taipan",
+   "name": "Coastal taipan",
+   "aliases": [
+    "common taipan",
+    "Oxyuranus scutellatus",
+    "eastern taipan"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "banded_krait",
+   "name": "Banded krait",
+   "aliases": [
+    "Bungarus fasciatus"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "common_krait",
+   "name": "Common krait",
+   "aliases": [
+    "Bungarus caeruleus"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "eastern_green_mamba",
+   "name": "Eastern green mamba",
+   "aliases": [
+    "common mamba",
+    "white-mouthed mamba",
+    "Dendroaspis angusticeps",
+    "East African green mamba"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "western_green_mamba",
+   "name": "Western green mamba",
+   "aliases": [
+    "West African green mamba",
+    "Hallowell's green mamba",
+    "Dendroaspis viridis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jameson_s_mamba",
+   "name": "Jameson's mamba",
+   "aliases": [
+    "Dendroaspis jamesoni",
+    "Jameson's green mamba"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "red_bellied_black_snake",
+   "name": "Red-bellied black snake",
+   "aliases": [
+    "Pseudechis porphyriacus",
+    "RBBS"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mulga_snake",
+   "name": "Mulga snake",
+   "aliases": [
+    "king brown snake",
+    "Pseudechis australis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "western_brown_snake",
+   "name": "Western brown snake",
+   "aliases": [
+    "gwardar",
+    "Pseudonaja mengdeni",
+    "Pseudonaja nuchalis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dugite",
+   "name": "Dugite",
+   "aliases": [
+    "Pseudonaja affinis",
+    "spotted brown snake"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rough_scaled_snake",
+   "name": "Rough-scaled snake",
+   "aliases": [
+    "Clarence River snake",
+    "Tropidechis carinatus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "australian_copperhead",
+   "name": "Australian copperhead",
+   "aliases": [
+    "lowland copperhead",
+    "Austrelaps superbus",
+    "Austrelaps"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "small_eyed_snake",
+   "name": "Small-eyed snake",
+   "aliases": [
+    "Cryptophis nigrescens",
+    "eastern small-eyed snake"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bandy_bandy",
+   "name": "Bandy-bandy",
+   "aliases": [
+    "Vermicella annulata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "papuan_taipan",
+   "name": "Papuan taipan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "desert_death_adder",
+   "name": "Desert death adder",
+   "aliases": [
+    "Acanthophis pyrrhus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "black_tiger_snake",
+   "name": "Black tiger snake",
+   "aliases": [
+    "Notechis ater"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "collett_s_snake",
+   "name": "Collett's snake",
+   "aliases": [
+    "Collett's black snake",
+    "Pseudechis colletti"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "blue_bellied_black_snake",
+   "name": "Blue-bellied black snake",
+   "aliases": [
+    "spotted black snake",
+    "Pseudechis guttatus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "stephens_banded_snake",
+   "name": "Stephens' banded snake",
+   "aliases": [
+    "Hoplocephalus stephensii",
+    "Stephens's banded snake"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "broad_headed_snake",
+   "name": "Broad-headed snake",
+   "aliases": [
+    "Hoplocephalus bungaroides"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "woma_python",
+   "name": "Woma python",
+   "aliases": [
+    "woma",
+    "Aspidites ramsayi",
+    "sand python",
+    "ramsay's python"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "black_headed_python",
+   "name": "Black-headed python",
+   "aliases": [
+    "Aspidites melanocephalus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "olive_python",
+   "name": "Olive python",
+   "aliases": [
+    "Liasis olivaceus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "water_python",
+   "name": "Water python",
+   "aliases": [
+    "Liasis fuscus",
+    "brown water python"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "children_s_python",
+   "name": "Children's python",
+   "aliases": [
+    "Antaresia childreni"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "spotted_python",
+   "name": "Spotted python",
+   "aliases": [
+    "Antaresia maculosa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "stimson_s_python",
+   "name": "Stimson's python",
+   "aliases": [
+    "Antaresia stimsoni"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pygmy_python",
+   "name": "Pygmy python",
+   "aliases": [
+    "anthill python",
+    "Antaresia perthensis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "scrub_python",
+   "name": "Scrub python",
+   "aliases": [
+    "amethystine python",
+    "Simalia amethistina",
+    "Morelia amethistina"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "diamond_python",
+   "name": "Diamond python",
+   "aliases": [
+    "Morelia spilota spilota"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rough_scaled_python",
+   "name": "Rough-scaled python",
+   "aliases": [
+    "Morelia carinata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "oenpelli_python",
+   "name": "Oenpelli python",
+   "aliases": [
+    "Simalia oenpelliensis",
+    "Nawaran",
+    "Oenpelli rock python"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "blood_python",
+   "name": "Blood python",
+   "aliases": [
+    "Python brongersmai",
+    "Malaysian blood python",
+    "red blood python",
+    "Brongersma's short-tailed python"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sumatran_short_tailed_python",
+   "name": "Sumatran short-tailed python",
+   "aliases": [
+    "Python curtus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "borneo_short_tailed_python",
+   "name": "Borneo short-tailed python",
+   "aliases": [
+    "Python breitensteini",
+    "Borneo python"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "angolan_python",
+   "name": "Angolan python",
+   "aliases": [
+    "Python anchietae",
+    "Anchieta's dwarf python"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "southern_african_python",
+   "name": "Southern African python",
+   "aliases": [
+    "Python natalensis",
+    "Southern African rock python",
+    "Natal rock python"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "macklot_s_python",
+   "name": "Macklot's python",
+   "aliases": [
+    "Liasis mackloti",
+    "freckled python"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "timor_python",
+   "name": "Timor python",
+   "aliases": [
+    "Malayopython timoriensis",
+    "Lesser Sunda python"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "boelen_s_python",
+   "name": "Boelen's python",
+   "aliases": [
+    "Simalia boeleni",
+    "Boelen python"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "white_lipped_python",
+   "name": "White-lipped python",
+   "aliases": [
+    "D'Albertis python",
+    "Leiopython albertisii",
+    "northern white-lipped python"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bismarck_ringed_python",
+   "name": "Bismarck ringed python",
+   "aliases": [
+    "Bothrochilus boa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "papuan_python",
+   "name": "Papuan python",
+   "aliases": [
+    "Apodora papuana",
+    "Liasis papuana",
+    "Papuan olive python"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bredl_s_python",
+   "name": "Bredl's python",
+   "aliases": [
+    "Morelia bredli",
+    "Centralian carpet python",
+    "Centralian python"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "calabar_python",
+   "name": "Calabar python",
+   "aliases": [
+    "Calabaria reinhardtii",
+    "Calabar ground python"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yellow_anaconda",
+   "name": "Yellow anaconda",
+   "aliases": [
+    "Paraguayan anaconda",
+    "Eunectes notaeus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dark_spotted_anaconda",
+   "name": "Dark-spotted anaconda",
+   "aliases": [
+    "Eunectes deschauenseei",
+    "De Schauensee's anaconda"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bolivian_anaconda",
+   "name": "Bolivian anaconda",
+   "aliases": [
+    "Eunectes beniensis",
+    "Beni anaconda"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "northern_green_anaconda",
+   "name": "Northern green anaconda",
+   "aliases": [
+    "Eunectes akayima"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "amazon_tree_boa",
+   "name": "Amazon tree boa",
+   "aliases": [
+    "Corallus hortulana",
+    "garden tree boa",
+    "Corallus hortulanus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cook_s_tree_boa",
+   "name": "Cook's tree boa",
+   "aliases": [
+    "Corallus cookii",
+    "Cook's boa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dumeril_s_boa",
+   "name": "Dumeril's boa",
+   "aliases": [
+    "Acrantophis dumerili"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "madagascar_ground_boa",
+   "name": "Madagascar ground boa",
+   "aliases": [
+    "Acrantophis madagascariensis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "madagascar_tree_boa",
+   "name": "Madagascar tree boa",
+   "aliases": [
+    "Sanzinia madagascariensis",
+    "Malagasy tree boa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pacific_boa",
+   "name": "Pacific boa",
+   "aliases": [
+    "Pacific ground boa",
+    "Candoia carinata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kenyan_sand_boa",
+   "name": "Kenyan sand boa",
+   "aliases": [
+    "Eryx colubrinus",
+    "East African sand boa",
+    "Egyptian sand boa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rough_scaled_sand_boa",
+   "name": "Rough-scaled sand boa",
+   "aliases": [
+    "Eryx conicus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "indian_sand_boa",
+   "name": "Indian sand boa",
+   "aliases": [
+    "Eryx johnii",
+    "John's sand boa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cuban_boa",
+   "name": "Cuban boa",
+   "aliases": [
+    "Chilabothrus angulifer",
+    "Cuban tree boa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jamaican_boa",
+   "name": "Jamaican boa",
+   "aliases": [
+    "Chilabothrus subflavus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "puerto_rican_boa",
+   "name": "Puerto Rican boa",
+   "aliases": [
+    "Chilabothrus inornatus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "round_island_boa",
+   "name": "Round Island boa",
+   "aliases": [
+    "Casarea dussumieri",
+    "Round Island keel-scaled boa",
+    "Round Island splitjaw"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "round_island_burrowing_boa",
+   "name": "Round Island burrowing boa",
+   "aliases": [
+    "Bolyeria multocarinata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mexican_burrowing_python",
+   "name": "Mexican burrowing python",
+   "aliases": [
+    "Loxocemus bicolor"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sunbeam_snake",
+   "name": "Sunbeam snake",
+   "aliases": [
+    "Xenopeltis unicolor",
+    "iridescent earth snake"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "common_garter_snake",
+   "name": "Common garter snake",
+   "aliases": [
+    "Thamnophis sirtalis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "san_francisco_garter_snake",
+   "name": "San Francisco garter snake",
+   "aliases": [
+    "Thamnophis sirtalis tetrataenia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "plains_garter_snake",
+   "name": "Plains garter snake",
+   "aliases": [
+    "Thamnophis radix"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "checkered_garter_snake",
+   "name": "Checkered garter snake",
+   "aliases": [
+    "Thamnophis marcianus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "western_terrestrial_garter_snake",
+   "name": "Western terrestrial garter snake",
+   "aliases": [
+    "Thamnophis elegans",
+    "wandering garter snake"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "butler_s_garter_snake",
+   "name": "Butler's garter snake",
+   "aliases": [
+    "Thamnophis butleri"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "giant_garter_snake",
+   "name": "Giant garter snake",
+   "aliases": [
+    "Thamnophis gigas"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ribbon_snake",
+   "name": "Ribbon snake",
+   "aliases": [
+    "eastern ribbon snake",
+    "Thamnophis saurita"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "western_ribbon_snake",
+   "name": "Western ribbon snake",
+   "aliases": [
+    "Thamnophis proximus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "northern_water_snake",
+   "name": "Northern water snake",
+   "aliases": [
+    "common water snake",
+    "Nerodia sipedon"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "banded_water_snake",
+   "name": "Banded water snake",
+   "aliases": [
+    "southern water snake",
+    "Nerodia fasciata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "brown_water_snake",
+   "name": "Brown water snake",
+   "aliases": [
+    "Nerodia taxispilota"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "diamondback_water_snake",
+   "name": "Diamondback water snake",
+   "aliases": [
+    "Nerodia rhombifer"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "plain_bellied_water_snake",
+   "name": "Plain-bellied water snake",
+   "aliases": [
+    "Nerodia erythrogaster"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "queen_snake",
+   "name": "Queen snake",
+   "aliases": [
+    "Regina septemvittata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rainbow_snake",
+   "name": "Rainbow snake",
+   "aliases": [
+    "Farancia erytrogramma"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mud_snake",
+   "name": "Mud snake",
+   "aliases": [
+    "Farancia abacura"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dekay_s_brown_snake",
+   "name": "DeKay's brown snake",
+   "aliases": [
+    "Storeria dekayi",
+    "De Kay's snake"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "red_bellied_snake",
+   "name": "Red-bellied snake",
+   "aliases": [
+    "Storeria occipitomaculata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ring_necked_snake",
+   "name": "Ring-necked snake",
+   "aliases": [
+    "ringneck snake",
+    "Diadophis punctatus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rough_green_snake",
+   "name": "Rough green snake",
+   "aliases": [
+    "Opheodrys aestivus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "smooth_green_snake",
+   "name": "Smooth green snake",
+   "aliases": [
+    "Opheodrys vernalis",
+    "Liochlorophis vernalis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eastern_worm_snake",
+   "name": "Eastern worm snake",
+   "aliases": [
+    "Carphophis amoenus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eastern_hognose_snake",
+   "name": "Eastern hognose snake",
+   "aliases": [
+    "Heterodon platirhinos",
+    "spreading adder"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "western_hognose_snake",
+   "name": "Western hognose snake",
+   "aliases": [
+    "Heterodon nasicus",
+    "plains hognose snake"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "southern_hognose_snake",
+   "name": "Southern hognose snake",
+   "aliases": [
+    "Heterodon simus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eastern_indigo_snake",
+   "name": "Eastern indigo snake",
+   "aliases": [
+    "indigo snake",
+    "Drymarchon couperi",
+    "Drymarchon corais couperi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "texas_indigo_snake",
+   "name": "Texas indigo snake",
+   "aliases": [
+    "Drymarchon melanurus erebennus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eastern_rat_snake",
+   "name": "Eastern rat snake",
+   "aliases": [
+    "black rat snake",
+    "Pantherophis alleghaniensis",
+    "Pantherophis obsoletus",
+    "pilot black snake"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "texas_rat_snake",
+   "name": "Texas rat snake",
+   "aliases": [
+    "Pantherophis obsoletus lindheimeri"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gray_rat_snake",
+   "name": "Gray rat snake",
+   "aliases": [
+    "grey rat snake",
+    "Pantherophis spiloides",
+    "central rat snake",
+    "white oak snake"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yellow_rat_snake",
+   "name": "Yellow rat snake",
+   "aliases": [
+    "Pantherophis quadrivittatus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fox_snake",
+   "name": "Fox snake",
+   "aliases": [
+    "western fox snake",
+    "Pantherophis vulpinus",
+    "Pantherophis ramspotti"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eastern_fox_snake",
+   "name": "Eastern fox snake",
+   "aliases": [
+    "Pantherophis gloydi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "trans_pecos_rat_snake",
+   "name": "Trans-Pecos rat snake",
+   "aliases": [
+    "Bogertophis subocularis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "baird_s_rat_snake",
+   "name": "Baird's rat snake",
+   "aliases": [
+    "Pantherophis bairdi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pine_snake",
+   "name": "Pine snake",
+   "aliases": [
+    "Pituophis melanoleucus",
+    "northern pine snake",
+    "eastern pine snake"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "louisiana_pine_snake",
+   "name": "Louisiana pine snake",
+   "aliases": [
+    "Pituophis ruthveni"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "glossy_snake",
+   "name": "Glossy snake",
+   "aliases": [
+    "Arizona elegans"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "north_american_racer",
+   "name": "North American racer",
+   "aliases": [
+    "black racer",
+    "eastern racer",
+    "Coluber constrictor",
+    "southern black racer"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "blue_racer",
+   "name": "Blue racer",
+   "aliases": [
+    "Coluber constrictor foxii"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "striped_whipsnake",
+   "name": "Striped whipsnake",
+   "aliases": [
+    "Masticophis taeniatus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sonoran_whipsnake",
+   "name": "Sonoran whipsnake",
+   "aliases": [
+    "Masticophis bilineatus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "patch_nosed_snake",
+   "name": "Patch-nosed snake",
+   "aliases": [
+    "patchnose snake"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lined_snake",
+   "name": "Lined snake",
+   "aliases": [
+    "Tropidoclonion lineatum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kirtland_s_snake",
+   "name": "Kirtland's snake",
+   "aliases": [
+    "Clonophis kirtlandii"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "crayfish_snake",
+   "name": "Crayfish snake",
+   "aliases": [
+    "glossy crayfish snake",
+    "Liodytes rigida"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "swamp_snake",
+   "name": "Swamp snake",
+   "aliases": [
+    "black swamp snake",
+    "Liodytes pygaea",
+    "Seminatrix pygaea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "short_tailed_snake",
+   "name": "Short-tailed snake",
+   "aliases": [
+    "Lampropeltis extenuata",
+    "Stilosoma extenuatum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "southeastern_crowned_snake",
+   "name": "Southeastern crowned snake",
+   "aliases": [
+    "Tantilla coronata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "flat_headed_snake",
+   "name": "Flat-headed snake",
+   "aliases": [
+    "Tantilla gracilis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "black_headed_snake",
+   "name": "Black-headed snake",
+   "aliases": [
+    "Tantilla",
+    "black-headed snakes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lyre_snake",
+   "name": "Lyre snake",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "night_snake",
+   "name": "Night snake",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "long_nosed_snake",
+   "name": "Long-nosed snake",
+   "aliases": [
+    "Rhinocheilus lecontei"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ground_snake",
+   "name": "Ground snake",
+   "aliases": [
+    "Sonora semiannulata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shovel_nosed_snake",
+   "name": "Shovel-nosed snake",
+   "aliases": [
+    "western shovel-nosed snake"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "scarlet_snake",
+   "name": "Scarlet snake",
+   "aliases": [
+    "Cemophora coccinea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "scarlet_kingsnake",
+   "name": "Scarlet kingsnake",
+   "aliases": [
+    "Lampropeltis elapsoides"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "eastern_kingsnake",
+   "name": "Eastern kingsnake",
+   "aliases": [
+    "common kingsnake",
+    "Lampropeltis getula",
+    "chain kingsnake"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "california_kingsnake",
+   "name": "California kingsnake",
+   "aliases": [
+    "Lampropeltis californiae"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "desert_kingsnake",
+   "name": "Desert kingsnake",
+   "aliases": [
+    "Lampropeltis splendida"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "speckled_kingsnake",
+   "name": "Speckled kingsnake",
+   "aliases": [
+    "salt-and-pepper snake",
+    "Lampropeltis holbrooki"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "black_kingsnake",
+   "name": "Black kingsnake",
+   "aliases": [
+    "Lampropeltis nigra"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mexican_black_kingsnake",
+   "name": "Mexican black kingsnake",
+   "aliases": [
+    "Lampropeltis nigrita"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gray_banded_kingsnake",
+   "name": "Gray-banded kingsnake",
+   "aliases": [
+    "Lampropeltis alterna",
+    "grey-banded kingsnake"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "prairie_kingsnake",
+   "name": "Prairie kingsnake",
+   "aliases": [
+    "Lampropeltis calligaster",
+    "yellow-bellied kingsnake"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mole_kingsnake",
+   "name": "Mole kingsnake",
+   "aliases": [
+    "Lampropeltis rhombomaculata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arizona_mountain_kingsnake",
+   "name": "Arizona mountain kingsnake",
+   "aliases": [
+    "Lampropeltis pyromelana"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "california_mountain_kingsnake",
+   "name": "California mountain kingsnake",
+   "aliases": [
+    "Lampropeltis zonata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eastern_milk_snake",
+   "name": "Eastern milk snake",
+   "aliases": [
+    "Lampropeltis triangulum triangulum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "honduran_milk_snake",
+   "name": "Honduran milk snake",
+   "aliases": [
+    "Lampropeltis hondurensis",
+    "Lampropeltis triangulum hondurensis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pueblan_milk_snake",
+   "name": "Pueblan milk snake",
+   "aliases": [
+    "Campbell's milk snake",
+    "Lampropeltis triangulum campbelli"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sinaloan_milk_snake",
+   "name": "Sinaloan milk snake",
+   "aliases": [
+    "Lampropeltis triangulum sinaloae"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eastern_coral_snake",
+   "name": "Eastern coral snake",
+   "aliases": [
+    "Micrurus fulvius",
+    "harlequin coral snake"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "texas_coral_snake",
+   "name": "Texas coral snake",
+   "aliases": [
+    "Micrurus tener"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "arizona_coral_snake",
+   "name": "Arizona coral snake",
+   "aliases": [
+    "Sonoran coral snake",
+    "Micruroides euryxanthus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "aquatic_coral_snake",
+   "name": "Aquatic coral snake",
+   "aliases": [
+    "Micrurus surinamensis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "western_rattlesnake",
+   "name": "Western rattlesnake",
+   "aliases": [
+    "Crotalus oreganus",
+    "northern Pacific rattlesnake"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "great_basin_rattlesnake",
+   "name": "Great Basin rattlesnake",
+   "aliases": [
+    "Crotalus lutosus",
+    "Crotalus oreganus lutosus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "southern_pacific_rattlesnake",
+   "name": "Southern Pacific rattlesnake",
+   "aliases": [
+    "Crotalus helleri"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "speckled_rattlesnake",
+   "name": "Speckled rattlesnake",
+   "aliases": [
+    "Crotalus mitchellii",
+    "southwestern speckled rattlesnake"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "red_diamond_rattlesnake",
+   "name": "Red diamond rattlesnake",
+   "aliases": [
+    "Crotalus ruber"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "black_tailed_rattlesnake",
+   "name": "Black-tailed rattlesnake",
+   "aliases": [
+    "Crotalus molossus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tiger_rattlesnake",
+   "name": "Tiger rattlesnake",
+   "aliases": [
+    "Crotalus tigris"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rock_rattlesnake",
+   "name": "Rock rattlesnake",
+   "aliases": [
+    "Crotalus lepidus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ridge_nosed_rattlesnake",
+   "name": "Ridge-nosed rattlesnake",
+   "aliases": [
+    "Crotalus willardi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "twin_spotted_rattlesnake",
+   "name": "Twin-spotted rattlesnake",
+   "aliases": [
+    "Crotalus pricei"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arizona_black_rattlesnake",
+   "name": "Arizona black rattlesnake",
+   "aliases": [
+    "Crotalus cerberus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "grand_canyon_rattlesnake",
+   "name": "Grand Canyon rattlesnake",
+   "aliases": [
+    "Crotalus oreganus abyssus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hopi_rattlesnake",
+   "name": "Hopi rattlesnake",
+   "aliases": [
+    "Crotalus viridis nuntius"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "midget_faded_rattlesnake",
+   "name": "Midget faded rattlesnake",
+   "aliases": [
+    "Crotalus oreganus concolor"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tropical_rattlesnake",
+   "name": "Tropical rattlesnake",
+   "aliases": [
+    "neotropical rattlesnake",
+    "South American rattlesnake",
+    "Crotalus durissus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "aruba_rattlesnake",
+   "name": "Aruba rattlesnake",
+   "aliases": [
+    "Crotalus unicolor"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "santa_catalina_rattlesnake",
+   "name": "Santa Catalina rattlesnake",
+   "aliases": [
+    "rattleless rattlesnake",
+    "Crotalus catalinensis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mexican_west_coast_rattlesnake",
+   "name": "Mexican west coast rattlesnake",
+   "aliases": [
+    "Crotalus basiliscus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "long_tailed_rattlesnake",
+   "name": "Long-tailed rattlesnake",
+   "aliases": [
+    "Crotalus ericsmithi",
+    "Crotalus stejnegeri"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cantil",
+   "name": "Cantil",
+   "aliases": [
+    "Agkistrodon bilineatus",
+    "Mexican moccasin",
+    "cantil viper"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jumping_viper",
+   "name": "Jumping viper",
+   "aliases": [
+    "Metlapilcoatlus",
+    "Atropoides",
+    "jumping pit viper"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hognose_pit_viper",
+   "name": "Hognose pit viper",
+   "aliases": [
+    "Porthidium nasutum",
+    "hog-nosed viper",
+    "Porthidium"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lancehead",
+   "name": "Lancehead",
+   "aliases": [
+    "lanceheads",
+    "Bothrops jararaca"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "golden_lancehead",
+   "name": "Golden lancehead",
+   "aliases": [
+    "Bothrops insularis",
+    "jararaca-ilhoa",
+    "golden lancehead viper"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "urutu",
+   "name": "Urutu",
+   "aliases": [
+    "Bothrops alternatus",
+    "urutu-cruzeiro",
+    "yarará"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "common_lancehead",
+   "name": "Common lancehead",
+   "aliases": [
+    "Bothrops atrox"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "black_headed_bushmaster",
+   "name": "Black-headed bushmaster",
+   "aliases": [
+    "Lachesis melanocephala"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "central_american_bushmaster",
+   "name": "Central American bushmaster",
+   "aliases": [
+    "Lachesis stenophrys"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "palm_pit_viper",
+   "name": "Palm pit viper",
+   "aliases": [
+    "green palm viper"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "habu",
+   "name": "Habu",
+   "aliases": [
+    "Protobothrops flavoviridis",
+    "Okinawa habu",
+    "Trimeresurus flavoviridis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mamushi",
+   "name": "Mamushi",
+   "aliases": [
+    "Japanese mamushi",
+    "Gloydius blomhoffii",
+    "Agkistrodon blomhoffii"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "temple_pit_viper",
+   "name": "Temple pit viper",
+   "aliases": [
+    "Wagler's pit viper",
+    "Tropidolaemus wagleri",
+    "Wagler's viper"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "malayan_pit_viper",
+   "name": "Malayan pit viper",
+   "aliases": [
+    "Calloselasma rhodostoma"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hundred_pacer",
+   "name": "Hundred-pacer",
+   "aliases": [
+    "Deinagkistrodon acutus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bamboo_pit_viper",
+   "name": "Bamboo pit viper",
+   "aliases": [
+    "bamboo viper",
+    "Trimeresurus stejnegeri"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "white_lipped_pit_viper",
+   "name": "White-lipped pit viper",
+   "aliases": [
+    "white-lipped viper",
+    "Trimeresurus albolabris",
+    "white-lipped island pit viper"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mangrove_pit_viper",
+   "name": "Mangrove pit viper",
+   "aliases": [
+    "Trimeresurus purpureomaculatus",
+    "shore pit viper"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hump_nosed_viper",
+   "name": "Hump-nosed viper",
+   "aliases": [
+    "hump-nosed pit viper",
+    "Hypnale hypnale"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "malabar_pit_viper",
+   "name": "Malabar pit viper",
+   "aliases": [
+    "Malabar rock pit viper",
+    "Craspedocephalus malabaricus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rhinoceros_viper",
+   "name": "Rhinoceros viper",
+   "aliases": [
+    "Bitis nasicornis",
+    "rhinoceros horned viper"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "berg_adder",
+   "name": "Berg adder",
+   "aliases": [
+    "Bitis atropos",
+    "mountain adder"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "horned_adder",
+   "name": "Horned adder",
+   "aliases": [
+    "Bitis caudalis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "many_horned_adder",
+   "name": "Many-horned adder",
+   "aliases": [
+    "Bitis cornuta"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "peringuey_s_adder",
+   "name": "Peringuey's adder",
+   "aliases": [
+    "Peringuey's desert adder",
+    "Bitis peringueyi",
+    "sidewinding adder"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "night_adder",
+   "name": "Night adder",
+   "aliases": [
+    "Causus",
+    "rhombic night adder",
+    "Causus rhombeatus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bush_viper",
+   "name": "Bush viper",
+   "aliases": [
+    "Atheris"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hairy_bush_viper",
+   "name": "Hairy bush viper",
+   "aliases": [
+    "spiny bush viper",
+    "rough-scaled bush viper",
+    "Atheris hispida"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "variable_bush_viper",
+   "name": "Variable bush viper",
+   "aliases": [
+    "green bush viper",
+    "Atheris squamigera"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "stiletto_snake",
+   "name": "Stiletto snake",
+   "aliases": [
+    "Atractaspis",
+    "side-stabbing snake"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sahara_sand_viper",
+   "name": "Sahara sand viper",
+   "aliases": [
+    "Cerastes vipera",
+    "avicenna viper"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nose_horned_viper",
+   "name": "Nose-horned viper",
+   "aliases": [
+    "Vipera ammodytes"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "asp_viper",
+   "name": "Asp viper",
+   "aliases": [
+    "aspic viper",
+    "Vipera aspis",
+    "European asp"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ottoman_viper",
+   "name": "Ottoman viper",
+   "aliases": [
+    "Montivipera xanthina"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "levant_viper",
+   "name": "Levant viper",
+   "aliases": [
+    "blunt-nosed viper",
+    "Macrovipera lebetinus",
+    "lebetine viper",
+    "Macrovipera lebetina"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "palestine_viper",
+   "name": "Palestine viper",
+   "aliases": [
+    "Daboia palaestinae"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lataste_s_viper",
+   "name": "Lataste's viper",
+   "aliases": [
+    "Vipera latastei",
+    "snub-nosed viper"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "seoane_s_viper",
+   "name": "Seoane's viper",
+   "aliases": [
+    "Vipera seoanei",
+    "Iberian cross adder"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "meadow_viper",
+   "name": "Meadow viper",
+   "aliases": [
+    "Orsini's viper",
+    "Ursini's viper",
+    "Vipera ursinii"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "caucasian_viper",
+   "name": "Caucasian viper",
+   "aliases": [
+    "Kaznakov's viper",
+    "Vipera kaznakovi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "field_s_horned_viper",
+   "name": "Field's horned viper",
+   "aliases": [
+    "false horned viper",
+    "Pseudocerastes fieldi",
+    "Pseudocerastes persicus",
+    "Persian horned viper"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spider_tailed_horned_viper",
+   "name": "Spider-tailed horned viper",
+   "aliases": [
+    "Pseudocerastes urarachnoides"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fea_s_viper",
+   "name": "Fea's viper",
+   "aliases": [
+    "Azemiops feae"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "black_necked_spitting_cobra",
+   "name": "Black-necked spitting cobra",
+   "aliases": [
+    "Naja nigricollis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mozambique_spitting_cobra",
+   "name": "Mozambique spitting cobra",
+   "aliases": [
+    "Naja mossambica",
+    "m'fezi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "red_spitting_cobra",
+   "name": "Red spitting cobra",
+   "aliases": [
+    "Naja pallida"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "zebra_spitting_cobra",
+   "name": "Zebra spitting cobra",
+   "aliases": [
+    "Naja nigricincta",
+    "western barred spitting cobra"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "monocled_cobra",
+   "name": "Monocled cobra",
+   "aliases": [
+    "monocellate cobra",
+    "Naja kaouthia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chinese_cobra",
+   "name": "Chinese cobra",
+   "aliases": [
+    "Naja atra"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "philippine_cobra",
+   "name": "Philippine cobra",
+   "aliases": [
+    "northern Philippine cobra",
+    "Naja philippinensis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "caspian_cobra",
+   "name": "Caspian cobra",
+   "aliases": [
+    "Oxus cobra",
+    "Central Asian cobra",
+    "Naja oxiana"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "forest_cobra",
+   "name": "Forest cobra",
+   "aliases": [
+    "Naja melanoleuca"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "snouted_cobra",
+   "name": "Snouted cobra",
+   "aliases": [
+    "Naja annulifera"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "arabian_cobra",
+   "name": "Arabian cobra",
+   "aliases": [
+    "Naja arabica"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "andaman_cobra",
+   "name": "Andaman cobra",
+   "aliases": [
+    "Naja sagittifera"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "equatorial_spitting_cobra",
+   "name": "Equatorial spitting cobra",
+   "aliases": [
+    "Naja sumatrana",
+    "Malayan spitting cobra"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "javan_spitting_cobra",
+   "name": "Javan spitting cobra",
+   "aliases": [
+    "Indonesian cobra",
+    "Naja sputatrix"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "indochinese_spitting_cobra",
+   "name": "Indochinese spitting cobra",
+   "aliases": [
+    "Naja siamensis",
+    "Thai spitting cobra"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "water_cobra",
+   "name": "Water cobra",
+   "aliases": [
+    "banded water cobra",
+    "Naja annulata",
+    "Boulengerina"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "shield_nosed_cobra",
+   "name": "Shield-nosed cobra",
+   "aliases": [
+    "shield-nose snake",
+    "Aspidelaps scutatus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tree_cobra",
+   "name": "Tree cobra",
+   "aliases": [
+    "Pseudohaje",
+    "Goldie's tree cobra"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "many_banded_krait",
+   "name": "Many-banded krait",
+   "aliases": [
+    "Bungarus multicinctus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "malayan_krait",
+   "name": "Malayan krait",
+   "aliases": [
+    "Bungarus candidus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sri_lankan_krait",
+   "name": "Sri Lankan krait",
+   "aliases": [
+    "Bungarus ceylonicus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sea_krait",
+   "name": "Sea krait",
+   "aliases": [
+    "sea kraits",
+    "Laticauda",
+    "banded sea krait",
+    "yellow-lipped sea krait",
+    "Laticauda colubrina"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "yellow_bellied_sea_snake",
+   "name": "Yellow-bellied sea snake",
+   "aliases": [
+    "pelagic sea snake",
+    "Hydrophis platurus",
+    "Pelamis platura"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "beaked_sea_snake",
+   "name": "Beaked sea snake",
+   "aliases": [
+    "hook-nosed sea snake",
+    "Hydrophis schistosus",
+    "Enhydrina schistosa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "olive_sea_snake",
+   "name": "Olive sea snake",
+   "aliases": [
+    "Aipysurus laevis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "faint_banded_sea_snake",
+   "name": "Faint-banded sea snake",
+   "aliases": [
+    "Belcher's sea snake",
+    "Hydrophis belcheri"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dubois_sea_snake",
+   "name": "Dubois' sea snake",
+   "aliases": [
+    "reef shallows sea snake",
+    "Aipysurus duboisii"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "turtle_headed_sea_snake",
+   "name": "Turtle-headed sea snake",
+   "aliases": [
+    "Emydocephalus annulatus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "stokes_sea_snake",
+   "name": "Stokes' sea snake",
+   "aliases": [
+    "Hydrophis stokesii",
+    "Astrotia stokesii"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "aesculapian_snake",
+   "name": "Aesculapian snake",
+   "aliases": [
+    "Zamenis longissimus",
+    "Elaphe longissima",
+    "Äskulapnatter",
+    "couleuvre d'Esculape"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "leopard_snake",
+   "name": "Leopard snake",
+   "aliases": [
+    "Zamenis situla",
+    "Elaphe situla"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "four_lined_snake",
+   "name": "Four-lined snake",
+   "aliases": [
+    "Elaphe quatuorlineata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ladder_snake",
+   "name": "Ladder snake",
+   "aliases": [
+    "Zamenis scalaris",
+    "Rhinechis scalaris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "montpellier_snake",
+   "name": "Montpellier snake",
+   "aliases": [
+    "Malpolon monspessulanus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "smooth_snake",
+   "name": "Smooth snake",
+   "aliases": [
+    "Coronella austriaca"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dice_snake",
+   "name": "Dice snake",
+   "aliases": [
+    "Natrix tessellata"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "viperine_water_snake",
+   "name": "Viperine water snake",
+   "aliases": [
+    "Natrix maura"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "barred_grass_snake",
+   "name": "Barred grass snake",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "horseshoe_whip_snake",
+   "name": "Horseshoe whip snake",
+   "aliases": [
+    "Hemorrhois hippocrepis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "western_whip_snake",
+   "name": "Western whip snake",
+   "aliases": [
+    "Hierophis viridiflavus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "balkan_whip_snake",
+   "name": "Balkan whip snake",
+   "aliases": [
+    "Hierophis gemonensis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "caspian_whipsnake",
+   "name": "Caspian whipsnake",
+   "aliases": [
+    "large whip snake",
+    "Dolichophis caspius"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dahl_s_whip_snake",
+   "name": "Dahl's whip snake",
+   "aliases": [
+    "Platyceps najadum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "twig_snake",
+   "name": "Twig snake",
+   "aliases": [
+    "Thelotornis capensis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spotted_bush_snake",
+   "name": "Spotted bush snake",
+   "aliases": [
+    "Philothamnus semivariegatus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mole_snake",
+   "name": "Mole snake",
+   "aliases": [
+    "Pseudaspis cana"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "brown_house_snake",
+   "name": "Brown house snake",
+   "aliases": [
+    "Boaedon capensis",
+    "Lamprophis capensis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rhombic_egg_eater",
+   "name": "Rhombic egg-eater",
+   "aliases": [
+    "egg-eating snake",
+    "Dasypeltis scabra",
+    "common egg eater"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "herald_snake",
+   "name": "Herald snake",
+   "aliases": [
+    "red-lipped snake",
+    "Crotaphopeltis hotamboeia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "olive_grass_snake",
+   "name": "Olive grass snake",
+   "aliases": [
+    "Psammophis mossambicus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sand_snake",
+   "name": "Sand snake",
+   "aliases": [
+    "Psammophis",
+    "hissing sand snake"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "file_snake",
+   "name": "File snake",
+   "aliases": [
+    "Acrochordus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "arafura_file_snake",
+   "name": "Arafura file snake",
+   "aliases": [
+    "elephant trunk snake",
+    "Acrochordus arafurae"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "little_file_snake",
+   "name": "Little file snake",
+   "aliases": [
+    "Acrochordus granulatus",
+    "marine file snake"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tentacled_snake",
+   "name": "Tentacled snake",
+   "aliases": [
+    "Erpeton tentaculatum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dog_faced_water_snake",
+   "name": "Dog-faced water snake",
+   "aliases": [
+    "Cerberus rynchops"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "puff_faced_water_snake",
+   "name": "Puff-faced water snake",
+   "aliases": [
+    "Homalopsis buccata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "crab_eating_water_snake",
+   "name": "Crab-eating water snake",
+   "aliases": [
+    "Fordonia leucobalia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rainbow_water_snake",
+   "name": "Rainbow water snake",
+   "aliases": [
+    "Enhydris enhydris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mangrove_snake",
+   "name": "Mangrove snake",
+   "aliases": [
+    "gold-ringed cat snake",
+    "Boiga dendrophila",
+    "yellow-ringed cat snake"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cat_snake",
+   "name": "Cat snake",
+   "aliases": [
+    "Boiga"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "paradise_tree_snake",
+   "name": "Paradise tree snake",
+   "aliases": [
+    "paradise flying snake",
+    "Chrysopelea paradisi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "golden_tree_snake",
+   "name": "Golden tree snake",
+   "aliases": [
+    "ornate flying snake",
+    "Chrysopelea ornata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "asian_vine_snake",
+   "name": "Asian vine snake",
+   "aliases": [
+    "Ahaetulla nasuta",
+    "Ahaetulla prasina"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "vine_snake",
+   "name": "Vine snake",
+   "aliases": [
+    "vine snakes"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bronzeback",
+   "name": "Bronzeback",
+   "aliases": [
+    "bronzeback tree snake",
+    "Dendrelaphis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "oriental_rat_snake",
+   "name": "Oriental rat snake",
+   "aliases": [
+    "dhaman",
+    "Ptyas mucosa",
+    "Asiatic rat snake"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "indochinese_rat_snake",
+   "name": "Indochinese rat snake",
+   "aliases": [
+    "Ptyas korros"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "red_tailed_green_rat_snake",
+   "name": "Red-tailed green rat snake",
+   "aliases": [
+    "red-tailed racer",
+    "Gonyosoma oxycephalum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rhinoceros_rat_snake",
+   "name": "Rhinoceros rat snake",
+   "aliases": [
+    "rhino rat snake",
+    "Rhynchophis boulengeri",
+    "Gonyosoma boulengeri"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "beauty_rat_snake",
+   "name": "Beauty rat snake",
+   "aliases": [
+    "Elaphe taeniura",
+    "Orthriophis taeniurus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "japanese_rat_snake",
+   "name": "Japanese rat snake",
+   "aliases": [
+    "aodaishō",
+    "Elaphe climacophora"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "amur_rat_snake",
+   "name": "Amur rat snake",
+   "aliases": [
+    "Elaphe schrenckii",
+    "Russian rat snake"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "japanese_four_lined_rat_snake",
+   "name": "Japanese four-lined rat snake",
+   "aliases": [
+    "shimahebi",
+    "Elaphe quadrivirgata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tiger_keelback",
+   "name": "Tiger keelback",
+   "aliases": [
+    "yamakagashi",
+    "Rhabdophis tigrinus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "red_necked_keelback",
+   "name": "Red-necked keelback",
+   "aliases": [
+    "Rhabdophis subminiatus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "checkered_keelback",
+   "name": "Checkered keelback",
+   "aliases": [
+    "Asiatic water snake",
+    "Fowlea piscator",
+    "Xenochrophis piscator"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "keelback",
+   "name": "Keelback",
+   "aliases": [
+    "keelbacks"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "common_wolf_snake",
+   "name": "Common wolf snake",
+   "aliases": [
+    "Lycodon aulicus",
+    "Indian wolf snake"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kukri_snake",
+   "name": "Kukri snake",
+   "aliases": [
+    "Oligodon"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "common_trinket_snake",
+   "name": "Common trinket snake",
+   "aliases": [
+    "Coelognathus helena"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "banded_racer",
+   "name": "Banded racer",
+   "aliases": [
+    "Argyrogena fasciolata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dragon_snake",
+   "name": "Dragon snake",
+   "aliases": [
+    "Xenodermus javanicus",
+    "Javan tubercle snake"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mock_viper",
+   "name": "Mock viper",
+   "aliases": [
+    "Psammodynastes pulverulentus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "red_tailed_pipe_snake",
+   "name": "Red-tailed pipe snake",
+   "aliases": [
+    "Cylindrophis ruffus",
+    "Asian pipe snake"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "coral_pipe_snake",
+   "name": "Coral pipe snake",
+   "aliases": [
+    "Anilius scytale",
+    "South American pipe snake"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shield_tailed_snake",
+   "name": "Shield-tailed snake",
+   "aliases": [
+    "shieldtail",
+    "shieldtail snake"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "brahminy_blind_snake",
+   "name": "Brahminy blind snake",
+   "aliases": [
+    "flowerpot snake",
+    "Indotyphlops braminus",
+    "Ramphotyphlops braminus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "texas_blind_snake",
+   "name": "Texas blind snake",
+   "aliases": [
+    "Texas threadsnake",
+    "Rena dulcis",
+    "Leptotyphlops dulcis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "western_threadsnake",
+   "name": "Western threadsnake",
+   "aliases": [
+    "western blind snake",
+    "Rena humilis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "barbados_threadsnake",
+   "name": "Barbados threadsnake",
+   "aliases": [
+    "Tetracheilostoma carlae",
+    "Leptotyphlops carlae"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "schlegel_s_beaked_blind_snake",
+   "name": "Schlegel's beaked blind snake",
+   "aliases": [
+    "giant blind snake",
+    "Afrotyphlops schlegelii",
+    "Rhinotyphlops schlegelii"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mussurana",
+   "name": "Mussurana",
+   "aliases": [
+    "Clelia clelia",
+    "Clelia",
+    "muçurana"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tiger_rat_snake",
+   "name": "Tiger rat snake",
+   "aliases": [
+    "Spilotes pullatus",
+    "caninana"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "puffing_snake",
+   "name": "Puffing snake",
+   "aliases": [
+    "Phrynonax poecilonotus",
+    "Pseustes poecilonotus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "neotropical_vine_snake",
+   "name": "Neotropical vine snake",
+   "aliases": [
+    "brown vine snake",
+    "Oxybelis aeneus",
+    "Mexican vine snake"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "green_vine_snake",
+   "name": "Green vine snake",
+   "aliases": [
+    "Oxybelis fulgidus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "parrot_snake",
+   "name": "Parrot snake",
+   "aliases": [
+    "Leptophis ahaetulla"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cat_eyed_snake",
+   "name": "Cat-eyed snake",
+   "aliases": [
+    "Leptodeira",
+    "northern cat-eyed snake",
+    "Leptodeira septentrionalis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "false_coral_snake",
+   "name": "False coral snake",
+   "aliases": [
+    "Erythrolamprus aesculapii"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "machete_savane",
+   "name": "Machete savane",
+   "aliases": [
+    "Chironius carinatus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gigantophis",
+   "name": "Gigantophis",
+   "aliases": [
+    "Gigantophis garstini"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "madtsoia",
+   "name": "Madtsoia",
+   "aliases": [
+    "Madtsoia bai",
+    "Madtsoia madagascariensis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wonambi",
+   "name": "Wonambi",
+   "aliases": [
+    "Wonambi naracoortensis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yurlunggur",
+   "name": "Yurlunggur",
+   "aliases": [
+    "Yurlunggur camfieldensis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "najash",
+   "name": "Najash",
+   "aliases": [
+    "Najash rionegrina"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dinilysia",
+   "name": "Dinilysia",
+   "aliases": [
+    "Dinilysia patagonica"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sanajeh",
+   "name": "Sanajeh",
+   "aliases": [
+    "Sanajeh indicus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eupodophis",
+   "name": "Eupodophis",
+   "aliases": [
+    "Eupodophis descouensi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "haasiophis",
+   "name": "Haasiophis",
+   "aliases": [
+    "Haasiophis terrasanctus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pachyrhachis",
+   "name": "Pachyrhachis",
+   "aliases": [
+    "Pachyrhachis problematicus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "palaeophis",
+   "name": "Palaeophis",
+   "aliases": [
+    "Palaeophis colossaeus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pterosphenus",
+   "name": "Pterosphenus",
+   "aliases": [
+    "Pterosphenus schucherti"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vasuki_indicus",
+   "name": "Vasuki indicus",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "simoliophis",
+   "name": "Simoliophis",
+   "aliases": [
+    "Simoliophis rochebrunei"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "coniophis",
+   "name": "Coniophis",
+   "aliases": [
+    "Coniophis precedens"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "saint_croix_racer",
+   "name": "Saint Croix racer",
+   "aliases": [
+    "Borikenophis sanctaecrucis",
+    "Alsophis sanctaecrucis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "antiguan_racer",
+   "name": "Antiguan racer",
+   "aliases": [
+    "Alsophis antiguae",
+    "Antigua racer"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "saint_lucia_racer",
+   "name": "Saint Lucia racer",
+   "aliases": [
+    "Erythrolamprus ornatus",
+    "St Lucia racer"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "galapagos_racer",
+   "name": "Galápagos racer",
+   "aliases": [
+    "Pseudalsophis biserialis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "moila_snake",
+   "name": "Moila snake",
+   "aliases": [
+    "Malpolon moilensis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "diadem_snake",
+   "name": "Diadem snake",
+   "aliases": [
+    "Spalerosophis diadema"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "desert_black_snake",
+   "name": "Desert black snake",
+   "aliases": [
+    "Walterinnesia aegyptia",
+    "black desert cobra",
+    "Walterinnesia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "burrowing_cobra",
+   "name": "Burrowing cobra",
+   "aliases": [
+    "Paranaja multifasciata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "coral_cobra",
+   "name": "Coral cobra",
+   "aliases": [
+    "Aspidelaps lubricus",
+    "Cape coral snake",
+    "Cape coral cobra"
+   ],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Slow worm",
+   "note": "a legless lizard, not a snake"
+  },
+  {
+   "name": "Blindworm",
+   "note": "a legless lizard (slow worm), not a snake"
+  },
+  {
+   "name": "Glass lizard",
+   "note": "a legless lizard, not a snake"
+  },
+  {
+   "name": "Glass snake",
+   "note": "a legless lizard, not a snake"
+  },
+  {
+   "name": "Sheltopusik",
+   "note": "a legless lizard, not a snake"
+  },
+  {
+   "name": "European glass lizard",
+   "note": "a legless lizard, not a snake"
+  },
+  {
+   "name": "Legless lizard",
+   "note": "a lizard, not a snake"
+  },
+  {
+   "name": "Burton's legless lizard",
+   "note": "a legless lizard (pygopodid)"
+  },
+  {
+   "name": "Scaly-foot",
+   "note": "a legless lizard (pygopodid)"
+  },
+  {
+   "name": "Flap-footed lizard",
+   "note": "a legless lizard"
+  },
+  {
+   "name": "California legless lizard",
+   "note": "a legless lizard"
+  },
+  {
+   "name": "Worm lizard",
+   "note": "an amphisbaenian, not a snake"
+  },
+  {
+   "name": "Amphisbaena",
+   "note": "an amphisbaenian, not a snake"
+  },
+  {
+   "name": "Amphisbaenian",
+   "note": "not a snake"
+  },
+  {
+   "name": "Caecilian",
+   "note": "a legless amphibian"
+  },
+  {
+   "name": "Eel",
+   "note": "a fish"
+  },
+  {
+   "name": "Moray eel",
+   "note": "a fish"
+  },
+  {
+   "name": "Electric eel",
+   "note": "a fish"
+  },
+  {
+   "name": "Conger eel",
+   "note": "a fish"
+  },
+  {
+   "name": "Snake eel",
+   "note": "a fish"
+  },
+  {
+   "name": "Lamprey",
+   "note": "a jawless fish"
+  },
+  {
+   "name": "Hagfish",
+   "note": "a jawless fish"
+  },
+  {
+   "name": "Snakehead",
+   "note": "a fish"
+  },
+  {
+   "name": "Snake mackerel",
+   "note": "a fish"
+  },
+  {
+   "name": "Viperfish",
+   "note": "a deep-sea fish"
+  },
+  {
+   "name": "Pipefish",
+   "note": "a fish"
+  },
+  {
+   "name": "Snakefly",
+   "note": "an insect"
+  },
+  {
+   "name": "Snake-necked turtle",
+   "note": "a turtle"
+  },
+  {
+   "name": "Snakebird",
+   "note": "the anhinga, a bird"
+  },
+  {
+   "name": "Anhinga",
+   "note": "a bird"
+  },
+  {
+   "name": "Secretary bird",
+   "note": "a snake-eating bird"
+  },
+  {
+   "name": "Mongoose",
+   "note": "a snake-eating mammal"
+  },
+  {
+   "name": "Earthworm",
+   "note": "an annelid"
+  },
+  {
+   "name": "Worm",
+   "note": "an invertebrate"
+  },
+  {
+   "name": "Millipede",
+   "note": "an arthropod"
+  },
+  {
+   "name": "Centipede",
+   "note": "an arthropod"
+  },
+  {
+   "name": "Slug",
+   "note": "a mollusc"
+  },
+  {
+   "name": "Leech",
+   "note": "an annelid"
+  },
+  {
+   "name": "Lizard",
+   "note": "not a snake"
+  },
+  {
+   "name": "Gecko",
+   "note": "a lizard"
+  },
+  {
+   "name": "Iguana",
+   "note": "a lizard"
+  },
+  {
+   "name": "Komodo dragon",
+   "note": "a lizard"
+  },
+  {
+   "name": "Monitor lizard",
+   "note": "a lizard"
+  },
+  {
+   "name": "Gila monster",
+   "note": "a lizard"
+  },
+  {
+   "name": "Chameleon",
+   "note": "a lizard"
+  },
+  {
+   "name": "Skink",
+   "note": "a lizard"
+  },
+  {
+   "name": "Tuatara",
+   "note": "a reptile, not a snake"
+  },
+  {
+   "name": "Crocodile",
+   "note": "a reptile, not a snake"
+  },
+  {
+   "name": "Alligator",
+   "note": "a reptile, not a snake"
+  },
+  {
+   "name": "Turtle",
+   "note": "a reptile, not a snake"
+  },
+  {
+   "name": "Tortoise",
+   "note": "a reptile, not a snake"
+  },
+  {
+   "name": "Salamander",
+   "note": "an amphibian"
+  },
+  {
+   "name": "Newt",
+   "note": "an amphibian"
+  },
+  {
+   "name": "Axolotl",
+   "note": "an amphibian"
+  },
+  {
+   "name": "Dragon",
+   "note": "mythical"
+  },
+  {
+   "name": "Basilisk",
+   "note": "mythical serpent (or a lizard)"
+  },
+  {
+   "name": "Hydra",
+   "note": "mythical"
+  },
+  {
+   "name": "Naga",
+   "note": "mythical serpent beings"
+  },
+  {
+   "name": "Nagini",
+   "note": "fictional (Harry Potter)"
+  },
+  {
+   "name": "Kaa",
+   "note": "fictional (The Jungle Book)"
+  },
+  {
+   "name": "Sir Hiss",
+   "note": "fictional (Robin Hood)"
+  },
+  {
+   "name": "Jörmungandr",
+   "note": "mythical (Norse)"
+  },
+  {
+   "name": "Midgard Serpent",
+   "note": "mythical (Norse)"
+  },
+  {
+   "name": "Ouroboros",
+   "note": "a symbol"
+  },
+  {
+   "name": "Quetzalcoatl",
+   "note": "a deity"
+  },
+  {
+   "name": "Apophis",
+   "note": "a deity"
+  },
+  {
+   "name": "Apep",
+   "note": "a deity"
+  },
+  {
+   "name": "Medusa",
+   "note": "mythical gorgon"
+  },
+  {
+   "name": "Wyvern",
+   "note": "mythical"
+  },
+  {
+   "name": "Leviathan",
+   "note": "mythical"
+  },
+  {
+   "name": "Sea serpent",
+   "note": "mythical"
+  },
+  {
+   "name": "Loch Ness Monster",
+   "note": "mythical"
+  },
+  {
+   "name": "Rainbow Serpent",
+   "note": "mythical"
+  },
+  {
+   "name": "Shesha",
+   "note": "mythical"
+  },
+  {
+   "name": "Vasuki",
+   "note": "mythical serpent king"
+  },
+  {
+   "name": "Snake plant",
+   "note": "a houseplant"
+  },
+  {
+   "name": "Snakeroot",
+   "note": "a plant"
+  },
+  {
+   "name": "Snake gourd",
+   "note": "a vegetable"
+  },
+  {
+   "name": "Snakeskin",
+   "note": "a material"
+  },
+  {
+   "name": "Snake oil",
+   "note": "a quack remedy"
+  },
+  {
+   "name": "Cobra Kai",
+   "note": "a TV show"
+  },
+  {
+   "name": "Black Mamba (Kobe Bryant)",
+   "note": "a nickname"
+  },
+  {
+   "name": "Solid Snake",
+   "note": "a video game character"
+  },
+  {
+   "name": "Snake (game)",
+   "note": "a video game"
+  },
+  {
+   "name": "Viper (car)",
+   "note": "a car"
+  },
+  {
+   "name": "Dodge Viper",
+   "note": "a car"
+  },
+  {
+   "name": "Sidewinder missile",
+   "note": "a missile"
+  },
+  {
+   "name": "Python (programming language)",
+   "note": "a programming language"
+  },
+  {
+   "name": "Serpentine",
+   "note": "a mineral"
+  },
+  {
+   "name": "Jointed snake",
+   "note": "a legless lizard (glass lizard)"
+  },
+  {
+   "name": "Joint snake",
+   "note": "a legless lizard (glass lizard)"
+  },
+  {
+   "name": "Snake lizard",
+   "note": "a legless lizard"
+  },
+  {
+   "name": "Pygopus",
+   "note": "a legless lizard genus"
+  },
+  {
+   "name": "Anguis",
+   "note": "legless lizard genus"
+  },
+  {
+   "name": "Ophisaurus",
+   "note": "legless lizard genus"
+  },
+  {
+   "name": "Dibamid",
+   "note": "a blind lizard, not a snake"
+  },
+  {
+   "name": "Asp caterpillar",
+   "note": "a moth caterpillar"
+  },
+  {
+   "name": "Puss caterpillar",
+   "note": "a moth caterpillar"
+  },
+  {
+   "name": "Viper's bugloss",
+   "note": "a plant"
+  },
+  {
+   "name": "Adder's tongue",
+   "note": "a fern"
+  },
+  {
+   "name": "Cobra lily",
+   "note": "a plant"
+  },
+  {
+   "name": "Rattlesnake plant",
+   "note": "a plant"
+  },
+  {
+   "name": "Rattlesnake master",
+   "note": "a plant"
+  },
+  {
+   "name": "Rattlesnake bean",
+   "note": "a bean"
+  },
+  {
+   "name": "Viper shark",
+   "note": "a shark"
+  }
+ ],
+ "unsure": [
+  "Snake (the generic word)",
+  "Serpent (generic)",
+  "Tetrapodophis (four-legged fossil, snake status disputed)",
+  "Diamondback (eastern or western rattlesnake, or terrapin)",
+  "Moccasin (cottonmouth, or footwear)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_snakes_by_common_name",
+  "https://en.wikipedia.org/wiki/List_of_snake_genera",
+  "https://en.wikipedia.org/wiki/List_of_rattlesnake_species_and_subspecies",
+  "https://en.wikipedia.org/wiki/Pythonidae",
+  "https://en.wikipedia.org/wiki/Vasuki_indicus"
+ ]
+}

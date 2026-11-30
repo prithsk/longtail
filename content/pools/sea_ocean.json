@@ -1,0 +1,1932 @@
+{
+ "promptId": "sea_ocean",
+ "entries": [
+  {
+   "id": "pacific_ocean",
+   "name": "Pacific Ocean",
+   "aliases": [
+    "Pacific",
+    "Océano Pacífico",
+    "Océan Pacifique",
+    "Pazifik",
+    "Pazifischer Ozean",
+    "Pacífico",
+    "Taiheiyō",
+    "Prashant Mahasagar"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "atlantic_ocean",
+   "name": "Atlantic Ocean",
+   "aliases": [
+    "Atlantic",
+    "Océano Atlántico",
+    "Océan Atlantique",
+    "Atlantik",
+    "Atlantischer Ozean",
+    "Atlántico",
+    "Taiseiyō"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "indian_ocean",
+   "name": "Indian Ocean",
+   "aliases": [
+    "Océano Índico",
+    "Oceano Indiano",
+    "Océan Indien",
+    "Indischer Ozean",
+    "Indik",
+    "Hind Mahasagar"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "arctic_ocean",
+   "name": "Arctic Ocean",
+   "aliases": [
+    "Arctic Sea",
+    "Northern Ocean",
+    "Océano Ártico",
+    "Océan Arctique",
+    "Arktischer Ozean",
+    "Nordpolarmeer"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "southern_ocean",
+   "name": "Southern Ocean",
+   "aliases": [
+    "Antarctic Ocean",
+    "Austral Ocean",
+    "Océano Antártico",
+    "Océan Austral",
+    "Südlicher Ozean",
+    "Südpolarmeer"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "mediterranean_sea",
+   "name": "Mediterranean Sea",
+   "aliases": [
+    "Mediterranean",
+    "the Med",
+    "Mare Nostrum",
+    "Mar Mediterráneo",
+    "Mer Méditerranée",
+    "Mittelmeer"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "caribbean_sea",
+   "name": "Caribbean Sea",
+   "aliases": [
+    "Caribbean",
+    "Antillean Sea",
+    "Mar Caribe",
+    "Mar de las Antillas",
+    "Mer des Caraïbes",
+    "Karibisches Meer",
+    "Mar dei Caraibi",
+    "Mar do Caribe"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "red_sea",
+   "name": "Red Sea",
+   "aliases": [
+    "Erythraean Sea",
+    "Mar Rojo",
+    "Mer Rouge",
+    "Rotes Meer",
+    "Mar Rosso",
+    "Mar Vermelho",
+    "Al-Bahr al-Ahmar"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "black_sea",
+   "name": "Black Sea",
+   "aliases": [
+    "Euxine Sea",
+    "Euxine",
+    "Pontus Euxinus",
+    "Mar Negro",
+    "Mer Noire",
+    "Schwarzes Meer",
+    "Mar Nero",
+    "Karadeniz"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "caspian_sea",
+   "name": "Caspian Sea",
+   "aliases": [
+    "Caspian",
+    "Mar Caspio",
+    "Mer Caspienne",
+    "Kaspisches Meer",
+    "Hyrcanian Sea",
+    "Khazar Sea"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "north_sea",
+   "name": "North Sea",
+   "aliases": [
+    "German Ocean",
+    "Nordsee",
+    "Mar del Norte",
+    "Mer du Nord",
+    "Mare del Nord",
+    "Mar do Norte",
+    "Noordzee",
+    "Nordsøen",
+    "Nordsjøen"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "baltic_sea",
+   "name": "Baltic Sea",
+   "aliases": [
+    "Baltic",
+    "Ostsee",
+    "Mar Báltico",
+    "Mer Baltique",
+    "Østersøen",
+    "Östersjön",
+    "Itämeri"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "arabian_sea",
+   "name": "Arabian Sea",
+   "aliases": [
+    "Mar Arábigo",
+    "Mer d'Arabie",
+    "Arabisches Meer",
+    "Mar Arabico",
+    "Sea of Arabia"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "south_china_sea",
+   "name": "South China Sea",
+   "aliases": [
+    "Mar de la China Meridional",
+    "Mer de Chine méridionale",
+    "Südchinesisches Meer",
+    "Mar Cinese Meridionale",
+    "Nan Hai",
+    "Biển Đông"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "east_china_sea",
+   "name": "East China Sea",
+   "aliases": [
+    "Mar de la China Oriental",
+    "Mer de Chine orientale",
+    "Ostchinesisches Meer",
+    "Mar Cinese Orientale",
+    "Dong Hai"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "yellow_sea",
+   "name": "Yellow Sea",
+   "aliases": [
+    "Huang Hai",
+    "West Sea",
+    "Mar Amarillo",
+    "Mer Jaune",
+    "Gelbes Meer",
+    "Mar Giallo"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sea_of_japan",
+   "name": "Sea of Japan",
+   "aliases": [
+    "Japanese Sea",
+    "Japan Sea",
+    "East Sea",
+    "Nihonkai",
+    "Donghae",
+    "Mar del Japón",
+    "Mer du Japon",
+    "Japanisches Meer",
+    "Mar del Giappone"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bering_sea",
+   "name": "Bering Sea",
+   "aliases": [
+    "Beringmeer",
+    "Mar de Bering",
+    "Mer de Béring"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "coral_sea",
+   "name": "Coral Sea",
+   "aliases": [
+    "Mar del Coral",
+    "Mer de Corail",
+    "Korallenmeer"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tasman_sea",
+   "name": "Tasman Sea",
+   "aliases": [
+    "Tasman",
+    "Mar de Tasmania",
+    "Mer de Tasman",
+    "Tasmansee",
+    "The Ditch"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "adriatic_sea",
+   "name": "Adriatic Sea",
+   "aliases": [
+    "Adriatic",
+    "Mar Adriático",
+    "Mer Adriatique",
+    "Adria",
+    "Mare Adriatico",
+    "Jadransko more"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "aegean_sea",
+   "name": "Aegean Sea",
+   "aliases": [
+    "Aegean",
+    "Mar Egeo",
+    "Mer Égée",
+    "Ägäis",
+    "Ägäisches Meer",
+    "Mare Egeo",
+    "Aigaio Pelagos",
+    "Ege Denizi"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sargasso_sea",
+   "name": "Sargasso Sea",
+   "aliases": [
+    "Sargasso",
+    "Mar de los Sargazos",
+    "Mer des Sargasses",
+    "Sargassosee"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "irish_sea",
+   "name": "Irish Sea",
+   "aliases": [
+    "Sea of Ireland",
+    "Muir Éireann",
+    "Mar de Irlanda",
+    "Mer d'Irlande",
+    "Irische See"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sea_of_okhotsk",
+   "name": "Sea of Okhotsk",
+   "aliases": [
+    "Okhotsk Sea",
+    "Okhotsk",
+    "Mar de Ojotsk",
+    "Mer d'Okhotsk",
+    "Ochotskisches Meer"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "philippine_sea",
+   "name": "Philippine Sea",
+   "aliases": [
+    "Mar de Filipinas",
+    "Mer des Philippines",
+    "Philippinensee"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ionian_sea",
+   "name": "Ionian Sea",
+   "aliases": [
+    "Ionian",
+    "Mar Jónico",
+    "Mer Ionienne",
+    "Ionisches Meer",
+    "Mar Ionio",
+    "Ionio Pelagos"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tyrrhenian_sea",
+   "name": "Tyrrhenian Sea",
+   "aliases": [
+    "Tyrrhenian",
+    "Mar Tirreno",
+    "Mer Tyrrhénienne",
+    "Tyrrhenisches Meer"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ligurian_sea",
+   "name": "Ligurian Sea",
+   "aliases": [
+    "Ligurian",
+    "Mar Ligure",
+    "Mer Ligurienne",
+    "Ligurisches Meer"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sea_of_marmara",
+   "name": "Sea of Marmara",
+   "aliases": [
+    "Marmara Sea",
+    "Marmara",
+    "Marmara Denizi",
+    "Propontis",
+    "Mar de Mármara",
+    "Mer de Marmara"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sea_of_azov",
+   "name": "Sea of Azov",
+   "aliases": [
+    "Azov Sea",
+    "Azov",
+    "Azovskoye More",
+    "Mar de Azov",
+    "Mer d'Azov",
+    "Asowsches Meer",
+    "Maeotian Sea",
+    "Palus Maeotis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "barents_sea",
+   "name": "Barents Sea",
+   "aliases": [
+    "Barentssee",
+    "Mar de Barents",
+    "Mer de Barents",
+    "Barentshavet"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "norwegian_sea",
+   "name": "Norwegian Sea",
+   "aliases": [
+    "Norskehavet",
+    "Mar de Noruega",
+    "Mer de Norvège",
+    "Europäisches Nordmeer"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "greenland_sea",
+   "name": "Greenland Sea",
+   "aliases": [
+    "Grønlandshavet",
+    "Mar de Groenlandia",
+    "Mer du Groenland",
+    "Grönlandsee"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "labrador_sea",
+   "name": "Labrador Sea",
+   "aliases": [
+    "Sea of Labrador",
+    "Mar del Labrador",
+    "Mer du Labrador",
+    "Labradorsee"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "beaufort_sea",
+   "name": "Beaufort Sea",
+   "aliases": [
+    "Mar de Beaufort",
+    "Mer de Beaufort",
+    "Beaufortsee"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "weddell_sea",
+   "name": "Weddell Sea",
+   "aliases": [
+    "Mar de Weddell",
+    "Mer de Weddell",
+    "Weddellmeer"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ross_sea",
+   "name": "Ross Sea",
+   "aliases": [
+    "Mar de Ross",
+    "Mer de Ross",
+    "Rossmeer"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "andaman_sea",
+   "name": "Andaman Sea",
+   "aliases": [
+    "Burma Sea",
+    "Mar de Andamán",
+    "Mer d'Andaman",
+    "Andamanensee"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "java_sea",
+   "name": "Java Sea",
+   "aliases": [
+    "Laut Jawa",
+    "Mar de Java",
+    "Mer de Java",
+    "Javasee"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "celtic_sea",
+   "name": "Celtic Sea",
+   "aliases": [
+    "An Mhuir Cheilteach",
+    "Mer Celtique",
+    "Mar Céltico",
+    "Keltische See"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "white_sea",
+   "name": "White Sea",
+   "aliases": [
+    "Beloye More",
+    "Mar Blanco",
+    "Mer Blanche",
+    "Weißes Meer"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kara_sea",
+   "name": "Kara Sea",
+   "aliases": [
+    "Karskoye More",
+    "Mar de Kara",
+    "Mer de Kara",
+    "Karasee"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "laptev_sea",
+   "name": "Laptev Sea",
+   "aliases": [
+    "Mar de Láptev",
+    "Mer des Laptev",
+    "Laptewsee",
+    "Nordenskiöld Sea"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "east_siberian_sea",
+   "name": "East Siberian Sea",
+   "aliases": [
+    "Mar de Siberia Oriental",
+    "Mer de Sibérie orientale",
+    "Ostsibirische See"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chukchi_sea",
+   "name": "Chukchi Sea",
+   "aliases": [
+    "Chukchee Sea",
+    "Chukotsk Sea",
+    "Mar de Chukotka",
+    "Mer des Tchouktches",
+    "Tschuktschensee"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bohai_sea",
+   "name": "Bohai Sea",
+   "aliases": [
+    "Bohai",
+    "Gulf of Chihli",
+    "Bohai Gulf",
+    "Pohai Sea"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "seto_inland_sea",
+   "name": "Seto Inland Sea",
+   "aliases": [
+    "Inland Sea",
+    "Setonaikai"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "wadden_sea",
+   "name": "Wadden Sea",
+   "aliases": [
+    "Waddenzee",
+    "Wattenmeer",
+    "Vadehavet"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "salish_sea",
+   "name": "Salish Sea",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "celebes_sea",
+   "name": "Celebes Sea",
+   "aliases": [
+    "Sulawesi Sea",
+    "Laut Sulawesi",
+    "Mar de Célebes"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sulu_sea",
+   "name": "Sulu Sea",
+   "aliases": [
+    "Mar de Joló",
+    "Dagat Sulu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "arafura_sea",
+   "name": "Arafura Sea",
+   "aliases": [
+    "Laut Arafura",
+    "Mar de Arafura"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "timor_sea",
+   "name": "Timor Sea",
+   "aliases": [
+    "Laut Timor",
+    "Mar de Timor",
+    "Tasi Mane"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "banda_sea",
+   "name": "Banda Sea",
+   "aliases": [
+    "Laut Banda",
+    "Mar de Banda"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "solomon_sea",
+   "name": "Solomon Sea",
+   "aliases": [
+    "Mar de las Salomón"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bismarck_sea",
+   "name": "Bismarck Sea",
+   "aliases": [
+    "Mar de Bismarck"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "scotia_sea",
+   "name": "Scotia Sea",
+   "aliases": [
+    "Mar de Escocia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "amundsen_sea",
+   "name": "Amundsen Sea",
+   "aliases": [
+    "Mar de Amundsen"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bellingshausen_sea",
+   "name": "Bellingshausen Sea",
+   "aliases": [
+    "Mar de Bellingshausen"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "balearic_sea",
+   "name": "Balearic Sea",
+   "aliases": [
+    "Balearic",
+    "Catalan Sea",
+    "Iberian Sea",
+    "Mar Balear",
+    "Mar Catalán",
+    "Mar Catalana"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "alboran_sea",
+   "name": "Alboran Sea",
+   "aliases": [
+    "Mar de Alborán"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "levantine_sea",
+   "name": "Levantine Sea",
+   "aliases": [
+    "Levantine Basin",
+    "Mar Levantino"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "libyan_sea",
+   "name": "Libyan Sea",
+   "aliases": [
+    "Mar Libico",
+    "Libyko Pelagos"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sea_of_crete",
+   "name": "Sea of Crete",
+   "aliases": [
+    "Cretan Sea",
+    "Kritiko Pelagos",
+    "Mar de Creta"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "thracian_sea",
+   "name": "Thracian Sea",
+   "aliases": [
+    "Thrakiko Pelagos"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "myrtoan_sea",
+   "name": "Myrtoan Sea",
+   "aliases": [
+    "Mirtoan Sea",
+    "Myrtoo Pelagos"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "icarian_sea",
+   "name": "Icarian Sea",
+   "aliases": [
+    "Ikarian Sea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sea_of_sardinia",
+   "name": "Sea of Sardinia",
+   "aliases": [
+    "Sardinian Sea",
+    "Mare di Sardegna"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cantabrian_sea",
+   "name": "Cantabrian Sea",
+   "aliases": [
+    "Mar Cantábrico"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bothnian_sea",
+   "name": "Bothnian Sea",
+   "aliases": [
+    "Sea of Bothnia",
+    "Selkämeri",
+    "Bottenhavet"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "archipelago_sea",
+   "name": "Archipelago Sea",
+   "aliases": [
+    "Saaristomeri",
+    "Skärgårdshavet"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sea_of_aland",
+   "name": "Sea of Åland",
+   "aliases": [
+    "Åland Sea",
+    "Ålands hav",
+    "Ahvenanmeri"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sea_of_the_hebrides",
+   "name": "Sea of the Hebrides",
+   "aliases": [
+    "Hebrides Sea",
+    "Hebridean Sea",
+    "An Cuan Barrach"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "inner_seas_off_the_west_coast_of_scotland",
+   "name": "Inner Seas off the West Coast of Scotland",
+   "aliases": [
+    "Inner Seas"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "irminger_sea",
+   "name": "Irminger Sea",
+   "aliases": [
+    "Irmingerhavet",
+    "Irmingersee"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "iceland_sea",
+   "name": "Iceland Sea",
+   "aliases": [
+    "Icelandic Sea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pechora_sea",
+   "name": "Pechora Sea",
+   "aliases": [
+    "Pechorskoye More"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lincoln_sea",
+   "name": "Lincoln Sea",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "wandel_sea",
+   "name": "Wandel Sea",
+   "aliases": [
+    "McKinley Sea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "queen_victoria_sea",
+   "name": "Queen Victoria Sea",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "prince_gustaf_adolf_sea",
+   "name": "Prince Gustaf Adolf Sea",
+   "aliases": [
+    "Prince Gustav Adolf Sea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "argentine_sea",
+   "name": "Argentine Sea",
+   "aliases": [
+    "Mar Argentino"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sea_of_grau",
+   "name": "Sea of Grau",
+   "aliases": [
+    "Mar de Grau",
+    "Grau Sea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "flores_sea",
+   "name": "Flores Sea",
+   "aliases": [
+    "Laut Flores"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bali_sea",
+   "name": "Bali Sea",
+   "aliases": [
+    "Laut Bali"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "savu_sea",
+   "name": "Savu Sea",
+   "aliases": [
+    "Sawu Sea",
+    "Laut Sawu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "molucca_sea",
+   "name": "Molucca Sea",
+   "aliases": [
+    "Maluku Sea",
+    "Laut Maluku"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "halmahera_sea",
+   "name": "Halmahera Sea",
+   "aliases": [
+    "Laut Halmahera"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "seram_sea",
+   "name": "Seram Sea",
+   "aliases": [
+    "Ceram Sea",
+    "Laut Seram"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "natuna_sea",
+   "name": "Natuna Sea",
+   "aliases": [
+    "Laut Natuna"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sibuyan_sea",
+   "name": "Sibuyan Sea",
+   "aliases": [
+    "Dagat Sibuyan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "visayan_sea",
+   "name": "Visayan Sea",
+   "aliases": [
+    "Dagat Bisaya"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "camotes_sea",
+   "name": "Camotes Sea",
+   "aliases": [
+    "Dagat Camotes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "samar_sea",
+   "name": "Samar Sea",
+   "aliases": [
+    "Dagat Samar"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bohol_sea",
+   "name": "Bohol Sea",
+   "aliases": [
+    "Mindanao Sea",
+    "Dagat Bohol"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "luzon_sea",
+   "name": "Luzon Sea",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "philippine_inland_sea",
+   "name": "Philippine Inland Sea",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "huangmao_sea",
+   "name": "Huangmao Sea",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "yatsushiro_sea",
+   "name": "Yatsushiro Sea",
+   "aliases": [
+    "Shiranui Sea",
+    "Yatsushiro-kai"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ariake_sea",
+   "name": "Ariake Sea",
+   "aliases": [
+    "Ariake-kai"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "koro_sea",
+   "name": "Koro Sea",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "laccadive_sea",
+   "name": "Laccadive Sea",
+   "aliases": [
+    "Lakshadweep Sea",
+    "Lakshadweep Samudra"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sea_of_zanj",
+   "name": "Sea of Zanj",
+   "aliases": [
+    "Zanj Sea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "davis_sea",
+   "name": "Davis Sea",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mawson_sea",
+   "name": "Mawson Sea",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "d_urville_sea",
+   "name": "D'Urville Sea",
+   "aliases": [
+    "Dumont d'Urville Sea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "somov_sea",
+   "name": "Somov Sea",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cosmonauts_sea",
+   "name": "Cosmonauts Sea",
+   "aliases": [
+    "Cosmonaut Sea",
+    "Sea of the Cosmonauts"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cooperation_sea",
+   "name": "Cooperation Sea",
+   "aliases": [
+    "Sea of Cooperation"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "riiser_larsen_sea",
+   "name": "Riiser-Larsen Sea",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lazarev_sea",
+   "name": "Lazarev Sea",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "king_haakon_vii_sea",
+   "name": "King Haakon VII Sea",
+   "aliases": [
+    "King Haakon Sea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "american_mediterranean_sea",
+   "name": "American Mediterranean Sea",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "australasian_mediterranean_sea",
+   "name": "Australasian Mediterranean Sea",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sea_of_chiloe",
+   "name": "Sea of Chiloé",
+   "aliases": [
+    "Inland Sea of Chiloé",
+    "Mar de Chiloé",
+    "Mar Interior de Chiloé"
+   ],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Dead Sea",
+   "note": "salt lake, not a sea (rules exclude lakes)"
+  },
+  {
+   "name": "Aral Sea",
+   "note": "lake, not a sea (rules exclude lakes)"
+  },
+  {
+   "name": "Sea of Galilee",
+   "note": "freshwater lake (Lake Tiberias, Kinneret)"
+  },
+  {
+   "name": "Salton Sea",
+   "note": "lake in California"
+  },
+  {
+   "name": "Lake Tiberias",
+   "note": "lake"
+  },
+  {
+   "name": "Sea of Tiberias",
+   "note": "lake (Sea of Galilee)"
+  },
+  {
+   "name": "Kinneret",
+   "note": "lake (Sea of Galilee)"
+  },
+  {
+   "name": "Lake Baikal",
+   "note": "lake"
+  },
+  {
+   "name": "Lake Superior",
+   "note": "lake"
+  },
+  {
+   "name": "Lake Michigan",
+   "note": "lake"
+  },
+  {
+   "name": "Lake Victoria",
+   "note": "lake"
+  },
+  {
+   "name": "Lake Titicaca",
+   "note": "lake"
+  },
+  {
+   "name": "Lake Ladoga",
+   "note": "lake"
+  },
+  {
+   "name": "Lake Geneva",
+   "note": "lake"
+  },
+  {
+   "name": "Great Salt Lake",
+   "note": "lake"
+  },
+  {
+   "name": "Great Lakes",
+   "note": "lakes"
+  },
+  {
+   "name": "Lake Balaton",
+   "note": "lake (nicknamed the Hungarian Sea)"
+  },
+  {
+   "name": "Hungarian Sea",
+   "note": "nickname of Lake Balaton"
+  },
+  {
+   "name": "Swabian Sea",
+   "note": "nickname of Lake Constance"
+  },
+  {
+   "name": "Lake Constance",
+   "note": "lake"
+  },
+  {
+   "name": "Mar Menor",
+   "note": "coastal lagoon"
+  },
+  {
+   "name": "Lake Maracaibo",
+   "note": "lake/lagoon"
+  },
+  {
+   "name": "Lake Nicaragua",
+   "note": "lake"
+  },
+  {
+   "name": "Sea of Cortez",
+   "note": "another name for the Gulf of California; gulfs do not count"
+  },
+  {
+   "name": "Gulf of Mexico",
+   "note": "gulf, not a sea"
+  },
+  {
+   "name": "Gulf of America",
+   "note": "gulf (renamed Gulf of Mexico), not a sea"
+  },
+  {
+   "name": "Persian Gulf",
+   "note": "gulf, not a sea"
+  },
+  {
+   "name": "Arabian Gulf",
+   "note": "gulf (Persian Gulf), not a sea"
+  },
+  {
+   "name": "Gulf of Oman",
+   "note": "gulf, not a sea"
+  },
+  {
+   "name": "Gulf of Aden",
+   "note": "gulf, not a sea"
+  },
+  {
+   "name": "Gulf of California",
+   "note": "gulf, not a sea"
+  },
+  {
+   "name": "Gulf of Alaska",
+   "note": "gulf, not a sea"
+  },
+  {
+   "name": "Gulf of Thailand",
+   "note": "gulf, not a sea"
+  },
+  {
+   "name": "Gulf of Siam",
+   "note": "gulf, not a sea"
+  },
+  {
+   "name": "Gulf of Tonkin",
+   "note": "gulf, not a sea"
+  },
+  {
+   "name": "Gulf of Bothnia",
+   "note": "gulf, not a sea"
+  },
+  {
+   "name": "Gulf of Finland",
+   "note": "gulf, not a sea"
+  },
+  {
+   "name": "Gulf of Riga",
+   "note": "gulf, not a sea"
+  },
+  {
+   "name": "Gulf of Guinea",
+   "note": "gulf, not a sea"
+  },
+  {
+   "name": "Gulf of Carpentaria",
+   "note": "gulf, not a sea"
+  },
+  {
+   "name": "Gulf of St. Lawrence",
+   "note": "gulf, not a sea"
+  },
+  {
+   "name": "Gulf of Maine",
+   "note": "gulf, not a sea"
+  },
+  {
+   "name": "Gulf of Lion",
+   "note": "gulf, not a sea"
+  },
+  {
+   "name": "Gulf of Genoa",
+   "note": "gulf, not a sea"
+  },
+  {
+   "name": "Gulf of Corinth",
+   "note": "gulf, not a sea"
+  },
+  {
+   "name": "Gulf of Suez",
+   "note": "gulf, not a sea"
+  },
+  {
+   "name": "Gulf of Aqaba",
+   "note": "gulf, not a sea"
+  },
+  {
+   "name": "Gulf of Sidra",
+   "note": "gulf, not a sea"
+  },
+  {
+   "name": "Gulf of Panama",
+   "note": "gulf, not a sea"
+  },
+  {
+   "name": "Gulf of Honduras",
+   "note": "gulf, not a sea"
+  },
+  {
+   "name": "Gulf of Venezuela",
+   "note": "gulf, not a sea"
+  },
+  {
+   "name": "Gulf of Khambhat",
+   "note": "gulf, not a sea"
+  },
+  {
+   "name": "Gulf of Mannar",
+   "note": "gulf, not a sea"
+  },
+  {
+   "name": "Gulf of Anadyr",
+   "note": "gulf, not a sea"
+  },
+  {
+   "name": "Great Australian Bight",
+   "note": "bight, not a sea"
+  },
+  {
+   "name": "Bay of Bengal",
+   "note": "bay, not a sea"
+  },
+  {
+   "name": "Bay of Biscay",
+   "note": "bay, not a sea"
+  },
+  {
+   "name": "Bay of Fundy",
+   "note": "bay, not a sea"
+  },
+  {
+   "name": "Hudson Bay",
+   "note": "bay, not a sea"
+  },
+  {
+   "name": "Baffin Bay",
+   "note": "bay, not a sea"
+  },
+  {
+   "name": "Chesapeake Bay",
+   "note": "bay, not a sea"
+  },
+  {
+   "name": "Bay of Plenty",
+   "note": "bay, not a sea"
+  },
+  {
+   "name": "Ha Long Bay",
+   "note": "bay, not a sea"
+  },
+  {
+   "name": "Tokyo Bay",
+   "note": "bay, not a sea"
+  },
+  {
+   "name": "Manila Bay",
+   "note": "bay, not a sea"
+  },
+  {
+   "name": "San Francisco Bay",
+   "note": "bay, not a sea"
+  },
+  {
+   "name": "Monterey Bay",
+   "note": "bay, not a sea"
+  },
+  {
+   "name": "Botany Bay",
+   "note": "bay, not a sea"
+  },
+  {
+   "name": "James Bay",
+   "note": "bay, not a sea"
+  },
+  {
+   "name": "Korea Bay",
+   "note": "bay, not a sea"
+  },
+  {
+   "name": "English Channel",
+   "note": "channel, not a sea"
+  },
+  {
+   "name": "La Manche",
+   "note": "channel (English Channel), not a sea"
+  },
+  {
+   "name": "Mozambique Channel",
+   "note": "channel, not a sea"
+  },
+  {
+   "name": "Bristol Channel",
+   "note": "channel, not a sea"
+  },
+  {
+   "name": "North Channel",
+   "note": "channel, not a sea"
+  },
+  {
+   "name": "St George's Channel",
+   "note": "channel, not a sea"
+  },
+  {
+   "name": "Strait of Gibraltar",
+   "note": "strait, not a sea"
+  },
+  {
+   "name": "Strait of Hormuz",
+   "note": "strait, not a sea"
+  },
+  {
+   "name": "Strait of Malacca",
+   "note": "strait, not a sea"
+  },
+  {
+   "name": "Bering Strait",
+   "note": "strait, not a sea"
+  },
+  {
+   "name": "Bosporus",
+   "note": "strait, not a sea"
+  },
+  {
+   "name": "Bosphorus",
+   "note": "strait, not a sea"
+  },
+  {
+   "name": "Dardanelles",
+   "note": "strait, not a sea"
+  },
+  {
+   "name": "Strait of Messina",
+   "note": "strait, not a sea"
+  },
+  {
+   "name": "Taiwan Strait",
+   "note": "strait, not a sea"
+  },
+  {
+   "name": "Bass Strait",
+   "note": "strait, not a sea"
+  },
+  {
+   "name": "Cook Strait",
+   "note": "strait, not a sea"
+  },
+  {
+   "name": "Strait of Magellan",
+   "note": "strait, not a sea"
+  },
+  {
+   "name": "Denmark Strait",
+   "note": "strait, not a sea"
+  },
+  {
+   "name": "Davis Strait",
+   "note": "strait, not a sea"
+  },
+  {
+   "name": "Strait of Dover",
+   "note": "strait, not a sea"
+  },
+  {
+   "name": "Strait of Sicily",
+   "note": "strait, not a sea"
+  },
+  {
+   "name": "Bab-el-Mandeb",
+   "note": "strait, not a sea"
+  },
+  {
+   "name": "Øresund",
+   "note": "strait, not a sea"
+  },
+  {
+   "name": "Kattegat",
+   "note": "strait/sea area between Denmark and Sweden, not a named sea"
+  },
+  {
+   "name": "Skagerrak",
+   "note": "strait between Norway, Sweden and Denmark"
+  },
+  {
+   "name": "Drake Passage",
+   "note": "passage, not a sea"
+  },
+  {
+   "name": "Northwest Passage",
+   "note": "sea route, not a sea"
+  },
+  {
+   "name": "Long Island Sound",
+   "note": "sound, not a sea"
+  },
+  {
+   "name": "Puget Sound",
+   "note": "sound, not a sea"
+  },
+  {
+   "name": "McMurdo Sound",
+   "note": "sound, not a sea"
+  },
+  {
+   "name": "Pamlico Sound",
+   "note": "sound, not a sea"
+  },
+  {
+   "name": "The Solent",
+   "note": "strait, not a sea"
+  },
+  {
+   "name": "Minch",
+   "note": "strait, not a sea"
+  },
+  {
+   "name": "Moray Firth",
+   "note": "firth, not a sea"
+  },
+  {
+   "name": "Firth of Forth",
+   "note": "firth, not a sea"
+  },
+  {
+   "name": "Oslofjord",
+   "note": "fjord, not a sea"
+  },
+  {
+   "name": "Sognefjord",
+   "note": "fjord, not a sea"
+  },
+  {
+   "name": "Río de la Plata",
+   "note": "estuary, not a sea"
+  },
+  {
+   "name": "Venetian Lagoon",
+   "note": "lagoon, not a sea"
+  },
+  {
+   "name": "Zuiderzee",
+   "note": "former bay, now the IJsselmeer lake"
+  },
+  {
+   "name": "IJsselmeer",
+   "note": "lake"
+  },
+  {
+   "name": "Seven Seas",
+   "note": "figure of speech, not a specific sea"
+  },
+  {
+   "name": "World Ocean",
+   "note": "the whole ocean system, not a named ocean"
+  },
+  {
+   "name": "Ocean",
+   "note": "too generic"
+  },
+  {
+   "name": "Sea",
+   "note": "too generic"
+  },
+  {
+   "name": "High seas",
+   "note": "legal term, not a named sea"
+  },
+  {
+   "name": "Antarctica",
+   "note": "continent"
+  },
+  {
+   "name": "Arctic",
+   "note": "region; the ocean is the Arctic Ocean"
+  },
+  {
+   "name": "Antarctic",
+   "note": "region"
+  },
+  {
+   "name": "Gulf Stream",
+   "note": "ocean current"
+  },
+  {
+   "name": "Humboldt Current",
+   "note": "ocean current"
+  },
+  {
+   "name": "Kuroshio Current",
+   "note": "ocean current"
+  },
+  {
+   "name": "Great Pacific Garbage Patch",
+   "note": "debris field"
+  },
+  {
+   "name": "Mariana Trench",
+   "note": "ocean trench"
+  },
+  {
+   "name": "Great Barrier Reef",
+   "note": "reef"
+  },
+  {
+   "name": "Bermuda Triangle",
+   "note": "region of the Atlantic"
+  },
+  {
+   "name": "Point Nemo",
+   "note": "point in the Pacific"
+  },
+  {
+   "name": "Panthalassa",
+   "note": "prehistoric ocean that no longer exists"
+  },
+  {
+   "name": "Tethys Ocean",
+   "note": "prehistoric ocean that no longer exists"
+  },
+  {
+   "name": "Tethys Sea",
+   "note": "prehistoric ocean that no longer exists"
+  },
+  {
+   "name": "Iapetus Ocean",
+   "note": "prehistoric ocean that no longer exists"
+  },
+  {
+   "name": "Paratethys",
+   "note": "prehistoric sea that no longer exists"
+  },
+  {
+   "name": "Rheic Ocean",
+   "note": "prehistoric ocean that no longer exists"
+  },
+  {
+   "name": "Western Interior Seaway",
+   "note": "prehistoric seaway"
+  },
+  {
+   "name": "Littorina Sea",
+   "note": "prehistoric stage of the Baltic"
+  },
+  {
+   "name": "Yoldia Sea",
+   "note": "prehistoric stage of the Baltic"
+  },
+  {
+   "name": "Sea of Tranquility",
+   "note": "lunar mare, not on Earth"
+  },
+  {
+   "name": "Mare Tranquillitatis",
+   "note": "lunar mare, not on Earth"
+  },
+  {
+   "name": "Sea of Serenity",
+   "note": "lunar mare, not on Earth"
+  },
+  {
+   "name": "Ocean of Storms",
+   "note": "lunar mare, not on Earth"
+  },
+  {
+   "name": "Sea of Crises",
+   "note": "lunar mare, not on Earth"
+  },
+  {
+   "name": "Sea of Rains",
+   "note": "lunar mare, not on Earth"
+  },
+  {
+   "name": "Sea of Showers",
+   "note": "lunar mare, not on Earth"
+  },
+  {
+   "name": "Sea of Clouds",
+   "note": "lunar mare, not on Earth"
+  },
+  {
+   "name": "Sea of Nectar",
+   "note": "lunar mare, not on Earth"
+  },
+  {
+   "name": "Sea of Fertility",
+   "note": "lunar mare, not on Earth"
+  },
+  {
+   "name": "Sea of Tranquillity",
+   "note": "lunar mare, not on Earth"
+  },
+  {
+   "name": "Kraken Mare",
+   "note": "sea on Titan, not on Earth"
+  },
+  {
+   "name": "Ligeia Mare",
+   "note": "sea on Titan, not on Earth"
+  },
+  {
+   "name": "Sea of Thieves",
+   "note": "video game"
+  },
+  {
+   "name": "Sea of Stars",
+   "note": "video game"
+  },
+  {
+   "name": "Sea of Monsters",
+   "note": "novel"
+  },
+  {
+   "name": "Sea of Glass",
+   "note": "biblical image"
+  },
+  {
+   "name": "Sea of Reeds",
+   "note": "biblical name of uncertain identity"
+  },
+  {
+   "name": "Sea of Love",
+   "note": "film"
+  },
+  {
+   "name": "Sea of Tears",
+   "note": "figure of speech"
+  },
+  {
+   "name": "Sea of Dreams",
+   "note": "fiction"
+  },
+  {
+   "name": "Sea of Sand",
+   "note": "desert nickname"
+  },
+  {
+   "name": "Grand Banks",
+   "note": "fishing banks"
+  },
+  {
+   "name": "Dogger Bank",
+   "note": "sandbank"
+  },
+  {
+   "name": "Mississippi River",
+   "note": "river"
+  },
+  {
+   "name": "Amazon River",
+   "note": "river"
+  },
+  {
+   "name": "Nile",
+   "note": "river"
+  },
+  {
+   "name": "Thames",
+   "note": "river"
+  },
+  {
+   "name": "Danube",
+   "note": "river"
+  },
+  {
+   "name": "Pacific Rim",
+   "note": "region"
+  },
+  {
+   "name": "Oceania",
+   "note": "region"
+  },
+  {
+   "name": "Atlantis",
+   "note": "mythical island"
+  },
+  {
+   "name": "Caribbean Ocean",
+   "note": "no such ocean; the Caribbean Sea"
+  },
+  {
+   "name": "Mediterranean Ocean",
+   "note": "no such ocean"
+  },
+  {
+   "name": "Gulf of Persia",
+   "note": "gulf"
+  },
+  {
+   "name": "Indian Sea",
+   "note": "no such sea"
+  },
+  {
+   "name": "Chinese Sea",
+   "note": "ambiguous; South or East China Sea"
+  },
+  {
+   "name": "China Sea",
+   "note": "ambiguous; South or East China Sea"
+  },
+  {
+   "name": "Atlantic Sea",
+   "note": "no such sea"
+  },
+  {
+   "name": "Pacific Sea",
+   "note": "no such sea"
+  },
+  {
+   "name": "Sea of Bengal",
+   "note": "bay, not a sea"
+  },
+  {
+   "name": "Sea of Oman",
+   "note": "another name for the Gulf of Oman"
+  },
+  {
+   "name": "Oman Sea",
+   "note": "another name for the Gulf of Oman"
+  },
+  {
+   "name": "Lake Erie",
+   "note": "lake"
+  },
+  {
+   "name": "Lake Ontario",
+   "note": "lake"
+  },
+  {
+   "name": "Lake Huron",
+   "note": "lake"
+  },
+  {
+   "name": "Lake Tanganyika",
+   "note": "lake"
+  },
+  {
+   "name": "Lake Malawi",
+   "note": "lake"
+  },
+  {
+   "name": "Lake Chad",
+   "note": "lake"
+  },
+  {
+   "name": "Lake Van",
+   "note": "lake"
+  },
+  {
+   "name": "Lake Urmia",
+   "note": "lake"
+  },
+  {
+   "name": "Issyk-Kul",
+   "note": "lake"
+  },
+  {
+   "name": "Lake Balkhash",
+   "note": "lake"
+  },
+  {
+   "name": "Lake Tahoe",
+   "note": "lake"
+  },
+  {
+   "name": "Loch Ness",
+   "note": "lake"
+  },
+  {
+   "name": "Lake Como",
+   "note": "lake"
+  },
+  {
+   "name": "Lake Garda",
+   "note": "lake"
+  }
+ ],
+ "unsure": [
+  "West Philippine Sea (Philippine name for its part of the South China Sea)",
+  "Chilean Sea (Mar Chileno, a national maritime term)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_seas",
+  "https://en.wikipedia.org/wiki/Marginal_sea",
+  "https://en.wikipedia.org/wiki/Mediterranean_Sea",
+  "https://en.wikipedia.org/wiki/Arctic_Ocean",
+  "https://en.wikipedia.org/wiki/Baltic_Sea"
+ ]
+}

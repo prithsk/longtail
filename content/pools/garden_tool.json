@@ -1,0 +1,1441 @@
+{
+ "promptId": "garden_tool",
+ "entries": [
+  {
+   "id": "shovel",
+   "name": "Shovel",
+   "aliases": [
+    "pala",
+    "pelle",
+    "Schaufel",
+    "garden shovel",
+    "round-point shovel"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "rake",
+   "name": "Rake",
+   "aliases": [
+    "rastrillo",
+    "râteau",
+    "Rechen",
+    "Harke",
+    "ancinho",
+    "rastrello",
+    "garden rake",
+    "bow rake"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "hoe",
+   "name": "Hoe",
+   "aliases": [
+    "azada",
+    "azadón",
+    "binette",
+    "houe",
+    "Hacke",
+    "enxada",
+    "zappa",
+    "garden hoe",
+    "draw hoe"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "lawn_mower",
+   "name": "Lawn mower",
+   "aliases": [
+    "mower",
+    "cortacésped",
+    "cortadora de césped",
+    "tondeuse",
+    "Rasenmäher",
+    "cortador de grama",
+    "tosaerba",
+    "push mower"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "trowel",
+   "name": "Trowel",
+   "aliases": [
+    "hand trowel",
+    "garden trowel",
+    "transplanting trowel",
+    "desplantador",
+    "transplantoir",
+    "Pflanzkelle"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "spade",
+   "name": "Spade",
+   "aliases": [
+    "garden spade",
+    "digging spade",
+    "Spaten",
+    "bêche"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "pruning_shears",
+   "name": "Pruning shears",
+   "aliases": [
+    "pruners",
+    "secateurs",
+    "hand pruners",
+    "tijeras de podar",
+    "sécateur",
+    "Gartenschere",
+    "Rosenschere",
+    "bypass pruners",
+    "anvil pruners",
+    "garden clippers"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "wheelbarrow",
+   "name": "Wheelbarrow",
+   "aliases": [
+    "barrow",
+    "carretilla",
+    "brouette",
+    "Schubkarre",
+    "carrinho de mão",
+    "carriola"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "watering_can",
+   "name": "Watering can",
+   "aliases": [
+    "watering pot",
+    "regadera",
+    "arrosoir",
+    "Gießkanne",
+    "regador",
+    "annaffiatoio"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "garden_hose",
+   "name": "Garden hose",
+   "aliases": [
+    "hose",
+    "hosepipe",
+    "manguera",
+    "tuyau d'arrosage",
+    "Gartenschlauch",
+    "mangueira"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "leaf_blower",
+   "name": "Leaf blower",
+   "aliases": [
+    "blower",
+    "soplador de hojas",
+    "souffleur",
+    "Laubbläser"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "hedge_trimmer",
+   "name": "Hedge trimmer",
+   "aliases": [
+    "hedge cutter",
+    "electric hedge trimmer",
+    "Heckenschere"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "hedge_shears",
+   "name": "Hedge shears",
+   "aliases": [
+    "hedge clippers",
+    "garden shears"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pitchfork",
+   "name": "Pitchfork",
+   "aliases": [
+    "hayfork",
+    "horca",
+    "fourche",
+    "Mistgabel",
+    "Heugabel",
+    "forcado"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "garden_fork",
+   "name": "Garden fork",
+   "aliases": [
+    "digging fork",
+    "spading fork",
+    "border fork",
+    "Grabegabel"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "loppers",
+   "name": "Loppers",
+   "aliases": [
+    "lopper",
+    "lopping shears",
+    "branch cutter"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sprinkler",
+   "name": "Sprinkler",
+   "aliases": [
+    "lawn sprinkler",
+    "aspersor",
+    "arroseur",
+    "Rasensprenger"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "string_trimmer",
+   "name": "String trimmer",
+   "aliases": [
+    "weed eater",
+    "weed whacker",
+    "weed wacker",
+    "strimmer",
+    "line trimmer",
+    "whipper snipper",
+    "weed trimmer",
+    "brush trimmer"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "chainsaw",
+   "name": "Chainsaw",
+   "aliases": [
+    "motosierra",
+    "tronçonneuse",
+    "Kettensäge",
+    "motosserra"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "leaf_rake",
+   "name": "Leaf rake",
+   "aliases": [
+    "lawn rake",
+    "fan rake",
+    "spring-tine rake",
+    "grass rake"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tiller",
+   "name": "Tiller",
+   "aliases": [
+    "rototiller",
+    "rotavator",
+    "rotary tiller",
+    "motocultor",
+    "motoculteur",
+    "Motorhacke"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cultivator",
+   "name": "Cultivator",
+   "aliases": [
+    "hand cultivator",
+    "garden cultivator",
+    "claw cultivator",
+    "three-prong cultivator",
+    "garden claw"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hand_fork",
+   "name": "Hand fork",
+   "aliases": [
+    "garden hand fork",
+    "weeding fork"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pruning_saw",
+   "name": "Pruning saw",
+   "aliases": [
+    "folding saw",
+    "folding pruning saw",
+    "tree saw",
+    "Japanese pruning saw"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bow_saw",
+   "name": "Bow saw",
+   "aliases": [
+    "bucksaw",
+    "Swedish saw"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pole_saw",
+   "name": "Pole saw",
+   "aliases": [
+    "pole pruner",
+    "tree pruner",
+    "long-reach pruner",
+    "extendable pruner"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "scythe",
+   "name": "Scythe",
+   "aliases": [
+    "guadaña",
+    "foice",
+    "falce"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sickle",
+   "name": "Sickle",
+   "aliases": [
+    "hoz",
+    "faucille",
+    "Sichel"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "machete",
+   "name": "Machete",
+   "aliases": [
+    "panga",
+    "brush knife"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "billhook",
+   "name": "Billhook",
+   "aliases": [
+    "serpe"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "axe",
+   "name": "Axe",
+   "aliases": [
+    "ax",
+    "hacha",
+    "hache",
+    "Axt",
+    "machado"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hatchet",
+   "name": "Hatchet",
+   "aliases": [
+    "hand axe",
+    "hachette",
+    "Beil"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mattock",
+   "name": "Mattock",
+   "aliases": [
+    "grub hoe",
+    "grubbing hoe",
+    "pick mattock"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pickaxe",
+   "name": "Pickaxe",
+   "aliases": [
+    "piqueta",
+    "pioche",
+    "Spitzhacke",
+    "picareta"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "edger",
+   "name": "Edger",
+   "aliases": [
+    "lawn edger",
+    "half-moon edger",
+    "edging iron",
+    "edging knife",
+    "edging tool"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "edging_shears",
+   "name": "Edging shears",
+   "aliases": [
+    "lawn shears",
+    "long-handled edging shears"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "grass_shears",
+   "name": "Grass shears",
+   "aliases": [
+    "grass clippers"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "aerator",
+   "name": "Aerator",
+   "aliases": [
+    "lawn aerator",
+    "core aerator",
+    "spike aerator",
+    "aerating fork",
+    "aeration shoes",
+    "aerator shoes",
+    "aireador"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dethatcher",
+   "name": "Dethatcher",
+   "aliases": [
+    "scarifier",
+    "verticutter",
+    "power rake",
+    "Vertikutierer"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "thatch_rake",
+   "name": "Thatch rake",
+   "aliases": [
+    "dethatching rake",
+    "scarifying rake"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dibber",
+   "name": "Dibber",
+   "aliases": [
+    "dibble",
+    "dibbler",
+    "planting stick",
+    "plantador"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bulb_planter",
+   "name": "Bulb planter",
+   "aliases": [
+    "bulb digger"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hand_weeder",
+   "name": "Hand weeder",
+   "aliases": [
+    "weeder",
+    "dandelion weeder",
+    "daisy grubber",
+    "fishtail weeder",
+    "weeding knife",
+    "asparagus knife"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "weed_puller",
+   "name": "Weed puller",
+   "aliases": [
+    "stand-up weeder",
+    "weed extractor",
+    "root puller"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hori_hori",
+   "name": "Hori hori",
+   "aliases": [
+    "soil knife",
+    "Japanese gardening knife"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "stirrup_hoe",
+   "name": "Stirrup hoe",
+   "aliases": [
+    "hula hoe",
+    "scuffle hoe",
+    "oscillating hoe",
+    "action hoe"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dutch_hoe",
+   "name": "Dutch hoe",
+   "aliases": [
+    "push hoe",
+    "dutch scuffle hoe"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "warren_hoe",
+   "name": "Warren hoe",
+   "aliases": [
+    "pointed hoe",
+    "heart hoe"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "collinear_hoe",
+   "name": "Collinear hoe",
+   "aliases": [
+    "onion hoe"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wheel_hoe",
+   "name": "Wheel hoe",
+   "aliases": [
+    "push cultivator"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "broadfork",
+   "name": "Broadfork",
+   "aliases": [
+    "U-fork",
+    "grelinette",
+    "deep spading fork"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "manure_fork",
+   "name": "Manure fork",
+   "aliases": [
+    "muck fork",
+    "Dungfork"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "post_hole_digger",
+   "name": "Post hole digger",
+   "aliases": [
+    "clamshell digger"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "earth_auger",
+   "name": "Earth auger",
+   "aliases": [
+    "auger",
+    "post hole auger",
+    "garden auger",
+    "soil auger"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lawn_roller",
+   "name": "Lawn roller",
+   "aliases": [
+    "garden roller"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spreader",
+   "name": "Spreader",
+   "aliases": [
+    "broadcast spreader",
+    "fertilizer spreader",
+    "seed spreader",
+    "drop spreader",
+    "rotary spreader"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "garden_sprayer",
+   "name": "Garden sprayer",
+   "aliases": [
+    "pump sprayer",
+    "backpack sprayer",
+    "knapsack sprayer",
+    "pressure sprayer",
+    "hand sprayer"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hose_reel",
+   "name": "Hose reel",
+   "aliases": [
+    "hose cart",
+    "hose hanger"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hose_nozzle",
+   "name": "Hose nozzle",
+   "aliases": [
+    "spray nozzle",
+    "spray gun",
+    "hose sprayer"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "watering_wand",
+   "name": "Watering wand",
+   "aliases": [
+    "water wand"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "soaker_hose",
+   "name": "Soaker hose",
+   "aliases": [
+    "leaky hose",
+    "weeping hose"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "garden_cart",
+   "name": "Garden cart",
+   "aliases": [
+    "yard cart",
+    "utility cart",
+    "dump cart"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "leaf_vacuum",
+   "name": "Leaf vacuum",
+   "aliases": [
+    "garden vacuum",
+    "leaf mulcher",
+    "blower vac"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wood_chipper",
+   "name": "Wood chipper",
+   "aliases": [
+    "chipper",
+    "chipper shredder",
+    "garden shredder",
+    "leaf shredder"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "stump_grinder",
+   "name": "Stump grinder",
+   "aliases": [
+    "stump cutter"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "brush_cutter",
+   "name": "Brush cutter",
+   "aliases": [
+    "clearing saw"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "riding_mower",
+   "name": "Riding mower",
+   "aliases": [
+    "ride-on mower",
+    "riding lawn mower",
+    "lawn tractor",
+    "garden tractor",
+    "ride-on lawnmower"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "reel_mower",
+   "name": "Reel mower",
+   "aliases": [
+    "cylinder mower",
+    "push reel mower",
+    "manual reel mower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "robotic_mower",
+   "name": "Robotic mower",
+   "aliases": [
+    "robot mower",
+    "robotic lawn mower",
+    "robot lawnmower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zero_turn_mower",
+   "name": "Zero-turn mower",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hover_mower",
+   "name": "Hover mower",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lawn_sweeper",
+   "name": "Lawn sweeper",
+   "aliases": [
+    "grass sweeper"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "leaf_scoops",
+   "name": "Leaf scoops",
+   "aliases": [
+    "leaf grabbers",
+    "leaf grabber",
+    "leaf hands"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sod_cutter",
+   "name": "Sod cutter",
+   "aliases": [
+    "turf cutter"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "turf_iron",
+   "name": "Turf iron",
+   "aliases": [
+    "turfing iron"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hand_seeder",
+   "name": "Hand seeder",
+   "aliases": [
+    "seeder",
+    "seed sower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "seed_drill",
+   "name": "Seed drill",
+   "aliases": [
+    "garden seed drill",
+    "push seeder"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "garden_sieve",
+   "name": "Garden sieve",
+   "aliases": [
+    "soil sieve",
+    "soil sifter"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "garden_knife",
+   "name": "Garden knife",
+   "aliases": [
+    "pruning knife"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "grafting_knife",
+   "name": "Grafting knife",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "budding_knife",
+   "name": "Budding knife",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "snips",
+   "name": "Snips",
+   "aliases": [
+    "garden snips",
+    "floral snips",
+    "herb snips",
+    "flower snips"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "topiary_shears",
+   "name": "Topiary shears",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "flame_weeder",
+   "name": "Flame weeder",
+   "aliases": [
+    "weed torch",
+    "weed burner"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "garden_line",
+   "name": "Garden line",
+   "aliases": [
+    "planting line"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fruit_picker",
+   "name": "Fruit picker",
+   "aliases": [
+    "fruit picker pole"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shrub_rake",
+   "name": "Shrub rake",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tamper",
+   "name": "Tamper",
+   "aliases": [
+    "hand tamper",
+    "earth tamper"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "splitting_maul",
+   "name": "Splitting maul",
+   "aliases": [
+    "maul"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "root_cutter",
+   "name": "Root cutter",
+   "aliases": [
+    "root saw"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pulaski",
+   "name": "Pulaski",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mcleod",
+   "name": "McLeod",
+   "aliases": [
+    "rakehoe"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spud",
+   "name": "Spud",
+   "aliases": [
+    "weeding spud"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hedge_knife",
+   "name": "Hedge knife",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pruning_hook",
+   "name": "Pruning hook",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "plow",
+   "name": "Plow",
+   "aliases": [
+    "plough",
+    "garden plow",
+    "hand plow"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rotary_hoe",
+   "name": "Rotary hoe",
+   "aliases": [],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Lawn chair",
+   "note": "furniture"
+  },
+  {
+   "name": "Garden bench",
+   "note": "furniture"
+  },
+  {
+   "name": "Bench",
+   "note": "furniture"
+  },
+  {
+   "name": "Hammock",
+   "note": "furniture"
+  },
+  {
+   "name": "Patio table",
+   "note": "furniture"
+  },
+  {
+   "name": "Patio umbrella",
+   "note": "furniture"
+  },
+  {
+   "name": "Deck chair",
+   "note": "furniture"
+  },
+  {
+   "name": "Swing",
+   "note": "furniture"
+  },
+  {
+   "name": "Gazebo",
+   "note": "a structure"
+  },
+  {
+   "name": "Pergola",
+   "note": "a structure"
+  },
+  {
+   "name": "Shed",
+   "note": "a structure"
+  },
+  {
+   "name": "Greenhouse",
+   "note": "a structure"
+  },
+  {
+   "name": "Cold frame",
+   "note": "a structure"
+  },
+  {
+   "name": "Fence",
+   "note": "a structure"
+  },
+  {
+   "name": "Trellis",
+   "note": "a plant support structure"
+  },
+  {
+   "name": "Arbor",
+   "note": "a structure"
+  },
+  {
+   "name": "Raised bed",
+   "note": "a structure"
+  },
+  {
+   "name": "Planter",
+   "note": "a container"
+  },
+  {
+   "name": "Flower pot",
+   "note": "a container"
+  },
+  {
+   "name": "Pot",
+   "note": "a container"
+  },
+  {
+   "name": "Window box",
+   "note": "a container"
+  },
+  {
+   "name": "Hanging basket",
+   "note": "a container"
+  },
+  {
+   "name": "Garden gnome",
+   "note": "an ornament"
+  },
+  {
+   "name": "Gnome",
+   "note": "an ornament"
+  },
+  {
+   "name": "Bird bath",
+   "note": "an ornament"
+  },
+  {
+   "name": "Bird feeder",
+   "note": "not a tool"
+  },
+  {
+   "name": "Sundial",
+   "note": "an ornament"
+  },
+  {
+   "name": "Wind chime",
+   "note": "an ornament"
+  },
+  {
+   "name": "Fountain",
+   "note": "an ornament"
+  },
+  {
+   "name": "Statue",
+   "note": "an ornament"
+  },
+  {
+   "name": "Pink flamingo",
+   "note": "an ornament"
+  },
+  {
+   "name": "Scarecrow",
+   "note": "not a tool"
+  },
+  {
+   "name": "Fertilizer",
+   "note": "a material"
+  },
+  {
+   "name": "Fertiliser",
+   "note": "a material"
+  },
+  {
+   "name": "Mulch",
+   "note": "a material"
+  },
+  {
+   "name": "Compost",
+   "note": "a material"
+  },
+  {
+   "name": "Soil",
+   "note": "a material"
+  },
+  {
+   "name": "Dirt",
+   "note": "a material"
+  },
+  {
+   "name": "Manure",
+   "note": "a material"
+  },
+  {
+   "name": "Seeds",
+   "note": "not a tool"
+  },
+  {
+   "name": "Seed",
+   "note": "not a tool"
+  },
+  {
+   "name": "Seedling",
+   "note": "a plant"
+  },
+  {
+   "name": "Grass",
+   "note": "a plant"
+  },
+  {
+   "name": "Rose",
+   "note": "a plant"
+  },
+  {
+   "name": "Tulip",
+   "note": "a plant"
+  },
+  {
+   "name": "Sunflower",
+   "note": "a plant"
+  },
+  {
+   "name": "Tree",
+   "note": "a plant"
+  },
+  {
+   "name": "Weed",
+   "note": "a plant"
+  },
+  {
+   "name": "Herbicide",
+   "note": "a chemical"
+  },
+  {
+   "name": "Pesticide",
+   "note": "a chemical"
+  },
+  {
+   "name": "Weed killer",
+   "note": "a chemical"
+  },
+  {
+   "name": "Insecticide",
+   "note": "a chemical"
+  },
+  {
+   "name": "Roundup",
+   "note": "a chemical brand"
+  },
+  {
+   "name": "Hammer",
+   "note": "a general hand tool"
+  },
+  {
+   "name": "Screwdriver",
+   "note": "a general hand tool"
+  },
+  {
+   "name": "Wrench",
+   "note": "a general hand tool"
+  },
+  {
+   "name": "Spanner",
+   "note": "a general hand tool"
+  },
+  {
+   "name": "Pliers",
+   "note": "a general hand tool"
+  },
+  {
+   "name": "Drill",
+   "note": "a general power tool"
+  },
+  {
+   "name": "Power drill",
+   "note": "a general power tool"
+  },
+  {
+   "name": "Level",
+   "note": "a general tool"
+  },
+  {
+   "name": "Tape measure",
+   "note": "a general tool"
+  },
+  {
+   "name": "Chisel",
+   "note": "a woodworking tool"
+  },
+  {
+   "name": "Jigsaw",
+   "note": "a woodworking tool"
+  },
+  {
+   "name": "Circular saw",
+   "note": "a woodworking tool"
+  },
+  {
+   "name": "Table saw",
+   "note": "a woodworking tool"
+  },
+  {
+   "name": "Sander",
+   "note": "a woodworking tool"
+  },
+  {
+   "name": "Crowbar",
+   "note": "a general tool"
+  },
+  {
+   "name": "Sledgehammer",
+   "note": "a general tool"
+  },
+  {
+   "name": "Mallet",
+   "note": "a general tool"
+  },
+  {
+   "name": "Spatula",
+   "note": "a kitchen tool"
+  },
+  {
+   "name": "Ladle",
+   "note": "a kitchen tool"
+  },
+  {
+   "name": "Whisk",
+   "note": "a kitchen tool"
+  },
+  {
+   "name": "Plunger",
+   "note": "a plumbing tool"
+  },
+  {
+   "name": "Mop",
+   "note": "a cleaning tool"
+  },
+  {
+   "name": "Vacuum cleaner",
+   "note": "a household appliance"
+  },
+  {
+   "name": "Toilet brush",
+   "note": "a cleaning tool"
+  },
+  {
+   "name": "Barbecue",
+   "note": "cooking equipment"
+  },
+  {
+   "name": "Grill",
+   "note": "cooking equipment"
+  },
+  {
+   "name": "BBQ",
+   "note": "cooking equipment"
+  },
+  {
+   "name": "Fire pit",
+   "note": "outdoor furniture"
+  },
+  {
+   "name": "Pool skimmer",
+   "note": "pool equipment"
+  },
+  {
+   "name": "Pool net",
+   "note": "pool equipment"
+  },
+  {
+   "name": "Ice scraper",
+   "note": "a car tool"
+  },
+  {
+   "name": "Paintbrush",
+   "note": "a painting tool"
+  },
+  {
+   "name": "Snake",
+   "note": "an animal"
+  },
+  {
+   "name": "Garden snake",
+   "note": "an animal"
+  },
+  {
+   "name": "Earthworm",
+   "note": "an animal"
+  },
+  {
+   "name": "Ladybug",
+   "note": "an animal"
+  },
+  {
+   "name": "Lawn ornament",
+   "note": "an ornament"
+  },
+  {
+   "name": "Lawn",
+   "note": "not a tool"
+  },
+  {
+   "name": "Garden",
+   "note": "not a tool"
+  },
+  {
+   "name": "Tractor trailer",
+   "note": "a vehicle"
+  },
+  {
+   "name": "Tractor",
+   "note": "a farm vehicle (see riding mower)"
+  },
+  {
+   "name": "Combine harvester",
+   "note": "farm machinery"
+  },
+  {
+   "name": "Plowshare",
+   "note": "part of a plough"
+  },
+  {
+   "name": "Mower blade",
+   "note": "a part, not a tool"
+  },
+  {
+   "name": "Hose pipe fitting",
+   "note": "a part"
+  },
+  {
+   "name": "Rain barrel",
+   "note": "a container"
+  },
+  {
+   "name": "Water butt",
+   "note": "a container"
+  },
+  {
+   "name": "Compost bin",
+   "note": "a container"
+  },
+  {
+   "name": "Bucket",
+   "note": "a container"
+  },
+  {
+   "name": "Basket",
+   "note": "a container"
+  },
+  {
+   "name": "Twine",
+   "note": "a material"
+  },
+  {
+   "name": "Plant label",
+   "note": "a marker, not a tool"
+  },
+  {
+   "name": "Flower",
+   "note": "a plant"
+  },
+  {
+   "name": "Hose clamp",
+   "note": "a part"
+  },
+  {
+   "name": "Hole",
+   "note": "not a tool"
+  },
+  {
+   "name": "Rack",
+   "note": "near-miss for rake; not a garden tool"
+  },
+  {
+   "name": "Shove",
+   "note": "not a tool"
+  },
+  {
+   "name": "Spate",
+   "note": "not a tool"
+  },
+  {
+   "name": "Moped",
+   "note": "a vehicle"
+  },
+  {
+   "name": "Lawn bowl",
+   "note": "sports equipment"
+  },
+  {
+   "name": "Golf club",
+   "note": "sports equipment"
+  },
+  {
+   "name": "Garden party",
+   "note": "an event"
+  }
+ ],
+ "unsure": [
+  "Garden gloves",
+  "Kneeler",
+  "Ladder",
+  "Broom",
+  "Pressure washer",
+  "Snow shovel",
+  "Snow blower",
+  "Compost tumbler",
+  "Rain gauge",
+  "Soil pH meter",
+  "Saw",
+  "Fork",
+  "Scissors"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Garden_tool",
+  "https://en.wikipedia.org/wiki/Category:Gardening_tools"
+ ]
+}

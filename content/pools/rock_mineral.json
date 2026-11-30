@@ -1,0 +1,4068 @@
+{
+ "promptId": "rock_mineral",
+ "entries": [
+  {
+   "id": "granite",
+   "name": "Granite",
+   "aliases": [
+    "Granito",
+    "Granit"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "quartz",
+   "name": "Quartz",
+   "aliases": [
+    "Quarz",
+    "Cuarzo",
+    "Quartzo",
+    "Rock crystal",
+    "Quarts"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "diamond",
+   "name": "Diamond",
+   "aliases": [
+    "Diamante",
+    "Diamant",
+    "Heera"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "marble",
+   "name": "Marble",
+   "aliases": [
+    "Mármol",
+    "Marbre",
+    "Marmor",
+    "Marmo",
+    "Marmore"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "basalt",
+   "name": "Basalt",
+   "aliases": [
+    "Basalto",
+    "Basalte"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "limestone",
+   "name": "Limestone",
+   "aliases": [
+    "Caliza",
+    "Calcaire",
+    "Kalkstein"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "obsidian",
+   "name": "Obsidian",
+   "aliases": [
+    "Obsidiana",
+    "Obsidienne"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "sandstone",
+   "name": "Sandstone",
+   "aliases": [
+    "Arenisca",
+    "Grès",
+    "Sandstein"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "gold",
+   "name": "Gold",
+   "aliases": [
+    "Native gold",
+    "Oro",
+    "Or natif"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "ruby",
+   "name": "Ruby",
+   "aliases": [
+    "Rubí",
+    "Rubis",
+    "Rubin"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "emerald",
+   "name": "Emerald",
+   "aliases": [
+    "Esmeralda",
+    "Émeraude",
+    "Smaragd"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "sapphire",
+   "name": "Sapphire",
+   "aliases": [
+    "Zafiro",
+    "Saphir"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "amethyst",
+   "name": "Amethyst",
+   "aliases": [
+    "Amatista",
+    "Améthyste",
+    "Ametist"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "slate",
+   "name": "Slate",
+   "aliases": [
+    "Pizarra",
+    "Ardoise",
+    "Schiefer"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "shale",
+   "name": "Shale",
+   "aliases": [
+    "Lutita",
+    "Shale rock"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pumice",
+   "name": "Pumice",
+   "aliases": [
+    "Pumice stone",
+    "Piedra pómez",
+    "Pierre ponce",
+    "Bimsstein"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "gneiss",
+   "name": "Gneiss",
+   "aliases": [
+    "Gneis"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "schist",
+   "name": "Schist",
+   "aliases": [
+    "Esquisto"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "feldspar",
+   "name": "Feldspar",
+   "aliases": [
+    "Feldspato",
+    "Feldspath"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "mica",
+   "name": "Mica",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "talc",
+   "name": "Talc",
+   "aliases": [
+    "Talco",
+    "Talcum"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pyrite",
+   "name": "Pyrite",
+   "aliases": [
+    "Fool's gold",
+    "Iron pyrite",
+    "Pirita",
+    "Pyrit"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "gypsum",
+   "name": "Gypsum",
+   "aliases": [
+    "Yeso",
+    "Gips",
+    "Gypse"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "calcite",
+   "name": "Calcite",
+   "aliases": [
+    "Calcita",
+    "Calcit",
+    "Calcspar"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "jade",
+   "name": "Jade",
+   "aliases": [
+    "Jadestone"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "topaz",
+   "name": "Topaz",
+   "aliases": [
+    "Topacio",
+    "Topas",
+    "Topaze"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "turquoise",
+   "name": "Turquoise",
+   "aliases": [
+    "Turquesa",
+    "Türkis"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "coal",
+   "name": "Coal",
+   "aliases": [
+    "Charbon",
+    "Kohle"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "flint",
+   "name": "Flint",
+   "aliases": [
+    "Sílex",
+    "Feuerstein"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "chalk",
+   "name": "Chalk",
+   "aliases": [
+    "Tiza",
+    "Craie",
+    "Kreide"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "garnet",
+   "name": "Garnet",
+   "aliases": [
+    "Granate",
+    "Grenat",
+    "Granat"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "onyx",
+   "name": "Onyx",
+   "aliases": [
+    "Ónix"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "agate",
+   "name": "Agate",
+   "aliases": [
+    "Ágata",
+    "Agathe",
+    "Achat"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "aquamarine",
+   "name": "Aquamarine",
+   "aliases": [
+    "Aguamarina",
+    "Aigue-marine",
+    "Aquamarin"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "silver",
+   "name": "Silver",
+   "aliases": [
+    "Native silver",
+    "Plata"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "copper",
+   "name": "Copper",
+   "aliases": [
+    "Native copper",
+    "Cobre"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "platinum",
+   "name": "Platinum",
+   "aliases": [
+    "Native platinum",
+    "Platino"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sulfur",
+   "name": "Sulfur",
+   "aliases": [
+    "Sulphur",
+    "Native sulfur",
+    "Azufre",
+    "Brimstone"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "graphite",
+   "name": "Graphite",
+   "aliases": [
+    "Grafito",
+    "Graphit"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hematite",
+   "name": "Hematite",
+   "aliases": [
+    "Haematite",
+    "Hematita"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "magnetite",
+   "name": "Magnetite",
+   "aliases": [
+    "Magnetita"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lodestone",
+   "name": "Lodestone",
+   "aliases": [
+    "Loadstone"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fluorite",
+   "name": "Fluorite",
+   "aliases": [
+    "Fluorspar",
+    "Fluorita"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "malachite",
+   "name": "Malachite",
+   "aliases": [
+    "Malaquita"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "azurite",
+   "name": "Azurite",
+   "aliases": [
+    "Azurita",
+    "Chessylite"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jasper",
+   "name": "Jasper",
+   "aliases": [
+    "Jaspe"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tiger_s_eye",
+   "name": "Tiger's eye",
+   "aliases": [
+    "Tiger eye",
+    "Ojo de tigre"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rose_quartz",
+   "name": "Rose quartz",
+   "aliases": [
+    "Cuarzo rosa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "smoky_quartz",
+   "name": "Smoky quartz",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "milky_quartz",
+   "name": "Milky quartz",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "citrine",
+   "name": "Citrine",
+   "aliases": [
+    "Citrino"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ametrine",
+   "name": "Ametrine",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "aventurine",
+   "name": "Aventurine",
+   "aliases": [
+    "Venturine"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "moonstone",
+   "name": "Moonstone",
+   "aliases": [
+    "Piedra luna",
+    "Pierre de lune"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sunstone",
+   "name": "Sunstone",
+   "aliases": [
+    "Heliolite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "carnelian",
+   "name": "Carnelian",
+   "aliases": [
+    "Cornelian",
+    "Cornalina"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chalcedony",
+   "name": "Chalcedony",
+   "aliases": [
+    "Calcedonia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chrysoprase",
+   "name": "Chrysoprase",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bloodstone",
+   "name": "Bloodstone",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sard",
+   "name": "Sard",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sardonyx",
+   "name": "Sardonyx",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lapis_lazuli",
+   "name": "Lapis lazuli",
+   "aliases": [
+    "Lapis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "peridot",
+   "name": "Peridot",
+   "aliases": [
+    "Peridoto",
+    "Chrysolite"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "olivine",
+   "name": "Olivine",
+   "aliases": [
+    "Olivina",
+    "Olivin"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "forsterite",
+   "name": "Forsterite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "fayalite",
+   "name": "Fayalite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tourmaline",
+   "name": "Tourmaline",
+   "aliases": [
+    "Turmalina",
+    "Turmalin"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "schorl",
+   "name": "Schorl",
+   "aliases": [
+    "Black tourmaline"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "elbaite",
+   "name": "Elbaite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dravite",
+   "name": "Dravite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rubellite",
+   "name": "Rubellite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "zircon",
+   "name": "Zircon",
+   "aliases": [
+    "Zirkon"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tanzanite",
+   "name": "Tanzanite",
+   "aliases": [
+    "Tanzanita"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "zoisite",
+   "name": "Zoisite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "alexandrite",
+   "name": "Alexandrite",
+   "aliases": [
+    "Alejandrita"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chrysoberyl",
+   "name": "Chrysoberyl",
+   "aliases": [
+    "Cymophane",
+    "Cat's eye chrysoberyl"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spinel",
+   "name": "Spinel",
+   "aliases": [
+    "Espinela"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "beryl",
+   "name": "Beryl",
+   "aliases": [
+    "Berilo",
+    "Beryll"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "morganite",
+   "name": "Morganite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "heliodor",
+   "name": "Heliodor",
+   "aliases": [
+    "Golden beryl"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "goshenite",
+   "name": "Goshenite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "red_beryl",
+   "name": "Red beryl",
+   "aliases": [
+    "Bixbite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "corundum",
+   "name": "Corundum",
+   "aliases": [
+    "Corindón",
+    "Korund"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "emery",
+   "name": "Emery",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bauxite",
+   "name": "Bauxite",
+   "aliases": [
+    "Bauxita"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "galena",
+   "name": "Galena",
+   "aliases": [
+    "Galenite",
+    "Galène"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cinnabar",
+   "name": "Cinnabar",
+   "aliases": [
+    "Cinnabarite",
+    "Cinabrio",
+    "Vermilion ore"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "halite",
+   "name": "Halite",
+   "aliases": [
+    "Rock salt",
+    "Halita"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sylvite",
+   "name": "Sylvite",
+   "aliases": [
+    "Sylvine"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dolomite",
+   "name": "Dolomite",
+   "aliases": [
+    "Dolomita"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dolostone",
+   "name": "Dolostone",
+   "aliases": [
+    "Dolomite rock"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "serpentine",
+   "name": "Serpentine",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chrysotile",
+   "name": "Chrysotile",
+   "aliases": [
+    "White asbestos"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "antigorite",
+   "name": "Antigorite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lizardite",
+   "name": "Lizardite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "serpentinite",
+   "name": "Serpentinite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "soapstone",
+   "name": "Soapstone",
+   "aliases": [
+    "Steatite"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "alabaster",
+   "name": "Alabaster",
+   "aliases": [
+    "Alabastro"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "selenite",
+   "name": "Selenite",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "satin_spar",
+   "name": "Satin spar",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "anhydrite",
+   "name": "Anhydrite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "baryte",
+   "name": "Baryte",
+   "aliases": [
+    "Barite",
+    "Barytes",
+    "Heavy spar"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "celestine",
+   "name": "Celestine",
+   "aliases": [
+    "Celestite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "anglesite",
+   "name": "Anglesite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cerussite",
+   "name": "Cerussite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "aragonite",
+   "name": "Aragonite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "magnesite",
+   "name": "Magnesite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "siderite",
+   "name": "Siderite",
+   "aliases": [
+    "Chalybite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rhodochrosite",
+   "name": "Rhodochrosite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "smithsonite",
+   "name": "Smithsonite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "witherite",
+   "name": "Witherite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "strontianite",
+   "name": "Strontianite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ankerite",
+   "name": "Ankerite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hydrozincite",
+   "name": "Hydrozincite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "aurichalcite",
+   "name": "Aurichalcite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rosasite",
+   "name": "Rosasite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "natron",
+   "name": "Natron",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "trona",
+   "name": "Trona",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nahcolite",
+   "name": "Nahcolite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "iceland_spar",
+   "name": "Iceland spar",
+   "aliases": [
+    "Icelandic spar",
+    "Optical calcite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "apatite",
+   "name": "Apatite",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "fluorapatite",
+   "name": "Fluorapatite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hydroxyapatite",
+   "name": "Hydroxyapatite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pyromorphite",
+   "name": "Pyromorphite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "vanadinite",
+   "name": "Vanadinite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mimetite",
+   "name": "Mimetite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "monazite",
+   "name": "Monazite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "xenotime",
+   "name": "Xenotime",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "autunite",
+   "name": "Autunite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "torbernite",
+   "name": "Torbernite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "carnotite",
+   "name": "Carnotite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lazulite",
+   "name": "Lazulite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "amblygonite",
+   "name": "Amblygonite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "vivianite",
+   "name": "Vivianite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "variscite",
+   "name": "Variscite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "wavellite",
+   "name": "Wavellite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "brazilianite",
+   "name": "Brazilianite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "descloizite",
+   "name": "Descloizite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "adamite",
+   "name": "Adamite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "olivenite",
+   "name": "Olivenite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "erythrite",
+   "name": "Erythrite",
+   "aliases": [
+    "Cobalt bloom"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "annabergite",
+   "name": "Annabergite",
+   "aliases": [
+    "Nickel bloom"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "scorodite",
+   "name": "Scorodite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "legrandite",
+   "name": "Legrandite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "borax",
+   "name": "Borax",
+   "aliases": [
+    "Tincal"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ulexite",
+   "name": "Ulexite",
+   "aliases": [
+    "TV rock",
+    "Television stone"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "colemanite",
+   "name": "Colemanite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kernite",
+   "name": "Kernite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "boracite",
+   "name": "Boracite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "howlite",
+   "name": "Howlite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "wulfenite",
+   "name": "Wulfenite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "crocoite",
+   "name": "Crocoite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "scheelite",
+   "name": "Scheelite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "wolframite",
+   "name": "Wolframite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ferberite",
+   "name": "Ferberite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hubnerite",
+   "name": "Hübnerite",
+   "aliases": [
+    "Huebnerite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "powellite",
+   "name": "Powellite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chalcanthite",
+   "name": "Chalcanthite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "epsomite",
+   "name": "Epsomite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "melanterite",
+   "name": "Melanterite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mirabilite",
+   "name": "Mirabilite",
+   "aliases": [
+    "Glauber's salt"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "thenardite",
+   "name": "Thenardite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "glauberite",
+   "name": "Glauberite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kieserite",
+   "name": "Kieserite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "polyhalite",
+   "name": "Polyhalite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "alunite",
+   "name": "Alunite",
+   "aliases": [
+    "Alumstone"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jarosite",
+   "name": "Jarosite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "brochantite",
+   "name": "Brochantite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "linarite",
+   "name": "Linarite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cryolite",
+   "name": "Cryolite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "carnallite",
+   "name": "Carnallite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "atacamite",
+   "name": "Atacamite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chlorargyrite",
+   "name": "Chlorargyrite",
+   "aliases": [
+    "Cerargyrite",
+    "Horn silver"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "villiaumite",
+   "name": "Villiaumite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chalcopyrite",
+   "name": "Chalcopyrite",
+   "aliases": [
+    "Copper pyrites"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "marcasite",
+   "name": "Marcasite",
+   "aliases": [
+    "White iron pyrite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sphalerite",
+   "name": "Sphalerite",
+   "aliases": [
+    "Zinc blende",
+    "Blende"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "stibnite",
+   "name": "Stibnite",
+   "aliases": [
+    "Antimonite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "molybdenite",
+   "name": "Molybdenite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "arsenopyrite",
+   "name": "Arsenopyrite",
+   "aliases": [
+    "Mispickel"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "realgar",
+   "name": "Realgar",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "orpiment",
+   "name": "Orpiment",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bornite",
+   "name": "Bornite",
+   "aliases": [
+    "Peacock ore"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chalcocite",
+   "name": "Chalcocite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "covellite",
+   "name": "Covellite",
+   "aliases": [
+    "Covelline"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pyrrhotite",
+   "name": "Pyrrhotite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pentlandite",
+   "name": "Pentlandite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "millerite",
+   "name": "Millerite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "acanthite",
+   "name": "Acanthite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "argentite",
+   "name": "Argentite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tetrahedrite",
+   "name": "Tetrahedrite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tennantite",
+   "name": "Tennantite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "enargite",
+   "name": "Enargite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "proustite",
+   "name": "Proustite",
+   "aliases": [
+    "Ruby silver"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pyrargyrite",
+   "name": "Pyrargyrite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cobaltite",
+   "name": "Cobaltite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "skutterudite",
+   "name": "Skutterudite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nickeline",
+   "name": "Nickeline",
+   "aliases": [
+    "Niccolite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wurtzite",
+   "name": "Wurtzite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "greenockite",
+   "name": "Greenockite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bismuthinite",
+   "name": "Bismuthinite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sylvanite",
+   "name": "Sylvanite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "calaverite",
+   "name": "Calaverite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bournonite",
+   "name": "Bournonite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jamesonite",
+   "name": "Jamesonite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "boulangerite",
+   "name": "Boulangerite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cubanite",
+   "name": "Cubanite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "stannite",
+   "name": "Stannite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hessite",
+   "name": "Hessite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ilmenite",
+   "name": "Ilmenite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rutile",
+   "name": "Rutile",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "anatase",
+   "name": "Anatase",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "brookite",
+   "name": "Brookite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cassiterite",
+   "name": "Cassiterite",
+   "aliases": [
+    "Tinstone"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chromite",
+   "name": "Chromite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uraninite",
+   "name": "Uraninite",
+   "aliases": [
+    "Pitchblende"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cuprite",
+   "name": "Cuprite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "zincite",
+   "name": "Zincite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "periclase",
+   "name": "Periclase",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pyrolusite",
+   "name": "Pyrolusite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "goethite",
+   "name": "Goethite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "limonite",
+   "name": "Limonite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lepidocrocite",
+   "name": "Lepidocrocite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gibbsite",
+   "name": "Gibbsite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "boehmite",
+   "name": "Boehmite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "diaspore",
+   "name": "Diaspore",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "brucite",
+   "name": "Brucite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "columbite",
+   "name": "Columbite",
+   "aliases": [
+    "Niobite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tantalite",
+   "name": "Tantalite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pyrochlore",
+   "name": "Pyrochlore",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "perovskite",
+   "name": "Perovskite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bridgmanite",
+   "name": "Bridgmanite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "franklinite",
+   "name": "Franklinite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gahnite",
+   "name": "Gahnite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "manganite",
+   "name": "Manganite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "romanechite",
+   "name": "Romanechite",
+   "aliases": [
+    "Psilomelane"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hausmannite",
+   "name": "Hausmannite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tenorite",
+   "name": "Tenorite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "baddeleyite",
+   "name": "Baddeleyite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "thorianite",
+   "name": "Thorianite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "taaffeite",
+   "name": "Taaffeite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "wustite",
+   "name": "Wüstite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "moissanite",
+   "name": "Moissanite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lonsdaleite",
+   "name": "Lonsdaleite",
+   "aliases": [
+    "Hexagonal diamond"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bismuth",
+   "name": "Bismuth",
+   "aliases": [
+    "Native bismuth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "electrum",
+   "name": "Electrum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "orthoclase",
+   "name": "Orthoclase",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "microcline",
+   "name": "Microcline",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "amazonite",
+   "name": "Amazonite",
+   "aliases": [
+    "Amazonstone"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sanidine",
+   "name": "Sanidine",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "albite",
+   "name": "Albite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "anorthite",
+   "name": "Anorthite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "labradorite",
+   "name": "Labradorite",
+   "aliases": [
+    "Spectrolite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "oligoclase",
+   "name": "Oligoclase",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "andesine",
+   "name": "Andesine",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bytownite",
+   "name": "Bytownite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "plagioclase",
+   "name": "Plagioclase",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nepheline",
+   "name": "Nepheline",
+   "aliases": [
+    "Nephelite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "leucite",
+   "name": "Leucite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sodalite",
+   "name": "Sodalite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lazurite",
+   "name": "Lazurite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hauyne",
+   "name": "Haüyne",
+   "aliases": [
+    "Hauynite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nosean",
+   "name": "Nosean",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cancrinite",
+   "name": "Cancrinite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "zeolite",
+   "name": "Zeolite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "analcime",
+   "name": "Analcime",
+   "aliases": [
+    "Analcite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "natrolite",
+   "name": "Natrolite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "stilbite",
+   "name": "Stilbite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "heulandite",
+   "name": "Heulandite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chabazite",
+   "name": "Chabazite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mesolite",
+   "name": "Mesolite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "scolecite",
+   "name": "Scolecite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "thomsonite",
+   "name": "Thomsonite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "laumontite",
+   "name": "Laumontite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mordenite",
+   "name": "Mordenite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "clinoptilolite",
+   "name": "Clinoptilolite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "almandine",
+   "name": "Almandine",
+   "aliases": [
+    "Almandite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pyrope",
+   "name": "Pyrope",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "spessartine",
+   "name": "Spessartine",
+   "aliases": [
+    "Spessartite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "grossular",
+   "name": "Grossular",
+   "aliases": [
+    "Grossularite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "andradite",
+   "name": "Andradite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uvarovite",
+   "name": "Uvarovite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "demantoid",
+   "name": "Demantoid",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tsavorite",
+   "name": "Tsavorite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hessonite",
+   "name": "Hessonite",
+   "aliases": [
+    "Cinnamon stone"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rhodolite",
+   "name": "Rhodolite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "titanite",
+   "name": "Titanite",
+   "aliases": [
+    "Sphene"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kyanite",
+   "name": "Kyanite",
+   "aliases": [
+    "Disthene"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "andalusite",
+   "name": "Andalusite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chiastolite",
+   "name": "Chiastolite",
+   "aliases": [
+    "Cross stone"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sillimanite",
+   "name": "Sillimanite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "staurolite",
+   "name": "Staurolite",
+   "aliases": [
+    "Fairy cross",
+    "Fairy stone"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "epidote",
+   "name": "Epidote",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "clinozoisite",
+   "name": "Clinozoisite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "allanite",
+   "name": "Allanite",
+   "aliases": [
+    "Orthite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vesuvianite",
+   "name": "Vesuvianite",
+   "aliases": [
+    "Idocrase"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "axinite",
+   "name": "Axinite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cordierite",
+   "name": "Cordierite",
+   "aliases": [
+    "Iolite",
+    "Dichroite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dioptase",
+   "name": "Dioptase",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "benitoite",
+   "name": "Benitoite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pyroxene",
+   "name": "Pyroxene",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "augite",
+   "name": "Augite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "diopside",
+   "name": "Diopside",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "enstatite",
+   "name": "Enstatite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hypersthene",
+   "name": "Hypersthene",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jadeite",
+   "name": "Jadeite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nephrite",
+   "name": "Nephrite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "spodumene",
+   "name": "Spodumene",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kunzite",
+   "name": "Kunzite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hiddenite",
+   "name": "Hiddenite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "aegirine",
+   "name": "Aegirine",
+   "aliases": [
+    "Acmite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wollastonite",
+   "name": "Wollastonite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rhodonite",
+   "name": "Rhodonite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pectolite",
+   "name": "Pectolite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "larimar",
+   "name": "Larimar",
+   "aliases": [
+    "Blue pectolite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "amphibole",
+   "name": "Amphibole",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hornblende",
+   "name": "Hornblende",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "actinolite",
+   "name": "Actinolite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tremolite",
+   "name": "Tremolite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "glaucophane",
+   "name": "Glaucophane",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "riebeckite",
+   "name": "Riebeckite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "crocidolite",
+   "name": "Crocidolite",
+   "aliases": [
+    "Blue asbestos"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "muscovite",
+   "name": "Muscovite",
+   "aliases": [
+    "Muscovy glass"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "biotite",
+   "name": "Biotite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "phlogopite",
+   "name": "Phlogopite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lepidolite",
+   "name": "Lepidolite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "fuchsite",
+   "name": "Fuchsite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sericite",
+   "name": "Sericite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chlorite",
+   "name": "Chlorite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "clinochlore",
+   "name": "Clinochlore",
+   "aliases": [
+    "Seraphinite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pyrophyllite",
+   "name": "Pyrophyllite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kaolinite",
+   "name": "Kaolinite",
+   "aliases": [
+    "Kaolin",
+    "China clay"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "montmorillonite",
+   "name": "Montmorillonite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "illite",
+   "name": "Illite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "vermiculite",
+   "name": "Vermiculite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "halloysite",
+   "name": "Halloysite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sepiolite",
+   "name": "Sepiolite",
+   "aliases": [
+    "Meerschaum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chrysocolla",
+   "name": "Chrysocolla",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "prehnite",
+   "name": "Prehnite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "apophyllite",
+   "name": "Apophyllite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "charoite",
+   "name": "Charoite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sugilite",
+   "name": "Sugilite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "eudialyte",
+   "name": "Eudialyte",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cavansite",
+   "name": "Cavansite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "okenite",
+   "name": "Okenite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hemimorphite",
+   "name": "Hemimorphite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "willemite",
+   "name": "Willemite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "datolite",
+   "name": "Datolite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "danburite",
+   "name": "Danburite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "phenakite",
+   "name": "Phenakite",
+   "aliases": [
+    "Phenacite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "euclase",
+   "name": "Euclase",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "thulite",
+   "name": "Thulite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cristobalite",
+   "name": "Cristobalite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tridymite",
+   "name": "Tridymite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "coesite",
+   "name": "Coesite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "stishovite",
+   "name": "Stishovite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "prasiolite",
+   "name": "Prasiolite",
+   "aliases": [
+    "Green amethyst"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "unakite",
+   "name": "Unakite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "granodiorite",
+   "name": "Granodiorite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tonalite",
+   "name": "Tonalite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "diorite",
+   "name": "Diorite",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "gabbro",
+   "name": "Gabbro",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "andesite",
+   "name": "Andesite",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "dacite",
+   "name": "Dacite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rhyolite",
+   "name": "Rhyolite",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "scoria",
+   "name": "Scoria",
+   "aliases": [
+    "Cinder"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tuff",
+   "name": "Tuff",
+   "aliases": [
+    "Tufo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ignimbrite",
+   "name": "Ignimbrite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "syenite",
+   "name": "Syenite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nepheline_syenite",
+   "name": "Nepheline syenite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "monzonite",
+   "name": "Monzonite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "quartz_monzonite",
+   "name": "Quartz monzonite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "monzogranite",
+   "name": "Monzogranite",
+   "aliases": [
+    "Adamellite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "syenogranite",
+   "name": "Syenogranite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "anorthosite",
+   "name": "Anorthosite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "norite",
+   "name": "Norite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "troctolite",
+   "name": "Troctolite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "diabase",
+   "name": "Diabase",
+   "aliases": [
+    "Dolerite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "porphyry",
+   "name": "Porphyry",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rhomb_porphyry",
+   "name": "Rhomb porphyry",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pegmatite",
+   "name": "Pegmatite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "aplite",
+   "name": "Aplite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "felsite",
+   "name": "Felsite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "trachyte",
+   "name": "Trachyte",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "trachyandesite",
+   "name": "Trachyandesite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "trachybasalt",
+   "name": "Trachybasalt",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "phonolite",
+   "name": "Phonolite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "basanite",
+   "name": "Basanite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tephrite",
+   "name": "Tephrite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "picrite",
+   "name": "Picrite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "komatiite",
+   "name": "Komatiite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kimberlite",
+   "name": "Kimberlite",
+   "aliases": [
+    "Blue ground"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lamproite",
+   "name": "Lamproite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lamprophyre",
+   "name": "Lamprophyre",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "minette",
+   "name": "Minette",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "carbonatite",
+   "name": "Carbonatite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "charnockite",
+   "name": "Charnockite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "essexite",
+   "name": "Essexite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ijolite",
+   "name": "Ijolite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "larvikite",
+   "name": "Larvikite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rapakivi_granite",
+   "name": "Rapakivi granite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hyaloclastite",
+   "name": "Hyaloclastite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tachylyte",
+   "name": "Tachylyte",
+   "aliases": [
+    "Tachylite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pitchstone",
+   "name": "Pitchstone",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "perlite",
+   "name": "Perlite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "vitrophyre",
+   "name": "Vitrophyre",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "boninite",
+   "name": "Boninite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "adakite",
+   "name": "Adakite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "latite",
+   "name": "Latite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "shoshonite",
+   "name": "Shoshonite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mugearite",
+   "name": "Mugearite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hawaiite",
+   "name": "Hawaiite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "benmoreite",
+   "name": "Benmoreite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "icelandite",
+   "name": "Icelandite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pantellerite",
+   "name": "Pantellerite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "comendite",
+   "name": "Comendite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "trondhjemite",
+   "name": "Trondhjemite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "peridotite",
+   "name": "Peridotite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dunite",
+   "name": "Dunite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "harzburgite",
+   "name": "Harzburgite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lherzolite",
+   "name": "Lherzolite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "wehrlite",
+   "name": "Wehrlite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "websterite",
+   "name": "Websterite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pyroxenite",
+   "name": "Pyroxenite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hornblendite",
+   "name": "Hornblendite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "shonkinite",
+   "name": "Shonkinite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "granophyre",
+   "name": "Granophyre",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "napoleonite",
+   "name": "Napoleonite",
+   "aliases": [
+    "Corsite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "theralite",
+   "name": "Theralite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "teschenite",
+   "name": "Teschenite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kenyte",
+   "name": "Kenyte",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "variolite",
+   "name": "Variolite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "luxullianite",
+   "name": "Luxullianite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mangerite",
+   "name": "Mangerite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "enderbite",
+   "name": "Enderbite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "foidolite",
+   "name": "Foidolite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nephelinite",
+   "name": "Nephelinite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "leucitite",
+   "name": "Leucitite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ankaramite",
+   "name": "Ankaramite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "basaltic_andesite",
+   "name": "Basaltic andesite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "quartzolite",
+   "name": "Quartzolite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rhyodacite",
+   "name": "Rhyodacite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "monzodiorite",
+   "name": "Monzodiorite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "quartz_diorite",
+   "name": "Quartz diorite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "alkali_feldspar_granite",
+   "name": "Alkali feldspar granite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sovite",
+   "name": "Sovite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "blairmorite",
+   "name": "Blairmorite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "epidosite",
+   "name": "Epidosite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "appinite",
+   "name": "Appinite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "borolanite",
+   "name": "Borolanite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "vogesite",
+   "name": "Vogesite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "llanite",
+   "name": "Llanite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "conglomerate",
+   "name": "Conglomerate",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "breccia",
+   "name": "Breccia",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "mudstone",
+   "name": "Mudstone",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "siltstone",
+   "name": "Siltstone",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "claystone",
+   "name": "Claystone",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "argillite",
+   "name": "Argillite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "arkose",
+   "name": "Arkose",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "greywacke",
+   "name": "Greywacke",
+   "aliases": [
+    "Graywacke"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gritstone",
+   "name": "Gritstone",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chert",
+   "name": "Chert",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "diatomite",
+   "name": "Diatomite",
+   "aliases": [
+    "Diatomaceous earth",
+    "Kieselguhr"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "evaporite",
+   "name": "Evaporite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "travertine",
+   "name": "Travertine",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "tufa",
+   "name": "Tufa",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "coquina",
+   "name": "Coquina",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "oolite",
+   "name": "Oolite",
+   "aliases": [
+    "Oolitic limestone"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "marl",
+   "name": "Marl",
+   "aliases": [
+    "Marlstone"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ironstone",
+   "name": "Ironstone",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "banded_iron_formation",
+   "name": "Banded iron formation",
+   "aliases": [
+    "BIF"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "taconite",
+   "name": "Taconite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jaspillite",
+   "name": "Jaspillite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "laterite",
+   "name": "Laterite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "phosphorite",
+   "name": "Phosphorite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "oil_shale",
+   "name": "Oil shale",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lignite",
+   "name": "Lignite",
+   "aliases": [
+    "Brown coal"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "anthracite",
+   "name": "Anthracite",
+   "aliases": [
+    "Hard coal"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bituminous_coal",
+   "name": "Bituminous coal",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tillite",
+   "name": "Tillite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "diamictite",
+   "name": "Diamictite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "turbidite",
+   "name": "Turbidite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "calcarenite",
+   "name": "Calcarenite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "wackestone",
+   "name": "Wackestone",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "packstone",
+   "name": "Packstone",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "grainstone",
+   "name": "Grainstone",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mudrock",
+   "name": "Mudrock",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "geyserite",
+   "name": "Geyserite",
+   "aliases": [
+    "Siliceous sinter"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "itacolumite",
+   "name": "Itacolumite",
+   "aliases": [
+    "Flexible sandstone"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "novaculite",
+   "name": "Novaculite",
+   "aliases": [
+    "Arkansas stone"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sylvinite",
+   "name": "Sylvinite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ganister",
+   "name": "Ganister",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gossan",
+   "name": "Gossan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "quartzite",
+   "name": "Quartzite",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "phyllite",
+   "name": "Phyllite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hornfels",
+   "name": "Hornfels",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "amphibolite",
+   "name": "Amphibolite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "eclogite",
+   "name": "Eclogite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "granulite",
+   "name": "Granulite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "migmatite",
+   "name": "Migmatite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mylonite",
+   "name": "Mylonite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cataclasite",
+   "name": "Cataclasite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "blueschist",
+   "name": "Blueschist",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "greenschist",
+   "name": "Greenschist",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "whiteschist",
+   "name": "Whiteschist",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "greenstone",
+   "name": "Greenstone",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "skarn",
+   "name": "Skarn",
+   "aliases": [
+    "Tactite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "metaconglomerate",
+   "name": "Metaconglomerate",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jadeitite",
+   "name": "Jadeitite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tectonite",
+   "name": "Tectonite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pseudotachylyte",
+   "name": "Pseudotachylyte",
+   "aliases": [
+    "Pseudotachylite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "suevite",
+   "name": "Suevite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "listwanite",
+   "name": "Listwanite",
+   "aliases": [
+    "Listvenite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rodingite",
+   "name": "Rodingite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pietersite",
+   "name": "Pietersite",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "blue_john",
+   "name": "Blue John",
+   "aliases": [
+    "Derbyshire spar"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "millstone_grit",
+   "name": "Millstone Grit",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "puddingstone",
+   "name": "Puddingstone",
+   "aliases": [
+    "Hertfordshire puddingstone"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bentonite",
+   "name": "Bentonite",
+   "aliases": [],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Rock",
+   "note": "too generic"
+  },
+  {
+   "name": "Stone",
+   "note": "too generic"
+  },
+  {
+   "name": "Mineral",
+   "note": "too generic"
+  },
+  {
+   "name": "Crystal",
+   "note": "too generic"
+  },
+  {
+   "name": "Gem",
+   "note": "too generic"
+  },
+  {
+   "name": "Gemstone",
+   "note": "too generic"
+  },
+  {
+   "name": "Birthstone",
+   "note": "too generic"
+  },
+  {
+   "name": "Ore",
+   "note": "too generic"
+  },
+  {
+   "name": "Metal",
+   "note": "too generic"
+  },
+  {
+   "name": "Pebble",
+   "note": "a size of stone, not a named rock"
+  },
+  {
+   "name": "Boulder",
+   "note": "a size of stone, not a named rock"
+  },
+  {
+   "name": "Cobble",
+   "note": "a size of stone, not a named rock"
+  },
+  {
+   "name": "Gravel",
+   "note": "loose sediment, not a named rock"
+  },
+  {
+   "name": "Sand",
+   "note": "loose sediment"
+  },
+  {
+   "name": "Soil",
+   "note": "not a rock"
+  },
+  {
+   "name": "Dirt",
+   "note": "not a rock"
+  },
+  {
+   "name": "Mud",
+   "note": "not a rock"
+  },
+  {
+   "name": "Silt",
+   "note": "loose sediment"
+  },
+  {
+   "name": "Magma",
+   "note": "molten rock, not a named rock"
+  },
+  {
+   "name": "Igneous",
+   "note": "a rock class, not a named rock"
+  },
+  {
+   "name": "Sedimentary",
+   "note": "a rock class, not a named rock"
+  },
+  {
+   "name": "Metamorphic",
+   "note": "a rock class, not a named rock"
+  },
+  {
+   "name": "Igneous rock",
+   "note": "a rock class, not a named rock"
+  },
+  {
+   "name": "Sedimentary rock",
+   "note": "a rock class, not a named rock"
+  },
+  {
+   "name": "Metamorphic rock",
+   "note": "a rock class, not a named rock"
+  },
+  {
+   "name": "Concrete",
+   "note": "man-made"
+  },
+  {
+   "name": "Cement",
+   "note": "man-made"
+  },
+  {
+   "name": "Brick",
+   "note": "man-made"
+  },
+  {
+   "name": "Glass",
+   "note": "man-made"
+  },
+  {
+   "name": "Asphalt",
+   "note": "a petroleum product"
+  },
+  {
+   "name": "Tarmac",
+   "note": "man-made"
+  },
+  {
+   "name": "Steel",
+   "note": "an alloy"
+  },
+  {
+   "name": "Bronze",
+   "note": "an alloy"
+  },
+  {
+   "name": "Brass",
+   "note": "an alloy"
+  },
+  {
+   "name": "Pewter",
+   "note": "an alloy"
+  },
+  {
+   "name": "Cubic zirconia",
+   "note": "synthetic"
+  },
+  {
+   "name": "Rhinestone",
+   "note": "imitation gem"
+  },
+  {
+   "name": "Swarovski",
+   "note": "a brand of glass crystal"
+  },
+  {
+   "name": "Pearl",
+   "note": "organic, not a mineral"
+  },
+  {
+   "name": "Coral",
+   "note": "organic, not a mineral"
+  },
+  {
+   "name": "Ivory",
+   "note": "organic"
+  },
+  {
+   "name": "Bone",
+   "note": "organic"
+  },
+  {
+   "name": "Shell",
+   "note": "organic"
+  },
+  {
+   "name": "Fossil",
+   "note": "not a rock or mineral name"
+  },
+  {
+   "name": "Stalactite",
+   "note": "a cave formation"
+  },
+  {
+   "name": "Stalagmite",
+   "note": "a cave formation"
+  },
+  {
+   "name": "Kidney stone",
+   "note": "a medical stone"
+  },
+  {
+   "name": "Gallstone",
+   "note": "a medical stone"
+  },
+  {
+   "name": "Rosetta Stone",
+   "note": "an artifact"
+  },
+  {
+   "name": "Blarney Stone",
+   "note": "an artifact"
+  },
+  {
+   "name": "Stonehenge",
+   "note": "a monument"
+  },
+  {
+   "name": "Philosopher's stone",
+   "note": "mythical"
+  },
+  {
+   "name": "Kryptonite",
+   "note": "fictional"
+  },
+  {
+   "name": "Adamantium",
+   "note": "fictional"
+  },
+  {
+   "name": "Vibranium",
+   "note": "fictional"
+  },
+  {
+   "name": "Mithril",
+   "note": "fictional"
+  },
+  {
+   "name": "Unobtainium",
+   "note": "fictional"
+  },
+  {
+   "name": "Infinity Stone",
+   "note": "fictional"
+  },
+  {
+   "name": "Dilithium",
+   "note": "fictional"
+  },
+  {
+   "name": "Tiberium",
+   "note": "fictional"
+  },
+  {
+   "name": "Mythril",
+   "note": "fictional"
+  },
+  {
+   "name": "Dragonstone",
+   "note": "fictional"
+  },
+  {
+   "name": "Rock candy",
+   "note": "a sweet"
+  },
+  {
+   "name": "Pop Rocks",
+   "note": "a sweet"
+  },
+  {
+   "name": "The Rock",
+   "note": "a person"
+  },
+  {
+   "name": "Rolling Stones",
+   "note": "a band"
+  },
+  {
+   "name": "Stone Age",
+   "note": "a period"
+  },
+  {
+   "name": "Rock music",
+   "note": "music"
+  },
+  {
+   "name": "Oil",
+   "note": "a liquid fuel"
+  },
+  {
+   "name": "Petroleum",
+   "note": "a liquid fuel"
+  },
+  {
+   "name": "Natural gas",
+   "note": "a gas"
+  },
+  {
+   "name": "Coke",
+   "note": "a manufactured fuel"
+  },
+  {
+   "name": "Charcoal",
+   "note": "a manufactured fuel"
+  },
+  {
+   "name": "Pencil lead",
+   "note": "graphite product"
+  },
+  {
+   "name": "Oxygen",
+   "note": "an element, not a mineral"
+  },
+  {
+   "name": "Hydrogen",
+   "note": "an element"
+  },
+  {
+   "name": "Helium",
+   "note": "an element"
+  },
+  {
+   "name": "Nitrogen",
+   "note": "an element"
+  },
+  {
+   "name": "Carbon",
+   "note": "an element; its minerals are diamond and graphite"
+  },
+  {
+   "name": "Neon",
+   "note": "an element"
+  },
+  {
+   "name": "Chlorine",
+   "note": "an element"
+  },
+  {
+   "name": "Calcium",
+   "note": "an element"
+  },
+  {
+   "name": "Sodium",
+   "note": "an element"
+  },
+  {
+   "name": "Potassium",
+   "note": "an element"
+  },
+  {
+   "name": "Magnesium",
+   "note": "an element"
+  },
+  {
+   "name": "Fluorine",
+   "note": "an element"
+  },
+  {
+   "name": "Uranium",
+   "note": "an element; its main mineral is uraninite"
+  },
+  {
+   "name": "Plutonium",
+   "note": "an element"
+  },
+  {
+   "name": "Lithium",
+   "note": "an element; its minerals include spodumene and lepidolite"
+  },
+  {
+   "name": "Cobalt",
+   "note": "an element"
+  },
+  {
+   "name": "Plastic",
+   "note": "man-made"
+  },
+  {
+   "name": "Rubber",
+   "note": "not a mineral"
+  },
+  {
+   "name": "Wood",
+   "note": "not a mineral"
+  },
+  {
+   "name": "Asteroid",
+   "note": "a body, not a rock name"
+  },
+  {
+   "name": "Comet",
+   "note": "a body"
+  },
+  {
+   "name": "Meteor",
+   "note": "a phenomenon"
+  },
+  {
+   "name": "Bitumen",
+   "note": "a petroleum product"
+  },
+  {
+   "name": "Tar",
+   "note": "a petroleum product"
+  },
+  {
+   "name": "Peat",
+   "note": "organic soil, not yet a rock"
+  },
+  {
+   "name": "Hope Diamond",
+   "note": "a single gem, not a mineral name"
+  },
+  {
+   "name": "Koh-i-Noor",
+   "note": "a single gem"
+  },
+  {
+   "name": "Cullinan",
+   "note": "a single gem"
+  },
+  {
+   "name": "Lime",
+   "note": "a manufactured chemical"
+  },
+  {
+   "name": "Quicklime",
+   "note": "a manufactured chemical"
+  },
+  {
+   "name": "Plaster",
+   "note": "man-made"
+  },
+  {
+   "name": "Plaster of Paris",
+   "note": "man-made"
+  },
+  {
+   "name": "Mortar",
+   "note": "man-made"
+  },
+  {
+   "name": "Terracotta",
+   "note": "man-made ceramic"
+  },
+  {
+   "name": "Porcelain",
+   "note": "man-made ceramic"
+  },
+  {
+   "name": "Ceramic",
+   "note": "man-made"
+  },
+  {
+   "name": "Graphene",
+   "note": "a man-made material"
+  },
+  {
+   "name": "Carbon fiber",
+   "note": "a man-made material"
+  },
+  {
+   "name": "Fiberglass",
+   "note": "a man-made material"
+  },
+  {
+   "name": "Silicone",
+   "note": "a man-made polymer"
+  },
+  {
+   "name": "Baking soda",
+   "note": "a chemical product"
+  },
+  {
+   "name": "Epsom salt",
+   "note": "a chemical product (the mineral is epsomite)"
+  },
+  {
+   "name": "Table salt",
+   "note": "a food product (the mineral is halite)"
+  },
+  {
+   "name": "Talcum powder",
+   "note": "a product made from talc"
+  },
+  {
+   "name": "Bedrock",
+   "note": "too generic"
+  },
+  {
+   "name": "Cobblestone",
+   "note": "a paving stone"
+  },
+  {
+   "name": "Flagstone",
+   "note": "a paving slab"
+  },
+  {
+   "name": "Fieldstone",
+   "note": "too generic"
+  },
+  {
+   "name": "Cornerstone",
+   "note": "a building stone"
+  },
+  {
+   "name": "Keystone",
+   "note": "an architectural stone"
+  },
+  {
+   "name": "Whetstone",
+   "note": "a sharpening tool"
+  },
+  {
+   "name": "Grindstone",
+   "note": "a tool"
+  },
+  {
+   "name": "Millstone",
+   "note": "a tool"
+  },
+  {
+   "name": "Tombstone",
+   "note": "a grave marker"
+  },
+  {
+   "name": "Hailstone",
+   "note": "ice from hail"
+  },
+  {
+   "name": "Moon rock",
+   "note": "not a named rock type"
+  },
+  {
+   "name": "Volcanic rock",
+   "note": "a class, not a named rock"
+  },
+  {
+   "name": "Emerald City",
+   "note": "fictional"
+  },
+  {
+   "name": "Crystal meth",
+   "note": "a drug"
+  },
+  {
+   "name": "Rock salt lamp",
+   "note": "an object"
+  }
+ ],
+ "unsure": [
+  "Opal",
+  "Amber",
+  "Jet",
+  "Asbestos",
+  "Clay",
+  "Salt",
+  "Lava",
+  "Iron",
+  "Lead",
+  "Mercury",
+  "Ice",
+  "Meteorite",
+  "Petrified wood",
+  "Geode",
+  "Moldavite"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_rock_types",
+  "https://en.wikipedia.org/wiki/List_of_minerals",
+  "https://en.wikipedia.org/wiki/List_of_gemstone_species"
+ ]
+}

@@ -1,0 +1,3500 @@
+{
+ "promptId": "skyscraper",
+ "entries": [
+  {
+   "id": "burj_khalifa",
+   "name": "Burj Khalifa",
+   "aliases": [
+    "Burj Dubai",
+    "Khalifa Tower",
+    "Burj Kalifa",
+    "Burj Khalifah",
+    "Burj Califa"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "empire_state_building",
+   "name": "Empire State Building",
+   "aliases": [
+    "Empire State",
+    "Empire State Tower"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "one_world_trade_center",
+   "name": "One World Trade Center",
+   "aliases": [
+    "1 World Trade Center",
+    "One WTC",
+    "1 WTC",
+    "Freedom Tower",
+    "World Trade Center 1",
+    "New World Trade Center"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "petronas_towers",
+   "name": "Petronas Towers",
+   "aliases": [
+    "Petronas Twin Towers",
+    "Petronas Tower",
+    "Menara Berkembar Petronas",
+    "Petronas Tower 1",
+    "Petronas Tower 2",
+    "KLCC Towers"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "chrysler_building",
+   "name": "Chrysler Building",
+   "aliases": [
+    "Chrysler Tower"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "taipei_101",
+   "name": "Taipei 101",
+   "aliases": [
+    "Taipei World Financial Center",
+    "Taipei Financial Center"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "willis_tower",
+   "name": "Willis Tower",
+   "aliases": [
+    "Sears Tower"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "the_shard",
+   "name": "The Shard",
+   "aliases": [
+    "Shard",
+    "Shard London Bridge",
+    "London Bridge Tower",
+    "Shard of Glass"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "shanghai_tower",
+   "name": "Shanghai Tower",
+   "aliases": [
+    "Shanghai Centre Tower"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "cn_tower",
+   "name": "CN Tower",
+   "aliases": [
+    "Canadian National Tower",
+    "Tour CN"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "burj_al_arab",
+   "name": "Burj Al Arab",
+   "aliases": [
+    "Burj al-Arab Jumeirah",
+    "Tower of the Arabs"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "tokyo_skytree",
+   "name": "Tokyo Skytree",
+   "aliases": [
+    "Skytree",
+    "New Tokyo Tower"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "merdeka_118",
+   "name": "Merdeka 118",
+   "aliases": [
+    "PNB 118",
+    "Merdeka PNB118",
+    "KL118",
+    "Menara Merdeka 118",
+    "Warisan Merdeka Tower"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "flatiron_building",
+   "name": "Flatiron Building",
+   "aliases": [
+    "Flatiron"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "30_st_mary_axe",
+   "name": "30 St Mary Axe",
+   "aliases": [
+    "The Gherkin",
+    "Gherkin",
+    "Swiss Re Building",
+    "Swiss Re Tower"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lotte_world_tower",
+   "name": "Lotte World Tower",
+   "aliases": [
+    "Lotte Tower",
+    "Lotte World Premium Tower",
+    "Seoul Lotte World Tower"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "shanghai_world_financial_center",
+   "name": "Shanghai World Financial Center",
+   "aliases": [
+    "SWFC",
+    "Bottle Opener",
+    "Shanghai WFC"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "jin_mao_tower",
+   "name": "Jin Mao Tower",
+   "aliases": [
+    "Jin Mao Building",
+    "Jinmao"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "abraj_al_bait",
+   "name": "Abraj Al Bait",
+   "aliases": [
+    "Makkah Royal Clock Tower",
+    "Mecca Royal Clock Tower",
+    "Clock Tower Mecca",
+    "Abraj Al-Bait Towers",
+    "Royal Clock Tower",
+    "Mecca Clock Tower",
+    "Makkah Clock Tower"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "woolworth_building",
+   "name": "Woolworth Building",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "transamerica_pyramid",
+   "name": "Transamerica Pyramid",
+   "aliases": [
+    "Transamerica Tower",
+    "Transamerica Building"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "john_hancock_center",
+   "name": "John Hancock Center",
+   "aliases": [
+    "875 North Michigan Avenue",
+    "Hancock Center"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "trump_tower",
+   "name": "Trump Tower",
+   "aliases": [
+    "Trump Tower New York",
+    "Trump Tower NYC",
+    "725 Fifth Avenue"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tokyo_tower",
+   "name": "Tokyo Tower",
+   "aliases": [
+    "Japan Radio Tower",
+    "Nippon Denpatō"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "oriental_pearl_tower",
+   "name": "Oriental Pearl Tower",
+   "aliases": [
+    "Oriental Pearl Radio and TV Tower",
+    "Oriental Pearl",
+    "Dongfang Mingzhu"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "canton_tower",
+   "name": "Canton Tower",
+   "aliases": [
+    "Guangzhou TV Tower",
+    "Guangzhou Tower",
+    "Canton TV Tower",
+    "Xiaomanyao"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "marina_bay_sands",
+   "name": "Marina Bay Sands",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "ping_an_finance_center",
+   "name": "Ping An Finance Center",
+   "aliases": [
+    "Ping An International Finance Centre",
+    "Ping An Tower",
+    "Ping An Finance Centre"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lakhta_center",
+   "name": "Lakhta Center",
+   "aliases": [
+    "Lakhta Centre",
+    "Lakhta Tower",
+    "Okhta Center"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "international_commerce_centre",
+   "name": "International Commerce Centre",
+   "aliases": [
+    "ICC Tower",
+    "Union Square Phase 7"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "two_international_finance_centre",
+   "name": "Two International Finance Centre",
+   "aliases": [
+    "2 IFC",
+    "Two IFC",
+    "IFC Hong Kong",
+    "International Finance Centre Hong Kong"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bank_of_china_tower",
+   "name": "Bank of China Tower",
+   "aliases": [
+    "BOC Tower",
+    "Bank of China Tower Hong Kong",
+    "Chung Kuo Ngan Hong Tower"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hsbc_building",
+   "name": "HSBC Building",
+   "aliases": [
+    "HSBC Main Building",
+    "HSBC Hong Kong Building",
+    "1 Queen's Road Central"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "central_plaza",
+   "name": "Central Plaza",
+   "aliases": [
+    "Central Plaza Hong Kong"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_center",
+   "name": "The Center",
+   "aliases": [
+    "The Center Hong Kong",
+    "99 Queen's Road Central"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nina_tower",
+   "name": "Nina Tower",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jardine_house",
+   "name": "Jardine House",
+   "aliases": [
+    "Connaught Centre"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hopewell_centre",
+   "name": "Hopewell Centre",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cheung_kong_center",
+   "name": "Cheung Kong Center",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lippo_centre",
+   "name": "Lippo Centre",
+   "aliases": [
+    "Bond Centre"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "central_park_tower",
+   "name": "Central Park Tower",
+   "aliases": [
+    "Nordstrom Tower",
+    "217 West 57th Street"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "111_west_57th_street",
+   "name": "111 West 57th Street",
+   "aliases": [
+    "Steinway Tower",
+    "111 W 57th",
+    "Steinway Building tower"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "one_vanderbilt",
+   "name": "One Vanderbilt",
+   "aliases": [
+    "1 Vanderbilt"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "432_park_avenue",
+   "name": "432 Park Avenue",
+   "aliases": [
+    "432 Park"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "30_hudson_yards",
+   "name": "30 Hudson Yards",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "35_hudson_yards",
+   "name": "35 Hudson Yards",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "one_manhattan_west",
+   "name": "One Manhattan West",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "the_spiral",
+   "name": "The Spiral",
+   "aliases": [
+    "66 Hudson Boulevard"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jpmorgan_chase_world_headquarters",
+   "name": "JPMorgan Chase World Headquarters",
+   "aliases": [
+    "JPMorgan Chase Tower New York"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bank_of_america_tower_new_york",
+   "name": "Bank of America Tower (New York)",
+   "aliases": [
+    "One Bryant Park",
+    "Bank of America Tower NYC"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "new_york_times_building",
+   "name": "New York Times Building",
+   "aliases": [
+    "New York Times Tower",
+    "620 Eighth Avenue"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "three_world_trade_center",
+   "name": "Three World Trade Center",
+   "aliases": [
+    "3 World Trade Center",
+    "3 WTC",
+    "175 Greenwich Street"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "four_world_trade_center",
+   "name": "Four World Trade Center",
+   "aliases": [
+    "4 World Trade Center",
+    "4 WTC",
+    "150 Greenwich Street"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "seven_world_trade_center",
+   "name": "Seven World Trade Center",
+   "aliases": [
+    "7 World Trade Center",
+    "7 WTC"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "53_west_53",
+   "name": "53 West 53",
+   "aliases": [
+    "53W53",
+    "MoMA Tower",
+    "Tower Verre"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "one57",
+   "name": "One57",
+   "aliases": [
+    "157 West 57th Street"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "220_central_park_south",
+   "name": "220 Central Park South",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "56_leonard_street",
+   "name": "56 Leonard Street",
+   "aliases": [
+    "56 Leonard"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "8_spruce_street",
+   "name": "8 Spruce Street",
+   "aliases": [
+    "New York by Gehry"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_brooklyn_tower",
+   "name": "The Brooklyn Tower",
+   "aliases": [
+    "9 DeKalb Avenue",
+    "Brooklyn Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "30_rockefeller_plaza",
+   "name": "30 Rockefeller Plaza",
+   "aliases": [
+    "30 Rock",
+    "Comcast Building",
+    "GE Building",
+    "RCA Building"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "metlife_building",
+   "name": "MetLife Building",
+   "aliases": [
+    "Pan Am Building",
+    "200 Park Avenue"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "seagram_building",
+   "name": "Seagram Building",
+   "aliases": [
+    "375 Park Avenue"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lever_house",
+   "name": "Lever House",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "citigroup_center",
+   "name": "Citigroup Center",
+   "aliases": [
+    "Citicorp Center",
+    "601 Lexington Avenue",
+    "601 Lex"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "40_wall_street",
+   "name": "40 Wall Street",
+   "aliases": [
+    "Trump Building",
+    "Bank of Manhattan Trust Building",
+    "Manhattan Company Building"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "70_pine_street",
+   "name": "70 Pine Street",
+   "aliases": [
+    "American International Building",
+    "Cities Service Building"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "metropolitan_life_insurance_company_tower",
+   "name": "Metropolitan Life Insurance Company Tower",
+   "aliases": [
+    "Met Life Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "general_electric_building",
+   "name": "General Electric Building",
+   "aliases": [
+    "570 Lexington Avenue",
+    "RCA Victor Building"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hearst_tower",
+   "name": "Hearst Tower",
+   "aliases": [
+    "Hearst Tower New York"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "park_row_building",
+   "name": "Park Row Building",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "550_madison_avenue",
+   "name": "550 Madison Avenue",
+   "aliases": [
+    "Sony Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "one_liberty_place",
+   "name": "One Liberty Place",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "comcast_technology_center",
+   "name": "Comcast Technology Center",
+   "aliases": [
+    "Comcast Innovation and Technology Center"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "comcast_center",
+   "name": "Comcast Center",
+   "aliases": [
+    "1701 John F. Kennedy Boulevard"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "trump_international_hotel_and_tower_chicago",
+   "name": "Trump International Hotel and Tower (Chicago)",
+   "aliases": [
+    "Trump Tower Chicago",
+    "Trump International Hotel & Tower Chicago"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "st_regis_chicago",
+   "name": "St. Regis Chicago",
+   "aliases": [
+    "Vista Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "aon_center_chicago",
+   "name": "Aon Center (Chicago)",
+   "aliases": [
+    "Standard Oil Building",
+    "Amoco Building"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "two_prudential_plaza",
+   "name": "Two Prudential Plaza",
+   "aliases": [
+    "Two Pru"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "franklin_center",
+   "name": "Franklin Center",
+   "aliases": [
+    "AT&T Corporate Center"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tribune_tower",
+   "name": "Tribune Tower",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "wrigley_building",
+   "name": "Wrigley Building",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "marina_city",
+   "name": "Marina City",
+   "aliases": [
+    "Marina Towers Chicago"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "aqua_tower",
+   "name": "Aqua Tower",
+   "aliases": [
+    "Aqua Chicago"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lake_point_tower",
+   "name": "Lake Point Tower",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chicago_board_of_trade_building",
+   "name": "Chicago Board of Trade Building",
+   "aliases": [
+    "Board of Trade Building"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "311_south_wacker_drive",
+   "name": "311 South Wacker Drive",
+   "aliases": [
+    "311 South Wacker"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "salesforce_tower",
+   "name": "Salesforce Tower",
+   "aliases": [
+    "Transbay Tower",
+    "Salesforce Tower San Francisco"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "555_california_street",
+   "name": "555 California Street",
+   "aliases": [
+    "555 California"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "millennium_tower_san_francisco",
+   "name": "Millennium Tower (San Francisco)",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "wilshire_grand_center",
+   "name": "Wilshire Grand Center",
+   "aliases": [
+    "Wilshire Grand Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "u_s_bank_tower",
+   "name": "U.S. Bank Tower",
+   "aliases": [
+    "Library Tower",
+    "First Interstate World Center"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "aon_center_los_angeles",
+   "name": "Aon Center (Los Angeles)",
+   "aliases": [
+    "First Interstate Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bank_of_america_plaza_atlanta",
+   "name": "Bank of America Plaza (Atlanta)",
+   "aliases": [
+    "NationsBank Plaza"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "westin_peachtree_plaza",
+   "name": "Westin Peachtree Plaza",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "truist_plaza",
+   "name": "Truist Plaza",
+   "aliases": [
+    "SunTrust Plaza",
+    "One Peachtree Center"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jpmorgan_chase_tower_houston",
+   "name": "JPMorgan Chase Tower (Houston)",
+   "aliases": [
+    "Texas Commerce Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "williams_tower",
+   "name": "Williams Tower",
+   "aliases": [
+    "Transco Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wells_fargo_plaza_houston",
+   "name": "Wells Fargo Plaza (Houston)",
+   "aliases": [
+    "Allied Bank Plaza"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bank_of_america_plaza_dallas",
+   "name": "Bank of America Plaza (Dallas)",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "fountain_place",
+   "name": "Fountain Place",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "john_hancock_tower",
+   "name": "John Hancock Tower",
+   "aliases": [
+    "200 Clarendon Street",
+    "Hancock Tower",
+    "Hancock Place"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "prudential_tower",
+   "name": "Prudential Tower",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "columbia_center",
+   "name": "Columbia Center",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "u_s_steel_tower",
+   "name": "U.S. Steel Tower",
+   "aliases": [
+    "USX Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "renaissance_center",
+   "name": "Renaissance Center",
+   "aliases": [
+    "GM Renaissance Center",
+    "RenCen"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "key_tower",
+   "name": "Key Tower",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "terminal_tower",
+   "name": "Terminal Tower",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ids_center",
+   "name": "IDS Center",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bank_of_america_corporate_center",
+   "name": "Bank of America Corporate Center",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "at_t_building_nashville",
+   "name": "AT&T Building (Nashville)",
+   "aliases": [
+    "Batman Building"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "devon_energy_center",
+   "name": "Devon Energy Center",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "panorama_tower",
+   "name": "Panorama Tower",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "waterline",
+   "name": "Waterline",
+   "aliases": [
+    "Waterline Austin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_independent_austin",
+   "name": "The Independent (Austin)",
+   "aliases": [
+    "Independent Austin"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_strat",
+   "name": "The Strat",
+   "aliases": [
+    "Stratosphere",
+    "Stratosphere Tower",
+    "Strat Tower"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "first_canadian_place",
+   "name": "First Canadian Place",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "scotia_plaza",
+   "name": "Scotia Plaza",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "toronto_dominion_centre",
+   "name": "Toronto-Dominion Centre",
+   "aliases": [
+    "TD Centre"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "commerce_court",
+   "name": "Commerce Court",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "aura_toronto",
+   "name": "Aura (Toronto)",
+   "aliases": [
+    "Aura at College Park"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "one_bloor_west",
+   "name": "One Bloor West",
+   "aliases": [
+    "The One Toronto"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "absolute_world",
+   "name": "Absolute World",
+   "aliases": [
+    "Marilyn Monroe Towers"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "place_ville_marie",
+   "name": "Place Ville Marie",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "1000_de_la_gauchetiere",
+   "name": "1000 de La Gauchetière",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "living_shangri_la",
+   "name": "Living Shangri-La",
+   "aliases": [
+    "Shangri-La Vancouver"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vancouver_house",
+   "name": "Vancouver House",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "the_bow_calgary",
+   "name": "The Bow (Calgary)",
+   "aliases": [
+    "Bow Tower Calgary"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "torre_latinoamericana",
+   "name": "Torre Latinoamericana",
+   "aliases": [
+    "Latinoamericana Tower"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "torre_mayor",
+   "name": "Torre Mayor",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "torre_reforma",
+   "name": "Torre Reforma",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "torre_bbva_mexico",
+   "name": "Torre BBVA México",
+   "aliases": [
+    "Torre BBVA Bancomer"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "t_op_torre_1",
+   "name": "T.Op Torre 1",
+   "aliases": [
+    "Torre 1 Monterrey"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "torre_koi",
+   "name": "Torre KOI",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "torre_obispado",
+   "name": "Torre Obispado",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "f_f_tower",
+   "name": "F&F Tower",
+   "aliases": [
+    "Revolution Tower",
+    "Tornillo Panama"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jw_marriott_panama",
+   "name": "JW Marriott Panama",
+   "aliases": [
+    "Trump Ocean Club",
+    "The Bahia Grand Panama"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gran_torre_santiago",
+   "name": "Gran Torre Santiago",
+   "aliases": [
+    "Costanera Center Tower",
+    "Torre Costanera",
+    "Gran Torre Costanera"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "edificio_italia",
+   "name": "Edifício Itália",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "altino_arantes_building",
+   "name": "Altino Arantes Building",
+   "aliases": [
+    "Banespa Building",
+    "Edifício Altino Arantes",
+    "Farol Santander"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "edificio_martinelli",
+   "name": "Edifício Martinelli",
+   "aliases": [
+    "Martinelli Building"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "one_tower_balneario_camboriu",
+   "name": "One Tower (Balneário Camboriú)",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "yachthouse_by_pininfarina",
+   "name": "Yachthouse by Pininfarina",
+   "aliases": [
+    "Yachthouse"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "alvear_tower",
+   "name": "Alvear Tower",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "torre_ypf",
+   "name": "Torre YPF",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "edificio_kavanagh",
+   "name": "Edificio Kavanagh",
+   "aliases": [
+    "Kavanagh Building"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "palacio_barolo",
+   "name": "Palacio Barolo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "torre_colpatria",
+   "name": "Torre Colpatria",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bd_bacata",
+   "name": "BD Bacatá",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "parque_central_complex",
+   "name": "Parque Central Complex",
+   "aliases": [
+    "Torres de Parque Central",
+    "Parque Central Towers"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "iconic_tower",
+   "name": "Iconic Tower",
+   "aliases": [
+    "Iconic Tower Egypt",
+    "Iconic Tower Cairo",
+    "CBD Iconic Tower"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "carlton_centre",
+   "name": "Carlton Centre",
+   "aliases": [
+    "Carlton Centre Johannesburg"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ponte_city_apartments",
+   "name": "Ponte City Apartments",
+   "aliases": [
+    "Ponte City",
+    "Ponte Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_leonardo_sandton",
+   "name": "The Leonardo (Sandton)",
+   "aliases": [
+    "Leonardo Sandton"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "britam_tower",
+   "name": "Britam Tower",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gtc_office_tower",
+   "name": "GTC Office Tower",
+   "aliases": [
+    "Global Trade Centre Nairobi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kenyatta_international_convention_centre",
+   "name": "Kenyatta International Convention Centre",
+   "aliases": [
+    "KICC"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mohammed_vi_tower",
+   "name": "Mohammed VI Tower",
+   "aliases": [
+    "Bank of Africa Tower",
+    "Tour Mohammed VI"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "princess_tower",
+   "name": "Princess Tower",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "23_marina",
+   "name": "23 Marina",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "marina_101",
+   "name": "Marina 101",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "elite_residence",
+   "name": "Elite Residence",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "almas_tower",
+   "name": "Almas Tower",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cayan_tower",
+   "name": "Cayan Tower",
+   "aliases": [
+    "Cayan"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "the_address_downtown",
+   "name": "The Address Downtown",
+   "aliases": [
+    "Address Downtown Dubai"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rose_rayhaan_by_rotana",
+   "name": "Rose Rayhaan by Rotana",
+   "aliases": [
+    "Rose Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gevora_hotel",
+   "name": "Gevora Hotel",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jw_marriott_marquis_dubai",
+   "name": "JW Marriott Marquis Dubai",
+   "aliases": [
+    "JW Marriott Marquis Hotel Dubai"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_marina_torch",
+   "name": "The Marina Torch",
+   "aliases": [
+    "Marina Torch"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ciel_tower",
+   "name": "Ciel Tower",
+   "aliases": [
+    "Ciel Dubai Marina"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_index",
+   "name": "The Index",
+   "aliases": [
+    "Index Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "etihad_towers",
+   "name": "Etihad Towers",
+   "aliases": [
+    "Etihad Tower",
+    "Etihad Towers Abu Dhabi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "burj_mohammed_bin_rashid",
+   "name": "Burj Mohammed Bin Rashid",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "capital_gate",
+   "name": "Capital Gate",
+   "aliases": [
+    "Leaning Tower of Abu Dhabi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "adnoc_headquarters",
+   "name": "ADNOC Headquarters",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "aldar_headquarters",
+   "name": "Aldar Headquarters",
+   "aliases": [
+    "Aldar HQ"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bahrain_world_trade_center",
+   "name": "Bahrain World Trade Center",
+   "aliases": [
+    "Bahrain WTC",
+    "World Trade Center Bahrain"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kingdom_centre",
+   "name": "Kingdom Centre",
+   "aliases": [
+    "Burj Al-Mamlaka",
+    "Kingdom Center"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "al_faisaliyah_center",
+   "name": "Al Faisaliyah Center",
+   "aliases": [
+    "Faisaliah Tower",
+    "Al Faisaliah Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pif_tower",
+   "name": "PIF Tower",
+   "aliases": [
+    "Public Investment Fund Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "burj_rafal",
+   "name": "Burj Rafal",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kafd_world_trade_center",
+   "name": "KAFD World Trade Center",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "al_hamra_tower",
+   "name": "Al Hamra Tower",
+   "aliases": [
+    "Al Hamra Firdous Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "liberation_tower",
+   "name": "Liberation Tower",
+   "aliases": [
+    "Kuwait Telecommunications Tower",
+    "Burj Al-Tahrir"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "doha_tower",
+   "name": "Doha Tower",
+   "aliases": [
+    "Burj Qatar",
+    "Burj Doha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "aspire_tower",
+   "name": "Aspire Tower",
+   "aliases": [
+    "The Torch Doha",
+    "Torch Doha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lusail_plaza_towers",
+   "name": "Lusail Plaza Towers",
+   "aliases": [
+    "Lusail Plaza"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "milad_tower",
+   "name": "Milad Tower",
+   "aliases": [
+    "Borj-e Milad",
+    "Tehran Tower",
+    "Milad Tower Tehran"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "istanbul_sapphire",
+   "name": "Istanbul Sapphire",
+   "aliases": [
+    "Sapphire Istanbul"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "skyland_istanbul",
+   "name": "Skyland Istanbul",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cbrt_tower",
+   "name": "CBRT Tower",
+   "aliases": [
+    "Central Bank Tower Istanbul"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "caml_ca_tower",
+   "name": "Çamlıca Tower",
+   "aliases": [
+    "Camlica Tower",
+    "Küçük Çamlıca TV Radio Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "azrieli_center",
+   "name": "Azrieli Center",
+   "aliases": [
+    "Azrieli Towers"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "azrieli_sarona_tower",
+   "name": "Azrieli Sarona Tower",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "moshe_aviv_tower",
+   "name": "Moshe Aviv Tower",
+   "aliases": [
+    "City Gate (Ramat Gan)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "federation_tower",
+   "name": "Federation Tower",
+   "aliases": [
+    "Vostok Tower",
+    "Federation Tower Moscow"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "oko_tower",
+   "name": "OKO Tower",
+   "aliases": [
+    "OKO South Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mercury_city_tower",
+   "name": "Mercury City Tower",
+   "aliases": [
+    "Mercury City"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "neva_towers",
+   "name": "Neva Towers",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "city_of_capitals",
+   "name": "City of Capitals",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "moscow_state_university_main_building",
+   "name": "Moscow State University main building",
+   "aliases": [
+    "MGU main building"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hotel_ukraina",
+   "name": "Hotel Ukraina",
+   "aliases": [
+    "Radisson Royal Hotel Moscow",
+    "Radisson Collection Hotel Moscow"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kotelnicheskaya_embankment_building",
+   "name": "Kotelnicheskaya Embankment Building",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "triumph_palace",
+   "name": "Triumph Palace",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ostankino_tower",
+   "name": "Ostankino Tower",
+   "aliases": [
+    "Ostankino TV Tower",
+    "Ostankinskaya bashnya"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kyiv_tv_tower",
+   "name": "Kyiv TV Tower",
+   "aliases": [
+    "Kiev TV Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "abu_dhabi_plaza",
+   "name": "Abu Dhabi Plaza",
+   "aliases": [
+    "Abu Dhabi Plaza Astana"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tashkent_tower",
+   "name": "Tashkent Tower",
+   "aliases": [
+    "Tashkent TV Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "almaty_tower",
+   "name": "Almaty Tower",
+   "aliases": [
+    "Alma-Ata Tower",
+    "Kok Tobe Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "riga_radio_and_tv_tower",
+   "name": "Riga Radio and TV Tower",
+   "aliases": [
+    "Riga TV Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "one_canada_square",
+   "name": "One Canada Square",
+   "aliases": [
+    "Canary Wharf Tower",
+    "1 Canada Square"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "20_fenchurch_street",
+   "name": "20 Fenchurch Street",
+   "aliases": [
+    "Walkie-Talkie",
+    "Walkie-Scorchie"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "leadenhall_building",
+   "name": "Leadenhall Building",
+   "aliases": [
+    "Cheesegrater",
+    "The Cheesegrater",
+    "122 Leadenhall Street"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "22_bishopsgate",
+   "name": "22 Bishopsgate",
+   "aliases": [
+    "Twentytwo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "heron_tower",
+   "name": "Heron Tower",
+   "aliases": [
+    "110 Bishopsgate",
+    "Salesforce Tower London"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_scalpel",
+   "name": "The Scalpel",
+   "aliases": [
+    "52 Lime Street",
+    "Scalpel"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tower_42",
+   "name": "Tower 42",
+   "aliases": [
+    "NatWest Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "strata_se1",
+   "name": "Strata SE1",
+   "aliases": [
+    "The Razor",
+    "Strata Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "st_george_wharf_tower",
+   "name": "St George Wharf Tower",
+   "aliases": [
+    "Vauxhall Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "landmark_pinnacle",
+   "name": "Landmark Pinnacle",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "one_blackfriars",
+   "name": "One Blackfriars",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "beetham_tower",
+   "name": "Beetham Tower",
+   "aliases": [
+    "Hilton Tower Manchester",
+    "Beetham Tower Manchester"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "deansgate_square",
+   "name": "Deansgate Square",
+   "aliases": [
+    "Deansgate Square South Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tour_montparnasse",
+   "name": "Tour Montparnasse",
+   "aliases": [
+    "Montparnasse Tower",
+    "Maine-Montparnasse Tower"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tour_first",
+   "name": "Tour First",
+   "aliases": [
+    "Tour AXA"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tour_hekla",
+   "name": "Tour Hekla",
+   "aliases": [
+    "Hekla Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tour_triangle",
+   "name": "Tour Triangle",
+   "aliases": [
+    "Triangle Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tours_duo",
+   "name": "Tours Duo",
+   "aliases": [
+    "Duo Towers"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tour_majunga",
+   "name": "Tour Majunga",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tour_saint_gobain",
+   "name": "Tour Saint-Gobain",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tour_total",
+   "name": "Tour Total",
+   "aliases": [
+    "Tour Coupole"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tour_areva",
+   "name": "Tour Areva",
+   "aliases": [
+    "Tour Framatome",
+    "Tour Fiat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "commerzbank_tower",
+   "name": "Commerzbank Tower",
+   "aliases": [
+    "Commerzbank Tower Frankfurt"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "messeturm",
+   "name": "Messeturm",
+   "aliases": [
+    "Messeturm Frankfurt"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "main_tower",
+   "name": "Main Tower",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "omniturm",
+   "name": "Omniturm",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tower_185",
+   "name": "Tower 185",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "westend_tower",
+   "name": "Westend Tower",
+   "aliases": [
+    "Westendstraße 1",
+    "Kronenhochhaus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "four_frankfurt",
+   "name": "FOUR Frankfurt",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "grand_tower_frankfurt",
+   "name": "Grand Tower (Frankfurt)",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "europaturm",
+   "name": "Europaturm",
+   "aliases": [
+    "Ginnheimer Spargel",
+    "Frankfurt TV tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "berlin_tv_tower",
+   "name": "Berlin TV Tower",
+   "aliases": [
+    "Fernsehturm Berlin",
+    "Berliner Fernsehturm"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "maastoren",
+   "name": "Maastoren",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "de_rotterdam",
+   "name": "De Rotterdam",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "zalmhaven",
+   "name": "Zalmhaven",
+   "aliases": [
+    "Zalmhaven Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tour_du_midi",
+   "name": "Tour du Midi",
+   "aliases": [
+    "Zuidertoren",
+    "South Tower Brussels"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "torre_glories",
+   "name": "Torre Glòries",
+   "aliases": [
+    "Torre Agbar"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "torre_picasso",
+   "name": "Torre Picasso",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "torre_de_cristal",
+   "name": "Torre de Cristal",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "torre_espacio",
+   "name": "Torre Espacio",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "torre_emperador_castellana",
+   "name": "Torre Emperador Castellana",
+   "aliases": [
+    "Torre Emperador",
+    "Torre Caja Madrid",
+    "Torre Foster"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "torre_caleido",
+   "name": "Torre Caleido",
+   "aliases": [
+    "Caleido"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "torre_europa",
+   "name": "Torre Europa",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "torre_de_madrid",
+   "name": "Torre de Madrid",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "edificio_espana",
+   "name": "Edificio España",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hotel_arts",
+   "name": "Hotel Arts",
+   "aliases": [
+    "Hotel Arts Barcelona"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "torre_mapfre",
+   "name": "Torre Mapfre",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gran_hotel_bali",
+   "name": "Gran Hotel Bali",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "intempo",
+   "name": "Intempo",
+   "aliases": [
+    "Intempo Benidorm"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "torre_iberdrola",
+   "name": "Torre Iberdrola",
+   "aliases": [
+    "Iberdrola Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "torre_sevilla",
+   "name": "Torre Sevilla",
+   "aliases": [
+    "Torre Pelli",
+    "Torre Cajasol"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "unicredit_tower",
+   "name": "UniCredit Tower",
+   "aliases": [
+    "Torre UniCredit",
+    "Unicredit Milan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "allianz_tower",
+   "name": "Allianz Tower",
+   "aliases": [
+    "Torre Allianz",
+    "Il Dritto",
+    "Isozaki Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "generali_tower",
+   "name": "Generali Tower",
+   "aliases": [
+    "Torre Generali",
+    "Lo Storto",
+    "Hadid Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pwc_tower",
+   "name": "PwC Tower",
+   "aliases": [
+    "Torre Libeskind",
+    "Il Curvo",
+    "Torre PwC"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pirelli_tower",
+   "name": "Pirelli Tower",
+   "aliases": [
+    "Pirellone",
+    "Grattacielo Pirelli",
+    "Torre Pirelli"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "torre_velasca",
+   "name": "Torre Velasca",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bosco_verticale",
+   "name": "Bosco Verticale",
+   "aliases": [
+    "Vertical Forest",
+    "Bosco Verticale Milan"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "palazzo_lombardia",
+   "name": "Palazzo Lombardia",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "intesa_sanpaolo_skyscraper",
+   "name": "Intesa Sanpaolo Skyscraper",
+   "aliases": [
+    "Grattacielo Intesa Sanpaolo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "varso",
+   "name": "Varso",
+   "aliases": [
+    "Varso Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "palace_of_culture_and_science",
+   "name": "Palace of Culture and Science",
+   "aliases": [
+    "Pałac Kultury i Nauki",
+    "PKiN",
+    "Palac Kultury"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "warsaw_spire",
+   "name": "Warsaw Spire",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "z_ota_44",
+   "name": "Złota 44",
+   "aliases": [
+    "Zlota 44"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "warsaw_trade_tower",
+   "name": "Warsaw Trade Tower",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sky_tower_wroc_aw",
+   "name": "Sky Tower (Wrocław)",
+   "aliases": [
+    "Sky Tower Wroclaw",
+    "Wrocław Sky Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sky_tower_auckland",
+   "name": "Sky Tower (Auckland)",
+   "aliases": [
+    "Auckland Sky Tower"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "q1",
+   "name": "Q1",
+   "aliases": [
+    "Q1 Tower",
+    "Queensland Number One"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "australia_108",
+   "name": "Australia 108",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "eureka_tower",
+   "name": "Eureka Tower",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rialto_towers",
+   "name": "Rialto Towers",
+   "aliases": [
+    "Rialto Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "120_collins_street",
+   "name": "120 Collins Street",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "101_collins_street",
+   "name": "101 Collins Street",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "crown_sydney",
+   "name": "Crown Sydney",
+   "aliases": [
+    "One Barangaroo",
+    "Crown Sydney Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sydney_tower",
+   "name": "Sydney Tower",
+   "aliases": [
+    "Sydney Tower Eye",
+    "Centrepoint Tower",
+    "AMP Tower"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chifley_tower",
+   "name": "Chifley Tower",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "infinity_tower_brisbane",
+   "name": "Infinity Tower (Brisbane)",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "brisbane_skytower",
+   "name": "Brisbane Skytower",
+   "aliases": [
+    "Skytower Brisbane"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "soul_gold_coast",
+   "name": "Soul (Gold Coast)",
+   "aliases": [
+    "Soul Surfers Paradise"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "aurora_melbourne_central",
+   "name": "Aurora Melbourne Central",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lotus_tower",
+   "name": "Lotus Tower",
+   "aliases": [
+    "Colombo Lotus Tower",
+    "Nelum Kuluna"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "antilia",
+   "name": "Antilia",
+   "aliases": [
+    "Antilla",
+    "Antilia Mumbai",
+    "Ambani House"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "palais_royale",
+   "name": "Palais Royale",
+   "aliases": [
+    "Palais Royale Mumbai",
+    "Shreepati Signature Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "world_one",
+   "name": "World One",
+   "aliases": [
+    "World One Mumbai",
+    "Lodha World One"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lokhandwala_minerva",
+   "name": "Lokhandwala Minerva",
+   "aliases": [
+    "Minerva Mumbai"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "imperial_towers",
+   "name": "Imperial Towers",
+   "aliases": [
+    "The Imperial Mumbai"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "three_sixty_west",
+   "name": "Three Sixty West",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "supernova_spira",
+   "name": "Supernova Spira",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bahria_icon_tower",
+   "name": "Bahria Icon Tower",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "guangzhou_ctf_finance_centre",
+   "name": "Guangzhou CTF Finance Centre",
+   "aliases": [
+    "Chow Tai Fook Centre",
+    "CTF Finance Centre Guangzhou",
+    "Guangzhou East Tower"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tianjin_ctf_finance_centre",
+   "name": "Tianjin CTF Finance Centre",
+   "aliases": [
+    "Chow Tai Fook Binhai Center",
+    "Tianjin Chow Tai Fook"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "china_zun",
+   "name": "China Zun",
+   "aliases": [
+    "CITIC Tower",
+    "Beijing CITIC Tower",
+    "Zhongguo Zun"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "goldin_finance_117",
+   "name": "Goldin Finance 117",
+   "aliases": [
+    "Tianjin 117",
+    "China 117 Tower",
+    "Goldin 117"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wuhan_greenland_center",
+   "name": "Wuhan Greenland Center",
+   "aliases": [
+    "Wuhan Greenland Centre"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zifeng_tower",
+   "name": "Zifeng Tower",
+   "aliases": [
+    "Greenland Square Zifeng Tower",
+    "Nanjing Greenland Financial Center"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kk100",
+   "name": "KK100",
+   "aliases": [
+    "Kingkey 100",
+    "Kingkey Finance Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "guangzhou_international_finance_center",
+   "name": "Guangzhou International Finance Center",
+   "aliases": [
+    "Guangzhou IFC",
+    "Guangzhou West Tower",
+    "West Tower Guangzhou"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "citic_plaza",
+   "name": "CITIC Plaza",
+   "aliases": [
+    "CITIC Plaza Guangzhou"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shun_hing_square",
+   "name": "Shun Hing Square",
+   "aliases": [
+    "Diwang Tower",
+    "Diwang Building"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "seg_plaza",
+   "name": "SEG Plaza",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "changsha_ifs_tower_t1",
+   "name": "Changsha IFS Tower T1",
+   "aliases": [
+    "Changsha IFS",
+    "IFS Changsha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "suzhou_ifs",
+   "name": "Suzhou IFS",
+   "aliases": [
+    "Suzhou International Finance Square"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gate_to_the_east",
+   "name": "Gate to the East",
+   "aliases": [
+    "Gate of the Orient",
+    "Suzhou Big Pants",
+    "Dongfang Zhi Men"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cctv_headquarters",
+   "name": "CCTV Headquarters",
+   "aliases": [
+    "Big Pants",
+    "Big Underpants",
+    "CCTV Building"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "china_world_trade_center_tower_iii",
+   "name": "China World Trade Center Tower III",
+   "aliases": [
+    "China World Tower",
+    "China World Trade Center Tower 3"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pearl_river_tower",
+   "name": "Pearl River Tower",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "raffles_city_chongqing",
+   "name": "Raffles City Chongqing",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chongqing_world_financial_center",
+   "name": "Chongqing World Financial Center",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "international_land_sea_center",
+   "name": "International Land-Sea Center",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "shenzhen_center",
+   "name": "Shenzhen Center",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ningbo_central_plaza",
+   "name": "Ningbo Central Plaza",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "central_radio_and_tv_tower",
+   "name": "Central Radio and TV Tower",
+   "aliases": [
+    "Zhongyang Dianshi Ta"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tianjin_radio_and_television_tower",
+   "name": "Tianjin Radio and Television Tower",
+   "aliases": [
+    "Tianjin TV Tower",
+    "Tianta"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "macau_tower",
+   "name": "Macau Tower",
+   "aliases": [
+    "Macau Tower Convention & Entertainment Centre",
+    "Torre de Macau"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "shanghai_ifc",
+   "name": "Shanghai IFC",
+   "aliases": [
+    "Shanghai International Finance Center"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "landmark_81",
+   "name": "Landmark 81",
+   "aliases": [
+    "Vincom Landmark 81"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "keangnam_hanoi_landmark_tower",
+   "name": "Keangnam Hanoi Landmark Tower",
+   "aliases": [
+    "Landmark 72",
+    "Keangnam Landmark 72"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bitexco_financial_tower",
+   "name": "Bitexco Financial Tower",
+   "aliases": [
+    "Bitexco Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lotte_center_hanoi",
+   "name": "Lotte Center Hanoi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "king_power_mahanakhon",
+   "name": "King Power MahaNakhon",
+   "aliases": [
+    "MahaNakhon",
+    "Mahanakhon Tower",
+    "Pixel Tower"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "magnolias_waterfront_residences",
+   "name": "Magnolias Waterfront Residences",
+   "aliases": [
+    "Magnolia Waterfront Residences"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "baiyoke_tower_ii",
+   "name": "Baiyoke Tower II",
+   "aliases": [
+    "Baiyoke Sky Hotel",
+    "Baiyoke Tower 2"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "state_tower",
+   "name": "State Tower",
+   "aliases": [
+    "lebua at State Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "the_exchange_106",
+   "name": "The Exchange 106",
+   "aliases": [
+    "Exchange 106",
+    "TRX106",
+    "Signature Tower Kuala Lumpur"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kuala_lumpur_tower",
+   "name": "Kuala Lumpur Tower",
+   "aliases": [
+    "KL Tower",
+    "Menara Kuala Lumpur",
+    "Menara KL"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "menara_telekom",
+   "name": "Menara Telekom",
+   "aliases": [
+    "Telekom Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "four_seasons_place_kuala_lumpur",
+   "name": "Four Seasons Place Kuala Lumpur",
+   "aliases": [
+    "Four Seasons Place KLCC"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "autograph_tower",
+   "name": "Autograph Tower",
+   "aliases": [
+    "Thamrin Nine Tower 1",
+    "Thamrin Nine"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gama_tower",
+   "name": "Gama Tower",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "wisma_46",
+   "name": "Wisma 46",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "luminary_tower",
+   "name": "Luminary Tower",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pbcom_tower",
+   "name": "PBCom Tower",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "metrobank_center",
+   "name": "Metrobank Center",
+   "aliases": [
+    "Grand Hyatt Manila"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "guoco_tower",
+   "name": "Guoco Tower",
+   "aliases": [
+    "Tanjong Pagar Centre"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "one_raffles_place",
+   "name": "One Raffles Place",
+   "aliases": [
+    "OUB Centre"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "uob_plaza",
+   "name": "UOB Plaza",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "republic_plaza",
+   "name": "Republic Plaza",
+   "aliases": [
+    "Republic Plaza Singapore"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pinnacle_duxton",
+   "name": "Pinnacle@Duxton",
+   "aliases": [
+    "Pinnacle at Duxton"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "63_building",
+   "name": "63 Building",
+   "aliases": [
+    "63 Square",
+    "Hanwha 63",
+    "63 City",
+    "Yuksam Building"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "northeast_asia_trade_tower",
+   "name": "Northeast Asia Trade Tower",
+   "aliases": [
+    "NEATT"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lct_the_sharp",
+   "name": "LCT The Sharp",
+   "aliases": [
+    "LCT Landmark Tower",
+    "Haeundae LCT"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "parc1",
+   "name": "Parc1",
+   "aliases": [
+    "Parc1 Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "abeno_harukas",
+   "name": "Abeno Harukas",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "azabudai_hills_mori_jp_tower",
+   "name": "Azabudai Hills Mori JP Tower",
+   "aliases": [
+    "Azabudai Hills Main Tower",
+    "Mori JP Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yokohama_landmark_tower",
+   "name": "Yokohama Landmark Tower",
+   "aliases": [
+    "Landmark Tower Yokohama"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "toranomon_hills",
+   "name": "Toranomon Hills",
+   "aliases": [
+    "Toranomon Hills Mori Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "roppongi_hills_mori_tower",
+   "name": "Roppongi Hills Mori Tower",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tokyo_metropolitan_government_building",
+   "name": "Tokyo Metropolitan Government Building",
+   "aliases": [
+    "Tochō",
+    "Tokyo City Hall"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sunshine_60",
+   "name": "Sunshine 60",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "shinjuku_park_tower",
+   "name": "Shinjuku Park Tower",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tokyo_midtown",
+   "name": "Tokyo Midtown",
+   "aliases": [
+    "Midtown Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mode_gakuen_cocoon_tower",
+   "name": "Mode Gakuen Cocoon Tower",
+   "aliases": [
+    "Cocoon Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "umeda_sky_building",
+   "name": "Umeda Sky Building",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "shibuya_scramble_square",
+   "name": "Shibuya Scramble Square",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rinku_gate_tower_building",
+   "name": "Rinku Gate Tower Building",
+   "aliases": [
+    "Rinku Gate Tower"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ryugyong_hotel",
+   "name": "Ryugyong Hotel",
+   "aliases": [
+    "Ryugyong",
+    "Hotel of Doom",
+    "Yu-Kyung Hotel"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "85_sky_tower",
+   "name": "85 Sky Tower",
+   "aliases": [
+    "Tuntex Sky Tower",
+    "T&C Tower",
+    "Kaohsiung 85"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shin_kong_life_tower",
+   "name": "Shin Kong Life Tower",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "emirates_towers",
+   "name": "Emirates Towers",
+   "aliases": [
+    "Jumeirah Emirates Towers",
+    "Emirates Office Tower",
+    "Emirates Tower One",
+    "Jumeirah Emirates Towers Hotel",
+    "Emirates Tower Two"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "one_za_abeel",
+   "name": "One Za'abeel",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "address_boulevard",
+   "name": "Address Boulevard",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "fox_plaza",
+   "name": "Fox Plaza",
+   "aliases": [
+    "Nakatomi Plaza building",
+    "Fox Plaza Los Angeles"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "turning_torso",
+   "name": "Turning Torso",
+   "aliases": [
+    "HSB Turning Torso"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "prime_tower",
+   "name": "Prime Tower",
+   "aliases": [
+    "Prime Tower Zurich"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "roche_tower",
+   "name": "Roche Tower",
+   "aliases": [
+    "Roche Tower Basel"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "millennium_tower_vienna",
+   "name": "Millennium Tower (Vienna)",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dc_tower_1",
+   "name": "DC Tower 1",
+   "aliases": [
+    "DC Tower Vienna"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tour_odeon",
+   "name": "Tour Odéon",
+   "aliases": [
+    "Odeon Tower Monaco"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "grand_lisboa",
+   "name": "Grand Lisboa",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "smith_tower",
+   "name": "Smith Tower",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cathedral_of_learning",
+   "name": "Cathedral of Learning",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "wainwright_building",
+   "name": "Wainwright Building",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "monadnock_building",
+   "name": "Monadnock Building",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "reliance_building",
+   "name": "Reliance Building",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bank_of_america_center_houston",
+   "name": "Bank of America Center (Houston)",
+   "aliases": [
+    "RepublicBank Center"
+   ],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Twin Towers",
+   "note": "destroyed in 2001"
+  },
+  {
+   "name": "World Trade Center Twin Towers",
+   "note": "destroyed in 2001"
+  },
+  {
+   "name": "North Tower",
+   "note": "original WTC tower, destroyed in 2001"
+  },
+  {
+   "name": "South Tower",
+   "note": "original WTC tower, destroyed in 2001"
+  },
+  {
+   "name": "Two World Trade Center",
+   "note": "original tower destroyed; new tower not built"
+  },
+  {
+   "name": "Singer Building",
+   "note": "demolished in 1968"
+  },
+  {
+   "name": "Deutsche Bank Building",
+   "note": "demolished in 2011"
+  },
+  {
+   "name": "Union Carbide Building",
+   "note": "demolished 2019-2021"
+  },
+  {
+   "name": "Home Insurance Building",
+   "note": "demolished in 1931"
+  },
+  {
+   "name": "World Building",
+   "note": "demolished in 1955"
+  },
+  {
+   "name": "Tacoma Building",
+   "note": "demolished in 1929"
+  },
+  {
+   "name": "Morrison Hotel",
+   "note": "demolished"
+  },
+  {
+   "name": "Lotus Riverside",
+   "note": "collapsed"
+  },
+  {
+   "name": "Plasco Building",
+   "note": "collapsed in 2017"
+  },
+  {
+   "name": "Ronan Point",
+   "note": "demolished"
+  },
+  {
+   "name": "Jeddah Tower",
+   "note": "still under construction"
+  },
+  {
+   "name": "Dubai Creek Tower",
+   "note": "construction halted, not built"
+  },
+  {
+   "name": "Burj Binghatti Jacob & Co Residences",
+   "note": "under construction"
+  },
+  {
+   "name": "Burj Azizi",
+   "note": "under construction"
+  },
+  {
+   "name": "Senna Tower",
+   "note": "under construction"
+  },
+  {
+   "name": "Torre Rise",
+   "note": "under construction"
+  },
+  {
+   "name": "Tour F",
+   "note": "under construction"
+  },
+  {
+   "name": "Sky City",
+   "note": "proposed, never built"
+  },
+  {
+   "name": "Chicago Spire",
+   "note": "cancelled"
+  },
+  {
+   "name": "The Illinois",
+   "note": "unbuilt Frank Lloyd Wright design"
+  },
+  {
+   "name": "Mile High Illinois",
+   "note": "unbuilt Frank Lloyd Wright design"
+  },
+  {
+   "name": "Nakheel Tower",
+   "note": "cancelled"
+  },
+  {
+   "name": "Burj Jumeira",
+   "note": "under construction"
+  },
+  {
+   "name": "Rise Tower",
+   "note": "proposed"
+  },
+  {
+   "name": "Mukaab",
+   "note": "proposed"
+  },
+  {
+   "name": "The Line",
+   "note": "proposed linear city"
+  },
+  {
+   "name": "X-Seed 4000",
+   "note": "concept, never built"
+  },
+  {
+   "name": "Tower M",
+   "note": "proposed"
+  },
+  {
+   "name": "Waldorf Astoria Miami",
+   "note": "under construction"
+  },
+  {
+   "name": "Torch Tower",
+   "note": "under construction in Tokyo"
+  },
+  {
+   "name": "Space Needle",
+   "note": "observation tower under 300 m, not a skyscraper"
+  },
+  {
+   "name": "Reunion Tower",
+   "note": "observation tower under 300 m"
+  },
+  {
+   "name": "Calgary Tower",
+   "note": "observation tower under 300 m"
+  },
+  {
+   "name": "Tower of the Americas",
+   "note": "observation tower under 300 m"
+  },
+  {
+   "name": "Euromast",
+   "note": "observation tower under 300 m"
+  },
+  {
+   "name": "Atomium",
+   "note": "monument"
+  },
+  {
+   "name": "Kuwait Towers",
+   "note": "water towers, not skyscrapers"
+  },
+  {
+   "name": "Blackpool Tower",
+   "note": "tower under 300 m"
+  },
+  {
+   "name": "Spinnaker Tower",
+   "note": "tower under 300 m"
+  },
+  {
+   "name": "Olympiaturm",
+   "note": "tower under 300 m"
+  },
+  {
+   "name": "Fernsehturm Stuttgart",
+   "note": "tower under 300 m"
+  },
+  {
+   "name": "Torre de Collserola",
+   "note": "tower under 300 m"
+  },
+  {
+   "name": "Galata Tower",
+   "note": "medieval tower"
+  },
+  {
+   "name": "Belém Tower",
+   "note": "fortified tower"
+  },
+  {
+   "name": "Leaning Tower of Pisa",
+   "note": "bell tower, not a skyscraper"
+  },
+  {
+   "name": "Big Ben",
+   "note": "clock tower, not a skyscraper"
+  },
+  {
+   "name": "Elizabeth Tower",
+   "note": "clock tower, not a skyscraper"
+  },
+  {
+   "name": "Tower of London",
+   "note": "castle"
+  },
+  {
+   "name": "Tower Bridge",
+   "note": "bridge"
+  },
+  {
+   "name": "London Eye",
+   "note": "Ferris wheel"
+  },
+  {
+   "name": "Gateway Arch",
+   "note": "monument"
+  },
+  {
+   "name": "Washington Monument",
+   "note": "obelisk"
+  },
+  {
+   "name": "Statue of Liberty",
+   "note": "statue"
+  },
+  {
+   "name": "Statue of Unity",
+   "note": "statue"
+  },
+  {
+   "name": "Christ the Redeemer",
+   "note": "statue"
+  },
+  {
+   "name": "Sagrada Família",
+   "note": "basilica, not a skyscraper"
+  },
+  {
+   "name": "Cologne Cathedral",
+   "note": "cathedral"
+  },
+  {
+   "name": "Ulm Minster",
+   "note": "church"
+  },
+  {
+   "name": "Great Pyramid of Giza",
+   "note": "pyramid"
+  },
+  {
+   "name": "Pyramids of Giza",
+   "note": "pyramids"
+  },
+  {
+   "name": "Colosseum",
+   "note": "amphitheater"
+  },
+  {
+   "name": "Great Wall of China",
+   "note": "wall"
+  },
+  {
+   "name": "Dubai Frame",
+   "note": "picture-frame monument, not a skyscraper"
+  },
+  {
+   "name": "Tower of Babel",
+   "note": "mythical"
+  },
+  {
+   "name": "Babel",
+   "note": "mythical"
+  },
+  {
+   "name": "Burj",
+   "note": "Arabic for tower; name a building"
+  },
+  {
+   "name": "Skyscraper",
+   "note": "too generic"
+  },
+  {
+   "name": "Tower",
+   "note": "too generic"
+  },
+  {
+   "name": "KVLY-TV mast",
+   "note": "guyed radio mast, not a skyscraper"
+  },
+  {
+   "name": "Warsaw Radio Mast",
+   "note": "collapsed in 1991"
+  },
+  {
+   "name": "Hollywood Sign",
+   "note": "sign"
+  },
+  {
+   "name": "Hudson Yards",
+   "note": "development, not one building"
+  },
+  {
+   "name": "Canary Wharf",
+   "note": "district"
+  },
+  {
+   "name": "La Défense",
+   "note": "district"
+  },
+  {
+   "name": "Moscow City",
+   "note": "business district"
+  },
+  {
+   "name": "Moscow International Business Center",
+   "note": "business district"
+  },
+  {
+   "name": "Lujiazui",
+   "note": "district"
+  },
+  {
+   "name": "Manhattan",
+   "note": "borough"
+  },
+  {
+   "name": "Times Square",
+   "note": "square"
+  },
+  {
+   "name": "Wall Street",
+   "note": "street"
+  },
+  {
+   "name": "Dubai Marina",
+   "note": "district"
+  },
+  {
+   "name": "Downtown Dubai",
+   "note": "district"
+  },
+  {
+   "name": "Dubai",
+   "note": "city"
+  },
+  {
+   "name": "New York",
+   "note": "city"
+  },
+  {
+   "name": "Hong Kong",
+   "note": "city"
+  },
+  {
+   "name": "Shanghai",
+   "note": "city"
+  },
+  {
+   "name": "Chicago",
+   "note": "city"
+  },
+  {
+   "name": "Seven Sisters",
+   "note": "group of seven Moscow buildings; name one"
+  },
+  {
+   "name": "Cuatro Torres Business Area",
+   "note": "complex of four towers"
+  },
+  {
+   "name": "Barbican Estate",
+   "note": "housing estate"
+  },
+  {
+   "name": "Stark Tower",
+   "note": "fictional (Marvel)"
+  },
+  {
+   "name": "Avengers Tower",
+   "note": "fictional (Marvel)"
+  },
+  {
+   "name": "Nakatomi Plaza",
+   "note": "fictional (Die Hard); the real building is Fox Plaza"
+  },
+  {
+   "name": "Daily Planet",
+   "note": "fictional (Superman)"
+  },
+  {
+   "name": "Wayne Tower",
+   "note": "fictional (Batman)"
+  },
+  {
+   "name": "Wayne Enterprises",
+   "note": "fictional"
+  },
+  {
+   "name": "The Pearl",
+   "note": "fictional tower from the film Skyscraper"
+  },
+  {
+   "name": "Barad-dûr",
+   "note": "fictional"
+  },
+  {
+   "name": "Shinra Building",
+   "note": "fictional"
+  },
+  {
+   "name": "Baxter Building",
+   "note": "fictional (Marvel)"
+  },
+  {
+   "name": "Oscorp Tower",
+   "note": "fictional (Marvel)"
+  },
+  {
+   "name": "Tyrell Corporation",
+   "note": "fictional"
+  },
+  {
+   "name": "Glass Tower",
+   "note": "fictional (The Towering Inferno)"
+  },
+  {
+   "name": "Dubai Tower",
+   "note": "vague; name a specific building"
+  }
+ ],
+ "unsure": [
+  "World Trade Center (could mean One WTC or the destroyed original towers)",
+  "Eiffel Tower (330 m iron tower, not a skyscraper)",
+  "N Seoul Tower (236 m TV tower)",
+  "BT Tower (177 m telecom tower)",
+  "Kingdom Tower (old name of the unfinished Jeddah Tower, or Kingdom Centre in Riyadh)",
+  "Rockefeller Center (complex; 30 Rockefeller Plaza is its skyscraper)",
+  "Sky Tower (Auckland and Wrocław both have one)",
+  "Aon Center (Chicago and Los Angeles both have one)",
+  "Bank of America Plaza (Atlanta and Dallas both have one)",
+  "Millennium Tower (San Francisco, Boston and Vienna all have one)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_supertall_skyscrapers",
+  "https://en.wikipedia.org/wiki/List_of_tallest_buildings",
+  "https://en.wikipedia.org/wiki/List_of_tallest_towers",
+  "https://en.wikipedia.org/wiki/Goldin_Finance_117",
+  "https://en.wikipedia.org/wiki/85_Sky_Tower"
+ ]
+}

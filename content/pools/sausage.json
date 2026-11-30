@@ -1,0 +1,2680 @@
+{
+ "promptId": "sausage",
+ "entries": [
+  {
+   "id": "chorizo",
+   "name": "Chorizo",
+   "aliases": [
+    "xoriço"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "bratwurst",
+   "name": "Bratwurst",
+   "aliases": [
+    "brat",
+    "brats",
+    "bratwursts",
+    "braadworst"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "hot_dog",
+   "name": "Hot dog",
+   "aliases": [
+    "hot dog sausage",
+    "red hot",
+    "weenie",
+    "wienie",
+    "perro caliente"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "kielbasa",
+   "name": "Kielbasa",
+   "aliases": [
+    "kiełbasa",
+    "Polish sausage",
+    "kolbasa",
+    "kovbasa",
+    "kubasa",
+    "kolbassa",
+    "Polska kielbasa"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "pepperoni",
+   "name": "Pepperoni",
+   "aliases": [
+    "peperoni",
+    "pepperoni sausage"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "salami",
+   "name": "Salami",
+   "aliases": [
+    "salame",
+    "salamis"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "frankfurter",
+   "name": "Frankfurter",
+   "aliases": [
+    "Frankfurter Würstchen",
+    "frank",
+    "frankfurt",
+    "Frankfurter sausage",
+    "saucisse de Francfort"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "italian_sausage",
+   "name": "Italian sausage",
+   "aliases": [
+    "salsiccia",
+    "sweet Italian sausage",
+    "hot Italian sausage",
+    "salsiccia italiana"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "andouille",
+   "name": "Andouille",
+   "aliases": [
+    "andouille sausage"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "bologna",
+   "name": "Bologna",
+   "aliases": [
+    "baloney",
+    "boloney",
+    "bologna sausage"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "blood_sausage",
+   "name": "Blood sausage",
+   "aliases": [
+    "blood pudding",
+    "blood wurst"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "black_pudding",
+   "name": "Black pudding",
+   "aliases": [
+    "black puddings"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "vienna_sausage",
+   "name": "Vienna sausage",
+   "aliases": [
+    "wiener",
+    "Wiener Würstchen",
+    "Wienerli",
+    "Wiener sausage",
+    "Viennese sausage",
+    "weiner",
+    "Wiener Wurst"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "cumberland_sausage",
+   "name": "Cumberland sausage",
+   "aliases": [
+    "Cumberland"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "chipolata",
+   "name": "Chipolata",
+   "aliases": [
+    "chipolatas",
+    "chipo"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "merguez",
+   "name": "Merguez",
+   "aliases": [
+    "mergez",
+    "merguez sausage"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "weisswurst",
+   "name": "Weisswurst",
+   "aliases": [
+    "Weißwurst",
+    "Münchner Weißwurst",
+    "Munich white sausage"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "liverwurst",
+   "name": "Liverwurst",
+   "aliases": [
+    "Leberwurst",
+    "liver sausage",
+    "leverworst"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "mortadella",
+   "name": "Mortadella",
+   "aliases": [
+    "mortadela"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "breakfast_sausage",
+   "name": "Breakfast sausage",
+   "aliases": [
+    "breakfast links",
+    "sausage patty",
+    "country sausage"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "boerewors",
+   "name": "Boerewors",
+   "aliases": [
+    "boerie",
+    "boerewors sausage"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "knackwurst",
+   "name": "Knackwurst",
+   "aliases": [
+    "knockwurst",
+    "Knackwurst sausage"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "summer_sausage",
+   "name": "Summer sausage",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "bockwurst",
+   "name": "Bockwurst",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "lincolnshire_sausage",
+   "name": "Lincolnshire sausage",
+   "aliases": [
+    "Lincolnshire"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "toulouse_sausage",
+   "name": "Toulouse sausage",
+   "aliases": [
+    "saucisse de Toulouse"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "saveloy",
+   "name": "Saveloy",
+   "aliases": [
+    "sav",
+    "savs",
+    "saveloys"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "boudin",
+   "name": "Boudin",
+   "aliases": [
+    "boudin sausage"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "boudin_noir",
+   "name": "Boudin noir",
+   "aliases": [
+    "French blood sausage"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "boudin_blanc",
+   "name": "Boudin blanc",
+   "aliases": [
+    "white boudin"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "linguica",
+   "name": "Linguiça",
+   "aliases": [
+    "linguiça sausage"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chourico",
+   "name": "Chouriço",
+   "aliases": [
+    "chouriça"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sucuk",
+   "name": "Sucuk",
+   "aliases": [
+    "sujuk",
+    "sucuk sausage",
+    "soujouk",
+    "sudzhuk",
+    "sudžuk",
+    "sujukh",
+    "suxhuk",
+    "Turkish sausage"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chinese_sausage",
+   "name": "Chinese sausage",
+   "aliases": [
+    "lap cheong",
+    "lap chong",
+    "lạp xưởng",
+    "lachang",
+    "lop chong"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "longaniza",
+   "name": "Longaniza",
+   "aliases": [
+    "longanisa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "longganisa",
+   "name": "Longganisa",
+   "aliases": [
+    "Filipino longganisa",
+    "longganisa sausage"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "morcilla",
+   "name": "Morcilla",
+   "aliases": [
+    "morcilla de Burgos",
+    "morcillas"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "braunschweiger",
+   "name": "Braunschweiger",
+   "aliases": [
+    "braunschweiger sausage"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cocktail_sausage",
+   "name": "Cocktail sausage",
+   "aliases": [
+    "cocktail wiener",
+    "mini sausage"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pork_sausage",
+   "name": "Pork sausage",
+   "aliases": [
+    "banger",
+    "bangers"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "beef_sausage",
+   "name": "Beef sausage",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "chicken_sausage",
+   "name": "Chicken sausage",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "turkey_sausage",
+   "name": "Turkey sausage",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "lamb_sausage",
+   "name": "Lamb sausage",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "venison_sausage",
+   "name": "Venison sausage",
+   "aliases": [
+    "deer sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vegetarian_sausage",
+   "name": "Vegetarian sausage",
+   "aliases": [
+    "veggie sausage",
+    "vegan sausage",
+    "meatless sausage",
+    "plant-based sausage"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "smoked_sausage",
+   "name": "Smoked sausage",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "fermented_sausage",
+   "name": "Fermented sausage",
+   "aliases": [
+    "dry sausage",
+    "cured sausage",
+    "dry-cured sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fresh_sausage",
+   "name": "Fresh sausage",
+   "aliases": [
+    "raw sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "garlic_sausage",
+   "name": "Garlic sausage",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "fish_sausage",
+   "name": "Fish sausage",
+   "aliases": [
+    "gyoniku sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hot_link",
+   "name": "Hot link",
+   "aliases": [
+    "hot links",
+    "Texas hot link"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "half_smoke",
+   "name": "Half-smoke",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "new_orleans_hot_sausage",
+   "name": "New Orleans hot sausage",
+   "aliases": [
+    "Louisiana hot sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chaurice",
+   "name": "Chaurice",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "boudin_rouge",
+   "name": "Boudin rouge",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lebanon_bologna",
+   "name": "Lebanon bologna",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ring_bologna",
+   "name": "Ring bologna",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "thuringer",
+   "name": "Thuringer",
+   "aliases": [
+    "Thuringer sausage",
+    "summer Thuringer"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "smokie",
+   "name": "Smokie",
+   "aliases": [
+    "Canadian smokie"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "thuringer_rostbratwurst",
+   "name": "Thüringer Rostbratwurst",
+   "aliases": [
+    "Thuringian sausage",
+    "Thüringer Bratwurst",
+    "Thueringer Rostbratwurst"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nurnberger_rostbratwurst",
+   "name": "Nürnberger Rostbratwurst",
+   "aliases": [
+    "Nuremberg sausage",
+    "Nürnberger Bratwurst",
+    "Nuernberger",
+    "Nürnberger"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "blutwurst",
+   "name": "Blutwurst",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "mettwurst",
+   "name": "Mettwurst",
+   "aliases": [
+    "Mett sausage",
+    "metworst"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "teewurst",
+   "name": "Teewurst",
+   "aliases": [
+    "tea sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "landjager",
+   "name": "Landjäger",
+   "aliases": [
+    "Landjaeger"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jagdwurst",
+   "name": "Jagdwurst",
+   "aliases": [
+    "hunter's sausage (German)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bierwurst",
+   "name": "Bierwurst",
+   "aliases": [
+    "beer sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fleischwurst",
+   "name": "Fleischwurst",
+   "aliases": [
+    "Lyoner"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gelbwurst",
+   "name": "Gelbwurst",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "regensburger_wurst",
+   "name": "Regensburger Wurst",
+   "aliases": [
+    "Regensburger"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "krakauer",
+   "name": "Krakauer",
+   "aliases": [
+    "Krakowska",
+    "kiełbasa krakowska",
+    "Krakovskaya"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "debrecener",
+   "name": "Debrecener",
+   "aliases": [
+    "Debreziner",
+    "debreceni",
+    "Debreceni kolbász"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kasekrainer",
+   "name": "Käsekrainer",
+   "aliases": [
+    "Käsekrainer sausage"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "burenwurst",
+   "name": "Burenwurst",
+   "aliases": [
+    "Burenhäutl"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kranjska_klobasa",
+   "name": "Kranjska klobasa",
+   "aliases": [
+    "Carniolan sausage",
+    "Krainer",
+    "Krainer Wurst"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sacher_wurstel",
+   "name": "Sacher Würstel",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "extrawurst",
+   "name": "Extrawurst",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cervelat",
+   "name": "Cervelat",
+   "aliases": [
+    "cervelas",
+    "servelat",
+    "Klöpfer",
+    "Cervelatwurst"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pinkel",
+   "name": "Pinkel",
+   "aliases": [
+    "Pinkelwurst"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bregenwurst",
+   "name": "Bregenwurst",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kohlwurst",
+   "name": "Kohlwurst",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "grutzwurst",
+   "name": "Grützwurst",
+   "aliases": [
+    "groats sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rotwurst",
+   "name": "Rotwurst",
+   "aliases": [
+    "Thüringer Rotwurst"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zungenwurst",
+   "name": "Zungenwurst",
+   "aliases": [
+    "tongue sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ahle_wurst",
+   "name": "Ahle Wurst",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "feldkieker",
+   "name": "Feldkieker",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "stadtwurst",
+   "name": "Stadtwurst",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "wollwurst",
+   "name": "Wollwurst",
+   "aliases": [
+    "Geschwollene"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lungenwurst",
+   "name": "Lungenwurst",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "schublig",
+   "name": "Schüblig",
+   "aliases": [
+    "Schübling"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "saucisson_vaudois",
+   "name": "Saucisson vaudois",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "saucisse_aux_choux",
+   "name": "Saucisse aux choux",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "st_galler_bratwurst",
+   "name": "St. Galler Bratwurst",
+   "aliases": [
+    "St. Gallen bratwurst",
+    "OLMA-Bratwurst"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "longeole",
+   "name": "Longeole",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "coburger_bratwurst",
+   "name": "Coburger Bratwurst",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "andouillette",
+   "name": "Andouillette",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "saucisse_de_morteau",
+   "name": "Saucisse de Morteau",
+   "aliases": [
+    "Morteau sausage",
+    "Morteau"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "saucisse_de_montbeliard",
+   "name": "Saucisse de Montbéliard",
+   "aliases": [
+    "Montbéliard sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "saucisson",
+   "name": "Saucisson",
+   "aliases": [
+    "saucisson sec"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rosette_de_lyon",
+   "name": "Rosette de Lyon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "saucisson_de_lyon",
+   "name": "Saucisson de Lyon",
+   "aliases": [
+    "Lyon sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jesus_de_lyon",
+   "name": "Jésus de Lyon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "diot",
+   "name": "Diot",
+   "aliases": [
+    "diots"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "figatellu",
+   "name": "Figatellu",
+   "aliases": [
+    "figatelli",
+    "figatellu sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "saucisse_de_strasbourg",
+   "name": "Saucisse de Strasbourg",
+   "aliases": [
+    "Knack",
+    "knack d'Alsace",
+    "Strasbourg sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "saucisson_d_arles",
+   "name": "Saucisson d'Arles",
+   "aliases": [
+    "Arles sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "andouille_de_guemene",
+   "name": "Andouille de Guémené",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "andouille_de_vire",
+   "name": "Andouille de Vire",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sabodet",
+   "name": "Sabodet",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rookworst",
+   "name": "Rookworst",
+   "aliases": [
+    "Gelderse rookworst",
+    "Dutch smoked sausage",
+    "Unox rookworst"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "frikandel",
+   "name": "Frikandel",
+   "aliases": [
+    "frikandellen",
+    "curryworst"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bloedworst",
+   "name": "Bloedworst",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ossenworst",
+   "name": "Ossenworst",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "saucijs",
+   "name": "Saucijs",
+   "aliases": [
+    "saucijzen"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fuet",
+   "name": "Fuet",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "butifarra",
+   "name": "Butifarra",
+   "aliases": [
+    "botifarra",
+    "butifarra catalana",
+    "botifarra blanca"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "botifarra_negra",
+   "name": "Botifarra negra",
+   "aliases": [
+    "butifarra negra"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sobrasada",
+   "name": "Sobrasada",
+   "aliases": [
+    "sobrassada"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "salchichon",
+   "name": "Salchichón",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "chistorra",
+   "name": "Chistorra",
+   "aliases": [
+    "txistorra"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "androlla",
+   "name": "Androlla",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "botillo",
+   "name": "Botillo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "morcon",
+   "name": "Morcón",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "farinato",
+   "name": "Farinato",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "alheira",
+   "name": "Alheira",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "farinheira",
+   "name": "Farinheira",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "morcela",
+   "name": "Morcela",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "paio",
+   "name": "Paio",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "salpicao",
+   "name": "Salpicão",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chourico_de_sangue",
+   "name": "Chouriço de sangue",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "calabresa",
+   "name": "Calabresa",
+   "aliases": [
+    "linguiça calabresa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cotechino",
+   "name": "Cotechino",
+   "aliases": [
+    "cotechino Modena"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "soppressata",
+   "name": "Soppressata",
+   "aliases": [
+    "sopressata",
+    "soppressa",
+    "sopressa",
+    "supersata"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nduja",
+   "name": "Nduja",
+   "aliases": [
+    "ndjua"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "luganega",
+   "name": "Luganega",
+   "aliases": [
+    "luganiga",
+    "lucanica",
+    "luganica",
+    "lucanica sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "genoa_salami",
+   "name": "Genoa salami",
+   "aliases": [
+    "salame genovese"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "milano_salami",
+   "name": "Milano salami",
+   "aliases": [
+    "salame Milano"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "felino_salami",
+   "name": "Felino salami",
+   "aliases": [
+    "salame Felino"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "finocchiona",
+   "name": "Finocchiona",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "salame_cacciatore",
+   "name": "Salame cacciatore",
+   "aliases": [
+    "cacciatorini",
+    "cacciatorino"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ciauscolo",
+   "name": "Ciauscolo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "salame_napoli",
+   "name": "Salame Napoli",
+   "aliases": [
+    "Napoli salami"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "salame_di_varzi",
+   "name": "Salame di Varzi",
+   "aliases": [
+    "Varzi salami"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "salame_brianza",
+   "name": "Salame Brianza",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "salame_piacentino",
+   "name": "Salame Piacentino",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "salame_d_oca",
+   "name": "Salame d'oca",
+   "aliases": [
+    "goose salami"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "strolghino",
+   "name": "Strolghino",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mazzafegati",
+   "name": "Mazzafegati",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "biroldo",
+   "name": "Biroldo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sanguinaccio",
+   "name": "Sanguinaccio",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "salamella",
+   "name": "Salamella",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "salsiccia_di_bra",
+   "name": "Salsiccia di Bra",
+   "aliases": [
+    "Bra sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hungarian_salami",
+   "name": "Hungarian salami",
+   "aliases": [
+    "winter salami",
+    "téliszalámi",
+    "Pick salami",
+    "Pick szalámi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "csabai_kolbasz",
+   "name": "Csabai kolbász",
+   "aliases": [
+    "Csabai",
+    "csabai sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gyulai_kolbasz",
+   "name": "Gyulai kolbász",
+   "aliases": [
+    "Gyulai",
+    "gyulai sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kolbasz",
+   "name": "Kolbász",
+   "aliases": [
+    "Hungarian sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hurka",
+   "name": "Hurka",
+   "aliases": [
+    "májas hurka",
+    "véres hurka"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kabanos",
+   "name": "Kabanos",
+   "aliases": [
+    "kabanosy",
+    "kabanossi",
+    "cabanossi",
+    "kabana",
+    "kabanos sausage"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kaszanka",
+   "name": "Kaszanka",
+   "aliases": [
+    "kiszka",
+    "krupniok",
+    "krupnioki",
+    "kashanka"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kie_basa_bia_a",
+   "name": "Kiełbasa biała",
+   "aliases": [
+    "biała kiełbasa",
+    "white kielbasa",
+    "Polish white sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kie_basa_mysliwska",
+   "name": "Kiełbasa myśliwska",
+   "aliases": [
+    "myśliwska",
+    "hunter's sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kie_basa_wiejska",
+   "name": "Kiełbasa wiejska",
+   "aliases": [
+    "wiejska"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kie_basa_ja_owcowa",
+   "name": "Kiełbasa jałowcowa",
+   "aliases": [
+    "jałowcowa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kie_basa_weselna",
+   "name": "Kiełbasa weselna",
+   "aliases": [
+    "weselna",
+    "wedding kielbasa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kie_basa_podwawelska",
+   "name": "Kiełbasa podwawelska",
+   "aliases": [
+    "podwawelska"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kishke",
+   "name": "Kishke",
+   "aliases": [
+    "kishka",
+    "stuffed derma",
+    "derma",
+    "kishkes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "helzel",
+   "name": "Helzel",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "knoblewurst",
+   "name": "Knoblewurst",
+   "aliases": [
+    "knoblauchwurst",
+    "knobelwurst"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "klobasa",
+   "name": "Klobása",
+   "aliases": [
+    "Texas klobasa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spekacek",
+   "name": "Špekáček",
+   "aliases": [
+    "špekáčky",
+    "buřt"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vurt",
+   "name": "Vuřt",
+   "aliases": [
+    "vuřty"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "jelito",
+   "name": "Jelito",
+   "aliases": [
+    "jelita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lovecky_salam",
+   "name": "Lovecký salám",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "krvavica",
+   "name": "Krvavica",
+   "aliases": [
+    "krvavice"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kulen",
+   "name": "Kulen",
+   "aliases": [
+    "kulenova seka",
+    "Slavonski kulen"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cesnjovka",
+   "name": "Češnjovka",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sremska_kobasica",
+   "name": "Sremska kobasica",
+   "aliases": [
+    "Srem sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cajna_kobasica",
+   "name": "Čajna kobasica",
+   "aliases": [
+    "tea sausage (Serbian)"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lukanka",
+   "name": "Lukanka",
+   "aliases": [
+    "lukanka sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nadenitsa",
+   "name": "Nadenitsa",
+   "aliases": [
+    "nadenica"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "babek",
+   "name": "Babek",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "karnache",
+   "name": "Karnache",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "carnati",
+   "name": "Cârnați",
+   "aliases": [
+    "Romanian sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sangerete",
+   "name": "Sângerete",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "caltabos",
+   "name": "Caltaboș",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "babic",
+   "name": "Babic",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "plescoi_sausage",
+   "name": "Plescoi sausage",
+   "aliases": [
+    "carnati de Plescoi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ghiudem",
+   "name": "Ghiudem",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "loukaniko",
+   "name": "Loukaniko",
+   "aliases": [
+    "loukanika",
+    "Greek sausage"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sheftalia",
+   "name": "Sheftalia",
+   "aliases": [
+    "seftali kebab",
+    "shieftalia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "naqaniq",
+   "name": "Naqaniq",
+   "aliases": [
+    "makanek",
+    "maqaniq",
+    "nakanek"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mumbar",
+   "name": "Mumbar",
+   "aliases": [
+    "mumbar dolması"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kupati",
+   "name": "Kupati",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kazy",
+   "name": "Kazy",
+   "aliases": [
+    "qazy",
+    "horse sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chuchuk",
+   "name": "Chuchuk",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "doktorskaya_kolbasa",
+   "name": "Doktorskaya kolbasa",
+   "aliases": [
+    "Doctor's sausage",
+    "doktorskaya",
+    "doktorskaya sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lyubitelskaya",
+   "name": "Lyubitelskaya",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "stolichnaya_sausage",
+   "name": "Stolichnaya sausage",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sosiska",
+   "name": "Sosiska",
+   "aliases": [
+    "sosiski"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sardelka",
+   "name": "Sardelka",
+   "aliases": [
+    "sardelki"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "krov_yanka",
+   "name": "Krov'yanka",
+   "aliases": [
+    "kryvyanka"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "falukorv",
+   "name": "Falukorv",
+   "aliases": [
+    "falu sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "isterband",
+   "name": "Isterband",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "prinskorv",
+   "name": "Prinskorv",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "flaskkorv",
+   "name": "Fläskkorv",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "grillkorv",
+   "name": "Grillkorv",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "blodkorv",
+   "name": "Blodkorv",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "potato_sausage",
+   "name": "Potato sausage",
+   "aliases": [
+    "potatiskorv",
+    "Värmlandskorv",
+    "potet korv"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "medisterkorv",
+   "name": "Medisterkorv",
+   "aliases": [
+    "medisterpølse",
+    "medister"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "r_d_p_lse",
+   "name": "Rød pølse",
+   "aliases": [
+    "rød pølser",
+    "Danish red sausage",
+    "røde pølser"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spegep_lse",
+   "name": "Spegepølse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "morrp_lse",
+   "name": "Morrpølse",
+   "aliases": [
+    "morr"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vossakorv",
+   "name": "Vossakorv",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "farep_lse",
+   "name": "Fårepølse",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lenkkimakkara",
+   "name": "Lenkkimakkara",
+   "aliases": [
+    "lenkki"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mustamakkara",
+   "name": "Mustamakkara",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nakki",
+   "name": "Nakki",
+   "aliases": [
+    "nakkimakkara"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "verivorst",
+   "name": "Verivorst",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "vedarai",
+   "name": "Vėdarai",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "skilandis",
+   "name": "Skilandis",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kindziukas",
+   "name": "Kindziukas",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bjugu",
+   "name": "Bjúgu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lifrarpylsa",
+   "name": "Lifrarpylsa",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "blo_mor",
+   "name": "Blóðmör",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pylsa",
+   "name": "Pylsa",
+   "aliases": [
+    "pylsur",
+    "Icelandic hot dog"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "white_pudding",
+   "name": "White pudding",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "hog_s_pudding",
+   "name": "Hog's pudding",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "red_pudding",
+   "name": "Red pudding",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "polony",
+   "name": "Polony",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lorne_sausage",
+   "name": "Lorne sausage",
+   "aliases": [
+    "square sausage",
+    "slice sausage"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "glamorgan_sausage",
+   "name": "Glamorgan sausage",
+   "aliases": [
+    "Selsig Morgannwg"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "oxford_sausage",
+   "name": "Oxford sausage",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gloucester_sausage",
+   "name": "Gloucester sausage",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "newmarket_sausage",
+   "name": "Newmarket sausage",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "manchester_sausage",
+   "name": "Manchester sausage",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "yorkshire_sausage",
+   "name": "Yorkshire sausage",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "marylebone_sausage",
+   "name": "Marylebone sausage",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pork_and_leek_sausage",
+   "name": "Pork and leek sausage",
+   "aliases": [
+    "pork and leek"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pork_and_apple_sausage",
+   "name": "Pork and apple sausage",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "stornoway_black_pudding",
+   "name": "Stornoway black pudding",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "drisheen",
+   "name": "Drisheen",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "democracy_sausage",
+   "name": "Democracy sausage",
+   "aliases": [
+    "Bunnings sausage",
+    "Bunnings snag"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kangaroo_sausage",
+   "name": "Kangaroo sausage",
+   "aliases": [
+    "kanga bangas",
+    "kanga banger"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "devon_sausage",
+   "name": "Devon sausage",
+   "aliases": [
+    "luncheon sausage",
+    "Belgium sausage",
+    "Fritz",
+    "Stras",
+    "Strasburg"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cheerio",
+   "name": "Cheerio",
+   "aliases": [
+    "party sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mexican_chorizo",
+   "name": "Mexican chorizo",
+   "aliases": [
+    "chorizo mexicano"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chorizo_verde",
+   "name": "Chorizo verde",
+   "aliases": [
+    "green chorizo",
+    "Toluca chorizo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "moronga",
+   "name": "Moronga",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chorizo_criollo",
+   "name": "Chorizo criollo",
+   "aliases": [
+    "Argentine chorizo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "salchicha_parrillera",
+   "name": "Salchicha parrillera",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "morcilla_dulce",
+   "name": "Morcilla dulce",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chorizo_santarrosano",
+   "name": "Chorizo santarrosano",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "butifarra_soledena",
+   "name": "Butifarra soledeña",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "prieta",
+   "name": "Prieta",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "longaniza_de_chillan",
+   "name": "Longaniza de Chillán",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "salchicha_huachana",
+   "name": "Salchicha huachana",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "vienesa",
+   "name": "Vienesa",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chorizo_de_bilbao",
+   "name": "Chorizo de Bilbao",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chorizo_de_cebu",
+   "name": "Chorizo de Cebu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "vigan_longganisa",
+   "name": "Vigan longganisa",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lucban_longganisa",
+   "name": "Lucban longganisa",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pampanga_longganisa",
+   "name": "Pampanga longganisa",
+   "aliases": [
+    "longganisang hamonado",
+    "hamonado longganisa"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "alaminos_longganisa",
+   "name": "Alaminos longganisa",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cabanatuan_longganisa",
+   "name": "Cabanatuan longganisa",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pinuneg",
+   "name": "Pinuneg",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sai_ua",
+   "name": "Sai ua",
+   "aliases": [
+    "sai oua",
+    "sai oua sausage",
+    "northern Thai sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sai_krok_isan",
+   "name": "Sai krok Isan",
+   "aliases": [
+    "sai krok"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mu_yo",
+   "name": "Mu yo",
+   "aliases": [
+    "moo yor"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "naem",
+   "name": "Naem",
+   "aliases": [
+    "naem moo",
+    "Thai sour sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cha_lua",
+   "name": "Chả lụa",
+   "aliases": [
+    "giò lụa",
+    "Vietnamese ham"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nem_chua",
+   "name": "Nem chua",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nem_nuong",
+   "name": "Nem nướng",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "doi",
+   "name": "Dồi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "twa_ko",
+   "name": "Twa ko",
+   "aliases": [
+    "Cambodian sausage",
+    "tvah ko"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sundae",
+   "name": "Sundae",
+   "aliases": [
+    "soondae",
+    "Korean blood sausage"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "yun_chang",
+   "name": "Yun chang",
+   "aliases": [
+    "yuen cheung",
+    "duck liver sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "taiwanese_sausage",
+   "name": "Taiwanese sausage",
+   "aliases": [
+    "xiangchang",
+    "Taiwan sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "small_sausage_in_large_sausage",
+   "name": "Small sausage in large sausage",
+   "aliases": [
+    "sausage in a sausage",
+    "da chang bao xiao chang"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gyurma",
+   "name": "Gyurma",
+   "aliases": [
+    "Tibetan blood sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "goan_sausage",
+   "name": "Goan sausage",
+   "aliases": [
+    "Goan chorizo",
+    "Goa sausage",
+    "chouris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "urutan",
+   "name": "Urutan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "droewors",
+   "name": "Droëwors",
+   "aliases": [
+    "dry wors"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mutura",
+   "name": "Mutura",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jaternice",
+   "name": "Jaternice",
+   "aliases": [
+    "jitrnice",
+    "Czech liver sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bierschinken",
+   "name": "Bierschinken",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bauernwurst",
+   "name": "Bauernwurst",
+   "aliases": [
+    "farmer sausage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rindswurst",
+   "name": "Rindswurst",
+   "aliases": [
+    "Frankfurter Rindswurst"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "snack_stick",
+   "name": "Snack stick",
+   "aliases": [
+    "meat stick",
+    "beef stick"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chorizo_de_pamplona",
+   "name": "Chorizo de Pamplona",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chorizo_iberico",
+   "name": "Chorizo ibérico",
+   "aliases": [
+    "Iberian chorizo"
+   ],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Sausage",
+   "note": "names the category"
+  },
+  {
+   "name": "Sausage roll",
+   "note": "a pastry"
+  },
+  {
+   "name": "Toad in the hole",
+   "note": "a dish"
+  },
+  {
+   "name": "Pigs in blankets",
+   "note": "a dish"
+  },
+  {
+   "name": "Pig in a blanket",
+   "note": "a dish"
+  },
+  {
+   "name": "Corn dog",
+   "note": "a dish"
+  },
+  {
+   "name": "Bangers and mash",
+   "note": "a dish"
+  },
+  {
+   "name": "Choripán",
+   "note": "a sandwich"
+  },
+  {
+   "name": "Hot dog bun",
+   "note": "bread"
+  },
+  {
+   "name": "Scrapple",
+   "note": "a pork mush loaf, not a sausage"
+  },
+  {
+   "name": "Head cheese",
+   "note": "a meat jelly, not a sausage"
+  },
+  {
+   "name": "Brawn",
+   "note": "a meat jelly, not a sausage"
+  },
+  {
+   "name": "Souse",
+   "note": "a meat jelly, not a sausage"
+  },
+  {
+   "name": "Pâté",
+   "note": "a spread, not a sausage"
+  },
+  {
+   "name": "Terrine",
+   "note": "not a sausage"
+  },
+  {
+   "name": "Meatloaf",
+   "note": "not a sausage"
+  },
+  {
+   "name": "Meatball",
+   "note": "not a sausage"
+  },
+  {
+   "name": "Kofta",
+   "note": "not a sausage"
+  },
+  {
+   "name": "Kebab",
+   "note": "not a sausage"
+  },
+  {
+   "name": "Doner kebab",
+   "note": "not a sausage"
+  },
+  {
+   "name": "Gyro",
+   "note": "not a sausage"
+  },
+  {
+   "name": "Shawarma",
+   "note": "not a sausage"
+  },
+  {
+   "name": "Burger",
+   "note": "not a sausage"
+  },
+  {
+   "name": "Hamburger",
+   "note": "not a sausage"
+  },
+  {
+   "name": "Prosciutto",
+   "note": "whole-muscle cured ham"
+  },
+  {
+   "name": "Pancetta",
+   "note": "cured pork belly"
+  },
+  {
+   "name": "Bacon",
+   "note": "cured pork, not a sausage"
+  },
+  {
+   "name": "Ham",
+   "note": "cured pork, not a sausage"
+  },
+  {
+   "name": "Jamón",
+   "note": "cured ham"
+  },
+  {
+   "name": "Jamón ibérico",
+   "note": "cured ham"
+  },
+  {
+   "name": "Serrano ham",
+   "note": "cured ham"
+  },
+  {
+   "name": "Bresaola",
+   "note": "whole-muscle cured beef"
+  },
+  {
+   "name": "Coppa",
+   "note": "whole-muscle cured pork"
+  },
+  {
+   "name": "Capicola",
+   "note": "whole-muscle cured pork"
+  },
+  {
+   "name": "Capocollo",
+   "note": "whole-muscle cured pork"
+  },
+  {
+   "name": "Speck",
+   "note": "cured ham"
+  },
+  {
+   "name": "Lardo",
+   "note": "cured fat"
+  },
+  {
+   "name": "Guanciale",
+   "note": "cured pork jowl"
+  },
+  {
+   "name": "Lomo",
+   "note": "cured loin"
+  },
+  {
+   "name": "Cecina",
+   "note": "cured beef"
+  },
+  {
+   "name": "Pastrami",
+   "note": "cured beef"
+  },
+  {
+   "name": "Corned beef",
+   "note": "cured beef"
+  },
+  {
+   "name": "Jerky",
+   "note": "dried meat strips"
+  },
+  {
+   "name": "Beef jerky",
+   "note": "dried meat strips"
+  },
+  {
+   "name": "Biltong",
+   "note": "dried meat strips (droëwors is the sausage)"
+  },
+  {
+   "name": "Pemmican",
+   "note": "not a sausage"
+  },
+  {
+   "name": "Spam",
+   "note": "canned luncheon meat"
+  },
+  {
+   "name": "Luncheon meat",
+   "note": "canned meat"
+  },
+  {
+   "name": "Basturma",
+   "note": "cured beef"
+  },
+  {
+   "name": "Pastirma",
+   "note": "cured beef"
+  },
+  {
+   "name": "Kokoreç",
+   "note": "grilled intestines, not a sausage"
+  },
+  {
+   "name": "Chicharrón",
+   "note": "fried pork rind"
+  },
+  {
+   "name": "Pork rind",
+   "note": "fried skin"
+  },
+  {
+   "name": "Salt pork",
+   "note": "cured pork"
+  },
+  {
+   "name": "Slim Jim",
+   "note": "a brand name"
+  },
+  {
+   "name": "Jimmy Dean",
+   "note": "a brand name"
+  },
+  {
+   "name": "Johnsonville",
+   "note": "a brand name"
+  },
+  {
+   "name": "Oscar Mayer",
+   "note": "a brand name"
+  },
+  {
+   "name": "Hillshire Farm",
+   "note": "a brand name"
+  },
+  {
+   "name": "Ball Park",
+   "note": "a brand name"
+  },
+  {
+   "name": "Nathan's",
+   "note": "a brand name"
+  },
+  {
+   "name": "Hebrew National",
+   "note": "a brand name"
+  },
+  {
+   "name": "Richmond",
+   "note": "a brand name"
+  },
+  {
+   "name": "Wall's",
+   "note": "a brand name"
+  },
+  {
+   "name": "Tofurky",
+   "note": "a brand name"
+  },
+  {
+   "name": "Beyond Sausage",
+   "note": "a brand name"
+  },
+  {
+   "name": "Little Smokies",
+   "note": "a brand name"
+  },
+  {
+   "name": "Sausage gravy",
+   "note": "a sauce"
+  },
+  {
+   "name": "Sausage McMuffin",
+   "note": "a sandwich"
+  },
+  {
+   "name": "Sausage casing",
+   "note": "a part, not a sausage"
+  },
+  {
+   "name": "Casing",
+   "note": "a part, not a sausage"
+  },
+  {
+   "name": "Sauerkraut",
+   "note": "a side dish"
+  },
+  {
+   "name": "Mustard",
+   "note": "a condiment"
+  },
+  {
+   "name": "Ketchup",
+   "note": "a condiment"
+  },
+  {
+   "name": "Relish",
+   "note": "a condiment"
+  },
+  {
+   "name": "Pretzel",
+   "note": "bread"
+  },
+  {
+   "name": "Schnitzel",
+   "note": "not a sausage"
+  },
+  {
+   "name": "Wiener schnitzel",
+   "note": "a breaded cutlet, not a sausage"
+  },
+  {
+   "name": "Bolognese",
+   "note": "a pasta sauce"
+  },
+  {
+   "name": "Linguine",
+   "note": "a pasta"
+  },
+  {
+   "name": "Linguini",
+   "note": "a pasta"
+  },
+  {
+   "name": "Pepperoncini",
+   "note": "a pepper"
+  },
+  {
+   "name": "Chipotle",
+   "note": "a pepper"
+  },
+  {
+   "name": "Chimichurri",
+   "note": "a sauce"
+  },
+  {
+   "name": "Pepperoni pizza",
+   "note": "a pizza"
+  },
+  {
+   "name": "Calzone",
+   "note": "a pastry"
+  },
+  {
+   "name": "Kolache",
+   "note": "a pastry"
+  },
+  {
+   "name": "Klobasnek",
+   "note": "a pastry wrapped around sausage"
+  },
+  {
+   "name": "Klobásník",
+   "note": "a pastry wrapped around sausage"
+  },
+  {
+   "name": "Sausage dog",
+   "note": "a dog (dachshund)"
+  },
+  {
+   "name": "Dachshund",
+   "note": "a dog"
+  },
+  {
+   "name": "Bratislava",
+   "note": "a city"
+  },
+  {
+   "name": "Salami pizza",
+   "note": "a pizza"
+  },
+  {
+   "name": "Hot pocket",
+   "note": "a snack"
+  },
+  {
+   "name": "Fish finger",
+   "note": "not a sausage"
+  },
+  {
+   "name": "Fish stick",
+   "note": "not a sausage"
+  },
+  {
+   "name": "Tempeh",
+   "note": "not a sausage"
+  },
+  {
+   "name": "Tofu",
+   "note": "not a sausage"
+  },
+  {
+   "name": "Black forest ham",
+   "note": "cured ham"
+  },
+  {
+   "name": "Chorizo burger",
+   "note": "a burger"
+  },
+  {
+   "name": "Haggis",
+   "note": "a pudding in a stomach, not usually a sausage"
+  },
+  {
+   "name": "Sausage sizzle",
+   "note": "an event"
+  },
+  {
+   "name": "Bacon bits",
+   "note": "not a sausage"
+  }
+ ],
+ "unsure": [
+  "Zampone",
+  "Currywurst",
+  "Ćevapi",
+  "Mici",
+  "Kebapche",
+  "Leberkäse",
+  "Goetta",
+  "Saumagen",
+  "Battered sausage",
+  "Sausage meat",
+  "Salchicha",
+  "Wurst",
+  "Snag"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_sausages",
+  "https://en.wikipedia.org/wiki/List_of_dry-cured_sausages",
+  "https://en.wikipedia.org/wiki/List_of_German_sausages"
+ ]
+}

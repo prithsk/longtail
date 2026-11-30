@@ -1,0 +1,2571 @@
+{
+ "promptId": "japanese_dish",
+ "entries": [
+  {
+   "id": "sushi",
+   "name": "Sushi",
+   "aliases": [
+    "Susi",
+    "Sushi rice dish",
+    "Suschi"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "ramen",
+   "name": "Ramen",
+   "aliases": [
+    "Shina soba",
+    "Chūka soba",
+    "Raamen"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "tempura",
+   "name": "Tempura",
+   "aliases": [
+    "Tenpura",
+    "Tempora"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "sashimi",
+   "name": "Sashimi",
+   "aliases": [
+    "Sashime",
+    "Otsukuri"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "miso_soup",
+   "name": "Miso soup",
+   "aliases": [
+    "Misoshiru",
+    "Omiotsuke"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "udon",
+   "name": "Udon",
+   "aliases": [
+    "Udon noodles"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "teriyaki",
+   "name": "Teriyaki",
+   "aliases": [
+    "Teriyaki chicken",
+    "Chicken teriyaki"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "mochi",
+   "name": "Mochi",
+   "aliases": [
+    "Omochi",
+    "Moči"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "tonkatsu",
+   "name": "Tonkatsu",
+   "aliases": [
+    "Katsu",
+    "Pork katsu",
+    "Tonkatsu pork cutlet"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "soba",
+   "name": "Soba",
+   "aliases": [
+    "Soba noodles",
+    "Buckwheat noodles"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "yakitori",
+   "name": "Yakitori",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "gyoza",
+   "name": "Gyoza",
+   "aliases": [
+    "Gyouza",
+    "Japanese dumplings"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "onigiri",
+   "name": "Onigiri",
+   "aliases": [
+    "Omusubi",
+    "Musubi",
+    "Rice ball"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "edamame",
+   "name": "Edamame",
+   "aliases": [
+    "Edamami"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bento",
+   "name": "Bento",
+   "aliases": [
+    "Obento",
+    "Bento box"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "takoyaki",
+   "name": "Takoyaki",
+   "aliases": [
+    "Octopus balls"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "okonomiyaki",
+   "name": "Okonomiyaki",
+   "aliases": [
+    "Japanese pancake"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sukiyaki",
+   "name": "Sukiyaki",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "shabu_shabu",
+   "name": "Shabu-shabu",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "yakisoba",
+   "name": "Yakisoba",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "karaage",
+   "name": "Karaage",
+   "aliases": [
+    "Japanese fried chicken",
+    "Tori karaage"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "japanese_curry",
+   "name": "Japanese curry",
+   "aliases": [
+    "Curry rice",
+    "Karē raisu",
+    "Kare rice",
+    "Curry and rice"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "katsu_curry",
+   "name": "Katsu curry",
+   "aliases": [
+    "Katsu karē"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "wasabi",
+   "name": "Wasabi",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "miso",
+   "name": "Miso",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "nigiri",
+   "name": "Nigiri",
+   "aliases": [
+    "Nigirizushi",
+    "Nigiri sushi"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "maki",
+   "name": "Maki",
+   "aliases": [
+    "Makizushi",
+    "Maki sushi",
+    "Makimono",
+    "Sushi roll",
+    "Norimaki"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "unagi",
+   "name": "Unagi",
+   "aliases": [
+    "Unagi no kabayaki",
+    "Kabayaki",
+    "Grilled eel"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "donburi",
+   "name": "Donburi",
+   "aliases": [
+    "Don",
+    "Donburimono"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "katsudon",
+   "name": "Katsudon",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "gyudon",
+   "name": "Gyudon",
+   "aliases": [
+    "Beef bowl"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "oyakodon",
+   "name": "Oyakodon",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "tendon",
+   "name": "Tendon",
+   "aliases": [
+    "Tempura donburi",
+    "Tempura don"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "unadon",
+   "name": "Unadon",
+   "aliases": [
+    "Unaju"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tekkadon",
+   "name": "Tekkadon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kaisendon",
+   "name": "Kaisendon",
+   "aliases": [
+    "Seafood donburi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "butadon",
+   "name": "Butadon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "natto",
+   "name": "Natto",
+   "aliases": [
+    "Nattou"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "temaki",
+   "name": "Temaki",
+   "aliases": [
+    "Temakizushi",
+    "Hand roll",
+    "Temaki sushi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "uramaki",
+   "name": "Uramaki",
+   "aliases": [
+    "Inside-out roll"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chirashi",
+   "name": "Chirashi",
+   "aliases": [
+    "Chirashizushi",
+    "Chirashi sushi",
+    "Barazushi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "inari",
+   "name": "Inari",
+   "aliases": [
+    "Inarizushi",
+    "Inari sushi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "oshizushi",
+   "name": "Oshizushi",
+   "aliases": [
+    "Oshi sushi",
+    "Hakozushi",
+    "Battera"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gunkan_maki",
+   "name": "Gunkan maki",
+   "aliases": [
+    "Gunkan",
+    "Battleship sushi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "futomaki",
+   "name": "Futomaki",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hosomaki",
+   "name": "Hosomaki",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kappa_maki",
+   "name": "Kappa maki",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tekka_maki",
+   "name": "Tekka maki",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "narezushi",
+   "name": "Narezushi",
+   "aliases": [
+    "Funazushi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kakinoha_zushi",
+   "name": "Kakinoha-zushi",
+   "aliases": [
+    "Kakinoha sushi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "temari_sushi",
+   "name": "Temari sushi",
+   "aliases": [
+    "Temarizushi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dorayaki",
+   "name": "Dorayaki",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "taiyaki",
+   "name": "Taiyaki",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "dango",
+   "name": "Dango",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "mitarashi_dango",
+   "name": "Mitarashi dango",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hanami_dango",
+   "name": "Hanami dango",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "daifuku",
+   "name": "Daifuku",
+   "aliases": [
+    "Daifukumochi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ichigo_daifuku",
+   "name": "Ichigo daifuku",
+   "aliases": [
+    "Strawberry daifuku"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "manju",
+   "name": "Manjū",
+   "aliases": [
+    "Manjuu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "yokan",
+   "name": "Yōkan",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "wagashi",
+   "name": "Wagashi",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "kakigori",
+   "name": "Kakigōri",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "anmitsu",
+   "name": "Anmitsu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mitsumame",
+   "name": "Mitsumame",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "warabimochi",
+   "name": "Warabimochi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kuzumochi",
+   "name": "Kuzumochi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sakuramochi",
+   "name": "Sakuramochi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kashiwa_mochi",
+   "name": "Kashiwa mochi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kusa_mochi",
+   "name": "Kusa mochi",
+   "aliases": [
+    "Yomogi mochi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "botamochi",
+   "name": "Botamochi",
+   "aliases": [
+    "Ohagi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "monaka",
+   "name": "Monaka",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "castella",
+   "name": "Castella",
+   "aliases": [
+    "Kasutera"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "senbei",
+   "name": "Senbei",
+   "aliases": [
+    "Sembei"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "arare",
+   "name": "Arare",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "okaki",
+   "name": "Okaki",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "karinto",
+   "name": "Karintō",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "konpeito",
+   "name": "Konpeitō",
+   "aliases": [
+    "Kompeito"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "amanatto",
+   "name": "Amanattō",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "imagawayaki",
+   "name": "Imagawayaki",
+   "aliases": [
+    "Ōbanyaki",
+    "Kaitenyaki"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "melon_pan",
+   "name": "Melon pan",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "anpan",
+   "name": "Anpan",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "curry_bread",
+   "name": "Curry bread",
+   "aliases": [
+    "Karē pan",
+    "Curry pan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "katsu_sando",
+   "name": "Katsu sando",
+   "aliases": [
+    "Katsu sandwich"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tamago_sando",
+   "name": "Tamago sando",
+   "aliases": [
+    "Egg sando"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fruit_sando",
+   "name": "Fruit sando",
+   "aliases": [
+    "Furūtsu sando"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shokupan",
+   "name": "Shokupan",
+   "aliases": [
+    "Japanese milk bread"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tamagoyaki",
+   "name": "Tamagoyaki",
+   "aliases": [
+    "Tamago",
+    "Japanese omelette",
+    "Rolled omelette"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dashimaki_tamago",
+   "name": "Dashimaki tamago",
+   "aliases": [
+    "Dashimaki"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chawanmushi",
+   "name": "Chawanmushi",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "agedashi_tofu",
+   "name": "Agedashi tofu",
+   "aliases": [
+    "Agedashi dōfu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hiyayakko",
+   "name": "Hiyayakko",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "yudofu",
+   "name": "Yudōfu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nikujaga",
+   "name": "Nikujaga",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "kakuni",
+   "name": "Kakuni",
+   "aliases": [
+    "Buta no kakuni"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "oden",
+   "name": "Oden",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "nabe",
+   "name": "Nabe",
+   "aliases": [
+    "Nabemono",
+    "Japanese hot pot"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chankonabe",
+   "name": "Chankonabe",
+   "aliases": [
+    "Chanko"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "motsunabe",
+   "name": "Motsunabe",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "yosenabe",
+   "name": "Yosenabe",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mizutaki",
+   "name": "Mizutaki",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kiritanpo",
+   "name": "Kiritanpo",
+   "aliases": [
+    "Kiritanpo nabe"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zosui",
+   "name": "Zōsui",
+   "aliases": [
+    "Ojiya"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "okayu",
+   "name": "Okayu",
+   "aliases": [
+    "Kayu",
+    "Japanese rice porridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ochazuke",
+   "name": "Ochazuke",
+   "aliases": [
+    "Chazuke"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tamago_kake_gohan",
+   "name": "Tamago kake gohan",
+   "aliases": [
+    "TKG",
+    "Tamago gohan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "takikomi_gohan",
+   "name": "Takikomi gohan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kamameshi",
+   "name": "Kamameshi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sekihan",
+   "name": "Sekihan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "omurice",
+   "name": "Omurice",
+   "aliases": [
+    "Omu raisu",
+    "Omelette rice"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hayashi_rice",
+   "name": "Hayashi rice",
+   "aliases": [
+    "Hayashi raisu",
+    "Hashed beef rice"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "doria",
+   "name": "Doria",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "napolitan",
+   "name": "Napolitan",
+   "aliases": [
+    "Naporitan",
+    "Spaghetti Napolitan"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hambagu",
+   "name": "Hambāgu",
+   "aliases": [
+    "Hamburg steak",
+    "Hanbāgu",
+    "Japanese hamburger steak"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "korokke",
+   "name": "Korokke",
+   "aliases": [
+    "Japanese croquette"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "menchi_katsu",
+   "name": "Menchi katsu",
+   "aliases": [
+    "Minchi katsu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chicken_katsu",
+   "name": "Chicken katsu",
+   "aliases": [
+    "Tori katsu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ebi_furai",
+   "name": "Ebi furai",
+   "aliases": [
+    "Ebi fry"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kaki_furai",
+   "name": "Kaki furai",
+   "aliases": [
+    "Kaki fry"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chicken_nanban",
+   "name": "Chicken nanban",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tebasaki",
+   "name": "Tebasaki",
+   "aliases": [
+    "Tebasaki karaage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kushikatsu",
+   "name": "Kushikatsu",
+   "aliases": [
+    "Kushiage"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kushiyaki",
+   "name": "Kushiyaki",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "yakiniku",
+   "name": "Yakiniku",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "jingisukan",
+   "name": "Jingisukan",
+   "aliases": [
+    "Jingisukan nabe"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "teppanyaki",
+   "name": "Teppanyaki",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "tsukemen",
+   "name": "Tsukemen",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hiyashi_chuka",
+   "name": "Hiyashi chūka",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "champon",
+   "name": "Champon",
+   "aliases": [
+    "Chanpon"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tonkotsu_ramen",
+   "name": "Tonkotsu ramen",
+   "aliases": [
+    "Tonkotsu",
+    "Hakata ramen"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "miso_ramen",
+   "name": "Miso ramen",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "shoyu_ramen",
+   "name": "Shoyu ramen",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "shio_ramen",
+   "name": "Shio ramen",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "abura_soba",
+   "name": "Abura soba",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mazesoba",
+   "name": "Mazesoba",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "zaru_soba",
+   "name": "Zaru soba",
+   "aliases": [
+    "Mori soba"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "toshikoshi_soba",
+   "name": "Toshikoshi soba",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kitsune_udon",
+   "name": "Kitsune udon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "curry_udon",
+   "name": "Curry udon",
+   "aliases": [
+    "Karē udon"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yaki_udon",
+   "name": "Yaki udon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nabeyaki_udon",
+   "name": "Nabeyaki udon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kishimen",
+   "name": "Kishimen",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sanuki_udon",
+   "name": "Sanuki udon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "inaniwa_udon",
+   "name": "Inaniwa udon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hoto",
+   "name": "Hōtō",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "somen",
+   "name": "Sōmen",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "hiyamugi",
+   "name": "Hiyamugi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nagashi_somen",
+   "name": "Nagashi sōmen",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "okinawa_soba",
+   "name": "Okinawa soba",
+   "aliases": [
+    "Sōki soba"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "goya_chanpuru",
+   "name": "Gōyā chanpurū",
+   "aliases": [
+    "Goya champuru",
+    "Chanpuru",
+    "Champuru"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rafute",
+   "name": "Rafute",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sata_andagi",
+   "name": "Sata andagi",
+   "aliases": [
+    "Saataa andagii"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "taco_rice",
+   "name": "Taco rice",
+   "aliases": [
+    "Takoraisu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "saba_shioyaki",
+   "name": "Saba shioyaki",
+   "aliases": [
+    "Saba no shioyaki"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yakizakana",
+   "name": "Yakizakana",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nizakana",
+   "name": "Nizakana",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "katsuo_no_tataki",
+   "name": "Katsuo no tataki",
+   "aliases": [
+    "Tataki",
+    "Bonito tataki"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "basashi",
+   "name": "Basashi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "torisashi",
+   "name": "Torisashi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "fugu",
+   "name": "Fugu",
+   "aliases": [
+    "Fugu sashimi",
+    "Tessa",
+    "Pufferfish"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ikura",
+   "name": "Ikura",
+   "aliases": [
+    "Salmon roe"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "uni",
+   "name": "Uni",
+   "aliases": [
+    "Sea urchin"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tobiko",
+   "name": "Tobiko",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tarako",
+   "name": "Tarako",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mentaiko",
+   "name": "Mentaiko",
+   "aliases": [
+    "Karashi mentaiko"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kazunoko",
+   "name": "Kazunoko",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "shiokara",
+   "name": "Shiokara",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ankimo",
+   "name": "Ankimo",
+   "aliases": [
+    "Monkfish liver"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "shirako",
+   "name": "Shirako",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kamaboko",
+   "name": "Kamaboko",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chikuwa",
+   "name": "Chikuwa",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "narutomaki",
+   "name": "Narutomaki",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hanpen",
+   "name": "Hanpen",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "satsuma_age",
+   "name": "Satsuma-age",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tsukemono",
+   "name": "Tsukemono",
+   "aliases": [
+    "Japanese pickles"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "takuan",
+   "name": "Takuan",
+   "aliases": [
+    "Takuwan",
+    "Takuanzuke"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "umeboshi",
+   "name": "Umeboshi",
+   "aliases": [
+    "Ume pickle",
+    "Pickled plum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gari",
+   "name": "Gari",
+   "aliases": [
+    "Pickled ginger",
+    "Sushi ginger"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "beni_shoga",
+   "name": "Beni shōga",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nukazuke",
+   "name": "Nukazuke",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "shibazuke",
+   "name": "Shibazuke",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "fukujinzuke",
+   "name": "Fukujinzuke",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rakkyozuke",
+   "name": "Rakkyōzuke",
+   "aliases": [
+    "Rakkyo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tsukudani",
+   "name": "Tsukudani",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "furikake",
+   "name": "Furikake",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nori",
+   "name": "Nori",
+   "aliases": [
+    "Seaweed sheets"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "wakame",
+   "name": "Wakame",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hijiki",
+   "name": "Hijiki",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mozuku",
+   "name": "Mozuku",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kinpira_gobo",
+   "name": "Kinpira gobō",
+   "aliases": [
+    "Kinpira"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ohitashi",
+   "name": "Ohitashi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gomaae",
+   "name": "Gomaae",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "shiraae",
+   "name": "Shiraae",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sunomono",
+   "name": "Sunomono",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tonjiru",
+   "name": "Tonjiru",
+   "aliases": [
+    "Butajiru"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kenchinjiru",
+   "name": "Kenchinjiru",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "zoni",
+   "name": "Zōni",
+   "aliases": [
+    "Ozōni"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "osechi",
+   "name": "Osechi",
+   "aliases": [
+    "Osechi ryōri"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ekiben",
+   "name": "Ekiben",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "makunouchi_bento",
+   "name": "Makunouchi bento",
+   "aliases": [
+    "Makunouchi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kyaraben",
+   "name": "Kyaraben",
+   "aliases": [
+    "Character bento"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "katsuobushi",
+   "name": "Katsuobushi",
+   "aliases": [
+    "Bonito flakes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dashi",
+   "name": "Dashi",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ponzu",
+   "name": "Ponzu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "yuzukosho",
+   "name": "Yuzukoshō",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "shichimi_togarashi",
+   "name": "Shichimi tōgarashi",
+   "aliases": [
+    "Shichimi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "panko",
+   "name": "Panko",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "aburaage",
+   "name": "Aburaage",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "atsuage",
+   "name": "Atsuage",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "koya_dofu",
+   "name": "Kōya-dōfu",
+   "aliases": [
+    "Kori dofu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "konnyaku",
+   "name": "Konnyaku",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "shirataki",
+   "name": "Shirataki",
+   "aliases": [
+    "Shirataki noodles"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kinako",
+   "name": "Kinako",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "anko",
+   "name": "Anko",
+   "aliases": [
+    "Red bean paste",
+    "Azuki bean paste"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "oshiruko",
+   "name": "Oshiruko",
+   "aliases": [
+    "Shiruko",
+    "Zenzai"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kuri_kinton",
+   "name": "Kuri kinton",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "datemaki",
+   "name": "Datemaki",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kuromame",
+   "name": "Kuromame",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nanakusa_gayu",
+   "name": "Nanakusa-gayu",
+   "aliases": [
+    "Seven-herb porridge"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tenmusu",
+   "name": "Tenmusu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "monjayaki",
+   "name": "Monjayaki",
+   "aliases": [
+    "Monja"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ikayaki",
+   "name": "Ikayaki",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "yaki_imo",
+   "name": "Yaki-imo",
+   "aliases": [
+    "Ishiyaki imo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "oyaki",
+   "name": "Oyaki",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gyutan",
+   "name": "Gyūtan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "horumon",
+   "name": "Horumon",
+   "aliases": [
+    "Horumonyaki"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "purin",
+   "name": "Purin",
+   "aliases": [
+    "Purin pudding"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tenshinhan",
+   "name": "Tenshinhan",
+   "aliases": [
+    "Tenshindon"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chahan",
+   "name": "Chāhan",
+   "aliases": [
+    "Yakimeshi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nikuman",
+   "name": "Nikuman",
+   "aliases": [
+    "Butaman",
+    "Chūkaman"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "anman",
+   "name": "Anman",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "shumai",
+   "name": "Shūmai",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hoba_miso",
+   "name": "Hōba miso",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kakiage",
+   "name": "Kakiage",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ebi_tempura",
+   "name": "Ebi tempura",
+   "aliases": [
+    "Ebi ten",
+    "Shrimp tempura"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "nimono",
+   "name": "Nimono",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nitsuke",
+   "name": "Nitsuke",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "imoni",
+   "name": "Imoni",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dango_jiru",
+   "name": "Dango-jiru",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "shimotsukare",
+   "name": "Shimotsukare",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sumashi_jiru",
+   "name": "Sumashi-jiru",
+   "aliases": [
+    "Suimono",
+    "Osumashi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ikizukuri",
+   "name": "Ikizukuri",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "torikawa",
+   "name": "Torikawa",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tsukune",
+   "name": "Tsukune",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "negima",
+   "name": "Negima",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hoshigaki",
+   "name": "Hoshigaki",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "higashi",
+   "name": "Higashi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "namagashi",
+   "name": "Namagashi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dagashi",
+   "name": "Dagashi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mizu_shingen_mochi",
+   "name": "Mizu shingen mochi",
+   "aliases": [
+    "Raindrop cake"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kuzukiri",
+   "name": "Kuzukiri",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mizuyokan",
+   "name": "Mizuyōkan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "uiro",
+   "name": "Uirō",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hanabiramochi",
+   "name": "Hanabiramochi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kibi_dango",
+   "name": "Kibi dango",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "yatsuhashi",
+   "name": "Yatsuhashi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "momiji_manju",
+   "name": "Momiji manjū",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hiroshima_style_okonomiyaki",
+   "name": "Hiroshima-style okonomiyaki",
+   "aliases": [
+    "Hiroshimayaki",
+    "Hiroshima okonomiyaki"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "akashiyaki",
+   "name": "Akashiyaki",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "shirasu_don",
+   "name": "Shirasu don",
+   "aliases": [
+    "Shirasu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hitsumabushi",
+   "name": "Hitsumabushi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "miso_katsu",
+   "name": "Miso katsu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kitsune_soba",
+   "name": "Kitsune soba",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tanuki_soba",
+   "name": "Tanuki soba",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tempura_soba",
+   "name": "Tempura soba",
+   "aliases": [
+    "Tenzaru"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kake_udon",
+   "name": "Kake udon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "wanko_soba",
+   "name": "Wanko soba",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sosu_katsudon",
+   "name": "Sōsu katsudon",
+   "aliases": [
+    "Sauce katsudon"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "taimeshi",
+   "name": "Taimeshi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ikameshi",
+   "name": "Ikameshi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kuri_gohan",
+   "name": "Kuri gohan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mugi_gohan",
+   "name": "Mugi gohan",
+   "aliases": [
+    "Mugimeshi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "okowa",
+   "name": "Okowa",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "wappameshi",
+   "name": "Wappameshi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "hiyajiru",
+   "name": "Hiyajiru",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kasu_jiru",
+   "name": "Kasu jiru",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "inago_no_tsukudani",
+   "name": "Inago no tsukudani",
+   "aliases": [
+    "Inago"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hachinoko",
+   "name": "Hachinoko",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "konowata",
+   "name": "Konowata",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "karasumi",
+   "name": "Karasumi",
+   "aliases": [],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Sake",
+   "note": "a drink (rice wine)"
+  },
+  {
+   "name": "Nihonshu",
+   "note": "a drink (sake)"
+  },
+  {
+   "name": "Matcha",
+   "note": "a drink (powdered green tea)"
+  },
+  {
+   "name": "Green tea",
+   "note": "a drink"
+  },
+  {
+   "name": "Sencha",
+   "note": "a drink (tea)"
+  },
+  {
+   "name": "Gyokuro",
+   "note": "a drink (tea)"
+  },
+  {
+   "name": "Hojicha",
+   "note": "a drink (tea)"
+  },
+  {
+   "name": "Genmaicha",
+   "note": "a drink (tea)"
+  },
+  {
+   "name": "Bancha",
+   "note": "a drink (tea)"
+  },
+  {
+   "name": "Kombucha",
+   "note": "a drink"
+  },
+  {
+   "name": "Mugicha",
+   "note": "a drink (barley tea)"
+  },
+  {
+   "name": "Shochu",
+   "note": "a drink"
+  },
+  {
+   "name": "Umeshu",
+   "note": "a drink (plum liqueur)"
+  },
+  {
+   "name": "Awamori",
+   "note": "a drink"
+  },
+  {
+   "name": "Amazake",
+   "note": "a drink"
+  },
+  {
+   "name": "Calpis",
+   "note": "a drink"
+  },
+  {
+   "name": "Calpico",
+   "note": "a drink"
+  },
+  {
+   "name": "Ramune",
+   "note": "a drink"
+  },
+  {
+   "name": "Yakult",
+   "note": "a drink"
+  },
+  {
+   "name": "Pocari Sweat",
+   "note": "a drink"
+  },
+  {
+   "name": "Japanese whisky",
+   "note": "a drink"
+  },
+  {
+   "name": "Asahi",
+   "note": "a beer"
+  },
+  {
+   "name": "Sapporo",
+   "note": "a beer"
+  },
+  {
+   "name": "Kirin",
+   "note": "a beer"
+  },
+  {
+   "name": "Highball",
+   "note": "a drink"
+  },
+  {
+   "name": "Chuhai",
+   "note": "a drink"
+  },
+  {
+   "name": "Sake bomb",
+   "note": "a drink"
+  },
+  {
+   "name": "Bubble tea",
+   "note": "a Taiwanese drink"
+  },
+  {
+   "name": "Boba",
+   "note": "a Taiwanese drink"
+  },
+  {
+   "name": "Kimchi",
+   "note": "Korean"
+  },
+  {
+   "name": "Bibimbap",
+   "note": "Korean"
+  },
+  {
+   "name": "Bulgogi",
+   "note": "Korean"
+  },
+  {
+   "name": "Tteokbokki",
+   "note": "Korean"
+  },
+  {
+   "name": "Japchae",
+   "note": "Korean"
+  },
+  {
+   "name": "Kimbap",
+   "note": "Korean rolled rice, not sushi"
+  },
+  {
+   "name": "Gimbap",
+   "note": "Korean rolled rice, not sushi"
+  },
+  {
+   "name": "Mandu",
+   "note": "Korean dumplings"
+  },
+  {
+   "name": "Ramyeon",
+   "note": "Korean instant noodles"
+  },
+  {
+   "name": "Jjajangmyeon",
+   "note": "Korean-Chinese noodles"
+  },
+  {
+   "name": "Samgyeopsal",
+   "note": "Korean"
+  },
+  {
+   "name": "Korean fried chicken",
+   "note": "Korean"
+  },
+  {
+   "name": "Galbi",
+   "note": "Korean"
+  },
+  {
+   "name": "Dim sum",
+   "note": "Chinese"
+  },
+  {
+   "name": "Har gow",
+   "note": "Chinese"
+  },
+  {
+   "name": "Siu mai",
+   "note": "Chinese (the Japanese version is shumai)"
+  },
+  {
+   "name": "Xiaolongbao",
+   "note": "Chinese"
+  },
+  {
+   "name": "Peking duck",
+   "note": "Chinese"
+  },
+  {
+   "name": "Chow mein",
+   "note": "Chinese"
+  },
+  {
+   "name": "Lo mein",
+   "note": "Chinese"
+  },
+  {
+   "name": "Kung pao chicken",
+   "note": "Chinese"
+  },
+  {
+   "name": "General Tso's chicken",
+   "note": "American Chinese"
+  },
+  {
+   "name": "Sweet and sour pork",
+   "note": "Chinese"
+  },
+  {
+   "name": "Orange chicken",
+   "note": "American Chinese"
+  },
+  {
+   "name": "Mapo tofu",
+   "note": "Chinese"
+  },
+  {
+   "name": "Egg roll",
+   "note": "American Chinese"
+  },
+  {
+   "name": "Spring roll",
+   "note": "Chinese and Vietnamese"
+  },
+  {
+   "name": "Wonton soup",
+   "note": "Chinese"
+  },
+  {
+   "name": "Char siu",
+   "note": "Chinese (Japanese chashu is a ramen topping)"
+  },
+  {
+   "name": "Mooncake",
+   "note": "Chinese"
+  },
+  {
+   "name": "Bao",
+   "note": "Chinese"
+  },
+  {
+   "name": "Baozi",
+   "note": "Chinese"
+  },
+  {
+   "name": "Congee",
+   "note": "Chinese (the Japanese version is okayu)"
+  },
+  {
+   "name": "Hot and sour soup",
+   "note": "Chinese"
+  },
+  {
+   "name": "Pho",
+   "note": "Vietnamese"
+  },
+  {
+   "name": "Banh mi",
+   "note": "Vietnamese"
+  },
+  {
+   "name": "Bun cha",
+   "note": "Vietnamese"
+  },
+  {
+   "name": "Pad thai",
+   "note": "Thai"
+  },
+  {
+   "name": "Tom yum",
+   "note": "Thai"
+  },
+  {
+   "name": "Green curry",
+   "note": "Thai"
+  },
+  {
+   "name": "Massaman curry",
+   "note": "Thai"
+  },
+  {
+   "name": "Satay",
+   "note": "Southeast Asian"
+  },
+  {
+   "name": "Laksa",
+   "note": "Malaysian"
+  },
+  {
+   "name": "Rendang",
+   "note": "Indonesian"
+  },
+  {
+   "name": "Nasi goreng",
+   "note": "Indonesian"
+  },
+  {
+   "name": "Tempeh",
+   "note": "Indonesian"
+  },
+  {
+   "name": "Lumpia",
+   "note": "Filipino"
+  },
+  {
+   "name": "Adobo",
+   "note": "Filipino"
+  },
+  {
+   "name": "Sinigang",
+   "note": "Filipino"
+  },
+  {
+   "name": "Biryani",
+   "note": "Indian"
+  },
+  {
+   "name": "Samosa",
+   "note": "Indian"
+  },
+  {
+   "name": "Naan",
+   "note": "Indian"
+  },
+  {
+   "name": "Tikka masala",
+   "note": "British-Indian"
+  },
+  {
+   "name": "Poke",
+   "note": "Hawaiian"
+  },
+  {
+   "name": "Loco moco",
+   "note": "Hawaiian"
+  },
+  {
+   "name": "Saimin",
+   "note": "Hawaiian"
+  },
+  {
+   "name": "Shave ice",
+   "note": "Hawaiian"
+  },
+  {
+   "name": "Taco",
+   "note": "Mexican"
+  },
+  {
+   "name": "Rice",
+   "note": "an ingredient, not a named dish"
+  },
+  {
+   "name": "Noodles",
+   "note": "too generic"
+  },
+  {
+   "name": "Seaweed",
+   "note": "too generic"
+  },
+  {
+   "name": "Fish",
+   "note": "too generic"
+  },
+  {
+   "name": "Raw fish",
+   "note": "too generic"
+  },
+  {
+   "name": "Dumplings",
+   "note": "too generic"
+  },
+  {
+   "name": "Sriracha",
+   "note": "a Thai sauce"
+  },
+  {
+   "name": "Kewpie",
+   "note": "a mayonnaise brand"
+  },
+  {
+   "name": "Benihana",
+   "note": "a restaurant chain"
+  },
+  {
+   "name": "Nobu",
+   "note": "a restaurant"
+  },
+  {
+   "name": "Bonsai",
+   "note": "a tree art"
+  },
+  {
+   "name": "Origami",
+   "note": "paper folding"
+  },
+  {
+   "name": "Ikebana",
+   "note": "flower arranging"
+  },
+  {
+   "name": "Kimono",
+   "note": "clothing"
+  },
+  {
+   "name": "Sumo",
+   "note": "a sport"
+  },
+  {
+   "name": "Samurai",
+   "note": "a warrior"
+  },
+  {
+   "name": "Ninja",
+   "note": "a warrior"
+  },
+  {
+   "name": "Geisha",
+   "note": "an entertainer"
+  },
+  {
+   "name": "Kaiju",
+   "note": "monsters"
+  },
+  {
+   "name": "Pokémon",
+   "note": "a franchise"
+  },
+  {
+   "name": "Hello Kitty",
+   "note": "a character"
+  },
+  {
+   "name": "Sakura",
+   "note": "cherry blossom"
+  },
+  {
+   "name": "Tamagotchi",
+   "note": "a toy"
+  },
+  {
+   "name": "Haiku",
+   "note": "a poem"
+  },
+  {
+   "name": "Anime",
+   "note": "animation"
+  },
+  {
+   "name": "Manga",
+   "note": "comics"
+  },
+  {
+   "name": "Karaoke",
+   "note": "entertainment"
+  },
+  {
+   "name": "Emoji",
+   "note": "pictographs"
+  },
+  {
+   "name": "Tokyo",
+   "note": "a city"
+  },
+  {
+   "name": "Kyoto",
+   "note": "a city"
+  },
+  {
+   "name": "Osaka",
+   "note": "a city"
+  },
+  {
+   "name": "Kobe",
+   "note": "a city"
+  },
+  {
+   "name": "Fuji",
+   "note": "a mountain"
+  },
+  {
+   "name": "Teriyaki sauce",
+   "note": "a sauce; the dish is teriyaki"
+  },
+  {
+   "name": "Hibachi grill",
+   "note": "a grill"
+  },
+  {
+   "name": "Wok",
+   "note": "a pan"
+  },
+  {
+   "name": "Chopsticks",
+   "note": "utensils"
+  },
+  {
+   "name": "Hashi",
+   "note": "chopsticks"
+  },
+  {
+   "name": "Sushi rice",
+   "note": "an ingredient; the dish is sushi"
+  },
+  {
+   "name": "Mirin",
+   "note": "a cooking wine"
+  },
+  {
+   "name": "Rice vinegar",
+   "note": "a condiment"
+  },
+  {
+   "name": "Sesame oil",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Ginger",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Yuzu",
+   "note": "a citrus fruit"
+  },
+  {
+   "name": "Shiso",
+   "note": "a herb"
+  },
+  {
+   "name": "Daikon",
+   "note": "a vegetable"
+  },
+  {
+   "name": "Enoki",
+   "note": "a mushroom"
+  },
+  {
+   "name": "Matsutake",
+   "note": "a mushroom"
+  },
+  {
+   "name": "Soybean",
+   "note": "an ingredient"
+  },
+  {
+   "name": "Pizza",
+   "note": "Italian"
+  },
+  {
+   "name": "Burrito",
+   "note": "Mexican"
+  },
+  {
+   "name": "Paella",
+   "note": "Spanish"
+  },
+  {
+   "name": "Hamburger",
+   "note": "American; the Japanese dish is hambāgu"
+  }
+ ],
+ "unsure": [
+  "Tofu",
+  "Soy sauce",
+  "California roll",
+  "Spam musubi",
+  "Fried rice",
+  "Hibachi",
+  "Wagyu",
+  "Kobe beef",
+  "Pocky",
+  "Fortune cookie",
+  "Kombu"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_Japanese_dishes",
+  "https://en.wikipedia.org/wiki/Japanese_cuisine",
+  "https://en.wikipedia.org/wiki/Wagashi"
+ ]
+}

@@ -1,0 +1,3305 @@
+{
+ "promptId": "percussion",
+ "entries": [
+  {
+   "id": "drum",
+   "name": "Drum",
+   "aliases": [
+    "drums",
+    "tambor",
+    "tambour",
+    "Trommel",
+    "tamburo"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "xylophone",
+   "name": "Xylophone",
+   "aliases": [
+    "xilófono",
+    "xylophone",
+    "Xylophon",
+    "xilofone",
+    "xilofono",
+    "zylophone",
+    "xylaphone"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "cymbal",
+   "name": "Cymbal",
+   "aliases": [
+    "cymbals",
+    "címbalo",
+    "platillo",
+    "platillos",
+    "cymbale",
+    "Becken",
+    "prato",
+    "piatti"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "tambourine",
+   "name": "Tambourine",
+   "aliases": [
+    "pandereta",
+    "tambourin",
+    "Tamburin",
+    "tamburello",
+    "tamborine"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "triangle",
+   "name": "Triangle",
+   "aliases": [
+    "triángulo",
+    "triangle",
+    "Triangel",
+    "triangolo",
+    "triângulo"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "drum_kit",
+   "name": "Drum kit",
+   "aliases": [
+    "drum set",
+    "trap set",
+    "drumkit",
+    "drumset",
+    "batería"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "snare_drum",
+   "name": "Snare drum",
+   "aliases": [
+    "side drum",
+    "tambor militar",
+    "redoblante",
+    "caisse claire",
+    "kleine Trommel",
+    "rullante"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "bass_drum",
+   "name": "Bass drum",
+   "aliases": [
+    "kick drum",
+    "gran cassa",
+    "grosse caisse",
+    "große Trommel"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "bongos",
+   "name": "Bongos",
+   "aliases": [
+    "bongo drums",
+    "bongó"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "congas",
+   "name": "Congas",
+   "aliases": [
+    "conga drum",
+    "tumbadora"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "maracas",
+   "name": "Maracas",
+   "aliases": [
+    "rumba shakers"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "timpani",
+   "name": "Timpani",
+   "aliases": [
+    "kettledrum",
+    "kettle drums",
+    "timpano",
+    "tympani",
+    "timbales orquestales",
+    "Pauken",
+    "Pauke"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "gong",
+   "name": "Gong",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "marimba",
+   "name": "Marimba",
+   "aliases": [],
+   "fam": 4
+  },
+  {
+   "id": "glockenspiel",
+   "name": "Glockenspiel",
+   "aliases": [
+    "orchestra bells",
+    "glock"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "castanets",
+   "name": "Castanets",
+   "aliases": [
+    "castañuelas",
+    "castanets",
+    "castagnettes",
+    "Kastagnetten",
+    "castagnette"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "cowbell",
+   "name": "Cowbell",
+   "aliases": [
+    "cencerro",
+    "cloche de vache",
+    "Kuhglocke",
+    "campanaccio"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "djembe",
+   "name": "Djembe",
+   "aliases": [
+    "jembe",
+    "djembé",
+    "jembé"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "tabla",
+   "name": "Tabla",
+   "aliases": [
+    "tablā"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "steelpan",
+   "name": "Steelpan",
+   "aliases": [
+    "steel drum",
+    "steel pan",
+    "steel drums"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "vibraphone",
+   "name": "Vibraphone",
+   "aliases": [
+    "vibraharp",
+    "vibráfono"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tom_tom",
+   "name": "Tom-tom",
+   "aliases": [
+    "tom tom",
+    "tomtom"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "floor_tom",
+   "name": "Floor tom",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "hi_hat",
+   "name": "Hi-hat",
+   "aliases": [
+    "hi hat",
+    "hihat",
+    "high hat",
+    "hi-hats"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "crash_cymbal",
+   "name": "Crash cymbal",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "ride_cymbal",
+   "name": "Ride cymbal",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "splash_cymbal",
+   "name": "Splash cymbal",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "china_cymbal",
+   "name": "China cymbal",
+   "aliases": [
+    "Chinese cymbal-style crash"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tubular_bells",
+   "name": "Tubular bells",
+   "aliases": [
+    "orchestral chimes",
+    "tubular chimes"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cajon",
+   "name": "Cajón",
+   "aliases": [
+    "cajon",
+    "box drum"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "timbales",
+   "name": "Timbales",
+   "aliases": [
+    "timbal",
+    "pailas",
+    "timbales cubanos"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "claves",
+   "name": "Claves",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "guiro",
+   "name": "Güiro",
+   "aliases": [
+    "guiro"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "woodblock",
+   "name": "Woodblock",
+   "aliases": [
+    "wood block",
+    "wooden block",
+    "tone block"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "wind_chimes",
+   "name": "Wind chimes",
+   "aliases": [
+    "windchimes",
+    "wind chime"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sleigh_bells",
+   "name": "Sleigh bells",
+   "aliases": [
+    "jingle bells",
+    "sleighbells"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "rainstick",
+   "name": "Rainstick",
+   "aliases": [
+    "rain stick",
+    "palo de lluvia"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cabasa",
+   "name": "Cabasa",
+   "aliases": [
+    "afuche",
+    "afuche-cabasa"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "shaker",
+   "name": "Shaker",
+   "aliases": [
+    "egg shaker",
+    "shakers"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "celesta",
+   "name": "Celesta",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "taiko",
+   "name": "Taiko",
+   "aliases": [
+    "taiko drum",
+    "wadaiko"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bodhran",
+   "name": "Bodhrán",
+   "aliases": [
+    "bodhran",
+    "Irish frame drum"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "talking_drum",
+   "name": "Talking drum",
+   "aliases": [
+    "gangan",
+    "kalangu"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "washboard",
+   "name": "Washboard",
+   "aliases": [
+    "rubboard",
+    "frottoir",
+    "zydeco washboard",
+    "scrub board"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "spoons",
+   "name": "Spoons",
+   "aliases": [
+    "lozhki",
+    "musical spoons"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "handpan",
+   "name": "Handpan",
+   "aliases": [
+    "hang drum",
+    "hand pan",
+    "pantam"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "hand_drum",
+   "name": "Hand drum",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "frame_drum",
+   "name": "Frame drum",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "marching_drum",
+   "name": "Marching drum",
+   "aliases": [
+    "field drum"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tenor_drum",
+   "name": "Tenor drum",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "singing_bowl",
+   "name": "Singing bowl",
+   "aliases": [
+    "Tibetan singing bowl",
+    "standing bell",
+    "Himalayan bowl",
+    "rin"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "dhol",
+   "name": "Dhol",
+   "aliases": [
+    "dhol drum"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "darbuka",
+   "name": "Darbuka",
+   "aliases": [
+    "doumbek",
+    "dumbek",
+    "derbake",
+    "darabukka",
+    "goblet drum",
+    "tarabuka",
+    "dumbeg",
+    "darbouka"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bell",
+   "name": "Bell",
+   "aliases": [
+    "bells",
+    "campana",
+    "Glocke"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "handbell",
+   "name": "Handbell",
+   "aliases": [
+    "hand bell",
+    "handbells"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "anvil",
+   "name": "Anvil",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "ratchet",
+   "name": "Ratchet",
+   "aliases": [
+    "crécelle",
+    "Ratsche"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "agogo",
+   "name": "Agogô",
+   "aliases": [
+    "agogo",
+    "agogo bells"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tam_tam",
+   "name": "Tam-tam",
+   "aliases": [
+    "tamtam"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "hammered_dulcimer",
+   "name": "Hammered dulcimer",
+   "aliases": [
+    "hackbrett"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "thunder_sheet",
+   "name": "Thunder sheet",
+   "aliases": [
+    "thunder machine"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "whip",
+   "name": "Whip",
+   "aliases": [
+    "orchestral whip"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "vibraslap",
+   "name": "Vibraslap",
+   "aliases": [],
+   "fam": 3
+  },
+  {
+   "id": "temple_blocks",
+   "name": "Temple blocks",
+   "aliases": [
+    "temple block",
+    "Chinese temple blocks",
+    "skull blocks"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bell_tree",
+   "name": "Bell tree",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "mark_tree",
+   "name": "Mark tree",
+   "aliases": [
+    "chimes tree",
+    "bar chimes"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "crotales",
+   "name": "Crotales",
+   "aliases": [
+    "antique cymbals",
+    "crotale"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "flexatone",
+   "name": "Flexatone",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "tongue_drum",
+   "name": "Tongue drum",
+   "aliases": [
+    "steel tongue drum",
+    "tank drum",
+    "slit tongue drum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "slit_drum",
+   "name": "Slit drum",
+   "aliases": [
+    "log drum",
+    "slit gong",
+    "garamut",
+    "slit-drum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "teponaztli",
+   "name": "Teponaztli",
+   "aliases": [
+    "teponaztle",
+    "tunkul"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "huehuetl",
+   "name": "Huehuetl",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "quijada",
+   "name": "Quijada",
+   "aliases": [
+    "donkey jaw",
+    "jawbone of an ass",
+    "charrasca"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bones",
+   "name": "Bones",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "udu",
+   "name": "Udu",
+   "aliases": [
+    "ùdú",
+    "clay pot drum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ghatam",
+   "name": "Ghatam",
+   "aliases": [
+    "gatham"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mridangam",
+   "name": "Mridangam",
+   "aliases": [
+    "mridanga",
+    "mrdangam",
+    "mirutangam"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pakhawaj",
+   "name": "Pakhawaj",
+   "aliases": [
+    "pakhavaj",
+    "pakavaj"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dholak",
+   "name": "Dholak",
+   "aliases": [
+    "dholki"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "khol",
+   "name": "Khol",
+   "aliases": [
+    "khol drum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kanjira",
+   "name": "Kanjira",
+   "aliases": [
+    "khanjira",
+    "ganjira"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tavil",
+   "name": "Tavil",
+   "aliases": [
+    "thavil"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chenda",
+   "name": "Chenda",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "damaru",
+   "name": "Damaru",
+   "aliases": [
+    "damroo",
+    "damru"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nagara",
+   "name": "Nagara",
+   "aliases": [
+    "nagada",
+    "naqqara",
+    "nakkare",
+    "nagara drum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dhak",
+   "name": "Dhak",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "daf",
+   "name": "Daf",
+   "aliases": [
+    "daff"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tar_drum",
+   "name": "Tar drum",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bendir",
+   "name": "Bendir",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "riq",
+   "name": "Riq",
+   "aliases": [
+    "riqq",
+    "rik"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tombak",
+   "name": "Tombak",
+   "aliases": [
+    "zarb",
+    "tonbak",
+    "donbak"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "davul",
+   "name": "Davul",
+   "aliases": [
+    "tapan",
+    "tupan",
+    "tapan drum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "doira",
+   "name": "Doira",
+   "aliases": [
+    "dayereh",
+    "dayre",
+    "doyra"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "surdo",
+   "name": "Surdo",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "repinique",
+   "name": "Repinique",
+   "aliases": [
+    "repique",
+    "repenique"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "caixa",
+   "name": "Caixa",
+   "aliases": [
+    "caixa de guerra"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tamborim",
+   "name": "Tamborim",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "pandeiro",
+   "name": "Pandeiro",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "atabaque",
+   "name": "Atabaque",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "zabumba",
+   "name": "Zabumba",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "berimbau",
+   "name": "Berimbau",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "cuica",
+   "name": "Cuíca",
+   "aliases": [
+    "cuica",
+    "puita"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "reco_reco",
+   "name": "Reco-reco",
+   "aliases": [
+    "reco reco",
+    "raspador"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ganza",
+   "name": "Ganzá",
+   "aliases": [
+    "ganza",
+    "chocalho"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "caxixi",
+   "name": "Caxixi",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "shekere",
+   "name": "Shekere",
+   "aliases": [
+    "sekere",
+    "shekeré",
+    "axatse",
+    "chekeré",
+    "xequerê"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dunun",
+   "name": "Dunun",
+   "aliases": [
+    "dundun",
+    "doundoun",
+    "djun djun",
+    "dununba"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sabar",
+   "name": "Sabar",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bougarabou",
+   "name": "Bougarabou",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "balafon",
+   "name": "Balafon",
+   "aliases": [
+    "balafong",
+    "balaphone"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gyil",
+   "name": "Gyil",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "amadinda",
+   "name": "Amadinda",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "akadinda",
+   "name": "Akadinda",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ashiko",
+   "name": "Ashiko",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bata_drum",
+   "name": "Bata drum",
+   "aliases": [
+    "batá",
+    "bata",
+    "batá drums"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gankogui",
+   "name": "Gankogui",
+   "aliases": [
+    "double bell",
+    "gakogui"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kpanlogo",
+   "name": "Kpanlogo",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "tumba",
+   "name": "Tumba",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "quinto",
+   "name": "Quinto",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bombo_leguero",
+   "name": "Bombo legüero",
+   "aliases": [
+    "bombo leguero",
+    "legüero"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "caja_vallenata",
+   "name": "Caja vallenata",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "guacharaca",
+   "name": "Guacharaca",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "tambora",
+   "name": "Tambora",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "guira",
+   "name": "Güira",
+   "aliases": [
+    "dominican güira"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bucket_drum",
+   "name": "Bucket drum",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "rototom",
+   "name": "Rototom",
+   "aliases": [
+    "rototoms"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "octoban",
+   "name": "Octoban",
+   "aliases": [
+    "octobans"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "electronic_drums",
+   "name": "Electronic drums",
+   "aliases": [
+    "e-drums",
+    "electronic drum kit",
+    "electric drums",
+    "digital drums"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "drum_pad",
+   "name": "Drum pad",
+   "aliases": [
+    "practice pad",
+    "drum pads"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tabor",
+   "name": "Tabor",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "lambeg_drum",
+   "name": "Lambeg drum",
+   "aliases": [
+    "lambeg"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "carillon",
+   "name": "Carillon",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "church_bell",
+   "name": "Church bell",
+   "aliases": [
+    "church bells"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chimes",
+   "name": "Chimes",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "wind_gong",
+   "name": "Wind gong",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "opera_gong",
+   "name": "Opera gong",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "nipple_gong",
+   "name": "Nipple gong",
+   "aliases": [
+    "bossed gong",
+    "button gong"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "gender",
+   "name": "Gendèr",
+   "aliases": [
+    "gender"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "saron",
+   "name": "Saron",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bonang",
+   "name": "Bonang",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "kenong",
+   "name": "Kenong",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "kempul",
+   "name": "Kempul",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "gong_ageng",
+   "name": "Gong ageng",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "kendhang",
+   "name": "Kendhang",
+   "aliases": [
+    "kendang",
+    "kendhang"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "slenthem",
+   "name": "Slenthem",
+   "aliases": [
+    "slentem"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "demung",
+   "name": "Demung",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "gambang",
+   "name": "Gambang",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ceng_ceng",
+   "name": "Ceng-ceng",
+   "aliases": [
+    "ceng ceng"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "reyong",
+   "name": "Reyong",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "kulintang",
+   "name": "Kulintang",
+   "aliases": [
+    "kolintang",
+    "totobuang"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "agung",
+   "name": "Agung",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "angklung",
+   "name": "Angklung",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ranat_ek",
+   "name": "Ranat ek",
+   "aliases": [
+    "ranat",
+    "Thai xylophone"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "khong_wong",
+   "name": "Khong wong",
+   "aliases": [
+    "khong wong yai",
+    "gong circle"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ching",
+   "name": "Ching",
+   "aliases": [
+    "Thai finger cymbals"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "taphon",
+   "name": "Taphon",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "klong_yao",
+   "name": "Klong yao",
+   "aliases": [
+    "long drum"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rammana",
+   "name": "Rammana",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "kotsuzumi",
+   "name": "Kotsuzumi",
+   "aliases": [
+    "tsuzumi",
+    "ko-tsuzumi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "otsuzumi",
+   "name": "Ōtsuzumi",
+   "aliases": [
+    "otsuzumi",
+    "okawa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "shime_daiko",
+   "name": "Shime-daiko",
+   "aliases": [
+    "shime daiko",
+    "shimedaiko"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "odaiko",
+   "name": "Ōdaiko",
+   "aliases": [
+    "odaiko",
+    "o-daiko"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chu_daiko",
+   "name": "Chu-daiko",
+   "aliases": [
+    "nagado-daiko",
+    "nagado daiko",
+    "chudaiko"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kakko",
+   "name": "Kakko",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "mokugyo",
+   "name": "Mokugyo",
+   "aliases": [
+    "wooden fish",
+    "muyu",
+    "moktak"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hyoshigi",
+   "name": "Hyoshigi",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "kane",
+   "name": "Kane",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "janggu",
+   "name": "Janggu",
+   "aliases": [
+    "changgo",
+    "janggo",
+    "changgu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "buk",
+   "name": "Buk",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "kkwaenggwari",
+   "name": "Kkwaenggwari",
+   "aliases": [
+    "kkwaenggari"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jing",
+   "name": "Jing",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bianzhong",
+   "name": "Bianzhong",
+   "aliases": [
+    "chime bells"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bianqing",
+   "name": "Bianqing",
+   "aliases": [
+    "stone chimes",
+    "chime stones"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bangu",
+   "name": "Bangu",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "paigu",
+   "name": "Paigu",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "yunluo",
+   "name": "Yunluo",
+   "aliases": [
+    "cloud gongs"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chinese_cymbals",
+   "name": "Chinese cymbals",
+   "aliases": [
+    "bo cymbals",
+    "nao bo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "luo",
+   "name": "Luo",
+   "aliases": [
+    "Chinese gong",
+    "daluo",
+    "xiaoluo"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dagu",
+   "name": "Dagu",
+   "aliases": [
+    "Chinese drum",
+    "tanggu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "paiban",
+   "name": "Paiban",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "yangqin",
+   "name": "Yangqin",
+   "aliases": [
+    "Chinese hammered dulcimer"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "santoor",
+   "name": "Santoor",
+   "aliases": [
+    "santur"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cimbalom",
+   "name": "Cimbalom",
+   "aliases": [
+    "cimbálom",
+    "tsimbaly",
+    "ţambal",
+    "tympanon"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "khim",
+   "name": "Khim",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "finger_cymbals",
+   "name": "Finger cymbals",
+   "aliases": [
+    "zills",
+    "zils",
+    "sagat",
+    "zil"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "manjira",
+   "name": "Manjira",
+   "aliases": [
+    "manjeera",
+    "jhanj"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kartal",
+   "name": "Kartal",
+   "aliases": [
+    "khartal",
+    "chiplya"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tingsha",
+   "name": "Tingsha",
+   "aliases": [
+    "ting-sha"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "clapper",
+   "name": "Clapper",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "clapsticks",
+   "name": "Clapsticks",
+   "aliases": [
+    "music sticks",
+    "bilma"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lagerphone",
+   "name": "Lagerphone",
+   "aliases": [
+    "lagerphone",
+    "zob stick",
+    "monkey stick"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rhythm_sticks",
+   "name": "Rhythm sticks",
+   "aliases": [
+    "lummi sticks"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lithophone",
+   "name": "Lithophone",
+   "aliases": [
+    "stone xylophone",
+    "rock gong"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "waterphone",
+   "name": "Waterphone",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "boomwhackers",
+   "name": "Boomwhackers",
+   "aliases": [
+    "boomwhacker",
+    "tuned percussion tubes"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cajita",
+   "name": "Cajita",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bombo",
+   "name": "Bombo",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "chajchas",
+   "name": "Chajchas",
+   "aliases": [
+    "chajchas",
+    "goat hoof rattle",
+    "uña de cabra"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rattle",
+   "name": "Rattle",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "gourd_rattle",
+   "name": "Gourd rattle",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "shaman_drum",
+   "name": "Shaman drum",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "powwow_drum",
+   "name": "Powwow drum",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "water_drum",
+   "name": "Water drum",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "gong_drum",
+   "name": "Gong drum",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ocean_drum",
+   "name": "Ocean drum",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "spring_drum",
+   "name": "Spring drum",
+   "aliases": [
+    "thunder drum",
+    "thunder tube"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "brake_drum",
+   "name": "Brake drum",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "wind_machine",
+   "name": "Wind machine",
+   "aliases": [
+    "aeoliphone"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sistrum",
+   "name": "Sistrum",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "crotal_bell",
+   "name": "Crotal bell",
+   "aliases": [
+    "rumbler bell",
+    "crotal"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jingle_stick",
+   "name": "Jingle stick",
+   "aliases": [
+    "jingle-stick"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ankle_bells",
+   "name": "Ankle bells",
+   "aliases": [
+    "ghungroo",
+    "ghunghru",
+    "ghungru",
+    "salangai",
+    "dance bells"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kayamb",
+   "name": "Kayamb",
+   "aliases": [
+    "kayamb",
+    "kayamb",
+    "caiamba",
+    "kayamb"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "metallophone",
+   "name": "Metallophone",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bell_lyre",
+   "name": "Bell lyre",
+   "aliases": [
+    "glockenspiel lyre",
+    "marching bells"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jal_tarang",
+   "name": "Jal tarang",
+   "aliases": [
+    "jaltarang",
+    "jalatarangam"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chimta",
+   "name": "Chimta",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "gong_chime",
+   "name": "Gong chime",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "bedug",
+   "name": "Bedug",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "rebana",
+   "name": "Rebana",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "kompang",
+   "name": "Kompang",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "tifa",
+   "name": "Tifa",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "lali",
+   "name": "Lali",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "pahu",
+   "name": "Pahu",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ipu",
+   "name": "Ipu",
+   "aliases": [
+    "ipu heke"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "puniu",
+   "name": "Pūniu",
+   "aliases": [
+    "puniu"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "toere",
+   "name": "Tōere",
+   "aliases": [
+    "toere",
+    "to'ere"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pate",
+   "name": "Pate",
+   "aliases": [],
+   "fam": 2
+  },
+  {
+   "id": "ili_ili",
+   "name": "Ili ili",
+   "aliases": [
+    "ʻiliʻili",
+    "iliili"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "uli_uli",
+   "name": "Uli uli",
+   "aliases": [
+    "ʻulīʻulī",
+    "uliuli"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kala_au",
+   "name": "Kālaʻau",
+   "aliases": [
+    "kalaau"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "iya",
+   "name": "Iyá",
+   "aliases": [
+    "iya"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "itotele",
+   "name": "Itótele",
+   "aliases": [
+    "itotele"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "okonkolo",
+   "name": "Okónkolo",
+   "aliases": [
+    "okonkolo"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kenkeni",
+   "name": "Kenkeni",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sangban",
+   "name": "Sangban",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "krin",
+   "name": "Krin",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "atumpan",
+   "name": "Atumpan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "fontomfrom",
+   "name": "Fontomfrom",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kagan",
+   "name": "Kagan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kidi",
+   "name": "Kidi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sogo",
+   "name": "Sogo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ngoma",
+   "name": "Ngoma",
+   "aliases": [
+    "ngoma drum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kebero",
+   "name": "Kebero",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tbilat",
+   "name": "Tbilat",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "qraqeb",
+   "name": "Qraqeb",
+   "aliases": [
+    "krakebs",
+    "karkabou",
+    "krakeb"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mazhar",
+   "name": "Mazhar",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tabl",
+   "name": "Tabl",
+   "aliases": [
+    "tabl baladi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kos",
+   "name": "Kös",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kudum",
+   "name": "Kudüm",
+   "aliases": [
+    "kudum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dohol",
+   "name": "Dohol",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dammam",
+   "name": "Dammam",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mirwas",
+   "name": "Mirwas",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tympanum",
+   "name": "Tympanum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "crotalum",
+   "name": "Crotalum",
+   "aliases": [
+    "crotala"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "marching_tenors",
+   "name": "Marching tenors",
+   "aliases": [
+    "quads",
+    "quints",
+    "tom quads",
+    "multi-toms"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "piccolo_snare",
+   "name": "Piccolo snare",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tambourin_de_provence",
+   "name": "Tambourin de Provence",
+   "aliases": [
+    "tambourin provençal"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "zambomba",
+   "name": "Zambomba",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pandero",
+   "name": "Pandero",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pandeireta",
+   "name": "Pandeireta",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "txalaparta",
+   "name": "Txalaparta",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tobera",
+   "name": "Tobera",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "beben",
+   "name": "Bęben",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "buben",
+   "name": "Buben",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "treshchotka",
+   "name": "Treshchotka",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bubon",
+   "name": "Bubon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tulumbas",
+   "name": "Tulumbas",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nakers",
+   "name": "Nakers",
+   "aliases": [
+    "naker"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "timbrel",
+   "name": "Timbrel",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tabret",
+   "name": "Tabret",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kettle_gong",
+   "name": "Kettle gong",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "khanjari",
+   "name": "Khanjari",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "edakka",
+   "name": "Edakka",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "maddalam",
+   "name": "Maddalam",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "timila",
+   "name": "Timila",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "udukkai",
+   "name": "Udukkai",
+   "aliases": [
+    "udukku"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "thappu",
+   "name": "Thappu",
+   "aliases": [
+    "parai",
+    "parai drum",
+    "tappu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "urumi",
+   "name": "Urumi",
+   "aliases": [
+    "urumi melam"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "duggi",
+   "name": "Duggi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nal",
+   "name": "Nal",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pung",
+   "name": "Pung",
+   "aliases": [
+    "manipuri drum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dafli",
+   "name": "Dafli",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ghumot",
+   "name": "Ghumot",
+   "aliases": [
+    "ghumat"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tasha",
+   "name": "Tasha",
+   "aliases": [
+    "taasha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tumbaknari",
+   "name": "Tumbaknari",
+   "aliases": [
+    "tumbaknaer"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "madal",
+   "name": "Madal",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dhimay",
+   "name": "Dhimay",
+   "aliases": [
+    "dhimaya"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "damphu",
+   "name": "Damphu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ghanta",
+   "name": "Ghanta",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "nga",
+   "name": "Nga",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rolmo",
+   "name": "Rolmo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "silnyen",
+   "name": "Silnyen",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "drilbu",
+   "name": "Drilbu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tsuri_daiko",
+   "name": "Tsuri-daiko",
+   "aliases": [
+    "tsuri daiko"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "uchiwa_daiko",
+   "name": "Uchiwa daiko",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "binzasara",
+   "name": "Binzasara",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mokkin",
+   "name": "Mokkin",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pyeonjong",
+   "name": "Pyeonjong",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pyeongyeong",
+   "name": "Pyeongyeong",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bak",
+   "name": "Bak",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "fangxiang",
+   "name": "Fangxiang",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pengling",
+   "name": "Pengling",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "chap",
+   "name": "Chap",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "mong",
+   "name": "Mong",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "krap",
+   "name": "Krap",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "thon",
+   "name": "Thon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ranat_thum",
+   "name": "Ranat thum",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "khong_mon",
+   "name": "Khong mon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "skor",
+   "name": "Skor",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "roneat",
+   "name": "Roneat",
+   "aliases": [
+    "roneat ek"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kong_vong",
+   "name": "Kong vong",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "an_a",
+   "name": "Đàn đá",
+   "aliases": [
+    "dan da"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "trong",
+   "name": "Trống",
+   "aliases": [
+    "trong"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mo",
+   "name": "Mõ",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "senh_tien",
+   "name": "Sênh tiền",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "trung",
+   "name": "Trưng",
+   "aliases": [
+    "t'rưng"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pat_waing",
+   "name": "Pat waing",
+   "aliases": [
+    "patt waing"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kyi_waing",
+   "name": "Kyi waing",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "pattala",
+   "name": "Pattala",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kulintangan",
+   "name": "Kulintangan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gandingan",
+   "name": "Gandingan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "babendil",
+   "name": "Babendil",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "dabakan",
+   "name": "Dabakan",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "talempong",
+   "name": "Talempong",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gendang",
+   "name": "Gendang",
+   "aliases": [
+    "gendang melayu"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gendang_beleq",
+   "name": "Gendang beleq",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "trompong",
+   "name": "Trompong",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kempli",
+   "name": "Kempli",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kajar",
+   "name": "Kajar",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "jegog",
+   "name": "Jegog",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "rindik",
+   "name": "Rindik",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tingklik",
+   "name": "Tingklik",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "garantung",
+   "name": "Garantung",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kundu",
+   "name": "Kundu",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "atingting_kon",
+   "name": "Atingting kon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "apinti",
+   "name": "Apinti",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ilimba",
+   "name": "Ilimba",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "timbila",
+   "name": "Timbila",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "embaire",
+   "name": "Embaire",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "entenga",
+   "name": "Entenga",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "engalabi",
+   "name": "Engalabi",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gome",
+   "name": "Gome",
+   "aliases": [
+    "gome drum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "brekete",
+   "name": "Brekete",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "donno",
+   "name": "Donno",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "lunna",
+   "name": "Lunna",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "gungon",
+   "name": "Gungon",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "kashaka",
+   "name": "Kashaka",
+   "aliases": [
+    "kas kas",
+    "asalato"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "timbau",
+   "name": "Timbau",
+   "aliases": [
+    "timbal brasileiro"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rebolo",
+   "name": "Rebolo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tanta",
+   "name": "Tantã",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "afoxe",
+   "name": "Afoxé",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "matraca",
+   "name": "Matraca",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "alfaia",
+   "name": "Alfaia",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bumbo",
+   "name": "Bumbo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tambor_de_crioula",
+   "name": "Tambor de crioula",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "bongo_del_monte",
+   "name": "Bongó del monte",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cata",
+   "name": "Catá",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "guataca",
+   "name": "Guataca",
+   "aliases": [
+    "hoe blade"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "llamador",
+   "name": "Llamador",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tambor_alegre",
+   "name": "Tambor alegre",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "maracon",
+   "name": "Maracón",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "guasa",
+   "name": "Guasá",
+   "aliases": [
+    "guaza"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cununo",
+   "name": "Cununo",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "caja_chayera",
+   "name": "Caja chayera",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "wankara",
+   "name": "Wankara",
+   "aliases": [
+    "huancar",
+    "wancara"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tinya",
+   "name": "Tinya",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tarol",
+   "name": "Tarol",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "tun",
+   "name": "Tun",
+   "aliases": [
+    "tun drum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ayotl",
+   "name": "Ayotl",
+   "aliases": [
+    "turtle shell drum"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chicahuaztli",
+   "name": "Chicahuaztli",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "ayoyotes",
+   "name": "Ayoyotes",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "omichicahuaztli",
+   "name": "Omichicahuaztli",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "sonaja",
+   "name": "Sonaja",
+   "aliases": [
+    "sonajas"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tenabari",
+   "name": "Tenabari",
+   "aliases": [],
+   "fam": 1
+  },
+  {
+   "id": "cajon_de_rumba",
+   "name": "Cajón de rumba",
+   "aliases": [],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Piano",
+   "note": "a keyboard chordophone; its hammers sit behind keys, usually not counted"
+  },
+  {
+   "name": "Guitar",
+   "note": "plucked string instrument"
+  },
+  {
+   "name": "Bass guitar",
+   "note": "plucked string instrument"
+  },
+  {
+   "name": "Violin",
+   "note": "bowed string instrument"
+  },
+  {
+   "name": "Cello",
+   "note": "bowed string instrument"
+  },
+  {
+   "name": "Harp",
+   "note": "plucked string instrument"
+  },
+  {
+   "name": "Banjo",
+   "note": "plucked string instrument"
+  },
+  {
+   "name": "Ukulele",
+   "note": "plucked string instrument"
+  },
+  {
+   "name": "Sitar",
+   "note": "plucked string instrument"
+  },
+  {
+   "name": "Mandolin",
+   "note": "plucked string instrument"
+  },
+  {
+   "name": "Lute",
+   "note": "plucked string instrument"
+  },
+  {
+   "name": "Zither",
+   "note": "plucked string instrument"
+  },
+  {
+   "name": "Koto",
+   "note": "plucked string instrument"
+  },
+  {
+   "name": "Kora",
+   "note": "plucked string instrument"
+  },
+  {
+   "name": "Erhu",
+   "note": "bowed string instrument"
+  },
+  {
+   "name": "Flute",
+   "note": "wind instrument"
+  },
+  {
+   "name": "Recorder",
+   "note": "wind instrument"
+  },
+  {
+   "name": "Clarinet",
+   "note": "wind instrument"
+  },
+  {
+   "name": "Oboe",
+   "note": "wind instrument"
+  },
+  {
+   "name": "Bassoon",
+   "note": "wind instrument"
+  },
+  {
+   "name": "Saxophone",
+   "note": "wind instrument"
+  },
+  {
+   "name": "Trumpet",
+   "note": "brass instrument"
+  },
+  {
+   "name": "Trombone",
+   "note": "brass instrument"
+  },
+  {
+   "name": "Tuba",
+   "note": "brass instrument"
+  },
+  {
+   "name": "French horn",
+   "note": "brass instrument"
+  },
+  {
+   "name": "Bugle",
+   "note": "brass instrument"
+  },
+  {
+   "name": "Harmonica",
+   "note": "wind instrument"
+  },
+  {
+   "name": "Accordion",
+   "note": "wind instrument"
+  },
+  {
+   "name": "Bagpipes",
+   "note": "wind instrument"
+  },
+  {
+   "name": "Didgeridoo",
+   "note": "wind instrument"
+  },
+  {
+   "name": "Kazoo",
+   "note": "a mirliton, sung into"
+  },
+  {
+   "name": "Ocarina",
+   "note": "wind instrument"
+  },
+  {
+   "name": "Pan flute",
+   "note": "wind instrument"
+  },
+  {
+   "name": "Whistle",
+   "note": "wind instrument"
+  },
+  {
+   "name": "Jug",
+   "note": "blown wind instrument"
+  },
+  {
+   "name": "Conch",
+   "note": "blown wind instrument"
+  },
+  {
+   "name": "Bullroarer",
+   "note": "a whirled aerophone, not struck"
+  },
+  {
+   "name": "Organ",
+   "note": "keyboard wind instrument"
+  },
+  {
+   "name": "Synthesizer",
+   "note": "electronic keyboard"
+  },
+  {
+   "name": "Keyboard",
+   "note": "electronic keyboard"
+  },
+  {
+   "name": "Theremin",
+   "note": "electronic instrument"
+  },
+  {
+   "name": "Drum machine",
+   "note": "electronic sequencer, not struck"
+  },
+  {
+   "name": "Turntable",
+   "note": "not an instrument struck by hand"
+  },
+  {
+   "name": "Music box",
+   "note": "plucked comb, not struck by a player"
+  },
+  {
+   "name": "Glass harmonica",
+   "note": "played by rubbing glass with wet fingers"
+  },
+  {
+   "name": "Musical saw",
+   "note": "usually bowed"
+  },
+  {
+   "name": "Washtub bass",
+   "note": "plucked string instrument"
+  },
+  {
+   "name": "Diddley bow",
+   "note": "plucked or slid string instrument"
+  },
+  {
+   "name": "Drumstick",
+   "note": "a beater, not an instrument"
+  },
+  {
+   "name": "Drumsticks",
+   "note": "beaters, not an instrument"
+  },
+  {
+   "name": "Mallet",
+   "note": "a beater, not an instrument"
+  },
+  {
+   "name": "Brushes",
+   "note": "beaters, not an instrument"
+  },
+  {
+   "name": "Drum stool",
+   "note": "furniture"
+  },
+  {
+   "name": "Drum throne",
+   "note": "furniture"
+  },
+  {
+   "name": "Metronome",
+   "note": "a timing device"
+  },
+  {
+   "name": "Hand clap",
+   "note": "body action, not an instrument"
+  },
+  {
+   "name": "Clapping",
+   "note": "body action, not an instrument"
+  },
+  {
+   "name": "Snapping",
+   "note": "body action, not an instrument"
+  },
+  {
+   "name": "Beatbox",
+   "note": "vocal, not an instrument"
+  },
+  {
+   "name": "Tap shoes",
+   "note": "footwear"
+  },
+  {
+   "name": "Drummer",
+   "note": "a person"
+  },
+  {
+   "name": "Percussion",
+   "note": "the category itself"
+  },
+  {
+   "name": "Rhythm",
+   "note": "a concept"
+  },
+  {
+   "name": "Beat",
+   "note": "a concept"
+  },
+  {
+   "name": "Gong Show",
+   "note": "a TV show"
+  },
+  {
+   "name": "Doorbell",
+   "note": "not a musical instrument"
+  },
+  {
+   "name": "Bell pepper",
+   "note": "a vegetable"
+  },
+  {
+   "name": "Tympanic membrane",
+   "note": "eardrum, not an instrument"
+  },
+  {
+   "name": "Eardrum",
+   "note": "part of the ear"
+  },
+  {
+   "name": "Oil drum",
+   "note": "a container"
+  },
+  {
+   "name": "Barrel",
+   "note": "a container"
+  },
+  {
+   "name": "Typewriter",
+   "note": "an office machine"
+  },
+  {
+   "name": "Lyre",
+   "note": "plucked string instrument"
+  },
+  {
+   "name": "Harpsichord",
+   "note": "plucked keyboard instrument"
+  },
+  {
+   "name": "Clavichord",
+   "note": "keyboard instrument"
+  },
+  {
+   "name": "Dulcimer",
+   "note": "the Appalachian dulcimer is plucked; the hammered dulcimer is struck"
+  },
+  {
+   "name": "Steel guitar",
+   "note": "plucked string instrument"
+  },
+  {
+   "name": "Balalaika",
+   "note": "plucked string instrument"
+  },
+  {
+   "name": "Bouzouki",
+   "note": "plucked string instrument"
+  },
+  {
+   "name": "Oud",
+   "note": "plucked string instrument"
+  },
+  {
+   "name": "Shamisen",
+   "note": "plucked string instrument"
+  },
+  {
+   "name": "Pipa",
+   "note": "plucked string instrument"
+  },
+  {
+   "name": "Guzheng",
+   "note": "plucked string instrument"
+  },
+  {
+   "name": "Veena",
+   "note": "plucked string instrument"
+  },
+  {
+   "name": "Sarangi",
+   "note": "bowed string instrument"
+  },
+  {
+   "name": "Shehnai",
+   "note": "wind instrument"
+  },
+  {
+   "name": "Bansuri",
+   "note": "wind instrument"
+  },
+  {
+   "name": "Shakuhachi",
+   "note": "wind instrument"
+  },
+  {
+   "name": "Melodica",
+   "note": "wind instrument"
+  },
+  {
+   "name": "Harmonium",
+   "note": "wind instrument"
+  },
+  {
+   "name": "Concertina",
+   "note": "wind instrument"
+  },
+  {
+   "name": "Vuvuzela",
+   "note": "wind instrument"
+  },
+  {
+   "name": "Fife",
+   "note": "wind instrument"
+  },
+  {
+   "name": "Piccolo",
+   "note": "wind instrument"
+  },
+  {
+   "name": "Tin whistle",
+   "note": "wind instrument"
+  },
+  {
+   "name": "Gong kebyar",
+   "note": "a gamelan style, not an instrument"
+  },
+  {
+   "name": "Drum and bass",
+   "note": "a music genre"
+  },
+  {
+   "name": "Marching band",
+   "note": "an ensemble"
+  },
+  {
+   "name": "Orchestra",
+   "note": "an ensemble"
+  },
+  {
+   "name": "Drumline",
+   "note": "an ensemble"
+  },
+  {
+   "name": "Steel band",
+   "note": "an ensemble"
+  },
+  {
+   "name": "Taiko ensemble",
+   "note": "an ensemble"
+  },
+  {
+   "name": "Kettle",
+   "note": "a cooking vessel"
+  },
+  {
+   "name": "Pots and pans",
+   "note": "kitchenware"
+  },
+  {
+   "name": "Timbaland",
+   "note": "a producer"
+  },
+  {
+   "name": "Cymbalta",
+   "note": "a medication"
+  },
+  {
+   "name": "Tambura",
+   "note": "a drone lute, plucked"
+  },
+  {
+   "name": "Tanpura",
+   "note": "a drone lute, plucked"
+  },
+  {
+   "name": "Snare trap",
+   "note": "not an instrument"
+  },
+  {
+   "name": "Metallica",
+   "note": "a band"
+  },
+  {
+   "name": "Glockenspiel bar",
+   "note": "a part"
+  },
+  {
+   "name": "Drum head",
+   "note": "a part of a drum"
+  },
+  {
+   "name": "Drumhead",
+   "note": "a part of a drum"
+  },
+  {
+   "name": "Cymbal stand",
+   "note": "hardware"
+  },
+  {
+   "name": "Hi-hat stand",
+   "note": "hardware"
+  },
+  {
+   "name": "Bass pedal",
+   "note": "hardware"
+  },
+  {
+   "name": "Drum pedal",
+   "note": "hardware"
+  },
+  {
+   "name": "Tambourine man",
+   "note": "a song"
+  }
+ ],
+ "unsure": [
+  "Gamelan (an ensemble of percussion instruments, not a single instrument)",
+  "Kalimba (plucked lamellophone, often grouped with percussion)",
+  "Mbira (plucked lamellophone, often grouped with percussion)",
+  "Thumb piano",
+  "Jaw harp (plucked)",
+  "Morsing (plucked jaw harp in Carnatic percussion ensembles)",
+  "Piano (struck strings via hammers)",
+  "Marímbula (plucked lamellophone box)",
+  "Musical saw (sometimes struck)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_percussion_instruments",
+  "https://en.wikipedia.org/wiki/Percussion_instrument"
+ ]
+}

@@ -1,0 +1,1149 @@
+{
+ "promptId": "european_country",
+ "entries": [
+  {
+   "id": "france",
+   "name": "France",
+   "aliases": [
+    "Francia",
+    "Frankreich",
+    "França",
+    "Republique francaise"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "germany",
+   "name": "Germany",
+   "aliases": [
+    "Deutschland",
+    "Allemagne",
+    "Alemania",
+    "Germania",
+    "Alemanha",
+    "Federal Republic of Germany",
+    "Niemcy"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "italy",
+   "name": "Italy",
+   "aliases": [
+    "Italia",
+    "Italie",
+    "Italien",
+    "Italian Republic"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "spain",
+   "name": "Spain",
+   "aliases": [
+    "España",
+    "Espagne",
+    "Spanien",
+    "Spagna",
+    "Espanha",
+    "Kingdom of Spain"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "united_kingdom",
+   "name": "United Kingdom",
+   "aliases": [
+    "UK",
+    "Great Britain",
+    "Britain",
+    "United Kingdom of Great Britain and Northern Ireland",
+    "Reino Unido",
+    "Royaume-Uni",
+    "Vereinigtes Königreich",
+    "Regno Unito",
+    "GB",
+    "Grande-Bretagne",
+    "Gran Bretaña",
+    "Großbritannien"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "portugal",
+   "name": "Portugal",
+   "aliases": [
+    "Portuguese Republic",
+    "Portogallo"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "netherlands",
+   "name": "Netherlands",
+   "aliases": [
+    "Holland",
+    "The Netherlands",
+    "Nederland",
+    "Pays-Bas",
+    "Países Bajos",
+    "Niederlande",
+    "Paesi Bassi",
+    "Holanda",
+    "Países Baixos",
+    "Olanda",
+    "Hollande"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "belgium",
+   "name": "Belgium",
+   "aliases": [
+    "Belgique",
+    "België",
+    "Belgien",
+    "Bélgica",
+    "Belgio"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "switzerland",
+   "name": "Switzerland",
+   "aliases": [
+    "Schweiz",
+    "Suisse",
+    "Svizzera",
+    "Suiza",
+    "Suíça",
+    "Helvetia",
+    "Swiss Confederation",
+    "Confoederatio Helvetica"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "austria",
+   "name": "Austria",
+   "aliases": [
+    "Österreich",
+    "Autriche"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "greece",
+   "name": "Greece",
+   "aliases": [
+    "Hellas",
+    "Ellada",
+    "Hellenic Republic",
+    "Grecia",
+    "Grèce",
+    "Griechenland"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "poland",
+   "name": "Poland",
+   "aliases": [
+    "Polska",
+    "Pologne",
+    "Polen",
+    "Polonia"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "sweden",
+   "name": "Sweden",
+   "aliases": [
+    "Sverige",
+    "Suède",
+    "Schweden",
+    "Suecia",
+    "Svezia"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "norway",
+   "name": "Norway",
+   "aliases": [
+    "Norge",
+    "Noreg",
+    "Norvège",
+    "Norwegen",
+    "Noruega",
+    "Norvegia"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "denmark",
+   "name": "Denmark",
+   "aliases": [
+    "Danmark",
+    "Danemark",
+    "Dinamarca",
+    "Danimarca"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "finland",
+   "name": "Finland",
+   "aliases": [
+    "Suomi",
+    "Finlande",
+    "Finnland",
+    "Finlandia"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "ireland",
+   "name": "Ireland",
+   "aliases": [
+    "Republic of Ireland",
+    "Éire",
+    "Irlande",
+    "Irland",
+    "Irlanda"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "russia",
+   "name": "Russia",
+   "aliases": [
+    "Russian Federation",
+    "Rossiya",
+    "Rossija",
+    "Rusia",
+    "Russie",
+    "Russland"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "ukraine",
+   "name": "Ukraine",
+   "aliases": [
+    "Ukraina",
+    "Ucrania",
+    "Ucraina"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "iceland",
+   "name": "Iceland",
+   "aliases": [
+    "Ísland",
+    "Islande",
+    "Islandia",
+    "Islanda"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "czech_republic",
+   "name": "Czech Republic",
+   "aliases": [
+    "Czechia",
+    "Česko",
+    "Česká republika",
+    "Tschechien",
+    "Tchéquie",
+    "República Checa",
+    "Chequia",
+    "Repubblica Ceca",
+    "Cechia",
+    "República Tcheca"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "slovakia",
+   "name": "Slovakia",
+   "aliases": [
+    "Slovensko",
+    "Slovak Republic",
+    "Slowakei",
+    "Slovaquie",
+    "Eslovaquia",
+    "Slovacchia"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "hungary",
+   "name": "Hungary",
+   "aliases": [
+    "Magyarország",
+    "Ungarn",
+    "Hongrie",
+    "Hungría",
+    "Ungheria"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "romania",
+   "name": "Romania",
+   "aliases": [
+    "Rumania",
+    "Rumänien",
+    "Roumanie",
+    "Romênia"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bulgaria",
+   "name": "Bulgaria",
+   "aliases": [
+    "Bulgarie",
+    "Bulgarien"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "croatia",
+   "name": "Croatia",
+   "aliases": [
+    "Hrvatska",
+    "Kroatien",
+    "Croatie",
+    "Croacia",
+    "Croazia"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "serbia",
+   "name": "Serbia",
+   "aliases": [
+    "Srbija",
+    "Serbien",
+    "Serbie",
+    "Sérvia"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "turkey",
+   "name": "Turkey",
+   "aliases": [
+    "Türkiye",
+    "Turquie",
+    "Türkei",
+    "Turquía",
+    "Turchia",
+    "Republic of Turkey"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "albania",
+   "name": "Albania",
+   "aliases": [
+    "Shqipëria",
+    "Albanien",
+    "Albanie"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "luxembourg",
+   "name": "Luxembourg",
+   "aliases": [
+    "Luxemburg",
+    "Lëtzebuerg",
+    "Luxemburgo",
+    "Lussemburgo"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "monaco",
+   "name": "Monaco",
+   "aliases": [
+    "Principality of Monaco",
+    "Principauté de Monaco"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "vatican_city",
+   "name": "Vatican City",
+   "aliases": [
+    "Vatican",
+    "Holy See",
+    "Vatican City State",
+    "Città del Vaticano",
+    "Ciudad del Vaticano",
+    "Vaticano",
+    "Vatikanstadt",
+    "Vatikan",
+    "Cité du Vatican",
+    "Status Civitatis Vaticanae"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "malta",
+   "name": "Malta",
+   "aliases": [
+    "Repubblika ta' Malta",
+    "Malte"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cyprus",
+   "name": "Cyprus",
+   "aliases": [
+    "Kypros",
+    "Kıbrıs",
+    "Kibris",
+    "Chypre",
+    "Zypern",
+    "Chipre",
+    "Cipro",
+    "Republic of Cyprus"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "estonia",
+   "name": "Estonia",
+   "aliases": [
+    "Eesti",
+    "Estland",
+    "Estonie"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "latvia",
+   "name": "Latvia",
+   "aliases": [
+    "Latvija",
+    "Lettland",
+    "Lettonie",
+    "Letonia",
+    "Lettonia"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lithuania",
+   "name": "Lithuania",
+   "aliases": [
+    "Lietuva",
+    "Litauen",
+    "Lituanie",
+    "Lituania"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "belarus",
+   "name": "Belarus",
+   "aliases": [
+    "Belorussia",
+    "Byelorussia",
+    "Belarussia",
+    "Bielorussia",
+    "White Russia",
+    "Weißrussland",
+    "Weissrussland",
+    "Biélorussie",
+    "Bielorrusia",
+    "Bielorrússia",
+    "Belorus",
+    "Bielarus"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "moldova",
+   "name": "Moldova",
+   "aliases": [
+    "Republic of Moldova",
+    "Moldavie",
+    "Moldávia"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "slovenia",
+   "name": "Slovenia",
+   "aliases": [
+    "Slovenija",
+    "Slowenien",
+    "Slovénie",
+    "Eslovenia"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bosnia_and_herzegovina",
+   "name": "Bosnia and Herzegovina",
+   "aliases": [
+    "Bosnia",
+    "Bosnia-Herzegovina",
+    "BiH",
+    "Bosna i Hercegovina",
+    "Bosnia and Hercegovina",
+    "Bosnien und Herzegowina",
+    "Bosnie-Herzégovine",
+    "Bosnia y Herzegovina",
+    "Bósnia e Herzegovina",
+    "Bosnia ed Erzegovina"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "montenegro",
+   "name": "Montenegro",
+   "aliases": [
+    "Crna Gora"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "north_macedonia",
+   "name": "North Macedonia",
+   "aliases": [
+    "Macedonia",
+    "Republic of North Macedonia",
+    "FYROM",
+    "Former Yugoslav Republic of Macedonia",
+    "Severna Makedonija",
+    "Nordmazedonien",
+    "Macédoine du Nord",
+    "Macedonia del Norte",
+    "Macedônia do Norte",
+    "Macedonia del Nord",
+    "Republic of Macedonia"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "georgia",
+   "name": "Georgia",
+   "aliases": [
+    "Sakartvelo",
+    "Géorgie",
+    "Georgien"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "armenia",
+   "name": "Armenia",
+   "aliases": [
+    "Hayastan",
+    "Arménie",
+    "Armenien"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "azerbaijan",
+   "name": "Azerbaijan",
+   "aliases": [
+    "Azerbaycan",
+    "Azərbaycan",
+    "Azerbaidjan",
+    "Aserbaidschan",
+    "Azerbaiyán",
+    "Azerbaigian",
+    "Azerbaijão"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kazakhstan",
+   "name": "Kazakhstan",
+   "aliases": [
+    "Kazakstan",
+    "Qazaqstan",
+    "Kasachstan",
+    "Kazajistán",
+    "Kazajstán",
+    "Kazakistan",
+    "Cazaquistão"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "andorra",
+   "name": "Andorra",
+   "aliases": [
+    "Principality of Andorra",
+    "Andorre"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "liechtenstein",
+   "name": "Liechtenstein",
+   "aliases": [
+    "Principality of Liechtenstein",
+    "Lichtenstein"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "san_marino",
+   "name": "San Marino",
+   "aliases": [
+    "Republic of San Marino",
+    "Saint-Marin",
+    "Most Serene Republic of San Marino"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kosovo",
+   "name": "Kosovo",
+   "aliases": [
+    "Kosova",
+    "Republic of Kosovo",
+    "Kosovë"
+   ],
+   "fam": 2
+  }
+ ],
+ "rejects": [
+  {
+   "name": "England",
+   "note": "constituent country of the UK, not sovereign"
+  },
+  {
+   "name": "Scotland",
+   "note": "constituent country of the UK, not sovereign"
+  },
+  {
+   "name": "Wales",
+   "note": "constituent country of the UK, not sovereign"
+  },
+  {
+   "name": "Northern Ireland",
+   "note": "part of the UK, not sovereign"
+  },
+  {
+   "name": "Greenland",
+   "note": "autonomous territory of Denmark; geographically North America"
+  },
+  {
+   "name": "Faroe Islands",
+   "note": "self-governing territory of Denmark"
+  },
+  {
+   "name": "Gibraltar",
+   "note": "British Overseas Territory"
+  },
+  {
+   "name": "Isle of Man",
+   "note": "Crown Dependency, not sovereign"
+  },
+  {
+   "name": "Jersey",
+   "note": "Crown Dependency, not sovereign"
+  },
+  {
+   "name": "Guernsey",
+   "note": "Crown Dependency, not sovereign"
+  },
+  {
+   "name": "Channel Islands",
+   "note": "Crown Dependencies, not sovereign"
+  },
+  {
+   "name": "Åland",
+   "note": "autonomous region of Finland"
+  },
+  {
+   "name": "Aland Islands",
+   "note": "autonomous region of Finland"
+  },
+  {
+   "name": "Svalbard",
+   "note": "Norwegian archipelago"
+  },
+  {
+   "name": "Catalonia",
+   "note": "region of Spain"
+  },
+  {
+   "name": "Basque Country",
+   "note": "region of Spain and France"
+  },
+  {
+   "name": "Galicia",
+   "note": "region of Spain"
+  },
+  {
+   "name": "Andalusia",
+   "note": "region of Spain"
+  },
+  {
+   "name": "Bavaria",
+   "note": "German state"
+  },
+  {
+   "name": "Prussia",
+   "note": "historical state, no longer exists"
+  },
+  {
+   "name": "Corsica",
+   "note": "French island"
+  },
+  {
+   "name": "Sicily",
+   "note": "Italian region"
+  },
+  {
+   "name": "Sardinia",
+   "note": "Italian region"
+  },
+  {
+   "name": "Crete",
+   "note": "Greek island"
+  },
+  {
+   "name": "Brittany",
+   "note": "French region"
+  },
+  {
+   "name": "Normandy",
+   "note": "French region"
+  },
+  {
+   "name": "Flanders",
+   "note": "region of Belgium"
+  },
+  {
+   "name": "Wallonia",
+   "note": "region of Belgium"
+  },
+  {
+   "name": "Tyrol",
+   "note": "region of Austria and Italy"
+  },
+  {
+   "name": "Transylvania",
+   "note": "region of Romania"
+  },
+  {
+   "name": "Bohemia",
+   "note": "region of the Czech Republic"
+  },
+  {
+   "name": "Moravia",
+   "note": "region of the Czech Republic"
+  },
+  {
+   "name": "Lapland",
+   "note": "region, not a country"
+  },
+  {
+   "name": "Scandinavia",
+   "note": "region, not a country"
+  },
+  {
+   "name": "Balkans",
+   "note": "region, not a country"
+  },
+  {
+   "name": "Baltics",
+   "note": "region, not a country"
+  },
+  {
+   "name": "Benelux",
+   "note": "grouping of countries"
+  },
+  {
+   "name": "Iberia",
+   "note": "peninsula, not a country"
+  },
+  {
+   "name": "Europe",
+   "note": "continent, not a country"
+  },
+  {
+   "name": "European Union",
+   "note": "union of countries, not a country"
+  },
+  {
+   "name": "EU",
+   "note": "union of countries, not a country"
+  },
+  {
+   "name": "Crimea",
+   "note": "peninsula, disputed territory"
+  },
+  {
+   "name": "Siberia",
+   "note": "region of Russia"
+  },
+  {
+   "name": "Chechnya",
+   "note": "Russian republic"
+  },
+  {
+   "name": "Kaliningrad",
+   "note": "Russian exclave"
+  },
+  {
+   "name": "Tatarstan",
+   "note": "Russian republic"
+  },
+  {
+   "name": "Dagestan",
+   "note": "Russian republic"
+  },
+  {
+   "name": "Abkhazia",
+   "note": "breakaway region, largely unrecognized"
+  },
+  {
+   "name": "South Ossetia",
+   "note": "breakaway region, largely unrecognized"
+  },
+  {
+   "name": "Transnistria",
+   "note": "breakaway region of Moldova, unrecognized"
+  },
+  {
+   "name": "Northern Cyprus",
+   "note": "recognized only by Turkey"
+  },
+  {
+   "name": "Nagorno-Karabakh",
+   "note": "former breakaway region, dissolved"
+  },
+  {
+   "name": "Artsakh",
+   "note": "former breakaway region, dissolved"
+  },
+  {
+   "name": "Republika Srpska",
+   "note": "entity within Bosnia and Herzegovina"
+  },
+  {
+   "name": "Madeira",
+   "note": "Portuguese autonomous region"
+  },
+  {
+   "name": "Azores",
+   "note": "Portuguese autonomous region"
+  },
+  {
+   "name": "Canary Islands",
+   "note": "Spanish autonomous community"
+  },
+  {
+   "name": "Balearic Islands",
+   "note": "Spanish autonomous community"
+  },
+  {
+   "name": "Sealand",
+   "note": "micronation, not a recognized country"
+  },
+  {
+   "name": "Seborga",
+   "note": "micronation"
+  },
+  {
+   "name": "Sovereign Military Order of Malta",
+   "note": "sovereign entity without territory, not a country"
+  },
+  {
+   "name": "Yugoslavia",
+   "note": "former country, dissolved"
+  },
+  {
+   "name": "Czechoslovakia",
+   "note": "former country, dissolved"
+  },
+  {
+   "name": "Soviet Union",
+   "note": "former country, dissolved"
+  },
+  {
+   "name": "USSR",
+   "note": "former country, dissolved"
+  },
+  {
+   "name": "East Germany",
+   "note": "former country"
+  },
+  {
+   "name": "West Germany",
+   "note": "former country"
+  },
+  {
+   "name": "Serbia and Montenegro",
+   "note": "former country, split 2006"
+  },
+  {
+   "name": "Austria-Hungary",
+   "note": "former empire"
+  },
+  {
+   "name": "Ottoman Empire",
+   "note": "former empire"
+  },
+  {
+   "name": "Holy Roman Empire",
+   "note": "former empire"
+  },
+  {
+   "name": "Byzantine Empire",
+   "note": "former empire"
+  },
+  {
+   "name": "Roman Empire",
+   "note": "former empire"
+  },
+  {
+   "name": "Kingdom of the Two Sicilies",
+   "note": "former kingdom"
+  },
+  {
+   "name": "Venice",
+   "note": "city; former republic"
+  },
+  {
+   "name": "Burgundy",
+   "note": "French region, former duchy"
+  },
+  {
+   "name": "Livonia",
+   "note": "historical region"
+  },
+  {
+   "name": "Courland",
+   "note": "historical region"
+  },
+  {
+   "name": "Israel",
+   "note": "in Asia (Middle East)"
+  },
+  {
+   "name": "Lebanon",
+   "note": "in Asia (Middle East)"
+  },
+  {
+   "name": "Syria",
+   "note": "in Asia (Middle East)"
+  },
+  {
+   "name": "Iran",
+   "note": "in Asia"
+  },
+  {
+   "name": "Iraq",
+   "note": "in Asia"
+  },
+  {
+   "name": "Jordan",
+   "note": "in Asia"
+  },
+  {
+   "name": "Egypt",
+   "note": "in Africa (and Sinai in Asia)"
+  },
+  {
+   "name": "Morocco",
+   "note": "in Africa"
+  },
+  {
+   "name": "Algeria",
+   "note": "in Africa"
+  },
+  {
+   "name": "Tunisia",
+   "note": "in Africa"
+  },
+  {
+   "name": "Libya",
+   "note": "in Africa"
+  },
+  {
+   "name": "Uzbekistan",
+   "note": "in Central Asia"
+  },
+  {
+   "name": "Turkmenistan",
+   "note": "in Central Asia"
+  },
+  {
+   "name": "Kyrgyzstan",
+   "note": "in Central Asia"
+  },
+  {
+   "name": "Tajikistan",
+   "note": "in Central Asia"
+  },
+  {
+   "name": "Mongolia",
+   "note": "in Asia"
+  },
+  {
+   "name": "China",
+   "note": "in Asia"
+  },
+  {
+   "name": "Japan",
+   "note": "in Asia"
+  },
+  {
+   "name": "India",
+   "note": "in Asia"
+  },
+  {
+   "name": "Canada",
+   "note": "in North America"
+  },
+  {
+   "name": "United States",
+   "note": "in North America"
+  },
+  {
+   "name": "USA",
+   "note": "in North America"
+  },
+  {
+   "name": "Australia",
+   "note": "in Oceania (often confused with Austria)"
+  },
+  {
+   "name": "Brazil",
+   "note": "in South America"
+  },
+  {
+   "name": "Argentina",
+   "note": "in South America"
+  },
+  {
+   "name": "Mexico",
+   "note": "in North America"
+  },
+  {
+   "name": "Saudi Arabia",
+   "note": "in Asia"
+  },
+  {
+   "name": "Palestine",
+   "note": "in Asia"
+  },
+  {
+   "name": "Afghanistan",
+   "note": "in Asia"
+  },
+  {
+   "name": "Pakistan",
+   "note": "in Asia"
+  },
+  {
+   "name": "New Zealand",
+   "note": "in Oceania"
+  },
+  {
+   "name": "South Africa",
+   "note": "in Africa"
+  },
+  {
+   "name": "London",
+   "note": "city, not a country"
+  },
+  {
+   "name": "Paris",
+   "note": "city, not a country"
+  },
+  {
+   "name": "Rome",
+   "note": "city, not a country"
+  },
+  {
+   "name": "Berlin",
+   "note": "city, not a country"
+  },
+  {
+   "name": "Madrid",
+   "note": "city, not a country"
+  },
+  {
+   "name": "Amsterdam",
+   "note": "city, not a country"
+  },
+  {
+   "name": "Vienna",
+   "note": "city, not a country"
+  },
+  {
+   "name": "Prague",
+   "note": "city, not a country"
+  },
+  {
+   "name": "Istanbul",
+   "note": "city, not a country"
+  },
+  {
+   "name": "Moscow",
+   "note": "city, not a country"
+  },
+  {
+   "name": "Athens",
+   "note": "city, not a country"
+  },
+  {
+   "name": "Dublin",
+   "note": "city, not a country"
+  },
+  {
+   "name": "Lisbon",
+   "note": "city, not a country"
+  },
+  {
+   "name": "Brussels",
+   "note": "city, not a country"
+  },
+  {
+   "name": "Geneva",
+   "note": "city, not a country"
+  },
+  {
+   "name": "Monte Carlo",
+   "note": "district of Monaco, not a country"
+  },
+  {
+   "name": "Macedon",
+   "note": "ancient kingdom"
+  },
+  {
+   "name": "Iberian Peninsula",
+   "note": "peninsula"
+  },
+  {
+   "name": "Gaul",
+   "note": "ancient region"
+  }
+ ],
+ "unsure": [
+  "Kosovo (partially recognized; kept as an entry)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_sovereign_states_and_dependent_territories_in_Europe",
+  "https://en.wikipedia.org/wiki/Transcontinental_country"
+ ]
+}

@@ -1,0 +1,4210 @@
+{
+ "promptId": "butterfly_moth",
+ "entries": [
+  {
+   "id": "monarch_butterfly",
+   "name": "Monarch butterfly",
+   "aliases": [
+    "Monarch",
+    "Danaus plexippus",
+    "Wanderer",
+    "mariposa monarca",
+    "monarque",
+    "Monarchfalter",
+    "monarca"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "swallowtail",
+   "name": "Swallowtail",
+   "aliases": [
+    "Swallowtail butterfly",
+    "Papilionidae",
+    "Papilionid"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "painted_lady",
+   "name": "Painted lady",
+   "aliases": [
+    "Vanessa cardui",
+    "Painted lady butterfly",
+    "Distelfalter",
+    "Belle-Dame",
+    "vanesa de los cardos"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "luna_moth",
+   "name": "Luna moth",
+   "aliases": [
+    "Actias luna",
+    "American moon moth"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "red_admiral",
+   "name": "Red admiral",
+   "aliases": [
+    "Vanessa atalanta",
+    "Red admirable",
+    "Vulcain",
+    "Admiral butterfly",
+    "Red admiral butterfly"
+   ],
+   "fam": 5
+  },
+  {
+   "id": "cabbage_white",
+   "name": "Cabbage white",
+   "aliases": [
+    "Small white",
+    "Pieris rapae",
+    "Small cabbage white",
+    "Cabbage white butterfly",
+    "Imported cabbageworm butterfly",
+    "Kleiner Kohlweißling",
+    "piéride de la rave"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "atlas_moth",
+   "name": "Atlas moth",
+   "aliases": [
+    "Attacus atlas",
+    "Atlas silk moth"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "silkworm_moth",
+   "name": "Silkworm moth",
+   "aliases": [
+    "Silk moth",
+    "Bombyx mori",
+    "Domestic silk moth",
+    "Silkworm",
+    "Mulberry silkworm",
+    "Seidenspinner",
+    "gusano de seda",
+    "ver à soie"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "peacock_butterfly",
+   "name": "Peacock butterfly",
+   "aliases": [
+    "European peacock",
+    "Aglais io",
+    "Inachis io",
+    "Tagpfauenauge",
+    "paon-du-jour"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "blue_morpho",
+   "name": "Blue morpho",
+   "aliases": [
+    "Morpho peleides",
+    "Peleides blue morpho",
+    "Common morpho"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "viceroy",
+   "name": "Viceroy",
+   "aliases": [
+    "Limenitis archippus",
+    "Viceroy butterfly"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "hawk_moth",
+   "name": "Hawk moth",
+   "aliases": [
+    "Sphinx moth",
+    "Sphingidae",
+    "Sphingid",
+    "Hornworm moth"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "gypsy_moth",
+   "name": "Gypsy moth",
+   "aliases": [
+    "Spongy moth",
+    "Lymantria dispar",
+    "LDD moth",
+    "European gypsy moth"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "death_s_head_hawkmoth",
+   "name": "Death's-head hawkmoth",
+   "aliases": [
+    "Death's head moth",
+    "Acherontia atropos",
+    "Totenkopfschwärmer"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "eastern_tiger_swallowtail",
+   "name": "Eastern tiger swallowtail",
+   "aliases": [
+    "Tiger swallowtail",
+    "Papilio glaucus",
+    "Eastern tiger swallowtail butterfly"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "clothes_moth",
+   "name": "Clothes moth",
+   "aliases": [
+    "Common clothes moth",
+    "Webbing clothes moth",
+    "Tineola bisselliella",
+    "Kleidermotte",
+    "polilla de la ropa"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "tiger_moth",
+   "name": "Tiger moth",
+   "aliases": [
+    "Arctiinae",
+    "Arctiid",
+    "Arctiid moth"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "mourning_cloak",
+   "name": "Mourning cloak",
+   "aliases": [
+    "Camberwell beauty",
+    "Nymphalis antiopa",
+    "Mourning cloak butterfly",
+    "Grand surprise",
+    "White petticoat",
+    "Trauermantel",
+    "morio"
+   ],
+   "fam": 4
+  },
+  {
+   "id": "brimstone",
+   "name": "Brimstone",
+   "aliases": [
+    "Common brimstone",
+    "Brimstone butterfly",
+    "Gonepteryx rhamni",
+    "Zitronenfalter"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "small_tortoiseshell",
+   "name": "Small tortoiseshell",
+   "aliases": [
+    "Aglais urticae",
+    "Nymphalis urticae",
+    "Kleiner Fuchs",
+    "petite tortue"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "comma",
+   "name": "Comma",
+   "aliases": [
+    "Comma butterfly",
+    "Polygonia c-album",
+    "C-Falter",
+    "Robert-le-diable"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "orange_tip",
+   "name": "Orange tip",
+   "aliases": [
+    "Anthocharis cardamines",
+    "Aurorafalter"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "large_white",
+   "name": "Large white",
+   "aliases": [
+    "Pieris brassicae",
+    "Large cabbage white",
+    "Großer Kohlweißling",
+    "piéride du chou"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "black_swallowtail",
+   "name": "Black swallowtail",
+   "aliases": [
+    "Papilio polyxenes",
+    "Eastern black swallowtail",
+    "American swallowtail",
+    "Parsnip swallowtail"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "giant_swallowtail",
+   "name": "Giant swallowtail",
+   "aliases": [
+    "Papilio cresphontes",
+    "Heraclides cresphontes"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "zebra_longwing",
+   "name": "Zebra longwing",
+   "aliases": [
+    "Heliconius charithonia",
+    "Zebra heliconian",
+    "Zebra longwing butterfly"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "glasswing_butterfly",
+   "name": "Glasswing butterfly",
+   "aliases": [
+    "Glasswing",
+    "Greta oto",
+    "Glass-winged butterfly",
+    "Mariposa de cristal"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "owl_butterfly",
+   "name": "Owl butterfly",
+   "aliases": [
+    "Caligo",
+    "Caligo eurilochus",
+    "Caligo memnon",
+    "Owl-eye butterfly"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "gulf_fritillary",
+   "name": "Gulf fritillary",
+   "aliases": [
+    "Agraulis vanillae",
+    "Passion butterfly",
+    "Dione vanillae"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "common_buckeye",
+   "name": "Common buckeye",
+   "aliases": [
+    "Buckeye",
+    "Junonia coenia",
+    "Buckeye butterfly"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "common_blue",
+   "name": "Common blue",
+   "aliases": [
+    "Polyommatus icarus",
+    "Common blue butterfly",
+    "Hauhechel-Bläuling"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "fritillary",
+   "name": "Fritillary",
+   "aliases": [
+    "Fritillary butterfly",
+    "Fritillaries"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "skipper",
+   "name": "Skipper",
+   "aliases": [
+    "Skipper butterfly",
+    "Hesperiidae",
+    "Hesperiid"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "birdwing",
+   "name": "Birdwing",
+   "aliases": [
+    "Birdwing butterfly",
+    "Ornithoptera",
+    "Troides"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "queen_alexandra_s_birdwing",
+   "name": "Queen Alexandra's birdwing",
+   "aliases": [
+    "Queen Alexandra birdwing",
+    "Ornithoptera alexandrae",
+    "Queen Alexandra's Birdwing butterfly"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cecropia_moth",
+   "name": "Cecropia moth",
+   "aliases": [
+    "Hyalophora cecropia",
+    "Robin moth"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "polyphemus_moth",
+   "name": "Polyphemus moth",
+   "aliases": [
+    "Antheraea polyphemus"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "io_moth",
+   "name": "Io moth",
+   "aliases": [
+    "Automeris io"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "peppered_moth",
+   "name": "Peppered moth",
+   "aliases": [
+    "Biston betularia",
+    "Birkenspanner"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "hummingbird_hawk_moth",
+   "name": "Hummingbird hawk-moth",
+   "aliases": [
+    "Hummingbird moth",
+    "Macroglossum stellatarum",
+    "Taubenschwänzchen",
+    "moro-sphinx"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "codling_moth",
+   "name": "Codling moth",
+   "aliases": [
+    "Cydia pomonella",
+    "Codlin moth",
+    "Apple worm moth"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "indian_meal_moth",
+   "name": "Indian meal moth",
+   "aliases": [
+    "Pantry moth",
+    "Plodia interpunctella"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "garden_tiger_moth",
+   "name": "Garden tiger moth",
+   "aliases": [
+    "Garden tiger",
+    "Arctia caja",
+    "Great tiger moth"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cinnabar_moth",
+   "name": "Cinnabar moth",
+   "aliases": [
+    "Tyria jacobaeae"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "rosy_maple_moth",
+   "name": "Rosy maple moth",
+   "aliases": [
+    "Dryocampa rubicunda",
+    "Rosy maple"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "emperor_moth",
+   "name": "Emperor moth",
+   "aliases": [
+    "Saturnia pavonia",
+    "Small emperor moth",
+    "Kleines Nachtpfauenauge"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "purple_emperor",
+   "name": "Purple emperor",
+   "aliases": [
+    "Apatura iris",
+    "Purple emperor butterfly",
+    "Großer Schillerfalter"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "apollo",
+   "name": "Apollo",
+   "aliases": [
+    "Apollo butterfly",
+    "Parnassius apollo",
+    "Mountain Apollo",
+    "Apollofalter"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "clouded_yellow",
+   "name": "Clouded yellow",
+   "aliases": [
+    "Colias croceus",
+    "Dark clouded yellow",
+    "Common clouded yellow"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "meadow_brown",
+   "name": "Meadow brown",
+   "aliases": [
+    "Maniola jurtina",
+    "Großes Ochsenauge"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "red_spotted_purple",
+   "name": "Red-spotted purple",
+   "aliases": [
+    "Limenitis arthemis astyanax",
+    "Red-spotted purple butterfly",
+    "Red-spotted admiral"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "white_admiral",
+   "name": "White admiral",
+   "aliases": [
+    "Limenitis camilla",
+    "Kleiner Eisvogel"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "speckled_wood",
+   "name": "Speckled wood",
+   "aliases": [
+    "Pararge aegeria",
+    "Speckled wood butterfly",
+    "Waldbrettspiel"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "question_mark",
+   "name": "Question mark",
+   "aliases": [
+    "Polygonia interrogationis",
+    "Question mark butterfly"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "wax_moth",
+   "name": "Wax moth",
+   "aliases": [
+    "Greater wax moth",
+    "Galleria mellonella",
+    "Honeycomb moth",
+    "Bee moth"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "moon_moth",
+   "name": "Moon moth",
+   "aliases": [
+    "Actias",
+    "Moon moths"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "comet_moth",
+   "name": "Comet moth",
+   "aliases": [
+    "Argema mittrei",
+    "Madagascan moon moth",
+    "Madagascar moon moth"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "sunset_moth",
+   "name": "Sunset moth",
+   "aliases": [
+    "Madagascan sunset moth",
+    "Chrysiridia rhipheus",
+    "Chrysiridia madagascariensis",
+    "Madagascar sunset moth"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "bogong_moth",
+   "name": "Bogong moth",
+   "aliases": [
+    "Agrotis infusa"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "hercules_moth",
+   "name": "Hercules moth",
+   "aliases": [
+    "Coscinocera hercules"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "plain_tiger",
+   "name": "Plain tiger",
+   "aliases": [
+    "African monarch",
+    "Danaus chrysippus",
+    "African queen"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "cloudless_sulphur",
+   "name": "Cloudless sulphur",
+   "aliases": [
+    "Phoebis sennae",
+    "Cloudless sulfur",
+    "Cloudless giant sulphur"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "hairstreak",
+   "name": "Hairstreak",
+   "aliases": [
+    "Hairstreak butterfly",
+    "Theclinae"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "holly_blue",
+   "name": "Holly blue",
+   "aliases": [
+    "Celastrina argiolus",
+    "Faulbaum-Bläuling"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "morpho_butterfly",
+   "name": "Morpho butterfly",
+   "aliases": [
+    "Morpho",
+    "Morphos"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "lime_butterfly",
+   "name": "Lime butterfly",
+   "aliases": [
+    "Papilio demoleus",
+    "Lime swallowtail",
+    "Chequered swallowtail",
+    "Lemon butterfly",
+    "Common lime butterfly",
+    "Small citrus butterfly"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "common_mormon",
+   "name": "Common Mormon",
+   "aliases": [
+    "Papilio polytes",
+    "Common Mormon butterfly"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ulysses_butterfly",
+   "name": "Ulysses butterfly",
+   "aliases": [
+    "Papilio ulysses",
+    "Blue mountain swallowtail",
+    "Ulysses swallowtail",
+    "Blue mountain butterfly"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tree_nymph",
+   "name": "Tree nymph",
+   "aliases": [
+    "Paper kite",
+    "Rice paper butterfly",
+    "Idea leuconoe",
+    "Large tree nymph",
+    "Paper kite butterfly"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "great_eggfly",
+   "name": "Great eggfly",
+   "aliases": [
+    "Hypolimnas bolina",
+    "Common eggfly",
+    "Blue moon butterfly",
+    "Varied eggfly"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "leaf_butterfly",
+   "name": "Leaf butterfly",
+   "aliases": [
+    "Indian leafwing",
+    "Dead leaf butterfly",
+    "Oakleaf butterfly",
+    "Orange oakleaf",
+    "Kallima inachus",
+    "Kallima",
+    "Dead leaf"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "giant_leopard_moth",
+   "name": "Giant leopard moth",
+   "aliases": [
+    "Hypercompe scribonia",
+    "Eyed tiger moth"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "isabella_tiger_moth",
+   "name": "Isabella tiger moth",
+   "aliases": [
+    "Pyrrharctia isabella",
+    "Banded woolly bear moth",
+    "Isabella moth"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tussock_moth",
+   "name": "Tussock moth",
+   "aliases": [
+    "Tussock moths",
+    "Lymantriinae"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "imperial_moth",
+   "name": "Imperial moth",
+   "aliases": [
+    "Eacles imperialis"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "regal_moth",
+   "name": "Regal moth",
+   "aliases": [
+    "Citheronia regalis",
+    "Royal walnut moth",
+    "Hickory horned devil moth"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "promethea_moth",
+   "name": "Promethea moth",
+   "aliases": [
+    "Callosamia promethea",
+    "Spicebush silk moth"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "elephant_hawk_moth",
+   "name": "Elephant hawk-moth",
+   "aliases": [
+    "Deilephila elpenor",
+    "Large elephant hawk-moth",
+    "Mittlerer Weinschwärmer"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tomato_hornworm_moth",
+   "name": "Tomato hornworm moth",
+   "aliases": [
+    "Manduca quinquemaculata",
+    "Five-spotted hawkmoth"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "tobacco_hornworm_moth",
+   "name": "Tobacco hornworm moth",
+   "aliases": [
+    "Manduca sexta",
+    "Carolina sphinx",
+    "Tobacco hawkmoth"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "spicebush_swallowtail",
+   "name": "Spicebush swallowtail",
+   "aliases": [
+    "Papilio troilus",
+    "Green-clouded swallowtail"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "pipevine_swallowtail",
+   "name": "Pipevine swallowtail",
+   "aliases": [
+    "Battus philenor",
+    "Blue swallowtail"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "zebra_swallowtail",
+   "name": "Zebra swallowtail",
+   "aliases": [
+    "Protographium marcellus",
+    "Eurytides marcellus",
+    "Graphium marcellus"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "old_world_swallowtail",
+   "name": "Old World swallowtail",
+   "aliases": [
+    "Papilio machaon",
+    "Common yellow swallowtail",
+    "Schwalbenschwanz",
+    "machaon",
+    "Yellow swallowtail"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "ghost_moth",
+   "name": "Ghost moth",
+   "aliases": [
+    "Hepialus humuli",
+    "Ghost swift"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "puss_moth",
+   "name": "Puss moth",
+   "aliases": [
+    "Cerura vinula",
+    "Großer Gabelschwanz"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "diamondback_moth",
+   "name": "Diamondback moth",
+   "aliases": [
+    "Plutella xylostella"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "fall_armyworm_moth",
+   "name": "Fall armyworm moth",
+   "aliases": [
+    "Spodoptera frugiperda",
+    "Armyworm moth",
+    "Fall armyworm"
+   ],
+   "fam": 3
+  },
+  {
+   "id": "geometer_moth",
+   "name": "Geometer moth",
+   "aliases": [
+    "Geometridae",
+    "Inchworm moth",
+    "Looper moth",
+    "Geometrid",
+    "Geometrid moth"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "owlet_moth",
+   "name": "Owlet moth",
+   "aliases": [
+    "Noctuidae",
+    "Noctuid",
+    "Noctuid moth",
+    "Cutworm moth",
+    "Owlet moths"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "clearwing_moth",
+   "name": "Clearwing moth",
+   "aliases": [
+    "Sesiidae",
+    "Clear-winged moth",
+    "Sesiid"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "plume_moth",
+   "name": "Plume moth",
+   "aliases": [
+    "Pterophoridae",
+    "White plume moth",
+    "Pterophorus pentadactyla"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bagworm_moth",
+   "name": "Bagworm moth",
+   "aliases": [
+    "Psychidae",
+    "Bagworm",
+    "Case moth"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "giant_silk_moth",
+   "name": "Giant silk moth",
+   "aliases": [
+    "Saturniidae",
+    "Saturniid",
+    "Giant silkworm moth"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "western_tiger_swallowtail",
+   "name": "Western tiger swallowtail",
+   "aliases": [
+    "Papilio rutulus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "two_tailed_swallowtail",
+   "name": "Two-tailed swallowtail",
+   "aliases": [
+    "Papilio multicaudata",
+    "Papilio multicaudatus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "anise_swallowtail",
+   "name": "Anise swallowtail",
+   "aliases": [
+    "Papilio zelicaon"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "palamedes_swallowtail",
+   "name": "Palamedes swallowtail",
+   "aliases": [
+    "Papilio palamedes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "schaus_swallowtail",
+   "name": "Schaus' swallowtail",
+   "aliases": [
+    "Heraclides aristodemus ponceanus",
+    "Papilio aristodemus ponceanus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "homerus_swallowtail",
+   "name": "Homerus swallowtail",
+   "aliases": [
+    "Papilio homerus",
+    "Jamaican swallowtail"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "scarce_swallowtail",
+   "name": "Scarce swallowtail",
+   "aliases": [
+    "Iphiclides podalirius",
+    "Sail swallowtail",
+    "Pear-tree swallowtail",
+    "Segelfalter"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "southern_festoon",
+   "name": "Southern festoon",
+   "aliases": [
+    "Zerynthia polyxena",
+    "Southern festoon butterfly"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spanish_festoon",
+   "name": "Spanish festoon",
+   "aliases": [
+    "Zerynthia rumina"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "clouded_apollo",
+   "name": "Clouded Apollo",
+   "aliases": [
+    "Parnassius mnemosyne"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "kaiser_i_hind",
+   "name": "Kaiser-i-Hind",
+   "aliases": [
+    "Teinopalpus imperialis",
+    "Kaiser-i-hind butterfly"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "emerald_swallowtail",
+   "name": "Emerald swallowtail",
+   "aliases": [
+    "Papilio palinurus",
+    "Emerald peacock",
+    "Green-banded peacock",
+    "Banded peacock"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "paris_peacock",
+   "name": "Paris peacock",
+   "aliases": [
+    "Papilio paris"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "blue_mormon",
+   "name": "Blue Mormon",
+   "aliases": [
+    "Papilio polymnestor"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "great_mormon",
+   "name": "Great Mormon",
+   "aliases": [
+    "Papilio memnon"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "orchard_swallowtail",
+   "name": "Orchard swallowtail",
+   "aliases": [
+    "Papilio aegeus",
+    "Orchard butterfly",
+    "Large citrus butterfly"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "common_bluebottle",
+   "name": "Common bluebottle",
+   "aliases": [
+    "Graphium sarpedon",
+    "Blue triangle"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tailed_jay",
+   "name": "Tailed jay",
+   "aliases": [
+    "Graphium agamemnon",
+    "Green-spotted triangle",
+    "Tailed green jay"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "common_jay",
+   "name": "Common jay",
+   "aliases": [
+    "Graphium doson"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "common_rose",
+   "name": "Common rose",
+   "aliases": [
+    "Pachliopta aristolochiae",
+    "Common rose swallowtail"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "crimson_rose",
+   "name": "Crimson rose",
+   "aliases": [
+    "Pachliopta hector"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "common_birdwing",
+   "name": "Common birdwing",
+   "aliases": [
+    "Troides helena",
+    "Helena birdwing"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "golden_birdwing",
+   "name": "Golden birdwing",
+   "aliases": [
+    "Troides aeacus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "goliath_birdwing",
+   "name": "Goliath birdwing",
+   "aliases": [
+    "Ornithoptera goliath"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cairns_birdwing",
+   "name": "Cairns birdwing",
+   "aliases": [
+    "Ornithoptera euphorion",
+    "Ornithoptera priamus euphorion"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "richmond_birdwing",
+   "name": "Richmond birdwing",
+   "aliases": [
+    "Ornithoptera richmondia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rajah_brooke_s_birdwing",
+   "name": "Rajah Brooke's birdwing",
+   "aliases": [
+    "Rajah Brooke birdwing",
+    "Trogonoptera brookiana",
+    "Rajah Brooke"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "southern_birdwing",
+   "name": "Southern birdwing",
+   "aliases": [
+    "Troides minos"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "citrus_swallowtail",
+   "name": "Citrus swallowtail",
+   "aliases": [
+    "Papilio demodocus",
+    "Christmas butterfly"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mocker_swallowtail",
+   "name": "Mocker swallowtail",
+   "aliases": [
+    "Papilio dardanus",
+    "Flying handkerchief"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "giant_african_swallowtail",
+   "name": "Giant African swallowtail",
+   "aliases": [
+    "Papilio antimachus",
+    "African giant swallowtail"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "common_windmill",
+   "name": "Common windmill",
+   "aliases": [
+    "Byasa polyeuctes",
+    "Atrophaneura polyeuctes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chinese_peacock",
+   "name": "Chinese peacock",
+   "aliases": [
+    "Papilio bianor",
+    "Common peacock"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "japanese_luehdorfia",
+   "name": "Japanese luehdorfia",
+   "aliases": [
+    "Luehdorfia japonica",
+    "Gifu butterfly",
+    "Gifu-cho"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "green_veined_white",
+   "name": "Green-veined white",
+   "aliases": [
+    "Pieris napi",
+    "Grünader-Weißling"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "black_veined_white",
+   "name": "Black-veined white",
+   "aliases": [
+    "Aporia crataegi",
+    "Baum-Weißling"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "wood_white",
+   "name": "Wood white",
+   "aliases": [
+    "Leptidea sinapis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bath_white",
+   "name": "Bath white",
+   "aliases": [
+    "Pontia daplidice"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "great_southern_white",
+   "name": "Great southern white",
+   "aliases": [
+    "Ascia monuste"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "brown_veined_white",
+   "name": "Brown-veined white",
+   "aliases": [
+    "Belenois aurota",
+    "Pioneer white"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "caper_white",
+   "name": "Caper white",
+   "aliases": [
+    "Belenois java"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "clouded_sulphur",
+   "name": "Clouded sulphur",
+   "aliases": [
+    "Colias philodice",
+    "Common sulphur"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "orange_sulphur",
+   "name": "Orange sulphur",
+   "aliases": [
+    "Colias eurytheme",
+    "Alfalfa butterfly"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sulphur_butterfly",
+   "name": "Sulphur butterfly",
+   "aliases": [
+    "Coliadinae",
+    "Sulfur butterfly"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "southern_dogface",
+   "name": "Southern dogface",
+   "aliases": [
+    "Zerene cesonia",
+    "Dogface butterfly"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "california_dogface",
+   "name": "California dogface",
+   "aliases": [
+    "Zerene eurydice",
+    "Colias eurydice",
+    "Flying pansy"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "sleepy_orange",
+   "name": "Sleepy orange",
+   "aliases": [
+    "Abaeis nicippe",
+    "Eurema nicippe"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "little_yellow",
+   "name": "Little yellow",
+   "aliases": [
+    "Pyrisitia lisa",
+    "Eurema lisa",
+    "Little sulphur"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "common_grass_yellow",
+   "name": "Common grass yellow",
+   "aliases": [
+    "Eurema hecabe",
+    "Large grass yellow"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "common_emigrant",
+   "name": "Common emigrant",
+   "aliases": [
+    "Catopsilia pomona",
+    "Lemon emigrant"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "great_orange_tip",
+   "name": "Great orange tip",
+   "aliases": [
+    "Hebomoia glaucippe"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "falcate_orangetip",
+   "name": "Falcate orangetip",
+   "aliases": [
+    "Anthocharis midea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cleopatra",
+   "name": "Cleopatra",
+   "aliases": [
+    "Cleopatra butterfly",
+    "Gonepteryx cleopatra"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "common_jezebel",
+   "name": "Common jezebel",
+   "aliases": [
+    "Delias eucharis",
+    "Indian jezebel"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pine_white",
+   "name": "Pine white",
+   "aliases": [
+    "Neophasia menapia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mustard_white",
+   "name": "Mustard white",
+   "aliases": [
+    "Pieris oleracea"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "queen",
+   "name": "Queen",
+   "aliases": [
+    "Queen butterfly",
+    "Danaus gilippus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "blue_tiger",
+   "name": "Blue tiger",
+   "aliases": [
+    "Tirumala limniace"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "common_tiger",
+   "name": "Common tiger",
+   "aliases": [
+    "Danaus genutia",
+    "Striped tiger"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "common_crow",
+   "name": "Common crow",
+   "aliases": [
+    "Euploea core",
+    "Australian crow"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chestnut_tiger",
+   "name": "Chestnut tiger",
+   "aliases": [
+    "Parantica sita"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "american_lady",
+   "name": "American lady",
+   "aliases": [
+    "Vanessa virginiensis",
+    "American painted lady"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "west_coast_lady",
+   "name": "West Coast lady",
+   "aliases": [
+    "Vanessa annabella"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "australian_painted_lady",
+   "name": "Australian painted lady",
+   "aliases": [
+    "Vanessa kershawi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "indian_red_admiral",
+   "name": "Indian red admiral",
+   "aliases": [
+    "Vanessa indica",
+    "Asian admiral"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yellow_admiral",
+   "name": "Yellow admiral",
+   "aliases": [
+    "Vanessa itea",
+    "Australian admiral"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "large_tortoiseshell",
+   "name": "Large tortoiseshell",
+   "aliases": [
+    "Nymphalis polychloros",
+    "Großer Fuchs"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "milbert_s_tortoiseshell",
+   "name": "Milbert's tortoiseshell",
+   "aliases": [
+    "Aglais milberti",
+    "Fire-rim tortoiseshell"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "compton_tortoiseshell",
+   "name": "Compton tortoiseshell",
+   "aliases": [
+    "Nymphalis l-album",
+    "False comma"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eastern_comma",
+   "name": "Eastern comma",
+   "aliases": [
+    "Polygonia comma"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "green_comma",
+   "name": "Green comma",
+   "aliases": [
+    "Polygonia faunus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "map_butterfly",
+   "name": "Map butterfly",
+   "aliases": [
+    "Araschnia levana",
+    "Landkärtchen"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "peacock_pansy",
+   "name": "Peacock pansy",
+   "aliases": [
+    "Junonia almana"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "blue_pansy",
+   "name": "Blue pansy",
+   "aliases": [
+    "Junonia orithya",
+    "Blue argus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lemon_pansy",
+   "name": "Lemon pansy",
+   "aliases": [
+    "Junonia lemonias"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chocolate_pansy",
+   "name": "Chocolate pansy",
+   "aliases": [
+    "Junonia iphita",
+    "Chocolate soldier"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "meadow_argus",
+   "name": "Meadow argus",
+   "aliases": [
+    "Junonia villida"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "white_peacock",
+   "name": "White peacock",
+   "aliases": [
+    "Anartia jatrophae",
+    "White peacock butterfly"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lorquin_s_admiral",
+   "name": "Lorquin's admiral",
+   "aliases": [
+    "Limenitis lorquini"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "california_sister",
+   "name": "California sister",
+   "aliases": [
+    "Adelpha californica",
+    "Adelpha bredowii"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lesser_purple_emperor",
+   "name": "Lesser purple emperor",
+   "aliases": [
+    "Apatura ilia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hackberry_emperor",
+   "name": "Hackberry emperor",
+   "aliases": [
+    "Asterocampa celtis"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tawny_emperor",
+   "name": "Tawny emperor",
+   "aliases": [
+    "Asterocampa clyton"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "great_purple_emperor",
+   "name": "Great purple emperor",
+   "aliases": [
+    "Sasakia charonda",
+    "Japanese emperor",
+    "Oomurasaki",
+    "Ōmurasaki"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "menelaus_blue_morpho",
+   "name": "Menelaus blue morpho",
+   "aliases": [
+    "Morpho menelaus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "postman_butterfly",
+   "name": "Postman butterfly",
+   "aliases": [
+    "Postman",
+    "Common postman",
+    "Heliconius melpomene",
+    "Red postman"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "julia_butterfly",
+   "name": "Julia butterfly",
+   "aliases": [
+    "Julia heliconian",
+    "Dryas iulia",
+    "Flambeau",
+    "Julia",
+    "Julia longwing"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "longwing",
+   "name": "Longwing",
+   "aliases": [
+    "Heliconian",
+    "Heliconius",
+    "Longwing butterfly",
+    "Heliconiinae"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "tiger_longwing",
+   "name": "Tiger longwing",
+   "aliases": [
+    "Heliconius hecale",
+    "Hecale longwing",
+    "Golden longwing"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "isabella_s_longwing",
+   "name": "Isabella's longwing",
+   "aliases": [
+    "Eueides isabella",
+    "Isabella's heliconian",
+    "Isabella heliconian"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "great_spangled_fritillary",
+   "name": "Great spangled fritillary",
+   "aliases": [
+    "Speyeria cybele"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "variegated_fritillary",
+   "name": "Variegated fritillary",
+   "aliases": [
+    "Euptoieta claudia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "regal_fritillary",
+   "name": "Regal fritillary",
+   "aliases": [
+    "Speyeria idalia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "diana_fritillary",
+   "name": "Diana fritillary",
+   "aliases": [
+    "Speyeria diana"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "aphrodite_fritillary",
+   "name": "Aphrodite fritillary",
+   "aliases": [
+    "Speyeria aphrodite"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "silver_washed_fritillary",
+   "name": "Silver-washed fritillary",
+   "aliases": [
+    "Argynnis paphia",
+    "Kaisermantel"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "dark_green_fritillary",
+   "name": "Dark green fritillary",
+   "aliases": [
+    "Speyeria aglaja",
+    "Argynnis aglaja"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "high_brown_fritillary",
+   "name": "High brown fritillary",
+   "aliases": [
+    "Fabriciana adippe",
+    "Argynnis adippe"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pearl_bordered_fritillary",
+   "name": "Pearl-bordered fritillary",
+   "aliases": [
+    "Boloria euphrosyne"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "small_pearl_bordered_fritillary",
+   "name": "Small pearl-bordered fritillary",
+   "aliases": [
+    "Boloria selene",
+    "Silver-bordered fritillary"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "marsh_fritillary",
+   "name": "Marsh fritillary",
+   "aliases": [
+    "Euphydryas aurinia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "heath_fritillary",
+   "name": "Heath fritillary",
+   "aliases": [
+    "Melitaea athalia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "glanville_fritillary",
+   "name": "Glanville fritillary",
+   "aliases": [
+    "Melitaea cinxia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "queen_of_spain_fritillary",
+   "name": "Queen of Spain fritillary",
+   "aliases": [
+    "Issoria lathonia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "meadow_fritillary",
+   "name": "Meadow fritillary",
+   "aliases": [
+    "Boloria bellona"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "baltimore_checkerspot",
+   "name": "Baltimore checkerspot",
+   "aliases": [
+    "Euphydryas phaeton"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "bay_checkerspot",
+   "name": "Bay checkerspot",
+   "aliases": [
+    "Euphydryas editha bayensis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "checkerspot",
+   "name": "Checkerspot",
+   "aliases": [
+    "Checkerspot butterfly"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pearl_crescent",
+   "name": "Pearl crescent",
+   "aliases": [
+    "Phyciodes tharos"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "malachite",
+   "name": "Malachite",
+   "aliases": [
+    "Siproeta stelenes",
+    "Malachite butterfly"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "rusty_tipped_page",
+   "name": "Rusty-tipped page",
+   "aliases": [
+    "Siproeta epaphus",
+    "Brown siproeta"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cracker_butterfly",
+   "name": "Cracker butterfly",
+   "aliases": [
+    "Hamadryas",
+    "Calico butterfly"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eighty_eight_butterfly",
+   "name": "Eighty-eight butterfly",
+   "aliases": [
+    "88 butterfly",
+    "Diaethria",
+    "Cramer's eighty-eight",
+    "Diaethria clymena",
+    "Eighty-eight"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "goatweed_leafwing",
+   "name": "Goatweed leafwing",
+   "aliases": [
+    "Anaea andria",
+    "Goatweed butterfly"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "american_snout",
+   "name": "American snout",
+   "aliases": [
+    "Libytheana carinenta",
+    "Snout butterfly",
+    "Common snout"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "nettle_tree_butterfly",
+   "name": "Nettle-tree butterfly",
+   "aliases": [
+    "Libythea celtis",
+    "European beak"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gatekeeper",
+   "name": "Gatekeeper",
+   "aliases": [
+    "Pyronia tithonus",
+    "Hedge brown"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ringlet",
+   "name": "Ringlet",
+   "aliases": [
+    "Aphantopus hyperantus",
+    "Schornsteinfeger"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "small_heath",
+   "name": "Small heath",
+   "aliases": [
+    "Coenonympha pamphilus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "large_heath",
+   "name": "Large heath",
+   "aliases": [
+    "Coenonympha tullia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "marbled_white",
+   "name": "Marbled white",
+   "aliases": [
+    "Melanargia galathea",
+    "Schachbrett"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "grayling",
+   "name": "Grayling",
+   "aliases": [
+    "Hipparchia semele"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "wall_brown",
+   "name": "Wall brown",
+   "aliases": [
+    "Lasiommata megera",
+    "Wall butterfly"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "scotch_argus",
+   "name": "Scotch argus",
+   "aliases": [
+    "Erebia aethiops"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mountain_ringlet",
+   "name": "Mountain ringlet",
+   "aliases": [
+    "Erebia epiphron"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "common_wood_nymph",
+   "name": "Common wood-nymph",
+   "aliases": [
+    "Cercyonis pegala"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "little_wood_satyr",
+   "name": "Little wood satyr",
+   "aliases": [
+    "Megisto cymela"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "northern_pearly_eye",
+   "name": "Northern pearly-eye",
+   "aliases": [
+    "Lethe anthedon",
+    "Enodia anthedon"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "satyr",
+   "name": "Satyr",
+   "aliases": [
+    "Satyrinae",
+    "Satyrid",
+    "Satyr butterfly"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "common_evening_brown",
+   "name": "Common evening brown",
+   "aliases": [
+    "Melanitis leda",
+    "Evening brown"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "common_brown",
+   "name": "Common brown",
+   "aliases": [
+    "Heteronympha merope"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "two_tailed_pasha",
+   "name": "Two-tailed pasha",
+   "aliases": [
+    "Charaxes jasius",
+    "Foxy emperor"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "charaxes",
+   "name": "Charaxes",
+   "aliases": [
+    "Charaxes butterfly"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "common_sailor",
+   "name": "Common sailor",
+   "aliases": [
+    "Neptis hylas"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "red_lacewing",
+   "name": "Red lacewing",
+   "aliases": [
+    "Cethosia biblis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "clipper",
+   "name": "Clipper",
+   "aliases": [
+    "Parthenos sylvia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "common_leopard",
+   "name": "Common leopard",
+   "aliases": [
+    "Phalanta phalantha"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tawny_coster",
+   "name": "Tawny coster",
+   "aliases": [
+    "Acraea terpsicore",
+    "Acraea violae"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "danaid_eggfly",
+   "name": "Danaid eggfly",
+   "aliases": [
+    "Hypolimnas misippus",
+    "Diadem"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mother_of_pearl_butterfly",
+   "name": "Mother-of-pearl butterfly",
+   "aliases": [
+    "Protogoniomorpha parhassus",
+    "Salamis parhassus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "grecian_shoemaker",
+   "name": "Grecian shoemaker",
+   "aliases": [
+    "Catonephele numilia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "small_copper",
+   "name": "Small copper",
+   "aliases": [
+    "Lycaena phlaeas",
+    "American copper",
+    "Common copper",
+    "Kleiner Feuerfalter"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "large_copper",
+   "name": "Large copper",
+   "aliases": [
+    "Lycaena dispar"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "copper",
+   "name": "Copper",
+   "aliases": [
+    "Copper butterfly",
+    "Lycaena"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "blue_butterfly",
+   "name": "Blue butterfly",
+   "aliases": [
+    "Polyommatinae",
+    "Lycaenid",
+    "Lycaenidae",
+    "Gossamer-winged butterfly"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "adonis_blue",
+   "name": "Adonis blue",
+   "aliases": [
+    "Lysandra bellargus",
+    "Polyommatus bellargus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chalkhill_blue",
+   "name": "Chalkhill blue",
+   "aliases": [
+    "Lysandra coridon",
+    "Polyommatus coridon"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "large_blue",
+   "name": "Large blue",
+   "aliases": [
+    "Phengaris arion",
+    "Maculinea arion"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "small_blue",
+   "name": "Small blue",
+   "aliases": [
+    "Cupido minimus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "silver_studded_blue",
+   "name": "Silver-studded blue",
+   "aliases": [
+    "Plebejus argus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "brown_argus",
+   "name": "Brown argus",
+   "aliases": [
+    "Aricia agestis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "northern_brown_argus",
+   "name": "Northern brown argus",
+   "aliases": [
+    "Aricia artaxerxes"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "karner_blue",
+   "name": "Karner blue",
+   "aliases": [
+    "Plebejus samuelis",
+    "Lycaeides melissa samuelis",
+    "Karner blue butterfly"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "xerces_blue",
+   "name": "Xerces blue",
+   "aliases": [
+    "Glaucopsyche xerces"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mission_blue",
+   "name": "Mission blue",
+   "aliases": [
+    "Icaricia icarioides missionensis",
+    "Plebejus icarioides missionensis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "el_segundo_blue",
+   "name": "El Segundo blue",
+   "aliases": [
+    "Euphilotes battoides allyni"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "eastern_tailed_blue",
+   "name": "Eastern tailed-blue",
+   "aliases": [
+    "Cupido comyntas",
+    "Everes comyntas"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "spring_azure",
+   "name": "Spring azure",
+   "aliases": [
+    "Celastrina ladon"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "long_tailed_blue",
+   "name": "Long-tailed blue",
+   "aliases": [
+    "Lampides boeticus",
+    "Pea blue",
+    "Bean butterfly"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lime_blue",
+   "name": "Lime blue",
+   "aliases": [
+    "Chilades lajus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "plains_cupid",
+   "name": "Plains cupid",
+   "aliases": [
+    "Chilades pandava",
+    "Cycad blue"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "grass_jewel",
+   "name": "Grass jewel",
+   "aliases": [
+    "Freyeria trochylus",
+    "Chilades trochylus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "purple_hairstreak",
+   "name": "Purple hairstreak",
+   "aliases": [
+    "Favonius quercus",
+    "Neozephyrus quercus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "green_hairstreak",
+   "name": "Green hairstreak",
+   "aliases": [
+    "Callophrys rubi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "brown_hairstreak",
+   "name": "Brown hairstreak",
+   "aliases": [
+    "Thecla betulae"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "white_letter_hairstreak",
+   "name": "White-letter hairstreak",
+   "aliases": [
+    "Satyrium w-album"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "black_hairstreak",
+   "name": "Black hairstreak",
+   "aliases": [
+    "Satyrium pruni"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "gray_hairstreak",
+   "name": "Gray hairstreak",
+   "aliases": [
+    "Strymon melinus",
+    "Grey hairstreak"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "great_purple_hairstreak",
+   "name": "Great purple hairstreak",
+   "aliases": [
+    "Atlides halesus",
+    "Great blue hairstreak"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "coral_hairstreak",
+   "name": "Coral hairstreak",
+   "aliases": [
+    "Satyrium titus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "juniper_hairstreak",
+   "name": "Juniper hairstreak",
+   "aliases": [
+    "Callophrys gryneus",
+    "Olive hairstreak"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "atala",
+   "name": "Atala",
+   "aliases": [
+    "Eumaeus atala",
+    "Atala hairstreak",
+    "Coontie hairstreak"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "harvester",
+   "name": "Harvester",
+   "aliases": [
+    "Feniseca tarquinius",
+    "Harvester butterfly"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "moth_butterfly",
+   "name": "Moth butterfly",
+   "aliases": [
+    "Liphyra brassolis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "geranium_bronze",
+   "name": "Geranium bronze",
+   "aliases": [
+    "Cacyreus marshalli"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "duke_of_burgundy",
+   "name": "Duke of Burgundy",
+   "aliases": [
+    "Hamearis lucina",
+    "Duke of Burgundy fritillary"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "metalmark",
+   "name": "Metalmark",
+   "aliases": [
+    "Riodinidae",
+    "Metalmark butterfly",
+    "Riodinid"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lange_s_metalmark",
+   "name": "Lange's metalmark",
+   "aliases": [
+    "Apodemia mormo langei"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "silver_spotted_skipper",
+   "name": "Silver-spotted skipper",
+   "aliases": [
+    "Epargyreus clarus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "large_skipper",
+   "name": "Large skipper",
+   "aliases": [
+    "Ochlodes sylvanus",
+    "Ochlodes venata"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "small_skipper",
+   "name": "Small skipper",
+   "aliases": [
+    "Thymelicus sylvestris"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "essex_skipper",
+   "name": "Essex skipper",
+   "aliases": [
+    "Thymelicus lineola",
+    "European skipper",
+    "European skipperling"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lulworth_skipper",
+   "name": "Lulworth skipper",
+   "aliases": [
+    "Thymelicus acteon"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "dingy_skipper",
+   "name": "Dingy skipper",
+   "aliases": [
+    "Erynnis tages"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "grizzled_skipper",
+   "name": "Grizzled skipper",
+   "aliases": [
+    "Pyrgus malvae"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "chequered_skipper",
+   "name": "Chequered skipper",
+   "aliases": [
+    "Carterocephalus palaemon",
+    "Arctic skipper"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "fiery_skipper",
+   "name": "Fiery skipper",
+   "aliases": [
+    "Hylephila phyleus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "long_tailed_skipper",
+   "name": "Long-tailed skipper",
+   "aliases": [
+    "Urbanus proteus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "common_checkered_skipper",
+   "name": "Common checkered-skipper",
+   "aliases": [
+    "Burnsius communis",
+    "Pyrgus communis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "sachem",
+   "name": "Sachem",
+   "aliases": [
+    "Atalopedes campestris",
+    "Field skipper"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hobomok_skipper",
+   "name": "Hobomok skipper",
+   "aliases": [
+    "Lon hobomok",
+    "Poanes hobomok"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "least_skipper",
+   "name": "Least skipper",
+   "aliases": [
+    "Ancyloxypha numitor"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "regent_skipper",
+   "name": "Regent skipper",
+   "aliases": [
+    "Euschemon rafflesia"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "giant_skipper",
+   "name": "Giant-skipper",
+   "aliases": [
+    "Megathymus",
+    "Yucca giant-skipper",
+    "Megathymus yuccae"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "indian_moon_moth",
+   "name": "Indian moon moth",
+   "aliases": [
+    "Actias selene",
+    "Indian luna moth"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "spanish_moon_moth",
+   "name": "Spanish moon moth",
+   "aliases": [
+    "Graellsia isabellae",
+    "Isabella's moth"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "great_peacock_moth",
+   "name": "Great peacock moth",
+   "aliases": [
+    "Saturnia pyri",
+    "Giant peacock moth",
+    "Viennese emperor",
+    "Grand paon de nuit",
+    "Wiener Nachtpfauenauge"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ailanthus_silkmoth",
+   "name": "Ailanthus silkmoth",
+   "aliases": [
+    "Samia cynthia",
+    "Cynthia moth"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "eri_silkmoth",
+   "name": "Eri silkmoth",
+   "aliases": [
+    "Samia ricini",
+    "Eri silkworm",
+    "Samia cynthia ricini"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tussar_silk_moth",
+   "name": "Tussar silk moth",
+   "aliases": [
+    "Antheraea mylitta",
+    "Tasar silkworm",
+    "Tussah moth"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "muga_silkmoth",
+   "name": "Muga silkmoth",
+   "aliases": [
+    "Antheraea assamensis",
+    "Muga silkworm",
+    "Assam silk moth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chinese_oak_silkmoth",
+   "name": "Chinese oak silkmoth",
+   "aliases": [
+    "Antheraea pernyi",
+    "Chinese tussah moth",
+    "Oak tussah"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "japanese_oak_silkmoth",
+   "name": "Japanese oak silkmoth",
+   "aliases": [
+    "Antheraea yamamai",
+    "Yamamai silk moth",
+    "Japanese silk moth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wild_silk_moth",
+   "name": "Wild silk moth",
+   "aliases": [
+    "Bombyx mandarina"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "buck_moth",
+   "name": "Buck moth",
+   "aliases": [
+    "Hemileuca maia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "owl_moth",
+   "name": "Owl moth",
+   "aliases": [
+    "Brahmaea",
+    "Brahmaeidae",
+    "Brahmaeid"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "kentish_glory",
+   "name": "Kentish glory",
+   "aliases": [
+    "Endromis versicolora"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "emperor_gum_moth",
+   "name": "Emperor gum moth",
+   "aliases": [
+    "Opodiphthera eucalypti",
+    "Gum emperor moth"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "mopane_moth",
+   "name": "Mopane moth",
+   "aliases": [
+    "Gonimbrasia belina",
+    "Imbrasia belina",
+    "Mopane worm moth"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "privet_hawk_moth",
+   "name": "Privet hawk-moth",
+   "aliases": [
+    "Sphinx ligustri",
+    "Ligusterschwärmer"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "poplar_hawk_moth",
+   "name": "Poplar hawk-moth",
+   "aliases": [
+    "Laothoe populi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "lime_hawk_moth",
+   "name": "Lime hawk-moth",
+   "aliases": [
+    "Mimas tiliae"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "eyed_hawk_moth",
+   "name": "Eyed hawk-moth",
+   "aliases": [
+    "Smerinthus ocellata"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pine_hawk_moth",
+   "name": "Pine hawk-moth",
+   "aliases": [
+    "Sphinx pinastri"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "convolvulus_hawk_moth",
+   "name": "Convolvulus hawk-moth",
+   "aliases": [
+    "Agrius convolvuli",
+    "Morning glory sphinx"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "oleander_hawk_moth",
+   "name": "Oleander hawk-moth",
+   "aliases": [
+    "Daphnis nerii",
+    "Army green moth"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "small_elephant_hawk_moth",
+   "name": "Small elephant hawk-moth",
+   "aliases": [
+    "Deilephila porcellus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "white_lined_sphinx",
+   "name": "White-lined sphinx",
+   "aliases": [
+    "Hyles lineata",
+    "Striped morning sphinx"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pandorus_sphinx",
+   "name": "Pandorus sphinx",
+   "aliases": [
+    "Eumorpha pandorus",
+    "Pandora sphinx moth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "morgan_s_sphinx",
+   "name": "Morgan's sphinx",
+   "aliases": [
+    "Xanthopan morganii",
+    "Xanthopan praedicta",
+    "Darwin's hawk moth",
+    "Morgan's sphinx moth",
+    "Darwin's moth"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "hummingbird_clearwing",
+   "name": "Hummingbird clearwing",
+   "aliases": [
+    "Hemaris thysbe",
+    "Common clearwing"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "snowberry_clearwing",
+   "name": "Snowberry clearwing",
+   "aliases": [
+    "Hemaris diffinis",
+    "Bumblebee moth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "broad_bordered_bee_hawk_moth",
+   "name": "Broad-bordered bee hawk-moth",
+   "aliases": [
+    "Hemaris fuciformis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "narrow_bordered_bee_hawk_moth",
+   "name": "Narrow-bordered bee hawk-moth",
+   "aliases": [
+    "Hemaris tityus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "scarlet_tiger",
+   "name": "Scarlet tiger",
+   "aliases": [
+    "Callimorpha dominula",
+    "Scarlet tiger moth"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "jersey_tiger",
+   "name": "Jersey tiger",
+   "aliases": [
+    "Euplagia quadripunctaria",
+    "Jersey tiger moth"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "ruby_tiger",
+   "name": "Ruby tiger",
+   "aliases": [
+    "Phragmatobia fuliginosa",
+    "Ruby tiger moth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "virginian_tiger_moth",
+   "name": "Virginian tiger moth",
+   "aliases": [
+    "Spilosoma virginica",
+    "Virginia tiger moth",
+    "Yellow woolly bear moth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fall_webworm_moth",
+   "name": "Fall webworm moth",
+   "aliases": [
+    "Hyphantria cunea",
+    "Fall webworm",
+    "American white moth"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "salt_marsh_moth",
+   "name": "Salt marsh moth",
+   "aliases": [
+    "Estigmene acrea",
+    "Acrea moth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "polka_dot_wasp_moth",
+   "name": "Polka-dot wasp moth",
+   "aliases": [
+    "Syntomeida epilais",
+    "Oleander moth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "wasp_moth",
+   "name": "Wasp moth",
+   "aliases": [
+    "Euchromiini",
+    "Wasp moths"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "white_ermine",
+   "name": "White ermine",
+   "aliases": [
+    "Spilosoma lubricipeda"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ermine_moth",
+   "name": "Ermine moth",
+   "aliases": [
+    "Yponomeuta",
+    "Small ermine moth",
+    "Bird-cherry ermine"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "common_footman",
+   "name": "Common footman",
+   "aliases": [
+    "Eilema lurideola",
+    "Footman moth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "large_yellow_underwing",
+   "name": "Large yellow underwing",
+   "aliases": [
+    "Noctua pronuba",
+    "Yellow underwing"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "red_underwing",
+   "name": "Red underwing",
+   "aliases": [
+    "Catocala nupta"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "underwing",
+   "name": "Underwing",
+   "aliases": [
+    "Catocala",
+    "Catocala moth"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "herald_moth",
+   "name": "Herald moth",
+   "aliases": [
+    "Scoliopteryx libatrix"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "silver_y",
+   "name": "Silver Y",
+   "aliases": [
+    "Autographa gamma",
+    "Silver Y moth",
+    "Gammaeule"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "angle_shades",
+   "name": "Angle shades",
+   "aliases": [
+    "Phlogophora meticulosa"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "old_lady_moth",
+   "name": "Old lady moth",
+   "aliases": [
+    "Mormo maura"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "black_witch",
+   "name": "Black witch",
+   "aliases": [
+    "Ascalapha odorata",
+    "Black witch moth",
+    "Mariposa de la muerte",
+    "Mourning moth"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "white_witch",
+   "name": "White witch",
+   "aliases": [
+    "Thysania agrippina",
+    "White witch moth"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cabbage_looper",
+   "name": "Cabbage looper",
+   "aliases": [
+    "Trichoplusia ni",
+    "Cabbage looper moth"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cabbage_moth",
+   "name": "Cabbage moth",
+   "aliases": [
+    "Mamestra brassicae"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "corn_earworm_moth",
+   "name": "Corn earworm moth",
+   "aliases": [
+    "Helicoverpa zea",
+    "Corn earworm",
+    "Tomato fruitworm moth"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "cotton_bollworm",
+   "name": "Cotton bollworm",
+   "aliases": [
+    "Helicoverpa armigera",
+    "Old World bollworm",
+    "Scarce bordered straw"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "vampire_moth",
+   "name": "Vampire moth",
+   "aliases": [
+    "Calyptra",
+    "Calyptra thalictri"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "merveille_du_jour",
+   "name": "Merveille du jour",
+   "aliases": [
+    "Griposia aprilina",
+    "Dichonia aprilina"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "brown_tail_moth",
+   "name": "Brown-tail moth",
+   "aliases": [
+    "Euproctis chrysorrhoea",
+    "Brown-tail"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "vapourer_moth",
+   "name": "Vapourer moth",
+   "aliases": [
+    "Orgyia antiqua",
+    "Rusty tussock moth",
+    "Vapourer",
+    "Vaporer moth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "douglas_fir_tussock_moth",
+   "name": "Douglas-fir tussock moth",
+   "aliases": [
+    "Orgyia pseudotsugata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "white_marked_tussock_moth",
+   "name": "White-marked tussock moth",
+   "aliases": [
+    "Orgyia leucostigma"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "oak_processionary_moth",
+   "name": "Oak processionary moth",
+   "aliases": [
+    "Thaumetopoea processionea",
+    "Oak processionary"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "pine_processionary_moth",
+   "name": "Pine processionary moth",
+   "aliases": [
+    "Thaumetopoea pityocampa",
+    "Pine processionary"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "eastern_tent_caterpillar_moth",
+   "name": "Eastern tent caterpillar moth",
+   "aliases": [
+    "Malacosoma americanum",
+    "Tent caterpillar moth",
+    "Eastern tent moth"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "forest_tent_caterpillar_moth",
+   "name": "Forest tent caterpillar moth",
+   "aliases": [
+    "Malacosoma disstria"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lappet_moth",
+   "name": "Lappet moth",
+   "aliases": [
+    "Gastropacha quercifolia"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "oak_eggar",
+   "name": "Oak eggar",
+   "aliases": [
+    "Lasiocampa quercus"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fox_moth",
+   "name": "Fox moth",
+   "aliases": [
+    "Macrothylacia rubi"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "drinker_moth",
+   "name": "Drinker moth",
+   "aliases": [
+    "Euthrix potatoria"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "winter_moth",
+   "name": "Winter moth",
+   "aliases": [
+    "Operophtera brumata",
+    "Kleiner Frostspanner"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "magpie_moth",
+   "name": "Magpie moth",
+   "aliases": [
+    "Abraxas grossulariata"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "brimstone_moth",
+   "name": "Brimstone moth",
+   "aliases": [
+    "Opisthograptis luteolata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "swallow_tailed_moth",
+   "name": "Swallow-tailed moth",
+   "aliases": [
+    "Ourapteryx sambucaria",
+    "Swallowtail moth"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "large_emerald",
+   "name": "Large emerald",
+   "aliases": [
+    "Geometra papilionaria",
+    "Emerald moth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "chimney_sweeper",
+   "name": "Chimney sweeper",
+   "aliases": [
+    "Odezia atrata",
+    "Chimney sweeper moth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mottled_umber",
+   "name": "Mottled umber",
+   "aliases": [
+    "Erannis defoliaria"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lesser_wax_moth",
+   "name": "Lesser wax moth",
+   "aliases": [
+    "Achroia grisella"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mediterranean_flour_moth",
+   "name": "Mediterranean flour moth",
+   "aliases": [
+    "Ephestia kuehniella",
+    "Mill moth",
+    "Flour moth"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "meal_moth",
+   "name": "Meal moth",
+   "aliases": [
+    "Pyralis farinalis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "european_corn_borer",
+   "name": "European corn borer",
+   "aliases": [
+    "Ostrinia nubilalis",
+    "European corn borer moth",
+    "Corn borer"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "box_tree_moth",
+   "name": "Box tree moth",
+   "aliases": [
+    "Cydalima perspectalis",
+    "Box moth",
+    "Buchsbaumzünsler"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "grass_moth",
+   "name": "Grass moth",
+   "aliases": [
+    "Crambidae",
+    "Crambid",
+    "Sod webworm moth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "snout_moth",
+   "name": "Snout moth",
+   "aliases": [
+    "Pyralidae",
+    "Pyralid",
+    "Pyralid moth"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "spruce_budworm_moth",
+   "name": "Spruce budworm moth",
+   "aliases": [
+    "Choristoneura fumiferana",
+    "Spruce budworm"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "light_brown_apple_moth",
+   "name": "Light brown apple moth",
+   "aliases": [
+    "Epiphyas postvittana"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "oriental_fruit_moth",
+   "name": "Oriental fruit moth",
+   "aliases": [
+    "Grapholita molesta"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "green_oak_tortrix",
+   "name": "Green oak tortrix",
+   "aliases": [
+    "Tortrix viridana",
+    "Green oak roller"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tortrix_moth",
+   "name": "Tortrix moth",
+   "aliases": [
+    "Tortricidae",
+    "Tortricid",
+    "Leafroller moth"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "leek_moth",
+   "name": "Leek moth",
+   "aliases": [
+    "Acrolepiopsis assectella"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "horse_chestnut_leaf_miner",
+   "name": "Horse-chestnut leaf miner",
+   "aliases": [
+    "Cameraria ohridella"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "yucca_moth",
+   "name": "Yucca moth",
+   "aliases": [
+    "Tegeticula",
+    "Yucca moths",
+    "Tegeticula yuccasella"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "goat_moth",
+   "name": "Goat moth",
+   "aliases": [
+    "Cossus cossus"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "leopard_moth",
+   "name": "Leopard moth",
+   "aliases": [
+    "Zeuzera pyrina"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "carpenterworm_moth",
+   "name": "Carpenterworm moth",
+   "aliases": [
+    "Prionoxystus robiniae",
+    "Carpenterworm"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "witchetty_grub_moth",
+   "name": "Witchetty grub moth",
+   "aliases": [
+    "Endoxyla leucomochla"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "swift_moth",
+   "name": "Swift moth",
+   "aliases": [
+    "Hepialidae",
+    "Hepialid"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "six_spot_burnet",
+   "name": "Six-spot burnet",
+   "aliases": [
+    "Zygaena filipendulae",
+    "Burnet moth",
+    "Six-spot burnet moth"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "five_spot_burnet",
+   "name": "Five-spot burnet",
+   "aliases": [
+    "Zygaena trifolii"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "forester_moth",
+   "name": "Forester moth",
+   "aliases": [
+    "Adscita statices"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hornet_moth",
+   "name": "Hornet moth",
+   "aliases": [
+    "Sesia apiformis",
+    "Hornet clearwing"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "squash_vine_borer_moth",
+   "name": "Squash vine borer moth",
+   "aliases": [
+    "Melittia cucurbitae",
+    "Squash vine borer"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "lobster_moth",
+   "name": "Lobster moth",
+   "aliases": [
+    "Stauropus fagi"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "buff_tip",
+   "name": "Buff-tip",
+   "aliases": [
+    "Phalera bucephala",
+    "Buff-tip moth"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "prominent_moth",
+   "name": "Prominent moth",
+   "aliases": [
+    "Notodontidae",
+    "Notodontid"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "hag_moth",
+   "name": "Hag moth",
+   "aliases": [
+    "Phobetron pithecium",
+    "Monkey slug moth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "saddleback_caterpillar_moth",
+   "name": "Saddleback caterpillar moth",
+   "aliases": [
+    "Acharia stimulea",
+    "Saddleback moth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "slug_moth",
+   "name": "Slug moth",
+   "aliases": [
+    "Limacodidae",
+    "Limacodid",
+    "Cup moth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "southern_flannel_moth",
+   "name": "Southern flannel moth",
+   "aliases": [
+    "Megalopyge opercularis",
+    "Puss caterpillar moth",
+    "Flannel moth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "green_banded_urania",
+   "name": "Green-banded urania",
+   "aliases": [
+    "Urania leilus",
+    "Green urania"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "many_plumed_moth",
+   "name": "Many-plumed moth",
+   "aliases": [
+    "Alucita hexadactyla",
+    "Twenty-plume moth",
+    "Six-plumed moth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "fairy_longhorn_moth",
+   "name": "Fairy longhorn moth",
+   "aliases": [
+    "Adela",
+    "Longhorn moth",
+    "Adelidae"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "case_bearing_clothes_moth",
+   "name": "Case-bearing clothes moth",
+   "aliases": [
+    "Tinea pellionella"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "carpet_moth",
+   "name": "Carpet moth",
+   "aliases": [
+    "Trichophaga tapetzella",
+    "Tapestry moth"
+   ],
+   "fam": 2
+  },
+  {
+   "id": "brown_house_moth",
+   "name": "Brown house moth",
+   "aliases": [
+    "Hofmannophila pseudospretella"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "almond_moth",
+   "name": "Almond moth",
+   "aliases": [
+    "Cadra cautella",
+    "Tropical warehouse moth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "angoumois_grain_moth",
+   "name": "Angoumois grain moth",
+   "aliases": [
+    "Sitotroga cerealella"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "pink_bollworm",
+   "name": "Pink bollworm",
+   "aliases": [
+    "Pectinophora gossypiella"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "potato_tuber_moth",
+   "name": "Potato tuber moth",
+   "aliases": [
+    "Phthorimaea operculella",
+    "Potato moth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "tomato_leafminer",
+   "name": "Tomato leafminer",
+   "aliases": [
+    "Tuta absoluta",
+    "Tomato leaf miner moth",
+    "South American tomato moth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "peach_twig_borer",
+   "name": "Peach twig borer",
+   "aliases": [
+    "Anarsia lineatella"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "mother_shipton",
+   "name": "Mother Shipton",
+   "aliases": [
+    "Euclidia mi",
+    "Mother Shipton moth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "burnished_brass",
+   "name": "Burnished brass",
+   "aliases": [
+    "Diachrysia chrysitis"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "rosy_footman",
+   "name": "Rosy footman",
+   "aliases": [
+    "Miltochrista miniata"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "cream_spot_tiger",
+   "name": "Cream-spot tiger",
+   "aliases": [
+    "Arctia villica"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "ailanthus_webworm",
+   "name": "Ailanthus webworm",
+   "aliases": [
+    "Atteva aurea",
+    "Ailanthus webworm moth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "bella_moth",
+   "name": "Bella moth",
+   "aliases": [
+    "Utetheisa ornatrix",
+    "Ornate bella moth",
+    "Rattlebox moth"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "crimson_speckled",
+   "name": "Crimson speckled",
+   "aliases": [
+    "Utetheisa pulchella",
+    "Crimson-speckled flunkey"
+   ],
+   "fam": 1
+  },
+  {
+   "id": "edwards_atlas_moth",
+   "name": "Edwards' atlas moth",
+   "aliases": [
+    "Archaeoattacus edwardsii"
+   ],
+   "fam": 1
+  }
+ ],
+ "rejects": [
+  {
+   "name": "Butterfly",
+   "note": "generic; name a kind"
+  },
+  {
+   "name": "Moth",
+   "note": "generic; name a kind"
+  },
+  {
+   "name": "Lepidoptera",
+   "note": "the order, not a kind"
+  },
+  {
+   "name": "Caterpillar",
+   "note": "a larva, not a named kind"
+  },
+  {
+   "name": "Larva",
+   "note": "a life stage"
+  },
+  {
+   "name": "Chrysalis",
+   "note": "a pupa, not a butterfly"
+  },
+  {
+   "name": "Pupa",
+   "note": "a life stage"
+  },
+  {
+   "name": "Cocoon",
+   "note": "a silk case, not a moth"
+  },
+  {
+   "name": "Inchworm",
+   "note": "a geometer larva, not an adult moth name"
+  },
+  {
+   "name": "Hornworm",
+   "note": "a hawk-moth larva"
+  },
+  {
+   "name": "Bookworm",
+   "note": "not a moth"
+  },
+  {
+   "name": "Dragonfly",
+   "note": "an odonate, not a lepidopteran"
+  },
+  {
+   "name": "Damselfly",
+   "note": "an odonate"
+  },
+  {
+   "name": "Mayfly",
+   "note": "a different insect order"
+  },
+  {
+   "name": "Caddisfly",
+   "note": "close relative, but not a moth"
+  },
+  {
+   "name": "Lacewing",
+   "note": "a neuropteran insect (Red lacewing is a butterfly)"
+  },
+  {
+   "name": "Owlfly",
+   "note": "a neuropteran insect"
+  },
+  {
+   "name": "Antlion",
+   "note": "a neuropteran insect"
+  },
+  {
+   "name": "Snakefly",
+   "note": "a different insect order"
+  },
+  {
+   "name": "Dobsonfly",
+   "note": "a different insect order"
+  },
+  {
+   "name": "Stonefly",
+   "note": "a different insect order"
+  },
+  {
+   "name": "Scorpionfly",
+   "note": "a different insect order"
+  },
+  {
+   "name": "Sawfly",
+   "note": "a wasp relative"
+  },
+  {
+   "name": "Crane fly",
+   "note": "a true fly"
+  },
+  {
+   "name": "Daddy longlegs",
+   "note": "a crane fly or harvestman"
+  },
+  {
+   "name": "Firefly",
+   "note": "a beetle"
+  },
+  {
+   "name": "Ladybug",
+   "note": "a beetle"
+  },
+  {
+   "name": "Ladybird",
+   "note": "a beetle"
+  },
+  {
+   "name": "Beetle",
+   "note": "a different insect order"
+  },
+  {
+   "name": "Bee",
+   "note": "a hymenopteran"
+  },
+  {
+   "name": "Bumblebee",
+   "note": "a hymenopteran"
+  },
+  {
+   "name": "Wasp",
+   "note": "a hymenopteran"
+  },
+  {
+   "name": "Hornet",
+   "note": "a wasp (Hornet moth is a moth)"
+  },
+  {
+   "name": "Cicada",
+   "note": "a true bug"
+  },
+  {
+   "name": "Grasshopper",
+   "note": "an orthopteran"
+  },
+  {
+   "name": "Cricket",
+   "note": "an orthopteran"
+  },
+  {
+   "name": "Praying mantis",
+   "note": "a mantid"
+  },
+  {
+   "name": "Stick insect",
+   "note": "a phasmid"
+  },
+  {
+   "name": "Mosquito",
+   "note": "a true fly"
+  },
+  {
+   "name": "Gnat",
+   "note": "a true fly"
+  },
+  {
+   "name": "Fly",
+   "note": "a true fly"
+  },
+  {
+   "name": "Housefly",
+   "note": "a true fly"
+  },
+  {
+   "name": "Horsefly",
+   "note": "a true fly"
+  },
+  {
+   "name": "Fruit fly",
+   "note": "a true fly"
+  },
+  {
+   "name": "Hoverfly",
+   "note": "a true fly"
+  },
+  {
+   "name": "Butterflyfish",
+   "note": "a fish"
+  },
+  {
+   "name": "Butterfly ray",
+   "note": "a fish"
+  },
+  {
+   "name": "Butterfly bush",
+   "note": "a plant (Buddleja)"
+  },
+  {
+   "name": "Butterfly weed",
+   "note": "a plant (milkweed)"
+  },
+  {
+   "name": "Butterfly pea",
+   "note": "a plant"
+  },
+  {
+   "name": "Milkweed",
+   "note": "a plant"
+  },
+  {
+   "name": "Moth orchid",
+   "note": "a plant (Phalaenopsis)"
+  },
+  {
+   "name": "Butterfly stroke",
+   "note": "a swimming stroke"
+  },
+  {
+   "name": "Butterfly knife",
+   "note": "a knife"
+  },
+  {
+   "name": "Butterfly effect",
+   "note": "a chaos-theory concept"
+  },
+  {
+   "name": "Social butterfly",
+   "note": "an idiom"
+  },
+  {
+   "name": "Madame Butterfly",
+   "note": "an opera"
+  },
+  {
+   "name": "Mothball",
+   "note": "a pesticide ball"
+  },
+  {
+   "name": "Mothra",
+   "note": "a fictional kaiju"
+  },
+  {
+   "name": "Mothman",
+   "note": "a cryptid"
+  },
+  {
+   "name": "Butterfree",
+   "note": "a Pokémon"
+  },
+  {
+   "name": "Beautifly",
+   "note": "a Pokémon"
+  },
+  {
+   "name": "Vivillon",
+   "note": "a Pokémon"
+  },
+  {
+   "name": "Dustox",
+   "note": "a Pokémon"
+  },
+  {
+   "name": "Venomoth",
+   "note": "a Pokémon"
+  },
+  {
+   "name": "Volcarona",
+   "note": "a Pokémon"
+  },
+  {
+   "name": "Frosmoth",
+   "note": "a Pokémon"
+  },
+  {
+   "name": "Mothim",
+   "note": "a Pokémon"
+  },
+  {
+   "name": "Hummingbird",
+   "note": "a bird"
+  },
+  {
+   "name": "Owl",
+   "note": "a bird"
+  },
+  {
+   "name": "Peacock bird",
+   "note": "a bird"
+  },
+  {
+   "name": "Hawk",
+   "note": "a bird"
+  },
+  {
+   "name": "Kite",
+   "note": "a bird"
+  },
+  {
+   "name": "Monarch flycatcher",
+   "note": "a bird"
+  },
+  {
+   "name": "Swallow",
+   "note": "a bird"
+  },
+  {
+   "name": "Sphinx",
+   "note": "a monument, not the moth"
+  },
+  {
+   "name": "Bat",
+   "note": "a mammal"
+  },
+  {
+   "name": "Silverfish",
+   "note": "a primitive insect"
+  },
+  {
+   "name": "Moth fly",
+   "note": "a true fly (drain fly)"
+  },
+  {
+   "name": "Drain fly",
+   "note": "a true fly"
+  },
+  {
+   "name": "Woodworm",
+   "note": "a beetle larva"
+  },
+  {
+   "name": "Mealworm",
+   "note": "a beetle larva"
+  },
+  {
+   "name": "Waxworm",
+   "note": "a moth larva, not the adult name"
+  },
+  {
+   "name": "Silk",
+   "note": "a material"
+  },
+  {
+   "name": "Blue whale",
+   "note": "not an insect"
+  },
+  {
+   "name": "Tiger beetle",
+   "note": "a beetle"
+  },
+  {
+   "name": "Leopard",
+   "note": "a cat"
+  },
+  {
+   "name": "Flutterby",
+   "note": "a joke spelling"
+  },
+  {
+   "name": "Rainbow butterfly",
+   "note": "not a real species name"
+  },
+  {
+   "name": "Purple monarch",
+   "note": "not a real species name"
+  },
+  {
+   "name": "Blue monarch",
+   "note": "not a real species name"
+  },
+  {
+   "name": "Golden butterfly",
+   "note": "not a real species name"
+  },
+  {
+   "name": "Red butterfly",
+   "note": "not a real species name"
+  },
+  {
+   "name": "Zebra",
+   "note": "a mammal"
+  },
+  {
+   "name": "Caterpillar moth",
+   "note": "not a real species name"
+  },
+  {
+   "name": "Polilla",
+   "note": "generic Spanish word for moth"
+  },
+  {
+   "name": "Mariposa",
+   "note": "generic Spanish word for butterfly"
+  },
+  {
+   "name": "Papillon",
+   "note": "generic French word, also a dog breed"
+  },
+  {
+   "name": "Schmetterling",
+   "note": "generic German word for butterfly"
+  },
+  {
+   "name": "Farfalla",
+   "note": "generic Italian word for butterfly"
+  },
+  {
+   "name": "Titli",
+   "note": "generic Hindi word for butterfly"
+  },
+  {
+   "name": "Chocho",
+   "note": "generic Japanese word for butterfly"
+  }
+ ],
+ "unsure": [
+  "Woolly bear (the larva of the Isabella tiger moth)",
+  "Peacock (bird vs peacock butterfly)",
+  "Admiral (generic, usually red admiral)",
+  "Emperor (generic, several butterflies and moths)",
+  "Tiger butterfly (tiger swallowtail or plain tiger)",
+  "Zebra butterfly (zebra longwing or zebra swallowtail)",
+  "Venezuelan poodle moth (not formally identified)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/List_of_butterflies_of_Great_Britain",
+  "https://en.wikipedia.org/wiki/List_of_butterflies_of_North_America",
+  "https://en.wikipedia.org/wiki/Saturniidae",
+  "https://en.wikipedia.org/wiki/Sphingidae"
+ ]
+}
